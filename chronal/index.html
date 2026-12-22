@@ -1,93 +1,149 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
+  <base href="/chronal/">
+
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chronal</title>
-  <meta name="description" content="A Bíblia em ordem cronológica, ilustrada. Abra este conteúdo no app Chronal.">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A Bíblia em ordem cronológica, ilustrada.">
   <meta property="og:title" content="Chronal">
-  <meta property="og:description" content="A Bíblia em ordem cronológica, ilustrada. Abra este conteúdo no app.">
+  <meta property="og:description" content="A Bíblia em ordem cronológica, ilustrada.">
   <meta property="og:type" content="website">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Chronal">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Chronal</title>
+  <link rel="manifest" href="manifest.json">
   <style>
     * { box-sizing: border-box; }
-    body {
-      margin: 0; min-height: 100vh; padding: 24px;
-      display: flex; align-items: center; justify-content: center;
-      background: #030408; color: #f8fafc;
-      font-family: system-ui, -apple-system, sans-serif; text-align: center;
+    html, body {
+      margin: 0;
+      min-height: 100vh;
+      background: #030408;
+      color: #f8fafc;
+      font-family: system-ui, -apple-system, sans-serif;
     }
-    main { width: 100%; max-width: 360px; }
-    h1 { margin: 0 0 12px; font-size: 32px; letter-spacing: -1px; }
-    p { margin: 0 0 24px; color: #cbd5e1; line-height: 1.5; }
-    a {
-      display: block; margin-top: 12px; padding: 14px; border-radius: 12px;
-      border: 1px solid #f59e0b; color: #fbbf24;
-      font-weight: 700; text-decoration: none;
+    #mobile-handoff {
+      min-height: 100vh;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
     }
-    a.primary { background: #f59e0b; color: #030408; }
-    a.policy { border: 0; color: #cbd5e1; font-weight: 400; text-decoration: underline; }
+    #mobile-handoff[hidden] { display: none; }
+    #mobile-handoff main { width: 100%; max-width: 360px; }
+    #mobile-handoff h1 { margin: 0 0 12px; font-size: 32px; letter-spacing: -1px; }
+    #mobile-handoff p { margin: 0 0 24px; color: #cbd5e1; line-height: 1.5; }
+    #mobile-handoff a, #mobile-handoff button {
+      display: block;
+      width: 100%;
+      margin-top: 12px;
+      padding: 14px;
+      border-radius: 12px;
+      border: 1px solid #f59e0b;
+      background: transparent;
+      color: #fbbf24;
+      font: 700 15px/1.2 system-ui, -apple-system, sans-serif;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    #mobile-handoff a.primary { background: #f59e0b; color: #030408; }
+    #mobile-handoff button.subtle, #mobile-handoff a.policy {
+      border: 0;
+      color: #cbd5e1;
+      font-weight: 400;
+      font-size: 14px;
+      text-decoration: underline;
+    }
     #ios-soon { margin-top: 24px; }
-    [hidden] { display: none; }
+    [hidden] { display: none !important; }
   </style>
 </head>
 <body>
-  <main>
-    <h1>Chronal</h1>
-    <p id="message">A Bíblia em ordem cronológica, ilustrada.</p>
-    <a id="open" class="primary" hidden>Abrir no Chronal</a>
-    <a id="download" href="https://github.com/trueforgelabs/chronal-releases/releases/latest">Baixar o Chronal para Android</a>
-    <p id="ios-soon" hidden>O Chronal ainda não está disponível na App Store.</p>
-    <a class="policy" href="/chronal/privacy/">Política de Privacidade</a>
-  </main>
+  <div id="mobile-handoff" hidden>
+    <main>
+      <h1>Chronal</h1>
+      <p id="handoff-message">A Bíblia em ordem cronológica, ilustrada.</p>
+      <a id="handoff-open" class="primary" hidden>Abrir no Chronal</a>
+      <a id="handoff-download" href="https://github.com/trueforgelabs/chronal-releases/releases/latest">Baixar o Chronal para Android</a>
+      <p id="ios-soon" hidden>O Chronal ainda não está disponível na App Store.</p>
+      <button id="handoff-web" class="subtle" type="button">Continuar na versão web</button>
+      <a class="policy" href="/chronal/privacy/">Política de Privacidade</a>
+    </main>
+  </div>
+
   <script>
-    // Replace with the store pages once the app is public there:
-    // https://play.google.com/store/apps/details?id=com.trueforgelabs.chronal
-    const ANDROID_DOWNLOAD = 'https://github.com/trueforgelabs/chronal-releases/releases/latest';
-    const IOS_DOWNLOAD = '';
+    (function () {
+      // Replace with store pages once public:
+      // https://play.google.com/store/apps/details?id=com.trueforgelabs.chronal
+      const ANDROID_DOWNLOAD = 'https://github.com/trueforgelabs/chronal-releases/releases/latest';
+      const IOS_DOWNLOAD = '';
+      const APP_ID = 'com.trueforgelabs.chronal';
+      // Same names as SharedContent in lib/models/share_link.dart.
+      const LABELS = {
+        post: 'uma postagem',
+        story: 'um story',
+        reel: 'uma cena',
+        bible: 'um texto bíblico',
+      };
 
-    const APP_ID = 'com.trueforgelabs.chronal';
-    // Same names as SharedContent in the app (lib/models/share_link.dart).
-    const LABELS = {
-      post: 'uma postagem',
-      story: 'um story',
-      reel: 'uma cena',
-      bible: 'um texto bíblico',
-    };
+      const ua = navigator.userAgent;
+      const isAndroidPhone = /android/i.test(ua) && /mobile/i.test(ua);
+      const isIOSPhone = /iphone|ipod/i.test(ua);
+      const isSmartphone = isAndroidPhone || isIOSPhone;
 
-    const isAndroid = /android/i.test(navigator.userAgent);
-    // iPadOS identifies itself as a Mac, but no Mac has a touch screen.
-    const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
-      (/mac/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+      const params = new URLSearchParams(location.search);
+      const kind = Object.keys(LABELS).find((name) => params.get(name));
 
-    const params = new URLSearchParams(location.search);
-    const kind = Object.keys(LABELS).find((name) => params.get(name));
-    const open = document.getElementById('open');
-    const download = document.getElementById('download');
+      function bootFlutterWeb() {
+        document.getElementById('mobile-handoff').hidden = true;
+        const script = document.createElement('script');
+        script.src = 'flutter_bootstrap.js';
+        script.async = true;
+        document.body.appendChild(script);
+      }
 
-    if (isIOS) {
-      download.hidden = !IOS_DOWNLOAD;
-      document.getElementById('ios-soon').hidden = Boolean(IOS_DOWNLOAD);
-      download.href = IOS_DOWNLOAD;
-      download.textContent = 'Baixar na App Store';
-    }
+      if (!isSmartphone || !kind) {
+        bootFlutterWeb();
+        return;
+      }
 
-    if (kind) {
-      document.getElementById('message').textContent =
+      // Smartphone opening a shared link: hand off to the native app or show
+      // the store/download page instead of loading the full web app.
+      const handoff = document.getElementById('mobile-handoff');
+      const open = document.getElementById('handoff-open');
+      const download = document.getElementById('handoff-download');
+      handoff.hidden = false;
+
+      document.getElementById('handoff-message').textContent =
         `Compartilharam ${LABELS[kind]} do Chronal com você.`;
+      document.getElementById('handoff-web').addEventListener('click', bootFlutterWeb);
+
       const target = `open?${kind}=${encodeURIComponent(params.get(kind))}`;
-      if (isAndroid) {
-        // Opens the app or, when it is not installed, goes to the download.
+      if (isAndroidPhone) {
         open.href = `intent://${target}#Intent;scheme=${APP_ID};package=${APP_ID};` +
           `S.browser_fallback_url=${encodeURIComponent(ANDROID_DOWNLOAD)};end`;
         open.hidden = false;
         location.href = open.href;
-      } else if (isIOS) {
-        // Reached only when iOS did not open the app from the link itself.
+      } else if (isIOSPhone) {
         open.href = `${APP_ID}://${target}`;
         open.hidden = false;
+        download.hidden = !IOS_DOWNLOAD;
+        document.getElementById('ios-soon').hidden = Boolean(IOS_DOWNLOAD);
+        download.href = IOS_DOWNLOAD;
+        download.textContent = 'Baixar na App Store';
         if (IOS_DOWNLOAD) location.href = IOS_DOWNLOAD;
       }
-    }
+    })();
   </script>
 </body>
 </html>
