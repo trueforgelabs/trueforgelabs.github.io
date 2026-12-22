@@ -1,13 +1,154 @@
-<!doctype html>
-<html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fit Hunter</title></head>
-<body style="font-family:sans-serif;max-width:600px;margin:40px auto;padding:0 16px">
-<h1>Fit Hunter</h1>
-<p>Fitness app for Android.</p>
-<ul>
-<li><a href="https://play.google.com/store/apps/details?id=com.fithunter">Google Play</a></li>
-<li><a href="/fithunter/privacy/">Privacy policy</a></li>
-<li>Contact: <a href="mailto:fithunter.app@gmail.com">fithunter.app@gmail.com</a></li>
-</ul>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrueForge Labs</title>
+  <meta name="description" content="Forjando corpo e espírito. Conheça o Fit Hunter, que transforma treinos em RPG, e o Chronal, a Bíblia ilustrada em ordem cronológica.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="TrueForge Labs">
+  <meta property="og:description" content="Forjando corpo e espírito. Conheça o Fit Hunter e o Chronal.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trueforgelabs.github.io/">
+  <meta property="og:image" content="https://trueforgelabs.github.io/assets/logo.png">
+  <link rel="canonical" href="https://trueforgelabs.github.io/">
+  <link rel="icon" href="/assets/favicon.png">
+  <style>
+    @font-face {
+      font-family: "Chakra Petch"; font-weight: 600; font-display: swap;
+      src: url("/assets/chakra-petch-600.woff2") format("woff2");
+    }
+    /* Layout: the logo on its own black, then the two apps it depicts, side by side. */
+    :root {
+      color-scheme: dark;
+      --ground: #000;
+      --panel: #101113;
+      --steel: #f1f2f3;
+      --text: #b9bdc2;
+      --ember: #ff9a2e;
+      --cyan: #22d3ee;
+      --display: "Chakra Petch", system-ui, sans-serif;
+      --body: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--ground); color: var(--text);
+      font: 17px/1.6 var(--body); overflow-wrap: break-word;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    h1, h2, h3 { margin: 0; color: var(--steel); font-family: var(--display); font-weight: 600; line-height: 1.12; text-wrap: balance; }
+    p { margin: 0; max-width: 60ch; }
+    a { color: var(--steel); text-underline-offset: 3px; }
+    a:hover { color: var(--accent, var(--ember)); }
+    a:focus-visible { outline: 3px solid var(--accent, var(--ember)); outline-offset: 3px; }
+    img { display: block; max-width: 100%; height: auto; }
+
+    .hero { display: grid; grid-template-columns: 1fr 380px; gap: 48px; align-items: center; padding-block: 56px; }
+    .hero div { display: grid; gap: 20px; }
+    .hero .name { color: var(--ember); font: 600 20px/1.2 var(--display); }
+    .hero h1 { font-size: clamp(36px, 5.4vw, 60px); }
+    .hero p { font-size: 19px; }
+
+    .apps { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .app {
+      display: flex; flex-direction: column; gap: 20px; padding: 32px 32px 0;
+      background: var(--panel); border-top: 3px solid var(--accent);
+    }
+    .fithunter { --accent: var(--cyan); }
+    .chronal { --accent: var(--ember); }
+    .app header { display: flex; gap: 16px; align-items: center; }
+    .app header img { border-radius: 14px; }
+    .app h2 { font-size: 30px; }
+    .app header p { color: var(--accent); }
+    .app ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+    .app li::marker { color: var(--accent); }
+    .get { display: flex; flex-wrap: wrap; gap: 12px; }
+    .get a {
+      padding: 11px 20px; background: var(--accent); color: #000;
+      font-weight: 700; text-decoration: none;
+    }
+    .get a:hover { background: var(--steel); color: #000; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px; }
+    .shot { width: 340px; margin: auto auto 0; border-radius: 40px 40px 0 0; }
+    .chronal .shot { border-radius: 28px 28px 0 0; }
+
+    footer { display: grid; gap: 12px; padding-block: 64px; }
+    footer h2 { font-size: 26px; }
+
+    @media (max-width: 800px) {
+      .hero { grid-template-columns: 1fr; gap: 24px; padding-block: 24px 48px; }
+      .hero img { order: -1; width: 240px; margin-left: -24px; }
+      .apps { grid-template-columns: 1fr; }
+      .app { padding: 24px 20px 0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="name">TrueForge Labs</p>
+        <h1>Forjando<br>corpo e espírito</h1>
+        <p>Criamos aplicativos para formar pessoas mais fortes. O Fit Hunter fortalece o corpo, e o Chronal alimenta o espírito.</p>
+      </div>
+      <img src="/assets/logo.webp" width="460" height="460" alt="Logo da TrueForge Labs: as letras T e F em aço, com uma chama, um halter, um livro aberto e uma bigorna">
+    </section>
+
+    <div class="apps">
+      <section class="app fithunter">
+        <header>
+          <img src="/assets/fithunter-icon.webp" width="72" height="72" alt="">
+          <div>
+            <h2>Fit Hunter</h2>
+            <p>Seu treino vira RPG</p>
+          </div>
+        </header>
+        <p>Passos, calorias, distância e treinos viram XP, atributos e ranks, do E ao S.</p>
+        <ul>
+          <li>Missão diária, com penalidade para quem falha</li>
+          <li>A câmera conta flexões, abdominais e agachamentos</li>
+          <li>Portais, duelos e guildas com seus amigos</li>
+        </ul>
+        <div class="get">
+          <a href="https://apps.apple.com/br/app/fit-hunter/id6846206880">App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.fithunter">Google Play</a>
+        </div>
+        <p class="links">
+          <a href="/fithunter/">Suporte do Fit Hunter</a>
+          <a href="/fithunter/privacy/">Política de Privacidade</a>
+        </p>
+        <img class="shot" src="/assets/fithunter-app.webp" width="680" height="954" alt="Tela de status do Fit Hunter: caçador no nível 27, barra de XP e missão diária de passos, calorias e distância">
+      </section>
+
+      <section class="app chronal">
+        <header>
+          <img src="/assets/chronal-icon.webp" width="72" height="72" alt="">
+          <div>
+            <h2>Chronal</h2>
+            <p>A Bíblia em linha do tempo</p>
+          </div>
+        </header>
+        <p>As Escrituras em ordem cronológica, em um feed ilustrado, com o texto bíblico sempre separado da narração.</p>
+        <ul>
+          <li>Personagens que contam a história em primeira pessoa</li>
+          <li>Leitor com os 66 livros, na tradução ONBV</li>
+          <li>Mapa bíblico e devocionais privados</li>
+        </ul>
+        <div class="get">
+          <a href="https://github.com/trueforgelabs/chronal-releases/releases/latest">Baixar para Android</a>
+        </div>
+        <p class="links">
+          <a href="/chronal/privacy/">Política de Privacidade</a>
+        </p>
+        <img class="shot" src="/assets/chronal-app.webp" width="680" height="954" alt="Feed do Chronal em Gênesis 1: ilustração da luz surgindo nas trevas, seguida do texto bíblico">
+      </section>
+    </div>
+
+    <footer>
+      <h2>Fale com a gente</h2>
+      <p>Fit Hunter: <a href="mailto:fithunter.app@gmail.com">fithunter.app@gmail.com</a></p>
+      <p>Chronal: <a href="mailto:chronal.app@gmail.com">chronal.app@gmail.com</a></p>
+    </footer>
+  </main>
 </body>
 </html>
