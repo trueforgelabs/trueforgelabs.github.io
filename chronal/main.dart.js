@@ -53341,18 +53341,23 @@ if(r!=null){m.ax=r.c
 m.ay=r.e
 m.z.F(0,r.f)
 m.Q=r.r
-m.as.F(0,r.y)
+s=m.as
+s.F(0,r.y)
+q=r.z
+if(q.length!==0)s.A(0,"sobre_deus")
+p=r.Q
+if(p.length!==0)s.A(0,"aplicacao_pratica")
 B.b.F(m.at,r.at)
 m.d.sd8(r.b)
 m.e.sd8(r.x)
-m.f.sd8(r.z)
-m.r.sd8(r.Q)
-for(s=m.w,q=r.as,p=0;p<5;++p){o=B.nu[p].b
-n=s.h(0,o)
+m.f.sd8(q)
+m.r.sd8(p)
+for(s=m.w,q=r.as,o=0;o<5;++o){p=B.nu[o].b
+n=s.h(0,p)
 n.toString
-o=q.h(0,o)
-if(o==null)o=""
-n.lP(n.a.va(B.bk,B.ez,o))}}else{q=s.e
+p=q.h(0,p)
+if(p==null)p=""
+n.lP(n.a.va(B.bk,B.ez,p))}}else{q=s.e
 m.ax=q==null?s.c.x:q
 q=s.f
 m.ay=q==null?s.c.y:q
@@ -53443,35 +53448,35 @@ d=m.ay
 d===$&&A.a()
 e="Devocional \xb7 "+a7+" "+d}k=e
 j=B.c.b7(m.e.a.a)
-i=B.c.b7(m.f.a.a)
-h=B.c.b7(m.r.a.a)
-a7=t.N
-g=A.w(a7,a7)
-for(d=m.w,d=new A.dr(d,A.u(d).i("dr<1,2>")).gaa(0);d.u();){c=d.d
-b=B.c.b7(c.b.a.a)
-if(b.length!==0)J.mE(g,c.a,b)}d=m.z
-if(!(d.a!==0||J.c8(j)!==0||m.as.a!==0||m.at.length!==0||J.c8(i)!==0||J.c8(h)!==0||g.a!==0)){a7=m.c.J(t.Pu).f
+a7=m.as
+i=a7.n(0,"sobre_deus")?B.c.b7(m.f.a.a):""
+h=a7.n(0,"aplicacao_pratica")?B.c.b7(m.r.a.a):""
+d=t.N
+g=A.w(d,d)
+for(c=m.w,c=new A.dr(c,A.u(c).i("dr<1,2>")).gaa(0);c.u();){b=c.d
+a=B.c.b7(b.b.a.a)
+if(a.length!==0)J.mE(g,b.a,a)}c=m.z
+if(!(c.a!==0||J.c8(j)!==0||a7.a!==0||m.at.length!==0||J.c8(i)!==0||J.c8(h)!==0||g.a!==0)){a7=m.c.J(t.Pu).f
 a7.lm()
 a7.je(B.aX1)
 s=1
 break}m.N(new A.aGr(m))
 p=4
-a=m.a
-a0=a.c
-a=a.d
-a=a==null?null:a.a
-a1=m.ax
-a1===$&&A.a()
-a2=m.ay
+a0=m.a
+a1=a0.c
+a0=a0.d
+a0=a0==null?null:a0.a
+a2=m.ax
 a2===$&&A.a()
-d=A.X(d,A.u(d).c)
-B.b.fY(d)
-a3=m.gym()
-a4=m.ajz()
-a5=m.as
-a5=A.X(a5,A.u(a5).c)
+a3=m.ay
+a3===$&&A.a()
+c=A.X(c,A.u(c).c)
+B.b.fY(c)
+a4=m.gym()
+a5=m.ajz()
+a7=A.X(a7,A.u(a7).c)
 s=7
-return A.j(a0.wU(a1,l,a5,a2,a,i,d,A.ei(m.at,!0,a7),a3,a4,h,j,g,k),$async$Er)
+return A.j(a1.wU(a2,l,a7,a3,a0,i,c,A.ei(m.at,!0,d),a4,a5,h,j,g,k),$async$Er)
 case 7:a7=m.c
 if(a7==null){n=[1]
 s=5
@@ -53568,28 +53573,32 @@ if(q.ch)o.push(B.aQi)
 else if(d)o.push(A.bc(m,1))
 else o.push(new A.dn(B.a5b,m,p))
 B.b.F(i,o)}return A.ad(p,A.aM(i,B.G,B.i,B.j,0,B.t),B.h,p,p,new A.ae(a.b,p,k,l,p,p,B.o),p,p,p,B.bV,p,p,p)},
-ajH(a){var s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=i.CW,f=i.z.a,e=i.y,d=J.cM(e)
-f=f!==0?d.kL(e,new A.aGf(i)):d.jQ(e,5)
-f=A.boh(f.e1(0,new A.aGg(),t.N))
-e=!i.CW
-d=i.a.d
-d=d==null?h:d.as.a!==0
-s=a.r
-r=A.J("O que percebi sobre Deus",h,h,h,h,A.P(h,h,s,h,h,h,h,h,h,h,h,14.5,h,h,B.y,h,h,!0,h,h,h,h,h,h,h,h),h,h,h)
-q=i.CW
-p=A.P(h,h,s,h,h,h,h,h,h,h,h,14,h,h,h,h,1.5,!0,h,h,h,h,h,h,h,h)
-o=a.b
-n=a.e
-m=a.y
-p=A.k4(h,B.b5,!1,h,!0,B.x,h,A.lg(),i.f,h,h,h,h,h,2,A.lN(h,new A.cF(4,A.ac(14),new A.ax(n,1,B.q,-1)),h,h,h,h,h,h,!0,new A.cF(4,A.ac(14),new A.ax(n,1,B.q,-1)),h,h,h,h,h,o,!0,h,h,h,h,new A.cF(4,A.ac(14),new A.ax(m,1.5,B.q,-1)),h,h,h,h,h,h,h,h,h,"Algo novo sobre o car\xe1ter, fidelidade, amor ou santidade de Deus...",h,h,h,h,h,h,h,h,h,!0,!0,!1,h,h,h,h,h,h,h,h,h,h,h,h,h,h),B.B,!0,h,!0,!q,!1,h,B.bz,h,h,h,h,h,h,h,h,h,2,h,!1,"\u2022",h,h,h,h,h,!1,h,h,!1,h,!0,h,B.c9,h,h,h,h,h,h,h,h,h,h,h,p,!0,B.a8,h,B.ex,h,h,h,h)
-q=A.J("Aplica\xe7\xe3o pr\xe1tica",h,h,h,h,A.P(h,h,s,h,h,h,h,h,h,h,h,14.5,h,h,B.y,h,h,!0,h,h,h,h,h,h,h,h),h,h,h)
-l=i.CW
-k=A.P(h,h,s,h,h,h,h,h,h,h,h,14,h,h,h,h,1.5,!0,h,h,h,h,h,h,h,h)
-k=A.k4(h,B.b5,!1,h,!0,B.x,h,A.lg(),i.r,h,h,h,h,h,2,A.lN(h,new A.cF(4,A.ac(14),new A.ax(n,1,B.q,-1)),h,h,h,h,h,h,!0,new A.cF(4,A.ac(14),new A.ax(n,1,B.q,-1)),h,h,h,h,h,o,!0,h,h,h,h,new A.cF(4,A.ac(14),new A.ax(m,1.5,B.q,-1)),h,h,h,h,h,h,h,h,h,"Qual atitude ou passo pr\xe1tico vou colocar em pr\xe1tica hoje?",h,h,h,h,h,h,h,h,h,!0,!0,!1,h,h,h,h,h,h,h,h,h,h,h,h,h,h),B.B,!0,h,!0,!l,!1,h,B.bz,h,h,h,h,h,h,h,h,h,2,h,!1,"\u2022",h,h,h,h,h,!1,h,h,!1,h,!0,h,B.c9,h,h,h,h,h,h,h,h,h,h,h,k,!0,B.a8,h,B.ex,h,h,h,h)
-l=A.J("Seus coment\xe1rios e reflex\xf5es",h,h,h,h,A.P(h,h,s,h,h,h,h,h,h,h,h,14.5,h,h,B.y,h,h,!0,h,h,h,h,h,h,h,h),h,h,h)
-j=i.CW
-s=A.P(h,h,s,h,h,h,h,h,h,h,h,14.5,h,h,h,h,1.55,!0,h,h,h,h,h,h,h,h)
-return A.b([new A.RD(i.as,!g,new A.aGh(i),h),B.b6,new A.DL(i.at,f,e,i.gaif(),new A.aGi(i),h),B.b6,new A.DK(i.w,e,d===!0,h),B.b6,r,B.ab,p,B.b6,q,B.ab,k,B.b6,l,B.ab,A.k4(h,B.b5,!1,h,!0,B.x,h,A.lg(),i.e,h,h,h,h,h,2,A.lN(!0,new A.cF(4,A.ac(14),new A.ax(n,1,B.q,-1)),h,h,h,h,h,h,!0,new A.cF(4,A.ac(14),new A.ax(n,1,B.q,-1)),h,h,h,h,h,o,!0,h,h,h,h,new A.cF(4,A.ac(14),new A.ax(m,1.5,B.q,-1)),h,h,h,h,h,h,h,h,h,"O que este texto falou com voc\xea hoje? Escreva suas anota\xe7\xf5es, aplica\xe7\xf5es ou ora\xe7\xe3o...",h,h,h,h,h,h,h,h,h,!0,!0,!1,h,h,h,h,h,h,h,h,h,h,h,h,h,h),B.B,!0,h,!0,!j,!1,h,B.bz,h,h,h,h,h,h,h,h,h,6,h,!1,"\u2022",h,h,h,h,h,!1,h,h,!1,h,!0,h,B.c9,h,h,h,h,h,h,h,h,h,h,h,s,!0,B.a8,h,B.ex,h,h,h,h)],t.p)}}
+ajH(a){var s,r,q=this,p=null,o=q.as,n=q.CW,m=q.z.a,l=q.y,k=J.cM(l)
+m=m!==0?k.kL(l,new A.aGf(q)):k.jQ(l,5)
+m=A.boh(m.e1(0,new A.aGg(),t.N))
+l=!q.CW
+k=q.a.d
+k=k==null?p:k.as.a!==0
+s=t.p
+k=A.b([new A.RD(o,!n,new A.aGh(q),p),B.b6,new A.DL(q.at,m,l,q.gaif(),new A.aGi(q),p),B.b6,new A.DK(q.w,l,k===!0,p),B.b6],s)
+if(o.n(0,"sobre_deus")){n=a.r
+m=A.J("O que percebi sobre Deus",p,p,p,p,A.P(p,p,n,p,p,p,p,p,p,p,p,14.5,p,p,B.y,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)
+l=q.CW
+n=A.P(p,p,n,p,p,p,p,p,p,p,p,14,p,p,p,p,1.5,!0,p,p,p,p,p,p,p,p)
+r=a.e
+B.b.F(k,A.b([m,B.ab,A.k4(p,B.b5,!1,p,!0,B.x,p,A.lg(),q.f,p,p,p,p,p,2,A.lN(p,new A.cF(4,A.ac(14),new A.ax(r,1,B.q,-1)),p,p,p,p,p,p,!0,new A.cF(4,A.ac(14),new A.ax(r,1,B.q,-1)),p,p,p,p,p,a.b,!0,p,p,p,p,new A.cF(4,A.ac(14),new A.ax(a.y,1.5,B.q,-1)),p,p,p,p,p,p,p,p,p,"Algo novo sobre o car\xe1ter, fidelidade, amor ou santidade de Deus...",p,p,p,p,p,p,p,p,p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p),B.B,!0,p,!0,!l,!1,p,B.bz,p,p,p,p,p,p,p,p,p,2,p,!1,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.c9,p,p,p,p,p,p,p,p,p,p,p,n,!0,B.a8,p,B.ex,p,p,p,p),B.b6],s))}if(o.n(0,"aplicacao_pratica")){o=a.r
+n=A.J("Aplica\xe7\xe3o pr\xe1tica",p,p,p,p,A.P(p,p,o,p,p,p,p,p,p,p,p,14.5,p,p,B.y,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)
+m=q.CW
+o=A.P(p,p,o,p,p,p,p,p,p,p,p,14,p,p,p,p,1.5,!0,p,p,p,p,p,p,p,p)
+l=a.e
+B.b.F(k,A.b([n,B.ab,A.k4(p,B.b5,!1,p,!0,B.x,p,A.lg(),q.r,p,p,p,p,p,2,A.lN(p,new A.cF(4,A.ac(14),new A.ax(l,1,B.q,-1)),p,p,p,p,p,p,!0,new A.cF(4,A.ac(14),new A.ax(l,1,B.q,-1)),p,p,p,p,p,a.b,!0,p,p,p,p,new A.cF(4,A.ac(14),new A.ax(a.y,1.5,B.q,-1)),p,p,p,p,p,p,p,p,p,"Qual atitude ou passo pr\xe1tico vou colocar em pr\xe1tica hoje?",p,p,p,p,p,p,p,p,p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p),B.B,!0,p,!0,!m,!1,p,B.bz,p,p,p,p,p,p,p,p,p,2,p,!1,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.c9,p,p,p,p,p,p,p,p,p,p,p,o,!0,B.a8,p,B.ex,p,p,p,p),B.b6],s))}o=a.r
+k.push(A.J("Seus coment\xe1rios e reflex\xf5es",p,p,p,p,A.P(p,p,o,p,p,p,p,p,p,p,p,14.5,p,p,B.y,p,p,!0,p,p,p,p,p,p,p,p),p,p,p))
+k.push(B.ab)
+n=q.CW
+o=A.P(p,p,o,p,p,p,p,p,p,p,p,14.5,p,p,p,p,1.55,!0,p,p,p,p,p,p,p,p)
+m=a.e
+k.push(A.k4(p,B.b5,!1,p,!0,B.x,p,A.lg(),q.e,p,p,p,p,p,2,A.lN(!0,new A.cF(4,A.ac(14),new A.ax(m,1,B.q,-1)),p,p,p,p,p,p,!0,new A.cF(4,A.ac(14),new A.ax(m,1,B.q,-1)),p,p,p,p,p,a.b,!0,p,p,p,p,new A.cF(4,A.ac(14),new A.ax(a.y,1.5,B.q,-1)),p,p,p,p,p,p,p,p,p,"O que este texto falou com voc\xea hoje? Escreva suas anota\xe7\xf5es, aplica\xe7\xf5es ou ora\xe7\xe3o...",p,p,p,p,p,p,p,p,p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p),B.B,!0,p,!0,!n,!1,p,B.bz,p,p,p,p,p,p,p,p,p,6,p,!1,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.c9,p,p,p,p,p,p,p,p,p,p,p,o,!0,B.a8,p,B.ex,p,p,p,p))
+return k}}
 A.aGo.prototype={
 $0(){return this.a.ch=!0},
 $S:0}
