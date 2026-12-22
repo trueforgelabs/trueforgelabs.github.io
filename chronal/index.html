@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chronal</title>
+  <meta name="description" content="A Bíblia em ordem cronológica, ilustrada. Abra este conteúdo no app Chronal.">
+  <meta property="og:title" content="Chronal">
+  <meta property="og:description" content="A Bíblia em ordem cronológica, ilustrada. Abra este conteúdo no app.">
+  <meta property="og:type" content="website">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 24px;
+      display: flex; align-items: center; justify-content: center;
+      background: #030408; color: #f8fafc;
+      font-family: system-ui, -apple-system, sans-serif; text-align: center;
+    }
+    main { width: 100%; max-width: 360px; }
+    h1 { margin: 0 0 12px; font-size: 32px; letter-spacing: -1px; }
+    p { margin: 0 0 24px; color: #cbd5e1; line-height: 1.5; }
+    a {
+      display: block; margin-top: 12px; padding: 14px; border-radius: 12px;
+      border: 1px solid #f59e0b; color: #fbbf24;
+      font-weight: 700; text-decoration: none;
+    }
+    a.primary { background: #f59e0b; color: #030408; }
+    #ios-soon { margin-top: 24px; }
+    [hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Chronal</h1>
+    <p id="message">A Bíblia em ordem cronológica, ilustrada.</p>
+    <a id="open" class="primary" hidden>Abrir no Chronal</a>
+    <a id="download" href="https://github.com/trueforgelabs/chronal-releases/releases/latest">Baixar o Chronal para Android</a>
+    <p id="ios-soon" hidden>O Chronal ainda não está disponível na App Store.</p>
+  </main>
+  <script>
+    // Replace with the store pages once the app is public there:
+    // https://play.google.com/store/apps/details?id=com.trueforgelabs.chronal
+    const ANDROID_DOWNLOAD = 'https://github.com/trueforgelabs/chronal-releases/releases/latest';
+    const IOS_DOWNLOAD = '';
+
+    const APP_ID = 'com.trueforgelabs.chronal';
+    // Same names as SharedContent in the app (lib/models/share_link.dart).
+    const LABELS = {
+      post: 'uma postagem',
+      story: 'um story',
+      reel: 'uma cena',
+      bible: 'um texto bíblico',
+    };
+
+    const isAndroid = /android/i.test(navigator.userAgent);
+    // iPadOS identifies itself as a Mac, but no Mac has a touch screen.
+    const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+      (/mac/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+
+    const params = new URLSearchParams(location.search);
+    const kind = Object.keys(LABELS).find((name) => params.get(name));
+    const open = document.getElementById('open');
+    const download = document.getElementById('download');
+
+    if (isIOS) {
+      download.hidden = !IOS_DOWNLOAD;
+      document.getElementById('ios-soon').hidden = Boolean(IOS_DOWNLOAD);
+      download.href = IOS_DOWNLOAD;
+      download.textContent = 'Baixar na App Store';
+    }
+
+    if (kind) {
+      document.getElementById('message').textContent =
+        `Compartilharam ${LABELS[kind]} do Chronal com você.`;
+      const target = `open?${kind}=${encodeURIComponent(params.get(kind))}`;
+      if (isAndroid) {
+        // Opens the app or, when it is not installed, goes to the download.
+        open.href = `intent://${target}#Intent;scheme=${APP_ID};package=${APP_ID};` +
+          `S.browser_fallback_url=${encodeURIComponent(ANDROID_DOWNLOAD)};end`;
+        open.hidden = false;
+        location.href = open.href;
+      } else if (isIOS) {
+        // Reached only when iOS did not open the app from the link itself.
+        open.href = `${APP_ID}://${target}`;
+        open.hidden = false;
+        if (IOS_DOWNLOAD) location.href = IOS_DOWNLOAD;
+      }
+    }
+  </script>
+</body>
+</html>
