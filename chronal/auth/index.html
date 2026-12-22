@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Chronal</title>
+  <style>html, body { margin: 0; background: #030408; }</style>
+</head>
+<body>
+  <script>
+    // Stays below /chronal/ so Android App Links do not hijack browser OAuth
+    // callbacks into the installed app, then hands off to the app root in-origin.
+    location.replace('../' + location.search + location.hash);
+  </script>
+</body>
+</html>
