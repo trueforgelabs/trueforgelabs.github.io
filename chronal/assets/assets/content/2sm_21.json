@@ -1,0 +1,123 @@
+{
+  "characters": {},
+  "terms": {
+    "deusAtendeu": {
+      "word": "Deus atendeu às orações pela terra",
+      "characterId": "criacao",
+      "question": "Por que o gesto de Rispa mudou a atitude do rei?",
+      "characterAnswer": "Uma mãe sozinha guardou durante meses a dignidade dos filhos mortos. O rei entendeu que a casa de Saul também merecia sepultura honrada. Só quando todos foram sepultados juntos, a fome terminou.",
+      "appNote": "O episódio retoma o juramento de Js 9.15–20, quebrado por Saul. Davi poupa Mefibosete por causa do juramento feito a Jônatas (2 Sm 21.7).",
+      "ref": "2 Sm 21.10–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_21",
+      "title": "Rispa Vela os Filhos",
+      "ref": "2 Sm 21.1–22",
+      "state": "playable",
+      "description": "Uma fome de três anos é ligada ao massacre dos gibeonitas por Saul. Davi entrega sete descendentes de Saul aos gibeonitas, mas poupa Mefibosete. Rispa vela os corpos de seus filhos de dia e de noite; Davi então sepulta os ossos de Saul e Jônatas em Benjamim. Seguem-se batalhas contra gigantes filisteus.",
+      "avatars": [
+        "davi",
+        "gibeonitas",
+        "mefibosete",
+        "abisai"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_21": [
+      {
+        "id": "st-2sm21-1",
+        "characterId": "gibeonitas",
+        "time": "Rocha de Gibeá · Colheita da Cevada",
+        "image": "assets/media/2sm_21/2sm21_rispa_vigia_post.jpg",
+        "mediaHint": "Rispa sentada sobre uma rocha forrada de pano de saco, espantando aves de rapina sob o sol, guardando sete corpos envoltos ao fundo, desde a colheita até a chegada da chuva.",
+        "ref": "2 Sm 21.1–22 · ONBV",
+        "caption": "Os gibeonitas pediram justiça pelo sangue que Saul derramou ao quebrar o juramento que Israel fez a nós nos dias de Josué. Não queríamos prata nem ouro."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_21": [
+      {
+        "id": "post-2sm21-rispa-vigia",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Rocha de Gibeá · Colheita da Cevada",
+        "ref": "2 Sm 21.1–22 · ONBV",
+        "badge": "2 Samuel 21 · Gibeá · Fidelidade de uma Mãe",
+        "image": "assets/media/2sm_21/2sm21_rispa_vigia_post.jpg",
+        "mediaHint": "Rispa sentada sobre uma rocha forrada de pano de saco, espantando aves de rapina sob o sol, guardando sete corpos envoltos ao fundo, desde a colheita até a chegada da chuva.",
+        "featuredCharacters": [
+          "davi",
+          "gibeonitas",
+          "abisai"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Durante a colheita da cevada, Rispa, mãe de dois dos enforcados, forrou uma rocha com pano de saco e ficou ali até a chuva cair, afastando as aves de dia e os animais de noite. Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " soube, mandou buscar os ossos de Saul e Jônatas em Jabes e os sepultou no túmulo de Quis. Depois disso, "
+          },
+          {
+            "type": "term",
+            "key": "deusAtendeu",
+            "value": "Deus atendeu às orações pela terra"
+          }
+        ],
+        "verse": {
+          "id": "2sm-21-1-22",
+          "ref": "2 Samuel 21.1–22",
+          "book": "2sm",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.21.NVI"
+        },
+        "contextNote": "2 Sm 21–24 forma um apêndice com episódios de diferentes momentos do reinado de Davi, não em ordem cronológica.",
+        "comments": [
+          {
+            "characterId": "gibeonitas",
+            "role": "Gibeonitas",
+            "text": "Saul quis nos exterminar, apesar do juramento de Israel. Pedimos justiça, não riqueza."
+          },
+          {
+            "characterId": "abisai",
+            "role": "Sobrinho do rei",
+            "text": "O gigante Isbi-Benobe quase matou o rei em Gobe. Corri e o derrubei. Os homens juraram que o rei não iria mais à batalha, para que a lâmpada de Israel não se apague."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm21-1",
+      "eraId": "2sm_21",
+      "seriesTitle": "2 Samuel · Últimos Anos de Davi",
+      "nextLabel": "Ir para 2 Sm 22",
+      "nextReelId": "reel-2sm22-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/2sm_21/videos/2sm21_rispa_vigia_reel.mp4",
+      "posterAsset": "assets/media/2sm_21/2sm21_rispa_vigia_post.jpg",
+      "mediaHint": "Rispa sentada sobre uma rocha forrada de pano de saco, espantando aves de rapina sob o sol, guardando sete corpos envoltos ao fundo, desde a colheita até a chegada da chuva.",
+      "durationLabel": "0:35",
+      "likes": 951,
+      "caption": "Uma mãe velou seus filhos da colheita até a chuva. E o rei se lembrou da casa de Saul.",
+      "subtitle": "“forrou uma rocha com pano de saco” — 2 Sm 21.10",
+      "ref": "2 Sm 21.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

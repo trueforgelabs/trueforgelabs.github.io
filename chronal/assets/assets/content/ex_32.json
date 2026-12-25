@@ -1,0 +1,249 @@
+{
+  "characters": {},
+  "terms": {
+    "bezerroDeOuro": {
+      "word": "bezerro de ouro fundido",
+      "characterId": "arao",
+      "question": "Por que Israel fez um bezerro de ouro apenas semanas depois de ouvir a voz de Deus no Sinai?",
+      "characterAnswer": "O povo entrou em pânico achando que Moisés nunca mais voltaria da nuvem! Em vez de permanecer firme como líder, cedi ao medo da multidão, recolhi as argolas de ouro deles e moldei um touro — imagem de força que eles conheciam do Egito — tentando até chamá-lo de “festa ao Senhor”. Foi o maior fracasso da minha vida.",
+      "appNote": "A quebra das tábuas por Moisés ao pé do monte (v. 19) não foi mero acesso de raiva descontrolada: no mundo antigo, quebrar o documento de aliança era o ato jurídico visível de que o pacto acabara de ser violado!",
+      "ref": "Êx 32.1–6, 19–24 · ONBV"
+    },
+    "riscaMeDoLivro": {
+      "word": "“Perdoa o pecado deles; se não, risca-me do teu livro!”",
+      "characterId": "moises",
+      "question": "Por que Moisés recusou a oferta de Deus de recomeçar uma grande nação só a partir dele?",
+      "characterAnswer": "Deus colocou meu coração de pastor à prova! Eu jamais aceitaria ser exaltado às custas da destruição do povo que amo! Intercedi lembrando a promessa jurada a Abraão, Isaque e Jacó — e no dia seguinte voltei ao monte disposto a perder meu próprio nome no livro de Deus para que Israel fosse perdoado!",
+      "appNote": "A intercessão abnegada de Moisés em Êxodo 32.11–14 e 32.31–32 é um dos maiores retratos do mediador amoroso em toda a Escritura.",
+      "ref": "Êx 32.11–14, 30–35 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_32",
+      "title": "O Bezerro de Ouro · As Tábuas Quebradas",
+      "ref": "Êx 32.1–35",
+      "state": "playable",
+      "description": "Enquanto Moisés demora no Sinai, o povo cai na idolatria do Bezerro de Ouro; Moisés intercede pelo perdão de Israel, quebra as tábuas ao pé do monte e se oferece no lugar do povo.",
+      "avatars": [
+        "moises",
+        "arao",
+        "josue"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_32": [
+      {
+        "id": "st-ex32-1",
+        "characterId": "arao",
+        "time": "Pé do Sinai · O maior tropeço",
+        "image": "assets/media/ex_32/ex32_bezerro_ouro_post.jpg",
+        "mediaHint": "Acampamento agitado ao pé do Monte Sinai envolto em névoa sombria: uma estátua reluzente de bezerro de ouro erguida sobre um altar cercada por multidão em festa desenfreada enquanto Arão (aparência canônica) olha angustiado.",
+        "ref": "Êx 32.1–6 · ONBV",
+        "caption": "O povo perdeu a paciência com a demora de Moisés e me cercou exigindo deuses visíveis. Eu fraquejei diante da multidão e moldei um bezerro de ouro — que dor irreparável!"
+      },
+      {
+        "id": "st-ex32-2",
+        "characterId": "moises",
+        "time": "Descida do monte · Tábuas partidas",
+        "image": "assets/media/ex_32/ex32_tabuas_quebradas_post.jpg",
+        "mediaHint": "Cena dramática ao pé das rochas do Sinai: Moisés (aparência canônica, com indignação santa e dor profunda) quebrando as duas tábuas de pedra diante do bezerro de ouro enquanto Josué (aparência canônica) o acompanha chocado.",
+        "ref": "Êx 32.15–24 · ONBV",
+        "caption": "Desci do monte com Josué carregando as tábuas escritas por Deus — e encontrei Israel adorando um ídolo de ouro! A aliança fora quebrada, e as tábuas se partiram ao pé do monte."
+      },
+      {
+        "id": "st-ex32-3",
+        "characterId": "moises",
+        "time": "De volta ao Sinai · Intercessão extrema",
+        "image": "assets/media/ex_32/ex32_intercessao_moises_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) ajoelhado sozinho nas pedras altas do Sinai sob luz dramática, intercedendo de coração partido pelo perdão de Israel: “Risca-me do teu livro!”",
+        "ref": "Êx 32.30–35 · ONBV",
+        "caption": "Voltei ao Senhor pelo povo: “Ah, este povo cometeu um grande pecado... Perdoa-lhes! Mas, se não, risca-me do livro que escreveste!”"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_32": [
+      {
+        "id": "post-ex32-bezerro-intercessao",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Acampamento · Impaciência e idolatria",
+        "ref": "Êx 32.1–14 · ONBV",
+        "badge": "Êxodo 32 · Parte 1/3 · O Bezerro de Ouro",
+        "image": "assets/media/ex_32/ex32_bezerro_ouro_post.jpg",
+        "mediaHint": "Acampamento caótico diante do Sinai: multidão festejando ao redor de um bezerro de ouro enquanto no cume iluminado Moisés suplica a Deus que poupe Israel.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 864,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Vendo que "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " demorava quarenta dias na nuvem, o povo me pressionou e eu cedi moldando um "
+          },
+          {
+            "type": "term",
+            "key": "bezerroDeOuro",
+            "value": "bezerro de ouro fundido"
+          },
+          {
+            "type": "text",
+            "value": ". Lá no alto do monte, Deus avisou Moisés e propôs destruir a nação e começar tudo de novo a partir dele — mas meu irmão suplicou em favor do povo lembrando a aliança com Abraão, Isaque e Israel, e o Senhor teve misericórdia!"
+          }
+        ],
+        "verse": {
+          "id": "ex-32-1-14",
+          "ref": "Êxodo 32.1–14",
+          "book": "ex",
+          "chapter": 32,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.32.NVI"
+        },
+        "contextNote": "Repare na rapidez assustadora da queda: apenas 40 dias após jurar “faremos tudo o que o Senhor ordenou” (Êx 24.7), Israel viola os dois primeiros mandamentos ao pé da própria montanha onde ouviu a voz de Deus!",
+        "comments": []
+      },
+      {
+        "id": "post-ex32-tabuas-quebradas-confronto",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Pé do Sinai · Confronto e disciplina",
+        "ref": "Êx 32.15–29 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · “Que te fez este povo?”",
+        "image": "assets/media/ex_32/ex32_tabuas_quebradas_post.jpg",
+        "mediaHint": "Moisés e Josué (aparências canônicas) descendo o Sinai diante do bezerro de ouro e das tábuas de pedra partidas no chão enquanto Moisés confronta Arão cabisbaixo.",
+        "featuredCharacters": [
+          "moises",
+          "josue",
+          "arao"
+        ],
+        "likes": 942,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao descer com "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " e ver o povo fora de controle diante do ídolo, quebrei as tábuas, confrontei "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " — cuja desculpa (“joguei no fogo e saiu este bezerro”) mostrou quanto o medo humano tenta fugir da culpa — e a disciplina severa dos levitas deteve a anarquia no acampamento."
+          }
+        ],
+        "verse": {
+          "id": "ex-32-15-29",
+          "ref": "Êxodo 32.15–29",
+          "book": "ex",
+          "chapter": 32,
+          "fromVerse": 15,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.32.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare no cumprimento da redenção de Levi: em Gênesis 34 e 49 Levi usou a espada por vingança pessoal; aqui em Êxodo 32.26–29 os levitas colocam sua lealdade a Deus acima de tudo e são consagrados ao serviço do Senhor!",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "O barulho no acampamento (Êx 32.17–18)",
+            "text": "Moisés! Há barulho de guerra lá embaixo no acampamento! — E Moisés respondeu com o coração pesado: “Não é grito de vitória nem de derrota; é som de cantoria que estou ouvindo!”",
+            "replies": [
+              {
+                "characterId": "moises",
+                "role": "Pergunta dura a Arão (Êx 32.19–21)",
+                "text": "Quebrei as tábuas ao pé do monte, destruí o bezerro de ouro e encarei meu irmão: “Arão, o que este povo lhe fez para você conduzi-lo a um pecado tão grave?!”"
+              },
+              {
+                "characterId": "arao",
+                "role": "Desculpa frágil (Êx 32.22–24)",
+                "text": "Não te acendas em ira, meu senhor! Você sabe como este povo é propenso ao mal... Eles me deram o ouro, eu o joguei no fogo e — saiu este bezerro! (Enquanto eu inventava desculpas, Moisés chamou “Quem é do Senhor, venha até mim!” e os levitas se colocaram ao lado dele para conter a rebelião.)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-ex32-risca-meu-nome",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Monte Sinai · Oração do mediador",
+        "ref": "Êx 32.30–35 · ONBV",
+        "badge": "Êxodo 32 · Parte 3/3 · Amor sacrificial",
+        "image": "assets/media/ex_32/ex32_intercessao_moises_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) sozinho nas alturas rochosas do Sinai ao amanhecer, de joelhos e mãos estendidas em súplica intensa pelo perdão de Israel.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 1165,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No dia seguinte subi novamente ao Senhor por este povo ferido e orei com toda a minha alma: "
+          },
+          {
+            "type": "term",
+            "key": "riscaMeDoLivro",
+            "value": "“Perdoa o pecado deles; se não, risca-me do teu livro!”"
+          },
+          {
+            "type": "text",
+            "value": " Deus confirmou que cada um responde pelo próprio pecado, mas ouviu minha súplica e mandou continuar conduzindo o povo — e meu coração agora só clama por uma coisa: que a presença do Senhor caminhe conosco."
+          }
+        ],
+        "verse": {
+          "id": "ex-32-30-35",
+          "ref": "Êxodo 32.30–35",
+          "book": "ex",
+          "chapter": 32,
+          "fromVerse": 30,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.32.NVI"
+        },
+        "contextNote": "O amor de Moisés por um povo que tantas vezes murmurou contra ele é comovente: ele prefere abrir mão da própria salvação a ver Israel perecer!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex32-1",
+      "eraId": "ex_32",
+      "seriesTitle": "Bezerro de Ouro · As Tábuas Quebradas e o Mediador",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex32-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_32/videos/ex32_intercessao_moises.mp4",
+      "posterAsset": "assets/media/ex_32/ex32_intercessao_moises_post.jpg",
+      "mediaHint": "Vídeo animado: da sombra do bezerro de ouro e das tábuas partidas até a imagem comovente de Moisés ajoelhado no Sinai suplicando pelo perdão de Israel.",
+      "durationLabel": "0:12",
+      "likes": 1060,
+      "caption": "Mesmo diante da maior traição de Israel ao pé do Sinai, coloquei minha própria vida na brecha para interceder pelo povo.",
+      "subtitle": "“Perdoa o pecado deles; se não, risca-me do teu livro!” — Êx 32.32",
+      "ref": "Êx 32.19–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

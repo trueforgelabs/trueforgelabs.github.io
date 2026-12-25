@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo28": {
+      "word": "Ó Senhor, minha Rocha, ouça os meus pedidos de ajuda!",
+      "characterId": "davi",
+      "question": "O silêncio de Deus assustava você?",
+      "characterAnswer": "Mais do que os inimigos. Se Deus se calasse, eu estaria perdido. Por isso, quando ele respondeu, o meu coração pulou de alegria.",
+      "appNote": "O salmo termina com uma oração pelo povo: 'Cuide deles como um pastor cuida de suas ovelhas' (Sl 28.9).",
+      "ref": "Sl 28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_28",
+      "title": "Minha Rocha, Não Te Cales",
+      "ref": "Sl 28.1–9",
+      "state": "playable",
+      "description": "Davi pede que Deus não fique calado, para que ele não seja como os que descem à cova. Pede que não seja arrastado com os maus, que falam de paz com maldade no coração. O Senhor ouviu, e Davi o louva como a sua força e escudo.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_28": [
+      {
+        "id": "st-sl28-1",
+        "characterId": "davi",
+        "time": "Um Clamor Ouvido",
+        "image": "assets/media/sl_28/sl28_salmo_28_post.jpg",
+        "mediaHint": "Davi com as mãos erguidas para o santuário, em pé diante de uma rocha alta e firme.",
+        "ref": "Sl 28.1–9 · ONBV",
+        "caption": "Eu levanto as minhas mãos para o santuário e peço ajuda."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_28": [
+      {
+        "id": "post-sl28-salmo-28",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Um Clamor Ouvido",
+        "ref": "Sl 28.1–9 · ONBV",
+        "badge": "Salmos 28 · Salmo de Davi · O Escudo",
+        "image": "assets/media/sl_28/sl28_salmo_28_post.jpg",
+        "mediaHint": "Davi com as mãos erguidas para o santuário, em pé diante de uma rocha alta e firme.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1136,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo28",
+            "value": "Ó Senhor, minha Rocha, ouça os meus pedidos de ajuda!"
+          },
+          {
+            "type": "text",
+            "value": " Não fique calado. Se o Senhor não me responder, serei como os que descem à cova. Bendito seja o Senhor, que ouviu o meu clamor! O Senhor é a minha força e o meu escudo."
+          }
+        ],
+        "verse": {
+          "id": "sl-28-1-9",
+          "ref": "Salmos 28.1–9",
+          "book": "sl",
+          "chapter": 28,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.28.NVI"
+        },
+        "contextNote": "Davi pede que os maus recebam segundo as suas obras (Sl 28.4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl28-1",
+      "eraId": "sl_28",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 29",
+      "nextReelId": "reel-sl29-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_28/videos/sl28_salmo_28_reel.mp4",
+      "posterAsset": "assets/media/sl_28/sl28_salmo_28_post.jpg",
+      "mediaHint": "Davi com as mãos erguidas para o santuário, em pé diante de uma rocha alta e firme.",
+      "durationLabel": "0:34",
+      "likes": 1238,
+      "caption": "Minha Rocha, não fique calado. E ele não ficou.",
+      "subtitle": "“Ó Senhor, minha Rocha, ouça os meus pedidos de ajuda!” — Sl 28.1",
+      "ref": "Sl 28.1–9 · ONBV",
+      "comments": []
+    }
+  ]
+}

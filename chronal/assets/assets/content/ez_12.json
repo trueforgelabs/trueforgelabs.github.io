@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel12": {
+      "word": "Ele será levado para a Babilônia, terra dos caldeus, e ali morrerá",
+      "characterId": "ezequiel",
+      "question": "Como o rei iria à Babilônia sem vê-la?",
+      "characterAnswer": "Parecia impossível, mas aconteceu: Zedequias fugiu de noite, foi capturado e teve os olhos furados antes de ser levado. Eu anunciei anos antes.",
+      "appNote": "Jr 39.4–7 e 2 Rs 25.4–7 contam a fuga e a cegueira de Zedequias. O ditado de 12.22, os dias passam e as visões não se cumprem, é rebatido por Deus em 12.28.",
+      "ref": "Ez 12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_12",
+      "title": "Bagagem de Exílio",
+      "ref": "Ez 12.1–28",
+      "state": "playable",
+      "description": "Deus manda Ezequiel arrumar a bagagem de exilado e sair de dia, à vista de todos, e de noite cavar um buraco na parede e sair com o rosto coberto. É sinal do príncipe de Jerusalém, que vai fugir de noite e ser levado para a Babilônia sem vê-la. O povo diz que as visões demoram; Deus responde que não vão demorar mais.",
+      "avatars": [
+        "ezequiel",
+        "zedequias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_12": [
+      {
+        "id": "st-ez12-1",
+        "characterId": "ezequiel",
+        "time": "Um Buraco na Parede",
+        "image": "assets/media/ez_12/ez12_ezequiel_12_post.jpg",
+        "mediaHint": "Ezequiel de rosto coberto, com uma trouxa no ombro, saindo à noite por um buraco cavado na parede de casa.",
+        "ref": "Ez 12.1–28 · ONBV",
+        "caption": "Eu saí de casa com a bagagem de um exilado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_12": [
+      {
+        "id": "post-ez12-ezequiel-12",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "Um Buraco na Parede",
+        "ref": "Ez 12.1–28 · ONBV",
+        "badge": "Ezequiel 12 · Tel-Abibe · O Príncipe Fugitivo",
+        "image": "assets/media/ez_12/ez12_ezequiel_12_post.jpg",
+        "mediaHint": "Ezequiel de rosto coberto, com uma trouxa no ombro, saindo à noite por um buraco cavado na parede de casa.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu fiz a bagagem e cavei a parede à noite. Deus disse sobre o príncipe de Jerusalém: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel12",
+            "value": "Ele será levado para a Babilônia, terra dos caldeus, e ali morrerá"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ez-12-1-28",
+          "ref": "Ezequiel 12.1–28",
+          "book": "ez",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.12.NVI"
+        },
+        "contextNote": "O príncipe (12.10) é como Ezequiel chama Zedequias, já que via Joaquim como o rei legítimo no exílio.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez12-1",
+      "eraId": "ez_12",
+      "seriesTitle": "Ezequiel · Sinais para Jerusalém",
+      "nextLabel": "Ir para Ez 13",
+      "nextReelId": "reel-ez13-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_12/videos/ez12_ezequiel_12_reel.mp4",
+      "posterAsset": "assets/media/ez_12/ez12_ezequiel_12_post.jpg",
+      "mediaHint": "Ezequiel de rosto coberto, com uma trouxa no ombro, saindo à noite por um buraco cavado na parede de casa.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Eu anunciei: o príncipe será levado para a Babilônia.",
+      "subtitle": "“Ele será levado para a Babilônia, terra dos caldeus, e ali morrerá” — Ez 12.13",
+      "ref": "Ez 12.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo121": {
+      "word": "O meu socorro vem do Senhor que criou os céus e a terra",
+      "characterId": "criacao",
+      "question": "Por que olhar para os montes?",
+      "characterAnswer": "Os montes do caminho escondiam ladrões e também altares a outros deuses. O peregrino olha para eles e lembra: o socorro não vem dali, mas do Criador dos montes.",
+      "appNote": "O Sl 121 é chamado de 'salmo do viajante'. O verbo 'guardar' aparece seis vezes no hebraico.",
+      "ref": "Sl 121 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_121",
+      "title": "De Onde Vem o Meu Socorro?",
+      "ref": "Sl 121.1–8",
+      "state": "playable",
+      "description": "O peregrino olha para os montes no caminho e pergunta de onde virá o socorro. A resposta: do Senhor, que fez os céus e a terra. Ele não deixa o pé escorregar, não cochila nem dorme. Ele guarda de dia e de noite, na saída e na chegada.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_121": [
+      {
+        "id": "st-sl121-1",
+        "characterId": "criacao",
+        "time": "Subindo para Jerusalém",
+        "image": "assets/media/sl_121/sl121_salmo_121_post.jpg",
+        "mediaHint": "Um peregrino com cajado parado numa estrada de montanha olhando para as colinas, sob o sol forte e uma lua pálida no céu.",
+        "ref": "Sl 121.1–8 · ONBV",
+        "caption": "O peregrino olha para os montes e pergunta: de onde virá o meu socorro?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_121": [
+      {
+        "id": "post-sl121-salmo-121",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Subindo para Jerusalém",
+        "ref": "Sl 121.1–8 · ONBV",
+        "badge": "Salmos 121 · Cântico de Peregrinação · O Guarda que Não Dorme",
+        "image": "assets/media/sl_121/sl121_salmo_121_post.jpg",
+        "mediaHint": "Um peregrino com cajado parado numa estrada de montanha olhando para as colinas, sob o sol forte e uma lua pálida no céu.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 977,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Olho para os montes: de onde virá o meu socorro? "
+          },
+          {
+            "type": "term",
+            "key": "salmo121",
+            "value": "O meu socorro vem do Senhor que criou os céus e a terra"
+          },
+          {
+            "type": "text",
+            "value": ". Ele não deixará você tropeçar. O protetor de Israel não cochila nem dorme. Ele guardará a sua saída e a sua chegada, agora e sempre."
+          }
+        ],
+        "verse": {
+          "id": "sl-121-1-8",
+          "ref": "Salmos 121.1–8",
+          "book": "sl",
+          "chapter": 121,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.121.NVI"
+        },
+        "contextNote": "O Senhor protege do sol de dia e da lua de noite (Sl 121.6).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl121-1",
+      "eraId": "sl_121",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 122",
+      "nextReelId": "reel-sl122-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_121/videos/sl121_salmo_121_reel.mp4",
+      "posterAsset": "assets/media/sl_121/sl121_salmo_121_post.jpg",
+      "mediaHint": "Um peregrino com cajado parado numa estrada de montanha olhando para as colinas, sob o sol forte e uma lua pálida no céu.",
+      "durationLabel": "0:31",
+      "likes": 851,
+      "caption": "O meu socorro vem do Senhor, que não cochila nem dorme.",
+      "subtitle": "“O meu socorro vem do Senhor que criou os céus e a terra” — Sl 121.2",
+      "ref": "Sl 121.1–8 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo77": {
+      "word": "Começarei, então, a lembrar das obras do Senhor",
+      "characterId": "asafe",
+      "question": "Como a memória ajudou na angústia?",
+      "characterAnswer": "Quando eu olhava só para a minha dor, tudo era escuro. Quando me lembrei do mar aberto, percebi que Deus age mesmo quando não vemos as suas pegadas.",
+      "appNote": "O título cita Jedutum. O salmo passa da queixa (77.1–9) à memória do Êxodo (77.11–20), e termina com Moisés e Arão (cf. Êx 14).",
+      "ref": "Sl 77 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_77",
+      "title": "Lembrarei das Tuas Obras",
+      "ref": "Sl 77.1–20",
+      "state": "playable",
+      "description": "Numa noite de angústia, o salmista não consegue dormir nem falar. Pergunta se Deus o rejeitou para sempre e se o seu amor acabou. Então decide lembrar as obras antigas de Deus: o caminho pelo mar, por onde ele guiou o povo como rebanho pelas mãos de Moisés e Arão.",
+      "avatars": [
+        "asafe",
+        "moises",
+        "arao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_77": [
+      {
+        "id": "st-sl77-1",
+        "characterId": "asafe",
+        "time": "Uma Noite sem Sono",
+        "image": "assets/media/sl_77/sl77_salmo_77_post.jpg",
+        "mediaHint": "Um homem acordado à noite à luz de uma lamparina, lembrando a imagem do mar aberto com o povo atravessando entre as águas.",
+        "ref": "Sl 77.1–20 · ONBV",
+        "caption": "Eu clamo a Deus em voz alta. De noite estendo as mãos e não me canso."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_77": [
+      {
+        "id": "post-sl77-salmo-77",
+        "type": "image",
+        "characterId": "asafe",
+        "time": "Uma Noite sem Sono",
+        "ref": "Sl 77.1–20 · ONBV",
+        "badge": "Salmos 77 · Salmo de Asafe · Pegadas no Mar",
+        "image": "assets/media/sl_77/sl77_salmo_77_post.jpg",
+        "mediaHint": "Um homem acordado à noite à luz de uma lamparina, lembrando a imagem do mar aberto com o povo atravessando entre as águas.",
+        "featuredCharacters": [
+          "asafe"
+        ],
+        "likes": 1149,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Será que o Senhor vai nos rejeitar para sempre? O seu amor acabou? Então eu disse: "
+          },
+          {
+            "type": "term",
+            "key": "salmo77",
+            "value": "Começarei, então, a lembrar das obras do Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". O seu caminho passou pelo mar, e ninguém viu as suas pegadas. Ele guiou o povo como rebanho pelas mãos de Moisés e Arão."
+          }
+        ],
+        "verse": {
+          "id": "sl-77-1-20",
+          "ref": "Salmos 77.1–20",
+          "book": "sl",
+          "chapter": 77,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.77.NVI"
+        },
+        "contextNote": "O salmista não conseguia dormir nem falar de tanta angústia (Sl 77.4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl77-1",
+      "eraId": "sl_77",
+      "seriesTitle": "Salmos · Terceiro Livro",
+      "nextLabel": "Ir para Sl 78",
+      "nextReelId": "reel-sl78-1",
+      "characterId": "asafe",
+      "videoAsset": "assets/media/sl_77/videos/sl77_salmo_77_reel.mp4",
+      "posterAsset": "assets/media/sl_77/sl77_salmo_77_post.jpg",
+      "mediaHint": "Um homem acordado à noite à luz de uma lamparina, lembrando a imagem do mar aberto com o povo atravessando entre as águas.",
+      "durationLabel": "0:35",
+      "likes": 847,
+      "caption": "Na noite escura, eu me lembrei do mar aberto. Deus passa onde não vemos as suas pegadas.",
+      "subtitle": "“Começarei, então, a lembrar das obras do Senhor” — Sl 77.11",
+      "ref": "Sl 77.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

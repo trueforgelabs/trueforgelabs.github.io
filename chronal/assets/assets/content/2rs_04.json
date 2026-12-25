@@ -1,0 +1,158 @@
+{
+  "characters": {
+    "sunamita": {
+      "id": "sunamita",
+      "name": "A Sunamita",
+      "handle": "@sunamita.suném",
+      "avatar": "assets/characters/sunamita/avatar.jpg",
+      "sheetAsset": "assets/characters/sunamita/sheet.jpg",
+      "status": "Está tudo bem",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2rs_04",
+      "bio": "Mulher rica de Suném. Construí com meu marido um quarto no terraço para o homem de Deus. Ele me prometeu um filho, e o Senhor me deu um menino. Quando o menino morreu nos meus braços, corri até o monte Carmelo.",
+      "lineage": "Suném"
+    },
+    "geazi": {
+      "id": "geazi",
+      "name": "Geazi",
+      "handle": "@geazi.servo",
+      "avatar": "assets/characters/geazi/avatar.jpg",
+      "sheetAsset": "assets/characters/geazi/sheet.jpg",
+      "status": "Servo de Eliseu",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2rs_04",
+      "bio": "Servo do profeta Eliseu. Levei o cajado do meu senhor até a casa da sunamita e vi muitos milagres. Depois corri atrás de Naamã para pedir prata e roupas, e a lepra dele passou para mim.",
+      "lineage": "Servo de Eliseu"
+    }
+  },
+  "terms": {
+    "quartoNoTerraco": {
+      "word": "O quarto no terraço",
+      "characterId": "sunamita",
+      "question": "Por que você construiu um quarto para Eliseu?",
+      "characterAnswer": "Porque eu percebi que ele era um homem santo de Deus que passava sempre por nossa casa. Pusemos uma cama, uma mesa, uma cadeira e uma lamparina. Eu não pedi nada em troca; fui eu quem recebeu tudo.",
+      "appNote": "O milagre lembra a ressurreição do filho da viúva de Sarepta por Elias (1 Rs 17.17–24). O azeite da viúva (4.1–7) e os vinte pães para cem homens (4.42–44) prefiguram as multiplicações de Jesus.",
+      "ref": "2 Rs 4.8–10, 32–37 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_04",
+      "title": "O Filho da Sunamita",
+      "ref": "2 Rs 4.1–44",
+      "state": "playable",
+      "description": "Eliseu multiplica o azeite de uma viúva endividada até a última vasilha. Em Suném, uma mulher rica prepara um quarto para o profeta e recebe a promessa de um filho. Anos depois, o menino morre; a mãe corre ao monte Carmelo e não larga Eliseu, que ressuscita a criança. Eliseu ainda tira a morte da panela e alimenta cem homens com vinte pães.",
+      "avatars": [
+        "sunamita",
+        "eliseu",
+        "geazi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_04": [
+      {
+        "id": "st-2rs04-1",
+        "characterId": "sunamita",
+        "time": "Suném e Monte Carmelo",
+        "image": "assets/media/2rs_04/2rs04_sunamita_post.jpg",
+        "mediaHint": "Uma mulher de Suném ajoelhada aos pés de Eliseu no monte Carmelo, agarrada aos pés dele, enquanto Geazi tenta afastá-la e o profeta ergue a mão para impedi-lo.",
+        "ref": "2 Rs 4.1–44 · ONBV",
+        "caption": "Meu menino gritou no campo: ai, minha cabeça! Ficou no meu colo até o meio-dia e morreu. Deitei-o na cama do homem de Deus e corri para o Carmelo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_04": [
+      {
+        "id": "post-2rs04-sunamita",
+        "type": "image",
+        "characterId": "sunamita",
+        "time": "Suném e Monte Carmelo",
+        "ref": "2 Rs 4.1–44 · ONBV",
+        "badge": "2 Reis 4 · Suném · Está Tudo Bem",
+        "image": "assets/media/2rs_04/2rs04_sunamita_post.jpg",
+        "mediaHint": "Uma mulher de Suném ajoelhada aos pés de Eliseu no monte Carmelo, agarrada aos pés dele, enquanto Geazi tenta afastá-la e o profeta ergue a mão para impedi-lo.",
+        "featuredCharacters": [
+          "sunamita",
+          "eliseu",
+          "geazi"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "geazi",
+            "value": "@geazi.servo"
+          },
+          {
+            "type": "text",
+            "value": " me perguntou se estava tudo bem. Respondi: está tudo bem. Mas me agarrei aos pés de "
+          },
+          {
+            "type": "mention",
+            "characterId": "eliseu",
+            "value": "@eliseu.profeta"
+          },
+          {
+            "type": "text",
+            "value": ": por acaso eu pedi um filho ao meu senhor? Ele subiu ao quarto, fechou a porta, orou e se deitou sobre o menino. Meu filho espirrou sete vezes e abriu os olhos. "
+          },
+          {
+            "type": "term",
+            "key": "quartoNoTerraco",
+            "value": "O quarto no terraço"
+          },
+          {
+            "type": "text",
+            "value": " virou o lugar do maior milagre da minha vida."
+          }
+        ],
+        "verse": {
+          "id": "2rs-04-1-44",
+          "ref": "2 Reis 4.1–44",
+          "book": "2rs",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 44,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.4.NVI"
+        },
+        "contextNote": "A fé da sunamita é lembrada em Hb 11.35: 'mulheres receberam, pela ressurreição, os seus mortos'.",
+        "comments": [
+          {
+            "characterId": "eliseu",
+            "role": "Profeta do Senhor",
+            "text": "Deixe-a. Ela está profundamente amargurada, e o Senhor escondeu isso de mim."
+          },
+          {
+            "characterId": "geazi",
+            "role": "Servo de Eliseu",
+            "text": "Ela não tem filho, e o marido dela já é velho."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs04-1",
+      "eraId": "2rs_04",
+      "seriesTitle": "2 Reis · Os Milagres de Eliseu",
+      "nextLabel": "Ir para 2 Rs 5",
+      "nextReelId": "reel-2rs05-1",
+      "characterId": "sunamita",
+      "videoAsset": "assets/media/2rs_04/videos/2rs04_sunamita_reel.mp4",
+      "posterAsset": "assets/media/2rs_04/2rs04_sunamita_post.jpg",
+      "mediaHint": "Uma mulher de Suném ajoelhada aos pés de Eliseu no monte Carmelo, agarrada aos pés dele, enquanto Geazi tenta afastá-la e o profeta ergue a mão para impedi-lo.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Meu filho morreu no meu colo. Corri ao Carmelo e não larguei o homem de Deus.",
+      "subtitle": "“sentiu que aos poucos o corpo do menino começou a aquecer!” — 2 Rs 4.34",
+      "ref": "2 Rs 4.1–44 · ONBV",
+      "comments": []
+    }
+  ]
+}

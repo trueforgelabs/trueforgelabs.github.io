@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo122": {
+      "word": "Orem pela paz de Jerusalém",
+      "characterId": "davi",
+      "question": "Por que orar pela paz de Jerusalém?",
+      "characterAnswer": "Porque lá estava a casa do Senhor e lá se reuniam as tribos. A paz da cidade era a paz do povo inteiro. Eu orava por ela por amor dos meus irmãos.",
+      "appNote": "Jerusalém significa possivelmente 'cidade da paz', e o salmo brinca com as palavras shalom e shalvah (122.6–7).",
+      "ref": "Sl 122 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_122",
+      "title": "Vamos à Casa do Senhor",
+      "ref": "Sl 122.1–9",
+      "state": "playable",
+      "description": "Davi se alegra quando o chamam para ir à casa do Senhor. Os pés dos peregrinos já estão às portas de Jerusalém, cidade bem construída, para onde sobem as tribos. Ele convida a orar pela paz de Jerusalém, por amor dos irmãos e da casa de Deus.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_122": [
+      {
+        "id": "st-sl122-1",
+        "characterId": "davi",
+        "time": "Às Portas de Jerusalém",
+        "image": "assets/media/sl_122/sl122_salmo_122_post.jpg",
+        "mediaHint": "Peregrinos de várias tribos chegando felizes às portas de Jerusalém, com a cidade e o templo à frente, iluminados pelo sol.",
+        "ref": "Sl 122.1–9 · ONBV",
+        "caption": "Eu me alegrei quando me disseram: vamos à casa do Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_122": [
+      {
+        "id": "post-sl122-salmo-122",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Às Portas de Jerusalém",
+        "ref": "Sl 122.1–9 · ONBV",
+        "badge": "Salmos 122 · Salmo de Davi · Pela Paz de Jerusalém",
+        "image": "assets/media/sl_122/sl122_salmo_122_post.jpg",
+        "mediaHint": "Peregrinos de várias tribos chegando felizes às portas de Jerusalém, com a cidade e o templo à frente, iluminados pelo sol.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1014,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os nossos pés já estão dentro das suas portas, Jerusalém! Para cá sobem as tribos do Senhor. "
+          },
+          {
+            "type": "term",
+            "key": "salmo122",
+            "value": "Orem pela paz de Jerusalém"
+          },
+          {
+            "type": "text",
+            "value": ": que haja paz dentro dos seus muros! Por amor dos meus irmãos, eu digo: paz esteja com você!"
+          }
+        ],
+        "verse": {
+          "id": "sl-122-1-9",
+          "ref": "Salmos 122.1–9",
+          "book": "sl",
+          "chapter": 122,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.122.NVI"
+        },
+        "contextNote": "As tribos subiam a Jerusalém para dar graças ao nome do Senhor (Sl 122.4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl122-1",
+      "eraId": "sl_122",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 123",
+      "nextReelId": "reel-sl123-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_122/videos/sl122_salmo_122_reel.mp4",
+      "posterAsset": "assets/media/sl_122/sl122_salmo_122_post.jpg",
+      "mediaHint": "Peregrinos de várias tribos chegando felizes às portas de Jerusalém, com a cidade e o templo à frente, iluminados pelo sol.",
+      "durationLabel": "0:32",
+      "likes": 892,
+      "caption": "Eu me alegrei quando me chamaram: vamos à casa do Senhor!",
+      "subtitle": "“Orem pela paz de Jerusalém” — Sl 122.6",
+      "ref": "Sl 122.1–9 · ONBV",
+      "comments": []
+    }
+  ]
+}

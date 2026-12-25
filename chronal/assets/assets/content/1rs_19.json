@@ -1,0 +1,153 @@
+{
+  "characters": {
+    "eliseu": {
+      "id": "eliseu",
+      "name": "Eliseu",
+      "handle": "@eliseu.profeta",
+      "avatar": "assets/characters/eliseu/avatar.jpg",
+      "sheetAsset": "assets/characters/eliseu/sheet.jpg",
+      "status": "Deixei os bois e segui Elias",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_19",
+      "bio": "Filho de Safate, de Abel-Meolá. Eu arava com doze juntas de bois quando Elias jogou o manto dele sobre mim. Matei os bois, cozinhei a carne com a madeira do arado e o segui.",
+      "lineage": "Abel-Meolá · Filho de Safate"
+    },
+    "safate": {
+      "id": "safate",
+      "name": "Safate",
+      "handle": "@safate.abel",
+      "avatar": "assets/characters/safate/avatar.jpg",
+      "sheetAsset": "assets/characters/safate/sheet.jpg",
+      "status": "Pai de Eliseu · 1 Rs 19",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_19",
+      "bio": "Proprietário rural de Abel-Meolá e pai do profeta Eliseu, chamado por Elias enquanto arava o campo com doze juntas de bois.",
+      "lineage": "Pai de Eliseu · Abel-Meolá (1 Rs 19.16, 19)"
+    }
+  },
+  "terms": {
+    "brisaSuave": {
+      "word": "um som de brisa suave",
+      "characterId": "elias",
+      "question": "Por que Deus falou numa brisa, e não no fogo, como no Carmelo?",
+      "characterAnswer": "Porque eu achava que só um grande espetáculo mudaria Israel — e quando isso não aconteceu, desabei. No Horebe, o Senhor me mostrou que Ele também age em silêncio, que eu não estava sozinho e que ainda havia trabalho: ungir reis e um sucessor.",
+      "appNote": "O Horebe é o Sinai, onde Moisés também passou quarenta dias e viu a glória do Senhor passar de uma fenda na rocha (Êx 33.21–23). O manto lançado sobre Eliseu (1 Rs 19.19) simboliza a sucessão profética.",
+      "ref": "1 Rs 19.11–18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_19",
+      "title": "A Brisa Suave no Horebe",
+      "ref": "1 Rs 19.1–21",
+      "state": "playable",
+      "description": "Jezabel jura matar Elias, que foge para o deserto e pede a morte debaixo de um zimbro. Um anjo o alimenta, e ele caminha quarenta dias até o Horebe. Ali, o Senhor não está no vento, no terremoto nem no fogo, mas num som de brisa suave. Deus envia Elias a ungir Eliseu, que deixa os bois e o segue.",
+      "avatars": [
+        "elias",
+        "jezabel",
+        "eliseu"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_19": [
+      {
+        "id": "st-1rs19-1",
+        "characterId": "elias",
+        "time": "Caverna do Horebe",
+        "image": "assets/media/1rs_19/1rs19_brisa_suave_post.jpg",
+        "mediaHint": "Elias na entrada de uma caverna no monte Horebe, com o rosto coberto pelo manto, enquanto ao fundo pedras se partem por um vendaval, um terremoto e um fogo que já se apagam.",
+        "ref": "1 Rs 19.1–21 · ONBV",
+        "caption": "Depois do fogo no Carmelo, uma ameaça de Jezabel bastou para eu fugir. Sentei debaixo de um zimbro no deserto e pedi: já basta, Senhor, tira a minha vida."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_19": [
+      {
+        "id": "post-1rs19-brisa-suave",
+        "type": "image",
+        "characterId": "elias",
+        "time": "Caverna do Horebe",
+        "ref": "1 Rs 19.1–21 · ONBV",
+        "badge": "1 Reis 19 · Horebe · O Senhor na Brisa",
+        "image": "assets/media/1rs_19/1rs19_brisa_suave_post.jpg",
+        "mediaHint": "Elias na entrada de uma caverna no monte Horebe, com o rosto coberto pelo manto, enquanto ao fundo pedras se partem por um vendaval, um terremoto e um fogo que já se apagam.",
+        "featuredCharacters": [
+          "elias",
+          "eliseu",
+          "jezabel"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um anjo me tocou duas vezes: levante-se e coma. Caminhei quarenta dias até o Horebe. Veio um vento que partia as rochas, um terremoto e um fogo, mas o Senhor não estava neles. Depois, "
+          },
+          {
+            "type": "term",
+            "key": "brisaSuave",
+            "value": "um som de brisa suave"
+          },
+          {
+            "type": "text",
+            "value": ". Ouvi: ainda há sete mil que não dobraram os joelhos a Baal. Vá ungir "
+          },
+          {
+            "type": "mention",
+            "characterId": "eliseu",
+            "value": "@eliseu.profeta"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1rs-19-1-21",
+          "ref": "1 Reis 19.1–21",
+          "book": "1rs",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.19.NVI"
+        },
+        "contextNote": "Elias acha que é o único fiel restante (1 Rs 19.10, 14), mas Deus revela sete mil que não se curvaram a Baal — texto citado por Paulo em Rm 11.2–4.",
+        "comments": [
+          {
+            "characterId": "jezabel",
+            "role": "Rainha de Israel",
+            "text": "Que os deuses me castiguem se amanhã a esta hora eu não fizer com você o que você fez com os meus profetas!"
+          },
+          {
+            "characterId": "eliseu",
+            "role": "Filho de Safate",
+            "text": "Deixei os bois, beijei meu pai e minha mãe, assei a carne com a madeira do arado e fui atrás de Elias."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs19-1",
+      "eraId": "1rs_19",
+      "seriesTitle": "1 Reis · Elias e Acabe",
+      "nextLabel": "Ir para 1 Rs 20",
+      "nextReelId": "reel-1rs20-1",
+      "characterId": "elias",
+      "videoAsset": "assets/media/1rs_19/videos/1rs19_brisa_suave_reel.mp4",
+      "posterAsset": "assets/media/1rs_19/1rs19_brisa_suave_post.jpg",
+      "mediaHint": "Elias na entrada de uma caverna no monte Horebe, com o rosto coberto pelo manto, enquanto ao fundo pedras se partem por um vendaval, um terremoto e um fogo que já se apagam.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "Nem no vento, nem no terremoto, nem no fogo. O Senhor falou numa brisa suave.",
+      "subtitle": "“ouviu-se um som de brisa suave” — 1 Rs 19.12",
+      "ref": "1 Rs 19.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "servoEFilho": {
+      "word": "sou seu servo e seu filho",
+      "characterId": "criacao",
+      "question": "Por que Acaz se chamou servo e filho do rei da Assíria?",
+      "characterAnswer": "Porque buscou proteção num império em vez de confiar no Senhor. As palavras 'servo' e 'filho' eram linguagem de vassalagem. Judá ganhou um alívio rápido e um senhor caro.",
+      "appNote": "Isaías ofereceu a Acaz um sinal do Senhor nessa crise, e Acaz recusou (Is 7.1–14). É nesse contexto que vem a profecia: 'a virgem ficará grávida'.",
+      "ref": "2 Rs 16.7–9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_16",
+      "title": "O Altar de Damasco",
+      "ref": "2 Rs 16.1–20",
+      "state": "playable",
+      "description": "Acaz reina em Judá e segue os reis de Israel, chegando a sacrificar o próprio filho. Rezim, da Síria, e Peca, de Israel, cercam Jerusalém. Acaz se declara servo e filho de Tiglate-Pileser e lhe envia os tesouros do templo. A Assíria toma Damasco. Lá, Acaz vê um altar pagão e manda o sacerdote Urias construir uma cópia, que substitui o altar de bronze no templo.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_16": [
+      {
+        "id": "st-2rs16-1",
+        "characterId": "criacao",
+        "time": "Damasco e Templo de Jerusalém",
+        "image": "assets/media/2rs_16/2rs16_altar_de_damasco_post.jpg",
+        "mediaHint": "O rei Acaz em Damasco examinando um grande altar pagão e entregando a planta desenhada a um mensageiro, enquanto em Jerusalém o altar de bronze é empurrado para o lado.",
+        "ref": "2 Rs 16.1–20 · ONBV",
+        "caption": "Acaz foi a Damasco encontrar-se com o rei da Assíria. Lá viu um altar e mandou a planta, com todas as medidas, ao sacerdote em Jerusalém."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_16": [
+      {
+        "id": "post-2rs16-altar-de-damasco",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Damasco e Templo de Jerusalém",
+        "ref": "2 Rs 16.1–20 · ONBV",
+        "badge": "2 Reis 16 · Judá · Servo da Assíria",
+        "image": "assets/media/2rs_16/2rs16_altar_de_damasco_post.jpg",
+        "mediaHint": "O rei Acaz em Damasco examinando um grande altar pagão e entregando a planta desenhada a um mensageiro, enquanto em Jerusalém o altar de bronze é empurrado para o lado.",
+        "featuredCharacters": [],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ameaçado pela Síria e por Israel, Acaz não buscou o Senhor. Mandou ao rei da Assíria a prata e o ouro do templo, com a mensagem: "
+          },
+          {
+            "type": "term",
+            "key": "servoEFilho",
+            "value": "sou seu servo e seu filho"
+          },
+          {
+            "type": "text",
+            "value": ". Depois copiou um altar de Damasco e afastou o altar de bronze do Senhor para o lado."
+          }
+        ],
+        "verse": {
+          "id": "2rs-16-1-20",
+          "ref": "2 Reis 16.1–20",
+          "book": "2rs",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.16.NVI"
+        },
+        "contextNote": "Acaz chega a queimar o próprio filho em sacrifício (2 Rs 16.3), prática proibida em Lv 18.21.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs16-1",
+      "eraId": "2rs_16",
+      "seriesTitle": "2 Reis · Reis de Judá e de Israel",
+      "nextLabel": "Ir para 2 Rs 17",
+      "nextReelId": "reel-2rs17-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/2rs_16/videos/2rs16_altar_de_damasco_reel.mp4",
+      "posterAsset": "assets/media/2rs_16/2rs16_altar_de_damasco_post.jpg",
+      "mediaHint": "O rei Acaz em Damasco examinando um grande altar pagão e entregando a planta desenhada a um mensageiro, enquanto em Jerusalém o altar de bronze é empurrado para o lado.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Acaz copiou um altar de Damasco e pôs o altar do Senhor de lado.",
+      "subtitle": "“chegou a ponto de matar seu próprio filho” — 2 Rs 16.3",
+      "ref": "2 Rs 16.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo13": {
+      "word": "Senhor, até quando?",
+      "characterId": "davi",
+      "question": "Como a queixa virou cântico em tão poucas palavras?",
+      "characterAnswer": "Eu não fingi. Disse a Deus tudo o que sentia. Depois, lembrei do seu amor que nunca falhou. A situação não tinha mudado, mas eu escolhi confiar.",
+      "appNote": "O Sl 13 é um modelo curto de lamento: queixa (13.1–2), pedido (13.3–4) e confiança (13.5–6).",
+      "ref": "Sl 13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_13",
+      "title": "Até Quando?",
+      "ref": "Sl 13.1–6",
+      "state": "playable",
+      "description": "Quatro vezes Davi pergunta: até quando? Sente-se esquecido por Deus e carrega tristeza no coração todos os dias. Pede luz para os olhos. E termina confiando no amor de Deus e cantando, porque ele foi bom.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_13": [
+      {
+        "id": "st-sl13-1",
+        "characterId": "davi",
+        "time": "Uma Espera Longa",
+        "image": "assets/media/sl_13/sl13_salmo_13_post.jpg",
+        "mediaHint": "Davi sentado no escuro com o olhar perdido, e no canto da imagem a primeira luz da manhã entrando por uma janela.",
+        "ref": "Sl 13.1–6 · ONBV",
+        "caption": "Senhor, até quando? O Senhor vai se esquecer de mim para sempre?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_13": [
+      {
+        "id": "post-sl13-salmo-13",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Uma Espera Longa",
+        "ref": "Sl 13.1–6 · ONBV",
+        "badge": "Salmos 13 · Salmo de Davi · Da Queixa ao Cântico",
+        "image": "assets/media/sl_13/sl13_salmo_13_post.jpg",
+        "mediaHint": "Davi sentado no escuro com o olhar perdido, e no canto da imagem a primeira luz da manhã entrando por uma janela.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo13",
+            "value": "Senhor, até quando?"
+          },
+          {
+            "type": "text",
+            "value": " Até quando vai esconder o rosto de mim? Até quando terei tristeza no coração todos os dias? Mas eu confio no seu amor; o meu coração se alegra. Cantarei ao Senhor, porque ele foi bom comigo."
+          }
+        ],
+        "verse": {
+          "id": "sl-13-1-6",
+          "ref": "Salmos 13.1–6",
+          "book": "sl",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.13.NVI"
+        },
+        "contextNote": "A pergunta 'até quando?' se repete quatro vezes (Sl 13.1–2).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl13-1",
+      "eraId": "sl_13",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 14",
+      "nextReelId": "reel-sl14-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_13/videos/sl13_salmo_13_reel.mp4",
+      "posterAsset": "assets/media/sl_13/sl13_salmo_13_post.jpg",
+      "mediaHint": "Davi sentado no escuro com o olhar perdido, e no canto da imagem a primeira luz da manhã entrando por uma janela.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Eu perguntei quatro vezes 'até quando?' e terminei cantando.",
+      "subtitle": "“Senhor, até quando?” — Sl 13.1",
+      "ref": "Sl 13.1–6 · ONBV",
+      "comments": []
+    }
+  ]
+}

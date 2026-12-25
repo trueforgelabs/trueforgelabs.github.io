@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "atos13": {
+      "word": "agora nos voltamos para os gentios",
+      "characterId": "paulo",
+      "question": "Por que Saulo passa a ser chamado de Paulo?",
+      "characterAnswer": "Eu sempre tive os dois nomes: Saulo, entre os judeus, e Paulo, nome romano. A partir de Chipre, no meio dos gentios, foi pelo nome de Paulo que eu fiquei conhecido.",
+      "appNote": "Saulo é chamado de Paulo pela primeira vez em 13.9. João deixa a viagem em Perge e volta para Jerusalém (13.13).",
+      "ref": "At 13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_13",
+      "title": "Uma Luz para os Outros Povos",
+      "ref": "At 13.1–52",
+      "state": "playable",
+      "description": "Em Antioquia, o Espírito Santo diz: separem-me Barnabé e Saulo. Eles navegam para Chipre com João; em Pafos, o feiticeiro Elimas tenta afastar da fé o governador Sérgio Paulo, e Saulo, também chamado Paulo, o deixa cego por um tempo; o governador crê. Em Antioquia da Pisídia, Paulo anuncia na sinagoga o perdão dos pecados por meio de Jesus. Quando os judeus rejeitam a mensagem, ele e Barnabé se voltam para os gentios, que se alegram.",
+      "avatars": [
+        "paulo",
+        "barnabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_13": [
+      {
+        "id": "st-at13-1",
+        "characterId": "paulo",
+        "time": "Em Antioquia da Pisídia",
+        "image": "assets/media/at_13/at13_atos_13_post.jpg",
+        "mediaHint": "Dois viajantes sentados no banco de uma sinagoga de pedra, enquanto os responsáveis lhes mandam um recado depois da leitura.",
+        "ref": "At 13.1–52 · ONBV",
+        "caption": "Eu me voltei para os gentios."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_13": [
+      {
+        "id": "post-at13-atos-13",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Em Antioquia da Pisídia",
+        "ref": "At 13.1–52 · ONBV",
+        "badge": "Atos 13 · Chipre e Pisídia · A Primeira Viagem",
+        "image": "assets/media/at_13/at13_atos_13_post.jpg",
+        "mediaHint": "Dois viajantes sentados no banco de uma sinagoga de pedra, enquanto os responsáveis lhes mandam um recado depois da leitura.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu anunciei na sinagoga que por meio de Jesus há perdão. Quando rejeitaram a mensagem, Barnabé e eu declaramos: "
+          },
+          {
+            "type": "term",
+            "key": "atos13",
+            "value": "agora nos voltamos para os gentios"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "at-13-1-52",
+          "ref": "Atos 13.1–52",
+          "book": "at",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 52,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.13.NVI"
+        },
+        "contextNote": "Paulo cita Is 49.6: Eu fiz de você uma luz para os outros povos (13.47).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at13-1",
+      "eraId": "at_13",
+      "seriesTitle": "Atos · As Viagens de Paulo",
+      "nextLabel": "Ir para At 14",
+      "nextReelId": "reel-at14-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/at_13/videos/at13_atos_13_reel.mp4",
+      "posterAsset": "assets/media/at_13/at13_atos_13_post.jpg",
+      "mediaHint": "Dois viajantes sentados no banco de uma sinagoga de pedra, enquanto os responsáveis lhes mandam um recado depois da leitura.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Eu disse: por meio de Jesus há perdão para os pecados.",
+      "subtitle": "“Eu fiz de você uma luz para os outros povos” — At 13.47",
+      "ref": "At 13.1–52 · ONBV",
+      "comments": []
+    }
+  ]
+}

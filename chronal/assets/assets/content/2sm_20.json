@@ -1,0 +1,109 @@
+{
+  "characters": {},
+  "terms": {
+    "mulherSabia": {
+      "word": "mulher sábia",
+      "characterId": "joabe",
+      "question": "Como uma mulher conseguiu parar o cerco de Joabe?",
+      "characterAnswer": "Ela me lembrou que Abel era conhecida por resolver disputas com conselho, não com espadas. Perguntou se eu queria destruir a herança do Senhor. Eu só queria Seba. Ela convenceu a cidade, e a cabeça dele caiu por cima do muro.",
+      "appNote": "2 Sm 20 traz a segunda 'mulher sábia' do livro, após a de Tecoa (cap. 14). Joabe elimina Amasa, a quem Davi tinha prometido o comando (19.13), como já fizera com Abner.",
+      "ref": "2 Sm 20.16–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_20",
+      "title": "A Revolta de Seba",
+      "ref": "2 Sm 20.1–26",
+      "state": "playable",
+      "description": "Seba, filho de Bicri, toca a trombeta e leva Israel a abandonar Davi. Joabe mata Amasa à traição e persegue Seba até Abel-Bete-Maaca, onde uma mulher sábia negocia da muralha e a cidade lança a cabeça de Seba por cima do muro.",
+      "avatars": [
+        "joabe",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_20": [
+      {
+        "id": "st-2sm20-1",
+        "characterId": "joabe",
+        "time": "Abel-Bete-Maaca · Diante da Muralha",
+        "image": "assets/media/2sm_20/2sm20_revolta_seba_post.jpg",
+        "mediaHint": "Uma mulher sábia falando do alto da muralha de Abel-Bete-Maaca com Joabe lá embaixo, ao lado de uma rampa de cerco, com soldados prontos para derrubar o muro.",
+        "ref": "2 Sm 20.1–26 · ONBV",
+        "caption": "Seba tocou a trombeta e gritou que Israel não tinha herança com o filho de Jessé. Corri atrás dele antes que achasse uma cidade fortificada."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_20": [
+      {
+        "id": "post-2sm20-revolta-seba",
+        "type": "image",
+        "characterId": "joabe",
+        "time": "Abel-Bete-Maaca · Diante da Muralha",
+        "ref": "2 Sm 20.1–26 · ONBV",
+        "badge": "2 Samuel 20 · Abel · A Mulher Sábia da Muralha",
+        "image": "assets/media/2sm_20/2sm20_revolta_seba_post.jpg",
+        "mediaHint": "Uma mulher sábia falando do alto da muralha de Abel-Bete-Maaca com Joabe lá embaixo, ao lado de uma rampa de cerco, com soldados prontos para derrubar o muro.",
+        "featuredCharacters": [
+          "joabe"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Encontrei Amasa no caminho, segurei sua barba como para beijá-lo — e resolvi o problema da liderança do exército. Cercamos Seba em Abel-Bete-Maaca. Uma "
+          },
+          {
+            "type": "term",
+            "key": "mulherSabia",
+            "value": "mulher sábia"
+          },
+          {
+            "type": "text",
+            "value": " gritou do muro: por que você quer destruir uma cidade que é mãe em Israel? Combinamos: me entreguem Seba, e eu vou embora."
+          }
+        ],
+        "verse": {
+          "id": "2sm-20-1-26",
+          "ref": "2 Samuel 20.1–26",
+          "book": "2sm",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.20.NVI"
+        },
+        "contextNote": "O grito de Seba, 'cada um para a sua tenda, ó Israel!' (2 Sm 20.1), será repetido na divisão do reino após Salomão (1 Rs 12.16).",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Rei de Israel",
+            "text": "Seba nos fará mais mal do que Absalão. Persigam-no antes que ele escape para cidades fortificadas."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm20-1",
+      "eraId": "2sm_20",
+      "seriesTitle": "2 Samuel · Últimos Anos de Davi",
+      "nextLabel": "Ir para 2 Sm 21",
+      "nextReelId": "reel-2sm21-1",
+      "characterId": "joabe",
+      "videoAsset": "assets/media/2sm_20/videos/2sm20_revolta_seba_reel.mp4",
+      "posterAsset": "assets/media/2sm_20/2sm20_revolta_seba_post.jpg",
+      "mediaHint": "Uma mulher sábia falando do alto da muralha de Abel-Bete-Maaca com Joabe lá embaixo, ao lado de uma rampa de cerco, com soldados prontos para derrubar o muro.",
+      "durationLabel": "0:34",
+      "likes": 910,
+      "caption": "Uma mulher sábia falou do alto do muro e salvou uma cidade inteira.",
+      "subtitle": "“Não temos herança com o filho de Jessé!” — 2 Sm 20.1",
+      "ref": "2 Sm 20.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

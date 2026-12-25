@@ -1,0 +1,130 @@
+{
+  "characters": {},
+  "terms": {
+    "casaDeJose": {
+      "word": "descendentes de José",
+      "characterId": "josue",
+      "question": "Qual é o destaque da herança entregue aos filhos de José no centro de Canaã?",
+      "characterAnswer": "A casa de José — Efraim e Manassés — recebeu duas porções completas conforme a bênção antiga de Jacó! Efraim ficou no coração montanhoso e fértil de Canaã, embora ainda precisasse completar a expulsão dos cananeus em Gezer.",
+      "appNote": "A dupla porção da casa de José cumpre Gênesis 48.5,22. A menção de que os cananeus permaneceram em Gezer (Js 16.10) antecipa desafios futuros.",
+      "ref": "Js 16.1–10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_16",
+      "title": "A Herança de Efraim",
+      "ref": "Js 16.1–10",
+      "state": "playable",
+      "description": "Os descendentes de José recebem sua porção no coração montanhoso de Canaã, definindo as fronteiras de Efraim desde o Jordão perto de Jericó até o Mediterrâneo.",
+      "avatars": [
+        "criacao",
+        "josue",
+        "eleazar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_16": [
+      {
+        "id": "st-js16-1",
+        "characterId": "criacao",
+        "time": "Montanhas de Efraim · Canaã Central",
+        "image": "assets/media/js_16/js16_heranca_efraim_post.jpg",
+        "mediaHint": "Colinas férteis e olivais na região montanhosa central de Efraim, estendendo-se do vale do Jordão em direção ao mar Mediterrâneo sob céu límpido.",
+        "ref": "Js 16.1–10 · ONBV",
+        "caption": "Do Jordão em frente a Jericó até o mar: os filhos de José recebem a região montanhosa central de Canaã, onde se firmam as fronteiras da tribo de Efraim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_16": [
+      {
+        "id": "post-js16-heranca-efraim",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Montanhas de Efraim · Canaã Central",
+        "ref": "Js 16.1–10 · ONBV",
+        "badge": "Josué 16 · Casa de José · Fronteiras de Efraim",
+        "image": "assets/media/js_16/js16_heranca_efraim_post.jpg",
+        "mediaHint": "Colinas férteis e olivais na região montanhosa central de Efraim, estendendo-se do vale do Jordão em direção ao mar Mediterrâneo sob céu límpido.",
+        "featuredCharacters": [
+          "josue",
+          "eleazar"
+        ],
+        "likes": 1092,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No sorteio conduzido por "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ", os "
+          },
+          {
+            "type": "term",
+            "key": "casaDeJose",
+            "value": "descendentes de José"
+          },
+          {
+            "type": "text",
+            "value": " recebem sua herança no coração de Canaã, com as fronteiras de Efraim traçadas de Jericó até o grande mar."
+          }
+        ],
+        "verse": {
+          "id": "js-16-1-10",
+          "ref": "Josué 16.1–10",
+          "book": "js",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.16.NVI"
+        },
+        "contextNote": "Efraim e Manassés formam a 'Casa de José', ocupando a faixa central estratégica de Canaã.",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "Líder de Israel · Tribo de Efraim",
+            "text": "Ver minha própria tribo receber estas colinas férteis cumpre a bênção que Jacó pronunciou lá no Egito sobre Efraim e Manassés!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js16-1",
+      "eraId": "js_16",
+      "seriesTitle": "Herança em Canaã · Efraim",
+      "nextLabel": "Ir para Js 17",
+      "nextReelId": "reel-js17-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/js_16/videos/js16_heranca_efraim_reel.mp4",
+      "posterAsset": "assets/media/js_16/js16_heranca_efraim_post.jpg",
+      "mediaHint": "Colinas férteis e olivais na região montanhosa central de Efraim, estendendo-se do vale do Jordão em direção ao mar Mediterrâneo sob céu límpido.",
+      "durationLabel": "0:32",
+      "likes": 1084,
+      "caption": "A bênção de Jacó se cumpre na terra prometida: os descendentes de José recebem o coração montanhoso de Canaã!",
+      "subtitle": "“O sorteio das terras distribuídas aos descendentes de José...” — Js 16.1",
+      "ref": "Js 16.1–10 · ONBV",
+      "comments": []
+    }
+  ]
+}

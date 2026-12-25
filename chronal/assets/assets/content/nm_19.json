@@ -1,0 +1,106 @@
+{
+  "characters": {},
+  "terms": {
+    "aguaPurificacao": {
+      "word": "água da purificação preparada fora do acampamento",
+      "characterId": "eleazar",
+      "question": "Por que esse rito acontecia fora do acampamento e com água corrente acessível a todos?",
+      "characterAnswer": "Porque no deserto a morte alcança tendas comuns todos os dias — e o Deus vivo não queria ninguém excluído para sempre da sua presença por causa do luto! As cinzas guardadas em lugar limpo e misturadas à água corrente permitiam restaurar qualquer israelita ou estrangeiro em paz.",
+      "appNote": "O rito da novilha vermelha sem defeito e jamais submetida ao jugo (Nm 19.2–10) é lembrado posteriormente no Novo Testamento (Hb 9.13–14) como símbolo de purificação que prepara o coração para servir ao Deus vivo.",
+      "ref": "Nm 19.1–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_19",
+      "title": "A Novilha Vermelha e a Água da Purificação",
+      "ref": "Nm 19.1–22",
+      "state": "playable",
+      "description": "Para um povo que enfrentaria anos de luto e sepultamentos no deserto, Deus provê um meio simples e acessível de purificação com água corrente e as cinzas da novilha vermelha preparadas por Eleazar fora do acampamento.",
+      "avatars": [
+        "eleazar",
+        "moises",
+        "arao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_19": [
+      {
+        "id": "st-nm19-1",
+        "characterId": "eleazar",
+        "time": "Fora do Acampamento · Esperança no Luto",
+        "image": "assets/media/nm_19/nm19_agua_purificacao_post.jpg",
+        "mediaHint": "Eleazar aspergindo água pura com um ramo de hissopo perto de uma tenda no deserto enquanto a luz da manhã renova o rosto de uma família enlutada.",
+        "ref": "Nm 19.1–19 · ONBV",
+        "caption": "Mesmo quando a morte atravessa o deserto, o Deus da vida preparou um caminho de restauração para que nenhum enlutado fique longe da comunhão!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_19": [
+      {
+        "id": "post-nm19-novilha-purificacao",
+        "type": "image",
+        "characterId": "eleazar",
+        "time": "Fora do Acampamento · Vida Sobre a Morte",
+        "ref": "Nm 19.1–22 · ONBV",
+        "badge": "Números 19 · Capítulo completo · Restauração no deserto",
+        "image": "assets/media/nm_19/nm19_agua_purificacao_post.jpg",
+        "mediaHint": "Cena sóbria e esperançosa: Eleazar conduzindo a preparação fora do acampamento com madeira de cedro, hissopo e fio escarlate, e depois a purificação com água viva.",
+        "featuredCharacters": [
+          "eleazar",
+          "moises",
+          "arao"
+        ],
+        "likes": 668,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Com tantos sepultamentos pela longa travessia no deserto, o Senhor confiou a mim preparar a "
+          },
+          {
+            "type": "term",
+            "key": "aguaPurificacao",
+            "value": "água da purificação preparada fora do acampamento"
+          },
+          {
+            "type": "text",
+            "value": ": uma novilha vermelha sem defeito, cedro, hissopo e lã escarlate, cujas cinzas misturadas à água corrente purificam no terceiro e no sétimo dia todo israelita ou estrangeiro marcado pelo luto!"
+          }
+        ],
+        "verse": {
+          "id": "nm-19-1-22",
+          "ref": "Números 19.1–22",
+          "book": "nm",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.19.NVI"
+        },
+        "contextNote": "A mistura com “água viva” (água corrente, v. 17) simbolizava a vitória da vida de Deus sobre o contato inevitável com a morte.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm19-1",
+      "eraId": "nm_19",
+      "seriesTitle": "Números 19 · Água Viva em Meio ao Luto",
+      "nextLabel": "Próximo: Meribá e as Despedidas de Miriã e Arão",
+      "nextReelId": "reel-nm20-1",
+      "characterId": "eleazar",
+      "videoAsset": "assets/media/nm_19/videos/nm19_purificacao_reel.mp4",
+      "posterAsset": "assets/media/nm_19/nm19_agua_purificacao_post.jpg",
+      "mediaHint": "Gotas cristalinas de água corrente caindo de um ramo de hissopo sob a luz dourada do amanhecer no deserto.",
+      "durationLabel": "0:27",
+      "likes": 618,
+      "caption": "Mesmo no vale de lágrimas do deserto, o Senhor preparou água viva para trazer cada coração de volta à comunhão.",
+      "subtitle": "“Sobre elas derramarão água corrente numa vasilha.” — Nm 19.17",
+      "ref": "Nm 19.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo149": {
+      "word": "Cantem ao Senhor um cântico novo",
+      "characterId": "criacao",
+      "question": "O que significa a espada na mão dos fiéis?",
+      "characterAnswer": "No salmo, é o julgamento de Deus sobre as nações opressoras, já decidido por ele. No Novo Testamento, a espada do povo de Deus é a palavra (Ef 6.17), e a luta não é contra pessoas.",
+      "appNote": "O salmo une louvor e julgamento. Ap 15.3–4 mostra os vencedores cantando a justiça de Deus.",
+      "ref": "Sl 149 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_149",
+      "title": "Um Cântico Novo na Assembleia",
+      "ref": "Sl 149.1–9",
+      "state": "playable",
+      "description": "Os fiéis são chamados a cantar um cântico novo e a dançar com tamborins e liras, porque o Senhor se agrada do seu povo e coroa de vitória os humildes. Eles louvam com cânticos e têm na mão a espada para executar o julgamento escrito contra as nações.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_149": [
+      {
+        "id": "st-sl149-1",
+        "characterId": "criacao",
+        "time": "Festa dos Fiéis",
+        "image": "assets/media/sl_149/sl149_salmo_149_post.jpg",
+        "mediaHint": "O povo de Deus dançando com tamborins e liras numa praça de Jerusalém, com rostos alegres e bandeiras ao vento.",
+        "ref": "Sl 149.1–9 · ONBV",
+        "caption": "O salmista diz: Aleluia! Cantem ao Senhor um cântico novo!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_149": [
+      {
+        "id": "post-sl149-salmo-149",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Festa dos Fiéis",
+        "ref": "Sl 149.1–9 · ONBV",
+        "badge": "Salmos 149 · Salmo · Dança e Louvor",
+        "image": "assets/media/sl_149/sl149_salmo_149_post.jpg",
+        "mediaHint": "O povo de Deus dançando com tamborins e liras numa praça de Jerusalém, com rostos alegres e bandeiras ao vento.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 813,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo149",
+            "value": "Cantem ao Senhor um cântico novo"
+          },
+          {
+            "type": "text",
+            "value": "; louvem o Senhor na assembleia dos fiéis. Que Israel se alegre no seu Criador. Louvem com danças, toquem tamborins e liras, porque o Senhor se agrada do seu povo e coroa os humildes com vitória."
+          }
+        ],
+        "verse": {
+          "id": "sl-149-1-9",
+          "ref": "Salmos 149.1–9",
+          "book": "sl",
+          "chapter": 149,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.149.NVI"
+        },
+        "contextNote": "O Senhor tem prazer no seu povo e coroa de vitória os humildes (Sl 149.4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl149-1",
+      "eraId": "sl_149",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 150",
+      "nextReelId": "reel-sl150-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_149/videos/sl149_salmo_149_reel.mp4",
+      "posterAsset": "assets/media/sl_149/sl149_salmo_149_post.jpg",
+      "mediaHint": "O povo de Deus dançando com tamborins e liras numa praça de Jerusalém, com rostos alegres e bandeiras ao vento.",
+      "durationLabel": "0:35",
+      "likes": 799,
+      "caption": "Cantem um cântico novo com danças: o Senhor se agrada do seu povo!",
+      "subtitle": "“Cantem ao Senhor um cântico novo” — Sl 149.1",
+      "ref": "Sl 149.1–9 · ONBV",
+      "comments": []
+    }
+  ]
+}

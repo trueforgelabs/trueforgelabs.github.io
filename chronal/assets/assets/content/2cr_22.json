@@ -1,0 +1,127 @@
+{
+  "characters": {
+    "acazias_juda": {
+      "id": "acazias_juda",
+      "name": "Acazias",
+      "handle": "@acazias.juda",
+      "avatar": "assets/characters/acazias_juda/avatar.jpg",
+      "sheetAsset": "assets/characters/acazias_juda/sheet.jpg",
+      "status": "Rei de Judá · 2 Rs 8–9; 2 Cr 22",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2cr_22",
+      "bio": "Filho mais novo de Jeorão e Atalia. Reinou apenas um ano em Jerusalém seguindo os conselhos da casa de Acabe e foi morto durante o levante de Jeú.",
+      "lineage": "Filho de Jeorão e Atalia · Pai de Joás · Rei de Judá (2 Rs 8.25–29; 2 Cr 22.1–9)"
+    }
+  },
+  "terms": {
+    "escondeuJoas": {
+      "word": "tinha escondido um dos filhos do rei no templo",
+      "characterId": "atalia",
+      "question": "Por que Atalia não encontrou o menino?",
+      "characterAnswer": "Porque ele estava onde ela nunca procurou: no templo do Senhor. A casa de Davi sobreviveu escondida na casa de Deus.",
+      "appNote": "Crônicas acrescenta que Jeosabeate era esposa do sacerdote Joiada (2 Cr 22.11). Relato paralelo em 2 Rs 8.25–11.3.",
+      "ref": "2 Cr 22.10–12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_22",
+      "title": "O Menino Escondido",
+      "ref": "2 Cr 22.1–12",
+      "state": "playable",
+      "description": "Acazias reina um ano, aconselhado pela mãe, Atalia, a seguir a casa de Acabe. Ele morre nas mãos de Jeú. Atalia manda matar toda a família real e toma o trono. Jeosabeate, irmã de Acazias e mulher do sacerdote Joiada, esconde o pequeno Joás no templo por seis anos.",
+      "avatars": [
+        "atalia",
+        "joiada",
+        "joas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_22": [
+      {
+        "id": "st-2cr22-1",
+        "characterId": "atalia",
+        "time": "Palácio de Jerusalém · Seis Anos de Atalia",
+        "image": "assets/media/2cr_22/2cr22_jeosabeate_esconde_post.jpg",
+        "mediaHint": "A rainha Atalia no trono dando ordens a soldados, enquanto num corredor escuro do templo uma mulher carrega às escondidas um bebê nos braços com sua babá.",
+        "ref": "2 Cr 22.1–12 · ONBV",
+        "caption": "Meu filho Acazias ouvia os meus conselhos e os da família de meu pai. Quando Jeú o matou, decidi que o trono seria meu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_22": [
+      {
+        "id": "post-2cr22-jeosabeate-esconde",
+        "type": "image",
+        "characterId": "atalia",
+        "time": "Palácio de Jerusalém · Seis Anos de Atalia",
+        "ref": "2 Cr 22.1–12 · ONBV",
+        "badge": "2 Crônicas 22 · Jerusalém · O Trono Usurpado",
+        "image": "assets/media/2cr_22/2cr22_jeosabeate_esconde_post.jpg",
+        "mediaHint": "A rainha Atalia no trono dando ordens a soldados, enquanto num corredor escuro do templo uma mulher carrega às escondidas um bebê nos braços com sua babá.",
+        "featuredCharacters": [
+          "atalia"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando soube que meu filho estava morto, mandei acabar com toda a família real de Judá e reinei seis anos. Achei que não tinha sobrado ninguém. Mas Jeosabeate, mulher do sacerdote "
+          },
+          {
+            "type": "mention",
+            "characterId": "joiada",
+            "value": "@joiada.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "term",
+            "key": "escondeuJoas",
+            "value": "tinha escondido um dos filhos do rei no templo"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2cr-22-1-12",
+          "ref": "2 Crônicas 22.1–12",
+          "book": "2cr",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.22.NVI"
+        },
+        "contextNote": "Acazias andou nos caminhos de Acabe porque a mãe o aconselhava a fazer o mal (2 Cr 22.3).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr22-1",
+      "eraId": "2cr_22",
+      "seriesTitle": "2 Crônicas · Reis de Judá",
+      "nextLabel": "Ir para 2 Cr 23",
+      "nextReelId": "reel-2cr23-1",
+      "characterId": "atalia",
+      "videoAsset": "assets/media/2cr_22/videos/2cr22_jeosabeate_esconde_reel.mp4",
+      "posterAsset": "assets/media/2cr_22/2cr22_jeosabeate_esconde_post.jpg",
+      "mediaHint": "A rainha Atalia no trono dando ordens a soldados, enquanto num corredor escuro do templo uma mulher carrega às escondidas um bebê nos braços com sua babá.",
+      "durationLabel": "0:36",
+      "likes": 992,
+      "caption": "Achei que tinha eliminado toda a família real. Um menino estava escondido no templo.",
+      "subtitle": "“o escondeu numa sala no interior do templo” — 2 Cr 22.11",
+      "ref": "2 Cr 22.1–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

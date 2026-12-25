@@ -1,0 +1,123 @@
+{
+  "characters": {},
+  "terms": {
+    "deusDePerdao": {
+      "word": "um Deus de perdão, bondoso e misericordioso",
+      "characterId": "criacao",
+      "question": "Por que a oração conta toda a história de Israel?",
+      "characterAnswer": "Porque o povo precisava ver o padrão: Deus fiel, o povo infiel, Deus misericordioso outra vez. Lembrar a história era reconhecer a culpa e, ao mesmo tempo, encontrar motivo para esperar.",
+      "appNote": "A oração de Ne 9.6–37 é uma das mais longas das Escrituras e repete Êx 34.6: 'compassivo e misericordioso, muito paciente, cheio de amor'.",
+      "ref": "Ne 9.6–31 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ne_09",
+      "title": "Um Deus de Perdão",
+      "ref": "Ne 9.1–38",
+      "state": "playable",
+      "description": "No dia 24 do mesmo mês, o povo jejua, se separa dos estrangeiros e confessa os seus pecados. Os levitas conduzem uma longa oração que percorre a história: a criação, Abraão, o Egito, o mar, o Sinai, o deserto, a conquista, os juízes, os profetas e o exílio. Israel foi infiel, mas Deus é bondoso e misericordioso. O povo faz um acordo por escrito.",
+      "avatars": [
+        "criacao",
+        "abraao",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ne_09": [
+      {
+        "id": "st-ne09-1",
+        "characterId": "criacao",
+        "time": "Jerusalém · Dia de Jejum",
+        "image": "assets/media/ne_09/ne09_confissao_dos_levitas_post.jpg",
+        "mediaHint": "Levitas numa plataforma erguendo as mãos enquanto o povo, vestido de pano de saco e com terra sobre a cabeça, está prostrado em oração.",
+        "ref": "Ne 9.1–38 · ONBV",
+        "caption": "O povo se reuniu de novo, desta vez vestido de pano de saco e com terra sobre a cabeça."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ne_09": [
+      {
+        "id": "post-ne09-confissao-dos-levitas",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Jerusalém · Dia de Jejum",
+        "ref": "Ne 9.1–38 · ONBV",
+        "badge": "Neemias 9 · Jerusalém · A História Confessada",
+        "image": "assets/media/ne_09/ne09_confissao_dos_levitas_post.jpg",
+        "mediaHint": "Levitas numa plataforma erguendo as mãos enquanto o povo, vestido de pano de saco e com terra sobre a cabeça, está prostrado em oração.",
+        "featuredCharacters": [
+          "abraao",
+          "moises"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os levitas oraram: só tu és o Senhor. Escolheste "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": ", viste a aflição no Egito, abriste o mar e falaste do Sinai por "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": ". Nossos pais se rebelaram e quiseram voltar à escravidão. Mas tu és "
+          },
+          {
+            "type": "term",
+            "key": "deusDePerdao",
+            "value": "um Deus de perdão, bondoso e misericordioso"
+          },
+          {
+            "type": "text",
+            "value": " e não os abandonaste. Por isso, fazemos um acordo por escrito."
+          }
+        ],
+        "verse": {
+          "id": "ne-09-1-38",
+          "ref": "Neemias 9.1–38",
+          "book": "ne",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NEH.9.NVI"
+        },
+        "contextNote": "A oração termina reconhecendo que o povo ainda era servo dos reis estrangeiros na sua própria terra (Ne 9.36–37).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ne09-1",
+      "eraId": "ne_09",
+      "seriesTitle": "Neemias · O Povo",
+      "nextLabel": "Ir para Ne 10",
+      "nextReelId": "reel-ne10-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/ne_09/videos/ne09_confissao_dos_levitas_reel.mp4",
+      "posterAsset": "assets/media/ne_09/ne09_confissao_dos_levitas_post.jpg",
+      "mediaHint": "Levitas numa plataforma erguendo as mãos enquanto o povo, vestido de pano de saco e com terra sobre a cabeça, está prostrado em oração.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Nossos pais se rebelaram, mas tu és um Deus de perdão.",
+      "subtitle": "“o Senhor é um Deus de perdão” — Ne 9.17",
+      "ref": "Ne 9.1–38 · ONBV",
+      "comments": []
+    }
+  ]
+}

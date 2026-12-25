@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse22": {
+      "word": "Vem, Senhor Jesus!",
+      "characterId": "joao_apostolo",
+      "question": "Como termina a revelação?",
+      "characterAnswer": "Com um convite e uma promessa. O Espírito e a noiva dizem: Venha! Quem tem sede pode beber de graça da água da vida. Eu ouvi que ele vem em breve, e só pude responder: Vem, Senhor Jesus!",
+      "appNote": "A árvore da vida, guardada depois que o homem saiu do Éden (Gn 3.24), aparece de novo, com folhas que curam as nações (22.2).",
+      "ref": "Ap 22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_22",
+      "title": "Vem, Senhor Jesus!",
+      "ref": "Ap 22.1–21",
+      "state": "playable",
+      "description": "O anjo mostra o rio da água da vida, que sai do trono de Deus e do Cordeiro, e a árvore da vida, cujas folhas curam as nações. Não haverá mais noite. Jesus diz: eu venho em breve; eu sou o Alfa e o Ômega; eu, Jesus, enviei o meu anjo. O Espírito e a noiva dizem: venha! Quem tem sede, beba de graça da água da vida. E João responde: Amém! Vem, Senhor Jesus!",
+      "avatars": [
+        "joao_apostolo",
+        "jesus",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_22": [
+      {
+        "id": "st-ap22-1",
+        "characterId": "joao_apostolo",
+        "time": "Junto ao Rio da Vida",
+        "image": "assets/media/ap_22/ap22_apocalipse_22_post.jpg",
+        "mediaHint": "Um rio limpo como cristal correndo pelo meio de uma rua de ouro, com árvores carregadas de frutos nas duas margens.",
+        "ref": "Ap 22.1–21 · ONBV",
+        "caption": "Eu respondi: Vem, Senhor Jesus!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_22": [
+      {
+        "id": "post-ap22-apocalipse-22",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Junto ao Rio da Vida",
+        "ref": "Ap 22.1–21 · ONBV",
+        "badge": "Apocalipse 22 · A Cidade · A Árvore da Vida",
+        "image": "assets/media/ap_22/ap22_apocalipse_22_post.jpg",
+        "mediaHint": "Um rio limpo como cristal correndo pelo meio de uma rua de ouro, com árvores carregadas de frutos nas duas margens.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi o rio da água da vida e a árvore da vida. Ele prometeu: Sim, eu venho em breve! E eu respondi: Amém! "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse22",
+            "value": "Vem, Senhor Jesus!"
+          }
+        ],
+        "verse": {
+          "id": "ap-22-1-21",
+          "ref": "Apocalipse 22.1–21",
+          "book": "ap",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.22.NVI"
+        },
+        "contextNote": "Jesus se apresenta como a Raiz e o Descendente de Davi e a brilhante Estrela da Manhã (22.16).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap22-1",
+      "eraId": "ap_22",
+      "seriesTitle": "Apocalipse · A Nova Jerusalém",
+      "nextLabel": "Voltar a Ap 1",
+      "nextReelId": "reel-ap01-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_22/videos/ap22_apocalipse_22_reel.mp4",
+      "posterAsset": "assets/media/ap_22/ap22_apocalipse_22_post.jpg",
+      "mediaHint": "Um rio limpo como cristal correndo pelo meio de uma rua de ouro, com árvores carregadas de frutos nas duas margens.",
+      "durationLabel": "0:36",
+      "likes": 992,
+      "caption": "Eu ouvi: Eu, Jesus, enviei o meu anjo a vocês.",
+      "subtitle": "“Sim, eu venho em breve!” — Ap 22.20",
+      "ref": "Ap 22.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

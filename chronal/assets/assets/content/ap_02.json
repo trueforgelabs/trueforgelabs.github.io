@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse2": {
+      "word": "você não me ama como no princípio!",
+      "characterId": "joao_apostolo",
+      "question": "O que havia em cada carta?",
+      "characterAnswer": "Elogio, repreensão e promessa. Eu escrevia o que ele via em cada igreja: Esmirna era pobre, mas rica; Pérgamo morava onde está o trono de Satanás; Tiatira tolerava Jezabel. Todas terminavam com um convite a ouvir o Espírito.",
+      "appNote": "Antipas, a testemunha fiel, foi morto em Pérgamo (2.13). O nome Jezabel lembra a rainha que levou Israel a adorar Baal (1 Rs 16.31).",
+      "ref": "Ap 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_02",
+      "title": "O Primeiro Amor",
+      "ref": "Ap 2.1–29",
+      "state": "playable",
+      "description": "Ditadas pelo Senhor, as cartas chegam a quatro igrejas. Éfeso trabalha e persevera, mas abandonou o primeiro amor. Esmirna é pobre e perseguida, mas rica, e recebe a promessa da coroa da vida. Pérgamo continua fiel onde Antipas foi morto, mas tolera o ensino de Balaão. Tiatira cresce no amor e no serviço, mas aceita Jezabel, a falsa profetisa. A cada uma: quem pode ouvir, ouça o que o Espírito diz às igrejas.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_02": [
+      {
+        "id": "st-ap02-1",
+        "characterId": "joao_apostolo",
+        "time": "Nas Igrejas da Ásia",
+        "image": "assets/media/ap_02/ap02_apocalipse_2_post.jpg",
+        "mediaHint": "Quatro cartas enroladas e lacradas sobre uma mesa de pedra, com cidades da costa da Ásia ao fundo.",
+        "ref": "Ap 2.1–29 · ONBV",
+        "caption": "Eu escrevi cartas ditadas por ele."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_02": [
+      {
+        "id": "post-ap02-apocalipse-2",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Nas Igrejas da Ásia",
+        "ref": "Ap 2.1–29 · ONBV",
+        "badge": "Apocalipse 2 · Ásia · Quatro Cartas",
+        "image": "assets/media/ap_02/ap02_apocalipse_2_post.jpg",
+        "mediaHint": "Quatro cartas enroladas e lacradas sobre uma mesa de pedra, com cidades da costa da Ásia ao fundo.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele mandou eu escrever à igreja de Éfeso. Eles trabalhavam muito e resistiam aos falsos apóstolos, mas ele disse: "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse2",
+            "value": "você não me ama como no princípio!"
+          }
+        ],
+        "verse": {
+          "id": "ap-02-1-29",
+          "ref": "Apocalipse 2.1–29",
+          "book": "ap",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.2.NVI"
+        },
+        "contextNote": "A cada igreja, a promessa é para quem vencer: o fruto da árvore da vida, a coroa da vida, o maná escondido e a estrela da manhã (2.7–28).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap02-1",
+      "eraId": "ap_02",
+      "seriesTitle": "Apocalipse · As Sete Igrejas",
+      "nextLabel": "Ir para Ap 3",
+      "nextReelId": "reel-ap03-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_02/videos/ap02_apocalipse_2_reel.mp4",
+      "posterAsset": "assets/media/ap_02/ap02_apocalipse_2_post.jpg",
+      "mediaHint": "Quatro cartas enroladas e lacradas sobre uma mesa de pedra, com cidades da costa da Ásia ao fundo.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu ouvi: Mostre-se fiel até mesmo quando estiver enfrentando a morte e eu lhe darei a coroa da vida.",
+      "subtitle": "“Que todo aquele que pode ouvir ouça o que o Espírito está dizendo às igrejas” — Ap 2.7",
+      "ref": "Ap 2.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

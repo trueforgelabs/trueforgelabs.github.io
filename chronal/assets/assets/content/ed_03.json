@@ -1,0 +1,125 @@
+{
+  "characters": {
+    "jozadaque": {
+      "id": "jozadaque",
+      "name": "Jozadaque",
+      "handle": "@jozadaque.sacerdote",
+      "avatar": "assets/characters/jozadaque/avatar.jpg",
+      "sheetAsset": "assets/characters/jozadaque/sheet.jpg",
+      "status": "Sacerdote exilado · 1 Cr 6; Ed 3",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ed_03",
+      "bio": "Filho do sumo sacerdote Seraías, levado cativo para a Babilônia por Nabucodonosor; pai de Jesua, que reconstruiu o altar em Jerusalém.",
+      "lineage": "Linhagem de Zadoque · Pai do sumo sacerdote Jesua (1 Cr 6.14–15; Ed 3.2)"
+    }
+  },
+  "terms": {
+    "choroEAlegria": {
+      "word": "Não se distinguia o choro da alegria",
+      "characterId": "jesua",
+      "question": "Por que uns choravam e outros se alegravam?",
+      "characterAnswer": "Os mais velhos lembravam a glória do primeiro templo e viam como o novo começo era pequeno. Os mais novos viam, pela primeira vez, a casa de Deus voltando a existir. As duas coisas eram verdadeiras ao mesmo tempo.",
+      "appNote": "O profeta Ageu responde aos que achavam o novo templo pequeno: 'A glória deste templo será maior que a glória do primeiro' (Ag 2.3, 9). Zacarias 4.10 pergunta: 'Quem despreza o dia das pequenas coisas?'",
+      "ref": "Ed 3.10–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ed_03",
+      "title": "Choro e Alegria nos Alicerces",
+      "ref": "Ed 3.1–13",
+      "state": "playable",
+      "description": "No sétimo mês, o povo se reúne em Jerusalém. Jesua e Zorobabel reconstroem o altar no mesmo lugar e celebram a festa dos Tabernáculos, mesmo com medo dos vizinhos. No segundo ano, lançam os alicerces do templo com trombetas e címbalos. Os idosos que viram o primeiro templo choram, e os outros gritam de alegria.",
+      "avatars": [
+        "jesua",
+        "zorobabel",
+        "asafe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ed_03": [
+      {
+        "id": "st-ed03-1",
+        "characterId": "jesua",
+        "time": "Alicerces do Templo · Segundo Ano",
+        "image": "assets/media/ed_03/ed03_choro_e_alegria_post.jpg",
+        "mediaHint": "Sacerdotes com trombetas e levitas com címbalos ao redor dos novos alicerces do templo, enquanto idosos choram de rosto coberto e jovens erguem os braços gritando de alegria.",
+        "ref": "Ed 3.1–13 · ONBV",
+        "caption": "No sétimo mês, reconstruímos o altar no mesmo lugar de antes. Estávamos com medo dos povos vizinhos, mas oferecemos os sacrifícios da manhã e da tarde."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ed_03": [
+      {
+        "id": "post-ed03-choro-e-alegria",
+        "type": "image",
+        "characterId": "jesua",
+        "time": "Alicerces do Templo · Segundo Ano",
+        "ref": "Ed 3.1–13 · ONBV",
+        "badge": "Esdras 3 · Jerusalém · Os Alicerces Lançados",
+        "image": "assets/media/ed_03/ed03_choro_e_alegria_post.jpg",
+        "mediaHint": "Sacerdotes com trombetas e levitas com címbalos ao redor dos novos alicerces do templo, enquanto idosos choram de rosto coberto e jovens erguem os braços gritando de alegria.",
+        "featuredCharacters": [
+          "jesua",
+          "zorobabel"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando os alicerces ficaram prontos, os sacerdotes tocaram as trombetas, e os filhos de Asafe, os címbalos: ele é bom, e o seu amor para com Israel dura para sempre! Os mais velhos, que tinham visto o templo de Salomão, choraram alto. Os outros gritavam de alegria. "
+          },
+          {
+            "type": "term",
+            "key": "choroEAlegria",
+            "value": "Não se distinguia o choro da alegria"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ed-03-1-13",
+          "ref": "Esdras 3.1–13",
+          "book": "ed",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZR.3.NVI"
+        },
+        "contextNote": "Para a obra, compraram cedro de Tiro e Sidom, que vinha pelo mar, como no tempo de Salomão (Ed 3.7).",
+        "comments": [
+          {
+            "characterId": "zorobabel",
+            "role": "Líder de Judá",
+            "text": "Começamos pelo altar. Antes de ter paredes, o templo já tinha sacrifícios."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ed03-1",
+      "eraId": "ed_03",
+      "seriesTitle": "Esdras · O Novo Templo",
+      "nextLabel": "Ir para Ed 4",
+      "nextReelId": "reel-ed04-1",
+      "characterId": "jesua",
+      "videoAsset": "assets/media/ed_03/videos/ed03_choro_e_alegria_reel.mp4",
+      "posterAsset": "assets/media/ed_03/ed03_choro_e_alegria_post.jpg",
+      "mediaHint": "Sacerdotes com trombetas e levitas com címbalos ao redor dos novos alicerces do templo, enquanto idosos choram de rosto coberto e jovens erguem os braços gritando de alegria.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Lançamos os alicerces: os mais velhos choravam, os mais novos gritavam de alegria.",
+      "subtitle": "“Ele é bom; e o seu amor para com Israel dura para sempre” — Ed 3.11",
+      "ref": "Ed 3.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

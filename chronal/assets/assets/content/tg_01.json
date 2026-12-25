@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "tiago1": {
+      "word": "Coloquem em prática a palavra, e não sejam apenas ouvintes",
+      "characterId": "tiago_irmao",
+      "question": "Por que alegria nas provações?",
+      "characterAnswer": "Porque, quando a fé é provada, a perseverança cresce. Eu não disse que a dor é boa; eu disse que Deus a usa para nos deixar preparados.",
+      "appNote": "Tiago escreve ao povo de Deus espalhado entre as nações (1.1).",
+      "ref": "Tg 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "tg_01",
+      "title": "Coloquem a Palavra em Prática",
+      "ref": "Tg 1.1–27",
+      "state": "playable",
+      "description": "Tiago, servo de Deus e do Senhor Jesus Cristo, escreve ao povo de Deus espalhado entre as nações. As provações são motivo de alegria, porque fazem a perseverança crescer. Quem precisa de sabedoria deve pedir a Deus com fé. A tentação não vem de Deus; tudo o que é bom vem dele. Ouvir sem praticar é como olhar no espelho e esquecer o próprio rosto.",
+      "avatars": [
+        "tiago_irmao",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "tg_01": [
+      {
+        "id": "st-tg01-1",
+        "characterId": "tiago_irmao",
+        "time": "Entre as Nações",
+        "image": "assets/media/tg_01/tg01_tiago_1_post.jpg",
+        "mediaHint": "Um homem de pé diante de um espelho de bronze polido numa casa simples, com a porta aberta para a rua.",
+        "ref": "Tg 1.1–27 · ONBV",
+        "caption": "Eu escrevi aos irmãos espalhados."
+      }
+    ]
+  },
+  "postsByEra": {
+    "tg_01": [
+      {
+        "id": "post-tg01-tiago-1",
+        "type": "image",
+        "characterId": "tiago_irmao",
+        "time": "Entre as Nações",
+        "ref": "Tg 1.1–27 · ONBV",
+        "badge": "Tiago 1 · Espalhados · O Espelho",
+        "image": "assets/media/tg_01/tg01_tiago_1_post.jpg",
+        "mediaHint": "Um homem de pé diante de um espelho de bronze polido numa casa simples, com a porta aberta para a rua.",
+        "featuredCharacters": [
+          "tiago_irmao"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu escrevi ao povo de Deus espalhado entre as nações. Muitos ouviam e logo esqueciam. Por isso eu disse: "
+          },
+          {
+            "type": "term",
+            "key": "tiago1",
+            "value": "Coloquem em prática a palavra, e não sejam apenas ouvintes"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "tg-01-1-27",
+          "ref": "Tiago 1.1–27",
+          "book": "tg",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JAS.1.NVI"
+        },
+        "contextNote": "1.27: a religião pura cuida dos órfãos e das viúvas em suas dificuldades.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-tg01-1",
+      "eraId": "tg_01",
+      "seriesTitle": "Tiago · Provações e Obras",
+      "nextLabel": "Ir para Tg 2",
+      "nextReelId": "reel-tg02-1",
+      "characterId": "tiago_irmao",
+      "videoAsset": "assets/media/tg_01/videos/tg01_tiago_1_reel.mp4",
+      "posterAsset": "assets/media/tg_01/tg01_tiago_1_post.jpg",
+      "mediaHint": "Um homem de pé diante de um espelho de bronze polido numa casa simples, com a porta aberta para a rua.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu escrevi: cada um deve estar pronto para ouvir, mas demorar para falar.",
+      "subtitle": "“tudo quanto é bom e perfeito vem de Deus” — Tg 1.17",
+      "ref": "Tg 1.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "temorDoSenhor": {
+      "word": "O temor do Senhor é a sabedoria",
+      "characterId": "jo",
+      "question": "Por que esse hino aparece no meio do debate?",
+      "characterAnswer": "Porque nem eu nem os meus amigos tínhamos encontrado a resposta. Discutimos tanto, e a sabedoria não estava com nenhum de nós. Ela só pertence a Deus.",
+      "appNote": "Jó 28 funciona como uma pausa no debate. A conclusão ecoa Pv 1.7; 9.10 e a descrição de Jó em 1.1: 'temia a Deus e se esforçava para não praticar o mal'.",
+      "ref": "Jó 28.12–28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_28",
+      "title": "Onde Está a Sabedoria?",
+      "ref": "Jó 28.1–28",
+      "state": "playable",
+      "description": "Os homens cavam fundo na terra em busca de prata, ouro e pedras preciosas, iluminando lugares escuros. Mas onde se encontra a sabedoria? Ela não pode ser comprada com ouro nem achada no mar. Só Deus conhece o seu caminho, e ele diz ao homem: o temor do Senhor é a sabedoria.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_28": [
+      {
+        "id": "st-jo28-1",
+        "characterId": "jo",
+        "time": "Um Hino à Sabedoria",
+        "image": "assets/media/jo_28/jo28_onde_esta_a_sabedoria_post.jpg",
+        "mediaHint": "Mineiros descendo por cordas num poço escuro com lamparinas, enquanto na superfície Jó olha para o alto em contemplação.",
+        "ref": "Jó 28.1–28 · ONBV",
+        "caption": "Eu vejo o homem descer às minas mais fundas, levar luz à escuridão e encontrar prata, ouro e safiras."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_28": [
+      {
+        "id": "post-jo28-onde-esta-a-sabedoria",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Um Hino à Sabedoria",
+        "ref": "Jó 28.1–28 · ONBV",
+        "badge": "Jó 28 · Uz · O Caminho da Sabedoria",
+        "image": "assets/media/jo_28/jo28_onde_esta_a_sabedoria_post.jpg",
+        "mediaHint": "Mineiros descendo por cordas num poço escuro com lamparinas, enquanto na superfície Jó olha para o alto em contemplação.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 1136,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mas onde encontrar a sabedoria? O abismo diz: não está em mim. Não se compra com ouro fino nem se pesa em prata. Deus é que conhece o seu caminho. E ele diz a todos: "
+          },
+          {
+            "type": "term",
+            "key": "temorDoSenhor",
+            "value": "O temor do Senhor é a sabedoria"
+          },
+          {
+            "type": "text",
+            "value": "; afastar-se do mal é entendimento. Foi isso que eu aprendi."
+          }
+        ],
+        "verse": {
+          "id": "jo-28-1-28",
+          "ref": "Jó 28.1–28",
+          "book": "jo",
+          "chapter": 28,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.28.NVI"
+        },
+        "contextNote": "A frase final (Jó 28.28) retoma exatamente o caráter de Jó apresentado no começo (1.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo28-1",
+      "eraId": "jo_28",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 29",
+      "nextReelId": "reel-jo29-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_28/videos/jo28_onde_esta_a_sabedoria_reel.mp4",
+      "posterAsset": "assets/media/jo_28/jo28_onde_esta_a_sabedoria_post.jpg",
+      "mediaHint": "Mineiros descendo por cordas num poço escuro com lamparinas, enquanto na superfície Jó olha para o alto em contemplação.",
+      "durationLabel": "0:34",
+      "likes": 1238,
+      "caption": "Os homens cavam fundo atrás de ouro. Mas eu pergunto: onde está a sabedoria?",
+      "subtitle": "“O temor do Senhor é a sabedoria” — Jó 28.28",
+      "ref": "Jó 28.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

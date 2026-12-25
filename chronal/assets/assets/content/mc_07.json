@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "marcos7": {
+      "word": "Efatá!",
+      "characterId": "pedro",
+      "question": "O que torna alguém impuro?",
+      "characterAnswer": "Eu cresci achando que eram as mãos sujas e a comida proibida. Ele ensinou que a impureza sai de dentro, do coração. Isso mudou o meu jeito de olhar a lei.",
+      "appNote": "Efatá é aramaico. 7.19 explica que, com esse ensino, Jesus declarou puros todos os alimentos, o que Pedro entenderia depois (At 10.15).",
+      "ref": "Mc 7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_07",
+      "title": "Efatá!",
+      "ref": "Mc 7.1–37",
+      "state": "playable",
+      "description": "Fariseus e mestres da lei reclamam que os discípulos comem sem lavar as mãos. Jesus cita Isaías: este povo me honra com os lábios. O que torna alguém impuro sai do coração. Na região de Tiro, uma mulher pede pela filha e responde que até os cachorrinhos comem as migalhas das crianças. Na Decápolis, ele põe os dedos nos ouvidos de um surdo e diz: Efatá, abra-se!",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "mulher_cananeia"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_07": [
+      {
+        "id": "st-mc07-1",
+        "characterId": "pedro",
+        "time": "Na Decápolis",
+        "image": "assets/media/mc_07/mc07_marcos_7_post.jpg",
+        "mediaHint": "Jesus afastado da multidão com um homem surdo, olhando para o céu com os dedos nos ouvidos dele.",
+        "ref": "Mc 7.1–37 · ONBV",
+        "caption": "Eu vi um surdo ouvir de novo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_07": [
+      {
+        "id": "post-mc07-marcos-7",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Na Decápolis",
+        "ref": "Mc 7.1–37 · ONBV",
+        "badge": "Marcos 7 · Decápolis · Abra-se",
+        "image": "assets/media/mc_07/mc07_marcos_7_post.jpg",
+        "mediaHint": "Jesus afastado da multidão com um homem surdo, olhando para o céu com os dedos nos ouvidos dele.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi ele levar o homem para longe da multidão, olhar para o céu e dizer: "
+          },
+          {
+            "type": "term",
+            "key": "marcos7",
+            "value": "Efatá!"
+          },
+          {
+            "type": "text",
+            "value": " O povo dizia que tudo o que ele faz é maravilhoso."
+          }
+        ],
+        "verse": {
+          "id": "mc-07-1-37",
+          "ref": "Marcos 7.1–37",
+          "book": "mc",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.7.NVI"
+        },
+        "contextNote": "A mulher da região de Tiro é a mesma de Mt 15.22; Marcos a chama de siro-fenícia (7.26).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc07-1",
+      "eraId": "mc_07",
+      "seriesTitle": "Marcos · O Servo na Galileia",
+      "nextLabel": "Ir para Mc 8",
+      "nextReelId": "reel-mc08-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mc_07/videos/mc07_marcos_7_reel.mp4",
+      "posterAsset": "assets/media/mc_07/mc07_marcos_7_post.jpg",
+      "mediaHint": "Jesus afastado da multidão com um homem surdo, olhando para o céu com os dedos nos ouvidos dele.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Eu vi ele dizer: Efatá! E os ouvidos se abriram.",
+      "subtitle": "“Tudo o que ele faz é maravilhoso” — Mc 7.37",
+      "ref": "Mc 7.1–37 · ONBV",
+      "comments": []
+    }
+  ]
+}

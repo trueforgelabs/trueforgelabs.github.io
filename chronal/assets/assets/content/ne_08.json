@@ -1,0 +1,119 @@
+{
+  "characters": {},
+  "terms": {
+    "alegriaDoSenhor": {
+      "word": "a alegria do Senhor é a força de vocês",
+      "characterId": "esdras",
+      "question": "Por que o povo chorou ao ouvir a Lei, e por que vocês mandaram parar?",
+      "characterAnswer": "Choraram porque viram o quanto tinham se afastado. Mas aquele era um dia de festa ao Senhor. O arrependimento é verdadeiro, mas a palavra de Deus não foi dada para esmagar, e sim para trazer de volta à alegria.",
+      "appNote": "No dia seguinte, ao lerem sobre a festa dos Tabernáculos, o povo construiu tendas e celebrou como não se fazia desde Josué, filho de Num (Ne 8.14–17).",
+      "ref": "Ne 8.1–12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ne_08",
+      "title": "A Alegria do Senhor é a Força",
+      "ref": "Ne 8.1–18",
+      "state": "playable",
+      "description": "No sétimo mês, o povo se reúne na praça diante da porta das Águas e pede a Esdras que leia o Livro da Lei. Ele lê do amanhecer ao meio-dia, num estrado de madeira, e os levitas explicam o sentido. O povo chora ao ouvir a Lei, mas Neemias e Esdras dizem: não chorem, a alegria do Senhor é a força de vocês. Celebram a festa dos Tabernáculos.",
+      "avatars": [
+        "esdras",
+        "neemias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ne_08": [
+      {
+        "id": "st-ne08-1",
+        "characterId": "esdras",
+        "time": "Praça da Porta das Águas · Primeiro Dia do Sétimo Mês",
+        "image": "assets/media/ne_08/ne08_alegria_do_senhor_post.jpg",
+        "mediaHint": "Esdras num estrado de madeira alto abrindo um grande rolo da Lei diante de uma multidão que se levanta, com levitas espalhados explicando o texto a grupos de famílias.",
+        "ref": "Ne 8.1–18 · ONBV",
+        "caption": "O povo me pediu que trouxesse o Livro da Lei de Moisés. Subi ao estrado de madeira e, quando abri o livro, todos se levantaram."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ne_08": [
+      {
+        "id": "post-ne08-alegria-do-senhor",
+        "type": "image",
+        "characterId": "esdras",
+        "time": "Praça da Porta das Águas · Primeiro Dia do Sétimo Mês",
+        "ref": "Ne 8.1–18 · ONBV",
+        "badge": "Neemias 8 · Jerusalém · A Lei Lida ao Povo",
+        "image": "assets/media/ne_08/ne08_alegria_do_senhor_post.jpg",
+        "mediaHint": "Esdras num estrado de madeira alto abrindo um grande rolo da Lei diante de uma multidão que se levanta, com levitas espalhados explicando o texto a grupos de famílias.",
+        "featuredCharacters": [
+          "esdras",
+          "neemias"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Li do amanhecer até o meio-dia, e os levitas explicavam o sentido para que todos entendessem. O povo chorou ao ouvir a Lei. "
+          },
+          {
+            "type": "mention",
+            "characterId": "neemias",
+            "value": "@neemias.governador"
+          },
+          {
+            "type": "text",
+            "value": " e eu dissemos: não chorem! Hoje é dia santo. Comam, bebam e repartam com quem não tem, porque "
+          },
+          {
+            "type": "term",
+            "key": "alegriaDoSenhor",
+            "value": "a alegria do Senhor é a força de vocês"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ne-08-1-18",
+          "ref": "Neemias 8.1–18",
+          "book": "ne",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NEH.8.NVI"
+        },
+        "contextNote": "Os levitas 'liam e explicavam o sentido', talvez também traduzindo para o aramaico falado pelo povo (Ne 8.8).",
+        "comments": [
+          {
+            "characterId": "neemias",
+            "role": "Governador de Judá",
+            "text": "Hoje é um dia consagrado ao Senhor. Não fiquem tristes!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ne08-1",
+      "eraId": "ne_08",
+      "seriesTitle": "Neemias · O Povo",
+      "nextLabel": "Ir para Ne 9",
+      "nextReelId": "reel-ne09-1",
+      "characterId": "esdras",
+      "videoAsset": "assets/media/ne_08/videos/ne08_alegria_do_senhor_reel.mp4",
+      "posterAsset": "assets/media/ne_08/ne08_alegria_do_senhor_post.jpg",
+      "mediaHint": "Esdras num estrado de madeira alto abrindo um grande rolo da Lei diante de uma multidão que se levanta, com levitas espalhados explicando o texto a grupos de famílias.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "O povo chorou ao ouvir a Lei. Respondemos: a alegria do Senhor é a força de vocês!",
+      "subtitle": "“a alegria do Senhor é a força de vocês” — Ne 8.10",
+      "ref": "Ne 8.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

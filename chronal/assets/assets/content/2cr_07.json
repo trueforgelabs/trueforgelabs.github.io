@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "seMeuPovo": {
+      "word": "se o meu povo se humilhar, orar, me procurar e se arrepender",
+      "characterId": "salomao",
+      "question": "O que a promessa da noite exigia do povo?",
+      "characterAnswer": "Quatro atitudes: humildade, oração, busca do Senhor e mudança de vida. O templo era o lugar da oração, mas o perdão dependia de um coração que voltasse para Deus.",
+      "appNote": "2 Cr 7.14 é o centro teológico de Crônicas: ao longo do livro, reis que se humilham são restaurados (Roboão, Ezequias, Manassés) e os que se recusam caem.",
+      "ref": "2 Cr 7.12–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_07",
+      "title": "Se o Meu Povo se Humilhar",
+      "ref": "2 Cr 7.1–22",
+      "state": "playable",
+      "description": "Quando Salomão termina de orar, desce fogo do céu e consome os sacrifícios, e a glória do Senhor enche o templo. O povo se prostra: ele é bom; o seu amor dura para sempre. A festa dura catorze dias. Depois, o Senhor aparece a Salomão de noite e promete ouvir o povo que se humilhar e orar.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_07": [
+      {
+        "id": "st-2cr07-1",
+        "characterId": "salomao",
+        "time": "Noite após a Festa · Palácio",
+        "image": "assets/media/2cr_07/2cr07_se_meu_povo_post.jpg",
+        "mediaHint": "O pátio do templo à noite, com o fogo do céu ainda ardendo sobre o altar, e Salomão sozinho no palácio olhando para o templo iluminado.",
+        "ref": "2 Cr 7.1–22 · ONBV",
+        "caption": "Quando terminei a oração, desceu fogo do céu e queimou os sacrifícios. O povo caiu com o rosto em terra."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_07": [
+      {
+        "id": "post-2cr07-se-meu-povo",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Noite após a Festa · Palácio",
+        "ref": "2 Cr 7.1–22 · ONBV",
+        "badge": "2 Crônicas 7 · Jerusalém · Eu Ouvirei",
+        "image": "assets/media/2cr_07/2cr07_se_meu_povo_post.jpg",
+        "mediaHint": "O pátio do templo à noite, com o fogo do céu ainda ardendo sobre o altar, e Salomão sozinho no palácio olhando para o templo iluminado.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois da festa, o Senhor me apareceu de noite: escolhi este lugar. Se eu fechar o céu e não houver chuva, "
+          },
+          {
+            "type": "term",
+            "key": "seMeuPovo",
+            "value": "se o meu povo se humilhar, orar, me procurar e se arrepender"
+          },
+          {
+            "type": "text",
+            "value": ", eu ouvirei do céu, perdoarei os seus pecados e sararei a sua terra. Mas, se vocês me abandonarem, este templo será motivo de espanto."
+          }
+        ],
+        "verse": {
+          "id": "2cr-07-1-22",
+          "ref": "2 Crônicas 7.1–22",
+          "book": "2cr",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.7.NVI"
+        },
+        "contextNote": "A festa da dedicação e a festa das Tendas duram catorze dias, e o povo volta para casa alegre (2 Cr 7.8–10).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr07-1",
+      "eraId": "2cr_07",
+      "seriesTitle": "2 Crônicas · O Templo de Salomão",
+      "nextLabel": "Ir para 2 Cr 8",
+      "nextReelId": "reel-2cr08-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/2cr_07/videos/2cr07_se_meu_povo_reel.mp4",
+      "posterAsset": "assets/media/2cr_07/2cr07_se_meu_povo_post.jpg",
+      "mediaHint": "O pátio do templo à noite, com o fogo do céu ainda ardendo sobre o altar, e Salomão sozinho no palácio olhando para o templo iluminado.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Se o meu povo se humilhar e orar, eu ouvirei e sararei a sua terra.",
+      "subtitle": "“se o meu povo se humilhar e orar” — 2 Cr 7.14",
+      "ref": "2 Cr 7.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

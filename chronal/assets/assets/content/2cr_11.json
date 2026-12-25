@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "osQueBuscavam": {
+      "word": "todos os que queriam adorar o Senhor com liberdade",
+      "characterId": "roboao",
+      "question": "Por que tanta gente do norte foi para Judá?",
+      "characterAnswer": "Porque Jeroboão fechou o caminho para o templo e inventou outro culto. Quem queria adorar o Senhor como ele mandou deixou terras e pastagens para trás. Judá ficou mais forte por causa desses fiéis.",
+      "appNote": "Os novos sacerdotes de Jeroboão levam o povo a adorar ídolos de bodes e de bezerros (2 Cr 11.15). Relato paralelo do impedimento de Semaías em 1 Rs 12.21–24.",
+      "ref": "2 Cr 11.13–17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_11",
+      "title": "Os Fiéis Vêm para Jerusalém",
+      "ref": "2 Cr 11.1–23",
+      "state": "playable",
+      "description": "Roboão quer guerrear contra Israel, mas o profeta Semaías o impede: não lutem contra seus irmãos. Roboão fortifica cidades em Judá. Jeroboão expulsa os sacerdotes e levitas do norte, que vão para Judá, e com eles vêm de todas as tribos os que querem buscar o Senhor. Por três anos, Judá anda nos caminhos de Davi e Salomão.",
+      "avatars": [
+        "roboao",
+        "jeroboao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_11": [
+      {
+        "id": "st-2cr11-1",
+        "characterId": "roboao",
+        "time": "Cidades Fortificadas de Judá",
+        "image": "assets/media/2cr_11/2cr11_levitas_para_juda_post.jpg",
+        "mediaHint": "Famílias de levitas com rebanhos e carroças cruzando a fronteira do norte rumo a Jerusalém, enquanto Roboão inspeciona as muralhas de uma cidade fortificada.",
+        "ref": "2 Cr 11.1–23 · ONBV",
+        "caption": "Reuni cento e oitenta mil soldados para recuperar o reino. O profeta Semaías veio: não lutem contra seus irmãos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_11": [
+      {
+        "id": "post-2cr11-levitas-para-juda",
+        "type": "image",
+        "characterId": "roboao",
+        "time": "Cidades Fortificadas de Judá",
+        "ref": "2 Cr 11.1–23 · ONBV",
+        "badge": "2 Crônicas 11 · Judá · Os que Buscavam o Senhor",
+        "image": "assets/media/2cr_11/2cr11_levitas_para_juda_post.jpg",
+        "mediaHint": "Famílias de levitas com rebanhos e carroças cruzando a fronteira do norte rumo a Jerusalém, enquanto Roboão inspeciona as muralhas de uma cidade fortificada.",
+        "featuredCharacters": [
+          "roboao"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Voltei para casa obedecendo à palavra do Senhor. Jeroboão expulsou os sacerdotes e levitas do norte e nomeou sacerdotes para os bezerros que fez. Eles deixaram as suas terras e vieram para Judá, e com eles "
+          },
+          {
+            "type": "term",
+            "key": "osQueBuscavam",
+            "value": "todos os que queriam adorar o Senhor com liberdade"
+          },
+          {
+            "type": "text",
+            "value": ". Por três anos o meu reino foi forte."
+          }
+        ],
+        "verse": {
+          "id": "2cr-11-1-23",
+          "ref": "2 Crônicas 11.1–23",
+          "book": "2cr",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.11.NVI"
+        },
+        "contextNote": "Roboão teve dezoito esposas e sessenta concubinas, e escolheu Abias como seu sucessor (2 Cr 11.21–22).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr11-1",
+      "eraId": "2cr_11",
+      "seriesTitle": "2 Crônicas · O Reino de Judá",
+      "nextLabel": "Ir para 2 Cr 12",
+      "nextReelId": "reel-2cr12-1",
+      "characterId": "roboao",
+      "videoAsset": "assets/media/2cr_11/videos/2cr11_levitas_para_juda_reel.mp4",
+      "posterAsset": "assets/media/2cr_11/2cr11_levitas_para_juda_post.jpg",
+      "mediaHint": "Famílias de levitas com rebanhos e carroças cruzando a fronteira do norte rumo a Jerusalém, enquanto Roboão inspeciona as muralhas de uma cidade fortificada.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Os fiéis do norte deixaram suas terras e vieram ao meu reino para adorar o Senhor.",
+      "subtitle": "“aqueles que desejavam adorar com toda a liberdade o Senhor” — 2 Cr 11.16",
+      "ref": "2 Cr 11.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

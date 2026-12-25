@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "atos14": {
+      "word": "Nós somos simplesmente seres humanos como vocês!",
+      "characterId": "barnabe",
+      "question": "Como a multidão mudou tão rápido?",
+      "characterAnswer": "Judeus de Antioquia e Icônio chegaram e mudaram o ânimo do povo. Os mesmos que queriam nos adorar apedrejaram Paulo. Eu vi os discípulos ao redor dele, e ele se levantou e voltou para a cidade.",
+      "appNote": "Júpiter era o chefe dos deuses romanos e Mercúrio o seu mensageiro; por isso chamaram Paulo, o principal orador, de Mercúrio (14.12).",
+      "ref": "At 14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_14",
+      "title": "Somos Seres Humanos como Vocês",
+      "ref": "At 14.1–28",
+      "state": "playable",
+      "description": "Em Icônio, muitos creem, mas há ameaças, e eles fogem para Listra e Derbe. Em Listra, Paulo cura um homem aleijado de nascença, e a multidão grita que os deuses desceram: chamam Barnabé de Júpiter e Paulo de Mercúrio, e o sacerdote traz bois para sacrificar. Eles rasgam as roupas e anunciam o Deus vivo. Depois, judeus de outras cidades apedrejam Paulo e o deixam como morto, mas ele se levanta. Eles voltam fortalecendo as igrejas e contam em Antioquia como Deus abriu aos gentios a porta da fé.",
+      "avatars": [
+        "barnabe",
+        "paulo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_14": [
+      {
+        "id": "st-at14-1",
+        "characterId": "barnabe",
+        "time": "Em Listra",
+        "image": "assets/media/at_14/at14_atos_14_post.jpg",
+        "mediaHint": "Um sacerdote pagão com bois enfeitados de flores diante dos portões de uma cidade, enquanto dois viajantes rasgam as roupas.",
+        "ref": "At 14.1–28 · ONBV",
+        "caption": "Eu fui chamado de Júpiter."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_14": [
+      {
+        "id": "post-at14-atos-14",
+        "type": "image",
+        "characterId": "barnabe",
+        "time": "Em Listra",
+        "ref": "At 14.1–28 · ONBV",
+        "badge": "Atos 14 · Listra · Os Deuses que Não Eram",
+        "image": "assets/media/at_14/at14_atos_14_post.jpg",
+        "mediaHint": "Um sacerdote pagão com bois enfeitados de flores diante dos portões de uma cidade, enquanto dois viajantes rasgam as roupas.",
+        "featuredCharacters": [
+          "barnabe"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O povo de Listra me chamou de Júpiter e queria nos oferecer bois. Paulo e eu rasgamos as roupas e gritamos: "
+          },
+          {
+            "type": "term",
+            "key": "atos14",
+            "value": "Nós somos simplesmente seres humanos como vocês!"
+          }
+        ],
+        "verse": {
+          "id": "at-14-1-28",
+          "ref": "Atos 14.1–28",
+          "book": "at",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.14.NVI"
+        },
+        "contextNote": "No caminho de volta, eles lembravam que é preciso entrar no Reino de Deus através de muitos sofrimentos (14.22).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at14-1",
+      "eraId": "at_14",
+      "seriesTitle": "Atos · As Viagens de Paulo",
+      "nextLabel": "Ir para At 15",
+      "nextReelId": "reel-at15-1",
+      "characterId": "barnabe",
+      "videoAsset": "assets/media/at_14/videos/at14_atos_14_reel.mp4",
+      "posterAsset": "assets/media/at_14/at14_atos_14_post.jpg",
+      "mediaHint": "Um sacerdote pagão com bois enfeitados de flores diante dos portões de uma cidade, enquanto dois viajantes rasgam as roupas.",
+      "durationLabel": "0:36",
+      "likes": 1264,
+      "caption": "Eu gritei: somos seres humanos como vocês!",
+      "subtitle": "“Deus tinha aberto a porta da fé aos gentios” — At 14.27",
+      "ref": "At 14.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

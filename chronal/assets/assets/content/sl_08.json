@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo8": {
+      "word": "por que Deus dá tanta atenção ao homem?",
+      "characterId": "davi",
+      "question": "O que mais impressionou você ao olhar o céu?",
+      "characterAnswer": "A distância. Eu era tão pequeno diante das estrelas! E, mesmo assim, o Criador de tudo se lembra de mim e me deu um lugar de honra na sua obra.",
+      "appNote": "Hb 2.6–9 aplica o Sl 8 a Jesus, e Jesus cita 8.2 em Mt 21.16 quando as crianças o louvam no templo. Compare com a pergunta amarga de Jó 7.17.",
+      "ref": "Sl 8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_08",
+      "title": "Que é o Homem?",
+      "ref": "Sl 8.1–9",
+      "state": "playable",
+      "description": "Davi contempla a glória de Deus em toda a terra. Olhando os céus, a lua e as estrelas, pergunta por que Deus se importa com o homem. Mesmo assim, Deus o coroou de glória e lhe deu domínio sobre as obras das suas mãos.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_08": [
+      {
+        "id": "st-sl08-1",
+        "characterId": "davi",
+        "time": "Uma Noite Estrelada",
+        "image": "assets/media/sl_08/sl08_salmo_8_post.jpg",
+        "mediaHint": "O jovem Davi pastor deitado na relva à noite, olhando um céu cheio de estrelas e a lua, com as ovelhas dormindo ao redor.",
+        "ref": "Sl 8.1–9 · ONBV",
+        "caption": "Quando eu olho para os céus que o Senhor criou, a lua e as estrelas, fico admirado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_08": [
+      {
+        "id": "post-sl08-salmo-8",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Uma Noite Estrelada",
+        "ref": "Sl 8.1–9 · ONBV",
+        "badge": "Salmos 8 · Salmo de Davi · A Glória na Criação",
+        "image": "assets/media/sl_08/sl08_salmo_8_post.jpg",
+        "mediaHint": "O jovem Davi pastor deitado na relva à noite, olhando um céu cheio de estrelas e a lua, com as ovelhas dormindo ao redor.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ó Senhor, nosso Senhor, como o seu nome é glorioso em toda a terra! Quando eu vejo a lua e as estrelas, "
+          },
+          {
+            "type": "term",
+            "key": "salmo8",
+            "value": "por que Deus dá tanta atenção ao homem?"
+          },
+          {
+            "type": "text",
+            "value": " Mesmo assim, o Senhor o coroou de glória e honra."
+          }
+        ],
+        "verse": {
+          "id": "sl-08-1-9",
+          "ref": "Salmos 8.1–9",
+          "book": "sl",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.8.NVI"
+        },
+        "contextNote": "O salmo começa e termina com o mesmo refrão (Sl 8.1, 9).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl08-1",
+      "eraId": "sl_08",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 9",
+      "nextReelId": "reel-sl09-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_08/videos/sl08_salmo_8_reel.mp4",
+      "posterAsset": "assets/media/sl_08/sl08_salmo_8_post.jpg",
+      "mediaHint": "O jovem Davi pastor deitado na relva à noite, olhando um céu cheio de estrelas e a lua, com as ovelhas dormindo ao redor.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Diante das estrelas eu pergunto: por que Deus se importa tanto conosco?",
+      "subtitle": "“por que Deus dá tanta atenção ao homem?” — Sl 8.4",
+      "ref": "Sl 8.1–9 · ONBV",
+      "comments": []
+    }
+  ]
+}

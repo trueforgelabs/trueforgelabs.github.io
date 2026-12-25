@@ -1,0 +1,107 @@
+{
+  "characters": {},
+  "terms": {
+    "romanos9": {
+      "word": "Meu coração está abatido dentro de mim",
+      "characterId": "paulo",
+      "question": "Deus foi injusto?",
+      "characterAnswer": "Claro que não. Eu aprendi que a misericórdia não se compra com esforço. Deus a dá a quem ele quer, e eu mesmo a recebi sem merecer.",
+      "appNote": "Paulo usa a imagem do oleiro e do barro, conhecida dos profetas (Is 29.16; Jr 18.6), em 9.20–21.",
+      "ref": "Rm 9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_09",
+      "title": "Meu Coração Está Abatido",
+      "ref": "Rm 9.1–33",
+      "state": "playable",
+      "description": "Paulo sofre por Israel, o seu povo, a quem pertencem a adoção, as alianças, a Lei e as promessas. Nem todos os descendentes de Israel são Israel: Deus escolheu Isaque e Jacó. A misericórdia depende de Deus, que a dá a quem ele quer. O oleiro tem direito sobre o barro. Os gentios alcançaram a justiça pela fé, enquanto Israel tropeçou na pedra.",
+      "avatars": [
+        "paulo",
+        "jesus",
+        "isaque",
+        "jaco",
+        "esau",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_09": [
+      {
+        "id": "st-rm09-1",
+        "characterId": "paulo",
+        "time": "Pelo Meu Povo",
+        "image": "assets/media/rm_09/rm09_romanos_9_post.jpg",
+        "mediaHint": "Um homem de pé no alto de uma colina olhando uma cidade de muralhas ao longe, com o rosto marcado de tristeza.",
+        "ref": "Rm 9.1–33 · ONBV",
+        "caption": "Eu daria tudo pelo meu povo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_09": [
+      {
+        "id": "post-rm09-romanos-9",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Pelo Meu Povo",
+        "ref": "Rm 9.1–33 · ONBV",
+        "badge": "Romanos 9 · Roma · Israel",
+        "image": "assets/media/rm_09/rm09_romanos_9_post.jpg",
+        "mediaHint": "Um homem de pé no alto de uma colina olhando uma cidade de muralhas ao longe, com o rosto marcado de tristeza.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu sou israelita, da família de Benjamim. Quando penso no meu povo, "
+          },
+          {
+            "type": "term",
+            "key": "romanos9",
+            "value": "Meu coração está abatido dentro de mim"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-09-1-33",
+          "ref": "Romanos 9.1–33",
+          "book": "rm",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.9.NVI"
+        },
+        "contextNote": "9.3: Paulo diz que aceitaria ser condenado se isso salvasse o seu povo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm09-1",
+      "eraId": "rm_09",
+      "seriesTitle": "Romanos · O Mistério de Israel",
+      "nextLabel": "Ir para Rm 10",
+      "nextReelId": "reel-rm10-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/rm_09/videos/rm09_romanos_9_reel.mp4",
+      "posterAsset": "assets/media/rm_09/rm09_romanos_9_post.jpg",
+      "mediaHint": "Um homem de pé no alto de uma colina olhando uma cidade de muralhas ao longe, com o rosto marcado de tristeza.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Eu aprendi: Deus tem misericórdia de quem ele quer ter.",
+      "subtitle": "“Deus tem misericórdia de quem ele quer ter” — Rm 9.16",
+      "ref": "Rm 9.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

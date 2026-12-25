@@ -1,0 +1,120 @@
+{
+  "characters": {},
+  "terms": {
+    "sejamosFortes": {
+      "word": "Coragem! Temos de lutar como homens valentes hoje",
+      "characterId": "joabe",
+      "question": "Por que a guerra com Amom começou com barbas raspadas?",
+      "characterAnswer": "O rei mandou mensageiros para consolar Hanum pela morte do pai. Os conselheiros dele disseram que eram espiões, e ele raspou metade da barba deles e cortou as roupas até a cintura. Era a maior humilhação possível para um homem de Israel — e uma declaração de guerra.",
+      "appNote": "Davi manda os mensageiros esperarem em Jericó até a barba crescer (2 Sm 10.5). Esta guerra com Amom é o pano de fundo de 2 Sm 11–12.",
+      "ref": "2 Sm 10.4–12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_10",
+      "title": "A Humilhação dos Mensageiros",
+      "ref": "2 Sm 10.1–19",
+      "state": "playable",
+      "description": "Davi envia condolências ao novo rei de Amom, Hanum, que humilha os mensageiros raspando metade da barba e cortando suas roupas. Amom contrata os arameus. Joabe e Abisai dividem o exército e vencem; os arameus se submetem a Israel.",
+      "avatars": [
+        "joabe",
+        "abisai",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_10": [
+      {
+        "id": "st-2sm10-1",
+        "characterId": "joabe",
+        "time": "Portas de Rabá · Campo de Batalha",
+        "image": "assets/media/2sm_10/2sm10_guerra_amom_post.jpg",
+        "mediaHint": "Joabe e Abisai lado a lado diante de dois exércitos inimigos, os arameus de um lado e os amonitas à porta de Rabá do outro, com Joabe apontando a direção para o irmão.",
+        "ref": "2 Sm 10.1–19 · ONBV",
+        "caption": "Ficamos cercados: arameus atrás, amonitas na frente. Dividi o exército e entreguei metade ao meu irmão Abisai."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_10": [
+      {
+        "id": "post-2sm10-guerra-amom",
+        "type": "image",
+        "characterId": "joabe",
+        "time": "Portas de Rabá · Campo de Batalha",
+        "ref": "2 Sm 10.1–19 · ONBV",
+        "badge": "2 Samuel 10 · Rabá · Sejamos Fortes",
+        "image": "assets/media/2sm_10/2sm10_guerra_amom_post.jpg",
+        "mediaHint": "Joabe e Abisai lado a lado diante de dois exércitos inimigos, os arameus de um lado e os amonitas à porta de Rabá do outro, com Joabe apontando a direção para o irmão.",
+        "featuredCharacters": [
+          "joabe",
+          "abisai"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Combinei com "
+          },
+          {
+            "type": "mention",
+            "characterId": "abisai",
+            "value": "@abisai.valente"
+          },
+          {
+            "type": "text",
+            "value": ": se os arameus forem fortes demais para mim, você me ajuda; se os amonitas forem fortes demais para você, eu vou ajudá-lo. "
+          },
+          {
+            "type": "term",
+            "key": "sejamosFortes",
+            "value": "Coragem! Temos de lutar como homens valentes hoje"
+          },
+          {
+            "type": "text",
+            "value": " Os arameus fugiram diante de mim, e os amonitas correram para dentro da cidade."
+          }
+        ],
+        "verse": {
+          "id": "2sm-10-1-19",
+          "ref": "2 Samuel 10.1–19",
+          "book": "2sm",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.10.NVI"
+        },
+        "contextNote": "A frase de Joabe 'seja feita a vontade do Senhor' (2 Sm 10.12) mostra que, apesar de sua dureza, ele também reconhecia o Senhor nas batalhas.",
+        "comments": [
+          {
+            "characterId": "abisai",
+            "role": "Irmão de Joabe",
+            "text": "Os amonitas fugiram de mim para dentro de Rabá. Na próxima primavera, voltaremos para terminar esta guerra."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm10-1",
+      "eraId": "2sm_10",
+      "seriesTitle": "2 Samuel · Guerra contra Amom",
+      "nextLabel": "Ir para 2 Sm 11",
+      "nextReelId": "reel-2sm11-1",
+      "characterId": "joabe",
+      "videoAsset": "assets/media/2sm_10/videos/2sm10_guerra_amom_reel.mp4",
+      "posterAsset": "assets/media/2sm_10/2sm10_guerra_amom_post.jpg",
+      "mediaHint": "Joabe e Abisai lado a lado diante de dois exércitos inimigos, os arameus de um lado e os amonitas à porta de Rabá do outro, com Joabe apontando a direção para o irmão.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Cercados pelos dois lados, combinamos: seja feita a vontade do Senhor!",
+      "subtitle": "“Seja feita a vontade do Senhor!” — 2 Sm 10.12",
+      "ref": "2 Sm 10.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

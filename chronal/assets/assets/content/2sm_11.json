@@ -1,0 +1,186 @@
+{
+  "characters": {
+    "bate_seba": {
+      "id": "bate_seba",
+      "name": "Bate-Seba",
+      "handle": "@bateseba",
+      "avatar": "assets/characters/bate_seba/avatar.jpg",
+      "sheetAsset": "assets/characters/bate_seba/sheet.jpg",
+      "status": "Mãe de Salomão",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2sm_11",
+      "bio": "Filha de Eliã e mulher de Urias, o heteu. Fui levada ao palácio pelo rei enquanto meu marido lutava em Rabá. Chorei Urias, perdi meu primeiro filho e recebi do Senhor Salomão.",
+      "lineage": "Filha de Eliã · Viúva de Urias"
+    },
+    "urias": {
+      "id": "urias",
+      "name": "Urias",
+      "handle": "@urias.heteu",
+      "avatar": "assets/characters/urias/avatar.jpg",
+      "sheetAsset": "assets/characters/urias/sheet.jpg",
+      "status": "Soldado leal até o fim",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2sm_11",
+      "bio": "Heteu, um dos valentes de Davi. Enquanto a arca e Israel estavam em tendas no campo de batalha, eu não podia ir para casa comer, beber e deitar com minha mulher.",
+      "lineage": "Heteu · Valentes de Davi"
+    },
+    "elia": {
+      "id": "elia",
+      "name": "Eliã",
+      "handle": "@elia.juda",
+      "avatar": "assets/characters/elia/avatar.jpg",
+      "sheetAsset": "assets/characters/elia/sheet.jpg",
+      "status": "Pai de Bate-Seba · 2 Sm 11",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2sm_11",
+      "bio": "Pai de Bate-Seba e um dos valentes de Davi, filho de Aitofel de Gilo.",
+      "lineage": "Pai de Bate-Seba (2 Sm 11.3; 23.34)"
+    }
+  },
+  "terms": {
+    "cartaDeUrias": {
+      "word": "carta",
+      "characterId": "criacao",
+      "question": "O que dizia a carta que Urias levou a Joabe?",
+      "characterAnswer": "Ponham Urias na frente da batalha, onde a luta for mais dura, e retirem-se, para que ele seja ferido e morra. O homem mais leal do exército carregou nas próprias mãos a ordem da sua morte. Quando o luto terminou, o rei tomou Bate-Seba como esposa — mas o que Davi fez desagradou ao Senhor.",
+      "appNote": "Urias, um estrangeiro heteu, demonstra mais fidelidade à aliança e ao exército de Israel do que o próprio rei (2 Sm 11.11). Ele é citado entre os 'valentes de Davi' (2 Sm 23.39).",
+      "ref": "2 Sm 11.14–15, 27 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_11",
+      "title": "Do Terraço do Palácio",
+      "ref": "2 Sm 11.1–27",
+      "state": "playable",
+      "description": "Na primavera em que os reis saem para a guerra, Davi fica em Jerusalém. Do terraço, vê Bate-Seba, mulher de Urias, manda buscá-la e ela engravida. Davi tenta encobrir o pecado; Urias se recusa a ir para casa enquanto o exército está em campo. Davi manda Joabe colocá-lo onde morrerá.",
+      "avatars": [
+        "davi",
+        "bate_seba",
+        "urias",
+        "joabe",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_11": [
+      {
+        "id": "st-2sm11-1",
+        "characterId": "urias",
+        "time": "Jerusalém e Cerco de Rabá",
+        "image": "assets/media/2sm_11/2sm11_terraco_palacio_post.jpg",
+        "mediaHint": "Ilustração sóbria: o palácio de Davi ao entardecer visto de longe, com o rei sozinho no terraço, enquanto em primeiro plano Urias dorme no chão à porta do palácio com os servos do rei.",
+        "ref": "2 Sm 11.1–27 · ONBV",
+        "caption": "O rei mandou me chamar de Rabá e insistiu para eu ir para casa. Como eu poderia comer, beber e deitar com minha mulher, se a arca e meus companheiros estão em tendas no campo? Dormi à porta do palácio."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_11": [
+      {
+        "id": "post-2sm11-terraco-palacio",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Jerusalém e Cerco de Rabá",
+        "ref": "2 Sm 11.1–27 · ONBV",
+        "badge": "2 Samuel 11 · A Queda do Rei · Urias, o Leal",
+        "image": "assets/media/2sm_11/2sm11_terraco_palacio_post.jpg",
+        "mediaHint": "Ilustração sóbria: o palácio de Davi ao entardecer visto de longe, com o rei sozinho no terraço, enquanto em primeiro plano Urias dorme no chão à porta do palácio com os servos do rei.",
+        "featuredCharacters": [
+          "davi",
+          "bate_seba",
+          "urias"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na primavera, quando os reis saem para a guerra, "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " ficou em Jerusalém. Ele mandou buscar "
+          },
+          {
+            "type": "mention",
+            "characterId": "bate_seba",
+            "value": "@bateseba"
+          },
+          {
+            "type": "text",
+            "value": ", mulher de "
+          },
+          {
+            "type": "mention",
+            "characterId": "urias",
+            "value": "@urias.heteu"
+          },
+          {
+            "type": "text",
+            "value": ", e depois tentou encobrir o que fez. Como Urias se recusou a ir para casa, o rei escreveu uma "
+          },
+          {
+            "type": "term",
+            "key": "cartaDeUrias",
+            "value": "carta"
+          },
+          {
+            "type": "text",
+            "value": " para Joabe — e o próprio Urias a levou."
+          }
+        ],
+        "verse": {
+          "id": "2sm-11-1-27",
+          "ref": "2 Samuel 11.1–27",
+          "book": "2sm",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.11.NVI"
+        },
+        "contextNote": "2 Sm 11.1 abre com o contraste: era o tempo em que os reis saíam para a guerra, 'mas Davi ficou em Jerusalém'. O Salmo 51 é tradicionalmente associado a este episódio.",
+        "comments": [
+          {
+            "characterId": "urias",
+            "role": "Valente de Davi",
+            "text": "A arca, Israel e Judá estão em tendas, e o meu comandante Joabe está acampado no campo aberto. Juro pela sua vida que não farei isso!"
+          },
+          {
+            "characterId": "joabe",
+            "role": "Comandante do exército",
+            "text": "Coloquei Urias onde eu sabia que estavam os homens mais valentes do inimigo. Mandei avisar o rei: Urias, o heteu, também morreu."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm11-1",
+      "eraId": "2sm_11",
+      "seriesTitle": "2 Samuel · Bate-Seba e Natã",
+      "nextLabel": "Ir para 2 Sm 12",
+      "nextReelId": "reel-2sm12-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/2sm_11/videos/2sm11_terraco_palacio_reel.mp4",
+      "posterAsset": "assets/media/2sm_11/2sm11_terraco_palacio_post.jpg",
+      "mediaHint": "Ilustração sóbria: o palácio de Davi ao entardecer visto de longe, com o rei sozinho no terraço, enquanto em primeiro plano Urias dorme no chão à porta do palácio com os servos do rei.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "O rei ficou em Jerusalém na época da guerra — e a queda começou no terraço.",
+      "subtitle": "“Mas o procedimento de Davi desagradou a Deus.” — 2 Sm 11.27",
+      "ref": "2 Sm 11.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

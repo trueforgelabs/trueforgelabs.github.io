@@ -1,0 +1,162 @@
+{
+  "characters": {},
+  "terms": {
+    "anoDoJubileu": {
+      "word": "Ano do Jubileu — liberdade por toda a terra!",
+      "characterId": "moises",
+      "question": "O que acontecia a cada cinquenta anos quando tocava a trombeta do Jubileu?",
+      "characterAnswer": "No Dia da Expiação do quinquagésimo ano, o som do *yovel* (trombeta de chifre de carneiro) ecoava por todo o país proclamando LIBERDADE! A terra descansava, toda propriedade perdida por pobreza voltava de graça à família original, dívidas esmagadoras terminavam e todo israelita endividado voltava livre para os braços da sua família — impedindo a pobreza hereditária eterna!",
+      "appNote": "A frase de Levítico 25.10 (“Proclamem liberdade por toda a terra a todos os seus moradores!”) está gravada até hoje no famoso Sino da Liberdade (Liberty Bell) e inspira o discurso de Jesus em Nazaré em Lucas 4.18–19 (“o ano aceitável do Senhor”)!",
+      "ref": "Lv 25.8–17 · ONBV"
+    },
+    "aTerraEMinha": {
+      "word": "“A terra é minha; vocês são estrangeiros e peregrinos comigo”",
+      "characterId": "moises",
+      "question": "Qual o fundamento teológico que sustenta o Ano Sabático e o Jubileu?",
+      "characterAnswer": "O Senhor deixou bem claro: nenhum ser humano é dono absoluto e eterno da terra! Ele declara: “A terra é MINHA, e vocês são meus hóspedes e peregrinos!” E como fomos resgatados da escravidão do Egito, nenhum israelita pode ser tratado como mercadoria permanente — somos todos servos livres somente de Deus!",
+      "appNote": "E para quem perguntasse “O que comeremos no 7º ano sem plantar?”, Deus respondeu com promessa concreta em Lv 25.20–21: no 6º ano Ele mandaria uma colheita tripla suficiente para três anos inteiros!",
+      "ref": "Lv 25.18–24, 35–42 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_25",
+      "title": "O Ano do Jubileu · Liberdade por Toda a Terra",
+      "ref": "Lv 25.1–55",
+      "state": "playable",
+      "description": "O sistema econômico mais revolucionário da Antiguidade: a terra descansa no sétimo ano, e no quinquagésimo ano a trombeta do Jubileu devolve terras, cancela a pobreza eterna e liberta os servos!",
+      "avatars": [
+        "moises",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_25": [
+      {
+        "id": "st-lv25-1",
+        "characterId": "moises",
+        "time": "50º ano · Som da trombeta",
+        "image": "assets/media/lv_25/lv25_trombeta_jubileu_post.jpg",
+        "mediaHint": "Topo ensolarado de uma colina verde em Canaã: sacerdotes tocando longas trombetas de chifre de carneiro (shofar) enquanto abaixo famílias se abraçam chorando de alegria ao recuperarem suas terras ancestrais e liberdade no Ano do Jubileu.",
+        "ref": "Lv 25.1–24 · ONBV",
+        "caption": "No quinquagésimo ano, a trombeta do Jubileu ressoa por toda a terra proclamando liberdade: cada família volta à sua herança, porque “a terra é minha!”"
+      },
+      {
+        "id": "st-lv25-2",
+        "characterId": "moises",
+        "time": "Sinai · O Parente Resgatador",
+        "image": "assets/media/lv_25/lv25_resgatador_liberdade_post.jpg",
+        "mediaHint": "Cena afetuosa numa aldeia luminosa: um irmão mais próximo abraçando e amparando um parente empobrecido sem cobrar juros nem lucro, restaurando sua dignidade familiar.",
+        "ref": "Lv 25.25–55 · ONBV",
+        "caption": "Se o seu irmão empobrecer, sustente-o sem juros e sem lucro — pois Deus nos resgatou do Egito para nunca mais sermos escravos uns dos outros!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_25": [
+      {
+        "id": "post-lv25-sabatico-jubileu",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Monte Sinai · O 50º Ano",
+        "ref": "Lv 25.1–24 · ONBV",
+        "badge": "Levítico 25 · Parte 1/2 · Trombeta da Liberdade",
+        "image": "assets/media/lv_25/lv25_trombeta_jubileu_post.jpg",
+        "mediaHint": "Sacerdotes erguendo trombetas de chifre de carneiro sob céu dourado enquanto famílias inteiras se reencontram livres em campos descansados no Ano do Jubileu.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 1345,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No sétimo ano a própria terra guarda um sábado de descanso — e Deus garante colheita tripla no sexto ano para ninguém temer a escassez! E depois de sete ciclos de sete anos chega o "
+          },
+          {
+            "type": "term",
+            "key": "anoDoJubileu",
+            "value": "Ano do Jubileu — liberdade por toda a terra!"
+          },
+          {
+            "type": "text",
+            "value": " Toda terra arrendada volta à família original, porque "
+          },
+          {
+            "type": "term",
+            "key": "aTerraEMinha",
+            "value": "“A terra é minha; vocês são estrangeiros e peregrinos comigo”"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "lv-25-1-24",
+          "ref": "Levítico 25.1–24",
+          "book": "lv",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.25.NVI"
+        },
+        "contextNote": "O Jubileu combatia na raiz a concentração eterna de terras e a pobreza geracional: a cada 50 anos o sistema econômico recomeçava com justiça e esperança para todas as famílias!",
+        "comments": []
+      },
+      {
+        "id": "post-lv25-parente-resgatador",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Sem juros e sem opressão",
+        "ref": "Lv 25.25–55 · ONBV",
+        "badge": "Levítico 25 · Parte 2/2 · O Resgatador",
+        "image": "assets/media/lv_25/lv25_resgatador_liberdade_post.jpg",
+        "mediaHint": "Cena comunitária acolhedora de solidariedade: um parente resgatador estendendo a mão e entregando a escritura devolvida da terra ao irmão empobrecido sob a luz dourada do entardecer.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 968,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Se um irmão ou estrangeiro residente empobrecer, a lei chama o parente mais próximo — o *Go'el* (Resgatador) — para redimir sua terra ou sua liberdade, proibindo lucrar com juros sobre a necessidade alheia e exigindo que todo trabalhador endividado seja tratado com respeito até sair inteiramente livre no Jubileu!"
+          }
+        ],
+        "verse": {
+          "id": "lv-25-25-55",
+          "ref": "Levítico 25.25–55",
+          "book": "lv",
+          "chapter": 25,
+          "fromVerse": 25,
+          "toVerse": 55,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.25.NVI"
+        },
+        "contextNote": "O conceito de “Parente Resgatador” (*Go'el*) de Levítico 25 será o coração da bela história de Boaz e Rute — e o título mais afetuoso de Deus como nosso Redentor nos Salmos e em Isaías!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv25-1",
+      "eraId": "lv_25",
+      "seriesTitle": "Ano do Jubileu · Liberdade por Toda a Terra",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv25-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/lv_25/videos/lv25_trombeta_jubileu.mp4",
+      "posterAsset": "assets/media/lv_25/lv25_trombeta_jubileu_post.jpg",
+      "mediaHint": "Vídeo animado: o som triunfante das trombetas de chifre de carneiro ecoando sobre colinas verdes enquanto famílias celebram liberdade e recomeço no Ano do Jubileu.",
+      "durationLabel": "0:12",
+      "likes": 1280,
+      "caption": "A cada cinquenta anos, o som da trombeta do Jubileu cancela a pobreza eterna e proclama liberdade a todos!",
+      "subtitle": "“Proclamem liberdade por toda a terra a todos os seus moradores!” — Lv 25.10",
+      "ref": "Lv 25.8–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

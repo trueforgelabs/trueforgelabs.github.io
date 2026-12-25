@@ -1,0 +1,126 @@
+{
+  "characters": {
+    "abias": {
+      "id": "abias",
+      "name": "Abias",
+      "handle": "@abias.juda",
+      "avatar": "assets/characters/abias/avatar.jpg",
+      "sheetAsset": "assets/characters/abias/sheet.jpg",
+      "status": "Rei de Judá · 1 Rs 15; 2 Cr 13",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2cr_13",
+      "bio": "Filho de Roboão e neto de Salomão. Reinou três anos em Jerusalém e enfrentou o exército de Jeroboão no monte Zemaraim, clamando ao Senhor diante da emboscada.",
+      "lineage": "Filho de Roboão · Pai de Asa · Rei de Judá (1 Rs 15.1–8; 2 Cr 13; Mt 1.7)"
+    }
+  },
+  "terms": {
+    "deusDoNossoLado": {
+      "word": "Deus está do nosso lado; ele é nosso guia",
+      "characterId": "criacao",
+      "question": "Por que Judá venceu um exército duas vezes maior?",
+      "characterAnswer": "Porque confiou no Senhor, o Deus dos seus antepassados. Judá não era mais justo em tudo, mas, cercado, clamou ao Senhor. A vitória veio de quem eles chamaram.",
+      "appNote": "A 'aliança de sal' (2 Cr 13.5) indica uma aliança permanente (Nm 18.19). Jeroboão nunca mais recupera o poder e morre ferido pelo Senhor (13.20).",
+      "ref": "2 Cr 13.10–18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_13",
+      "title": "Deus Está do Nosso Lado",
+      "ref": "2 Cr 13.1–22",
+      "state": "playable",
+      "description": "Abias, filho de Roboão, enfrenta Jeroboão com um exército menor. Do monte Zemaraim, ele lembra que o reino foi dado a Davi por uma aliança de sal e que Judá mantém os sacerdotes do Senhor. Jeroboão arma uma emboscada, mas Judá clama ao Senhor, os sacerdotes tocam as trombetas, e Israel é derrotado.",
+      "avatars": [
+        "jeroboao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_13": [
+      {
+        "id": "st-2cr13-1",
+        "characterId": "criacao",
+        "time": "Monte Zemaraim · Discurso de Abias",
+        "image": "assets/media/2cr_13/2cr13_deus_esta_conosco_post.jpg",
+        "mediaHint": "O rei Abias de pé no alto do monte Zemaraim falando ao exército de Israel, enquanto sacerdotes com trombetas se posicionam e tropas inimigas se escondem atrás de Judá.",
+        "ref": "2 Cr 13.1–22 · ONBV",
+        "caption": "Abias subiu ao monte Zemaraim e gritou: ouçam-me, Jeroboão e todo Israel!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_13": [
+      {
+        "id": "post-2cr13-deus-esta-conosco",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Monte Zemaraim · Discurso de Abias",
+        "ref": "2 Cr 13.1–22 · ONBV",
+        "badge": "2 Crônicas 13 · Zemaraim · Os Sacerdotes com Trombetas",
+        "image": "assets/media/2cr_13/2cr13_deus_esta_conosco_post.jpg",
+        "mediaHint": "O rei Abias de pé no alto do monte Zemaraim falando ao exército de Israel, enquanto sacerdotes com trombetas se posicionam e tropas inimigas se escondem atrás de Judá.",
+        "featuredCharacters": [
+          "jeroboao"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Abias lembrou ao exército de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jeroboao",
+            "value": "@jeroboao.nebate"
+          },
+          {
+            "type": "text",
+            "value": ": vocês têm bezerros de ouro; nós temos os sacerdotes do Senhor. "
+          },
+          {
+            "type": "term",
+            "key": "deusDoNossoLado",
+            "value": "Deus está do nosso lado; ele é nosso guia"
+          },
+          {
+            "type": "text",
+            "value": ". Cercados pela frente e por trás, os homens de Judá clamaram ao Senhor, os sacerdotes tocaram as trombetas, e Deus derrotou Israel."
+          }
+        ],
+        "verse": {
+          "id": "2cr-13-1-22",
+          "ref": "2 Crônicas 13.1–22",
+          "book": "2cr",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.13.NVI"
+        },
+        "contextNote": "1 Rs 15.3 avalia Abias negativamente; Crônicas destaca o momento em que ele e Judá confiaram no Senhor.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr13-1",
+      "eraId": "2cr_13",
+      "seriesTitle": "2 Crônicas · O Reino de Judá",
+      "nextLabel": "Ir para 2 Cr 14",
+      "nextReelId": "reel-2cr14-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/2cr_13/videos/2cr13_deus_esta_conosco_reel.mp4",
+      "posterAsset": "assets/media/2cr_13/2cr13_deus_esta_conosco_post.jpg",
+      "mediaHint": "O rei Abias de pé no alto do monte Zemaraim falando ao exército de Israel, enquanto sacerdotes com trombetas se posicionam e tropas inimigas se escondem atrás de Judá.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Cercados pela frente e por trás, clamaram ao Senhor e venceram.",
+      "subtitle": "“Deus está do nosso lado; ele é nosso guia” — 2 Cr 13.12",
+      "ref": "2 Cr 13.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

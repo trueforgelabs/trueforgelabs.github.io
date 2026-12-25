@@ -1,0 +1,192 @@
+{
+  "characters": {},
+  "terms": {
+    "ossosJoseCumpridos": {
+      "word": "Moisés levou consigo os ossos de José",
+      "characterId": "moises",
+      "question": "Como Moisés se lembrou dos ossos de José depois de quatrocentos anos?",
+      "characterAnswer": "Mesmo no corre-corre da saída de madrugada, eu não esqueci o juramento solene que José pediu aos nossos antepassados antes de morrer no Egito! Levamos o caixão de José conosco pelo deserto como testemunha viva de que Deus nunca esquece uma única promessa!",
+      "appNote": "Êxodo 13.19 fecha o arco aberto em Gênesis 50.25–26: o caixão que encerrou Gênesis no Egito agora marcha para fora do Egito com o povo liberto!",
+      "ref": "Êx 13.19 · ONBV"
+    },
+    "colunaNuvemFogo": {
+      "word": "coluna de nuvem de dia e coluna de fogo de noite",
+      "characterId": "criacao",
+      "question": "Qual era o papel da Coluna de Nuvem e da Coluna de Fogo no deserto?",
+      "characterAnswer": "Ela era a presença visível de Deus guiando o povo sem jamais se afastar! De dia a nuvem indicava o caminho e oferecia sombra contra o sol escaldante do Sinai; de noite a coluna de fogo iluminava o acampamento inteiro para que pudessem viajar dia e noite em segurança!",
+      "appNote": "A coluna de nuvem e fogo acompanhará Israel pelo Mar Vermelho, pousará sobre o Monte Sinai e finalmente encherá o Tabernáculo em Êxodo 40.34–38!",
+      "ref": "Êx 13.20–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_13",
+      "title": "Os Ossos de José e a Coluna de Nuvem e Fogo",
+      "ref": "Êx 13.1–22",
+      "state": "playable",
+      "description": "Israel consagra os primogênitos como memória viva da libertação, Moisés carrega os ossos de José cumprindo Gênesis 50 e Deus começa a guiar o povo com a Coluna de Nuvem e Fogo.",
+      "avatars": [
+        "moises",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_13": [
+      {
+        "id": "st-ex13-1",
+        "characterId": "moises",
+        "time": "Sucote · Promessa de 400 anos cumprida",
+        "image": "assets/media/ex_13/ex13_ossos_jose_post.jpg",
+        "mediaHint": "Estrada do deserto na saída de Sucote: Moisés (aparência canônica) acompanhando com reverência levitas carregando o sarcófago de madeira dos ossos de José enquanto toda a nação avança para o deserto.",
+        "ref": "Êx 13.17–19 · ONBV",
+        "caption": "Quatrocentos anos atrás José fez Israel jurar: “Quando Deus visitar vocês, levem meus ossos daqui.” Hoje cumprimos a palavra!"
+      },
+      {
+        "id": "st-ex13-2",
+        "characterId": "criacao",
+        "time": "Etã, borda do deserto · Presença visível",
+        "image": "assets/media/ex_13/ex13_coluna_fogo_post.jpg",
+        "mediaHint": "Cena majestosa ao anoitecer na borda do deserto em Etã: uma coluna luminosa de fogo erguendo-se do chão até o céu estrelado à frente do imenso acampamento iluminado das doze tribos de Israel.",
+        "ref": "Êx 13.20–22 · ONBV",
+        "caption": "À frente de Israel ergueu-se o próprio Senhor: coluna de nuvem de dia para guiá-los e coluna de fogo de noite para iluminá-los — sem jamais se apartar do povo!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_13": [
+      {
+        "id": "post-ex13-consagracao-memoria",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sucote · Ensinando às novas gerações",
+        "ref": "Êx 13.1–16 · ONBV",
+        "badge": "Êxodo 13 · Parte 1/3 · Memória perpétua",
+        "image": "assets/media/ex_13/ex13_memoria_filhos_post.jpg",
+        "mediaHint": "Acampamento iluminado de Sucote: pais e mães israelitas partindo pães sem fermento e contando às crianças atentas a história da libertação do Egito.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 674,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus nos ordenou consagrar todo primogênito e celebrar a cada ano a semana dos Pães sem Fermento, para que isso seja sinal na mão e lembrança diante dos olhos: “Quando no futuro seu filho perguntar o que significa isto, diga: com mão poderosa o Senhor nos tirou da casa da escravidão!”"
+          }
+        ],
+        "verse": {
+          "id": "ex-13-1-16",
+          "ref": "Êxodo 13.1–16",
+          "book": "ex",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.13.NVI"
+        },
+        "contextNote": "Repare na ênfase em Êxodo 13.13: os filhos primogênitos de Israel eram “resgatados” por um cordeiro — reforçando novamente a rejeição absoluta ao sacrifício humano e apontando para o valor de cada vida redimida.",
+        "comments": []
+      },
+      {
+        "id": "post-ex13-desvio-ossos-jose",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Estrada do Deserto · Cuidado e fidelidade",
+        "ref": "Êx 13.17–19 · ONBV",
+        "badge": "Êxodo 13 · Parte 2/3 · Ossos de José",
+        "image": "assets/media/ex_13/ex13_ossos_jose_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) caminhando ao lado do cortejo que carrega o caixão de José pela rota do deserto rumo ao Mar Vermelho, evitando a rota militar costeira dos filisteus.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 882,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus não nos conduziu pelo caminho mais curto junto à terra dos filisteus, sabendo que um povo recém-saído da escravidão poderia desanimar ao ver guerra logo de início! Ele nos guiou pela estrada do deserto rumo ao Mar Vermelho — e "
+          },
+          {
+            "type": "term",
+            "key": "ossosJoseCumpridos",
+            "value": "levei comigo os ossos de José"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "ex-13-17-19",
+          "ref": "Êxodo 13.17–19",
+          "book": "ex",
+          "chapter": 13,
+          "fromVerse": 17,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.13.NVI"
+        },
+        "contextNote": "Que lição pastoral em Êxodo 13.17: às vezes o “desvio mais longo” no deserto não é atraso nem castigo, mas o cuidado misericordioso de Deus nos poupando de batalhas para as quais ainda não estamos prontos!",
+        "comments": []
+      },
+      {
+        "id": "post-ex13-coluna-nuvem-fogo",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Etã · Guiados pela presença de Deus",
+        "ref": "Êx 13.20–22 · ONBV",
+        "badge": "Êxodo 13 · Parte 3/3 · Nuvem e Fogo",
+        "image": "assets/media/ex_13/ex13_coluna_fogo_post.jpg",
+        "mediaHint": "Espetáculo majestoso no deserto de Etã: a colossal coluna de fogo brilhando contra o céu estrelado noturno à frente de todo o acampamento de Israel, irradiando proteção e direção.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 1140,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao chegarem a Etã, na borda do deserto, o próprio Senhor passou a caminhar adiante deles numa "
+          },
+          {
+            "type": "term",
+            "key": "colunaNuvemFogo",
+            "value": "coluna de nuvem de dia e coluna de fogo de noite"
+          },
+          {
+            "type": "text",
+            "value": " — e ela nunca se afastou da frente do povo!"
+          }
+        ],
+        "verse": {
+          "id": "ex-13-20-22",
+          "ref": "Êxodo 13.20–22",
+          "book": "ex",
+          "chapter": 13,
+          "fromVerse": 20,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.13.NVI"
+        },
+        "contextNote": "A coluna de nuvem e fogo prepara diretamente o grande milagre do capítulo 14: na margem do Mar Vermelho, essa mesma coluna se colocará como muralha entre o exército egípcio e o acampamento de Israel!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex13-1",
+      "eraId": "ex_13",
+      "seriesTitle": "Coluna de Nuvem e Fogo · Deus Vai Adiante",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex13-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_13/videos/ex13_coluna_fogo.mp4",
+      "posterAsset": "assets/media/ex_13/ex13_coluna_fogo_post.jpg",
+      "mediaHint": "Vídeo animado: a majestosa coluna de fogo iluminando a noite estrelada no deserto de Etã à frente das tendas de Israel carregando os ossos de José.",
+      "durationLabel": "0:12",
+      "likes": 1070,
+      "caption": "Com os ossos de José cumprindo a promessa de 400 anos, Israel marcha guiado pela coluna de nuvem de dia e de fogo à noite.",
+      "subtitle": "“O Senhor ia adiante deles numa coluna de nuvem e numa coluna de fogo.” — Êx 13.21",
+      "ref": "Êx 13.17–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

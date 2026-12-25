@@ -1,0 +1,156 @@
+{
+  "characters": {
+    "jeu": {
+      "id": "jeu",
+      "name": "Jeú",
+      "handle": "@jeu.carro",
+      "avatar": "assets/characters/jeu/avatar.jpg",
+      "sheetAsset": "assets/characters/jeu/sheet.jpg",
+      "status": "Ungido para acabar com a casa de Acabe",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2rs_09",
+      "bio": "Filho de Josafá e neto de Ninsi, comandante do exército de Israel. Um jovem profeta me ungiu em Ramote-Gileade. Dirijo o meu carro furiosamente e cumpri a palavra do Senhor contra a casa de Acabe.",
+      "lineage": "Neto de Ninsi · Rei de Israel"
+    },
+    "josafa_ninsi": {
+      "id": "josafa_ninsi",
+      "name": "Josafá (filho de Ninsi)",
+      "handle": "@josafa.ninsi",
+      "avatar": "assets/characters/josafa_ninsi/avatar.jpg",
+      "sheetAsset": "assets/characters/josafa_ninsi/sheet.jpg",
+      "status": "Pai do rei Jeú · 2 Rs 9",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2rs_09",
+      "bio": "Filho de Ninsi e pai de Jeú, o comandante ungido para executar o juízo sobre a casa de Acabe.",
+      "lineage": "Filho de Ninsi · Pai do rei Jeú (2 Rs 9.2, 14)"
+    }
+  },
+  "terms": {
+    "palavraDeElias": {
+      "word": "como Elias tinha anunciado",
+      "characterId": "jeu",
+      "question": "Por que você disse que a morte de Jezabel cumpria uma profecia?",
+      "characterAnswer": "Porque Elias, o tesbita, tinha dito que os cães comeriam a carne de Jezabel no campo de Jezreel. Eu estava atrás de Acabe no dia em que o Senhor falou contra o sangue de Nabote, e vi a palavra se cumprir.",
+      "appNote": "A profecia está em 1 Rs 21.19–23. Jezabel chama Jeú de 'Zinri' (2 Rs 9.31), o oficial que matou o rei Elá e reinou só sete dias (1 Rs 16.9–20). A unção de Jeú foi ordenada a Elias em 1 Rs 19.16.",
+      "ref": "2 Rs 9.30–37 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_09",
+      "title": "Jeú Dirige Furiosamente",
+      "ref": "2 Rs 9.1–37",
+      "state": "playable",
+      "description": "Eliseu manda um jovem profeta ungir Jeú rei de Israel em Ramote-Gileade. Jeú parte para Jezreel; o vigia o reconhece pelo jeito furioso de dirigir. Jeú mata o rei Jorão com uma flecha e lança o corpo no campo de Nabote. Acazias, rei de Judá, foge e morre em Megido. Jezabel pinta os olhos e o insulta da janela; é jogada para baixo, e os cães comem seu corpo.",
+      "avatars": [
+        "jeu",
+        "jezabel",
+        "eliseu"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_09": [
+      {
+        "id": "st-2rs09-1",
+        "characterId": "jeu",
+        "time": "Estrada de Jezreel · Carro de Guerra",
+        "image": "assets/media/2rs_09/2rs09_jeu_ungido_post.jpg",
+        "mediaHint": "Jeú de pé num carro de guerra em disparada levantando poeira pela estrada de Jezreel, enquanto um vigia aponta da torre e Jezabel observa da janela do palácio.",
+        "ref": "2 Rs 9.1–37 · ONBV",
+        "caption": "O jovem profeta me chamou para dentro da casa, derramou óleo sobre minha cabeça e saiu correndo. Lá fora meus oficiais tocaram a trombeta: Jeú é rei!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_09": [
+      {
+        "id": "post-2rs09-jeu-ungido",
+        "type": "image",
+        "characterId": "jeu",
+        "time": "Estrada de Jezreel · Carro de Guerra",
+        "ref": "2 Rs 9.1–37 · ONBV",
+        "badge": "2 Reis 9 · Jezreel · A Palavra de Elias se Cumpre",
+        "image": "assets/media/2rs_09/2rs09_jeu_ungido_post.jpg",
+        "mediaHint": "Jeú de pé num carro de guerra em disparada levantando poeira pela estrada de Jezreel, enquanto um vigia aponta da torre e Jezabel observa da janela do palácio.",
+        "featuredCharacters": [
+          "jeu",
+          "jezabel"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O vigia de Jezreel me reconheceu de longe: só pode ser Jeú, ele dirige furiosamente! Atirei em Jorão e lancei o corpo dele no campo de "
+          },
+          {
+            "type": "mention",
+            "characterId": "nabote",
+            "value": "@nabote.jezreel"
+          },
+          {
+            "type": "text",
+            "value": ". Na janela, "
+          },
+          {
+            "type": "mention",
+            "characterId": "jezabel",
+            "value": "@jezabel.sidom"
+          },
+          {
+            "type": "text",
+            "value": ", de olhos pintados, me chamou de Zinri. Mandei jogá-la para baixo. Quando voltamos para enterrá-la, só restavam o crânio, os pés e as mãos, "
+          },
+          {
+            "type": "term",
+            "key": "palavraDeElias",
+            "value": "como Elias tinha anunciado"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2rs-09-1-37",
+          "ref": "2 Reis 9.1–37",
+          "book": "2rs",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.9.NVI"
+        },
+        "contextNote": "O corpo de Jorão é jogado justamente na propriedade de Nabote, conforme a palavra do Senhor (2 Rs 9.25–26).",
+        "comments": [
+          {
+            "characterId": "jezabel",
+            "role": "Rainha-mãe de Israel",
+            "text": "Como vai, Zinri? Você assassinou o seu senhor!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs09-1",
+      "eraId": "2rs_09",
+      "seriesTitle": "2 Reis · Jeú e a Casa de Acabe",
+      "nextLabel": "Ir para 2 Rs 10",
+      "nextReelId": "reel-2rs10-1",
+      "characterId": "jeu",
+      "videoAsset": "assets/media/2rs_09/videos/2rs09_jeu_ungido_reel.mp4",
+      "posterAsset": "assets/media/2rs_09/2rs09_jeu_ungido_post.jpg",
+      "mediaHint": "Jeú de pé num carro de guerra em disparada levantando poeira pela estrada de Jezreel, enquanto um vigia aponta da torre e Jezabel observa da janela do palácio.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Pelo meu jeito de guiar, o vigia me reconheceu: é Jeú, ele dirige furiosamente!",
+      "subtitle": "“Ele dirige furiosamente” — 2 Rs 9.20",
+      "ref": "2 Rs 9.1–37 · ONBV",
+      "comments": []
+    }
+  ]
+}

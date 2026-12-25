@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias37": {
+      "word": "O Senhor mandou alguma mensagem a você",
+      "characterId": "jeremias",
+      "question": "Por que o rei consultava Jeremias em segredo?",
+      "characterAnswer": "Porque ele sabia que eu dizia a verdade, mas tinha medo dos seus oficiais. Eu vi um rei que queria ouvir Deus sem ter coragem de obedecer.",
+      "appNote": "Jônatas, o secretário (37.15), transformou a casa em prisão. 37.21 conta que Zedequias mandou dar a Jeremias um pão por dia até acabar o pão da cidade.",
+      "ref": "Jr 37 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_37",
+      "title": "Preso como Traidor",
+      "ref": "Jr 37.1–21",
+      "state": "playable",
+      "description": "Zedequias reina no lugar de Jeconias e não ouve a palavra. Os babilônios recuam por causa do Egito, mas Jeremias avisa que eles voltarão. Ao sair da cidade para ver uma herança em Benjamim, ele é preso como desertor, espancado e preso na casa de Jônatas. Zedequias o chama em segredo: há palavra do Senhor? Há.",
+      "avatars": [
+        "jeremias",
+        "zedequias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_37": [
+      {
+        "id": "st-jr37-1",
+        "characterId": "jeremias",
+        "time": "Na Porta de Benjamim",
+        "image": "assets/media/jr_37/jr37_jeremias_37_post.jpg",
+        "mediaHint": "Soldados agarrando Jeremias na porta de Benjamim, acusando-o de fugir para os babilônios.",
+        "ref": "Jr 37.1–21 · ONBV",
+        "caption": "Eu fui preso como traidor na porta de Benjamim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_37": [
+      {
+        "id": "post-jr37-jeremias-37",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Na Porta de Benjamim",
+        "ref": "Jr 37.1–21 · ONBV",
+        "badge": "Jeremias 37 · Jerusalém · Uma Pergunta em Segredo",
+        "image": "assets/media/jr_37/jr37_jeremias_37_post.jpg",
+        "mediaHint": "Soldados agarrando Jeremias na porta de Benjamim, acusando-o de fugir para os babilônios.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 869,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu fui espancado e preso como desertor. Depois o rei me chamou escondido: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias37",
+            "value": "O Senhor mandou alguma mensagem a você"
+          },
+          {
+            "type": "text",
+            "value": "? Eu disse que sim: você vai ser entregue ao rei da Babilônia."
+          }
+        ],
+        "verse": {
+          "id": "jr-37-1-21",
+          "ref": "Jeremias 37.1–21",
+          "book": "jr",
+          "chapter": 37,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.37.NVI"
+        },
+        "contextNote": "O exército egípcio de 37.5 foi enviado pelo faraó Hofra (44.30).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr37-1",
+      "eraId": "jr_37",
+      "seriesTitle": "Jeremias · A Queda de Jerusalém",
+      "nextLabel": "Ir para Jr 38",
+      "nextReelId": "reel-jr38-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_37/videos/jr37_jeremias_37_reel.mp4",
+      "posterAsset": "assets/media/jr_37/jr37_jeremias_37_post.jpg",
+      "mediaHint": "Soldados agarrando Jeremias na porta de Benjamim, acusando-o de fugir para os babilônios.",
+      "durationLabel": "0:35",
+      "likes": 1007,
+      "caption": "O rei perguntou em segredo, e eu disse a verdade.",
+      "subtitle": "“O Senhor mandou alguma mensagem a você” — Jr 37.17",
+      "ref": "Jr 37.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

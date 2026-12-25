@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse19": {
+      "word": "Adore a Deus",
+      "characterId": "joao_apostolo",
+      "question": "Por que João quis adorar o anjo?",
+      "characterAnswer": "Eu fiquei tão impressionado que caí aos pés dele. Ele me corrigiu com a verdade: ele também era servo. Só Deus deve ser adorado, e o propósito da profecia é dar testemunho de Jesus.",
+      "appNote": "O cavaleiro tem o título Palavra de Deus e, no manto, Rei dos Reis e Senhor dos Senhores (19.13, 16).",
+      "ref": "Ap 19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_19",
+      "title": "Fiel e Verdadeiro",
+      "ref": "Ap 19.1–21",
+      "state": "playable",
+      "description": "Uma enorme multidão no céu canta: Aleluia! Chegou a hora do casamento do Cordeiro, e a noiva já se preparou. João cai aos pés do anjo para adorá-lo, mas ouve: não faça isso; adore a Deus. Então o céu se abre, e aparece um cavaleiro num cavalo branco, chamado Fiel e Verdadeiro, cujo título é Palavra de Deus. A besta e o falso profeta são aprisionados e lançados no lago de fogo.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_19": [
+      {
+        "id": "st-ap19-1",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Céu Aberto",
+        "image": "assets/media/ap_19/ap19_apocalipse_19_post.jpg",
+        "mediaHint": "Um cavaleiro de olhos como fogo e muitas coroas montado num cavalo branco, saindo de um céu aberto, seguido por exércitos vestidos de branco.",
+        "ref": "Ap 19.1–21 · ONBV",
+        "caption": "Eu vi o céu aberto e um cavalo branco."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_19": [
+      {
+        "id": "post-ap19-apocalipse-19",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Céu Aberto",
+        "ref": "Ap 19.1–21 · ONBV",
+        "badge": "Apocalipse 19 · O Céu · O Casamento do Cordeiro",
+        "image": "assets/media/ap_19/ap19_apocalipse_19_post.jpg",
+        "mediaHint": "Um cavaleiro de olhos como fogo e muitas coroas montado num cavalo branco, saindo de um céu aberto, seguido por exércitos vestidos de branco.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu caí aos pés do anjo para adorá-lo, mas ele disse que também era servo: "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse19",
+            "value": "Adore a Deus"
+          },
+          {
+            "type": "text",
+            "value": ". Depois, eu vi o cavaleiro chamado Fiel e Verdadeiro."
+          }
+        ],
+        "verse": {
+          "id": "ap-19-1-21",
+          "ref": "Apocalipse 19.1–21",
+          "book": "ap",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.19.NVI"
+        },
+        "contextNote": "19.9: felizes os convidados para o banquete de casamento do Cordeiro.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap19-1",
+      "eraId": "ap_19",
+      "seriesTitle": "Apocalipse · A Nova Jerusalém",
+      "nextLabel": "Ir para Ap 20",
+      "nextReelId": "reel-ap20-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_19/videos/ap19_apocalipse_19_reel.mp4",
+      "posterAsset": "assets/media/ap_19/ap19_apocalipse_19_post.jpg",
+      "mediaHint": "Um cavaleiro de olhos como fogo e muitas coroas montado num cavalo branco, saindo de um céu aberto, seguido por exércitos vestidos de branco.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "Eu ouvi: Aleluia! Porque o Senhor nosso Deus, o Todo-poderoso, reina.",
+      "subtitle": "“Felizes aqueles que são convidados para o banquete de casamento do Cordeiro” — Ap 19.9",
+      "ref": "Ap 19.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

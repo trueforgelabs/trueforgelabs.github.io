@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "minhaRocha": {
+      "word": "O Senhor é a minha rocha, a minha fortaleza e o meu salvador",
+      "characterId": "davi",
+      "question": "Por que tantas imagens de rocha, fortaleza e escudo no seu cântico?",
+      "characterAnswer": "Porque eu vivi escondido em rochas e fortalezas no deserto, fugindo de Saul. Aprendi que nenhuma caverna me protegia de verdade. Quem me guardava era o Senhor, a minha rocha.",
+      "appNote": "2 Sm 22 é quase idêntico ao Salmo 18. A imagem de Deus como 'rocha' ecoa o Cântico de Ana (1 Sm 2.2), formando uma moldura entre o início e o fim dos livros de Samuel.",
+      "ref": "2 Sm 22.2–3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_22",
+      "title": "O Senhor É a Minha Rocha",
+      "ref": "2 Sm 22.1–51",
+      "state": "playable",
+      "description": "Davi canta ao Senhor no dia em que é livrado de todos os inimigos e de Saul: o Senhor é a minha rocha, a minha fortaleza e o meu libertador. O cântico celebra a intervenção de Deus na tempestade e a fidelidade à aliança com Davi e sua descendência.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_22": [
+      {
+        "id": "st-2sm22-1",
+        "characterId": "davi",
+        "time": "Jerusalém · Cântico de Livramento",
+        "image": "assets/media/2sm_22/2sm22_cantico_rocha_post.jpg",
+        "mediaHint": "Davi idoso com uma harpa no alto de uma rocha, cantando ao amanhecer, com a cidade de Jerusalém abaixo e uma tempestade se dissipando no horizonte.",
+        "ref": "2 Sm 22.1–51 · ONBV",
+        "caption": "Olhei para trás e vi as cavernas, os desertos, a lança de Saul, a revolta do meu filho. Em todas elas o Senhor foi a minha rocha."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_22": [
+      {
+        "id": "post-2sm22-cantico-rocha",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Jerusalém · Cântico de Livramento",
+        "ref": "2 Sm 22.1–51 · ONBV",
+        "badge": "2 Samuel 22 · Cântico de Davi · Minha Rocha e Fortaleza",
+        "image": "assets/media/2sm_22/2sm22_cantico_rocha_post.jpg",
+        "mediaHint": "Davi idoso com uma harpa no alto de uma rocha, cantando ao amanhecer, com a cidade de Jerusalém abaixo e uma tempestade se dissipando no horizonte.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Cantei de todo o coração: "
+          },
+          {
+            "type": "term",
+            "key": "minhaRocha",
+            "value": "O Senhor é a minha rocha, a minha fortaleza e o meu salvador"
+          },
+          {
+            "type": "text",
+            "value": " Na minha angústia clamei, e Ele ouviu do seu templo. Inclinou os céus e desceu; tirou-me das águas profundas. Ele dá grandes vitórias ao seu rei e é fiel ao seu ungido, a Davi e à sua descendência para sempre."
+          }
+        ],
+        "verse": {
+          "id": "2sm-22-1-51",
+          "ref": "2 Samuel 22.1–51",
+          "book": "2sm",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 51,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.22.NVI"
+        },
+        "contextNote": "O cântico termina com a palavra 'ungido' e com a promessa à descendência de Davi para sempre (2 Sm 22.51), retomando a aliança de 2 Sm 7.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm22-1",
+      "eraId": "2sm_22",
+      "seriesTitle": "2 Samuel · Últimos Anos de Davi",
+      "nextLabel": "Ir para 2 Sm 23",
+      "nextReelId": "reel-2sm23-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/2sm_22/videos/2sm22_cantico_rocha_reel.mp4",
+      "posterAsset": "assets/media/2sm_22/2sm22_cantico_rocha_post.jpg",
+      "mediaHint": "Davi idoso com uma harpa no alto de uma rocha, cantando ao amanhecer, com a cidade de Jerusalém abaixo e uma tempestade se dissipando no horizonte.",
+      "durationLabel": "0:36",
+      "likes": 992,
+      "caption": "O Senhor é a minha rocha, a minha fortaleza e o meu salvador!",
+      "subtitle": "“O Senhor é a minha rocha, a minha fortaleza e o meu salvador.” — 2 Sm 22.2",
+      "ref": "2 Sm 22.1–51 · ONBV",
+      "comments": []
+    }
+  ]
+}

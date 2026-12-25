@@ -1,0 +1,106 @@
+{
+  "characters": {},
+  "terms": {
+    "maisJusto": {
+      "word": "Por acaso o homem poderá ser mais justo do que Deus?",
+      "characterId": "elifaz",
+      "question": "O que você queria dizer a Jó com essa visão?",
+      "characterAnswer": "Que nenhum ser humano é puro diante do Criador. Eu acreditava que quem planta maldade colhe sofrimento. Se Jó estava sofrendo, devia haver algum motivo nele.",
+      "appNote": "Elifaz fala com respeito, mas parte de uma regra fixa: o inocente nunca sofre (Jó 4.7–8). No fim, o Senhor dirá que os amigos não falaram o que é certo a respeito dele (42.7).",
+      "ref": "Jó 4.7–17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_04",
+      "title": "Uma Voz no Silêncio da Noite",
+      "ref": "Jó 4.1–21",
+      "state": "playable",
+      "description": "Elifaz, de Temã, é o primeiro a responder. Lembra que Jó já consolou muitos e agora desanima. Pergunta se algum inocente já foi destruído, e conta uma visão noturna em que um espírito lhe disse que nenhum homem é mais justo do que Deus.",
+      "avatars": [
+        "elifaz",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_04": [
+      {
+        "id": "st-jo04-1",
+        "characterId": "elifaz",
+        "time": "Primeira Rodada · Elifaz Fala",
+        "image": "assets/media/jo_04/jo04_voz_na_noite_post.jpg",
+        "mediaHint": "Elifaz de pé diante de Jó, com o dedo erguido, contando uma visão, enquanto atrás dele uma sombra pálida aparece num quarto escuro.",
+        "ref": "Jó 4.1–21 · ONBV",
+        "caption": "Certa noite, quando todos dormiam, eu tive uma visão perturbadora. Os pelos do meu corpo se arrepiaram."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_04": [
+      {
+        "id": "post-jo04-voz-na-noite",
+        "type": "image",
+        "characterId": "elifaz",
+        "time": "Primeira Rodada · Elifaz Fala",
+        "ref": "Jó 4.1–21 · ONBV",
+        "badge": "Jó 4 · Temã · O Primeiro Discurso",
+        "image": "assets/media/jo_04/jo04_voz_na_noite_post.jpg",
+        "mediaHint": "Elifaz de pé diante de Jó, com o dedo erguido, contando uma visão, enquanto atrás dele uma sombra pálida aparece num quarto escuro.",
+        "featuredCharacters": [
+          "elifaz",
+          "jo"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Jó, você já ensinou muita gente e fortaleceu mãos fracas. Agora que a dificuldade chegou, você desanima. Pense um pouco: Deus já destruiu um inocente? Numa noite, um espírito passou diante de mim e uma voz abafada disse: "
+          },
+          {
+            "type": "term",
+            "key": "maisJusto",
+            "value": "Por acaso o homem poderá ser mais justo do que Deus?"
+          }
+        ],
+        "verse": {
+          "id": "jo-04-1-21",
+          "ref": "Jó 4.1–21",
+          "book": "jo",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.4.NVI"
+        },
+        "contextNote": "Elifaz é o mais velho e mais respeitado dos três; fala primeiro em cada rodada (Jó 4; 15; 22).",
+        "comments": [
+          {
+            "characterId": "jo",
+            "role": "Morador de Uz",
+            "text": "Eu não tenho mais forças, e você vem me falar de culpa?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo04-1",
+      "eraId": "jo_04",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 5",
+      "nextReelId": "reel-jo05-1",
+      "characterId": "elifaz",
+      "videoAsset": "assets/media/jo_04/videos/jo04_voz_na_noite_reel.mp4",
+      "posterAsset": "assets/media/jo_04/jo04_voz_na_noite_post.jpg",
+      "mediaHint": "Elifaz de pé diante de Jó, com o dedo erguido, contando uma visão, enquanto atrás dele uma sombra pálida aparece num quarto escuro.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Uma voz me disse no silêncio da noite: o homem pode ser mais justo do que Deus?",
+      "subtitle": "“Por acaso o homem poderá ser mais justo do que Deus?” — Jó 4.17",
+      "ref": "Jó 4.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

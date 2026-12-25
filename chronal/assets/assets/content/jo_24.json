@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jumentoDoOrfao": {
+      "word": "Até mesmo levam o jumento do órfão e tomam o boi da viúva",
+      "characterId": "jo",
+      "question": "Por que você falou de tantas outras vítimas?",
+      "characterAnswer": "Porque o meu sofrimento me abriu os olhos para a dor dos outros. Eu não era o único que clamava sem ver resposta. A minha pergunta era a pergunta de muita gente.",
+      "appNote": "Mudar os marcos das divisas era proibido pela Lei (Dt 19.14; Pv 22.28). A defesa do órfão e da viúva atravessa toda a Escritura (Êx 22.22; Tg 1.27).",
+      "ref": "Jó 24.1–12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_24",
+      "title": "O Clamor dos Oprimidos",
+      "ref": "Jó 24.1–25",
+      "state": "playable",
+      "description": "Jó pergunta por que Deus não marca dias para julgar. Descreve os injustiçados da terra: os que mudam os marcos das divisas, tomam o jumento do órfão e o boi da viúva, arrancam crianças dos braços das mães. Os pobres passam frio e fome, e os feridos clamam nas cidades.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_24": [
+      {
+        "id": "st-jo24-1",
+        "characterId": "jo",
+        "time": "Os Injustiçados da Terra",
+        "image": "assets/media/jo_24/jo24_clamor_dos_oprimidos_post.jpg",
+        "mediaHint": "Pobres sem agasalho abrigados junto às rochas numa noite fria, enquanto homens ricos levam o boi de uma viúva.",
+        "ref": "Jó 24.1–25 · ONBV",
+        "caption": "Por que o Todo-poderoso não marca os dias de julgamento? Nós, os justos, esperamos em vão."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_24": [
+      {
+        "id": "post-jo24-clamor-dos-oprimidos",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Os Injustiçados da Terra",
+        "ref": "Jó 24.1–25 · ONBV",
+        "badge": "Jó 24 · Uz · Os Pobres Gemem",
+        "image": "assets/media/jo_24/jo24_clamor_dos_oprimidos_post.jpg",
+        "mediaHint": "Pobres sem agasalho abrigados junto às rochas numa noite fria, enquanto homens ricos levam o boi de uma viúva.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 988,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Há homens que mudam os marcos das divisas e roubam rebanhos. "
+          },
+          {
+            "type": "term",
+            "key": "jumentoDoOrfao",
+            "value": "Até mesmo levam o jumento do órfão e tomam o boi da viúva"
+          },
+          {
+            "type": "text",
+            "value": "! Os pobres passam a noite nus, sem agasalho no frio. Nas cidades sobem os gemidos dos que estão morrendo. Eu vejo tudo isso, e parece que ninguém responde."
+          }
+        ],
+        "verse": {
+          "id": "jo-24-1-25",
+          "ref": "Jó 24.1–25",
+          "book": "jo",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.24.NVI"
+        },
+        "contextNote": "Jó amplia a sua pergunta do seu caso pessoal para a injustiça do mundo (Jó 24).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo24-1",
+      "eraId": "jo_24",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 25",
+      "nextReelId": "reel-jo25-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_24/videos/jo24_clamor_dos_oprimidos_reel.mp4",
+      "posterAsset": "assets/media/jo_24/jo24_clamor_dos_oprimidos_post.jpg",
+      "mediaHint": "Pobres sem agasalho abrigados junto às rochas numa noite fria, enquanto homens ricos levam o boi de uma viúva.",
+      "durationLabel": "0:30",
+      "likes": 1074,
+      "caption": "Levam o jumento do órfão e o boi da viúva. E eu pergunto: por quê?",
+      "subtitle": "“levam o jumento do órfão e tomam o boi da viúva” — Jó 24.3",
+      "ref": "Jó 24.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

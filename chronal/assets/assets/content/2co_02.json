@@ -1,0 +1,118 @@
+{
+  "characters": {
+    "tito": {
+      "id": "tito",
+      "name": "Tito",
+      "handle": "@tito.companheiro",
+      "avatar": "assets/characters/tito/avatar.jpg",
+      "sheetAsset": "assets/characters/tito/sheet.jpg",
+      "status": "Levando notícias de Corinto",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2co_02",
+      "bio": "Grego, companheiro e auxiliar de Paulo. Fui com ele e Barnabé a Jerusalém, e ninguém exigiu que eu fosse circuncidado. Levei as notícias de Corinto até Paulo na Macedônia e voltei para ajudar na oferta.",
+      "lineage": "Grego · Companheiro de Paulo"
+    }
+  },
+  "terms": {
+    "2corintios2": {
+      "word": "Escrevi aquela carta com aflição e angústia!",
+      "characterId": "paulo",
+      "question": "Por que perdoar o ofensor?",
+      "characterAnswer": "Porque a disciplina já tinha cumprido o seu papel. Eu pedi que o perdoassem e confortassem, para que ele não ficasse desanimado demais e Satanás não levasse vantagem.",
+      "appNote": "Paulo menciona uma carta que escreveu com lágrimas entre as suas visitas a Corinto (2.3–4).",
+      "ref": "2Co 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2co_02",
+      "title": "O Perfume de Cristo",
+      "ref": "2Co 2.1–17",
+      "state": "playable",
+      "description": "Paulo desistiu de outra visita dolorosa e escreveu com lágrimas. O ofensor já foi castigado: agora devem perdoá-lo e confortá-lo, para que Satanás não leve vantagem. Em Trôade, mesmo com grandes oportunidades, Paulo não teve sossego por não encontrar Tito e seguiu para a Macedônia. Mas Deus os conduz em vitória e espalha por meio deles o perfume de Cristo.",
+      "avatars": [
+        "paulo",
+        "jesus",
+        "tito"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2co_02": [
+      {
+        "id": "st-2co02-1",
+        "characterId": "paulo",
+        "time": "Em Trôade",
+        "image": "assets/media/2co_02/2co02_2corintios_2_post.jpg",
+        "mediaHint": "Um porto ao entardecer, com um homem ansioso olhando os navios chegando, procurando um rosto conhecido.",
+        "ref": "2Co 2.1–17 · ONBV",
+        "caption": "Eu escrevi aquela carta chorando."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2co_02": [
+      {
+        "id": "post-2co02-2corintios-2",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Em Trôade",
+        "ref": "2Co 2.1–17 · ONBV",
+        "badge": "2 Coríntios 2 · Trôade · Lágrimas",
+        "image": "assets/media/2co_02/2co02_2corintios_2_post.jpg",
+        "mediaHint": "Um porto ao entardecer, com um homem ansioso olhando os navios chegando, procurando um rosto conhecido.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu esperei notícias de Corinto sem sossego. "
+          },
+          {
+            "type": "term",
+            "key": "2corintios2",
+            "value": "Escrevi aquela carta com aflição e angústia!"
+          },
+          {
+            "type": "text",
+            "value": " Eu não queria entristecê-los, mas mostrar o meu amor."
+          }
+        ],
+        "verse": {
+          "id": "2co-02-1-17",
+          "ref": "2 Coríntios 2.1–17",
+          "book": "2co",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CO.2.NVI"
+        },
+        "contextNote": "2.15: para Deus, somos o perfume de Cristo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2co02-1",
+      "eraId": "2co_02",
+      "seriesTitle": "2 Coríntios · Consolo na Aflição",
+      "nextLabel": "Ir para 2Co 3",
+      "nextReelId": "reel-2co03-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/2co_02/videos/2co02_2corintios_2_reel.mp4",
+      "posterAsset": "assets/media/2co_02/2co02_2corintios_2_post.jpg",
+      "mediaHint": "Um porto ao entardecer, com um homem ansioso olhando os navios chegando, procurando um rosto conhecido.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu digo: Deus nos usa para espalhar o evangelho como um perfume suave.",
+      "subtitle": "“espalharmos o evangelho como um perfume suave” — 2Co 2.14",
+      "ref": "2Co 2.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

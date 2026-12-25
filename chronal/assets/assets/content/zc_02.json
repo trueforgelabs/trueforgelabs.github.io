@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "zacarias2": {
+      "word": "o Senhor mesmo será uma muralha de fogo",
+      "characterId": "zacarias_profeta",
+      "question": "Por que uma cidade sem muros?",
+      "characterAnswer": "Porque o povo ia ser tanto que não caberia dentro deles. Eu ouvi que a proteção de Jerusalém não seria de pedra, mas o próprio Deus ao redor dela.",
+      "appNote": "A menina dos olhos (2.8) é a pupila, a parte que todos protegem por reflexo (Dt 32.10; Sl 17.8). Os muros só foram reconstruídos nos dias de Neemias.",
+      "ref": "Zc 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "zc_02",
+      "title": "Muralha de Fogo",
+      "ref": "Zc 2.1–13",
+      "state": "playable",
+      "description": "Zacarias vê um homem com uma corda de medir indo medir Jerusalém. Mas a cidade vai crescer tanto que não terá muros: o próprio Senhor será uma muralha de fogo ao redor dela e a sua glória no meio dela. Os exilados devem fugir da Babilônia, porque quem toca no povo de Deus toca na menina dos olhos dele. Muitas nações vão se juntar ao Senhor, e ele vai morar em Sião.",
+      "avatars": [
+        "zacarias_profeta"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "zc_02": [
+      {
+        "id": "st-zc02-1",
+        "characterId": "zacarias_profeta",
+        "time": "Nos Muros de Jerusalém",
+        "image": "assets/media/zc_02/zc02_zacarias_2_post.jpg",
+        "mediaHint": "Um jovem com uma corda de medir diante de uma Jerusalém sem muros, cercada por um anel de fogo brilhante.",
+        "ref": "Zc 2.1–13 · ONBV",
+        "caption": "Eu vi Jerusalém crescer sem muros."
+      }
+    ]
+  },
+  "postsByEra": {
+    "zc_02": [
+      {
+        "id": "post-zc02-zacarias-2",
+        "type": "image",
+        "characterId": "zacarias_profeta",
+        "time": "Nos Muros de Jerusalém",
+        "ref": "Zc 2.1–13 · ONBV",
+        "badge": "Zacarias 2 · Jerusalém · A Menina dos Olhos",
+        "image": "assets/media/zc_02/zc02_zacarias_2_post.jpg",
+        "mediaHint": "Um jovem com uma corda de medir diante de uma Jerusalém sem muros, cercada por um anel de fogo brilhante.",
+        "featuredCharacters": [
+          "zacarias_profeta"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um homem queria medir a cidade. Mas eu ouvi que "
+          },
+          {
+            "type": "term",
+            "key": "zacarias2",
+            "value": "o Senhor mesmo será uma muralha de fogo"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "zc-02-1-13",
+          "ref": "Zacarias 2.1–13",
+          "book": "zc",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ZEC.2.NVI"
+        },
+        "contextNote": "2.11 anuncia que muitas nações vão se tornar povo de Deus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-zc02-1",
+      "eraId": "zc_02",
+      "seriesTitle": "Zacarias · As Visões da Noite",
+      "nextLabel": "Ir para Zc 3",
+      "nextReelId": "reel-zc03-1",
+      "characterId": "zacarias_profeta",
+      "videoAsset": "assets/media/zc_02/videos/zc02_zacarias_2_reel.mp4",
+      "posterAsset": "assets/media/zc_02/zc02_zacarias_2_post.jpg",
+      "mediaHint": "Um jovem com uma corda de medir diante de uma Jerusalém sem muros, cercada por um anel de fogo brilhante.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu ouvi: o Senhor será uma muralha de fogo ao redor da cidade.",
+      "subtitle": "“quem faz mal a vocês toca na menina dos olhos do Senhor” — Zc 2.8",
+      "ref": "Zc 2.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

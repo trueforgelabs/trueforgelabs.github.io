@@ -1,0 +1,162 @@
+{
+  "characters": {},
+  "terms": {
+    "eleEARocha": {
+      "word": "Ele é a Rocha, suas obras são perfeitas, porque todos os seus caminhos são justiça",
+      "characterId": "moises",
+      "question": "Por que o Senhor pediu justamente uma canção — e não apenas um decreto escrito — como seu último grande ensinamento?",
+      "characterAnswer": "Porque uma melodia fica gravada na alma mesmo quando os dias ficam difíceis! Os filhos e netos vão cantar nos caminhos que Deus é a Rocha fiel, que nos guardou como a menina dos seus olhos e nos carregou sobre asas de águia — e o próprio cântico vai chamar de volta qualquer coração que um dia esfriar!",
+      "appNote": "Dt 32 ('Ha'azinu' — 'Inclinai os ouvidos') é uma das obras-primas da poesia hebraica e o primeiro texto a chamar repetidamente Deus de 'a Rocha' (vv. 4, 15, 18, 30, 31), culminando no convite às nações (v. 43) citado em Rm 15.10.",
+      "ref": "Dt 32.1–12, 43 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_32",
+      "title": "O Cântico de Moisés: A Rocha Perfeita",
+      "ref": "Dt 32.1–52",
+      "state": "playable",
+      "description": "Moisés e Josué entoam diante de toda a congregação o majestoso Cântico da Rocha — celebrando Deus como águia protetora, advertindo contra o esquecimento e exaltando sua fidelidade redentora — até Deus chamar Moisés no mesmo dia para subir ao Monte Nebo.",
+      "avatars": [
+        "moises",
+        "josue",
+        "nova_geracao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_32": [
+      {
+        "id": "st-dt32-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · O Cântico da Rocha",
+        "image": "assets/media/dt_32/dt32_cantico_rocha_post.jpg",
+        "mediaHint": "Cena poética épica: uma águia majestosa abrindo as asas douradas sobre o deserto luminoso enquanto abaixo Moisés e Josué entoam o Cântico diante das doze tribos sob nuvens brilhantes.",
+        "ref": "Dt 32.1–52 · ONBV",
+        "caption": "Inclinai os ouvidos, ó céus, e falarei! Ele é a Rocha, suas obras são perfeitas! Como a águia desperta o ninho e leva os filhotes sobre as asas, assim o Senhor nos guiou!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_32": [
+      {
+        "id": "post-dt32-cantico-rocha",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Hino Imortal",
+        "ref": "Dt 32.1–52 · ONBV",
+        "badge": "Deuteronômio 32 · Parte 1/2 · O Cântico da Rocha",
+        "image": "assets/media/dt_32/dt32_cantico_rocha_post.jpg",
+        "mediaHint": "Moisés e Josué cantando lado a lado diante de toda a congregação de Israel sob um céu amplo cortado por uma águia dourada em voo.",
+        "featuredCharacters": [
+          "moises",
+          "josue",
+          "nova_geracao"
+        ],
+        "likes": 1158,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Inclinai os ouvidos, ó céus, e ouça a terra as palavras da minha boca! Que o meu ensino caia como chuva mansa sobre a relva: "
+          },
+          {
+            "type": "term",
+            "key": "eleEARocha",
+            "value": "Ele é a Rocha, suas obras são perfeitas, porque todos os seus caminhos são justiça"
+          },
+          {
+            "type": "text",
+            "value": "! No deserto desolado Ele nos achou, cercou de cuidado e guardou como a menina dos seus olhos — como a águia que estende as asas e leva seus filhotes sobre as penas! Nunca esqueçam a Rocha que os gerou, pois no fim Ele mesmo fará justiça e alegrará até as nações junto com o seu povo!"
+          }
+        ],
+        "verse": {
+          "id": "dt-32-1-47",
+          "ref": "Deuteronômio 32.1–47",
+          "book": "dt",
+          "chapter": 32,
+          "fromVerse": 1,
+          "toVerse": 47,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.32.NVI"
+        },
+        "contextNote": "O Cântico de Moisés ressoa até o Apocalipse (Ap 15.3), onde os redimidos cantam 'o cântico de Moisés, servo de Deus, e o cântico do Cordeiro'.",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Herdeiros da Promessa",
+            "text": "'Guardou-nos como a menina dos seus olhos e levou-nos sobre asas de águia' — essa melodia já entrou no nosso peito para nunca mais sair!",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-dt32-chamado-nebo",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · O Mesmo Dia",
+        "ref": "Dt 32.1–52 · ONBV",
+        "badge": "Deuteronômio 32 · Parte 2/2 · O Chamado ao Monte Nebo",
+        "image": "assets/media/dt_32/dt32_chamado_nebo_post.jpg",
+        "mediaHint": "Silhueta serena de Moisés olhando para o pico alto e dourado do Monte Nebo nas montanhas de Abarim ao entardecer, ouvindo em paz o chamado final do Senhor.",
+        "featuredCharacters": [
+          "moises",
+          "josue"
+        ],
+        "likes": 976,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No mesmo dia em que terminei de cantar a Rocha com "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": ", ouvi outra vez a voz que me chamou na sarça há quarenta anos: 'Sobe ao Monte Nebo, diante de Jericó, contempla a terra de Canaã que estou dando aos filhos de Israel, e reúne-te ao teu povo ali no monte, como Arão no Monte Hor.' A minha hora chegou — mas antes de subir, ainda quero abençoar cada uma das doze tribos pelo nome!"
+          }
+        ],
+        "verse": {
+          "id": "dt-32-48-52",
+          "ref": "Deuteronômio 32.48–52",
+          "book": "dt",
+          "chapter": 32,
+          "fromVerse": 48,
+          "toVerse": 52,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.32.NVI"
+        },
+        "contextNote": "Diante do anúncio imediato de sua própria partida (Dt 32.48–52), a reação de Moisés não é lamento, mas a bênção generosa de cada tribo em Dt 33.",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "Sucessor de Moisés",
+            "text": "Não há palavras para expressar o que sentimos sabendo que o dia chegou, meu mestre. Cada tribo está pronta para receber sua bênção final!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt32-1",
+      "eraId": "dt_32",
+      "seriesTitle": "O Cântico da Rocha · Asas de Águia",
+      "nextLabel": "Ir para Dt 33",
+      "nextReelId": "reel-dt33-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_32/videos/dt32_rocha_reel.mp4",
+      "posterAsset": "assets/media/dt_32/dt32_cantico_rocha_post.jpg",
+      "mediaHint": "Águia planando em luz dourada sobre o deserto e as montanhas de Moabe enquanto o coro de Israel entoa o Cântico da Rocha.",
+      "durationLabel": "0:39",
+      "likes": 1134,
+      "caption": "Ele é a Rocha, suas obras são perfeitas! Como a águia leva os filhotes sobre as asas, o Senhor carregou Israel!",
+      "subtitle": "“Ele é a Rocha, suas obras são perfeitas; todos os seus caminhos são justiça.” — Dt 32.4",
+      "ref": "Dt 32.1–52 · ONBV",
+      "comments": []
+    }
+  ]
+}

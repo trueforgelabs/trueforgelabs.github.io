@@ -1,0 +1,126 @@
+{
+  "characters": {},
+  "terms": {
+    "partilhaIgual": {
+      "word": "dividir em partes iguais entre quem combateu e quem guardou o acampamento",
+      "characterId": "fineias",
+      "question": "Por que quem ficou cuidando das tendas recebeu a mesma parte de quem arriscou a vida na linha de frente?",
+      "characterAnswer": "Porque uma comunidade inteira vence junta! Dos doze mil homens que saíram — mil de cada tribo — nenhum único israelita faltou na volta! Em gratidão pela proteção milagrosa de Deus, tanto os combatentes quanto toda a comunidade no acampamento partilharam igualmente, e os oficiais trouxeram ouro voluntário ao Tabernáculo!",
+      "appNote": "Esse princípio de justiça comunitária (Nm 31.27) tornou-se referência permanente em Israel — retomado séculos depois pelo rei Davi em 1 Samuel 30.24!",
+      "ref": "Nm 31.25–54 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_31",
+      "title": "Campanha Contra Midiã e Partilha Igualitária",
+      "ref": "Nm 31.1–54",
+      "state": "playable",
+      "description": "Israel enfrenta os cinco reis midianitas que tramaram a armadilha de Baal-Peor — onde cai também Balaão. Nenhum soldado israelita se perde em batalha, e Deus institui a lei justa da partilha igual entre os guerreiros e quem ficou guardando o acampamento.",
+      "avatars": [
+        "fineias",
+        "moises",
+        "eleazar",
+        "josue"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_31": [
+      {
+        "id": "st-nm31-1",
+        "characterId": "fineias",
+        "time": "Retorno ao Acampamento · Nenhum Perdido",
+        "image": "assets/media/nm_31/nm31_retorno_partilha_post.jpg",
+        "mediaHint": "Os comandantes diante de Moisés e Eleazar com alívio e gratidão relatando que nenhum único dos doze mil homens se perdeu, oferecendo ouro voluntário ao Tabernáculo.",
+        "ref": "Nm 31.48–50 · ONBV",
+        "caption": "Contamos os doze mil homens um por um na volta: não falta nem um único israelita! Trouxemos nossa oferta de gratidão ao Senhor que nos guardou!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_31": [
+      {
+        "id": "post-nm31-midia-partilha",
+        "type": "image",
+        "characterId": "fineias",
+        "time": "Campinas de Moabe · Justiça e Gratidão",
+        "ref": "Nm 31.1–54 · ONBV",
+        "badge": "Números 31 · Capítulo completo · Proteção e equidade",
+        "image": "assets/media/nm_31/nm31_retorno_partilha_post.jpg",
+        "mediaHint": "Cena de retorno sereno nas campinas de Moabe: Fineias com as trombetas de prata ao lado de Moisés e Eleazar enquanto os comandantes entregam ofertas de gratidão para a Tenda.",
+        "featuredCharacters": [
+          "fineias",
+          "moises",
+          "eleazar",
+          "josue"
+        ],
+        "likes": 674,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Marchei com os objetos sagrados e as trombetas junto a mil homens de cada tribo contra os príncipes midianitas que armaram a cilada de Baal-Peor por conselho de Balaão. Na volta, depois da purificação exigida por "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ", o Senhor nos ensinou a "
+          },
+          {
+            "type": "term",
+            "key": "partilhaIgual",
+            "value": "dividir em partes iguais entre quem combateu e quem guardou o acampamento"
+          },
+          {
+            "type": "text",
+            "value": " — e celebramos com gratidão que nenhum dos doze mil homens se perdeu!"
+          }
+        ],
+        "verse": {
+          "id": "nm-31-1-54",
+          "ref": "Números 31.1–54",
+          "book": "nm",
+          "chapter": 31,
+          "fromVerse": 1,
+          "toVerse": 54,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.31.NVI"
+        },
+        "contextNote": "A declaração dos comandantes (v. 49) e a oferta voluntária de gratidão marcam o encerramento da crise iniciada em Baal-Peor.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm31-1",
+      "eraId": "nm_31",
+      "seriesTitle": "Números 31 · Nenhum Homem Perdido",
+      "nextLabel": "Próximo: Rúben, Gade e o Compromisso de Unidade",
+      "nextReelId": "reel-nm32-1",
+      "characterId": "fineias",
+      "videoAsset": "assets/media/nm_31/videos/nm31_partilha_reel.mp4",
+      "posterAsset": "assets/media/nm_31/nm31_retorno_partilha_post.jpg",
+      "mediaHint": "Trombetas de prata reluzindo ao sol nas campinas de Moabe enquanto os oficiais agradecem diante da Tenda.",
+      "durationLabel": "0:28",
+      "likes": 626,
+      "caption": "Contamos os doze mil homens na volta e não faltava nenhum — e quem lutou partilhou igualmente com quem guardou o acampamento!",
+      "subtitle": "“Contamos os soldados sob nosso comando, e não falta um único homem!” — Nm 31.49",
+      "ref": "Nm 31.25–54 · ONBV",
+      "comments": []
+    }
+  ]
+}

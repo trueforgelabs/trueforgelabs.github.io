@@ -1,0 +1,106 @@
+{
+  "characters": {},
+  "terms": {
+    "setentaNovilhos": {
+      "word": "setenta novilhos ao longo dos sete dias dos Tabernáculos",
+      "characterId": "eleazar",
+      "question": "Por que na Festa dos Tabernáculos o número de novilhos começa em treze e vai diminuindo até sete, somando exatamente setenta?",
+      "characterAnswer": "A cada dia da grande festa das colheitas celebramos a provisão generosa do Criador — e somados os sete dias, são exatamente setenta novilhos, o número de todas as nações espalhadas sobre a terra! Nossa alegria diante de Deus nunca se fecha só em nós, mas abraça o mundo inteiro!",
+      "appNote": "A tradição bíblica sempre destacou essa matemática poética de Números 29.12–34 (13 + 12 + 11 + 10 + 9 + 8 + 7 = 70 novilhos pelas 70 nações de Gênesis 10), seguida por um único novilho no oitavo dia de intimidade com Israel!",
+      "ref": "Nm 29.12–38 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_29",
+      "title": "As Grandes Festas do Sétimo Mês",
+      "ref": "Nm 29.1–40",
+      "state": "playable",
+      "description": "O sétimo mês coroa o calendário sagrado com o toque das Trombetas, a humildade solene do Dia da Expiação e os sete dias de alegria abundante da Festa dos Tabernáculos — culminando numa assembleia de descanso no oitavo dia.",
+      "avatars": [
+        "eleazar",
+        "moises",
+        "fineias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_29": [
+      {
+        "id": "st-nm29-1",
+        "characterId": "eleazar",
+        "time": "Sétimo Mês · Trombetas e Tabernáculos",
+        "image": "assets/media/nm_29/nm29_festas_setimo_mes_post.jpg",
+        "mediaHint": "Toque de shofar ao nascer da lua do sétimo mês seguido por famílias celebrando alegres em cabanas enfeitadas com ramos verdes e lanternas douradas.",
+        "ref": "Nm 29.1–39 · ONBV",
+        "caption": "Do som das trombetas ao perdão da Expiação e à alegria dos sete dias de Tabernáculos — o ano inteiro de Israel culmina em festa diante de Deus!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_29": [
+      {
+        "id": "post-nm29-trombetas-tabernaculos",
+        "type": "image",
+        "characterId": "eleazar",
+        "time": "Campinas de Moabe · Coroa do Ano",
+        "ref": "Nm 29.1–40 · ONBV",
+        "badge": "Números 29 · Capítulo completo · Perdão que vira festa",
+        "image": "assets/media/nm_29/nm29_festas_setimo_mes_post.jpg",
+        "mediaHint": "Grande celebração do sétimo mês: trombetas ressoando, cabanas iluminadas sob céu estrelado e ofertas voluntárias trazidas com alegria.",
+        "featuredCharacters": [
+          "eleazar",
+          "moises",
+          "fineias"
+        ],
+        "likes": 652,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Completando o calendário do ano, o sétimo mês abre com o dia de aclamadas trombetas, segue pelo descanso solene do Dia da Expiação e explode em gratidão na Festa dos Tabernáculos com "
+          },
+          {
+            "type": "term",
+            "key": "setentaNovilhos",
+            "value": "setenta novilhos ao longo dos sete dias dos Tabernáculos"
+          },
+          {
+            "type": "text",
+            "value": " e um oitavo dia inteiro de encontro com Deus — além de cada oferta voluntária que nascer livremente no coração de cada família!"
+          }
+        ],
+        "verse": {
+          "id": "nm-29-1-40",
+          "ref": "Números 29.1–40",
+          "book": "nm",
+          "chapter": 29,
+          "fromVerse": 1,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.29.NVI"
+        },
+        "contextNote": "A sequência do sétimo mês ensina um ritmo espiritual eterno: despertar (Trombetas) → reconciliação (Expiação) → alegria comunitária (Tabernáculos).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm29-1",
+      "eraId": "nm_29",
+      "seriesTitle": "Números 29 · Do Som das Trombetas à Festa",
+      "nextLabel": "Próximo: A Palavra Empenhada e os Votos",
+      "nextReelId": "reel-nm30-1",
+      "characterId": "eleazar",
+      "videoAsset": "assets/media/nm_29/videos/nm29_festas_reel.mp4",
+      "posterAsset": "assets/media/nm_29/nm29_festas_setimo_mes_post.jpg",
+      "mediaHint": "Lanternas acendendo entre cabanas de ramos verdes enquanto o toque de trombetas ecoa sob o céu estrelado.",
+      "durationLabel": "0:27",
+      "likes": 610,
+      "caption": "Despertar com as trombetas, receber perdão no Dia da Expiação e celebrar sete dias inteiros de alegria na presença do Senhor!",
+      "subtitle": "“No oitavo dia haverá assembleia solene.” — Nm 29.35",
+      "ref": "Nm 29.1–40 · ONBV",
+      "comments": []
+    }
+  ]
+}

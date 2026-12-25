@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo114": {
+      "word": "Quando o mar viu os israelitas chegando, fugiu",
+      "characterId": "criacao",
+      "question": "Por que o mar fugiu?",
+      "characterAnswer": "Porque diante de Deus até o mar se rende. O salmo transforma o Êxodo e a travessia do Jordão em poesia: a criação inteira recua diante do seu Criador.",
+      "appNote": "O mar dividido está em Êx 14; o Jordão, em Js 3; a água da rocha, em Êx 17.6 e Nm 20.11. É o segundo salmo do Hallel da Páscoa.",
+      "ref": "Sl 114 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_114",
+      "title": "O Mar Viu e Fugiu",
+      "ref": "Sl 114.1–8",
+      "state": "playable",
+      "description": "Um poema curto sobre o Êxodo: quando Israel saiu do Egito, o mar viu e fugiu, o Jordão voltou atrás, os montes pularam como carneiros. A terra é chamada a tremer diante do Deus de Jacó, que transforma a rocha em fonte.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_114": [
+      {
+        "id": "st-sl114-1",
+        "characterId": "criacao",
+        "time": "Saída do Egito",
+        "image": "assets/media/sl_114/sl114_salmo_114_post.jpg",
+        "mediaHint": "O mar se abrindo e recuando, o rio Jordão voltando atrás e montanhas saltando como carneiros, com o povo de Israel passando ao centro.",
+        "ref": "Sl 114.1–8 · ONBV",
+        "caption": "O salmista lembra o dia em que Israel saiu do Egito."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_114": [
+      {
+        "id": "post-sl114-salmo-114",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Saída do Egito",
+        "ref": "Sl 114.1–8 · ONBV",
+        "badge": "Salmos 114 · Salmo · A Terra Treme",
+        "image": "assets/media/sl_114/sl114_salmo_114_post.jpg",
+        "mediaHint": "O mar se abrindo e recuando, o rio Jordão voltando atrás e montanhas saltando como carneiros, com o povo de Israel passando ao centro.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 718,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo114",
+            "value": "Quando o mar viu os israelitas chegando, fugiu"
+          },
+          {
+            "type": "text",
+            "value": ". Os montes pularam como carneiros. O que aconteceu, ó mar, para você fugir? Trema, ó terra, diante do Senhor, o Deus de Jacó, que faz da rocha uma fonte de água!"
+          }
+        ],
+        "verse": {
+          "id": "sl-114-1-8",
+          "ref": "Salmos 114.1–8",
+          "book": "sl",
+          "chapter": 114,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.114.NVI"
+        },
+        "contextNote": "O salmo termina com a rocha transformada em fonte (Sl 114.8).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl114-1",
+      "eraId": "sl_114",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 115",
+      "nextReelId": "reel-sl115-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_114/videos/sl114_salmo_114_reel.mp4",
+      "posterAsset": "assets/media/sl_114/sl114_salmo_114_post.jpg",
+      "mediaHint": "O mar se abrindo e recuando, o rio Jordão voltando atrás e montanhas saltando como carneiros, com o povo de Israel passando ao centro.",
+      "durationLabel": "0:32",
+      "likes": 1164,
+      "caption": "O mar viu o povo de Deus e fugiu. A terra treme diante do Deus de Jacó.",
+      "subtitle": "“Quando o mar viu os israelitas chegando, fugiu” — Sl 114.3",
+      "ref": "Sl 114.1–8 · ONBV",
+      "comments": []
+    }
+  ]
+}

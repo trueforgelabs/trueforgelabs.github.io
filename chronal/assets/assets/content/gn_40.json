@@ -1,0 +1,372 @@
+{
+  "characters": {
+    "copeiro": {
+      "id": "copeiro",
+      "name": "Chefe dos Copeiros",
+      "handle": "@copeiro.farao",
+      "avatar": "assets/characters/copeiro/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/copeiro/sheet.jpg",
+      "status": "Oficial do Faraó · Gn 40–41",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_40",
+      "bio": "Alto oficial encarregado da taça e da segurança alimentar do faraó. Preso temporariamente junto a José, teve seu sonho da videira de três ramos interpretado corretamente — mas esqueceu-se de José por dois longos anos.",
+      "lineage": "Oficial da corte real do Faraó no Egito (Gn 40.1–23; 41.9–13)"
+    },
+    "padeiro": {
+      "id": "padeiro",
+      "name": "Chefe dos Padeiros",
+      "handle": "@padeiro.farao",
+      "avatar": "assets/characters/padeiro/avatar.jpg",
+      "diedIn": "gn_40",
+      "sheetAsset": "assets/characters/padeiro/sheet.jpg",
+      "status": "Oficial do Faraó · Gn 40",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_40",
+      "bio": "Alto oficial da cozinha real do faraó preso na mesma cela do copeiro. Sonhou com três cestos de pão sobre a cabeça bicados pelas aves — e ouviu de José a interpretação honesta de sua sentença.",
+      "lineage": "Oficial da corte real do Faraó no Egito (Gn 40.1–22)"
+    }
+  },
+  "terms": {
+    "interpretacoesDeDeus": {
+      "word": "“As interpretações não pertencem a Deus?”",
+      "characterId": "jose",
+      "question": "Qual a diferença entre José e os adivinhos egípcios ao interpretar sonhos?",
+      "characterAnswer": "No Egito havia livros inteiros de magia e sacerdotes profissionais de sonhos. Mas eu não tinha livros nem magia — apenas um Deus vivo que conhece o futuro! Por isso fiz questão de dar toda a glória a Ele antes mesmo de ouvir os sonhos.",
+      "appNote": "A humildade de José em Gn 40.8 antecipa exatamente o que ele dirá ao próprio Faraó dois anos depois em Gn 41.16: “Não está em mim; Deus dará ao faraó uma resposta favorável.”",
+      "ref": "Gn 40.8 · ONBV"
+    },
+    "esquecimentoCopeiro": {
+      "word": "não se lembrou de José; esqueceu-se dele",
+      "characterId": "criacao",
+      "question": "Por que o capítulo 40 termina com essa nota tão melancólica de esquecimento?",
+      "characterAnswer": "Porque a espera muitas vezes parece silenciosa demais! José pediu “lembre-se de mim”, e o copeiro se esqueceu por dois anos inteiros — mas Deus jamais se esquece, e prepara em silêncio a hora exata da virada.",
+      "appNote": "O último versículo de Gn 40 (“o chefe dos copeiros, porém, não se lembrou de José; esqueceu-se dele”) é um dos ganchos narrativos mais poderosos de toda a Bíblia, preparando a virada triunfal de Gn 41!",
+      "ref": "Gn 40.14–15, 23 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_40",
+      "title": "Os Sonhos na Prisão · O Copeiro e o Padeiro",
+      "ref": "Gn 40.1–23",
+      "state": "playable",
+      "description": "Na prisão do rei, José acolhe dois oficiais do faraó aflitos com seus sonhos, interpreta ambos com precisão — e espera em silêncio quando o copeiro restaurado se esquece dele.",
+      "avatars": [
+        "jose",
+        "copeiro",
+        "padeiro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_40": [
+      {
+        "id": "st-gn40-1",
+        "characterId": "jose",
+        "time": "Manhã no cárcere · Olhar atento",
+        "image": "assets/media/gn_40/gn40_sonhos_prisao_post.jpg",
+        "mediaHint": "Cela iluminada por luz suave da manhã na prisão real: José (aparência canônica) inclinando-se empático para conversar com o chefe dos copeiros e o chefe dos padeiros (aparências canônicas), ambos cabisbaixos e inquietos após seus sonhos.",
+        "ref": "Gn 40.1–8 · ONBV",
+        "caption": "Cheguei cedo para servi-los e notei logo o rosto triste dos dois oficiais do faraó. “Por que vocês estão abatidos hoje? As interpretações não pertencem a Deus?”"
+      },
+      {
+        "id": "st-gn40-2",
+        "characterId": "copeiro",
+        "time": "Prisão real · A videira de três ramos",
+        "image": "assets/media/gn_40/gn40_sonho_copeiro_post.jpg",
+        "mediaHint": "Composição poética dupla: no plano real José ouvindo atento o copeiro na prisão; acima em aura suave de sonho, uma videira viçosa com três ramos carregados de uvas maduras sendo espremidas na taça dourada do faraó.",
+        "ref": "Gn 40.9–15 · ONBV",
+        "caption": "Sonhei com uma videira de três ramos que brotou uvas maduras na taça do faraó! José disse que em três dias serei restaurado ao palácio — e me pediu apenas que eu me lembre dele."
+      },
+      {
+        "id": "st-gn40-3",
+        "characterId": "jose",
+        "time": "Prisão do Rei · Silêncio após o banquete",
+        "image": "assets/media/gn_40/gn40_esquecimento_post.jpg",
+        "mediaHint": "Pôr do sol dourado entrando pelas grades altas da prisão egípcia: José (aparência canônica) sentado em paz silenciosa olhando para a luz enquanto ao longe as luzes do palácio do faraó celebram o aniversário real.",
+        "ref": "Gn 40.20–23 · ONBV",
+        "caption": "Tudo aconteceu exatamente como Deus revelou no terceiro dia. O copeiro voltou ao palácio — mas ninguém veio me buscar. Continuarei confiando em Deus."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_40": [
+      {
+        "id": "post-gn40-oficiais-tristes",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Cárcere Real · Empatia na dor",
+        "ref": "Gn 40.1–8 · ONBV",
+        "badge": "Gênesis 40 · Parte 1/4 · “Por que estão tristes?”",
+        "image": "assets/media/gn_40/gn40_sonhos_prisao_post.jpg",
+        "mediaHint": "Interior da prisão do capitão da guarda: José (aparência canônica) trazendo água e ouvindo com empatia genuína o chefe dos copeiros e o chefe dos padeiros (aparências canônicas), sentados aflitos após os sonhos da noite.",
+        "featuredCharacters": [
+          "jose",
+          "copeiro",
+          "padeiro"
+        ],
+        "likes": 814,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O capitão da guarda confiou aos meus cuidados dois presos ilustres: o "
+          },
+          {
+            "type": "mention",
+            "characterId": "copeiro",
+            "value": "@copeiro.farao"
+          },
+          {
+            "type": "text",
+            "value": " e o "
+          },
+          {
+            "type": "mention",
+            "characterId": "padeiro",
+            "value": "@padeiro.farao"
+          },
+          {
+            "type": "text",
+            "value": ". Esta manhã percebi o semblante abatido deles — ambos tiveram sonhos intensos na mesma noite e lamentavam não haver intérpretes ali. Respondi na hora: "
+          },
+          {
+            "type": "term",
+            "key": "interpretacoesDeDeus",
+            "value": "“As interpretações não pertencem a Deus?”"
+          },
+          {
+            "type": "text",
+            "value": " Contem-me os seus sonhos!"
+          }
+        ],
+        "verse": {
+          "id": "gn-40-1-8",
+          "ref": "Gênesis 40.1–8",
+          "book": "gn",
+          "chapter": 40,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.40.NVI"
+        },
+        "contextNote": "Mesmo sofrendo injustiça há anos, José não se fechou na autopiedade: foi sua sensibilidade ao notar o rosto triste de dois companheiros de cela (v. 6–7) que abriu a porta para o seu futuro inteiro!",
+        "comments": []
+      },
+      {
+        "id": "post-gn40-sonho-copeiro",
+        "type": "image",
+        "characterId": "copeiro",
+        "time": "Cárcere Real · Videira de três ramos",
+        "ref": "Gn 40.9–15 · ONBV",
+        "badge": "Diálogo · Parte 2/4 · “Lembre-se de mim”",
+        "image": "assets/media/gn_40/gn40_sonho_copeiro_post.jpg",
+        "mediaHint": "Cena poética na prisão: o chefe dos copeiros narrando entusiasmado seu sonho da videira com três ramos de uvas maduras enquanto José (aparência canônica) ouve e lhe pede com sinceridade que fale dele ao faraó.",
+        "featuredCharacters": [
+          "copeiro",
+          "jose"
+        ],
+        "likes": 842,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A resposta de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " devolveu esperança ao meu coração: em três dias voltarei a servir a taça do faraó! E ouvi pela primeira vez a história sofrida desse jovem inocente que me pediu apenas que eu me lembrasse dele."
+          }
+        ],
+        "verse": {
+          "id": "gn-40-9-15",
+          "ref": "Gênesis 40.9–15",
+          "book": "gn",
+          "chapter": 40,
+          "fromVerse": 9,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.40.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare na nobreza de José nos v. 14–15: mesmo narrando que fora sequestrado de sua terra, ele não expõe os nomes dos irmãos nem fala mal de Potifar — apenas afirma sua inocência com dignidade.",
+        "comments": [
+          {
+            "characterId": "copeiro",
+            "role": "O sonho da videira (Gn 40.9–11)",
+            "text": "No meu sonho havia diante de mim uma videira com três ramos! Mal brotou, floresceu e os cachos logo amadureceram em uvas. A taça do faraó estava na minha mão; espremi as uvas na taça e a entreguei ao faraó!",
+            "replies": [
+              {
+                "characterId": "jose",
+                "role": "Boas notícias em três dias (Gn 40.12–13)",
+                "text": "Esta é a interpretação: os três ramos são três dias! Dentro de três dias o faraó vai reabilitá-lo, restaurá-lo ao seu cargo e você voltará a colocar a taça nas mãos dele exatamente como antes."
+              },
+              {
+                "characterId": "jose",
+                "role": "Um pedido sincero (Gn 40.14–15)",
+                "text": "Quando tudo estiver bem com você, por favor lembre-se de mim e tenha bondade comigo: fale de mim ao faraó e tire-me desta prisão! Fui sequestrado da terra dos hebreus e tampouco aqui fiz coisa alguma para merecer esta masmorra."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn40-sonho-padeiro",
+        "type": "image",
+        "characterId": "padeiro",
+        "time": "Cárcere Real · Três cestos de pão",
+        "ref": "Gn 40.16–19 · ONBV",
+        "badge": "Gênesis 40 · Parte 3/4 · Verdade difícil",
+        "image": "assets/media/gn_40/gn40_sonho_padeiro_post.jpg",
+        "mediaHint": "Cena sóbria na prisão: o chefe dos padeiros (aparência canônica) ouvindo com o olhar sério a interpretação honesta e compassiva de José (aparência canônica), com aura simbólica suave de três cestos de pão branco e aves voando acima.",
+        "featuredCharacters": [
+          "padeiro",
+          "jose"
+        ],
+        "likes": 538,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Animado pela boa interpretação do "
+          },
+          {
+            "type": "mention",
+            "characterId": "copeiro",
+            "value": "@copeiro.farao"
+          },
+          {
+            "type": "text",
+            "value": ", contei também o meu sonho a "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": ": três cestos de pão fino sobre minha cabeça, mas as aves comiam do cesto mais alto. Com coragem e honestidade, José não me enganou com falsas promessas e anunciou o juízo que viria em três dias."
+          }
+        ],
+        "verse": {
+          "id": "gn-40-16-19",
+          "ref": "Gênesis 40.16–19",
+          "book": "gn",
+          "chapter": 40,
+          "fromVerse": 16,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.40.NVI"
+        },
+        "contextNote": "José demonstra o caráter de um verdadeiro porta-voz de Deus: não adoça a verdade para agradar ninguém — fala tanto a palavra de restauração quanto a palavra difícil com total fidelidade.",
+        "comments": []
+      },
+      {
+        "id": "post-gn40-esquecimento-espera",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Aniversário do Faraó · A espera silenciosa",
+        "ref": "Gn 40.20–23 · ONBV",
+        "badge": "Gênesis 40 · Parte 4/4 · Esquecido, mas não por Deus",
+        "image": "assets/media/gn_40/gn40_esquecimento_post.jpg",
+        "mediaHint": "Noite serena na prisão real egípcia: José (aparência canônica) de pé sob um raio prateado de luar vindo da janela alta, com expressão resiliente e confiante enquanto ao longe o palácio do faraó brilha em festa.",
+        "featuredCharacters": [
+          "jose",
+          "copeiro",
+          "padeiro"
+        ],
+        "likes": 994,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No terceiro dia, aniversário do faraó, tudo aconteceu exatamente como Deus revelara: o "
+          },
+          {
+            "type": "mention",
+            "characterId": "copeiro",
+            "value": "@copeiro.farao"
+          },
+          {
+            "type": "text",
+            "value": " voltou ao seu posto e o "
+          },
+          {
+            "type": "mention",
+            "characterId": "padeiro",
+            "value": "@padeiro.farao"
+          },
+          {
+            "type": "text",
+            "value": " foi executado. Mas o chefe dos copeiros "
+          },
+          {
+            "type": "term",
+            "key": "esquecimentoCopeiro",
+            "value": "não se lembrou de mim; esqueceu-se completamente"
+          },
+          {
+            "type": "text",
+            "value": ". Os homens podem esquecer — mas Deus jamais esquece o seu tempo."
+          }
+        ],
+        "verse": {
+          "id": "gn-40-20-23",
+          "ref": "Gênesis 40.20–23",
+          "book": "gn",
+          "chapter": 40,
+          "fromVerse": 20,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.40.NVI"
+        },
+        "contextNote": "Se o copeiro tivesse lembrado de José imediatamente, José talvez apenas tivesse voltado livre para Canaã — e nunca teria se tornado governador do Egito para salvar milhões da fome! O atraso de dois anos fazia parte do relógio perfeito de Deus.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Transição · Gn 40 → Gn 41",
+            "text": "Dois anos se passam no silêncio da prisão — até que uma noite o próprio Faraó acorda perturbado com dois sonhos que ninguém no Egito consegue decifrar!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn40-1",
+      "eraId": "gn_40",
+      "seriesTitle": "Sonhos na Prisão · Parte 1/2 — A Videira e os Cestos",
+      "nextLabel": "Parte 2/2 — Esquecido na Masmorra",
+      "nextReelId": "reel-gn40-2",
+      "characterId": "jose",
+      "videoAsset": "assets/media/gn_40/videos/gn40_sonhos_prisao.mp4",
+      "posterAsset": "assets/media/gn_40/gn40_sonho_copeiro_post.jpg",
+      "mediaHint": "Vídeo animado: visões luminosas da videira de três ramos e dos três cestos surgindo suavemente enquanto José interpreta os sonhos na prisão real.",
+      "durationLabel": "0:12",
+      "likes": 830,
+      "caption": "Na prisão do rei, olhei para a dor dos meus companheiros de cela e lhes falei dos sonhos cuja interpretação pertence somente a Deus.",
+      "subtitle": "“As interpretações não pertencem a Deus? Contem-me o que sonharam.” — Gn 40.8",
+      "ref": "Gn 40.1–19 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn40-2",
+      "eraId": "gn_40",
+      "seriesTitle": "Sonhos na Prisão · Parte 2/2 — A Espera Silenciosa",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn40-1",
+      "characterId": "jose",
+      "videoAsset": "assets/media/gn_40/videos/gn40_esquecimento.mp4",
+      "posterAsset": "assets/media/gn_40/gn40_esquecimento_post.jpg",
+      "mediaHint": "Vídeo animado: luz da lua entrando pelas grades sobre o rosto sereno de José enquanto o palácio distante celebra — gancho emocionante para Gênesis 41.",
+      "durationLabel": "0:12",
+      "likes": 965,
+      "caption": "O copeiro voltou ao palácio e se esqueceu de mim na prisão — mas o tempo de Deus jamais se atrasa.",
+      "subtitle": "“O chefe dos copeiros, porém, não se lembrou de José; esqueceu-se dele.” — Gn 40.23",
+      "ref": "Gn 40.20–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

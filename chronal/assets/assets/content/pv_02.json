@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "proverbios2": {
+      "word": "Pois é o Senhor quem dá a sabedoria",
+      "characterId": "salomao",
+      "question": "Se a sabedoria é dom de Deus, por que buscá-la?",
+      "characterAnswer": "Porque Deus dá a quem procura. Eu pedi sabedoria a Deus, e ele me deu. Mas o coração precisa querer, como quem cava atrás de prata.",
+      "appNote": "Tg 1.5 ensina a pedir sabedoria a Deus, que a dá a todos generosamente. O capítulo 2 é um longo período condicional em hebraico: 'se...' (2.1–4), 'então...' (2.5–22).",
+      "ref": "Pv 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_02",
+      "title": "Procure como Prata",
+      "ref": "Pv 2.1–22",
+      "state": "playable",
+      "description": "O pai ensina que, se o filho buscar a sabedoria como quem procura prata e tesouros escondidos, entenderá o temor do Senhor. É o Senhor quem dá a sabedoria. Ela o guardará dos homens perversos e da mulher que abandona a aliança.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_02": [
+      {
+        "id": "st-pv02-1",
+        "characterId": "salomao",
+        "time": "Lições no Palácio",
+        "image": "assets/media/pv_02/pv02_proverbios_2_post.jpg",
+        "mediaHint": "Um jovem cavando a terra com uma lamparina e encontrando, em vez de prata, um rolo brilhante de sabedoria.",
+        "ref": "Pv 2.1–22 · ONBV",
+        "caption": "Meu filho, se você guardar as minhas palavras no coração, vai entender o temor do Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_02": [
+      {
+        "id": "post-pv02-proverbios-2",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Lições no Palácio",
+        "ref": "Pv 2.1–22 · ONBV",
+        "badge": "Provérbios 2 · Jerusalém · Um Tesouro Escondido",
+        "image": "assets/media/pv_02/pv02_proverbios_2_post.jpg",
+        "mediaHint": "Um jovem cavando a terra com uma lamparina e encontrando, em vez de prata, um rolo brilhante de sabedoria.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Se você procurar a sabedoria como quem procura prata, como quem busca um tesouro escondido, encontrará o conhecimento de Deus. "
+          },
+          {
+            "type": "term",
+            "key": "proverbios2",
+            "value": "Pois é o Senhor quem dá a sabedoria"
+          },
+          {
+            "type": "text",
+            "value": "; ele guarda o caminho dos que são fiéis. Eu lhe digo isso por experiência."
+          }
+        ],
+        "verse": {
+          "id": "pv-02-1-22",
+          "ref": "Provérbios 2.1–22",
+          "book": "pv",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.2.NVI"
+        },
+        "contextNote": "A sabedoria protege do homem perverso e da mulher que abandona a aliança (Pv 2.12–17).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv02-1",
+      "eraId": "pv_02",
+      "seriesTitle": "Provérbios · O Pai e a Sabedoria",
+      "nextLabel": "Ir para Pv 3",
+      "nextReelId": "reel-pv03-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/pv_02/videos/pv02_proverbios_2_reel.mp4",
+      "posterAsset": "assets/media/pv_02/pv02_proverbios_2_post.jpg",
+      "mediaHint": "Um jovem cavando a terra com uma lamparina e encontrando, em vez de prata, um rolo brilhante de sabedoria.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Busquem a sabedoria como prata escondida. Eu aprendi: é o Senhor quem a dá.",
+      "subtitle": "“Pois é o Senhor quem dá a sabedoria” — Pv 2.6",
+      "ref": "Pv 2.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

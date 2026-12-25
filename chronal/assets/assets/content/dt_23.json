@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "naoEntregarasFugitivo": {
+      "word": "não entregarás ao seu senhor o servo que se refugiou contigo",
+      "characterId": "moises",
+      "question": "Num mundo onde todos os códigos antigos puniam com a morte quem escondesse um escravo fugitivo, por que Israel recebeu exatamente a ordem oposta?",
+      "characterAnswer": "Porque nós mesmos fomos escravos fugitivos que o Senhor acolheu no deserto! Em qualquer reino ao redor, devolver um fugitivo era obrigação — mas na terra do Senhor, quem foge da opressão encontra abrigo, escolha livre de moradia e proteção contra qualquer abuso!",
+      "appNote": "Compare Dt 23.15–16 com o Código de Hamurabi (§15–19), que condenava à morte quem abrigasse um escravo fugitivo: a lei de Deuteronômio é revolucionária na proteção à liberdade humana.",
+      "ref": "Dt 23.15–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_23",
+      "title": "Refúgio ao Fugitivo, Pureza e Honestidade",
+      "ref": "Dt 23.1–25",
+      "state": "playable",
+      "description": "Moisés regula a santidade da assembleia e do acampamento, proclama a lei revolucionária de acolher o servo fugitivo sem jamais devolvê-lo ao opressor, proíbe juros sobre o irmão e garante alimento ao faminto de passagem.",
+      "avatars": [
+        "moises",
+        "anciaos_israel",
+        "nova_geracao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_23": [
+      {
+        "id": "st-dt23-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Terra de Abrigo",
+        "image": "assets/media/dt_23/dt23_abrigo_vinha_post.jpg",
+        "mediaHint": "Um viajante cansado sendo acolhido com paz à porta de uma casa israelita junto a vinhas maduras sob a luz amena da tarde, sem correntes nem opressão.",
+        "ref": "Dt 23.1–25 · ONBV",
+        "caption": "Nunca entreguem ao seu senhor um escravo que fugiu buscando refúgio entre vocês! Ele morará em liberdade na cidade que escolher — e jamais o oprimam!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_23": [
+      {
+        "id": "post-dt23-abrigo-honestidade",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Santidade & Liberdade",
+        "ref": "Dt 23.1–25 · ONBV",
+        "badge": "Deuteronômio 23 · Abrigo, Higiene & Honestidade",
+        "image": "assets/media/dt_23/dt23_abrigo_vinha_post.jpg",
+        "mediaHint": "Viajante comendo uvas frescas à beira de uma vinha israelita com sorriso de gratidão enquanto um morador acolhe um refugiado às portas da vila.",
+        "featuredCharacters": [
+          "moises",
+          "anciaos_israel",
+          "nova_geracao"
+        ],
+        "likes": 910,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O acampamento onde o Senhor anda precisa ser limpo, íntegro e acolhedor! Nunca desprezem o edomita nem o egípcio — pois fomos estrangeiros na terra dele. E gravem esta ordem contra toda opressão: "
+          },
+          {
+            "type": "term",
+            "key": "naoEntregarasFugitivo",
+            "value": "não entregarás ao seu senhor o servo que se refugiou contigo"
+          },
+          {
+            "type": "text",
+            "value": "! Não cobrem juros do seu irmão em necessidade; cumpram a palavra dos seus votos; e permitam ao viajante faminto comer uvas na vinha ou espigas na seara com a mão para matar a fome!"
+          }
+        ],
+        "verse": {
+          "id": "dt-23-1-25",
+          "ref": "Deuteronômio 23.1–25",
+          "book": "dt",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.23.NVI"
+        },
+        "contextNote": "A regra de Dt 23.24–25 (comer espigas à mão para saciar a fome) foi o direito legal exercido pelos discípulos de Jesus nos trigais (Mt 12.1).",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Herdeiros da Promessa",
+            "text": "Uma terra onde quem foge da opressão ganha lar e quem passa com fome pode comer da vinha sem humilhação — é esse Israel que queremos construir!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt23-1",
+      "eraId": "dt_23",
+      "seriesTitle": "Terra de Abrigo · Liberdade e Compaixão",
+      "nextLabel": "Ir para Dt 24",
+      "nextReelId": "reel-dt24-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_23/videos/dt23_abrigo_reel.mp4",
+      "posterAsset": "assets/media/dt_23/dt23_abrigo_vinha_post.jpg",
+      "mediaHint": "Mão colhendo uvas maduras sob luz dourada da tarde junto a uma porta aberta acolhendo um viajante.",
+      "durationLabel": "0:29",
+      "likes": 878,
+      "caption": "Jamais devolvam um refugiado ao opressor, não cobrem juros do irmão aflito e deixem o faminto saciar-se na lavoura!",
+      "subtitle": "“Contigo habitará onde escolher; não o oprimirás.” — Dt 23.16",
+      "ref": "Dt 23.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

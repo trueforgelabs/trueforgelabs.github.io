@@ -1,0 +1,182 @@
+{
+  "characters": {},
+  "terms": {
+    "liberdadeSetimoAno": {
+      "word": "no sétimo ano sairá livre sem pagar nada",
+      "characterId": "moises",
+      "question": "Por que a primeira lei civil depois dos Dez Mandamentos fala sobre servos e alforria?",
+      "characterAnswer": "Porque nós mesmos acabávamos de sair da escravidão do Egito! Num mundo antigo onde escravidão por dívidas era eterna e cruel, Deus impôs limites firmes: um servo hebreu seria livre no sétimo ano, o sequestro para escravidão era crime gravíssimo e quem ferisse um servo tinha de libertá-lo imediatamente!",
+      "appNote": "A legislação do Livro da Aliança (Êx 21–23) aplica os Dez Mandamentos a casos práticos do dia a dia, elevando radicalmente a dignidade humana em comparação aos códigos babilônicos antigos.",
+      "ref": "Êx 21.1–11, 26–27 · ONBV"
+    },
+    "olhoPorOlho": {
+      "word": "vida por vida, olho por olho, dente por dente",
+      "characterId": "moises",
+      "question": "A lei do “olho por olho” incentivava vingança pessoal?",
+      "characterAnswer": "Pelo contrário! Entre os povos antigos — como no cântico vingativo de Lameque nos tempos antigos — quem sofria um arranhão matava a família inteira do agressor! Essa regra nos tribunais coloca um TETO máximo de proporcionalidade e reparação justa — proibindo a vingança desmedida!",
+      "appNote": "Nos versículos 22–36 o próprio texto mostra que danos físicos e materiais eram resolvidos mediante indenização justa avaliada pelos juízes, protegendo inclusive a mulher grávida, servos e vizinhos.",
+      "ref": "Êx 21.22–36 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_21",
+      "title": "O Livro da Aliança (I) · Dignidade e Justiça",
+      "ref": "Êx 21.1–36",
+      "state": "playable",
+      "description": "Os Dez Mandamentos descem ao cotidiano: alforria de servos no sétimo ano, proteção à vida humana, limite proporcional contra vinganças desmedidas e responsabilidade civil.",
+      "avatars": [
+        "moises",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_21": [
+      {
+        "id": "st-ex21-1",
+        "characterId": "moises",
+        "time": "Sinai · A Lei no cotidiano",
+        "image": "assets/media/ex_21/ex21_justica_alianca_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) escrevendo num pergaminho de couro à sombra da tenda diante do Monte Sinai enquanto juízes israelitas aprendem as leis de dignidade humana, alforria e justiça proporcional.",
+        "ref": "Êx 21.1–36 · ONBV",
+        "caption": "Fé verdadeira não fica só nas nuvens do Sinai: ela protege o servo endividado, defende a vida inocente, freia a vingança e cobra responsabilidade pelo bem do vizinho!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_21": [
+      {
+        "id": "post-ex21-dignidade-servos",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Limites à servidão",
+        "ref": "Êx 21.1–11 · ONBV",
+        "badge": "Êxodo 21 · Parte 1/3 · Alforria no 7º ano",
+        "image": "assets/media/ex_21/ex21_justica_alianca_post.jpg",
+        "mediaHint": "Cena comunitária luminosa em Israel: um servo hebreu recebendo liberdade no sétimo ano com dignidade diante dos juízes, enquanto Moisés registra as ordenanças civis da Aliança.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 624,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A primeira lei social que o Senhor entregou depois dos Dez Mandamentos protege quem caiu em servidão por dívida: "
+          },
+          {
+            "type": "term",
+            "key": "liberdadeSetimoAno",
+            "value": "no sétimo ano sairá livre sem pagar nada"
+          },
+          {
+            "type": "text",
+            "value": "! E as servas tinham direitos garantidos de alimento, vestuário e dignidade — se fossem negados, ficavam livres sem resgate!"
+          }
+        ],
+        "verse": {
+          "id": "ex-21-1-11",
+          "ref": "Êxodo 21.1–11",
+          "book": "ex",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.21.NVI"
+        },
+        "contextNote": "Diferente da escravidão racial moderna, a servidão hebraica aqui era trabalho contratual temporário para pagar dívidas — e Deus imediatamente impõe prazo máximo de seis anos e proteções rigorosas contra abuso!",
+        "comments": []
+      },
+      {
+        "id": "post-ex21-vida-proporcionalidade",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Proteção à vida e justiça",
+        "ref": "Êx 21.12–36 · ONBV",
+        "badge": "Êxodo 21 · Parte 2/3 · Freio contra a vingança",
+        "image": "assets/media/ex_21/ex21_tribunal_justica_post.jpg",
+        "mediaHint": "Anciãos e juízes israelitas sentados à porta do acampamento mediando com equidade uma causa entre vizinhos sob orientação de Moisés.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 668,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "As ordenanças distinguem homicídio doloso de acidente involuntário (criando lugar de refúgio para o inocente), punem o tráfico humano e protegem pais, mães, gestantes e servos feridos. A regra “"
+          },
+          {
+            "type": "term",
+            "key": "olhoPorOlho",
+            "value": "vida por vida, olho por olho, dente por dente"
+          },
+          {
+            "type": "text",
+            "value": "” estabelece um limite justo contra vinganças sem freio — e exige reparação honesta até quando alguém deixa um poço destampado ou negligencia um animal perigoso!"
+          }
+        ],
+        "verse": {
+          "id": "ex-21-12-36",
+          "ref": "Êxodo 21.12–36",
+          "book": "ex",
+          "chapter": 21,
+          "fromVerse": 12,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.21.NVI"
+        },
+        "contextNote": "Repare em Êxodo 21.26–27: ferir até um único dente de um servo garantia sua liberdade imediata — algo impensável em qualquer outro código jurídico do antigo Oriente Médio!",
+        "comments": []
+      },
+      {
+        "id": "post-ex21-etica-comunitaria",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Sinai · Cuidado mútuo",
+        "ref": "Êx 21.33–36 · ONBV",
+        "badge": "Êxodo 21 · Parte 3/3 · Responsabilidade pelo próximo",
+        "image": "assets/media/ex_21/ex21_poco_tampado_post.jpg",
+        "mediaHint": "Cena cotidiana luminosa no acampamento de Israel: dois vizinhos cobrindo cuidadosamente um poço recém-cavado com uma tampa de pedra para proteger pessoas e animais que passam.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 530,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na ética do Sinai, não basta “não fazer o mal de propósito” — amar o próximo significa também prevenir acidentes, tampar o poço que você abriu e reparar fielmente qualquer prejuízo causado ao irmão!"
+          }
+        ],
+        "verse": {
+          "id": "ex-21-33-34",
+          "ref": "Êxodo 21.33–34",
+          "book": "ex",
+          "chapter": 21,
+          "fromVerse": 33,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.21.NVI"
+        },
+        "contextNote": "No próximo capítulo (Êx 22), o Livro da Aliança aprofunda a restituição de bens e traz algumas das leis mais belas da Bíblia em defesa do estrangeiro, da viúva, do órfão e do pobre.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex21-1",
+      "eraId": "ex_21",
+      "seriesTitle": "Livro da Aliança · Dignidade e Justiça no Cotidiano",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex21-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_21/videos/ex21_justica_alianca.mp4",
+      "posterAsset": "assets/media/ex_21/ex21_justica_alianca_post.jpg",
+      "mediaHint": "Vídeo animado: Moisés registrando o Livro da Aliança ao pé do Sinai enquanto a comunidade pratica alforria, proteção à vida e cuidado mútuo.",
+      "durationLabel": "0:12",
+      "likes": 590,
+      "caption": "Do topo do Sinai para o dia a dia: alforria no 7º ano, limite à vingança e cuidado concreto com a vida do vizinho.",
+      "subtitle": "“No sétimo ano sairá livre sem pagar nada.” — Êx 21.2",
+      "ref": "Êx 21.1–36 · ONBV",
+      "comments": []
+    }
+  ]
+}

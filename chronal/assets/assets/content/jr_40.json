@@ -1,0 +1,131 @@
+{
+  "characters": {
+    "gedalias": {
+      "id": "gedalias",
+      "name": "Gedalias",
+      "handle": "@gedalias.mispa",
+      "avatar": "assets/characters/gedalias/avatar.jpg",
+      "sheetAsset": "assets/characters/gedalias/sheet.jpg",
+      "status": "Fiquem na terra e sirvam ao rei da Babilônia",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jr_40",
+      "bio": "Filho de Aicam e neto de Safã. Depois da queda de Jerusalém, o rei da Babilônia me nomeou governador dos que ficaram em Judá. Recebi Jeremias em Mispá e chamei o povo para colher e viver em paz.",
+      "lineage": "Filho de Aicam · Governador em Mispá"
+    },
+    "aicam": {
+      "id": "aicam",
+      "name": "Aicam",
+      "handle": "@aicam.juda",
+      "avatar": "assets/characters/aicam/avatar.jpg",
+      "sheetAsset": "assets/characters/aicam/sheet.jpg",
+      "status": "Filho de Safã · Jr 26; 40",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jr_40",
+      "bio": "Filho do escriba Safã na corte de Judá. Protegeu o profeta Jeremias da morte e foi pai de Gedalias, governador de Judá após a queda de Jerusalém.",
+      "lineage": "Filho de Safã · Pai de Gedalias (2 Rs 22.12; Jr 26.24; 40.5)"
+    }
+  },
+  "terms": {
+    "jeremias40": {
+      "word": "Fiquem conosco e sirvam ao rei da Babilônia",
+      "characterId": "gedalias",
+      "question": "Por que Gedalias não acreditou no aviso?",
+      "characterAnswer": "Porque eu queria acreditar na paz. Achei que Joanã estava exagerando. Eu confiei demais em quem comia à minha mesa.",
+      "appNote": "2 Rs 25.22–26 resume o governo de Gedalias. Um selo com a inscrição pertence a Gedalias, que está sobre a casa foi achado em Laquis e pode ser dele.",
+      "ref": "Jr 40 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_40",
+      "title": "Governador em Mispá",
+      "ref": "Jr 40.1–16",
+      "state": "playable",
+      "description": "Nebuzaradã, chefe da guarda babilônica, encontra Jeremias acorrentado entre os cativos em Ramá e o solta: você pode ir para a Babilônia ou ficar. Jeremias vai até Gedalias, nomeado governador em Mispá. Gedalias chama os soldados dispersos e o povo: fiquem na terra, colham uvas e frutas e vivam em paz. Joanã o avisa de um plano para matá-lo, mas ele não acredita.",
+      "avatars": [
+        "gedalias",
+        "jeremias",
+        "nabucodonosor"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_40": [
+      {
+        "id": "st-jr40-1",
+        "characterId": "gedalias",
+        "time": "Mispá · Depois da Queda",
+        "image": "assets/media/jr_40/jr40_jeremias_40_post.jpg",
+        "mediaHint": "Gedalias recebendo soldados cansados e famílias em Mispá, enquanto camponeses colhem uvas nos campos ao redor.",
+        "ref": "Jr 40.1–16 · ONBV",
+        "caption": "Eu recebi Jeremias em Mispá e chamei o povo para viver em paz."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_40": [
+      {
+        "id": "post-jr40-jeremias-40",
+        "type": "image",
+        "characterId": "gedalias",
+        "time": "Mispá · Depois da Queda",
+        "ref": "Jr 40.1–16 · ONBV",
+        "badge": "Jeremias 40 · Mispá · Um Recomeço",
+        "image": "assets/media/jr_40/jr40_jeremias_40_post.jpg",
+        "mediaHint": "Gedalias recebendo soldados cansados e famílias em Mispá, enquanto camponeses colhem uvas nos campos ao redor.",
+        "featuredCharacters": [
+          "gedalias"
+        ],
+        "likes": 980,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Jerusalém caiu, mas ainda havia gente na terra. Eu jurei aos soldados: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias40",
+            "value": "Fiquem conosco e sirvam ao rei da Babilônia"
+          },
+          {
+            "type": "text",
+            "value": ". Colham o vinho e as frutas e fiquem nas cidades."
+          }
+        ],
+        "verse": {
+          "id": "jr-40-1-16",
+          "ref": "Jeremias 40.1–16",
+          "book": "jr",
+          "chapter": 40,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.40.NVI"
+        },
+        "contextNote": "Mispá, a cerca de 12 km ao norte de Jerusalém, foi o centro do governo depois da queda.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr40-1",
+      "eraId": "jr_40",
+      "seriesTitle": "Jeremias · A Queda de Jerusalém",
+      "nextLabel": "Ir para Jr 41",
+      "nextReelId": "reel-jr41-1",
+      "characterId": "gedalias",
+      "videoAsset": "assets/media/jr_40/videos/jr40_jeremias_40_reel.mp4",
+      "posterAsset": "assets/media/jr_40/jr40_jeremias_40_post.jpg",
+      "mediaHint": "Gedalias recebendo soldados cansados e famílias em Mispá, enquanto camponeses colhem uvas nos campos ao redor.",
+      "durationLabel": "0:30",
+      "likes": 1130,
+      "caption": "Eu disse ao povo: fiquem na terra e vivam em paz.",
+      "subtitle": "“Fiquem conosco e sirvam ao rei da Babilônia” — Jr 40.9",
+      "ref": "Jr 40.1–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

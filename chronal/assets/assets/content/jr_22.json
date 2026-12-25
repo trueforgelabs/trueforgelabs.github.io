@@ -1,0 +1,118 @@
+{
+  "characters": {
+    "jeoaquim": {
+      "id": "jeoaquim",
+      "name": "Jeoaquim",
+      "handle": "@rei.jeoaquim",
+      "avatar": "assets/characters/jeoaquim/avatar.jpg",
+      "sheetAsset": "assets/characters/jeoaquim/sheet.jpg",
+      "status": "Ninguém vai me dizer como governar",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jr_22",
+      "bio": "Rei de Judá, filho de Josias. O faraó Neco me pôs no trono. Construí um palácio novo com painéis de cedro. Quando leram para mim o rolo de Jeremias, eu cortei as colunas com uma faca e joguei tudo no fogo.",
+      "lineage": "Filho de Josias · Rei de Judá"
+    }
+  },
+  "terms": {
+    "jeremias22": {
+      "word": "Não é isso que significa conhecer-me",
+      "characterId": "jeremias",
+      "question": "O que conhecer a Deus tem a ver com salário?",
+      "characterAnswer": "Tudo. Eu vi que, para Deus, conhecê-lo é defender o pobre e pagar o justo. Josias conhecia Deus porque fazia justiça. Jeoaquim só conhecia o cedro.",
+      "appNote": "2 Rs 23.34–24.6 conta o reinado de Jeoaquim, posto no trono pelo faraó Neco. Conias (22.24) é Joaquim, também chamado Jeconias, levado para a Babilônia em 597 a.C. (2 Rs 24.8–15).",
+      "ref": "Jr 22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_22",
+      "title": "Conhecer É Fazer Justiça",
+      "ref": "Jr 22.1–30",
+      "state": "playable",
+      "description": "Jeremias desce ao palácio e manda o rei fazer justiça. Sobre Jeoaquim, que construiu um palácio de cedro sem pagar os trabalhadores, Deus pergunta: seu pai Josias não comia e bebia, mas fazia justiça? Isso é conhecer o Senhor. Jeoaquim será enterrado como um jumento. Conias será jogado fora como um anel arrancado do dedo.",
+      "avatars": [
+        "jeremias",
+        "jeoaquim",
+        "josias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_22": [
+      {
+        "id": "st-jr22-1",
+        "characterId": "jeremias",
+        "time": "No Palácio de Cedro",
+        "image": "assets/media/jr_22/jr22_jeremias_22_post.jpg",
+        "mediaHint": "O rei Jeoaquim admirando painéis de cedro pintados de vermelho, enquanto trabalhadores sem pagamento saem pela porta dos fundos.",
+        "ref": "Jr 22.1–30 · ONBV",
+        "caption": "Eu entrei no palácio e lembrei ao rei como o pai dele governava."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_22": [
+      {
+        "id": "post-jr22-jeremias-22",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "No Palácio de Cedro",
+        "ref": "Jr 22.1–30 · ONBV",
+        "badge": "Jeremias 22 · Jerusalém · Ai do Palácio Injusto",
+        "image": "assets/media/jr_22/jr22_jeremias_22_post.jpg",
+        "mediaHint": "O rei Jeoaquim admirando painéis de cedro pintados de vermelho, enquanto trabalhadores sem pagamento saem pela porta dos fundos.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ai de quem constrói palácio com injustiça! O seu pai Josias cuidou dos pobres. Eu repito o que Deus disse: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias22",
+            "value": "Não é isso que significa conhecer-me"
+          },
+          {
+            "type": "text",
+            "value": "?"
+          }
+        ],
+        "verse": {
+          "id": "jr-22-1-30",
+          "ref": "Jeremias 22.1–30",
+          "book": "jr",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.22.NVI"
+        },
+        "contextNote": "Jeoacaz (22.11), outro filho de Josias, foi levado preso para o Egito (2 Rs 23.31–34).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr22-1",
+      "eraId": "jr_22",
+      "seriesTitle": "Jeremias · Reis e Falsos Profetas",
+      "nextLabel": "Ir para Jr 23",
+      "nextReelId": "reel-jr23-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_22/videos/jr22_jeremias_22_reel.mp4",
+      "posterAsset": "assets/media/jr_22/jr22_jeremias_22_post.jpg",
+      "mediaHint": "O rei Jeoaquim admirando painéis de cedro pintados de vermelho, enquanto trabalhadores sem pagamento saem pela porta dos fundos.",
+      "durationLabel": "0:36",
+      "likes": 992,
+      "caption": "Eu digo: conhecer a Deus é cuidar do pobre.",
+      "subtitle": "“Não é isso que significa conhecer-me” — Jr 22.16",
+      "ref": "Jr 22.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

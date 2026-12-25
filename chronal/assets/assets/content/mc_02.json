@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "marcos2": {
+      "word": "Os doentes é que precisam de médico, e não os que gozam de saúde!",
+      "characterId": "mateus",
+      "question": "Por que abrir um telhado?",
+      "characterAnswer": "Porque os amigos do paralítico não desistiram. Eu ouvi contar que ele foi perdoado antes de ser curado. Naquele mesmo dia, eu também fui chamado sem merecer.",
+      "appNote": "Levi é o mesmo Mateus (Mt 9.9). Os telhados das casas eram feitos de vigas, ramos e barro, e dava para abri-los.",
+      "ref": "Mc 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_02",
+      "title": "Pelo Telhado",
+      "ref": "Mc 2.1–28",
+      "state": "playable",
+      "description": "Em Cafarnaum, a casa está tão cheia que quatro homens abrem o telhado para descer um paralítico. Jesus perdoa os seus pecados e o faz andar. Depois chama Levi, filho de Alfeu, que larga a cobrança de impostos e o segue; Jesus come na casa dele com pecadores. Ele responde sobre o jejum com o noivo e o vinho novo, e diz que o sábado foi feito por causa do homem.",
+      "avatars": [
+        "mateus",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_02": [
+      {
+        "id": "st-mc02-1",
+        "characterId": "mateus",
+        "time": "Na Casa de Levi",
+        "image": "assets/media/mc_02/mc02_marcos_2_post.jpg",
+        "mediaHint": "Uma mesa farta numa casa de Cafarnaum, com cobradores de impostos e pecadores rindo ao redor de Jesus, enquanto fariseus olham pela porta.",
+        "ref": "Mc 2.1–28 · ONBV",
+        "caption": "Eu larguei o guichê de impostos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_02": [
+      {
+        "id": "post-mc02-marcos-2",
+        "type": "image",
+        "characterId": "mateus",
+        "time": "Na Casa de Levi",
+        "ref": "Mc 2.1–28 · ONBV",
+        "badge": "Marcos 2 · Cafarnaum · Mesa com Pecadores",
+        "image": "assets/media/mc_02/mc02_marcos_2_post.jpg",
+        "mediaHint": "Uma mesa farta numa casa de Cafarnaum, com cobradores de impostos e pecadores rindo ao redor de Jesus, enquanto fariseus olham pela porta.",
+        "featuredCharacters": [
+          "mateus"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu era Levi, o cobrador. Ele disse: siga-me. Eu levantei depressa. Na minha mesa, ele respondeu aos fariseus: "
+          },
+          {
+            "type": "term",
+            "key": "marcos2",
+            "value": "Os doentes é que precisam de médico, e não os que gozam de saúde!"
+          }
+        ],
+        "verse": {
+          "id": "mc-02-1-28",
+          "ref": "Marcos 2.1–28",
+          "book": "mc",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.2.NVI"
+        },
+        "contextNote": "2.27 resume a resposta sobre o sábado: ele foi feito por causa do homem.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc02-1",
+      "eraId": "mc_02",
+      "seriesTitle": "Marcos · O Servo na Galileia",
+      "nextLabel": "Ir para Mc 3",
+      "nextReelId": "reel-mc03-1",
+      "characterId": "mateus",
+      "videoAsset": "assets/media/mc_02/videos/mc02_marcos_2_reel.mp4",
+      "posterAsset": "assets/media/mc_02/mc02_marcos_2_post.jpg",
+      "mediaHint": "Uma mesa farta numa casa de Cafarnaum, com cobradores de impostos e pecadores rindo ao redor de Jesus, enquanto fariseus olham pela porta.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu larguei o guichê de impostos quando ele me chamou.",
+      "subtitle": "“Eu não vim chamar os justos, mas os pecadores” — Mc 2.17",
+      "ref": "Mc 2.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

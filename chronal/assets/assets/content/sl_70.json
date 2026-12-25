@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo70": {
+      "word": "sou fraco e estou passando por terríveis necessidades",
+      "characterId": "davi",
+      "question": "Por que uma oração tão curta?",
+      "characterAnswer": "Porque, às vezes, não há tempo para muitas palavras. Eu estava em perigo, e o meu pedido era simples: venha depressa.",
+      "appNote": "O Sl 70 repete quase literalmente Sl 40.13–17. O título diz 'uma petição', como o Sl 38.",
+      "ref": "Sl 70 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_70",
+      "title": "Não Demores",
+      "ref": "Sl 70.1–5",
+      "state": "playable",
+      "description": "Uma oração curta e urgente: Davi pede que Deus venha depressa ajudá-lo. Que os que buscam a sua vida fiquem envergonhados, e os que buscam a Deus se alegrem. Ele é pobre e necessitado, e pede: não demore.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_70": [
+      {
+        "id": "st-sl70-1",
+        "characterId": "davi",
+        "time": "Um Pedido Urgente",
+        "image": "assets/media/sl_70/sl70_salmo_70_post.jpg",
+        "mediaHint": "Davi de joelhos com a mão estendida para o céu num gesto urgente, sob um céu que começa a se abrir.",
+        "ref": "Sl 70.1–5 · ONBV",
+        "caption": "Ó Deus, venha me livrar! Ó Senhor, venha me socorrer depressa!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_70": [
+      {
+        "id": "post-sl70-salmo-70",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Um Pedido Urgente",
+        "ref": "Sl 70.1–5 · ONBV",
+        "badge": "Salmos 70 · Salmo de Davi · Venha Depressa",
+        "image": "assets/media/sl_70/sl70_salmo_70_post.jpg",
+        "mediaHint": "Davi de joelhos com a mão estendida para o céu num gesto urgente, sob um céu que começa a se abrir.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 890,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Que fiquem envergonhados os que buscam a minha vida. Que se alegrem os que buscam o Senhor. "
+          },
+          {
+            "type": "term",
+            "key": "salmo70",
+            "value": "sou fraco e estou passando por terríveis necessidades"
+          },
+          {
+            "type": "text",
+            "value": ". Ó Senhor, não demore!"
+          }
+        ],
+        "verse": {
+          "id": "sl-70-1-5",
+          "ref": "Salmos 70.1–5",
+          "book": "sl",
+          "chapter": 70,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.70.NVI"
+        },
+        "contextNote": "O título indica que o salmo era usado como lembrança diante de Deus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl70-1",
+      "eraId": "sl_70",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 71",
+      "nextReelId": "reel-sl71-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_70/videos/sl70_salmo_70_reel.mp4",
+      "posterAsset": "assets/media/sl_70/sl70_salmo_70_post.jpg",
+      "mediaHint": "Davi de joelhos com a mão estendida para o céu num gesto urgente, sob um céu que começa a se abrir.",
+      "durationLabel": "0:36",
+      "likes": 1160,
+      "caption": "Eu sou pobre e necessitado. Ó Senhor, não demore!",
+      "subtitle": "“sou fraco e estou passando por terríveis necessidades” — Sl 70.5",
+      "ref": "Sl 70.1–5 · ONBV",
+      "comments": []
+    }
+  ]
+}

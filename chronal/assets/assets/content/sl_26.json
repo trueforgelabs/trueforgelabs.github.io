@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo26": {
+      "word": "Senhor, eu amo a sua casa",
+      "characterId": "davi",
+      "question": "Por que lavar as mãos?",
+      "characterAnswer": "Era um sinal de que eu não tinha participado da maldade. Mas eu não confiava nas minhas mãos limpas; confiava no amor de Deus que estava sempre diante de mim.",
+      "appNote": "Os sacerdotes lavavam as mãos antes de servir no altar (Êx 30.19–21). O gesto também significava declarar inocência (Dt 21.6–7).",
+      "ref": "Sl 26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_26",
+      "title": "Eu Amo a Tua Casa",
+      "ref": "Sl 26.1–12",
+      "state": "playable",
+      "description": "Davi pede que Deus o examine e declare inocente. Ele não se senta com os falsos nem se reúne com os maus. Lava as mãos em inocência e anda ao redor do altar cantando. Ama a casa do Senhor, onde mora a sua glória.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_26": [
+      {
+        "id": "st-sl26-1",
+        "characterId": "davi",
+        "time": "No Pátio do Santuário",
+        "image": "assets/media/sl_26/sl26_salmo_26_post.jpg",
+        "mediaHint": "Davi lavando as mãos numa bacia de bronze no pátio do santuário, com o altar fumegando ao fundo.",
+        "ref": "Sl 26.1–12 · ONBV",
+        "caption": "Senhor, eu ando nos seus caminhos. Examine o meu coração."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_26": [
+      {
+        "id": "post-sl26-salmo-26",
+        "type": "image",
+        "characterId": "davi",
+        "time": "No Pátio do Santuário",
+        "ref": "Sl 26.1–12 · ONBV",
+        "badge": "Salmos 26 · Salmo de Davi · A Casa da Glória",
+        "image": "assets/media/sl_26/sl26_salmo_26_post.jpg",
+        "mediaHint": "Davi lavando as mãos numa bacia de bronze no pátio do santuário, com o altar fumegando ao fundo.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1062,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Lavo as minhas mãos em inocência e ando ao redor do seu altar, cantando e contando as suas maravilhas. "
+          },
+          {
+            "type": "term",
+            "key": "salmo26",
+            "value": "Senhor, eu amo a sua casa"
+          },
+          {
+            "type": "text",
+            "value": ", o lugar onde mora a sua glória. Os meus pés estão em terreno firme."
+          }
+        ],
+        "verse": {
+          "id": "sl-26-1-12",
+          "ref": "Salmos 26.1–12",
+          "book": "sl",
+          "chapter": 26,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.26.NVI"
+        },
+        "contextNote": "Davi pede para não ser levado junto com os pecadores (Sl 26.9).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl26-1",
+      "eraId": "sl_26",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 27",
+      "nextReelId": "reel-sl27-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_26/videos/sl26_salmo_26_reel.mp4",
+      "posterAsset": "assets/media/sl_26/sl26_salmo_26_post.jpg",
+      "mediaHint": "Davi lavando as mãos numa bacia de bronze no pátio do santuário, com o altar fumegando ao fundo.",
+      "durationLabel": "0:32",
+      "likes": 1156,
+      "caption": "Senhor, eu amo a sua casa, onde mora a sua glória.",
+      "subtitle": "“Senhor, eu amo a sua casa” — Sl 26.8",
+      "ref": "Sl 26.1–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

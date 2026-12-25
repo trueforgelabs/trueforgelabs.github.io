@@ -1,0 +1,183 @@
+{
+  "characters": {
+    "hofni_fineias": {
+      "id": "hofni_fineias",
+      "name": "Hofni",
+      "handle": "@hofni.silo",
+      "avatar": "assets/characters/hofni/avatar.jpg",
+      "sheetAsset": "assets/characters/hofni/sheet.jpg",
+      "status": "Sacerdote que desprezou as ofertas",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "diedIn": "1sm_04",
+      "era": "1sm_02",
+      "bio": "Filho de Eli e sacerdote em Siló, como meu irmão Fineias. Tomávamos à força a melhor parte das ofertas. Levamos a arca ao campo de batalha como amuleto — e não voltamos.",
+      "lineage": "Filho de Eli · Sacerdote de Siló"
+    },
+    "fineias_eli": {
+      "id": "fineias_eli",
+      "name": "Fineias, filho de Eli",
+      "handle": "@fineias.silo",
+      "avatar": "assets/characters/fineias_eli/avatar.jpg",
+      "sheetAsset": "assets/characters/fineias_eli/sheet.jpg",
+      "status": "Sacerdote que desprezou as ofertas",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "diedIn": "1sm_04",
+      "era": "1sm_02",
+      "bio": "Filho de Eli e sacerdote em Siló, como meu irmão Hofni. Desprezamos as ofertas do Senhor e a repreensão do nosso pai. Fomos à batalha com a arca e morremos no mesmo dia; minha esposa deu à luz Icabode.",
+      "lineage": "Filho de Eli · Sacerdote de Siló"
+    }
+  },
+  "terms": {
+    "rochaComoNossoDeus": {
+      "word": "Rocha como o nosso Deus",
+      "characterId": "ana",
+      "question": "Por que você chama Deus de Rocha no seu cântico?",
+      "characterAnswer": "Porque eu já me senti em terra que desmorona, provocada ano após ano. O Senhor é firme quando tudo o mais muda: Ele quebra os arcos dos fortes, dá força aos fracos e faz a estéril ter filhos.",
+      "appNote": "O Cântico de Ana (1 Sm 2.1–10) é a primeira menção ao 'ungido' do Senhor (v. 10) na história de Israel e ecoa no Magnificat de Maria (Lc 1.46–55).",
+      "ref": "1 Sm 2.2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_02",
+      "title": "O Cântico de Ana",
+      "ref": "1 Sm 2.1–36",
+      "state": "playable",
+      "description": "Ana louva o Senhor que humilha e exalta. Samuel cresce servindo diante do Senhor, enquanto Hofni e Fineias, filhos de Eli, desprezam as ofertas. Um homem de Deus anuncia o fim do sacerdócio da casa de Eli.",
+      "avatars": [
+        "ana",
+        "samuel",
+        "eli",
+        "hofni_fineias",
+        "fineias_eli"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_02": [
+      {
+        "id": "st-1sm02-1",
+        "characterId": "ana",
+        "time": "Siló · Festa Anual",
+        "image": "assets/media/1sm_02/1sm02_cantico_ana_post.jpg",
+        "mediaHint": "Ana cantando de braços erguidos em Siló, enquanto o menino Samuel, de túnica de linho, serve diante do santuário e, ao fundo, dois sacerdotes tomam carne da panela com um garfo de três dentes.",
+        "ref": "1 Sm 2.1–36 · ONBV",
+        "caption": "Meu coração está alegre no Senhor! Todo ano faço uma pequena túnica para Samuel e levo a ele quando subimos a Siló."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_02": [
+      {
+        "id": "post-1sm02-cantico-ana",
+        "type": "image",
+        "characterId": "ana",
+        "time": "Siló · Festa Anual",
+        "ref": "1 Sm 2.1–36 · ONBV",
+        "badge": "1 Samuel 2 · Cântico de Ana · A Casa de Eli",
+        "image": "assets/media/1sm_02/1sm02_cantico_ana_post.jpg",
+        "mediaHint": "Ana cantando de braços erguidos em Siló, enquanto o menino Samuel, de túnica de linho, serve diante do santuário e, ao fundo, dois sacerdotes tomam carne da panela com um garfo de três dentes.",
+        "featuredCharacters": [
+          "ana",
+          "samuel",
+          "hofni_fineias",
+          "fineias_eli"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ninguém é santo como o Senhor; não há "
+          },
+          {
+            "type": "term",
+            "key": "rochaComoNossoDeus",
+            "value": "Rocha como o nosso Deus"
+          },
+          {
+            "type": "text",
+            "value": "! Ele levanta o pobre do pó e humilha os orgulhosos. Meu "
+          },
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": " cresce servindo de túnica de linho — enquanto "
+          },
+          {
+            "type": "mention",
+            "characterId": "hofni_fineias",
+            "value": "@hofni.silo"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "fineias_eli",
+            "value": "@fineias.silo"
+          },
+          {
+            "type": "text",
+            "value": " tratam com desprezo as ofertas do Senhor."
+          }
+        ],
+        "verse": {
+          "id": "1sm-02-1-36",
+          "ref": "1 Samuel 2.1–36",
+          "book": "1sm",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.2.NVI"
+        },
+        "contextNote": "O contraste entre o menino Samuel, que 'crescia diante do Senhor', e os filhos de Eli, 'homens maus', estrutura 1 Sm 2.",
+        "comments": [
+          {
+            "characterId": "hofni_fineias",
+            "role": "Sacerdote de Siló",
+            "text": "Antes de queimarem a gordura, nos deem a carne crua para assar! Se não derem por bem, tomamos à força."
+          },
+          {
+            "characterId": "eli",
+            "role": "Sacerdote de Siló",
+            "text": "Por que vocês fazem essas coisas, meus filhos? Ouço todo o povo falar mal de vocês!",
+            "replies": [
+              {
+                "characterId": "samuel",
+                "role": "Menino de Siló",
+                "text": "Eu continuo servindo ao Senhor junto com o senhor, Eli."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm02-1",
+      "eraId": "1sm_02",
+      "seriesTitle": "1 Samuel · Ana e Samuel",
+      "nextLabel": "Ir para 1 Sm 3",
+      "nextReelId": "reel-1sm03-1",
+      "characterId": "ana",
+      "videoAsset": "assets/media/1sm_02/videos/1sm02_cantico_ana_reel.mp4",
+      "posterAsset": "assets/media/1sm_02/1sm02_cantico_ana_post.jpg",
+      "mediaHint": "Ana cantando de braços erguidos em Siló, enquanto o menino Samuel, de túnica de linho, serve diante do santuário e, ao fundo, dois sacerdotes tomam carne da panela com um garfo de três dentes.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Ninguém é santo como o Senhor; não há Rocha como o nosso Deus!",
+      "subtitle": "“Ninguém é tão santo quanto o Senhor! Não há outro Deus, além do Senhor, nem há Rocha alguma como o nosso Deus.” — 1 Sm 2.2",
+      "ref": "1 Sm 2.1–36 · ONBV",
+      "comments": []
+    }
+  ]
+}

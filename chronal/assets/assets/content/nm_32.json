@@ -1,0 +1,133 @@
+{
+  "characters": {},
+  "terms": {
+    "naoAbandonarIrmaos": {
+      "word": "ir adiante dos nossos irmãos até que cada um receba sua herança",
+      "characterId": "moises",
+      "question": "Por que você reagiu tão forte quando Rúben e Gade pediram para ficar antes do Jordão?",
+      "characterAnswer": "Porque eu ainda carrego na pele a ferida de Cades-Barneia há quarenta anos! Perguntei direto: “Vocês vão ficar sentados aqui enquanto seus irmãos vão à guerra, desanimando o coração de todo Israel?” Mas eles me surpreenderam com nobreza: prometeram deixar esposas e filhos seguros e marchar na linha de frente além do Jordão até que a última tribo tenha sua casa em paz!",
+      "appNote": "Números 32.23 contém uma das advertências morais mais conhecidas da Bíblia: “tenham certeza de que o seu pecado os encontrará” — proferida sobre quebrar a solidariedade com os irmãos.",
+      "ref": "Nm 32.6–32 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_32",
+      "title": "Rúben, Gade e o Compromisso de Não Abandonar os Irmãos",
+      "ref": "Nm 32.1–42",
+      "state": "playable",
+      "description": "Vendo os pastos férteis de Gileade a leste do Jordão, Rúben e Gade pedem para ficar ali. Moisés teme repetir o trauma de Cades — mas eles assumem compromisso solene: atravessarão armados na linha de frente até que todas as outras tribos tenham paz em Canaã!",
+      "avatars": [
+        "moises",
+        "josue",
+        "eleazar",
+        "calebe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_32": [
+      {
+        "id": "st-nm32-1",
+        "characterId": "moises",
+        "time": "Pastagens de Gileade · Unidade Acima de Tudo",
+        "image": "assets/media/nm_32/nm32_pacto_gileade_post.jpg",
+        "mediaHint": "Líderes das tribos de Rúben e Gade apertando as mãos de Moisés, Eleazar e Josué diante das verdes colinas de Gileade com o vale do Jordão ao fundo.",
+        "ref": "Nm 32.16–27 · ONBV",
+        "caption": "Ninguém descansa sozinho enquanto os irmãos ainda lutam! Rúben, Gade e metade de Manassés juraram cruzar o Jordão na linha de frente conosco!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_32": [
+      {
+        "id": "post-nm32-ruben-gade-unidade",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Pacto de Solidariedade",
+        "ref": "Nm 32.1–42 · ONBV",
+        "badge": "Números 32 · Capítulo completo · Ninguém fica para trás",
+        "image": "assets/media/nm_32/nm32_pacto_gileade_post.jpg",
+        "mediaHint": "Reunião solene com vista para as pastagens verdes de Gileade: líderes de Rúben, Gade e Manassés selando compromisso de unidade perante Moisés, Eleazar e Josué.",
+        "featuredCharacters": [
+          "moises",
+          "eleazar",
+          "josue",
+          "calebe"
+        ],
+        "likes": 748,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando as tribos de Rúben e Gade, ricas em rebanhos, pediram as pastagens férteis de Gileade a leste do Jordão, meu coração temeu repetir o desânimo de Cades-Barneia! Mas eles firmaram um pacto honroso diante de mim, de "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e de "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": ": deixarão famílias e rebanhos em cidades seguras e prometem "
+          },
+          {
+            "type": "term",
+            "key": "naoAbandonarIrmaos",
+            "value": "ir adiante dos nossos irmãos até que cada um receba sua herança"
+          },
+          {
+            "type": "text",
+            "value": "! Só então voltarão para suas casas em Gileade."
+          }
+        ],
+        "verse": {
+          "id": "nm-32-1-42",
+          "ref": "Números 32.1–42",
+          "book": "nm",
+          "chapter": 32,
+          "fromVerse": 1,
+          "toVerse": 42,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.32.NVI"
+        },
+        "contextNote": "Mais tarde, em Josué 22, essas duas tribos e meia cumprem integralmente esse juramento durante sete anos antes de voltar às suas famílias!",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "Sucessor de Moisés",
+            "text": "Ter Rúben, Gade e Manassés lutando na linha de frente comigo dá força a todo o povo — somos doze tribos de um só coração!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm32-1",
+      "eraId": "nm_32",
+      "seriesTitle": "Números 32 · Ninguém Descansa Sozinho",
+      "nextLabel": "Próximo: O Diário das 42 Etapas no Deserto",
+      "nextReelId": "reel-nm33-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/nm_32/videos/nm32_unidade_reel.mp4",
+      "posterAsset": "assets/media/nm_32/nm32_pacto_gileade_post.jpg",
+      "mediaHint": "Pastagens verdes de Gileade ao amanhecer enquanto as bandeiras das tribos se unem diante do rio Jordão.",
+      "durationLabel": "0:29",
+      "likes": 706,
+      "caption": "Nenhum irmão fica descansando enquanto o outro luta: selamos um pacto de unidade para cruzar o Jordão juntos!",
+      "subtitle": "“Não voltaremos às nossas casas até que cada israelita receba a sua herança.” — Nm 32.18",
+      "ref": "Nm 32.16–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse16": {
+      "word": "Eu virei tão inesperadamente como um ladrão!",
+      "characterId": "joao_apostolo",
+      "question": "Por que um aviso no meio das pragas?",
+      "characterAnswer": "Porque mesmo ali ainda havia tempo de estar pronto. Eu ouvi que são felizes os que esperam por ele e mantêm os mantos de prontidão. Mesmo assim, muitos amaldiçoaram a Deus e não mudaram de atitude.",
+      "appNote": "Os exércitos do mundo são reunidos perto de um lugar chamado em hebraico Armagedom (16.16).",
+      "ref": "Ap 16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_16",
+      "title": "Está Terminado",
+      "ref": "Ap 16.1–21",
+      "state": "playable",
+      "description": "Os sete anjos derramam as taças da ira de Deus: feridas, o mar e os rios como sangue, o sol que queima, escuridão sobre o trono da besta, o rio Eufrates seco. As pessoas amaldiçoam a Deus e não se arrependem. Espíritos imundos reúnem os reis num lugar chamado Armagedom. No meio das pragas, um aviso: eu virei como um ladrão. Na sétima taça, uma voz do trono diz: está terminado.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_16": [
+      {
+        "id": "st-ap16-1",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Templo",
+        "image": "assets/media/ap_16/ap16_apocalipse_16_post.jpg",
+        "mediaHint": "Sete anjos vestidos de linho branco segurando taças de ouro, sob um céu carregado de relâmpagos.",
+        "ref": "Ap 16.1–21 · ONBV",
+        "caption": "Eu vi as sete taças serem derramadas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_16": [
+      {
+        "id": "post-ap16-apocalipse-16",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Templo",
+        "ref": "Ap 16.1–21 · ONBV",
+        "badge": "Apocalipse 16 · Armagedom · As Sete Taças",
+        "image": "assets/media/ap_16/ap16_apocalipse_16_post.jpg",
+        "mediaHint": "Sete anjos vestidos de linho branco segurando taças de ouro, sob um céu carregado de relâmpagos.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No meio das taças da ira, eu ouvi: "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse16",
+            "value": "Eu virei tão inesperadamente como um ladrão!"
+          },
+          {
+            "type": "text",
+            "value": " Felizes os que estão esperando por ele."
+          }
+        ],
+        "verse": {
+          "id": "ap-16-1-21",
+          "ref": "Apocalipse 16.1–21",
+          "book": "ap",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.16.NVI"
+        },
+        "contextNote": "Na sétima taça, uma voz do trono do templo diz: Está terminado! (16.17).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap16-1",
+      "eraId": "ap_16",
+      "seriesTitle": "Apocalipse · O Dragão e o Cordeiro",
+      "nextLabel": "Ir para Ap 17",
+      "nextReelId": "reel-ap17-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_16/videos/ap16_apocalipse_16_reel.mp4",
+      "posterAsset": "assets/media/ap_16/ap16_apocalipse_16_post.jpg",
+      "mediaHint": "Sete anjos vestidos de linho branco segurando taças de ouro, sob um céu carregado de relâmpagos.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Eu ouvi do trono: Está terminado!",
+      "subtitle": "“os seus juízos são justos e verdadeiros” — Ap 16.7",
+      "ref": "Ap 16.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

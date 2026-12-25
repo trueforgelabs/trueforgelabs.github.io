@@ -1,0 +1,132 @@
+{
+  "characters": {
+    "judas_iscariotes": {
+      "id": "judas_iscariotes",
+      "name": "Judas Iscariotes",
+      "handle": "@judas.iscariotes",
+      "avatar": "assets/characters/judas_iscariotes/avatar.jpg",
+      "sheetAsset": "assets/characters/judas_iscariotes/sheet.jpg",
+      "status": "Trinta moedas de prata",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_26",
+      "bio": "Um dos doze discípulos. Andei com Jesus e depois o entreguei aos sacerdotes por trinta moedas de prata, com um beijo no jardim.",
+      "lineage": "Um dos doze"
+    },
+    "caifas": {
+      "id": "caifas",
+      "name": "Caifás, o sumo sacerdote",
+      "handle": "@sumo.sacerdote.caifas",
+      "avatar": "assets/characters/caifas/avatar.jpg",
+      "sheetAsset": "assets/characters/caifas/sheet.jpg",
+      "status": "É preciso pará-lo",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_26",
+      "bio": "Sumo sacerdote em Jerusalém. Reuni os líderes no meu palácio para planejar a prisão de Jesus e o julguei naquela noite.",
+      "lineage": "Sumo sacerdote"
+    }
+  },
+  "terms": {
+    "mateus26": {
+      "word": "Eu não conheço esse homem",
+      "characterId": "pedro",
+      "question": "Por que Pedro negou?",
+      "characterAnswer": "Por medo. Eu tinha prometido morrer com ele e, horas depois, neguei diante de uma criada. Quando o galo cantou, lembrei das palavras dele e saí chorando.",
+      "appNote": "A Páscoa lembrava a libertação do Egito (Êx 12). As trinta moedas cumprem Zc 11.12–13. Getsêmani quer dizer prensa de azeite.",
+      "ref": "Mt 26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_26",
+      "title": "Antes que o Galo Cante",
+      "ref": "Mt 26.1–75",
+      "state": "playable",
+      "description": "Os líderes planejam prender Jesus. Em Betânia, uma mulher derrama perfume na sua cabeça. Judas o vende por trinta moedas de prata. Na Páscoa, Jesus parte o pão e dá o cálice: isto é o meu corpo, isto é o meu sangue da nova aliança. No Getsêmani, ora: seja feita a sua vontade. Judas o entrega com um beijo. Diante de Caifás, é condenado. Pedro nega três vezes, o galo canta, e ele chora amargamente.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "judas_iscariotes",
+        "caifas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_26": [
+      {
+        "id": "st-mt26-1",
+        "characterId": "pedro",
+        "time": "No Pátio de Caifás",
+        "image": "assets/media/mt_26/mt26_mateus_26_post.jpg",
+        "mediaHint": "Um pescador encolhido junto a uma fogueira no pátio do sumo sacerdote, de madrugada, com um galo cantando no alto do muro.",
+        "ref": "Mt 26.1–75 · ONBV",
+        "caption": "Eu disse que não o conhecia."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_26": [
+      {
+        "id": "post-mt26-mateus-26",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Pátio de Caifás",
+        "ref": "Mt 26.1–75 · ONBV",
+        "badge": "Mateus 26 · Jerusalém · A Noite da Negação",
+        "image": "assets/media/mt_26/mt26_mateus_26_post.jpg",
+        "mediaHint": "Um pescador encolhido junto a uma fogueira no pátio do sumo sacerdote, de madrugada, com um galo cantando no alto do muro.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 1062,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu jurei que nunca o abandonaria. Naquela noite, junto à fogueira, eu disse: "
+          },
+          {
+            "type": "term",
+            "key": "mateus26",
+            "value": "Eu não conheço esse homem"
+          },
+          {
+            "type": "text",
+            "value": " E o galo cantou."
+          }
+        ],
+        "verse": {
+          "id": "mt-26-1-75",
+          "ref": "Mateus 26.1–75",
+          "book": "mt",
+          "chapter": 26,
+          "fromVerse": 1,
+          "toVerse": 75,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.26.NVI"
+        },
+        "contextNote": "A ceia de 26.26–29 é a origem da Ceia do Senhor celebrada pelas igrejas (1 Co 11.23–26).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt26-1",
+      "eraId": "mt_26",
+      "seriesTitle": "Mateus · A Cruz e a Ressurreição",
+      "nextLabel": "Ir para Mt 27",
+      "nextReelId": "reel-mt27-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mt_26/videos/mt26_mateus_26_reel.mp4",
+      "posterAsset": "assets/media/mt_26/mt26_mateus_26_post.jpg",
+      "mediaHint": "Um pescador encolhido junto a uma fogueira no pátio do sumo sacerdote, de madrugada, com um galo cantando no alto do muro.",
+      "durationLabel": "0:32",
+      "likes": 1156,
+      "caption": "Eu neguei três vezes antes que o galo cantasse.",
+      "subtitle": "“eu quero que seja feita a sua vontade, e não a minha” — Mt 26.39",
+      "ref": "Mt 26.1–75 · ONBV",
+      "comments": []
+    }
+  ]
+}

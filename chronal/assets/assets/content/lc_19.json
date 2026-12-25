@@ -1,0 +1,113 @@
+{
+  "characters": {
+    "zaqueu": {
+      "id": "zaqueu",
+      "name": "Zaqueu",
+      "handle": "@zaqueu.de.jerico",
+      "avatar": "assets/characters/zaqueu/avatar.jpg",
+      "sheetAsset": "assets/characters/zaqueu/sheet.jpg",
+      "status": "Desci depressa",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lc_19",
+      "bio": "Chefe dos cobradores de impostos em Jericó, rico e baixo. Subi num sicômoro para ver Jesus passar, e ele me chamou pelo nome e se hospedou na minha casa.",
+      "lineage": "Chefe dos cobradores de impostos · Jericó"
+    }
+  },
+  "terms": {
+    "lucas19": {
+      "word": "Zaqueu, desça depressa",
+      "characterId": "zaqueu",
+      "question": "O que mudou em Zaqueu?",
+      "characterAnswer": "Eu não fui obrigado a nada. Ele só entrou na minha casa. Eu mesmo me levantei e prometi dar a metade aos pobres e devolver quatro vezes o que cobrei demais.",
+      "appNote": "Os cobradores de impostos trabalhavam para Roma e eram vistos pelo povo como traidores e pecadores (19.7).",
+      "ref": "Lc 19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_19",
+      "title": "Zaqueu, Desça Depressa",
+      "ref": "Lc 19.1–48",
+      "state": "playable",
+      "description": "Em Jericó, Zaqueu, chefe dos cobradores de impostos, rico e baixo, sobe num sicômoro para ver Jesus. Jesus para e diz que vai se hospedar na casa dele, e o povo murmura. Zaqueu promete dar metade dos bens aos pobres e devolver quatro vezes. Jesus conta a parábola das minas, entra em Jerusalém aclamado, chora sobre a cidade e expulsa os comerciantes do templo.",
+      "avatars": [
+        "zaqueu",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_19": [
+      {
+        "id": "st-lc19-1",
+        "characterId": "zaqueu",
+        "time": "Em Jericó",
+        "image": "assets/media/lc_19/lc19_lucas_19_post.jpg",
+        "mediaHint": "Um homem baixo e bem vestido agarrado nos galhos de um sicômoro acima de uma multidão numa rua de Jericó.",
+        "ref": "Lc 19.1–48 · ONBV",
+        "caption": "Eu subi numa árvore para ver Jesus."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_19": [
+      {
+        "id": "post-lc19-lucas-19",
+        "type": "image",
+        "characterId": "zaqueu",
+        "time": "Em Jericó",
+        "ref": "Lc 19.1–48 · ONBV",
+        "badge": "Lucas 19 · Jericó · O Sicômoro",
+        "image": "assets/media/lc_19/lc19_lucas_19_post.jpg",
+        "mediaHint": "Um homem baixo e bem vestido agarrado nos galhos de um sicômoro acima de uma multidão numa rua de Jericó.",
+        "featuredCharacters": [
+          "zaqueu"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu era baixo e rico, chefe dos cobradores. Subi na árvore só para ver. Ele parou embaixo e disse: "
+          },
+          {
+            "type": "term",
+            "key": "lucas19",
+            "value": "Zaqueu, desça depressa"
+          }
+        ],
+        "verse": {
+          "id": "lc-19-1-48",
+          "ref": "Lucas 19.1–48",
+          "book": "lc",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 48,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.19.NVI"
+        },
+        "contextNote": "19.10 resume a missão: buscar e salvar o que se havia perdido.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc19-1",
+      "eraId": "lc_19",
+      "seriesTitle": "Lucas · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Lc 20",
+      "nextReelId": "reel-lc20-1",
+      "characterId": "zaqueu",
+      "videoAsset": "assets/media/lc_19/videos/lc19_lucas_19_reel.mp4",
+      "posterAsset": "assets/media/lc_19/lc19_lucas_19_post.jpg",
+      "mediaHint": "Um homem baixo e bem vestido agarrado nos galhos de um sicômoro acima de uma multidão numa rua de Jericó.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "Eu ouvi: Hoje chegou a salvação a esta casa.",
+      "subtitle": "“o Filho do Homem veio buscar e salvar o que se havia perdido” — Lc 19.10",
+      "ref": "Lc 19.1–48 · ONBV",
+      "comments": []
+    }
+  ]
+}

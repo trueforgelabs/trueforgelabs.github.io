@@ -1,0 +1,141 @@
+{
+  "characters": {},
+  "terms": {
+    "sedeSantos": {
+      "word": "“Sejam santos, porque eu sou santo!”",
+      "characterId": "moises",
+      "question": "Por que Deus deu regras sobre alimentação em Levítico 11?",
+      "characterAnswer": "As regras sobre animais puros e impuros não significam que as criaturas sejam “más” — tudo o que Deus criou é bom! Mas a cada refeição do dia, Israel é lembrado da sua vocação única de viver separado dos costumes idólatras dos povos vizinhos, cultivando discernimento, higiene e santidade diante do Deus que nos tirou do Egito!",
+      "appNote": "A frase “Sejam santos, porque eu sou santo” (Lv 11.44–45) aparece aqui pela primeira vez e se torna o tema central da segunda metade de Levítico — sendo citada depois até em 1 Pedro 1.16!",
+      "ref": "Lv 11.44–47 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_11",
+      "title": "Discernimento à Mesa · “Sejam Santos”",
+      "ref": "Lv 11.1–47",
+      "state": "playable",
+      "description": "Deus ensina Moisés e Arão as distinções entre animais puros e impuros na terra, nas águas e nos ares — lembrando em cada refeição o chamado: “Sejam santos, porque eu sou santo!”",
+      "avatars": [
+        "moises",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_11": [
+      {
+        "id": "st-lv11-1",
+        "characterId": "moises",
+        "time": "Sinai · Santidade no cotidiano",
+        "image": "assets/media/lv_11/lv11_discernimento_mesa_post.jpg",
+        "mediaHint": "Cena luminosa e serena da criação em estilo editorial 2D: rebanhos de ovelhas e gazelas nos campos, peixes com nadadeiras e escamas nas águas cristalinas e aves nos céus sob a luz do Sinai enquanto Moisés e Arão instruem as famílias.",
+        "ref": "Lv 11.1–47 · ONBV",
+        "caption": "Até a mesa de cada dia se torna lugar de memória e discernimento: “Eu sou o Senhor que os tirou do Egito; sejam santos, porque eu sou santo!”"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_11": [
+      {
+        "id": "post-lv11-puros-impuros",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Terra, águas e ares",
+        "ref": "Lv 11.1–47 · ONBV",
+        "badge": "Levítico 11 · Parte 1/2 · Discernimento diário",
+        "image": "assets/media/lv_11/lv11_discernimento_mesa_post.jpg",
+        "mediaHint": "Moisés e Arão (aparências canônicas) ensinando às famílias israelitas os critérios claros dos animais puros da terra, das águas e dos ares sob o céu claro do deserto.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 690,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de chamar "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " para ensinar Israel a distinguir o puro do impuro, o Senhor entregou critérios simples e memoráveis para cada domínio da criação — mamíferos de casco fendido que ruminam, peixes com nadadeiras e escamas, e aves não carniceiras — culminando no grande chamado: "
+          },
+          {
+            "type": "term",
+            "key": "sedeSantos",
+            "value": "“Sejam santos, porque eu sou santo!”"
+          }
+        ],
+        "verse": {
+          "id": "lv-11-1-47",
+          "ref": "Levítico 11.1–47",
+          "book": "lv",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 47,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.11.NVI"
+        },
+        "contextNote": "Repare que “impuro” em Levítico 11–15 não significa “pecaminoso”, mas “cerimonialmente impróprio para aproximar-se do santuário”. A distinção educava Israel diariamente a escolher com consciência diante de Deus.",
+        "comments": []
+      },
+      {
+        "id": "post-lv11-higiene-cuidado",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Acampamento · Saúde e reverência à vida",
+        "ref": "Lv 11.32–40 · ONBV",
+        "badge": "Levítico 11 · Parte 2/2 · Proteção comunitária",
+        "image": "assets/media/lv_11/lv11_pureza_tendas_post.jpg",
+        "mediaHint": "Família israelita lavando vasilhas e mantendo fontes de água limpa e sementes protegidas no acampamento sob orientação cuidadosa dos sacerdotes.",
+        "featuredCharacters": [
+          "arao"
+        ],
+        "likes": 584,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "As regras de lavar vestes, quebrar vasilhas de barro contaminadas por carcaças e proteger fontes de água viva preservaram milhões de pessoas de epidemias durante quarenta anos acampadas no deserto!"
+          }
+        ],
+        "verse": {
+          "id": "lv-11-36",
+          "ref": "Levítico 11.36",
+          "book": "lv",
+          "chapter": 11,
+          "fromVerse": 36,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.11.NVI"
+        },
+        "contextNote": "A sabedoria sanitária de Levítico 11–15 estava milênios à frente de seu tempo: evitar animais necrófagos, lavar-se em água corrente e isolar vasilhas porosas contaminadas protegia todo o acampamento.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv11-1",
+      "eraId": "lv_11",
+      "seriesTitle": "Levítico 11 · “Sejam Santos, Porque Eu Sou Santo”",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv11-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/lv_11/videos/lv11_discernimento_mesa.mp4",
+      "posterAsset": "assets/media/lv_11/lv11_discernimento_mesa_post.jpg",
+      "mediaHint": "Vídeo animado: cenas serenas da criação — rebanhos, rios límpidos e céu aberto — celebrando o chamado de Israel à santidade no dia a dia.",
+      "durationLabel": "0:12",
+      "likes": 660,
+      "caption": "Até nas pequenas escolhas da mesa diária, Israel é lembrado de sua vocação: ser santo como o Senhor é santo.",
+      "subtitle": "“Sejam santos, porque eu sou santo.” — Lv 11.45",
+      "ref": "Lv 11.44–47 · ONBV",
+      "comments": []
+    }
+  ]
+}

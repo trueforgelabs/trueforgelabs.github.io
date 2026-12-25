@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo31": {
+      "word": "Nas suas mãos entrego o meu espírito",
+      "characterId": "davi",
+      "question": "O que significa entregar o espírito?",
+      "characterAnswer": "Entregar a vida inteira, até a respiração, a quem cuida dela melhor do que eu. Eu não sabia o que ia acontecer, mas sabia em que mãos eu estava.",
+      "appNote": "Jesus diz Sl 31.5 na cruz antes de morrer (Lc 23.46), e Estêvão faz o mesmo ao ser apedrejado (At 7.59).",
+      "ref": "Sl 31 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_31",
+      "title": "Em Tuas Mãos",
+      "ref": "Sl 31.1–24",
+      "state": "playable",
+      "description": "Davi se refugia no Senhor e entrega o seu espírito nas mãos dele. Esgotado pela tristeza, rejeitado pelos vizinhos e esquecido como um morto, ele confia: os seus dias estão nas mãos de Deus. O salmo termina animando todos a serem fortes.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_31": [
+      {
+        "id": "st-sl31-1",
+        "characterId": "davi",
+        "time": "Rejeitado pelos Vizinhos",
+        "image": "assets/media/sl_31/sl31_salmo_31_post.jpg",
+        "mediaHint": "Davi sozinho num caminho enquanto vizinhos se afastam dele, com as mãos abertas para o céu num gesto de entrega.",
+        "ref": "Sl 31.1–24 · ONBV",
+        "caption": "No Senhor eu me refugio; não permita que eu fique sem esperança."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_31": [
+      {
+        "id": "post-sl31-salmo-31",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Rejeitado pelos Vizinhos",
+        "ref": "Sl 31.1–24 · ONBV",
+        "badge": "Salmos 31 · Salmo de Davi · Os Meus Dias",
+        "image": "assets/media/sl_31/sl31_salmo_31_post.jpg",
+        "mediaHint": "Davi sozinho num caminho enquanto vizinhos se afastam dele, com as mãos abertas para o céu num gesto de entrega.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1247,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A minha vida se gasta na tristeza; os meus vizinhos fogem de mim. Mas eu confio no Senhor: os meus dias estão nas suas mãos. "
+          },
+          {
+            "type": "term",
+            "key": "salmo31",
+            "value": "Nas suas mãos entrego o meu espírito"
+          },
+          {
+            "type": "text",
+            "value": "; o Senhor é o Deus que cumpre o que promete."
+          }
+        ],
+        "verse": {
+          "id": "sl-31-1-24",
+          "ref": "Salmos 31.1–24",
+          "book": "sl",
+          "chapter": 31,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.31.NVI"
+        },
+        "contextNote": "O salmo termina: 'Animem-se! Criem coragem, todos vocês que esperam no Senhor!' (Sl 31.24).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl31-1",
+      "eraId": "sl_31",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 32",
+      "nextReelId": "reel-sl32-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_31/videos/sl31_salmo_31_reel.mp4",
+      "posterAsset": "assets/media/sl_31/sl31_salmo_31_post.jpg",
+      "mediaHint": "Davi sozinho num caminho enquanto vizinhos se afastam dele, com as mãos abertas para o céu num gesto de entrega.",
+      "durationLabel": "0:37",
+      "likes": 761,
+      "caption": "Nas suas mãos eu entrego o meu espírito. Os meus dias estão com o Senhor.",
+      "subtitle": "“Nas suas mãos entrego o meu espírito” — Sl 31.5",
+      "ref": "Sl 31.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

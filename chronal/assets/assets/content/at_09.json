@@ -1,0 +1,119 @@
+{
+  "characters": {
+    "ananias_damasco": {
+      "id": "ananias_damasco",
+      "name": "Ananias de Damasco",
+      "handle": "@ananias.de.damasco",
+      "avatar": "assets/characters/ananias_damasco/avatar.jpg",
+      "sheetAsset": "assets/characters/ananias_damasco/sheet.jpg",
+      "status": "Pronto, Senhor!",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_09",
+      "bio": "Crente em Damasco, fiel à Lei e respeitado pelos judeus da cidade. O Senhor me mandou ir à rua Direita encontrar o homem que vinha nos prender. Pus as mãos sobre ele e o chamei de irmão Saulo.",
+      "lineage": "Damasco"
+    }
+  },
+  "terms": {
+    "atos9": {
+      "word": "Irmão Saulo",
+      "characterId": "ananias_damasco",
+      "question": "Por que Ananias hesitou?",
+      "characterAnswer": "Porque eu sabia o mal que aquele homem tinha feito aos santos em Jerusalém e que trazia ordens de prisão contra todos que invocam o nome do Senhor. O Senhor me disse que Saulo era o seu instrumento escolhido. Eu obedeci e o chamei de irmão.",
+      "appNote": "O Caminho era um dos primeiros nomes para a fé em Jesus (9.2).",
+      "ref": "At 9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_09",
+      "title": "Irmão Saulo",
+      "ref": "At 9.1–43",
+      "state": "playable",
+      "description": "Saulo vai a Damasco para prender os seguidores do Caminho. Perto da cidade, uma luz do céu o derruba, e ele ouve: Saulo, Saulo, por que você está me perseguindo? Eu sou Jesus. Cego por três dias, ele espera. O Senhor manda Ananias, um crente de Damasco, impor as mãos sobre ele; caem como escamas dos seus olhos, e ele é batizado. Saulo prega na sinagoga, foge num cesto e é apresentado aos apóstolos por Barnabé. Em Lida e Jope, Pedro cura Eneias e levanta Tabita.",
+      "avatars": [
+        "ananias_damasco",
+        "paulo",
+        "jesus",
+        "barnabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_09": [
+      {
+        "id": "st-at09-1",
+        "characterId": "ananias_damasco",
+        "time": "Na Rua Direita",
+        "image": "assets/media/at_09/at09_atos_9_post.jpg",
+        "mediaHint": "Um homem cego sentado num quarto escuro em Damasco, enquanto outro homem entra hesitante com as mãos estendidas.",
+        "ref": "At 9.1–43 · ONBV",
+        "caption": "Eu tive medo de ir até Saulo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_09": [
+      {
+        "id": "post-at09-atos-9",
+        "type": "image",
+        "characterId": "ananias_damasco",
+        "time": "Na Rua Direita",
+        "ref": "At 9.1–43 · ONBV",
+        "badge": "Atos 9 · Damasco · A Rua Direita",
+        "image": "assets/media/at_09/at09_atos_9_post.jpg",
+        "mediaHint": "Um homem cego sentado num quarto escuro em Damasco, enquanto outro homem entra hesitante com as mãos estendidas.",
+        "featuredCharacters": [
+          "ananias_damasco"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor me mandou procurar o perseguidor. Eu protestei, mas fui. Pus as mãos sobre ele e disse: "
+          },
+          {
+            "type": "term",
+            "key": "atos9",
+            "value": "Irmão Saulo"
+          },
+          {
+            "type": "text",
+            "value": ", o Senhor Jesus me enviou."
+          }
+        ],
+        "verse": {
+          "id": "at-09-1-43",
+          "ref": "Atos 9.1–43",
+          "book": "at",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.9.NVI"
+        },
+        "contextNote": "Barnabé levou Saulo aos apóstolos quando todos ainda tinham medo dele (9.26–27).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at09-1",
+      "eraId": "at_09",
+      "seriesTitle": "Atos · Judeia, Samaria e os Gentios",
+      "nextLabel": "Ir para At 10",
+      "nextReelId": "reel-at10-1",
+      "characterId": "ananias_damasco",
+      "videoAsset": "assets/media/at_09/videos/at09_atos_9_reel.mp4",
+      "posterAsset": "assets/media/at_09/at09_atos_9_post.jpg",
+      "mediaHint": "Um homem cego sentado num quarto escuro em Damasco, enquanto outro homem entra hesitante com as mãos estendidas.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Eu chamei de irmão o homem que vinha nos prender.",
+      "subtitle": "“esse homem é o meu instrumento escolhido” — At 9.15",
+      "ref": "At 9.1–43 · ONBV",
+      "comments": []
+    }
+  ]
+}

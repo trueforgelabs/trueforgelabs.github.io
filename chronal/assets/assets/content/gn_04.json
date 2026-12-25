@@ -1,0 +1,497 @@
+{
+  "characters": {
+    "caim": {
+      "id": "caim",
+      "name": "Caim",
+      "handle": "@caim",
+      "avatar": "assets/characters/caim/avatar.jpg",
+      "diedIn": "gn_07",
+      "sheetAsset": "assets/characters/caim/sheet.jpg",
+      "status": "Errante em Node · Gn 4",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "gn_04",
+      "bio": "Primogênito de Adão e Eva, lavrador do solo. Deixou a ira à porta do coração dominar suas mãos — tornando-se fugitivo na terra de Node e construtor da primeira cidade.",
+      "lineage": "Filho mais velho de Adão e Eva · Pai de Enoque (linhagem de Caim)"
+    },
+    "abel": {
+      "id": "abel",
+      "name": "Abel",
+      "handle": "@abel.pastor",
+      "avatar": "assets/characters/abel/avatar.jpg",
+      "sheetAsset": "assets/characters/abel/sheet.jpg",
+      "status": "Em memória · Gn 4.8",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_04",
+      "bio": "Segundo filho de Adão e Eva, pastor de ovelhas. Trouxe ao Senhor as primeiras e melhores crias do seu rebanho com coração sincero. Ciclo encerrado em Gn 4.8 — sem novas postagens pós-morte.",
+      "lineage": "Filho de Adão e Eva · Primeiro justo em memória (Gn 4.2–10)"
+    },
+    "sete": {
+      "id": "sete",
+      "name": "Sete",
+      "handle": "@sete",
+      "avatar": "assets/characters/sete/avatar.jpg",
+      "diedIn": "gn_05",
+      "sheetAsset": "assets/characters/sete/sheet.jpg",
+      "status": "Nova esperança · Gn 4.25",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_04",
+      "bio": "Filho nascido a Adão e Eva após a perda de Abel. Seu nome significa “concedido” — marcando o recomeço da linhagem que invoca o nome do Senhor.",
+      "lineage": "Filho de Adão e Eva · Pai de Enos (Gn 4.25–26)"
+    },
+    "enoque_caim": {
+      "id": "enoque_caim",
+      "name": "Enoque (filho de Caim)",
+      "handle": "@enoque.caim",
+      "avatar": "assets/characters/enoque_caim/avatar.jpg",
+      "sheetAsset": "assets/characters/enoque_caim/sheet.jpg",
+      "status": "Filho de Caim · Gn 4",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_04",
+      "bio": "Filho de Caim nascido na terra de Node. Seu pai edificou a primeira cidade e deu a ela o nome de Enoque em sua homenagem.",
+      "lineage": "Filho de Caim · Neto de Adão e Eva (Gn 4.17)"
+    }
+  },
+  "terms": {
+    "pecadoPorta": {
+      "word": "pecado está à porta",
+      "characterId": "criacao",
+      "question": "O que significa a imagem do “pecado agachado à porta” em Gênesis 4.7?",
+      "characterAnswer": "Deus compara a inveja e a raiva a uma fera silenciosa pronta para saltar — mas avisa Caim antes da tragédia que ele ainda podia escolher dominá-la.",
+      "appNote": "O verbo hebraico \"robets\" descreve um animal selvagem à espreita. Mesmo antes de Caim agir, Deus o aconselha com misericórdia, mostrando que a tentação ainda não é queda.",
+      "ref": "Gn 4.7 · ONBV"
+    },
+    "sinalDeCaim": {
+      "word": "sinal em Caim",
+      "characterId": "criacao",
+      "question": "O “sinal de Caim” era uma maldição ou uma proteção?",
+      "characterAnswer": "Ao contrário do mito popular, o sinal foi uma marca de misericórdia e proteção dada pelo Senhor para impedir que a vingança sem fim se espalhasse pela terra.",
+      "appNote": "Em Gn 4.15, o texto não descreve a forma física do sinal (marca, insígnia ou proteção visível), mas deixa claro seu propósito: impedir que quem encontrasse Caim o matasse.",
+      "ref": "Gn 4.15 · ONBV"
+    },
+    "terraDeNode": {
+      "word": "terra de Node",
+      "characterId": "caim",
+      "question": "O que significa o nome “Node”, para onde Caim foi?",
+      "characterAnswer": "Significa literalmente “errância” ou “vaguear”. Caminhei para o leste, cada vez mais distante da presença do Senhor, carregando um chão que já não cooperava comigo.",
+      "appNote": "No hebraico, \"Nod\" vem da mesma raiz da palavra \"errante/fugitivo\" (\"nad\") usada na sentença de Gn 4.12. Em Gênesis, afastar-se para o “leste” frequentemente simboliza distanciamento da presença de Deus.",
+      "ref": "Gn 4.16 · ONBV"
+    },
+    "invocarSenhor": {
+      "word": "invocar o nome do Senhor",
+      "characterId": "sete",
+      "question": "O que mudou quando nasceu Enos, filho de Sete?",
+      "characterAnswer": "Enquanto o mundo se enchia de armas e violência, nossa família voltou a se reunir abertamente para adorar e clamar pelo nome do Senhor.",
+      "appNote": "Gênesis 4.26 registra o início da adoração comunitária pública. Curiosamente, o nome \"Enos\" significa \"ser humano frágil/mortal\" — é ao reconhecer sua fragilidade que a humanidade busca o Senhor.",
+      "ref": "Gn 4.26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_04",
+      "title": "Caim, Abel e Sete",
+      "ref": "Gn 4.1–26",
+      "state": "playable",
+      "description": "Duas ofertas, a primeira tragédia entre irmãos, a cidade de Caim, música e metalurgia — e a esperança que renasce com Sete.",
+      "avatars": [
+        "adao",
+        "eva",
+        "caim",
+        "abel",
+        "sete"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_04": [
+      {
+        "id": "st-gn04-1",
+        "characterId": "eva",
+        "time": "Fora do Éden · Dois filhos",
+        "image": "assets/media/gn_04/gn04_duas_ofertas_post.jpg",
+        "mediaHint": "Caim no campo cultivado e Abel com seu rebanho de ovelhas trazendo ofertas em um vale ensolarado.",
+        "ref": "Gn 4.1–4 · ONBV",
+        "caption": "Com a ajuda do Senhor tivemos Caim, e depois Abel. Dois irmãos crescendo sob o mesmo teto — um cuidando da terra, outro dos rebanhos."
+      },
+      {
+        "id": "st-gn04-2",
+        "characterId": "abel",
+        "time": "Antes do desfecho · Pastagens",
+        "image": "assets/media/gn_04/gn04_abel_oferta_story.jpg",
+        "mediaHint": "Abel (aparência canônica) escolhendo com cuidado o melhor cordeiro do rebanho ao amanhecer para oferecer ao Senhor.",
+        "ref": "Gn 4.4 · ONBV",
+        "caption": "Separei hoje as primeiras e melhores crias do rebanho. Não se entrega ao Criador o que sobra — entrega-se o melhor com gratidão."
+      },
+      {
+        "id": "st-gn04-3",
+        "characterId": "caim",
+        "time": "Leste do Éden · Node",
+        "image": "assets/media/gn_04/gn04_caim_exilio_post.jpg",
+        "mediaHint": "Caim (aparência canônica) caminhando solitário ao pôr do sol rumo às planícies secas de Node, olhando para o horizonte distante.",
+        "ref": "Gn 4.13–16 · ONBV",
+        "caption": "Meu castigo é pesado demais para suportar. Parto para leste, para a terra de Node, levando o sinal que me impede de ser morto no caminho."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_04": [
+      {
+        "id": "post-gn04-ofertas",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 4 · Dois irmãos, duas ofertas",
+        "ref": "Gn 4.1–5 · ONBV",
+        "badge": "Gênesis 4 · Parte 1/5",
+        "image": "assets/media/gn_04/gn04_duas_ofertas_post.jpg",
+        "mediaHint": "Dois altares de pedra no vale: Abel (aparência canônica) oferecendo com reverência o melhor do rebanho enquanto a fumaça sobe serena; Caim (aparência canônica) observando sua oferta de grãos com semblante fechado e inveja.",
+        "featuredCharacters": [
+          "caim",
+          "abel"
+        ],
+        "likes": 476,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fora do Éden nascem "
+          },
+          {
+            "type": "mention",
+            "characterId": "caim",
+            "value": "@caim"
+          },
+          {
+            "type": "text",
+            "value": ", lavrador, e "
+          },
+          {
+            "type": "mention",
+            "characterId": "abel",
+            "value": "@abel.pastor"
+          },
+          {
+            "type": "text",
+            "value": ", pastor de ovelhas. Chegado o tempo das ofertas, Caim traz frutos do solo, enquanto Abel traz as primícias e a melhor parte do seu rebanho. O Senhor se agrada de Abel e de sua oferta, mas não de Caim — cujo rosto imediatamente se fecha em ira."
+          }
+        ],
+        "verse": {
+          "id": "gn-4-1-5",
+          "ref": "Gênesis 4.1–5",
+          "book": "gn",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.4.NVI"
+        },
+        "contextNote": "Repare na ordem precisa do texto: “o Senhor aceitou Abel e sua oferta” — primeiro o coração da pessoa, depois o presente. Enquanto Caim trouxe genericamente “frutos da terra”, Abel dedicou intencionalmente as primícias e o melhor.",
+        "comments": [
+          {
+            "characterId": "eva",
+            "role": "Mãe",
+            "text": "Quando Caim nasceu, pensei que a promessa de Deus já estivesse se cumprindo diante dos meus olhos.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn04-alerta-tragedia",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 4 · No campo",
+        "ref": "Gn 4.6–8 · ONBV",
+        "badge": "Gênesis 4 · Parte 2/5 · Abel entra em memória",
+        "image": "assets/media/gn_04/gn04_alerta_campo_post.jpg",
+        "mediaHint": "Cena dramática e respeitosa sem violência explícita: Caim com punhos cerrados sob nuvens sombrias chamando Abel para o campo aberto ao entardecer.",
+        "featuredCharacters": [
+          "caim",
+          "abel"
+        ],
+        "likes": 518,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus advertiu "
+          },
+          {
+            "type": "mention",
+            "characterId": "caim",
+            "value": "@caim"
+          },
+          {
+            "type": "text",
+            "value": " claramente: o "
+          },
+          {
+            "type": "term",
+            "key": "pecadoPorta",
+            "value": "pecado está à porta"
+          },
+          {
+            "type": "text",
+            "value": ". Mas a ira não contida levou ao primeiro homicídio — encerrando o ciclo terreno de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abel",
+            "value": "@abel.pastor"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-4-6-8",
+          "ref": "Gênesis 4.6–8",
+          "book": "gn",
+          "chapter": 4,
+          "fromVerse": 6,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.4.NVI"
+        },
+        "contextNote": "Em apenas uma geração após o Éden, a ruptura vertical com Deus (Gn 3) explode em ruptura horizontal entre irmãos (Gn 4). Conforme a regra de ciclo de vida do Eras, Abel entra agora em estado “Em memória”.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "O conselho misericordioso (Gn 4.6–7)",
+            "text": "Antes que a inveja virasse ato, o Senhor perguntou a Caim por que estava furioso e abatido: se fizer o bem, será aceito; mas se recusar, o pecado está à espreita à porta, querendo dominá-lo — e cabe a ele dominá-lo.",
+            "replies": []
+          },
+          {
+            "characterId": "caim",
+            "role": "O convite ao campo (Gn 4.8)",
+            "text": "Abel, vamos dar uma volta lá no campo...",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "O primeiro luto da história (Gn 4.8)",
+            "text": "Longe dos olhos dos pais, Caim atacou seu próprio irmão no campo e o matou. O sangue de @abel.pastor silenciou sobre a terra — mas seu clamor chegou imediatamente aos ouvidos de Deus.",
+            "replies": []
+          },
+          {
+            "characterId": "eva",
+            "role": "Em luto por Abel",
+            "text": "Nenhuma mãe deveria descobrir o que é a morte olhando para o filho que não voltou do campo.",
+            "replies": [
+              {
+                "characterId": "adao",
+                "role": "Pai",
+                "text": "Perdemos dois filhos no mesmo dia — um para a terra, outro para o ódio."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn04-responsavel-node",
+        "type": "image",
+        "characterId": "caim",
+        "time": "Gênesis 4 · Rumo a Node",
+        "ref": "Gn 4.9–16 · ONBV",
+        "badge": "Gênesis 4 · Parte 3/5 · O sinal e o exílio",
+        "image": "assets/media/gn_04/gn04_caim_exilio_post.jpg",
+        "mediaHint": "Caim (aparência canônica) caminhando sozinho em direção às terras áridas a leste sob céu alaranjado crepuscular, carregando o peso do exílio.",
+        "featuredCharacters": [
+          "caim"
+        ],
+        "likes": 438,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando o Senhor perguntou onde estava meu irmão, respondi com frieza: “Sou eu o responsável por ele?” Mas o sangue de Abel clamou da terra. Recebi a sentença de ser fugitivo e errante, mas também um "
+          },
+          {
+            "type": "term",
+            "key": "sinalDeCaim",
+            "value": "sinal em mim"
+          },
+          {
+            "type": "text",
+            "value": " que me protege da vingança enquanto sigo para a "
+          },
+          {
+            "type": "term",
+            "key": "terraDeNode",
+            "value": "terra de Node"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-4-9-16",
+          "ref": "Gênesis 4.9–16",
+          "book": "gn",
+          "chapter": 4,
+          "fromVerse": 9,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.4.NVI"
+        },
+        "contextNote": "Assim como fez com Adão (“Onde você está?”), Deus faz uma pergunta a Caim (“Onde está seu irmão?”) oferecendo espaço para confissão. Mesmo após a recusa, a justiça divina vem misturada com misericórdia protetora.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Nota da narrativa",
+            "text": "A pergunta fria de Caim atravessa todas as gerações — e diante de Deus a resposta nunca muda: sim, somos responsáveis uns pelos outros.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn04-cidade-artes",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 4 · Primeira cidade, música e forja",
+        "ref": "Gn 4.17–24 · ONBV",
+        "badge": "Gênesis 4 · Parte 4/5 · Civilização e orgulho",
+        "image": "assets/media/gn_04/gn04_cidade_artes_post.jpg",
+        "mediaHint": "Panorama ilustrado da primeira cidade murada construída por Caim, tendas de pastores, músicos tocando harpa e flauta e uma forja brilhando com bronze e ferro.",
+        "featuredCharacters": [
+          "caim"
+        ],
+        "likes": 392,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na linhagem de "
+          },
+          {
+            "type": "mention",
+            "characterId": "caim",
+            "value": "@caim"
+          },
+          {
+            "type": "text",
+            "value": " nasce a primeira cidade (Enoque), o pastoreio em tendas (Jabal), a música de harpa e flauta (Jubal) e a forja de bronze e ferro (Tubalcaim). A criatividade humana floresce — mas o coração sem Deus também escala a violência no cântico vingativo de Lameque: setenta e sete vezes."
+          }
+        ],
+        "verse": {
+          "id": "gn-4-17-24",
+          "ref": "Gênesis 4.17–24",
+          "book": "gn",
+          "chapter": 4,
+          "fromVerse": 17,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.4.NVI"
+        },
+        "contextNote": "Gênesis 4 mostra um paradoxo marcante: avanço cultural e tecnológico (cidades, pecuária, música, metalurgia) acontecendo lado a lado com degradação moral (poligamia e vingança desproporcional de Lameque — mais tarde invertida por Jesus ao ensinar perdoar “setenta vezes sete” em Mt 18.22).",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Atenção aos nomes",
+            "text": "Este Enoque que deu nome à cidade e este Lameque orgulhoso pertencem à linhagem de Caim — muito diferentes dos homens de mesmo nome que surgirão na linhagem de Sete.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn04-sete-esperanca",
+        "type": "image",
+        "characterId": "eva",
+        "time": "Gênesis 4 · Nasce Sete",
+        "ref": "Gn 4.25–26 · ONBV",
+        "badge": "Gênesis 4 · Parte 5/5 · Recomeço",
+        "image": "assets/media/gn_04/gn04_sete_esperanca_post.jpg",
+        "mediaHint": "Adão e Eva (aparência canônica exata) segurando com ternura o pequeno Sete sob o céu alaranjado da manhã, cercados por luz suave de esperança.",
+        "featuredCharacters": [
+          "adao",
+          "eva",
+          "sete"
+        ],
+        "likes": 584,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus me concedeu outro filho no lugar de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abel",
+            "value": "@abel.pastor"
+          },
+          {
+            "type": "text",
+            "value": ": chamamos o menino de "
+          },
+          {
+            "type": "mention",
+            "characterId": "sete",
+            "value": "@sete"
+          },
+          {
+            "type": "text",
+            "value": ". Quando nasceu o filho dele, Enos, as famílias voltaram a se reunir para "
+          },
+          {
+            "type": "term",
+            "key": "invocarSenhor",
+            "value": "invocar o nome do Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". A promessa continua viva."
+          }
+        ],
+        "verse": {
+          "id": "gn-4-25-26",
+          "ref": "Gênesis 4.25–26",
+          "book": "gn",
+          "chapter": 4,
+          "fromVerse": 25,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.4.NVI"
+        },
+        "contextNote": "O capítulo que começou em inveja e terminou no brado violento de Lameque encerra-se com uma nota luminosa: pela linhagem de Sete, a adoração ao Senhor recomeça — preparando o caminho para Enoque e Noé no capítulo 5.",
+        "comments": [
+          {
+            "characterId": "sete",
+            "role": "Filho",
+            "text": "Cresci ouvindo vocês contarem sobre o Éden e sobre meu irmão Abel. Não deixaremos o nome do Senhor cair no esquecimento.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn04-1",
+      "eraId": "gn_04",
+      "seriesTitle": "Caim e Abel · Parte 1/2 — Duas Ofertas",
+      "nextLabel": "Parte 2/2 — Cidade, Artes e a Esperança de Sete",
+      "nextReelId": "reel-gn04-2",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/gn_04/videos/gn04_duas_ofertas.mp4",
+      "posterAsset": "assets/media/gn_04/gn04_duas_ofertas_post.jpg",
+      "mediaHint": "Vídeo animado: fumaça das ofertas subindo no vale enquanto o vento sopra nos campos e o céu escurece com o conflito interior de Caim.",
+      "durationLabel": "0:12",
+      "likes": 495,
+      "caption": "Dois altares no mesmo vale revelam dois corações — e a advertência serena de Deus antes que a ira domine a porta.",
+      "subtitle": "“O pecado está à espreita à porta; ele deseja dominar você, mas você deve dominá-lo.” — Gn 4.7",
+      "ref": "Gn 4.1–16 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn04-2",
+      "eraId": "gn_04",
+      "seriesTitle": "Caim e Abel · Parte 2/2 — Recomeço com Sete",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn04-1",
+      "characterId": "eva",
+      "videoAsset": "assets/media/gn_04/videos/gn04_cidades_esperanca.mp4",
+      "posterAsset": "assets/media/gn_04/gn04_sete_esperanca_post.jpg",
+      "mediaHint": "Vídeo animado: das forjas e muralhas da cidade de Caim ao amanhecer sereno em que Adão, Eva e Sete invocam o nome do Senhor.",
+      "durationLabel": "0:13",
+      "likes": 521,
+      "caption": "Enquanto as primeiras cidades e forjas surgem a leste, o nascimento de Sete e Enos acende a adoração ao Senhor.",
+      "subtitle": "“Naquele tempo começou-se a invocar o nome do Senhor.” — Gn 4.26",
+      "ref": "Gn 4.17–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

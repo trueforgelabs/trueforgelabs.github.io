@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "bondadeDeDeus": {
+      "word": "bondade",
+      "characterId": "mefibosete",
+      "question": "Por que você se chamou de 'cachorro morto' diante do rei?",
+      "characterAnswer": "Porque eu não tinha nada para oferecer: aleijado, neto do inimigo do rei, escondido numa terra sem pasto. Mas Davi não me chamou pelo que eu era. Ele me chamou por causa da aliança que fez com meu pai.",
+      "appNote": "A palavra hebraica hesed ('bondade leal', 2 Sm 9.1, 3, 7) liga este episódio à aliança de 1 Sm 20.14–17. 'Lo-Debar' pode significar 'sem pasto'.",
+      "ref": "2 Sm 9.1–8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_09",
+      "title": "Mefibosete à Mesa do Rei",
+      "ref": "2 Sm 9.1–13",
+      "state": "playable",
+      "description": "Davi procura alguém da casa de Saul para mostrar bondade por amor a Jônatas. Ziba, antigo servo de Saul, conta sobre Mefibosete. Davi devolve as terras de Saul a ele e o faz comer sempre à mesa do rei, como um dos filhos do rei.",
+      "avatars": [
+        "davi",
+        "mefibosete"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_09": [
+      {
+        "id": "st-2sm09-1",
+        "characterId": "mefibosete",
+        "time": "Mesa Real · Jerusalém",
+        "image": "assets/media/2sm_09/2sm09_mesa_rei_post.jpg",
+        "mediaHint": "Mefibosete prostrado diante de Davi no salão real, com muletas ao lado, enquanto o rei estende a mão e aponta para um lugar à mesa entre seus próprios filhos.",
+        "ref": "2 Sm 9.1–13 · ONBV",
+        "caption": "Mandaram me buscar em Lo-Debar. Achei que o rei ia acabar com o último neto de Saul. Prostrei-me com o rosto no chão."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_09": [
+      {
+        "id": "post-2sm09-mesa-rei",
+        "type": "image",
+        "characterId": "mefibosete",
+        "time": "Mesa Real · Jerusalém",
+        "ref": "2 Sm 9.1–13 · ONBV",
+        "badge": "2 Samuel 9 · Bondade por Amor a Jônatas",
+        "image": "assets/media/2sm_09/2sm09_mesa_rei_post.jpg",
+        "mediaHint": "Mefibosete prostrado diante de Davi no salão real, com muletas ao lado, enquanto o rei estende a mão e aponta para um lugar à mesa entre seus próprios filhos.",
+        "featuredCharacters": [
+          "mefibosete",
+          "davi"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei me disse: não tenha medo! Quero mostrar "
+          },
+          {
+            "type": "term",
+            "key": "bondadeDeDeus",
+            "value": "bondade"
+          },
+          {
+            "type": "text",
+            "value": " a você por amor a Jônatas, seu pai. Ele me devolveu as terras do meu avô Saul e disse que eu comerei sempre à mesa dele. Quem sou eu, um cachorro morto, para ser tratado assim?"
+          }
+        ],
+        "verse": {
+          "id": "2sm-09-1-13",
+          "ref": "2 Samuel 9.1–13",
+          "book": "2sm",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.9.NVI"
+        },
+        "contextNote": "Ziba e seus quinze filhos e vinte servos passam a cultivar as terras de Saul para Mefibosete (2 Sm 9.9–10), personagens que reaparecem na fuga de Davi (2 Sm 16; 19).",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Rei de Israel",
+            "text": "Ainda há alguém da família de Saul a quem eu possa mostrar bondade por amor a Jônatas?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm09-1",
+      "eraId": "2sm_09",
+      "seriesTitle": "2 Samuel · Davi Rei",
+      "nextLabel": "Ir para 2 Sm 10",
+      "nextReelId": "reel-2sm10-1",
+      "characterId": "mefibosete",
+      "videoAsset": "assets/media/2sm_09/videos/2sm09_mesa_rei_reel.mp4",
+      "posterAsset": "assets/media/2sm_09/2sm09_mesa_rei_post.jpg",
+      "mediaHint": "Mefibosete prostrado diante de Davi no salão real, com muletas ao lado, enquanto o rei estende a mão e aponta para um lugar à mesa entre seus próprios filhos.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Eu esperava a morte e recebi um lugar à mesa do rei.",
+      "subtitle": "“você comerá sempre à minha mesa!” — 2 Sm 9.7",
+      "ref": "2 Sm 9.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

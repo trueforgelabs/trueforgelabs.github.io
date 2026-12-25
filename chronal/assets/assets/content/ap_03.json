@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse3": {
+      "word": "Eu tenho permanecido à porta e estou batendo constantemente",
+      "characterId": "joao_apostolo",
+      "question": "Por que morno é pior?",
+      "characterAnswer": "Laodiceia dizia que era rica e não precisava de nada. Eu escrevi o que ele via: um pobre, cego e nu que não percebia. Mesmo assim, ele não desistiu: corrige quem ama e continua batendo.",
+      "appNote": "Sardes tinha fama de igreja viva, mas estava morta (3.1). Filadélfia era fraca, mas recebeu uma porta aberta que ninguém pode fechar (3.8).",
+      "ref": "Ap 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_03",
+      "title": "Estou à Porta",
+      "ref": "Ap 3.1–22",
+      "state": "playable",
+      "description": "As últimas três cartas. Sardes tem fama de viva, mas está morta, e é chamada a acordar. Filadélfia é fraca, mas guardou a palavra e recebe uma porta aberta que ninguém pode fechar. Laodiceia é morna, diz que é rica e não percebe que é pobre, cega e nua. O Senhor aconselha, corrige quem ama e bate à porta: se alguém ouvir a sua voz e abrir, ele entrará.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_03": [
+      {
+        "id": "st-ap03-1",
+        "characterId": "joao_apostolo",
+        "time": "Nas Igrejas da Ásia",
+        "image": "assets/media/ap_03/ap03_apocalipse_3_post.jpg",
+        "mediaHint": "Uma porta de madeira simples, fechada, numa casa de pedra à luz do entardecer, com uma mão batendo do lado de fora.",
+        "ref": "Ap 3.1–22 · ONBV",
+        "caption": "Eu escrevi para uma igreja morna."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_03": [
+      {
+        "id": "post-ap03-apocalipse-3",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Nas Igrejas da Ásia",
+        "ref": "Ap 3.1–22 · ONBV",
+        "badge": "Apocalipse 3 · Laodiceia · Nem Quente nem Frio",
+        "image": "assets/media/ap_03/ap03_apocalipse_3_post.jpg",
+        "mediaHint": "Uma porta de madeira simples, fechada, numa casa de pedra à luz do entardecer, com uma mão batendo do lado de fora.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "À igreja de Laodiceia, que se dizia rica, ele me mandou escrever: "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse3",
+            "value": "Eu tenho permanecido à porta e estou batendo constantemente"
+          }
+        ],
+        "verse": {
+          "id": "ap-03-1-22",
+          "ref": "Apocalipse 3.1–22",
+          "book": "ap",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.3.NVI"
+        },
+        "contextNote": "A carta a Laodiceia oferece ouro purificado pelo fogo, vestes brancas e remédio para os olhos (3.18).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap03-1",
+      "eraId": "ap_03",
+      "seriesTitle": "Apocalipse · As Sete Igrejas",
+      "nextLabel": "Ir para Ap 4",
+      "nextReelId": "reel-ap04-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_03/videos/ap03_apocalipse_3_reel.mp4",
+      "posterAsset": "assets/media/ap_03/ap03_apocalipse_3_post.jpg",
+      "mediaHint": "Uma porta de madeira simples, fechada, numa casa de pedra à luz do entardecer, com uma mão batendo do lado de fora.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu ouvi: Se alguém ouvir a minha voz e abrir a porta, eu entrarei.",
+      "subtitle": "“Guarde firmemente o que você tem, para que ninguém tome a sua coroa” — Ap 3.11",
+      "ref": "Ap 3.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

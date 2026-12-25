@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias28": {
+      "word": "O Senhor não enviou você como seu profeta",
+      "characterId": "jeremias",
+      "question": "Como saber quem era o verdadeiro profeta?",
+      "characterAnswer": "Eu disse no templo: o profeta que anuncia paz só é reconhecido quando a palavra acontece. O tempo mostrou quem falava por Deus. Hananias morreu naquele ano.",
+      "appNote": "Dt 18.21–22 ensina a reconhecer o falso profeta pela palavra que não se cumpre. Esse Hananias é outro homem, não o amigo de Daniel (Dn 1.6).",
+      "ref": "Jr 28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_28",
+      "title": "Hananias Quebra a Canga",
+      "ref": "Jr 28.1–17",
+      "state": "playable",
+      "description": "O profeta Hananias, de Gibeom, anuncia no templo que em dois anos Deus vai quebrar a canga da Babilônia. Ele arranca a canga do pescoço de Jeremias e a quebra. Jeremias vai embora, mas volta com a palavra de Deus: a canga de madeira virou canga de ferro. E Hananias morre naquele mesmo ano.",
+      "avatars": [
+        "jeremias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_28": [
+      {
+        "id": "st-jr28-1",
+        "characterId": "jeremias",
+        "time": "Um Profeta Contra Outro",
+        "image": "assets/media/jr_28/jr28_jeremias_28_post.jpg",
+        "mediaHint": "Hananias arrancando e quebrando a canga de madeira do pescoço de Jeremias, diante de sacerdotes e do povo no templo.",
+        "ref": "Jr 28.1–17 · ONBV",
+        "caption": "Eu vi um profeta quebrar a canga do meu pescoço."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_28": [
+      {
+        "id": "post-jr28-jeremias-28",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Um Profeta Contra Outro",
+        "ref": "Jr 28.1–17 · ONBV",
+        "badge": "Jeremias 28 · Jerusalém · A Canga de Ferro",
+        "image": "assets/media/jr_28/jr28_jeremias_28_post.jpg",
+        "mediaHint": "Hananias arrancando e quebrando a canga de madeira do pescoço de Jeremias, diante de sacerdotes e do povo no templo.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 1136,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Hananias quebrou a minha canga e prometeu paz em dois anos. Eu respondi: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias28",
+            "value": "O Senhor não enviou você como seu profeta"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jr-28-1-17",
+          "ref": "Jeremias 28.1–17",
+          "book": "jr",
+          "chapter": 28,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.28.NVI"
+        },
+        "contextNote": "O episódio aconteceu no quarto ano de Zedequias, por volta de 594 a.C.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr28-1",
+      "eraId": "jr_28",
+      "seriesTitle": "Jeremias · Reis e Falsos Profetas",
+      "nextLabel": "Ir para Jr 29",
+      "nextReelId": "reel-jr29-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_28/videos/jr28_jeremias_28_reel.mp4",
+      "posterAsset": "assets/media/jr_28/jr28_jeremias_28_post.jpg",
+      "mediaHint": "Hananias arrancando e quebrando a canga de madeira do pescoço de Jeremias, diante de sacerdotes e do povo no templo.",
+      "durationLabel": "0:34",
+      "likes": 1238,
+      "caption": "Eu disse a Hananias: o Senhor não enviou você.",
+      "subtitle": "“O Senhor não enviou você como seu profeta” — Jr 28.15",
+      "ref": "Jr 28.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

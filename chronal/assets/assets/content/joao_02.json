@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "joao2": {
+      "word": "Façam tudo o que ele disser a vocês",
+      "characterId": "maria_mae",
+      "question": "Por que Maria confiou mesmo depois da resposta dele?",
+      "characterAnswer": "Porque eu o conhecia. Ele disse que a hora dele ainda não tinha chegado, e eu deixei tudo nas mãos dele. Eu só pedi aos empregados que fizessem o que ele mandasse.",
+      "appNote": "As talhas de pedra eram usadas nas purificações dos judeus (2.6). Faltar vinho num casamento era uma vergonha para a família.",
+      "ref": "Jo 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_02",
+      "title": "O Melhor Vinho",
+      "ref": "Jo 2.1–25",
+      "state": "playable",
+      "description": "No terceiro dia há um casamento em Caná da Galileia, e o vinho acaba. A mãe de Jesus avisa o filho e diz aos empregados: façam tudo o que ele disser. Jesus manda encher seis talhas de água, e o mestre de cerimônias prova um vinho melhor que o primeiro. É o primeiro milagre, e os discípulos creem nele. Na Páscoa, em Jerusalém, ele expulsa os vendedores do templo: destruam este santuário, e em três dias eu o levantarei.",
+      "avatars": [
+        "maria_mae",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_02": [
+      {
+        "id": "st-joao02-1",
+        "characterId": "maria_mae",
+        "time": "Na Festa de Caná",
+        "image": "assets/media/joao_02/joao02_joao_2_post.jpg",
+        "mediaHint": "Empregados enchendo grandes talhas de pedra com água num pátio de festa de casamento, enquanto uma mulher conversa baixo com o filho.",
+        "ref": "Jo 2.1–25 · ONBV",
+        "caption": "Eu vi a água virar vinho."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_02": [
+      {
+        "id": "post-joao02-joao-2",
+        "type": "image",
+        "characterId": "maria_mae",
+        "time": "Na Festa de Caná",
+        "ref": "Jo 2.1–25 · ONBV",
+        "badge": "João 2 · Caná da Galileia · As Talhas",
+        "image": "assets/media/joao_02/joao02_joao_2_post.jpg",
+        "mediaHint": "Empregados enchendo grandes talhas de pedra com água num pátio de festa de casamento, enquanto uma mulher conversa baixo com o filho.",
+        "featuredCharacters": [
+          "maria_mae"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O vinho acabou no meio da festa. Eu contei ao meu filho e disse aos empregados: "
+          },
+          {
+            "type": "term",
+            "key": "joao2",
+            "value": "Façam tudo o que ele disser a vocês"
+          },
+          {
+            "type": "text",
+            "value": ". Eles obedeceram, e o mestre de cerimônias provou o melhor vinho."
+          }
+        ],
+        "verse": {
+          "id": "joao-02-1-25",
+          "ref": "João 2.1–25",
+          "book": "joao",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.2.NVI"
+        },
+        "contextNote": "Em João, os milagres são chamados de sinais: revelam a glória de Jesus (2.11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao02-1",
+      "eraId": "joao_02",
+      "seriesTitle": "João · Os Primeiros Sinais",
+      "nextLabel": "Ir para Jo 3",
+      "nextReelId": "reel-joao03-1",
+      "characterId": "maria_mae",
+      "videoAsset": "assets/media/joao_02/videos/joao02_joao_2_reel.mp4",
+      "posterAsset": "assets/media/joao_02/joao02_joao_2_post.jpg",
+      "mediaHint": "Empregados enchendo grandes talhas de pedra com água num pátio de festa de casamento, enquanto uma mulher conversa baixo com o filho.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu disse aos empregados: Façam tudo o que ele disser a vocês.",
+      "subtitle": "“Este milagre em Caná da Galileia foi o primeiro que Jesus realizou” — Jo 2.11",
+      "ref": "Jo 2.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

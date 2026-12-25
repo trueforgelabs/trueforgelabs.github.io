@@ -1,0 +1,186 @@
+{
+  "characters": {
+    "balaao": {
+      "id": "balaao",
+      "name": "Balaão",
+      "handle": "@balaao.peor",
+      "avatar": "assets/characters/balaao/avatar.jpg",
+      "sheetAsset": "assets/characters/balaao/sheet.jpg",
+      "status": "Forçado a abençoar",
+      "statusType": "crisis",
+      "lifecycle": "past",
+      "era": "nm_22",
+      "bio": "Famoso adivinho vindo das margens do rio Eufrates, cobiçado por reis com ouro e prata. Tentado pela recompensa de Balaque, descobriu que nenhuma palavra humana pode amaldiçoar quem o Deus vivo abençoou.",
+      "lineage": "Filho de Beor · Petor, Mesopotâmia"
+    },
+    "balaque": {
+      "id": "balaque",
+      "name": "Balaque",
+      "handle": "@balaque.moabe",
+      "avatar": "assets/characters/balaque/avatar.jpg",
+      "sheetAsset": "assets/characters/balaque/sheet.jpg",
+      "status": "Atemorizado diante de Israel",
+      "statusType": "crisis",
+      "lifecycle": "past",
+      "era": "nm_22",
+      "bio": "Rei de Moabe que, ao ver o acampamento de Israel estender-se pelas planícies diante do Jordão, buscou comprar maldições em vez de buscar paz.",
+      "lineage": "Filho de Zipor · Trono de Moabe"
+    },
+    "beor": {
+      "id": "beor",
+      "name": "Beor",
+      "handle": "@beor.petor",
+      "avatar": "assets/characters/beor/avatar.jpg",
+      "sheetAsset": "assets/characters/beor/sheet.jpg",
+      "status": "Pai de Balaão · Nm 22",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "nm_22",
+      "bio": "Pai de Balaão, o adivinho de Petor às margens do Eufrates chamado por Balaque para amaldiçoar Israel.",
+      "lineage": "Pai de Balaão (Nm 22.5; Js 24.9; 2 Pe 2.15)"
+    },
+    "zipor": {
+      "id": "zipor",
+      "name": "Zipor",
+      "handle": "@zipor.moabe",
+      "avatar": "assets/characters/zipor/avatar.jpg",
+      "sheetAsset": "assets/characters/zipor/sheet.jpg",
+      "status": "Pai do rei Balaque · Nm 22",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "nm_22",
+      "bio": "Pai de Balaque, o rei de Moabe que temeu o avanço de Israel nas campinas de Moabe.",
+      "lineage": "Pai de Balaque, rei de Moabe (Nm 22.2, 4; Js 24.9)"
+    }
+  },
+  "terms": {
+    "jumentaFalou": {
+      "word": "minha própria jumenta abriu a boca e falou comigo",
+      "characterId": "balaao",
+      "question": "Como você, um vidente famoso que se gabava de “olhos abertos”, não viu o Anjo parado bem na sua frente?",
+      "characterAnswer": "Essa foi a maior humilhação da minha vida! Eu achava que via o invisível, mas a ganância pelo ouro de Balaque me cegou tanto que bati três vezes na minha jumenta fiel — até o Senhor abrir a boca dela para perguntar por que eu a espancava e abrir os meus olhos para ver o Anjo com a espada desembainhada!",
+      "appNote": "Todo o ciclo de Balaão (Nm 22–24) acontece nos bastidores sem que Israel lá embaixo no vale sequer saiba da conspiração — mostrando como Deus defende o seu povo mesmo quando não vemos!",
+      "ref": "Nm 22.21–35 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_22",
+      "title": "Balaque, Balaão e a Jumenta no Caminho",
+      "ref": "Nm 22.1–41",
+      "state": "playable",
+      "description": "Apavorado com o acampamento de Israel nas planícies, o rei Balaque de Moabe contrata o famoso adivinho Balaão para amaldiçoá-los — mas no caminho o Anjo do Senhor bloqueia a estrada com espada desembainhada, e só a jumenta enxerga!",
+      "avatars": [
+        "balaao",
+        "balaque",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_22": [
+      {
+        "id": "st-nm22-1",
+        "characterId": "balaao",
+        "time": "Caminho Entre Vinhas · Olhos Abertos",
+        "image": "assets/media/nm_22/nm22_anjo_jumenta_post.jpg",
+        "mediaHint": "Caminho estreito entre muros de pedra de vinhedos: a jumenta deitada olhando para o Anjo radiante do Senhor com espada luminosa bloqueando a passagem, enquanto Balaão cai de joelhos assombrado.",
+        "ref": "Nm 22.22–34 · ONBV",
+        "caption": "Eu me vangloriava de ver segredos invisíveis — e precisei que a minha própria jumenta me salvasse da espada do Anjo do Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_22": [
+      {
+        "id": "post-nm22-balaque-balaao-jumenta",
+        "type": "image",
+        "characterId": "balaao",
+        "time": "De Petor às Fronteiras de Moabe",
+        "ref": "Nm 22.1–41 · ONBV",
+        "badge": "Números 22 · Capítulo completo · O vidente cego",
+        "image": "assets/media/nm_22/nm22_anjo_jumenta_post.jpg",
+        "mediaHint": "Cena inesquecível entre os muros das vinhas: o Anjo do Senhor envolto em luz dourada com espada erguida diante da jumenta e de Balaão prostrado em pavor.",
+        "featuredCharacters": [
+          "balaao",
+          "balaque"
+        ],
+        "likes": 916,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei "
+          },
+          {
+            "type": "mention",
+            "characterId": "balaque",
+            "value": "@balaque.moabe"
+          },
+          {
+            "type": "text",
+            "value": " enviou príncipes com grandes promessas de prata e ouro para que eu amaldiçoasse Israel. Deus já havia me avisado claramente: “Não amaldiçoe esse povo, porque é abençoado!” Mesmo assim, tentado pela honra, selei minha jumenta e parti — até que, num corredor estreito entre vinhas, "
+          },
+          {
+            "type": "term",
+            "key": "jumentaFalou",
+            "value": "minha própria jumenta abriu a boca e falou comigo"
+          },
+          {
+            "type": "text",
+            "value": "! Só então vi o Anjo do Senhor com a espada na mão e ouvi o aviso: “Você só falará o que eu mandar!”"
+          }
+        ],
+        "verse": {
+          "id": "nm-22-1-41",
+          "ref": "Números 22.1–41",
+          "book": "nm",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 41,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.22.NVI"
+        },
+        "contextNote": "Ironia genial da história: o “grande vidente” não vê nada até um animal simples enxergar o Anjo e falar com ele.",
+        "comments": [
+          {
+            "characterId": "balaque",
+            "role": "Rei de Moabe",
+            "text": "Por que você demorou tanto a vir? Por acaso não tenho poder suficiente para recompensá-lo com grandes honras?",
+            "replies": [
+              {
+                "characterId": "balaao",
+                "role": "Vidente de Petor",
+                "text": "Eu vim, ó rei, mas não tenho poder algum para falar o que eu quiser! Só posso pronunciar a palavra que o próprio Deus colocar na minha boca."
+              }
+            ]
+          },
+          {
+            "characterId": "balaque",
+            "role": "Rei de Moabe",
+            "text": "Prometi cobrir você de honra e riquezas — amanhã vou levá-lo ao alto de Bamote-Baal para ver esse povo de perto!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm22-1",
+      "eraId": "nm_22",
+      "seriesTitle": "Números 22 · O Anjo e a Jumenta no Caminho",
+      "nextLabel": "Próximo: “Deus Não é Homem Para que Minta!”",
+      "nextReelId": "reel-nm23-1",
+      "characterId": "balaao",
+      "videoAsset": "assets/media/nm_22/videos/nm22_jumenta_reel.mp4",
+      "posterAsset": "assets/media/nm_22/nm22_anjo_jumenta_post.jpg",
+      "mediaHint": "Luz celestial rasgando o corredor estreito de pedra revelando o Anjo com a espada enquanto a jumenta protege Balaão.",
+      "durationLabel": "0:34",
+      "likes": 862,
+      "caption": "A ganância cegou meus olhos — e Deus usou a minha própria jumenta para me deter diante da espada do seu Anjo!",
+      "subtitle": "“O Senhor abriu os olhos de Balaão, e ele viu o Anjo do Senhor.” — Nm 22.31",
+      "ref": "Nm 22.21–35 · ONBV",
+      "comments": []
+    }
+  ]
+}

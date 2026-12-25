@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "tito1": {
+      "word": "pusesse em ordem o que ainda faltava",
+      "characterId": "tito",
+      "question": "Por que Tito ficou em Creta?",
+      "characterAnswer": "Para terminar o que faltava e nomear líderes em cada cidade. Eu tinha de achar homens irrepreensíveis numa ilha onde até um profeta deles dizia que os cretenses eram mentirosos.",
+      "appNote": "1.12 cita um profeta de Creta que chamava os cretenses de mentirosos e preguiçosos.",
+      "ref": "Tt 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "tt_01",
+      "title": "Em Creta",
+      "ref": "Tt 1.1–16",
+      "state": "playable",
+      "description": "Paulo escreve a Tito, seu verdadeiro filho na fé, que ficou na ilha de Creta para pôr em ordem o que faltava e nomear líderes em cada cidade. Os líderes devem ser irrepreensíveis, hospitaleiros, sensatos e firmes na verdade, para corrigir os que ensinam errado. Há muitos faladores e enganadores atrás de dinheiro. Para quem é puro de coração, tudo é puro.",
+      "avatars": [
+        "tito",
+        "paulo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "tt_01": [
+      {
+        "id": "st-tt01-1",
+        "characterId": "tito",
+        "time": "Na Ilha de Creta",
+        "image": "assets/media/tt_01/tt01_tito_1_post.jpg",
+        "mediaHint": "Um homem de pé num porto rochoso de uma ilha, com barcos de pesca e montanhas ao fundo.",
+        "ref": "Tt 1.1–16 · ONBV",
+        "caption": "Eu fiquei para pôr ordem em Creta."
+      }
+    ]
+  },
+  "postsByEra": {
+    "tt_01": [
+      {
+        "id": "post-tt01-tito-1",
+        "type": "image",
+        "characterId": "tito",
+        "time": "Na Ilha de Creta",
+        "ref": "Tt 1.1–16 · ONBV",
+        "badge": "Tito 1 · Creta · Líderes em Cada Cidade",
+        "image": "assets/media/tt_01/tt01_tito_1_post.jpg",
+        "mediaHint": "Um homem de pé num porto rochoso de uma ilha, com barcos de pesca e montanhas ao fundo.",
+        "featuredCharacters": [
+          "tito"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Paulo me deixou numa ilha difícil, com uma tarefa clara: que eu "
+          },
+          {
+            "type": "term",
+            "key": "tito1",
+            "value": "pusesse em ordem o que ainda faltava"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "tt-01-1-16",
+          "ref": "Tito 1.1–16",
+          "book": "tt",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/TIT.1.NVI"
+        },
+        "contextNote": "Tito também aparece na última carta de Paulo a Timóteo, indo para a Dalmácia (2 Tm 4.10).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-tt01-1",
+      "eraId": "tt_01",
+      "seriesTitle": "Tito · Ordem em Creta",
+      "nextLabel": "Ir para Tt 2",
+      "nextReelId": "reel-tt02-1",
+      "characterId": "tito",
+      "videoAsset": "assets/media/tt_01/videos/tt01_tito_1_reel.mp4",
+      "posterAsset": "assets/media/tt_01/tt01_tito_1_post.jpg",
+      "mediaHint": "Um homem de pé num porto rochoso de uma ilha, com barcos de pesca e montanhas ao fundo.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu li: Uma pessoa pura de coração vê virtude e pureza em tudo.",
+      "subtitle": "“Deus lhes prometeu antes do princípio do mundo; e ele não pode mentir” — Tt 1.2",
+      "ref": "Tt 1.1–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

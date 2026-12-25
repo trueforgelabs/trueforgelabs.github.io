@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo79": {
+      "word": "salve-nos e perdoe os nossos pecados, por amor do seu nome",
+      "characterId": "asafe",
+      "question": "Por que pedir 'por amor do seu nome'?",
+      "characterAnswer": "Porque nós não tínhamos mérito nenhum. A nossa única esperança era a honra do próprio Deus. Se ele nos salvasse, as nações veriam quem ele é.",
+      "appNote": "O Sl 79 lamenta a destruição de Jerusalém, como Lamentações. Os versículos 2–3 são citados em 1 Macabeus 7.17.",
+      "ref": "Sl 79 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_79",
+      "title": "Jerusalém em Ruínas",
+      "ref": "Sl 79.1–13",
+      "state": "playable",
+      "description": "As nações invadiram a herança de Deus, profanaram o templo e fizeram de Jerusalém um monte de ruínas. Corpos ficaram sem sepultura. O povo pergunta até quando, pede perdão pelos pecados e que Deus aja por amor do seu nome.",
+      "avatars": [
+        "asafe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_79": [
+      {
+        "id": "st-sl79-1",
+        "characterId": "asafe",
+        "time": "Depois da Invasão",
+        "image": "assets/media/sl_79/sl79_salmo_79_post.jpg",
+        "mediaHint": "Jerusalém em ruínas com muros derrubados e fumaça subindo, enquanto sobreviventes ajoelhados oram entre os escombros.",
+        "ref": "Sl 79.1–13 · ONBV",
+        "caption": "Nós vimos Jerusalém virar um monte de ruínas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_79": [
+      {
+        "id": "post-sl79-salmo-79",
+        "type": "image",
+        "characterId": "asafe",
+        "time": "Depois da Invasão",
+        "ref": "Sl 79.1–13 · ONBV",
+        "badge": "Salmos 79 · Salmo de Asafe · Por Amor do Teu Nome",
+        "image": "assets/media/sl_79/sl79_salmo_79_post.jpg",
+        "mediaHint": "Jerusalém em ruínas com muros derrubados e fumaça subindo, enquanto sobreviventes ajoelhados oram entre os escombros.",
+        "featuredCharacters": [
+          "asafe"
+        ],
+        "likes": 1223,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "As nações invadiram a sua herança e profanaram o seu templo. Até quando, Senhor? Não leve em conta os pecados dos nossos pais. "
+          },
+          {
+            "type": "term",
+            "key": "salmo79",
+            "value": "salve-nos e perdoe os nossos pecados, por amor do seu nome"
+          },
+          {
+            "type": "text",
+            "value": ". E nós, ovelhas do seu rebanho, o louvaremos para sempre."
+          }
+        ],
+        "verse": {
+          "id": "sl-79-1-13",
+          "ref": "Salmos 79.1–13",
+          "book": "sl",
+          "chapter": 79,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.79.NVI"
+        },
+        "contextNote": "O povo se chama de ovelhas do pasto de Deus (Sl 79.13).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl79-1",
+      "eraId": "sl_79",
+      "seriesTitle": "Salmos · Terceiro Livro",
+      "nextLabel": "Ir para Sl 80",
+      "nextReelId": "reel-sl80-1",
+      "characterId": "asafe",
+      "videoAsset": "assets/media/sl_79/videos/sl79_salmo_79_reel.mp4",
+      "posterAsset": "assets/media/sl_79/sl79_salmo_79_post.jpg",
+      "mediaHint": "Jerusalém em ruínas com muros derrubados e fumaça subindo, enquanto sobreviventes ajoelhados oram entre os escombros.",
+      "durationLabel": "0:37",
+      "likes": 929,
+      "caption": "Jerusalém caiu, e nós pedimos perdão por amor do nome de Deus.",
+      "subtitle": "“salve-nos e perdoe os nossos pecados, por amor do seu nome” — Sl 79.9",
+      "ref": "Sl 79.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo116": {
+      "word": "como posso pagar ao Senhor as coisas boas que ele fez por mim?",
+      "characterId": "criacao",
+      "question": "Como se retribui a Deus?",
+      "characterAnswer": "Não pagando, porque ninguém consegue. O salmista responde recebendo mais: levanta o cálice da salvação, invoca o nome do Senhor e agradece diante de todos.",
+      "appNote": "Paulo cita 116.10 em 2 Co 4.13: 'Cri, por isso falei'. É um dos salmos do Hallel, cantados por Jesus e os discípulos na Ceia (Mt 26.30).",
+      "ref": "Sl 116 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_116",
+      "title": "O Que Darei ao Senhor?",
+      "ref": "Sl 116.1–19",
+      "state": "playable",
+      "description": "O salmista ama o Senhor porque ele ouviu o seu clamor quando os laços da morte o cercavam. Ele pede, é salvo, e volta ao descanso. Agora pergunta como retribuir: levantará o cálice da salvação e cumprirá os seus votos diante do povo.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_116": [
+      {
+        "id": "st-sl116-1",
+        "characterId": "criacao",
+        "time": "Depois de Escapar da Morte",
+        "image": "assets/media/sl_116/sl116_salmo_116_post.jpg",
+        "mediaHint": "Um homem recuperado erguendo um cálice no pátio do templo diante do povo, com o rosto cheio de gratidão.",
+        "ref": "Sl 116.1–19 · ONBV",
+        "caption": "O salmista diz: eu amo o Senhor, porque ele ouviu a minha voz."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_116": [
+      {
+        "id": "post-sl116-salmo-116",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Depois de Escapar da Morte",
+        "ref": "Sl 116.1–19 · ONBV",
+        "badge": "Salmos 116 · Salmo · O Cálice da Salvação",
+        "image": "assets/media/sl_116/sl116_salmo_116_post.jpg",
+        "mediaHint": "Um homem recuperado erguendo um cálice no pátio do templo diante do povo, com o rosto cheio de gratidão.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 792,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os laços da morte o cercaram, e ele clamou: Senhor, salve-me! E o Senhor o salvou. Agora ele pergunta: "
+          },
+          {
+            "type": "term",
+            "key": "salmo116",
+            "value": "como posso pagar ao Senhor as coisas boas que ele fez por mim?"
+          },
+          {
+            "type": "text",
+            "value": " Levantará o cálice da salvação e cumprirá as suas promessas diante de todo o povo."
+          }
+        ],
+        "verse": {
+          "id": "sl-116-1-19",
+          "ref": "Salmos 116.1–19",
+          "book": "sl",
+          "chapter": 116,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.116.NVI"
+        },
+        "contextNote": "O salmista diz ao Senhor: sou seu servo; o Senhor quebrou as minhas correntes (Sl 116.16).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl116-1",
+      "eraId": "sl_116",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 117",
+      "nextReelId": "reel-sl117-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_116/videos/sl116_salmo_116_reel.mp4",
+      "posterAsset": "assets/media/sl_116/sl116_salmo_116_post.jpg",
+      "mediaHint": "Um homem recuperado erguendo um cálice no pátio do templo diante do povo, com o rosto cheio de gratidão.",
+      "durationLabel": "0:34",
+      "likes": 1246,
+      "caption": "Ele ouviu o meu clamor. Agora o salmista ergue o cálice da salvação.",
+      "subtitle": "“como posso pagar ao Senhor as coisas boas que ele fez por mim?” — Sl 116.12",
+      "ref": "Sl 116.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

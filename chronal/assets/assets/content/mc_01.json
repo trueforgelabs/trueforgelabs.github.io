@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "marcos1": {
+      "word": "Jesus se levantou antes do amanhecer, e foi sozinho a um lugar deserto para orar",
+      "characterId": "pedro",
+      "question": "Por que tanta pressa no relato?",
+      "characterAnswer": "Porque foi assim que eu vivi aqueles dias: tudo acontecia logo, imediatamente. Eu mal tinha largado as redes e já via doentes sendo curados na minha casa.",
+      "appNote": "Marcos é o Evangelho mais curto e provavelmente o primeiro a ser escrito. A tradição antiga diz que Marcos registrou a pregação de Pedro (1 Pe 5.13).",
+      "ref": "Mc 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_01",
+      "title": "A Boa Notícia Começa",
+      "ref": "Mc 1.1–45",
+      "state": "playable",
+      "description": "Marcos começa sem genealogia: a boa notícia de Jesus Cristo, o Filho de Deus. João Batista prega no deserto e batiza no Jordão. Jesus é batizado, e a voz do céu diz: você é meu Filho amado. Depois de ser tentado no deserto, ele anuncia que o Reino de Deus está próximo, chama Simão, André, Tiago e João, ensina com autoridade em Cafarnaum, cura a sogra de Simão e toca um leproso.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "joao_batista"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_01": [
+      {
+        "id": "st-mc01-1",
+        "characterId": "pedro",
+        "time": "Em Cafarnaum",
+        "image": "assets/media/mc_01/mc01_marcos_1_post.jpg",
+        "mediaHint": "A porta de uma casa de pescadores em Cafarnaum ao entardecer, com uma multidão de doentes esperando do lado de fora.",
+        "ref": "Mc 1.1–45 · ONBV",
+        "caption": "Eu vi a cidade inteira na minha porta."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_01": [
+      {
+        "id": "post-mc01-marcos-1",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Em Cafarnaum",
+        "ref": "Mc 1.1–45 · ONBV",
+        "badge": "Marcos 1 · Cafarnaum · Logo, Imediatamente",
+        "image": "assets/media/mc_01/mc01_marcos_1_post.jpg",
+        "mediaHint": "A porta de uma casa de pescadores em Cafarnaum ao entardecer, com uma multidão de doentes esperando do lado de fora.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Num só dia, ele me chamou do barco, ensinou na sinagoga e curou a minha sogra. À noite, a cidade toda estava na porta de casa. Antes do amanhecer, "
+          },
+          {
+            "type": "term",
+            "key": "marcos1",
+            "value": "Jesus se levantou antes do amanhecer, e foi sozinho a um lugar deserto para orar"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "mc-01-1-45",
+          "ref": "Marcos 1.1–45",
+          "book": "mc",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 45,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.1.NVI"
+        },
+        "contextNote": "A palavra logo aparece dezenas de vezes em Marcos e dá ritmo à narrativa.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc01-1",
+      "eraId": "mc_01",
+      "seriesTitle": "Marcos · O Servo na Galileia",
+      "nextLabel": "Ir para Mc 2",
+      "nextReelId": "reel-mc02-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mc_01/videos/mc01_marcos_1_reel.mp4",
+      "posterAsset": "assets/media/mc_01/mc01_marcos_1_post.jpg",
+      "mediaHint": "A porta de uma casa de pescadores em Cafarnaum ao entardecer, com uma multidão de doentes esperando do lado de fora.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu vi Jesus sair sozinho para orar antes do amanhecer.",
+      "subtitle": "“Aqui começa a boa notícia de Jesus Cristo, o Filho de Deus” — Mc 1.1",
+      "ref": "Mc 1.1–45 · ONBV",
+      "comments": []
+    }
+  ]
+}

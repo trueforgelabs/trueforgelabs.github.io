@@ -1,0 +1,143 @@
+{
+  "characters": {},
+  "terms": {
+    "naoExpulsaram": {
+      "word": "não expulsaram os cananeus",
+      "characterId": "otniel",
+      "question": "Se o Senhor tinha entregado a terra, por que tantas tribos deixaram os cananeus nas cidades?",
+      "characterAnswer": "Porque muitos preferiram cobrar trabalho forçado a terminar a obra que o Senhor ordenou! Eu vi tribos inteiras se acomodarem ao lado de quem adorava Baal. Parecia lucro, mas era uma armadilha armada dentro de casa.",
+      "appNote": "Jz 1 lista sistematicamente o que cada tribo não conquistou (vv. 19–36), preparando a repreensão de Jz 2 e o ciclo de infidelidade que domina todo o livro.",
+      "ref": "Jz 1.27–33 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_01",
+      "title": "Judá Sobe Primeiro",
+      "ref": "Jz 1.1–36",
+      "state": "playable",
+      "description": "Depois da morte de Josué, Judá e Simeão sobem contra os cananeus, Adoni-Bezeque é capturado, Otoniel conquista Debir e recebe Acsa, que pede fontes de água. Mas tribo após tribo deixa os cananeus vivendo no meio de Israel.",
+      "avatars": [
+        "otniel",
+        "acsa",
+        "calebe",
+        "anciaos_israel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_01": [
+      {
+        "id": "st-jz01-1",
+        "characterId": "otniel",
+        "time": "Debir · Neguebe de Judá",
+        "image": "assets/media/jz_01/jz01_juda_sobe_post.jpg",
+        "mediaHint": "Otoniel e Acsa diante das fontes de água no Neguebe, com Calebe idoso ao fundo apontando para as nascentes superiores e inferiores entre colinas áridas.",
+        "ref": "Jz 1.1–36 · ONBV",
+        "caption": "Depois que Josué partiu, perguntamos ao Senhor quem subiria primeiro — e Ele respondeu: Judá! Subi contra Debir, ganhei a mão de Acsa, e ela foi direto pedir ao pai dela fontes de água para a nossa terra seca."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_01": [
+      {
+        "id": "post-jz01-juda-sobe",
+        "type": "image",
+        "characterId": "otniel",
+        "time": "Debir · Neguebe de Judá",
+        "ref": "Jz 1.1–36 · ONBV",
+        "badge": "Juízes 1 · Judá na Frente · Fontes de Acsa",
+        "image": "assets/media/jz_01/jz01_juda_sobe_post.jpg",
+        "mediaHint": "Otoniel e Acsa diante das fontes de água no Neguebe, com Calebe idoso ao fundo apontando para as nascentes superiores e inferiores entre colinas áridas.",
+        "featuredCharacters": [
+          "otniel",
+          "acsa",
+          "calebe"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Conquistei Debir e recebi "
+          },
+          {
+            "type": "mention",
+            "characterId": "acsa",
+            "value": "@acsa.calebe"
+          },
+          {
+            "type": "text",
+            "value": " como esposa, como meu tio "
+          },
+          {
+            "type": "mention",
+            "characterId": "calebe",
+            "value": "@calebe.juda"
+          },
+          {
+            "type": "text",
+            "value": " tinha prometido. Ela pediu fontes de água e ganhou as de cima e as de baixo! Mas meu coração pesa: tribo após tribo, nossos irmãos "
+          },
+          {
+            "type": "term",
+            "key": "naoExpulsaram",
+            "value": "não expulsaram os cananeus"
+          },
+          {
+            "type": "text",
+            "value": " que moravam na terra."
+          }
+        ],
+        "verse": {
+          "id": "jz-01-1-36",
+          "ref": "Juízes 1.1–36",
+          "book": "jz",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.1.NVI"
+        },
+        "contextNote": "Jz 1 retoma o pedido de Acsa narrado em Js 15.16–19 e mostra Judá cumprindo a ordem divina enquanto as demais tribos falham em completar a ocupação.",
+        "comments": [
+          {
+            "characterId": "acsa",
+            "role": "Filha de Calebe",
+            "text": "Terra sem água não sustenta família nenhuma! Por isso desci do jumento e pedi ao meu pai as fontes de cima e as de baixo.",
+            "replies": [
+              {
+                "characterId": "otniel",
+                "role": "Conquistador de Debir",
+                "text": "E graças a você nossos campos no Neguebe vão florescer!"
+              }
+            ]
+          },
+          {
+            "characterId": "calebe",
+            "role": "Patriarca de Hebrom",
+            "text": "Expulsei de Hebrom os três filhos de Enaque, como Moisés tinha prometido. Que nenhum de vocês se acomode com a obra pela metade!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz01-1",
+      "eraId": "jz_01",
+      "seriesTitle": "Tempo dos Juízes · A Conquista Incompleta",
+      "nextLabel": "Ir para Jz 2",
+      "nextReelId": "reel-jz02-1",
+      "characterId": "otniel",
+      "videoAsset": "assets/media/jz_01/videos/jz01_juda_sobe_reel.mp4",
+      "posterAsset": "assets/media/jz_01/jz01_juda_sobe_post.jpg",
+      "mediaHint": "Otoniel e Acsa diante das fontes de água no Neguebe, com Calebe idoso ao fundo apontando para as nascentes superiores e inferiores entre colinas áridas.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Judá subiu primeiro, e o Senhor nos deu vitória. Mas cada cidade cananeia que ficou de pé é uma pergunta que ainda vamos ter de responder.",
+      "subtitle": "“Judá será o primeiro. Já entreguei a terra em suas mãos” — Jz 1.2",
+      "ref": "Jz 1.1–36 · ONBV",
+      "comments": []
+    }
+  ]
+}

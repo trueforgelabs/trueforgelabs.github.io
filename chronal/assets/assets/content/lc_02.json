@@ -1,0 +1,142 @@
+{
+  "characters": {
+    "simeao_jerusalem": {
+      "id": "simeao_jerusalem",
+      "name": "Simeão, morador de Jerusalém",
+      "handle": "@simeao.de.jerusalem",
+      "avatar": "assets/characters/simeao_jerusalem/avatar.jpg",
+      "sheetAsset": "assets/characters/simeao_jerusalem/sheet.jpg",
+      "status": "Os meus olhos viram",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lc_02",
+      "bio": "Homem devoto de Jerusalém, esperando a consolação de Israel. O Espírito Santo me revelou que eu não morreria antes de ver o Cristo. No templo, tomei o menino nos braços.",
+      "lineage": "Jerusalém"
+    },
+    "ana_profetisa": {
+      "id": "ana_profetisa",
+      "name": "Ana, a profetisa",
+      "handle": "@ana.profetisa",
+      "avatar": "assets/characters/ana_profetisa/avatar.jpg",
+      "sheetAsset": "assets/characters/ana_profetisa/sheet.jpg",
+      "status": "Dia e noite no templo",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lc_02",
+      "bio": "Profetisa, filha de Fanuel, da tribo de Aser. Viúva, já com 84 anos, eu não saía do templo, adorando a Deus com jejuns e orações. Vi o menino e falei dele a todos que esperavam.",
+      "lineage": "Filha de Fanuel · Tribo de Aser"
+    },
+    "fanuel": {
+      "id": "fanuel",
+      "name": "Fanuel",
+      "handle": "@fanuel.aser",
+      "avatar": "assets/characters/fanuel/avatar.jpg",
+      "sheetAsset": "assets/characters/fanuel/sheet.jpg",
+      "status": "Pai da profetisa Ana · Lc 2",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lc_02",
+      "bio": "Homem da tribo de Aser e pai da profetisa Ana, que serviu no templo em Jerusalém e reconheceu o menino Jesus.",
+      "lineage": "Pai da profetisa Ana · Tribo de Aser (Lc 2.36)"
+    }
+  },
+  "terms": {
+    "lucas2": {
+      "word": "Ó Soberano, agora já pode despedir o seu servo em paz!",
+      "characterId": "simeao_jerusalem",
+      "question": "O que Simeão esperava?",
+      "characterAnswer": "O Espírito Santo tinha me revelado que eu não morreria antes de ver o Cristo enviado pelo Senhor. Eu vi. Era um bebê nos braços de uma família simples.",
+      "appNote": "A oferta de um par de rolinhas ou dois filhotes de pombo (2.24) era a que a lei permitia a quem não podia oferecer um cordeiro (Lv 12.8).",
+      "ref": "Lc 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_02",
+      "title": "Os Meus Olhos Viram",
+      "ref": "Lc 2.1–52",
+      "state": "playable",
+      "description": "Por causa do recenseamento de Augusto, José e Maria vão a Belém, e Jesus nasce e é deitado numa manjedoura. Um anjo anuncia aos pastores: hoje nasceu o Salvador. No templo, Simeão toma o menino nos braços e bendiz a Deus, e a profetisa Ana fala dele a todos. Aos doze anos, Jesus fica no templo: não sabiam que eu deveria estar na casa do meu Pai?",
+      "avatars": [
+        "simeao_jerusalem",
+        "jesus",
+        "maria_mae",
+        "jose_nazare",
+        "ana_profetisa"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_02": [
+      {
+        "id": "st-lc02-1",
+        "characterId": "simeao_jerusalem",
+        "time": "No Templo",
+        "image": "assets/media/lc_02/lc02_lucas_2_post.jpg",
+        "mediaHint": "Um homem muito idoso segurando um bebê nos braços no pátio do templo, com uma jovem mãe e um carpinteiro ao lado.",
+        "ref": "Lc 2.1–52 · ONBV",
+        "caption": "Eu segurei a promessa nos braços."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_02": [
+      {
+        "id": "post-lc02-lucas-2",
+        "type": "image",
+        "characterId": "simeao_jerusalem",
+        "time": "No Templo",
+        "ref": "Lc 2.1–52 · ONBV",
+        "badge": "Lucas 2 · Jerusalém · A Consolação de Israel",
+        "image": "assets/media/lc_02/lc02_lucas_2_post.jpg",
+        "mediaHint": "Um homem muito idoso segurando um bebê nos braços no pátio do templo, com uma jovem mãe e um carpinteiro ao lado.",
+        "featuredCharacters": [
+          "simeao_jerusalem"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu esperei a vida inteira pela consolação de Israel. Quando o casal entrou no templo, tomei o menino nos braços e disse: "
+          },
+          {
+            "type": "term",
+            "key": "lucas2",
+            "value": "Ó Soberano, agora já pode despedir o seu servo em paz!"
+          }
+        ],
+        "verse": {
+          "id": "lc-02-1-52",
+          "ref": "Lucas 2.1–52",
+          "book": "lc",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 52,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.2.NVI"
+        },
+        "contextNote": "Ana, profetisa da tribo de Aser, falou do menino a todos que esperavam a vinda do Salvador (2.36–38).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc02-1",
+      "eraId": "lc_02",
+      "seriesTitle": "Lucas · O Menino de Belém",
+      "nextLabel": "Ir para Lc 3",
+      "nextReelId": "reel-lc03-1",
+      "characterId": "simeao_jerusalem",
+      "videoAsset": "assets/media/lc_02/videos/lc02_lucas_2_reel.mp4",
+      "posterAsset": "assets/media/lc_02/lc02_lucas_2_post.jpg",
+      "mediaHint": "Um homem muito idoso segurando um bebê nos braços no pátio do templo, com uma jovem mãe e um carpinteiro ao lado.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu vi com os meus próprios olhos a salvação de Deus.",
+      "subtitle": "“Hoje, na cidade de Davi nasceu o Salvador, que é o Cristo, o Senhor” — Lc 2.11",
+      "ref": "Lc 2.1–52 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "abencoadosPeloPovo": {
+      "word": "o povo abençoou os voluntários",
+      "characterId": "criacao",
+      "question": "Por que morar em Jerusalém exigia sacrifício?",
+      "characterAnswer": "Porque a cidade ainda estava sendo reconstruída e era alvo dos inimigos. A vida era mais segura e produtiva nas vilas. Quem se mudava escolhia o bem da cidade de Deus acima do próprio conforto.",
+      "appNote": "Os registros de Ne 11–12 listam moradores, sacerdotes e levitas, ligando a nova comunidade à geração de Zorobabel e Jesua (Ne 12.1).",
+      "ref": "Ne 11.1–2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ne_11",
+      "title": "Os Voluntários de Jerusalém",
+      "ref": "Ne 11.1–36",
+      "state": "playable",
+      "description": "Os líderes passam a morar em Jerusalém, e o povo tira a sorte: uma de cada dez famílias se muda para a cidade santa. Alguns se oferecem como voluntários, e o povo os abençoa. O capítulo lista os moradores de Jerusalém, os sacerdotes, levitas e porteiros, e as cidades de Judá e Benjamim.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ne_11": [
+      {
+        "id": "st-ne11-1",
+        "characterId": "criacao",
+        "time": "Jerusalém · Sorteio dos Moradores",
+        "image": "assets/media/ne_11/ne11_voluntarios_post.jpg",
+        "mediaHint": "Famílias judias carregando seus pertences por uma porta de Jerusalém para ocupar casas vazias, enquanto vizinhos as abençoam com as mãos levantadas.",
+        "ref": "Ne 11.1–36 · ONBV",
+        "caption": "Jerusalém tinha muros novos, mas poucas casas habitadas. Os líderes foram os primeiros a se mudar para lá."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ne_11": [
+      {
+        "id": "post-ne11-voluntarios",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Jerusalém · Sorteio dos Moradores",
+        "ref": "Ne 11.1–36 · ONBV",
+        "badge": "Neemias 11 · Jerusalém · Uma em Cada Dez",
+        "image": "assets/media/ne_11/ne11_voluntarios_post.jpg",
+        "mediaHint": "Famílias judias carregando seus pertences por uma porta de Jerusalém para ocupar casas vazias, enquanto vizinhos as abençoam com as mãos levantadas.",
+        "featuredCharacters": [],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O povo tirou a sorte: uma família em cada dez iria morar em Jerusalém. Morar na cidade santa significava deixar terras e vizinhos para trás. Alguns se ofereceram por conta própria, e "
+          },
+          {
+            "type": "term",
+            "key": "abencoadosPeloPovo",
+            "value": "o povo abençoou os voluntários"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ne-11-1-36",
+          "ref": "Neemias 11.1–36",
+          "book": "ne",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NEH.11.NVI"
+        },
+        "contextNote": "Os demais israelitas, sacerdotes e levitas ficaram nas cidades de Judá, cada um na sua herança (Ne 11.20).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ne11-1",
+      "eraId": "ne_11",
+      "seriesTitle": "Neemias · O Povo",
+      "nextLabel": "Ir para Ne 12",
+      "nextReelId": "reel-ne12-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/ne_11/videos/ne11_voluntarios_reel.mp4",
+      "posterAsset": "assets/media/ne_11/ne11_voluntarios_post.jpg",
+      "mediaHint": "Famílias judias carregando seus pertences por uma porta de Jerusalém para ocupar casas vazias, enquanto vizinhos as abençoam com as mãos levantadas.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Uma família em cada dez foi morar em Jerusalém. Os voluntários foram abençoados.",
+      "subtitle": "“foram voluntários, e foram abençoados pelo povo” — Ne 11.2",
+      "ref": "Ne 11.1–36 · ONBV",
+      "comments": []
+    }
+  ]
+}

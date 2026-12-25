@@ -1,0 +1,133 @@
+{
+  "characters": {
+    "rainha_saba": {
+      "id": "rainha_saba",
+      "name": "Rainha de Sabá",
+      "handle": "@rainha.saba",
+      "avatar": "assets/characters/rainha_saba/avatar.jpg",
+      "sheetAsset": "assets/characters/rainha_saba/sheet.jpg",
+      "status": "Vim ver com meus próprios olhos",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_10",
+      "bio": "Rainha de Sabá. Ouvi falar da fama de Salomão e vim a Jerusalém com camelos carregados de especiarias, ouro e pedras preciosas para pô-lo à prova com perguntas difíceis.",
+      "lineage": "Sabá, no sul da Arábia"
+    }
+  },
+  "terms": {
+    "nemAMetade": {
+      "word": "não me contaram nem a metade!",
+      "characterId": "rainha_saba",
+      "question": "O que mais a impressionou na corte de Salomão?",
+      "characterAnswer": "Não foi o ouro; em Sabá também temos ouro. Foi a sabedoria. Felizes os seus servos, que podem ouvi-lo todos os dias! E entendi que tudo aquilo vinha do amor do Deus de Israel pelo seu povo.",
+      "appNote": "Sabá ficava provavelmente no sudoeste da Arábia (atual Iêmen), centro do comércio de incenso. Jesus menciona 'a rainha do Sul' em Mt 12.42.",
+      "ref": "1 Rs 10.6–9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_10",
+      "title": "A Rainha de Sabá",
+      "ref": "1 Rs 10.1–29",
+      "state": "playable",
+      "description": "A rainha de Sabá visita Salomão com uma grande comitiva para testá-lo com perguntas difíceis. Impressionada com sua sabedoria e com a organização da corte, ela louva o Deus de Israel e troca presentes com o rei. O texto descreve a riqueza imensa de Salomão: ouro, marfim, carros e cavalos.",
+      "avatars": [
+        "rainha_saba",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_10": [
+      {
+        "id": "st-1rs10-1",
+        "characterId": "rainha_saba",
+        "time": "Sala do Trono de Marfim · Jerusalém",
+        "image": "assets/media/1rs_10/1rs10_rainha_saba_post.jpg",
+        "mediaHint": "A rainha de Sabá, com vestes de seda e joias, diante do trono de marfim revestido de ouro de Salomão, com seis degraus guardados por leões e camelos carregados de especiarias no pátio.",
+        "ref": "1 Rs 10.1–29 · ONBV",
+        "caption": "Atravessei o deserto com camelos carregados de especiarias, ouro e pedras preciosas. Eu queria pôr à prova o rei de quem todos falavam."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_10": [
+      {
+        "id": "post-1rs10-rainha-saba",
+        "type": "image",
+        "characterId": "rainha_saba",
+        "time": "Sala do Trono de Marfim · Jerusalém",
+        "ref": "1 Rs 10.1–29 · ONBV",
+        "badge": "1 Reis 10 · Sabá · Nem a Metade Me Contaram",
+        "image": "assets/media/1rs_10/1rs10_rainha_saba_post.jpg",
+        "mediaHint": "A rainha de Sabá, com vestes de seda e joias, diante do trono de marfim revestido de ouro de Salomão, com seis degraus guardados por leões e camelos carregados de especiarias no pátio.",
+        "featuredCharacters": [
+          "rainha_saba",
+          "salomao"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fiz a "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": " todas as perguntas que guardava no coração, e nenhuma ficou sem resposta. Vi a sua casa, a comida da mesa, os oficiais, as roupas, os holocaustos no templo — e fiquei sem fôlego. "
+          },
+          {
+            "type": "term",
+            "key": "nemAMetade",
+            "value": "não me contaram nem a metade!"
+          },
+          {
+            "type": "text",
+            "value": " Bendito seja o Senhor, o seu Deus!"
+          }
+        ],
+        "verse": {
+          "id": "1rs-10-1-29",
+          "ref": "1 Reis 10.1–29",
+          "book": "1rs",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.10.NVI"
+        },
+        "contextNote": "A riqueza de Salomão (1 Rs 10.14–29) inclui muitos cavalos e ouro vindos do Egito — coisas que Dt 17.16–17 advertia um rei a não acumular.",
+        "comments": [
+          {
+            "characterId": "salomao",
+            "role": "Rei de Israel",
+            "text": "Dei à rainha de Sabá tudo o que ela desejou e pediu, além dos presentes que dei por minha generosidade real."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs10-1",
+      "eraId": "1rs_10",
+      "seriesTitle": "1 Reis · A Glória de Salomão",
+      "nextLabel": "Ir para 1 Rs 11",
+      "nextReelId": "reel-1rs11-1",
+      "characterId": "rainha_saba",
+      "videoAsset": "assets/media/1rs_10/videos/1rs10_rainha_saba_reel.mp4",
+      "posterAsset": "assets/media/1rs_10/1rs10_rainha_saba_post.jpg",
+      "mediaHint": "A rainha de Sabá, com vestes de seda e joias, diante do trono de marfim revestido de ouro de Salomão, com seis degraus guardados por leões e camelos carregados de especiarias no pátio.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Vim ver com os meus próprios olhos — e não me contaram nem a metade!",
+      "subtitle": "“não me contaram nem a metade!” — 1 Rs 10.7",
+      "ref": "1 Rs 10.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

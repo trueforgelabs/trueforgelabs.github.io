@@ -1,0 +1,123 @@
+{
+  "characters": {},
+  "terms": {
+    "cidadesDeRefugio": {
+      "word": "cidades de refúgio",
+      "characterId": "anciaos_israel",
+      "question": "Essas cidades servem para proteger criminosos culpados ou para garantir justiça?",
+      "characterAnswer": "Elas jamais escondem o homicida intencional — mas salvam a vida de quem causou uma morte por acidente! O fugitivo apresenta sua causa aos anciãos à porta da cidade e fica protegido da vingança até ser julgado diante da assembleia.",
+      "appNote": "As seis cidades distribuídas uniformemente (três a oeste, três a leste do Jordão) garantiam acesso rápido tanto a israelitas quanto a estrangeiros residentes (Js 20.9).",
+      "ref": "Js 20.1–9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_20",
+      "title": "As Seis Cidades de Refúgio",
+      "ref": "Js 20.1–9",
+      "state": "playable",
+      "description": "O Senhor ordena a Josué que designe as seis Cidades de Refúgio — três a oeste e três a leste do Jordão — para proteger quem matar alguém sem intenção até que seja julgado com justiça.",
+      "avatars": [
+        "anciaos_israel",
+        "josue",
+        "eleazar",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_20": [
+      {
+        "id": "st-js20-1",
+        "characterId": "anciaos_israel",
+        "time": "Quedes, Siquém, Hebrom, Bezer, Ramote e Golã",
+        "image": "assets/media/js_20/js20_cidades_refugio_post.jpg",
+        "mediaHint": "Portões abertos de uma cidade nas colinas de Canaã com estradas bem sinalizadas e anciãos acolhendo um viajante ofegante à porta para julgamento justo.",
+        "ref": "Js 20.1–9 · ONBV",
+        "caption": "Separamos hoje as seis Cidades de Refúgio dos dois lados do Jordão — Quedes, Siquém, Hebrom, Bezer, Ramote e Golã! Em nossa terra, ninguém será condenado pela vingança cega sem primeiro receber abrigo e julgamento justo!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_20": [
+      {
+        "id": "post-js20-cidades-refugio",
+        "type": "image",
+        "characterId": "anciaos_israel",
+        "time": "Quedes, Siquém, Hebrom, Bezer, Ramote e Golã",
+        "ref": "Js 20.1–9 · ONBV",
+        "badge": "Josué 20 · Cidades de Refúgio · Justiça e Misericórdia",
+        "image": "assets/media/js_20/js20_cidades_refugio_post.jpg",
+        "mediaHint": "Portões abertos de uma cidade nas colinas de Canaã com estradas bem sinalizadas e anciãos acolhendo um viajante ofegante à porta para julgamento justo.",
+        "featuredCharacters": [
+          "anciaos_israel",
+          "josue",
+          "eleazar"
+        ],
+        "likes": 1160,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Cumprindo a ordem do Senhor entregue a "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": ", consagramos as seis "
+          },
+          {
+            "type": "term",
+            "key": "cidadesDeRefugio",
+            "value": "cidades de refúgio"
+          },
+          {
+            "type": "text",
+            "value": " dos dois lados do Jordão — abertas tanto para o israelita quanto para o estrangeiro que vive entre nós!"
+          }
+        ],
+        "verse": {
+          "id": "js-20-1-9",
+          "ref": "Josué 20.1–9",
+          "book": "js",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.20.NVI"
+        },
+        "contextNote": "O sistema das Cidades de Refúgio equilibra justiça retributiva e proteção contra a vingança de sangue no antigo Oriente Próximo.",
+        "comments": [
+          {
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
+            "text": "E o abrigo permanece garantido até a morte do sumo sacerdote em exercício — um sinal vivo de que a graça e a justiça caminham juntas em Israel.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js20-1",
+      "eraId": "js_20",
+      "seriesTitle": "Herança em Canaã · Cidades de Refúgio",
+      "nextLabel": "Ir para Js 21",
+      "nextReelId": "reel-js21-1",
+      "characterId": "anciaos_israel",
+      "videoAsset": "assets/media/js_20/videos/js20_cidades_refugio_reel.mp4",
+      "posterAsset": "assets/media/js_20/js20_cidades_refugio_post.jpg",
+      "mediaHint": "Portões abertos de uma cidade nas colinas de Canaã com estradas bem sinalizadas e anciãos acolhendo um viajante ofegante à porta para julgamento justo.",
+      "durationLabel": "0:32",
+      "likes": 1160,
+      "caption": "Seis cidades de portas abertas dos dois lados do Jordão: em Israel, a justiça protege o inocente da vingança cega!",
+      "subtitle": "“Separem as cidades de refúgio... para que fuja para lá quem matar alguém sem querer.” — Js 20.2–3",
+      "ref": "Js 20.1–9 · ONBV",
+      "comments": []
+    }
+  ]
+}

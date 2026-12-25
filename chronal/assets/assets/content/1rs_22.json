@@ -1,0 +1,146 @@
+{
+  "characters": {
+    "micaias": {
+      "id": "micaias",
+      "name": "Micaías",
+      "handle": "@micaias.profeta",
+      "avatar": "assets/characters/micaias/avatar.jpg",
+      "sheetAsset": "assets/characters/micaias/sheet.jpg",
+      "status": "Direi só o que o Senhor me mandar",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_22",
+      "bio": "Filho de Inlá, profeta em Israel. O rei Acabe me odiava porque eu nunca profetizava nada de bom para ele. Diante de quatrocentos profetas que prometiam vitória, eu vi Israel espalhado como ovelhas sem pastor.",
+      "lineage": "Filho de Inlá · Profeta"
+    },
+    "inla": {
+      "id": "inla",
+      "name": "Inlá",
+      "handle": "@inla.israel",
+      "avatar": "assets/characters/inla/avatar.jpg",
+      "sheetAsset": "assets/characters/inla/sheet.jpg",
+      "status": "Pai do profeta Micaías · 1 Rs 22",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_22",
+      "bio": "Pai do profeta Micaías, que anunciou a verdade diante dos reis Acabe e Josafá.",
+      "lineage": "Pai do profeta Micaías (1 Rs 22.8–9; 2 Cr 18.7–8)"
+    }
+  },
+  "terms": {
+    "ovelhasSemPastor": {
+      "word": "como ovelhas sem pastor",
+      "characterId": "micaias",
+      "question": "Por que você ficou sozinho contra quatrocentos profetas?",
+      "characterAnswer": "Porque eles diziam o que o rei queria ouvir. Eu vi o Senhor no trono e um espírito de mentira na boca dos profetas do rei. Uma maioria que concorda não torna uma palavra verdadeira.",
+      "appNote": "A imagem de 'ovelhas sem pastor' (1 Rs 22.17) remonta a Nm 27.17 e é usada por Jesus em Mt 9.36. O disfarce de Acabe não impede a flecha 'atirada ao acaso' (v. 34).",
+      "ref": "1 Rs 22.13–28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_22",
+      "title": "Micaías e a Morte de Acabe",
+      "ref": "1 Rs 22.1–53",
+      "state": "playable",
+      "description": "Acabe convida Josafá, rei de Judá, a lutar em Ramote-Gileade. Quatrocentos profetas prometem vitória, mas Micaías vê Israel como ovelhas sem pastor. Acabe vai à batalha disfarçado, e uma flecha atirada ao acaso o mata; os cães lambem seu sangue em Samaria. Josafá reina em Judá e Acazias em Israel.",
+      "avatars": [
+        "micaias",
+        "acabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_22": [
+      {
+        "id": "st-1rs22-1",
+        "characterId": "micaias",
+        "time": "Porta de Samaria · Conselho de Guerra",
+        "image": "assets/media/1rs_22/1rs22_micaias_ramote_post.jpg",
+        "mediaHint": "O profeta Micaías de pé diante de Acabe e Josafá sentados em tronos à porta de Samaria, enquanto quatrocentos profetas gesticulam e um deles ergue chifres de ferro.",
+        "ref": "1 Rs 22.1–53 · ONBV",
+        "caption": "O mensageiro me pediu: concorde com os outros profetas e fale bem ao rei. Respondi: só direi o que o Senhor me mandar dizer."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_22": [
+      {
+        "id": "post-1rs22-micaias-ramote",
+        "type": "image",
+        "characterId": "micaias",
+        "time": "Porta de Samaria · Conselho de Guerra",
+        "ref": "1 Rs 22.1–53 · ONBV",
+        "badge": "1 Reis 22 · Ramote-Gileade · Ovelhas sem Pastor",
+        "image": "assets/media/1rs_22/1rs22_micaias_ramote_post.jpg",
+        "mediaHint": "O profeta Micaías de pé diante de Acabe e Josafá sentados em tronos à porta de Samaria, enquanto quatrocentos profetas gesticulam e um deles ergue chifres de ferro.",
+        "featuredCharacters": [
+          "micaias",
+          "acabe"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quatrocentos profetas disseram ao rei: suba, e vencerá! Eu contei o que vi: Israel espalhado pelos montes "
+          },
+          {
+            "type": "term",
+            "key": "ovelhasSemPastor",
+            "value": "como ovelhas sem pastor"
+          },
+          {
+            "type": "text",
+            "value": ". Um deles me deu um tapa na cara, e "
+          },
+          {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
+            "type": "text",
+            "value": " mandou me prender a pão e água até ele voltar. Respondi: se você voltar em paz, o Senhor não falou por mim."
+          }
+        ],
+        "verse": {
+          "id": "1rs-22-1-53",
+          "ref": "1 Reis 22.1–53",
+          "book": "1rs",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 53,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.22.NVI"
+        },
+        "contextNote": "1 Reis termina com a morte de Acabe e o reinado de seu filho Acazias, que segue os caminhos do pai e da mãe (1 Rs 22.51–53); a história de Elias continua em 2 Reis.",
+        "comments": [
+          {
+            "characterId": "acabe",
+            "role": "Rei de Israel",
+            "text": "Eu não disse que ele nunca profetiza nada de bom a meu respeito, só desgraça?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs22-1",
+      "eraId": "1rs_22",
+      "seriesTitle": "1 Reis · Elias e Acabe",
+      "nextLabel": "Voltar a 1 Rs 1",
+      "nextReelId": "reel-1rs01-1",
+      "characterId": "micaias",
+      "videoAsset": "assets/media/1rs_22/videos/1rs22_micaias_ramote_reel.mp4",
+      "posterAsset": "assets/media/1rs_22/1rs22_micaias_ramote_post.jpg",
+      "mediaHint": "O profeta Micaías de pé diante de Acabe e Josafá sentados em tronos à porta de Samaria, enquanto quatrocentos profetas gesticulam e um deles ergue chifres de ferro.",
+      "durationLabel": "0:36",
+      "likes": 992,
+      "caption": "Quatrocentos profetas prometiam vitória. Eu vi ovelhas sem pastor.",
+      "subtitle": "“vou dizer somente o que o Senhor me mandar dizer!” — 1 Rs 22.14",
+      "ref": "1 Rs 22.1–53 · ONBV",
+      "comments": []
+    }
+  ]
+}

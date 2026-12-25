@@ -1,0 +1,122 @@
+{
+  "characters": {
+    "estefanas": {
+      "id": "estefanas",
+      "name": "Estéfanas",
+      "handle": "@estefanas.de.corinto",
+      "avatar": "assets/characters/estefanas/avatar.jpg",
+      "sheetAsset": "assets/characters/estefanas/sheet.jpg",
+      "status": "Servindo os santos",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1co_16",
+      "bio": "Cristão de Corinto. A minha família foi a primeira a se tornar serva de Cristo na Acaia, e Paulo mesmo nos batizou. Viajei com Fortunato e Acaico até Éfeso para levar a Paulo a ajuda da igreja.",
+      "lineage": "Primeiros cristãos da Acaia"
+    }
+  },
+  "terms": {
+    "1corintios16": {
+      "word": "Estou muito contente que Estéfanas, Fortunato e Acaico tenham chegado aqui",
+      "characterId": "estefanas",
+      "question": "Quem é a família de Estéfanas?",
+      "characterAnswer": "Nós fomos os primeiros a nos tornar servos de Cristo na Acaia e nos dedicamos a servir os santos. Paulo pediu à igreja que seguisse a orientação de quem trabalha assim.",
+      "appNote": "A coleta devia ser separada no primeiro dia da semana, conforme o ganho de cada um (16.2).",
+      "ref": "1Co 16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1co_16",
+      "title": "Vem, Senhor Jesus",
+      "ref": "1Co 16.1–24",
+      "state": "playable",
+      "description": "Paulo orienta a coleta para os santos de Jerusalém, separada no primeiro dia da semana, como nas igrejas da Galácia. Ele ficará em Éfeso até o Pentecostes, porque se abriu uma grande porta. Pede que recebam bem Timóteo; Apolo irá mais tarde. Elogia Estéfanas, Fortunato e Acaico. Áqüila e Priscila mandam saudações, e Paulo escreve as palavras finais com o próprio punho.",
+      "avatars": [
+        "estefanas",
+        "paulo",
+        "timoteo",
+        "apolo",
+        "priscila",
+        "aquila",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1co_16": [
+      {
+        "id": "st-1co16-1",
+        "characterId": "estefanas",
+        "time": "Em Éfeso",
+        "image": "assets/media/1co_16/1co16_1corintios_16_post.jpg",
+        "mediaHint": "Três viajantes de Corinto sentados com Paulo numa casa de Éfeso, partilhando pão depois da viagem.",
+        "ref": "1Co 16.1–24 · ONBV",
+        "caption": "Eu levei a ajuda de Corinto até Paulo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1co_16": [
+      {
+        "id": "post-1co16-1corintios-16",
+        "type": "image",
+        "characterId": "estefanas",
+        "time": "Em Éfeso",
+        "ref": "1Co 16.1–24 · ONBV",
+        "badge": "1 Coríntios 16 · Éfeso · As Saudações",
+        "image": "assets/media/1co_16/1co16_1corintios_16_post.jpg",
+        "mediaHint": "Três viajantes de Corinto sentados com Paulo numa casa de Éfeso, partilhando pão depois da viagem.",
+        "featuredCharacters": [
+          "estefanas"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu, Fortunato e Acaico viajamos até Éfeso. Paulo escreveu: "
+          },
+          {
+            "type": "term",
+            "key": "1corintios16",
+            "value": "Estou muito contente que Estéfanas, Fortunato e Acaico tenham chegado aqui"
+          },
+          {
+            "type": "text",
+            "value": ". Depois ele assinou a despedida com a própria mão."
+          }
+        ],
+        "verse": {
+          "id": "1co-16-1-24",
+          "ref": "1 Coríntios 16.1–24",
+          "book": "1co",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CO.16.NVI"
+        },
+        "contextNote": "16.22 termina com a oração dos primeiros cristãos: Vem, Senhor Jesus!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1co16-1",
+      "eraId": "1co_16",
+      "seriesTitle": "1 Coríntios · A Ressurreição",
+      "nextLabel": "Voltar a 1Co 1",
+      "nextReelId": "reel-1co01-1",
+      "characterId": "estefanas",
+      "videoAsset": "assets/media/1co_16/videos/1co16_1corintios_16_reel.mp4",
+      "posterAsset": "assets/media/1co_16/1co16_1corintios_16_post.jpg",
+      "mediaHint": "Três viajantes de Corinto sentados com Paulo numa casa de Éfeso, partilhando pão depois da viagem.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Eu ouvi Paulo dizer que se abriu uma porta bem ampla em Éfeso.",
+      "subtitle": "“Vem, Senhor Jesus” — 1Co 16.22",
+      "ref": "1Co 16.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

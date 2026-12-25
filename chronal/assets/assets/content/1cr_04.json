@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "jabez": {
+      "id": "jabez",
+      "name": "Jabez",
+      "handle": "@jabez.juda",
+      "avatar": "assets/characters/jabez/avatar.jpg",
+      "sheetAsset": "assets/characters/jabez/sheet.jpg",
+      "status": "Deus concedeu o que pedi",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1cr_04",
+      "bio": "Da tribo de Judá. Minha mãe me deu o nome de Jabez porque sofreu muito quando nasci. Pedi ao Deus de Israel que me abençoasse e me guardasse de todo mal, e ele me ouviu.",
+      "lineage": "Tribo de Judá"
+    }
+  },
+  "terms": {
+    "deusConcedeu": {
+      "word": "Deus concedeu o que eu pedi",
+      "characterId": "jabez",
+      "question": "Por que a sua oração aparece no meio de uma lista de nomes?",
+      "characterAnswer": "Porque o meu nome lembrava dor, mas eu pedi ao Senhor que a minha história fosse de bênção. Entre tantos nomes, Deus quis mostrar que ouve quem o chama.",
+      "appNote": "Em hebraico, o nome Jabez soa como a palavra 'dor'. A oração de 1 Cr 4.10 é um dos poucos momentos narrativos das genealogias.",
+      "ref": "1 Cr 4.9–10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_04",
+      "title": "A Oração de Jabez",
+      "ref": "1 Cr 4.1–43",
+      "state": "playable",
+      "description": "Mais descendentes de Judá: famílias de artesãos, oleiros e tecelões de linho. No meio da lista aparece Jabez, mais respeitado que seus irmãos, que pede a bênção de Deus e é atendido. Depois, a tribo de Simeão e suas cidades.",
+      "avatars": [
+        "jabez",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_04": [
+      {
+        "id": "st-1cr04-1",
+        "characterId": "jabez",
+        "time": "Terras de Judá · Uma Oração no Meio da Lista",
+        "image": "assets/media/1cr_04/1cr04_oracao_de_jabez_post.jpg",
+        "mediaHint": "Um homem de Judá ajoelhado ao ar livre ao entardecer, com as mãos erguidas ao céu, diante de campos de cevada e de um pequeno vilarejo de casas de pedra.",
+        "ref": "1 Cr 4.1–43 · ONBV",
+        "caption": "Minha mãe me chamou de Jabez, dizendo: sofri muito na hora de dar à luz. Cresci carregando no nome a lembrança da dor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_04": [
+      {
+        "id": "post-1cr04-oracao-de-jabez",
+        "type": "image",
+        "characterId": "jabez",
+        "time": "Terras de Judá · Uma Oração no Meio da Lista",
+        "ref": "1 Cr 4.1–43 · ONBV",
+        "badge": "1 Crônicas 4 · Judá · Deus Concedeu o Pedido",
+        "image": "assets/media/1cr_04/1cr04_oracao_de_jabez_post.jpg",
+        "mediaHint": "Um homem de Judá ajoelhado ao ar livre ao entardecer, com as mãos erguidas ao céu, diante de campos de cevada e de um pequeno vilarejo de casas de pedra.",
+        "featuredCharacters": [
+          "jabez"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Orei ao Deus de Israel: oh, quanto eu desejo que o Senhor me abençoe maravilhosamente e me ajude no meu trabalho! Fique comigo em tudo o que eu fizer e me guarde de todo mal e sofrimento. E "
+          },
+          {
+            "type": "term",
+            "key": "deusConcedeu",
+            "value": "Deus concedeu o que eu pedi"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1cr-04-1-43",
+          "ref": "1 Crônicas 4.1–43",
+          "book": "1cr",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.4.NVI"
+        },
+        "contextNote": "A tribo de Simeão vive entre as cidades de Judá e cresce menos que ela, como Jacó tinha anunciado (Gn 49.7; 1 Cr 4.24–27).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr04-1",
+      "eraId": "1cr_04",
+      "seriesTitle": "1 Crônicas · As Genealogias",
+      "nextLabel": "Ir para 1 Cr 5",
+      "nextReelId": "reel-1cr05-1",
+      "characterId": "jabez",
+      "videoAsset": "assets/media/1cr_04/videos/1cr04_oracao_de_jabez_reel.mp4",
+      "posterAsset": "assets/media/1cr_04/1cr04_oracao_de_jabez_post.jpg",
+      "mediaHint": "Um homem de Judá ajoelhado ao ar livre ao entardecer, com as mãos erguidas ao céu, diante de campos de cevada e de um pequeno vilarejo de casas de pedra.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Meu nome lembrava dor. Pedi bênção, e Deus me ouviu.",
+      "subtitle": "“Fique comigo em tudo quanto eu fizer” — 1 Cr 4.10",
+      "ref": "1 Cr 4.1–43 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "characters": {},
+  "terms": {
+    "flechaAlemDeVoce": {
+      "word": "a flecha está além de você",
+      "characterId": "jonatas",
+      "question": "Por que vocês precisaram de um sinal com flechas?",
+      "characterAnswer": "Porque meu pai poderia mandar alguém me seguir. Se eu dissesse ao menino que as flechas estavam aquém, Davi poderia voltar. Mas eu gritei: estão além de você! Era o jeito de dizer adeus sem que ninguém percebesse.",
+      "appNote": "Jônatas reconhece abertamente que Davi reinará (1 Sm 20.13–16, 31) e pede bondade para a sua descendência, promessa que Davi cumprirá com Mefibosete.",
+      "ref": "1 Sm 20.35–42 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_20",
+      "title": "As Flechas de Jônatas",
+      "ref": "1 Sm 20.1–43",
+      "state": "playable",
+      "description": "Davi e Jônatas combinam um sinal com flechas para revelar as intenções de Saul na festa da lua nova. Saul atira uma lança contra o próprio filho. No campo, Jônatas manda o sinal: 'a flecha está além de você'. Os dois se despedem chorando e renovam a aliança.",
+      "avatars": [
+        "jonatas",
+        "davi",
+        "saul"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_20": [
+      {
+        "id": "st-1sm20-1",
+        "characterId": "jonatas",
+        "time": "Campo perto da Pedra de Ezel",
+        "image": "assets/media/1sm_20/1sm20_flechas_jonatas_post.jpg",
+        "mediaHint": "Jônatas abraçado a Davi num campo deserto perto de uma grande pedra, ambos chorando, enquanto um menino corre ao longe levando flechas e o arco de volta à cidade.",
+        "ref": "1 Sm 20.1–43 · ONBV",
+        "caption": "Na festa da lua nova, quando defendi Davi, meu pai atirou a lança contra mim. Saí da mesa furioso e não consegui comer."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_20": [
+      {
+        "id": "post-1sm20-flechas-jonatas",
+        "type": "image",
+        "characterId": "jonatas",
+        "time": "Campo perto da Pedra de Ezel",
+        "ref": "1 Sm 20.1–43 · ONBV",
+        "badge": "1 Samuel 20 · Ezel · A Despedida",
+        "image": "assets/media/1sm_20/1sm20_flechas_jonatas_post.jpg",
+        "mediaHint": "Jônatas abraçado a Davi num campo deserto perto de uma grande pedra, ambos chorando, enquanto um menino corre ao longe levando flechas e o arco de volta à cidade.",
+        "featuredCharacters": [
+          "jonatas",
+          "davi"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Atirei as flechas e gritei ao menino: "
+          },
+          {
+            "type": "term",
+            "key": "flechaAlemDeVoce",
+            "value": "a flecha está além de você"
+          },
+          {
+            "type": "text",
+            "value": " Era o sinal para "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " fugir. Quando o menino voltou para a cidade, Davi saiu de trás da pedra, se inclinou três vezes, e nós nos beijamos e choramos juntos. Vá em paz: o Senhor é testemunha entre mim e você para sempre."
+          }
+        ],
+        "verse": {
+          "id": "1sm-20-1-43",
+          "ref": "1 Samuel 20.1–43",
+          "book": "1sm",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.20.NVI"
+        },
+        "contextNote": "Saul insulta Jônatas acusando-o de escolher Davi 'para vergonha da sua mãe' (1 Sm 20.30), deixando claro que o conflito é pela sucessão.",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Amigo de Jônatas",
+            "text": "Que o Senhor seja testemunha entre mim e você, e entre os seus descendentes e os meus, para sempre."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm20-1",
+      "eraId": "1sm_20",
+      "seriesTitle": "1 Samuel · Davi, Golias e Jônatas",
+      "nextLabel": "Ir para 1 Sm 21",
+      "nextReelId": "reel-1sm21-1",
+      "characterId": "jonatas",
+      "videoAsset": "assets/media/1sm_20/videos/1sm20_flechas_jonatas_reel.mp4",
+      "posterAsset": "assets/media/1sm_20/1sm20_flechas_jonatas_post.jpg",
+      "mediaHint": "Jônatas abraçado a Davi num campo deserto perto de uma grande pedra, ambos chorando, enquanto um menino corre ao longe levando flechas e o arco de volta à cidade.",
+      "durationLabel": "0:34",
+      "likes": 910,
+      "caption": "A flecha está além de você. Vá em paz, meu amigo.",
+      "subtitle": "“Vá em paz, pois temos jurado um ao outro, em nome do Senhor” — 1 Sm 20.42",
+      "ref": "1 Sm 20.1–43 · ONBV",
+      "comments": []
+    }
+  ]
+}

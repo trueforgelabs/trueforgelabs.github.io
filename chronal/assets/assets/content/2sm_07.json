@@ -1,0 +1,133 @@
+{
+  "characters": {
+    "nata": {
+      "id": "nata",
+      "name": "Natã",
+      "handle": "@nata.profeta",
+      "avatar": "assets/characters/nata/avatar.jpg",
+      "sheetAsset": "assets/characters/nata/sheet.jpg",
+      "status": "Profeta na corte de Davi",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2sm_07",
+      "bio": "Profeta do Senhor em Jerusalém. Levei ao rei a promessa de uma casa eterna — e, depois, a história do homem rico que roubou a única ovelha do pobre.",
+      "lineage": "Profeta em Jerusalém"
+    }
+  },
+  "terms": {
+    "tronoParaSempre": {
+      "word": "o seu trono será estabelecido para sempre",
+      "characterId": "nata",
+      "question": "O que significava a promessa de uma 'casa' para Davi?",
+      "characterAnswer": "Davi pensava em uma casa de pedra e cedro para o Senhor. Mas Deus falou de outra casa: uma família, uma dinastia. Um descendente dele reinaria, e o Senhor seria como pai para ele. Não era uma recompensa pelo que Davi faria, e sim uma graça.",
+      "appNote": "A aliança davídica (2 Sm 7.12–16) é a raiz da esperança messiânica: os profetas e os evangelhos apresentam Jesus como 'filho de Davi' que reina para sempre (Is 9.7; Lc 1.32–33).",
+      "ref": "2 Sm 7.12–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_07",
+      "title": "Uma Casa para Sempre",
+      "ref": "2 Sm 7.1–29",
+      "state": "playable",
+      "description": "Davi quer construir uma casa para a arca. O Senhor, por meio de Natã, responde que Ele é quem construirá uma casa para Davi: um descendente reinará, edificará o templo, e o trono de Davi será estabelecido para sempre. Davi se senta diante do Senhor e ora maravilhado.",
+      "avatars": [
+        "davi",
+        "nata"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_07": [
+      {
+        "id": "st-2sm07-1",
+        "characterId": "nata",
+        "time": "Palácio de Cedro · Jerusalém",
+        "image": "assets/media/2sm_07/2sm07_casa_eterna_post.jpg",
+        "mediaHint": "O profeta Natã conversando à noite com Davi em um palácio de cedro iluminado por lâmpadas, com a tenda da arca visível pela janela sob um céu estrelado.",
+        "ref": "2 Sm 7.1–29 · ONBV",
+        "caption": "O rei me disse: eu moro num palácio de cedro, e a arca de Deus fica numa tenda. Respondi que fizesse o que estava no seu coração. Naquela noite, o Senhor me corrigiu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_07": [
+      {
+        "id": "post-2sm07-casa-eterna",
+        "type": "image",
+        "characterId": "nata",
+        "time": "Palácio de Cedro · Jerusalém",
+        "ref": "2 Sm 7.1–29 · ONBV",
+        "badge": "2 Samuel 7 · Aliança Davídica · Um Trono Eterno",
+        "image": "assets/media/2sm_07/2sm07_casa_eterna_post.jpg",
+        "mediaHint": "O profeta Natã conversando à noite com Davi em um palácio de cedro iluminado por lâmpadas, com a tenda da arca visível pela janela sob um céu estrelado.",
+        "featuredCharacters": [
+          "nata",
+          "davi"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Levei ao rei a palavra do Senhor: não é você quem vai construir uma casa para mim; eu é que vou construir uma casa para você! Um filho seu edificará o templo, e "
+          },
+          {
+            "type": "term",
+            "key": "tronoParaSempre",
+            "value": "o seu trono será estabelecido para sempre"
+          },
+          {
+            "type": "text",
+            "value": ". "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " entrou na tenda, sentou-se diante do Senhor e disse: quem sou eu, Senhor Deus?"
+          }
+        ],
+        "verse": {
+          "id": "2sm-07-1-29",
+          "ref": "2 Samuel 7.1–29",
+          "book": "2sm",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.7.NVI"
+        },
+        "contextNote": "A oração de Davi (2 Sm 7.18–29) é uma das mais longas do Antigo Testamento e repete dez vezes a palavra 'servo'.",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Rei de Israel",
+            "text": "Ó Senhor Deus! Quem sou eu, e quem é a minha família, para que me trouxesses até aqui?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm07-1",
+      "eraId": "2sm_07",
+      "seriesTitle": "2 Samuel · Davi Rei",
+      "nextLabel": "Ir para 2 Sm 8",
+      "nextReelId": "reel-2sm08-1",
+      "characterId": "nata",
+      "videoAsset": "assets/media/2sm_07/videos/2sm07_casa_eterna_reel.mp4",
+      "posterAsset": "assets/media/2sm_07/2sm07_casa_eterna_post.jpg",
+      "mediaHint": "O profeta Natã conversando à noite com Davi em um palácio de cedro iluminado por lâmpadas, com a tenda da arca visível pela janela sob um céu estrelado.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Davi quis construir uma casa para Deus. Deus prometeu construir uma casa para Davi.",
+      "subtitle": "“o seu trono será estabelecido para sempre” — 2 Sm 7.16",
+      "ref": "2 Sm 7.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

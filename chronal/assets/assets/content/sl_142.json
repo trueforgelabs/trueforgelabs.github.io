@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo142": {
+      "word": "O Senhor é o meu lugar seguro",
+      "characterId": "davi",
+      "question": "O que é estar sem ninguém?",
+      "characterAnswer": "É olhar ao redor e não ver um amigo, nem um esconderijo. Foi aí que eu descobri que o Senhor era tudo o que eu tinha, e que isso bastava.",
+      "appNote": "O título liga o salmo a quando Davi estava na caverna, como o Sl 57 (1 Sm 22.1; 24.3). É o último salmo com título histórico.",
+      "ref": "Sl 142 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_142",
+      "title": "Na Caverna, Sem Ninguém",
+      "ref": "Sl 142.1–7",
+      "state": "playable",
+      "description": "Na caverna, Davi clama em voz alta e derrama a sua queixa. Olha ao redor e não há ninguém que se importe com ele, nenhum lugar de refúgio. Então declara que o Senhor é o seu refúgio e a sua porção. Pede para sair da prisão e louvar com os justos.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_142": [
+      {
+        "id": "st-sl142-1",
+        "characterId": "davi",
+        "time": "Escondido na Caverna",
+        "image": "assets/media/sl_142/sl142_salmo_142_post.jpg",
+        "mediaHint": "Davi sozinho dentro de uma caverna escura, sentado no chão, com a luz da entrada iluminando apenas o seu rosto.",
+        "ref": "Sl 142.1–7 · ONBV",
+        "caption": "Eu estava na caverna, e não havia ninguém do meu lado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_142": [
+      {
+        "id": "post-sl142-salmo-142",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Escondido na Caverna",
+        "ref": "Sl 142.1–7 · ONBV",
+        "badge": "Salmos 142 · Salmo de Davi · A Minha Porção",
+        "image": "assets/media/sl_142/sl142_salmo_142_post.jpg",
+        "mediaHint": "Davi sozinho dentro de uma caverna escura, sentado no chão, com a luz da entrada iluminando apenas o seu rosto.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1154,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Olho à minha direita, e ninguém se interessa por mim. Não tenho para onde fugir. Por isso eu clamo: "
+          },
+          {
+            "type": "term",
+            "key": "salmo142",
+            "value": "O Senhor é o meu lugar seguro"
+          },
+          {
+            "type": "text",
+            "value": "! O Senhor é a minha única riqueza na terra dos vivos. Tire-me desta prisão!"
+          }
+        ],
+        "verse": {
+          "id": "sl-142-1-7",
+          "ref": "Salmos 142.1–7",
+          "book": "sl",
+          "chapter": 142,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.142.NVI"
+        },
+        "contextNote": "O título diz: poema de Davi, quando estava na caverna. Uma oração.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl142-1",
+      "eraId": "sl_142",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 143",
+      "nextReelId": "reel-sl143-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_142/videos/sl142_salmo_142_reel.mp4",
+      "posterAsset": "assets/media/sl_142/sl142_salmo_142_post.jpg",
+      "mediaHint": "Davi sozinho dentro de uma caverna escura, sentado no chão, com a luz da entrada iluminando apenas o seu rosto.",
+      "durationLabel": "0:36",
+      "likes": 1112,
+      "caption": "Na caverna, sem ninguém, eu descobri: o Senhor é a minha porção.",
+      "subtitle": "“O Senhor é o meu lugar seguro” — Sl 142.5",
+      "ref": "Sl 142.1–7 · ONBV",
+      "comments": []
+    }
+  ]
+}

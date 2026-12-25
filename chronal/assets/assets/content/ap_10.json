@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse10": {
+      "word": "era doce na minha boca, mas se tornou amargo no meu estômago",
+      "characterId": "joao_apostolo",
+      "question": "O que significa comer o rolo?",
+      "characterAnswer": "Eu recebi a palavra de Deus por dentro antes de anunciá-la. Ela é doce, porque vem dele, e amarga, porque anuncia julgamento. Depois disso, eu devia profetizar a muitos povos.",
+      "appNote": "Ezequiel também comeu um rolo que era doce como mel (Ez 3.3).",
+      "ref": "Ap 10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_10",
+      "title": "Doce na Boca, Amargo no Estômago",
+      "ref": "Ap 10.1–11",
+      "state": "playable",
+      "description": "Um anjo poderoso desce envolto numa nuvem, com um arco-íris sobre a cabeça, põe um pé no mar e outro na terra e segura um pequeno rolo aberto. Sete trovões falam, mas João é proibido de escrever o que disseram. O anjo jura que não haverá mais demora. João recebe o rolinho e o come: é doce na boca e amargo no estômago. Ele deve profetizar de novo a muitos povos.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_10": [
+      {
+        "id": "st-ap10-1",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Anjo Poderoso",
+        "image": "assets/media/ap_10/ap10_apocalipse_10_post.jpg",
+        "mediaHint": "Um anjo gigantesco com um arco-íris sobre a cabeça, com um pé no mar e outro na terra, segurando um pequeno rolo aberto.",
+        "ref": "Ap 10.1–11 · ONBV",
+        "caption": "Eu comi a mensagem que devia anunciar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_10": [
+      {
+        "id": "post-ap10-apocalipse-10",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Anjo Poderoso",
+        "ref": "Ap 10.1–11 · ONBV",
+        "badge": "Apocalipse 10 · Entre o Mar e a Terra · O Rolinho",
+        "image": "assets/media/ap_10/ap10_apocalipse_10_post.jpg",
+        "mediaHint": "Um anjo gigantesco com um arco-íris sobre a cabeça, com um pé no mar e outro na terra, segurando um pequeno rolo aberto.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O anjo me deu o rolinho e mandou eu comer. Eu comi e, tal como ele tinha falado, "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse10",
+            "value": "era doce na minha boca, mas se tornou amargo no meu estômago"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ap-10-1-11",
+          "ref": "Apocalipse 10.1–11",
+          "book": "ap",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.10.NVI"
+        },
+        "contextNote": "Os sete trovões falaram, mas João recebeu ordem de guardar o que disseram (10.4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap10-1",
+      "eraId": "ap_10",
+      "seriesTitle": "Apocalipse · O Trono e os Selos",
+      "nextLabel": "Ir para Ap 11",
+      "nextReelId": "reel-ap11-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_10/videos/ap10_apocalipse_10_reel.mp4",
+      "posterAsset": "assets/media/ap_10/ap10_apocalipse_10_post.jpg",
+      "mediaHint": "Um anjo gigantesco com um arco-íris sobre a cabeça, com um pé no mar e outro na terra, segurando um pequeno rolo aberto.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Eu comi o rolinho que o anjo me deu.",
+      "subtitle": "“Você deve profetizar de novo a respeito de muitos povos, nações, línguas e reis” — Ap 10.11",
+      "ref": "Ap 10.1–11 · ONBV",
+      "comments": []
+    }
+  ]
+}

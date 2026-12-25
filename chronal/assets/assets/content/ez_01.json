@@ -1,0 +1,129 @@
+{
+  "characters": {
+    "ezequiel": {
+      "id": "ezequiel",
+      "name": "Ezequiel",
+      "handle": "@ezequiel.quebar",
+      "avatar": "assets/characters/ezequiel/avatar.jpg",
+      "sheetAsset": "assets/characters/ezequiel/sheet.jpg",
+      "status": "Vigia do povo junto ao rio Quebar",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ez_01",
+      "bio": "Sacerdote, filho de Buzi, levado para a Babilônia com o rei Joaquim. Junto ao rio Quebar eu vi a glória do Senhor. Comi o rolo, fiquei deitado por meses como sinal e vi um vale de ossos secos voltar à vida.",
+      "lineage": "Filho de Buzi · Sacerdote no exílio"
+    },
+    "buzi": {
+      "id": "buzi",
+      "name": "Buzi",
+      "handle": "@buzi.sacerdote",
+      "avatar": "assets/characters/buzi/avatar.jpg",
+      "sheetAsset": "assets/characters/buzi/sheet.jpg",
+      "status": "Pai do profeta Ezequiel · Ez 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ez_01",
+      "bio": "Sacerdote da tribo de Levi e pai do profeta Ezequiel, chamado junto ao rio Quebar na Babilônia.",
+      "lineage": "Pai do profeta Ezequiel · Família sacerdotal · Tribo de Levi (Ez 1.3)"
+    }
+  },
+  "terms": {
+    "ezequiel1": {
+      "word": "Foi assim que eu vi a glória do Senhor",
+      "characterId": "ezequiel",
+      "question": "Por que Deus apareceu na Babilônia?",
+      "characterAnswer": "Porque o povo achava que Deus tinha ficado em Jerusalém. Eu vi que o trono dele tem rodas: ele vai aonde o seu povo está, até no exílio.",
+      "appNote": "O quinto ano do exílio de Joaquim foi 593 a.C. As quatro criaturas de 1.10 (homem, leão, boi e águia) voltam em Ap 4.6–8. O rio Quebar era um canal de irrigação perto de Nipur.",
+      "ref": "Ez 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_01",
+      "title": "Rodas Cheias de Olhos",
+      "ref": "Ez 1.1–28",
+      "state": "playable",
+      "description": "No quinto ano do exílio do rei Joaquim, o sacerdote Ezequiel está entre os exilados junto ao rio Quebar, na Babilônia. Os céus se abrem. Ele vê uma tempestade vindo do norte, quatro criaturas com quatro rostos e quatro asas, rodas dentro de rodas cheias de olhos e, acima, um trono de safira com uma figura como homem, brilhando como o arco-íris.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_01": [
+      {
+        "id": "st-ez01-1",
+        "characterId": "ezequiel",
+        "time": "Junto ao Rio Quebar",
+        "image": "assets/media/ez_01/ez01_ezequiel_1_post.jpg",
+        "mediaHint": "Ezequiel prostrado à margem de um canal na Babilônia, diante de uma tempestade de fogo com criaturas aladas e rodas gigantes cheias de olhos.",
+        "ref": "Ez 1.1–28 · ONBV",
+        "caption": "Eu vi os céus se abrirem junto ao rio Quebar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_01": [
+      {
+        "id": "post-ez01-ezequiel-1",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "Junto ao Rio Quebar",
+        "ref": "Ez 1.1–28 · ONBV",
+        "badge": "Ezequiel 1 · Babilônia · A Glória do Senhor",
+        "image": "assets/media/ez_01/ez01_ezequiel_1_post.jpg",
+        "mediaHint": "Ezequiel prostrado à margem de um canal na Babilônia, diante de uma tempestade de fogo com criaturas aladas e rodas gigantes cheias de olhos.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu estava entre os exilados quando os céus se abriram. Vi criaturas, rodas e um trono. "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel1",
+            "value": "Foi assim que eu vi a glória do Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". Eu caí com o rosto em terra."
+          }
+        ],
+        "verse": {
+          "id": "ez-01-1-28",
+          "ref": "Ezequiel 1.1–28",
+          "book": "ez",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.1.NVI"
+        },
+        "contextNote": "Ezequiel foi levado na deportação de 597 a.C., junto com o rei Joaquim (2 Rs 24.14–16).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez01-1",
+      "eraId": "ez_01",
+      "seriesTitle": "Ezequiel · A Glória e o Vigia",
+      "nextLabel": "Ir para Ez 2",
+      "nextReelId": "reel-ez02-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_01/videos/ez01_ezequiel_1_reel.mp4",
+      "posterAsset": "assets/media/ez_01/ez01_ezequiel_1_post.jpg",
+      "mediaHint": "Ezequiel prostrado à margem de um canal na Babilônia, diante de uma tempestade de fogo com criaturas aladas e rodas gigantes cheias de olhos.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu vi a glória do Senhor e caí com o rosto em terra.",
+      "subtitle": "“Foi assim que eu vi a glória do Senhor” — Ez 1.28",
+      "ref": "Ez 1.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

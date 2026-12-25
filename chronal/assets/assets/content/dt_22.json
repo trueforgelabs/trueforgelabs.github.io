@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "naoTeEscondas": {
+      "word": "não te esconderás deles; certamente os devolverás ao teu irmão",
+      "characterId": "moises",
+      "question": "Por que a Lei desce a detalhes tão práticos quanto construir parapeito no telhado ou poupar uma ave mãe sobre os filhotes?",
+      "characterAnswer": "Porque o caráter de um povo aparece justamente quando ninguém está fiscalizando! Quem constrói um parapeito no terraço impede uma tragédia antes que ela aconteça; quem devolve um objeto achado vence a indiferença; quem poupa a mãe pássaro no ninho treina a ternura do coração; e a lei defende com rigor a inocência da mulher contra calúnia e violência no campo!",
+      "appNote": "Dt 22.25–27 estabelece uma proteção jurídica notável: quando uma mulher sofre violência num lugar ermo onde ninguém pôde ouvir seu grito, a presunção de inocência absoluta é dela — punindo-se unicamente o agressor.",
+      "ref": "Dt 22.1–8, 25–27 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_22",
+      "title": "Não Te Escondas: Cuidado com o Próximo",
+      "ref": "Dt 22.1–30",
+      "state": "playable",
+      "description": "Moisés detalha a ética do cuidado cotidiano: devolver o animal ou manto perdido sem fingir que não viu, construir parapeitos nos telhados para evitar quedas, poupar a ave mãe no ninho e defender a mulher inocente contra calúnia e violência.",
+      "avatars": [
+        "moises",
+        "filhas_zelofeade",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_22": [
+      {
+        "id": "st-dt22-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Ética da Vizinhança",
+        "image": "assets/media/dt_22/dt22_cuidado_proximo_post.jpg",
+        "mediaHint": "Cena calorosa numa vila de Canaã: um vizinho devolvendo uma ovelha perdida ao dono, casas de pedra com parapeitos seguros nos terraços e uma ave mãe voando livre sobre seu ninho.",
+        "ref": "Dt 22.1–30 · ONBV",
+        "caption": "Viu o boi, a ovelha ou o manto perdido do teu irmão? Não te escondas fingindo que não viste! Constrói parapeito no teu terraço para proteger vidas — o amor ao próximo mora nos detalhes!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_22": [
+      {
+        "id": "post-dt22-cuidado-detalhes",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Amor nos Detalhes",
+        "ref": "Dt 22.1–30 · ONBV",
+        "badge": "Deuteronômio 22 · Vizinhança, Segurança & Proteção",
+        "image": "assets/media/dt_22/dt22_cuidado_proximo_post.jpg",
+        "mediaHint": "Construtores erguendo um parapeito seguro no terraço de uma casa em Canaã enquanto abaixo dois vizinhos ajudam juntos a levantar um jumento caído na estrada.",
+        "featuredCharacters": [
+          "moises",
+          "filhas_zelofeade",
+          "anciaos_israel"
+        ],
+        "likes": 904,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A indiferença não combina com o povo do Senhor! Se encontrarem o animal ou qualquer bem perdido de um irmão — mesmo que não o conheçam —, "
+          },
+          {
+            "type": "term",
+            "key": "naoTeEscondas",
+            "value": "não te esconderás deles; certamente os devolverás ao teu irmão"
+          },
+          {
+            "type": "text",
+            "value": ". Ajudem a levantar o animal caído no caminho; façam parapeito no terraço da casa nova para que ninguém caia; poupem a ave mãe no ninho; usem borlas nos quatro cantos do manto; e defendam com rigor a honra e a inocência da mulher contra toda calúnia ou violência!"
+          }
+        ],
+        "verse": {
+          "id": "dt-22-1-30",
+          "ref": "Deuteronômio 22.1–30",
+          "book": "dt",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.22.NVI"
+        },
+        "contextNote": "Dt 22.8 ('parapeito no terraço') é o primeiro código de segurança preventiva em arquitetura registrado na literatura antiga.",
+        "comments": [
+          {
+            "characterId": "filhas_zelofeade",
+            "role": "Marco de justiça e coragem",
+            "text": "Ver a lei punir o marido caluniador e declarar a absoluta inocência da mulher atacada no campo nos mostra que Deus protege a honra e a vida de cada filha de Israel!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt22-1",
+      "eraId": "dt_22",
+      "seriesTitle": "Não Te Escondas · Amor nos Detalhes",
+      "nextLabel": "Ir para Dt 23",
+      "nextReelId": "reel-dt23-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_22/videos/dt22_cuidado_reel.mp4",
+      "posterAsset": "assets/media/dt_22/dt22_cuidado_proximo_post.jpg",
+      "mediaHint": "Vizinhos se ajudando numa estrada ensolarada e uma ave alçando voo livre sobre campos verdes de Canaã.",
+      "durationLabel": "0:28",
+      "likes": 872,
+      "caption": "Devolver o perdido, levantar o caído, construir parapeito no terraço e proteger o inocente: o amor a Deus aparece nos detalhes!",
+      "subtitle": "“Não te esconderás do teu irmão.” — Dt 22.1–4",
+      "ref": "Dt 22.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

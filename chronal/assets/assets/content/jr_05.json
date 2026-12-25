@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias5": {
+      "word": "Procure em cada praça, para ver se encontra pelo menos uma pessoa honesta",
+      "characterId": "jeremias",
+      "question": "Uma só pessoa salvaria a cidade?",
+      "characterAnswer": "Era o que Deus prometia. Eu lembrei de Abraão pedindo por Sodoma. Mas nem um eu encontrei. Isso mostra como o pecado tinha tomado conta de todos.",
+      "appNote": "Gn 18.23–32 traz Abraão intercedendo por Sodoma por amor de dez justos. Jesus cita 5.21 em Mc 8.18: têm olhos e não veem.",
+      "ref": "Jr 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_05",
+      "title": "Procurem um Justo",
+      "ref": "Jr 5.1–31",
+      "state": "playable",
+      "description": "Deus manda procurar pelas ruas de Jerusalém um só homem que faça justiça e busque a verdade, e ele perdoará a cidade. Mas pobres e ricos quebraram o jugo. O povo tem olhos e não vê, ouvidos e não ouve. Profetas profetizam mentiras, sacerdotes governam por conta própria, e o povo gosta assim.",
+      "avatars": [
+        "jeremias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_05": [
+      {
+        "id": "st-jr05-1",
+        "characterId": "jeremias",
+        "time": "Pelas Ruas de Jerusalém",
+        "image": "assets/media/jr_05/jr05_jeremias_5_post.jpg",
+        "mediaHint": "Jeremias com uma lamparina percorrendo praças e becos de Jerusalém, olhando rostos em busca de um homem justo.",
+        "ref": "Jr 5.1–31 · ONBV",
+        "caption": "Eu procurei pela cidade um só homem justo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_05": [
+      {
+        "id": "post-jr05-jeremias-5",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Pelas Ruas de Jerusalém",
+        "ref": "Jr 5.1–31 · ONBV",
+        "badge": "Jeremias 5 · Jerusalém · Nenhum Justo",
+        "image": "assets/media/jr_05/jr05_jeremias_5_post.jpg",
+        "mediaHint": "Jeremias com uma lamparina percorrendo praças e becos de Jerusalém, olhando rostos em busca de um homem justo.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus me disse: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias5",
+            "value": "Procure em cada praça, para ver se encontra pelo menos uma pessoa honesta"
+          },
+          {
+            "type": "text",
+            "value": ", e eu perdoarei a cidade. Eu procurei entre os pobres e entre os grandes, e não achei."
+          }
+        ],
+        "verse": {
+          "id": "jr-05-1-31",
+          "ref": "Jeremias 5.1–31",
+          "book": "jr",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.5.NVI"
+        },
+        "contextNote": "O verso final (5.31) resume a crise: profetas mentem, sacerdotes mandam, e o povo gosta.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr05-1",
+      "eraId": "jr_05",
+      "seriesTitle": "Jeremias · O Chamado e os Avisos",
+      "nextLabel": "Ir para Jr 6",
+      "nextReelId": "reel-jr06-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_05/videos/jr05_jeremias_5_reel.mp4",
+      "posterAsset": "assets/media/jr_05/jr05_jeremias_5_post.jpg",
+      "mediaHint": "Jeremias com uma lamparina percorrendo praças e becos de Jerusalém, olhando rostos em busca de um homem justo.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu procurei uma pessoa honesta em Jerusalém.",
+      "subtitle": "“Procure em cada praça, para ver se encontra pelo menos uma pessoa honesta” — Jr 5.1",
+      "ref": "Jr 5.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

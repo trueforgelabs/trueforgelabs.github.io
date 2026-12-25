@@ -1,0 +1,118 @@
+{
+  "characters": {
+    "gaio": {
+      "id": "gaio",
+      "name": "Gaio, o querido amigo",
+      "handle": "@gaio.querido",
+      "avatar": "assets/characters/gaio/avatar.jpg",
+      "sheetAsset": "assets/characters/gaio/sheet.jpg",
+      "status": "Andando na verdade",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "3jo_01",
+      "bio": "Eu sou o amigo querido a quem João, o ancião, escreveu. Recebo em casa os irmãos que viajam por causa do Nome e os despeço do modo que agrada a Deus.",
+      "lineage": "Amigo de João, o ancião"
+    }
+  },
+  "terms": {
+    "terceiraJoao1": {
+      "word": "Eu não podia ter maior alegria do que ouvir que meus filhos estão andando na verdade",
+      "characterId": "joao_apostolo",
+      "question": "Quem era Diótrefes?",
+      "characterAnswer": "Um homem orgulhoso que gostava de aparecer como líder e se recusava a nos ouvir. Eu avisei Gaio para não seguir esse mau exemplo e imitar só o que é bom.",
+      "appNote": "Gaio recebia os mestres e missionários que viajavam por causa do Nome, sem ajuda dos gentios.",
+      "ref": "3Jo 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "3jo_01",
+      "title": "Cooperadores da Verdade",
+      "ref": "3Jo 1.1–15",
+      "state": "playable",
+      "description": "João, o ancião, escreve ao querido Gaio e ora pela sua saúde. Irmãos de viagem contaram que Gaio vive na verdade e recebe bem os mestres e missionários que viajam por causa do Nome. Diótrefes, porém, gosta de ser o primeiro, recusa ouvir o ancião e expulsa quem recebe os irmãos. Demétrio tem bom testemunho de todos. O ancião espera vê-lo em breve.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus",
+        "gaio"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "3jo_01": [
+      {
+        "id": "st-3jo01-1",
+        "characterId": "joao_apostolo",
+        "time": "Na Casa de Gaio",
+        "image": "assets/media/3jo_01/3jo01_terceira_joao_1_post.jpg",
+        "mediaHint": "Um homem servindo comida a missionários empoeirados de viagem no pátio da sua casa, ao entardecer.",
+        "ref": "3Jo 1.1–15 · ONBV",
+        "caption": "Eu não tenho alegria maior que esta."
+      }
+    ]
+  },
+  "postsByEra": {
+    "3jo_01": [
+      {
+        "id": "post-3jo01-terceira-joao-1",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Na Casa de Gaio",
+        "ref": "3Jo 1.1–15 · ONBV",
+        "badge": "3 João 1 · Gaio · Os Viajantes",
+        "image": "assets/media/3jo_01/3jo01_terceira_joao_1_post.jpg",
+        "mediaHint": "Um homem servindo comida a missionários empoeirados de viagem no pátio da sua casa, ao entardecer.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Irmãos que chegaram de viagem me contaram da fidelidade de Gaio. Eu escrevi a ele: "
+          },
+          {
+            "type": "term",
+            "key": "terceiraJoao1",
+            "value": "Eu não podia ter maior alegria do que ouvir que meus filhos estão andando na verdade"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "3jo-01-1-15",
+          "ref": "3 João 1.1–15",
+          "book": "3jo",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/3JN.1.NVI"
+        },
+        "contextNote": "Demétrio recebe bom testemunho de todos, inclusive da própria verdade.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-3jo01-1",
+      "eraId": "3jo_01",
+      "seriesTitle": "3 João · Cooperadores da Verdade",
+      "nextLabel": "Voltar a 3Jo 1",
+      "nextReelId": "reel-3jo01-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/3jo_01/videos/3jo01_terceira_joao_1_reel.mp4",
+      "posterAsset": "assets/media/3jo_01/3jo01_terceira_joao_1_post.jpg",
+      "mediaHint": "Um homem servindo comida a missionários empoeirados de viagem no pátio da sua casa, ao entardecer.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu escrevi: Siga só o que é bom.",
+      "subtitle": "“nós mesmos devemos recebê-los bem” — 3Jo 1.8",
+      "ref": "3Jo 1.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

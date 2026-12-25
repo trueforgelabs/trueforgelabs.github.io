@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse1": {
+      "word": "subitamente ouvi uma forte voz atrás de mim",
+      "characterId": "joao_apostolo",
+      "question": "Por que João estava em Patmos?",
+      "characterAnswer": "Eu tinha sido levado para lá por causa da palavra de Deus e do que eu sabia a respeito de Jesus. Mesmo longe das igrejas, eu continuava irmão delas no sofrimento e na perseverança.",
+      "appNote": "Patmos é uma pequena ilha rochosa do mar Egeu, diante da costa da Ásia, na atual Turquia.",
+      "ref": "Ap 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_01",
+      "title": "O Primeiro e o Último",
+      "ref": "Ap 1.1–20",
+      "state": "playable",
+      "description": "Revelação de Jesus Cristo, escrita por João às sete igrejas da Ásia. Preso na ilha de Patmos por causa da palavra de Deus, no dia do Senhor, João ouve uma voz como trombeta e vê, entre sete castiçais de ouro, alguém semelhante a um filho de homem, de olhos como fogo e rosto brilhante como o sol. Ele cai como morto, e o Senhor põe a mão sobre ele: não tenha medo, eu sou o primeiro e o último.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_01": [
+      {
+        "id": "st-ap01-1",
+        "characterId": "joao_apostolo",
+        "time": "Na Ilha de Patmos",
+        "image": "assets/media/ap_01/ap01_apocalipse_1_post.jpg",
+        "mediaHint": "Um homem idoso ajoelhado numa costa rochosa de ilha ao amanhecer, diante de sete castiçais de ouro e de uma luz intensa.",
+        "ref": "Ap 1.1–20 · ONBV",
+        "caption": "Eu caí aos pés dele como morto."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_01": [
+      {
+        "id": "post-ap01-apocalipse-1",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Na Ilha de Patmos",
+        "ref": "Ap 1.1–20 · ONBV",
+        "badge": "Apocalipse 1 · Patmos · O Dia do Senhor",
+        "image": "assets/media/ap_01/ap01_apocalipse_1_post.jpg",
+        "mediaHint": "Um homem idoso ajoelhado numa costa rochosa de ilha ao amanhecer, diante de sete castiçais de ouro e de uma luz intensa.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu estava na ilha de Patmos por causa da palavra de Deus. Era o dia do Senhor, quando "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse1",
+            "value": "subitamente ouvi uma forte voz atrás de mim"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ap-01-1-20",
+          "ref": "Apocalipse 1.1–20",
+          "book": "ap",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.1.NVI"
+        },
+        "contextNote": "As sete estrelas são os anjos das sete igrejas, e os sete castiçais são as próprias igrejas (1.20).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap01-1",
+      "eraId": "ap_01",
+      "seriesTitle": "Apocalipse · As Sete Igrejas",
+      "nextLabel": "Ir para Ap 2",
+      "nextReelId": "reel-ap02-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_01/videos/ap01_apocalipse_1_reel.mp4",
+      "posterAsset": "assets/media/ap_01/ap01_apocalipse_1_post.jpg",
+      "mediaHint": "Um homem idoso ajoelhado numa costa rochosa de ilha ao amanhecer, diante de sete castiçais de ouro e de uma luz intensa.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu ouvi: Não tenha medo! Eu sou o primeiro e o último.",
+      "subtitle": "“Eu sou o Alfa e o Ômega” — Ap 1.8",
+      "ref": "Ap 1.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

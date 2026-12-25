@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo110": {
+      "word": "O Senhor disse ao meu Senhor",
+      "characterId": "davi",
+      "question": "Quem é o 'meu Senhor' de Davi?",
+      "characterAnswer": "Alguém acima de mim, o rei. Eu era rei e chamei outro de meu Senhor. Ele seria rei e sacerdote ao mesmo tempo, coisa que nenhum rei de Israel podia ser.",
+      "appNote": "O Sl 110 é o salmo mais citado no Novo Testamento. Jesus o usa em Mt 22.41–45; Pedro em At 2.34–35; Hebreus desenvolve o sacerdócio de Melquisedeque (Hb 5–7; Gn 14.18–20).",
+      "ref": "Sl 110 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_110",
+      "title": "Senta-te à Minha Direita",
+      "ref": "Sl 110.1–7",
+      "state": "playable",
+      "description": "Davi ouve o Senhor falar ao seu Senhor: sente-se à minha direita até que eu ponha os seus inimigos debaixo dos seus pés. Esse rei é também sacerdote para sempre, segundo a ordem de Melquisedeque. Ele reinará e julgará as nações.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_110": [
+      {
+        "id": "st-sl110-1",
+        "characterId": "davi",
+        "time": "Um Rei e Sacerdote",
+        "image": "assets/media/sl_110/sl110_salmo_110_post.jpg",
+        "mediaHint": "Um trono de luz à direita de outro trono maior no céu, com um sacerdote-rei sentado, e ao fundo a figura antiga de Melquisedeque oferecendo pão e vinho.",
+        "ref": "Sl 110.1–7 · ONBV",
+        "caption": "Eu ouvi o Senhor falar ao meu Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_110": [
+      {
+        "id": "post-sl110-salmo-110",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Um Rei e Sacerdote",
+        "ref": "Sl 110.1–7 · ONBV",
+        "badge": "Salmos 110 · Salmo de Davi · Para Sempre Sacerdote",
+        "image": "assets/media/sl_110/sl110_salmo_110_post.jpg",
+        "mediaHint": "Um trono de luz à direita de outro trono maior no céu, com um sacerdote-rei sentado, e ao fundo a figura antiga de Melquisedeque oferecendo pão e vinho.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1170,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo110",
+            "value": "O Senhor disse ao meu Senhor"
+          },
+          {
+            "type": "text",
+            "value": ": sente-se à minha direita, e eu porei os seus inimigos debaixo dos seus pés. O Senhor jurou e não voltará atrás: você é sacerdote para sempre, segundo a ordem de Melquisedeque."
+          }
+        ],
+        "verse": {
+          "id": "sl-110-1-7",
+          "ref": "Salmos 110.1–7",
+          "book": "sl",
+          "chapter": 110,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.110.NVI"
+        },
+        "contextNote": "Melquisedeque era rei de Salém e sacerdote do Deus Altíssimo nos dias de Abraão (Gn 14.18).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl110-1",
+      "eraId": "sl_110",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 111",
+      "nextReelId": "reel-sl111-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_110/videos/sl110_salmo_110_reel.mp4",
+      "posterAsset": "assets/media/sl_110/sl110_salmo_110_post.jpg",
+      "mediaHint": "Um trono de luz à direita de outro trono maior no céu, com um sacerdote-rei sentado, e ao fundo a figura antiga de Melquisedeque oferecendo pão e vinho.",
+      "durationLabel": "0:36",
+      "likes": 1000,
+      "caption": "Eu ouvi o Senhor dizer ao meu Senhor: sente-se à minha direita.",
+      "subtitle": "“O Senhor disse ao meu Senhor” — Sl 110.1",
+      "ref": "Sl 110.1–7 · ONBV",
+      "comments": []
+    }
+  ]
+}

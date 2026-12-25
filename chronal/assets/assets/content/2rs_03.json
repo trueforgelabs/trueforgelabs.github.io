@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "cavemCisternas": {
+      "word": "cavem muitas cisternas neste vale",
+      "characterId": "eliseu",
+      "question": "Por que cavar cisternas antes de a água chegar?",
+      "characterAnswer": "Porque a fé prepara o lugar para a promessa. O Senhor podia mandar água de qualquer jeito, mas pediu que os reis cavassem primeiro. Cada buraco no chão seco era um ato de confiança.",
+      "appNote": "A rebelião de Messa é mencionada fora da Bíblia na Estela de Messa (c. 840 a.C.), que cita o rei Onri e o nome do Senhor. Moabe pagava a Israel cem mil cordeiros por ano (2 Rs 3.4).",
+      "ref": "2 Rs 3.15–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_03",
+      "title": "Cisternas no Vale de Edom",
+      "ref": "2 Rs 3.1–27",
+      "state": "playable",
+      "description": "Messa, rei de Moabe, se rebela contra Israel. Jorão, Josafá de Judá e o rei de Edom marcham pelo deserto e ficam sem água. Eliseu pede um tocador de harpa e manda cavar cisternas no vale: sem chuva nem vento, o vale se enche de água. Os moabitas veem a água vermelha como sangue e atacam, mas são derrotados. Messa sacrifica o filho mais velho sobre o muro.",
+      "avatars": [
+        "eliseu"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_03": [
+      {
+        "id": "st-2rs03-1",
+        "characterId": "eliseu",
+        "time": "Deserto de Edom · Acampamento dos Três Reis",
+        "image": "assets/media/2rs_03/2rs03_vale_de_cisternas_post.jpg",
+        "mediaHint": "Um vale seco cheio de cisternas recém-cavadas se enchendo de água ao amanhecer, com o sol tingindo a água de vermelho e três estandartes de reis acampados ao redor.",
+        "ref": "2 Rs 3.1–27 · ONBV",
+        "caption": "Os três reis vieram até mim sem água para os homens e os animais. Eu disse: tragam-me um tocador de harpa. Enquanto ele tocava, o poder do Senhor veio sobre mim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_03": [
+      {
+        "id": "post-2rs03-vale-de-cisternas",
+        "type": "image",
+        "characterId": "eliseu",
+        "time": "Deserto de Edom · Acampamento dos Três Reis",
+        "ref": "2 Rs 3.1–27 · ONBV",
+        "badge": "2 Reis 3 · Deserto de Edom · Água sem Chuva",
+        "image": "assets/media/2rs_03/2rs03_vale_de_cisternas_post.jpg",
+        "mediaHint": "Um vale seco cheio de cisternas recém-cavadas se enchendo de água ao amanhecer, com o sol tingindo a água de vermelho e três estandartes de reis acampados ao redor.",
+        "featuredCharacters": [
+          "eliseu"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Se não fosse por respeito a Josafá, rei de Judá, eu nem olharia para o rei de Israel. Mas o Senhor mandou: "
+          },
+          {
+            "type": "term",
+            "key": "cavemCisternas",
+            "value": "cavem muitas cisternas neste vale"
+          },
+          {
+            "type": "text",
+            "value": ". Vocês não verão vento nem chuva, e mesmo assim este vale se encherá de água. Na manhã seguinte, a água chegou pelo caminho de Edom."
+          }
+        ],
+        "verse": {
+          "id": "2rs-03-1-27",
+          "ref": "2 Reis 3.1–27",
+          "book": "2rs",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.3.NVI"
+        },
+        "contextNote": "O sacrifício do filho do rei de Moabe sobre o muro provoca 'grande indignação contra Israel', e os aliados se retiram (2 Rs 3.27).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs03-1",
+      "eraId": "2rs_03",
+      "seriesTitle": "2 Reis · Elias e Eliseu",
+      "nextLabel": "Ir para 2 Rs 4",
+      "nextReelId": "reel-2rs04-1",
+      "characterId": "eliseu",
+      "videoAsset": "assets/media/2rs_03/videos/2rs03_vale_de_cisternas_reel.mp4",
+      "posterAsset": "assets/media/2rs_03/2rs03_vale_de_cisternas_post.jpg",
+      "mediaHint": "Um vale seco cheio de cisternas recém-cavadas se enchendo de água ao amanhecer, com o sol tingindo a água de vermelho e três estandartes de reis acampados ao redor.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Mandei cavar cisternas, e sem vento nem chuva o vale seco se encheu de água.",
+      "subtitle": "“este vale se encherá de água” — 2 Rs 3.17",
+      "ref": "2 Rs 3.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

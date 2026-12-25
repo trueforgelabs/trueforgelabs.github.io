@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "cadaUmAchava": {
+      "word": "cada um fazia o que achava que estava certo",
+      "characterId": "anciaos_israel",
+      "question": "Depois de tudo, que lição vocês tiraram desses anos?",
+      "characterAnswer": "Que um povo sem o Senhor no centro inventa soluções que geram nova violência. Juramos com pressa, como Jefté, e depois procuramos brechas. Precisamos de alguém que nos guie segundo a vontade de Deus — e não segundo o que cada um acha certo.",
+      "appNote": "Jz 21.25 encerra o livro com o refrão de Jz 17.6, preparando o anseio por um rei que ocupará 1 Samuel — e, na ordem cristã do cânon, a história de fidelidade de Rute, ambientada 'no tempo dos juízes' (Rt 1.1).",
+      "ref": "Jz 21.25 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_21",
+      "title": "Cada Um Fazia o que Achava Certo",
+      "ref": "Jz 21.1–25",
+      "state": "playable",
+      "description": "Israel chora em Betel por quase perder uma tribo. Para dar esposas aos seiscentos benjamitas sem quebrar o juramento de Mispá, os anciãos ferem Jabes-Gileade e depois mandam os benjamitas raptar moças nas festas de Siló. Cada um volta para sua herança.",
+      "avatars": [
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_21": [
+      {
+        "id": "st-jz21-1",
+        "characterId": "anciaos_israel",
+        "time": "Betel e Siló · Depois da Guerra",
+        "image": "assets/media/jz_21/jz21_sem_rei_silo_post.jpg",
+        "mediaHint": "Anciãos de Israel sentados diante do altar em Betel com o rosto entre as mãos, enquanto ao longe moças dançam nas vinhas de Siló durante a festa anual.",
+        "ref": "Jz 21.1–25 · ONBV",
+        "caption": "Acordamos cedo, construímos um altar em Betel e choramos alto: Senhor, por que falta hoje uma tribo em Israel? Nós mesmos juramos não dar nossas filhas a Benjamim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_21": [
+      {
+        "id": "post-jz21-sem-rei-silo",
+        "type": "image",
+        "characterId": "anciaos_israel",
+        "time": "Betel e Siló · Depois da Guerra",
+        "ref": "Jz 21.1–25 · ONBV",
+        "badge": "Juízes 21 · Siló · Um Povo sem Rei",
+        "image": "assets/media/jz_21/jz21_sem_rei_silo_post.jpg",
+        "mediaHint": "Anciãos de Israel sentados diante do altar em Betel com o rosto entre as mãos, enquanto ao longe moças dançam nas vinhas de Siló durante a festa anual.",
+        "featuredCharacters": [
+          "anciaos_israel"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Para salvar Benjamim sem quebrar o nosso juramento, encontramos saídas que hoje me envergonham: Jabes-Gileade e as moças de Siló. Cada um voltou para sua tribo e para sua herança. E repito o que todos nós sabemos: "
+          },
+          {
+            "type": "term",
+            "key": "cadaUmAchava",
+            "value": "cada um fazia o que achava que estava certo"
+          }
+        ],
+        "verse": {
+          "id": "jz-21-1-25",
+          "ref": "Juízes 21.1–25",
+          "book": "jz",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.21.NVI"
+        },
+        "contextNote": "As festas anuais de Siló (Jz 21.19) apontam para o santuário onde, em breve, Ana orará por um filho e Samuel crescerá diante do Senhor (1 Sm 1).",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "Os benjamitas fizeram como os anciãos sugeriram, voltaram à sua herança, reconstruíram as cidades e foram morar nelas."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz21-1",
+      "eraId": "jz_21",
+      "seriesTitle": "Tempo dos Juízes · Quando Não Havia Rei",
+      "nextLabel": "Voltar a Jz 1",
+      "nextReelId": "reel-jz01-1",
+      "characterId": "anciaos_israel",
+      "videoAsset": "assets/media/jz_21/videos/jz21_sem_rei_silo_reel.mp4",
+      "posterAsset": "assets/media/jz_21/jz21_sem_rei_silo_post.jpg",
+      "mediaHint": "Anciãos de Israel sentados diante do altar em Betel com o rosto entre as mãos, enquanto ao longe moças dançam nas vinhas de Siló durante a festa anual.",
+      "durationLabel": "0:35",
+      "likes": 951,
+      "caption": "Não temos rei em Israel, e cada um de nós faz o que acha certo. Até quando?",
+      "subtitle": "“Naquele tempo não havia rei em Israel. Cada um fazia o que achava que estava certo.” — Jz 21.25",
+      "ref": "Jz 21.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

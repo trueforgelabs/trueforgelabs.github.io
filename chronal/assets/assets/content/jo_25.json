@@ -1,0 +1,109 @@
+{
+  "characters": {},
+  "terms": {
+    "homemJusto": {
+      "word": "Como é que você pensa que o homem pode ser justo diante de Deus?",
+      "characterId": "bildade",
+      "question": "Por que o seu último discurso foi tão curto?",
+      "characterAnswer": "Eu fiquei sem argumentos. Repeti o que Elifaz já tinha dito: ninguém é puro diante de Deus. É verdade, mas eu não tinha mais nenhuma palavra que respondesse à dor de Jó.",
+      "appNote": "Bildade repete quase literalmente Elifaz (Jó 4.17; 15.14). O debate se esgota: Zofar nem chega a falar na terceira rodada.",
+      "ref": "Jó 25.1–6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_25",
+      "title": "Um Verme Diante de Deus",
+      "ref": "Jó 25.1–6",
+      "state": "playable",
+      "description": "No discurso mais curto do debate, Bildade fala da grandeza de Deus, que estabelece a paz nas alturas. Diante dele, nem a lua brilha e as estrelas não são puras. Quanto menos o homem, que não passa de um verme.",
+      "avatars": [
+        "bildade",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_25": [
+      {
+        "id": "st-jo25-1",
+        "characterId": "bildade",
+        "time": "Terceira Rodada · Bildade Fala",
+        "image": "assets/media/jo_25/jo25_um_verme_post.jpg",
+        "mediaHint": "Bildade olhando para a lua e as estrelas no céu noturno, com um pequeno verme na terra aos seus pés.",
+        "ref": "Jó 25.1–6 · ONBV",
+        "caption": "Eu lembrei a Jó: Deus é poderoso e temível; é ele quem estabelece a paz nas alturas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_25": [
+      {
+        "id": "post-jo25-um-verme",
+        "type": "image",
+        "characterId": "bildade",
+        "time": "Terceira Rodada · Bildade Fala",
+        "ref": "Jó 25.1–6 · ONBV",
+        "badge": "Jó 25 · Suá · O Último Discurso",
+        "image": "assets/media/jo_25/jo25_um_verme_post.jpg",
+        "mediaHint": "Bildade olhando para a lua e as estrelas no céu noturno, com um pequeno verme na terra aos seus pés.",
+        "featuredCharacters": [
+          "bildade"
+        ],
+        "likes": 1025,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quem pode contar os seus exércitos? Sobre quem não se levanta a sua luz? "
+          },
+          {
+            "type": "term",
+            "key": "homemJusto",
+            "value": "Como é que você pensa que o homem pode ser justo diante de Deus?"
+          },
+          {
+            "type": "text",
+            "value": " Pode um simples mortal deixar de ser culpado? Aos olhos dele nem a lua brilha, e as estrelas não são puras. Quanto menos o homem, um verme! Eu não tenho mais nada a dizer."
+          }
+        ],
+        "verse": {
+          "id": "jo-25-1-6",
+          "ref": "Jó 25.1–6",
+          "book": "jo",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.25.NVI"
+        },
+        "contextNote": "O discurso de Bildade tem apenas seis frases, o mais breve de todo o debate (Jó 25).",
+        "comments": [
+          {
+            "characterId": "jo",
+            "role": "Morador de Uz",
+            "text": "Que grande ajuda você me dá, quando estou fraco!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo25-1",
+      "eraId": "jo_25",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 26",
+      "nextReelId": "reel-jo26-1",
+      "characterId": "bildade",
+      "videoAsset": "assets/media/jo_25/videos/jo25_um_verme_reel.mp4",
+      "posterAsset": "assets/media/jo_25/jo25_um_verme_post.jpg",
+      "mediaHint": "Bildade olhando para a lua e as estrelas no céu noturno, com um pequeno verme na terra aos seus pés.",
+      "durationLabel": "0:31",
+      "likes": 1115,
+      "caption": "Eu disse: diante de Deus, o homem não passa de um verme. Depois fiquei sem palavras.",
+      "subtitle": "“Como é que você pensa que o homem pode ser justo diante de Deus?” — Jó 25.4",
+      "ref": "Jó 25.1–6 · ONBV",
+      "comments": []
+    }
+  ]
+}

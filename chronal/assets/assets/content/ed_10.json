@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "haEsperanca": {
+      "word": "ainda há esperança para Israel",
+      "characterId": "esdras",
+      "question": "Onde estava a esperança, depois de tanto pecado?",
+      "characterAnswer": "Na disposição de mudar. Secanias não negou o erro; reconheceu e propôs obedecer. A esperança não estava em sermos inocentes, mas em voltarmos para Deus com o coração sincero.",
+      "appNote": "O processo levou três meses, com juízes nomeados para cada caso (Ed 10.16–17). A lista final inclui até sacerdotes da família do sumo sacerdote Jesua (10.18).",
+      "ref": "Ed 10.1–12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ed_10",
+      "title": "Ainda Há Esperança",
+      "ref": "Ed 10.1–44",
+      "state": "playable",
+      "description": "Enquanto Esdras ora e chora, uma multidão se junta a ele. Secanias confessa o pecado e propõe um compromisso diante de Deus: ainda há esperança para Israel. O povo é convocado a Jerusalém e se reúne sob chuva forte diante do templo. Concordam em resolver cada caso com os juízes, e os nomes dos envolvidos são registrados.",
+      "avatars": [
+        "esdras"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ed_10": [
+      {
+        "id": "st-ed10-1",
+        "characterId": "esdras",
+        "time": "Praça do Templo · Chuva do Nono Mês",
+        "image": "assets/media/ed_10/ed10_ha_esperanca_post.jpg",
+        "mediaHint": "Uma multidão sentada na praça diante do templo sob uma chuva forte, tremendo de frio, enquanto Esdras de pé fala ao povo.",
+        "ref": "Ed 10.1–44 · ONBV",
+        "caption": "Uma grande multidão de homens, mulheres e crianças se ajuntou ao meu redor enquanto eu chorava diante do templo. Todos choravam comigo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ed_10": [
+      {
+        "id": "post-ed10-ha-esperanca",
+        "type": "image",
+        "characterId": "esdras",
+        "time": "Praça do Templo · Chuva do Nono Mês",
+        "ref": "Ed 10.1–44 · ONBV",
+        "badge": "Esdras 10 · Jerusalém · Esperança para Israel",
+        "image": "assets/media/ed_10/ed10_ha_esperanca_post.jpg",
+        "mediaHint": "Uma multidão sentada na praça diante do templo sob uma chuva forte, tremendo de frio, enquanto Esdras de pé fala ao povo.",
+        "featuredCharacters": [
+          "esdras"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Secanias, filho de Jeiel, me disse: pecamos contra o nosso Deus, mas "
+          },
+          {
+            "type": "term",
+            "key": "haEsperanca",
+            "value": "ainda há esperança para Israel"
+          },
+          {
+            "type": "text",
+            "value": ". Tenha coragem e mãos à obra! Três dias depois, todos estavam na praça do templo, tremendo por causa do assunto e da chuva. Responderam: faremos o que você disse."
+          }
+        ],
+        "verse": {
+          "id": "ed-10-1-44",
+          "ref": "Esdras 10.1–44",
+          "book": "ed",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 44,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZR.10.NVI"
+        },
+        "contextNote": "O povo pede que os casos sejam examinados com calma, cidade por cidade, porque eram muitos e chovia muito (Ed 10.13–14).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ed10-1",
+      "eraId": "ed_10",
+      "seriesTitle": "Esdras · O Escriba",
+      "nextLabel": "Voltar a Ed 1",
+      "nextReelId": "reel-ed01-1",
+      "characterId": "esdras",
+      "videoAsset": "assets/media/ed_10/videos/ed10_ha_esperanca_reel.mp4",
+      "posterAsset": "assets/media/ed_10/ed10_ha_esperanca_post.jpg",
+      "mediaHint": "Uma multidão sentada na praça diante do templo sob uma chuva forte, tremendo de frio, enquanto Esdras de pé fala ao povo.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Pecamos, mas ainda há esperança para Israel. Mãos à obra!",
+      "subtitle": "“há esperança para Israel” — Ed 10.2",
+      "ref": "Ed 10.1–44 · ONBV",
+      "comments": []
+    }
+  ]
+}

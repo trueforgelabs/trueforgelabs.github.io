@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "filipenses1": {
+      "word": "para mim, viver significa oportunidades para Cristo, e o morrer é melhor ainda!",
+      "characterId": "paulo",
+      "question": "Por que Paulo se alegrava preso?",
+      "characterAnswer": "Porque o evangelho estava avançando. Eu via irmãos ganhando coragem por causa da minha prisão e Cristo sendo pregado, por bons ou maus motivos. Isso bastava para eu me alegrar.",
+      "appNote": "Filipos era colônia romana na Macedônia; ali Paulo e Silas foram açoitados, presos e cantaram hinos à meia-noite (At 16.12, 23–25).",
+      "ref": "Fp 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "fp_01",
+      "title": "Viver É Cristo",
+      "ref": "Fp 1.1–30",
+      "state": "playable",
+      "description": "Paulo e Timóteo escrevem aos santos de Filipos. Paulo agradece com alegria pela ajuda deles no evangelho desde o primeiro dia e tem certeza de que Deus completará a boa obra que começou. Preso, ele conta que a prisão ajudou o evangelho: toda a guarda do palácio sabe por que ele está ali. Dividido entre viver e morrer, ele conclui que ficar é melhor para os irmãos.",
+      "avatars": [
+        "paulo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "fp_01": [
+      {
+        "id": "st-fp01-1",
+        "characterId": "paulo",
+        "time": "Na Prisão",
+        "image": "assets/media/fp_01/fp01_filipenses_1_post.jpg",
+        "mediaHint": "Um prisioneiro sorrindo enquanto conversa com soldados da guarda do palácio, com correntes nos pulsos.",
+        "ref": "Fp 1.1–30 · ONBV",
+        "caption": "Eu fiquei feliz até com a prisão."
+      }
+    ]
+  },
+  "postsByEra": {
+    "fp_01": [
+      {
+        "id": "post-fp01-filipenses-1",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Na Prisão",
+        "ref": "Fp 1.1–30 · ONBV",
+        "badge": "Filipenses 1 · Filipos · A Guarda do Palácio",
+        "image": "assets/media/fp_01/fp01_filipenses_1_post.jpg",
+        "mediaHint": "Um prisioneiro sorrindo enquanto conversa com soldados da guarda do palácio, com correntes nos pulsos.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Até os guardas do palácio sabiam por que eu estava preso. Eu escrevi aos amigos de Filipos: "
+          },
+          {
+            "type": "term",
+            "key": "filipenses1",
+            "value": "para mim, viver significa oportunidades para Cristo, e o morrer é melhor ainda!"
+          }
+        ],
+        "verse": {
+          "id": "fp-01-1-30",
+          "ref": "Filipenses 1.1–30",
+          "book": "fp",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PHP.1.NVI"
+        },
+        "contextNote": "1.6 expressa a certeza de que Deus terminará a boa obra que começou.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-fp01-1",
+      "eraId": "fp_01",
+      "seriesTitle": "Filipenses · A Alegria na Prisão",
+      "nextLabel": "Ir para Fp 2",
+      "nextReelId": "reel-fp02-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/fp_01/videos/fp01_filipenses_1_reel.mp4",
+      "posterAsset": "assets/media/fp_01/fp01_filipenses_1_post.jpg",
+      "mediaHint": "Um prisioneiro sorrindo enquanto conversa com soldados da guarda do palácio, com correntes nos pulsos.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu escrevi: viver significa oportunidades para Cristo.",
+      "subtitle": "“Deus, que começou a boa obra em vocês” — Fp 1.6",
+      "ref": "Fp 1.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

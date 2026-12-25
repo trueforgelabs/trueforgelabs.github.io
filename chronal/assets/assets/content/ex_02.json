@@ -1,0 +1,385 @@
+{
+  "characters": {
+    "coate": {
+      "id": "coate",
+      "name": "Coate",
+      "handle": "@coate",
+      "avatar": "assets/characters/coate/avatar.jpg",
+      "sheetAsset": "assets/characters/coate/sheet.jpg",
+      "status": "Clã levítico · Êx 6.16–18",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "ex_02",
+      "bio": "Filho de Levi e pai de Anrão. De sua descendência vieram os guardiões do santuário e os líderes da libertação do Egito.",
+      "lineage": "Filho de Levi · Pai de Anrão · Avô de Moisés, Miriã e Arão (Êx 6.16–20)"
+    },
+    "anrao": {
+      "id": "anrao",
+      "name": "Anrão",
+      "handle": "@anrao",
+      "avatar": "assets/characters/anrao/avatar.jpg",
+      "sheetAsset": "assets/characters/anrao/sheet.jpg",
+      "status": "Pai de Moisés · Êx 6.20",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "ex_02",
+      "bio": "Filho de Coate, da tribo de Levi, e esposo de Joquebede. Pai de Miriã, Arão e Moisés em meio à opressão no Egito.",
+      "lineage": "Filho de Coate · Esposo de Joquebede · Pai de Miriã, Arão e Moisés (Êx 6.18–20)"
+    },
+    "joquebede": {
+      "id": "joquebede",
+      "name": "Joquebede",
+      "handle": "@joquebede",
+      "avatar": "assets/characters/joquebede/avatar.jpg",
+      "sheetAsset": "assets/characters/joquebede/sheet.jpg",
+      "status": "Mãe corajosa · Êx 2; 6.20",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "ex_02",
+      "bio": "Da casa de Levi e esposa de Anrão. Escondeu o pequeno Moisés por três meses e o confiou ao cesto de papiro no Nilo com fé inabalável.",
+      "lineage": "Esposa de Anrão · Mãe de Miriã, Arão e Moisés (Êx 2.1–9; 6.20; Nm 26.59)"
+    },
+    "moises": {
+      "id": "moises",
+      "name": "Moisés",
+      "handle": "@moises",
+      "avatar": "assets/characters/moises/avatar.jpg",
+      "avatarsFrom": {
+        "ex_03": "assets/characters/moises/avatar_80.jpg"
+      },
+      "sheetAsset": "assets/characters/moises/sheet.jpg",
+      "status": "Resgatado das águas · Êx 2–40",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_02",
+      "bio": "Da tribo de Levi, salvo do rio Nilo num cesto de papiro, criado no palácio do Faraó e moldado por quarenta anos como pastor em Midiã. O profeta humilde chamado por Deus para libertar Israel e receber a Aliança no Sinai.",
+      "lineage": "Filho de Anrão e Joquebede · Tribo de Levi · Irmão de Miriã e Arão (Êx 2–40)"
+    },
+    "miria": {
+      "id": "miria",
+      "name": "Miriã",
+      "handle": "@miria",
+      "avatar": "assets/characters/miria/avatar.jpg",
+      "avatarsFrom": {
+        "ex_02": "assets/characters/miria/avatar_50.jpg",
+        "ex_03": "assets/characters/miria/avatar_90.jpg"
+      },
+      "sheetAsset": "assets/characters/miria/sheet.jpg",
+      "status": "Irmã vigilante · Êx 2; 15",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_02",
+      "bio": "Irmã mais velha de Moisés e Arão. Ainda menina, vigiou o cesto de papiro entre os juncos do Nilo e agiu com brilhante coragem para devolver o bebê aos braços da própria mãe; mais tarde liderou o cântico de vitória no Mar Vermelho.",
+      "lineage": "Filha de Anrão e Joquebede · Profetisa de Israel (Êx 2.4–8; 15.20–21)"
+    },
+    "filha_farao": {
+      "id": "filha_farao",
+      "name": "Filha do Faraó",
+      "handle": "@princesa.nilo",
+      "avatar": "assets/characters/filha_farao/avatar.jpg",
+      "sheetAsset": "assets/characters/filha_farao/sheet.jpg",
+      "status": "Princesa compassiva · Êx 2",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_02",
+      "bio": "Princesa do Egito que desafiou o decreto cruel do próprio pai ao sentir compaixão pelo choro de um bebê hebreu no cesto de papiro, adotando-o e dando-lhe o nome de Moisés.",
+      "lineage": "Casa real do Egito · Mãe adotiva de Moisés (Êx 2.5–10)"
+    },
+    "jetro": {
+      "id": "jetro",
+      "name": "Jetro",
+      "handle": "@jetro.midia",
+      "avatar": "assets/characters/jetro/avatar.jpg",
+      "sheetAsset": "assets/characters/jetro/sheet.jpg",
+      "status": "Sacerdote de Midiã · Êx 2–4; 18",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_02",
+      "bio": "Também chamado Reuel, sacerdote de Midiã e sogro sábio de Moisés. Acolheu o fugitivo do Egito em sua tenda, deu-lhe Zípora por esposa e mais tarde o aconselhou a organizar a justiça entre o povo.",
+      "lineage": "Sacerdote de Midiã · Pai de Zípora · Sogro de Moisés (Êx 2.18–21; 3.1; 18.1–27)"
+    },
+    "zipora": {
+      "id": "zipora",
+      "name": "Zípora",
+      "handle": "@zipora",
+      "avatar": "assets/characters/zipora/avatar.jpg",
+      "sheetAsset": "assets/characters/zipora/sheet.jpg",
+      "status": "Esposa de Moisés · Êx 2; 4; 18",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_02",
+      "bio": "Filha de Jetro de Midiã, pastora de ovelhas e mulher de ação decidida. Casou-se com Moisés no deserto, deu-lhe os filhos Gérson e Eliézer e agiu com firmeza para salvar a vida da família no retorno ao Egito.",
+      "lineage": "Filha de Jetro · Esposa de Moisés · Mãe de Gérson e Eliézer (Êx 2.21–22; 4.24–26; 18.2–4)"
+    },
+    "gerson_moises": {
+      "id": "gerson_moises",
+      "name": "Gérson",
+      "handle": "@gerson.moises",
+      "avatar": "assets/characters/gerson_moises/avatar.jpg",
+      "sheetAsset": "assets/characters/gerson_moises/sheet.jpg",
+      "status": "Primogênito de Moisés · Êx 2; 18",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_02",
+      "bio": "Filho mais velho de Moisés e Zípora, nascido em Midiã. Recebeu esse nome porque Moisés se sentia estrangeiro em terra estranha.",
+      "lineage": "Filho primogênito de Moisés e Zípora · Tribo de Levi (Êx 2.22; 18.3)"
+    }
+  },
+  "terms": {
+    "cestoArca": {
+      "word": "cesto de papiro vedado com betume",
+      "characterId": "miria",
+      "question": "Qual é o segredo da palavra hebraica usada para o “cesto” de Moisés?",
+      "characterAnswer": "Nossa mãe chamou aquele cestinho de papiro de *tevah* — o mesmo nome da grande Arca que salvou Noé nas águas do Dilúvio! Assim como a arca guardou a humanidade das águas, aquela pequena arca vedada com betume salvou o meu irmãozinho nas águas do Nilo!",
+      "appNote": "A palavra *tevah* aparece apenas duas vezes em toda a Bíblia: na Arca de Noé (Gn 6–9) e no cesto de Moisés (Êx 2.3–5). Um elo literário genial entre Gênesis e Êxodo!",
+      "ref": "Êx 2.3–5 · ONBV"
+    },
+    "nomeMoises": {
+      "word": "Moisés",
+      "characterId": "filha_farao",
+      "question": "O que significa o nome “Moisés” escolhido pela filha do Faraó?",
+      "characterAnswer": "Em egípcio lembra “filho/nascido” (como em Ramessés ou Tutmés), e em hebraico soa como “tirado/puxado das águas” — porque eu mesma o tirei das águas do Nilo! E décadas depois, aquele que foi tirado das águas tiraria um povo inteiro através das águas do Mar Vermelho.",
+      "appNote": "A princesa percebeu imediatamente que era um bebê hebreu (v. 6), mas teve compaixão — e ainda acabou pagando um salário à própria mãe biológica de Moisés para criá-lo!",
+      "ref": "Êx 2.6–10 · ONBV"
+    },
+    "deusOuviuGemido": {
+      "word": "Deus ouviu o gemido deles e lembrou-se da sua aliança",
+      "characterId": "criacao",
+      "question": "Por que os versículos finais de Êxodo 2 são tão importantes antes da Sarça Ardente?",
+      "characterAnswer": "Porque quatro verbos de ação aparecem em sequência poderosa: Deus OUVIU o gemido, LEMBROU-SE da aliança com Abraão, Isaque e Jacó, OLHOU para os israelitas e COMPREENDEU/CUIDOU deles! O silêncio de quatrocentos anos acaba exatamente aqui.",
+      "appNote": "Êxodo 2.23–25 faz a ponte direta entre a opressão no Egito e o chamado de Moisés no capítulo 3.",
+      "ref": "Êx 2.23–25 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_02",
+      "title": "O Cesto no Nilo · Moisés no Egito e em Midiã",
+      "ref": "Êx 2.1–25",
+      "state": "playable",
+      "description": "Salvo das águas do Nilo pela coragem da mãe, de Miriã e da filha do Faraó, Moisés cresce no palácio, defende um hebreu, foge para Midiã e constrói família enquanto Deus ouve o clamor de Israel.",
+      "avatars": [
+        "moises",
+        "miria",
+        "filha_farao",
+        "jetro",
+        "zipora"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_02": [
+      {
+        "id": "st-ex02-1",
+        "characterId": "miria",
+        "time": "Juncos do Nilo · Pequena arca",
+        "image": "assets/media/ex_02/ex02_cesto_nilo_post.jpg",
+        "mediaHint": "Margem luminosa do rio Nilo entre juncos verdes e flores de lótus: a filha do Faraó (aparência canônica) abrindo com ternura o pequeno cesto de papiro onde chora o bebê Moisés, enquanto a jovem Miriã (aparência canônica) observa atenta escondida entre os caniços.",
+        "ref": "Êx 2.1–10 · ONBV",
+        "caption": "Vigiei de longe o cesto do meu irmãozinho entre os juncos! Quando a filha do Faraó sentiu compaixão ao ouvi-lo chorar, corri oferecer uma ama hebreia — e trouxe o bebê de volta para os braços da nossa própria mãe!"
+      },
+      {
+        "id": "st-ex02-2",
+        "characterId": "moises",
+        "time": "Egito → Midiã · Fuga para o deserto",
+        "image": "assets/media/ex_02/ex02_poco_midia_post.jpg",
+        "mediaHint": "Poço de pedra no deserto ensolarado de Midiã: Moisés jovem (aparência canônica) defendendo as sete filhas de Jetro e tirando água para seus rebanhos enquanto Zípora (aparência canônica) o olha grata.",
+        "ref": "Êx 2.11–22 · ONBV",
+        "caption": "Tentei defender meu povo com minhas próprias forças e acabei fugindo para o deserto de Midiã. Num poço, ajudei as filhas de Jetro, casei-me com Zípora e chamei meu filho de Gérson: “sou estrangeiro em terra estranha.”"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_02": [
+      {
+        "id": "post-ex02-cesto-nilo",
+        "type": "image",
+        "characterId": "miria",
+        "time": "Margens do Nilo · A pequena arca",
+        "ref": "Êx 2.1–10 · ONBV",
+        "badge": "Êxodo 2 · Parte 1/3 · Tirado das águas",
+        "image": "assets/media/ex_02/ex02_cesto_nilo_post.jpg",
+        "mediaHint": "Manhã dourada nas margens do Nilo: a filha do Faraó (aparência canônica) segurando emocionada o recém-nascido Moisés retirado do cesto de papiro vedado com betume enquanto a jovem Miriã se aproxima corajosa.",
+        "featuredCharacters": [
+          "moises",
+          "miria",
+          "filha_farao"
+        ],
+        "likes": 1124,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de esconder meu irmãozinho por três meses, nossa mãe preparou um "
+          },
+          {
+            "type": "term",
+            "key": "cestoArca",
+            "value": "cesto de papiro vedado com betume"
+          },
+          {
+            "type": "text",
+            "value": " e o deixou entre os juncos do Nilo. Quando a "
+          },
+          {
+            "type": "mention",
+            "characterId": "filha_farao",
+            "value": "@princesa.nilo"
+          },
+          {
+            "type": "text",
+            "value": " o encontrou chorando e sentiu compaixão, corri até ela — e a princesa acabou pagando à nossa própria mãe para amamentar e criar "
+          },
+          {
+            "type": "term",
+            "key": "nomeMoises",
+            "value": "Moisés"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "ex-2-1-10",
+          "ref": "Êxodo 2.1–10",
+          "book": "ex",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.2.NVI"
+        },
+        "contextNote": "Que obra-prima da ironia divina: o próprio palácio do Faraó que decretou a morte dos meninos hebreus acaba sustentando, educando e protegendo o futuro libertador de Israel!",
+        "comments": []
+      },
+      {
+        "id": "post-ex02-fuga-midia",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Egito → Poço de Midiã · Quarenta anos de deserto",
+        "ref": "Êx 2.11–22 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · Do palácio ao poço",
+        "image": "assets/media/ex_02/ex02_poco_midia_post.jpg",
+        "mediaHint": "Poço ensolarado em Midiã: Moisés (aparência canônica, deixando as roupas egípcias pela simplicidade do deserto) conversando acolhido na tenda de Jetro (aparência canônica) e Zípora (aparência canônica).",
+        "featuredCharacters": [
+          "moises",
+          "jetro",
+          "zipora"
+        ],
+        "likes": 785,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No palácio eu achei que poderia libertar meus irmãos pela espada — e fracassei. Em Midiã, acolhido por "
+          },
+          {
+            "type": "mention",
+            "characterId": "jetro",
+            "value": "@jetro.midia"
+          },
+          {
+            "type": "text",
+            "value": " e casado com "
+          },
+          {
+            "type": "mention",
+            "characterId": "zipora",
+            "value": "@zipora"
+          },
+          {
+            "type": "text",
+            "value": ", Deus me moldaria no silêncio do deserto por quarenta anos."
+          }
+        ],
+        "verse": {
+          "id": "ex-2-11-22",
+          "ref": "Êxodo 2.11–22",
+          "book": "ex",
+          "chapter": 2,
+          "fromVerse": 11,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.2.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare no padrão bíblico do encontro no poço (como Rebeca em Gn 24 e Raquel em Gn 29): Moisés começa em Midiã sua escola de humildade como pastor de ovelhas.",
+        "comments": [
+          {
+            "characterId": "moises",
+            "role": "Impulso e exílio (Êx 2.11–15)",
+            "text": "Já adulto, fui ver o sofrimento dos meus irmãos hebreus. Ao ver um egípcio espancando um hebreu, intervim com violência, matei o agressor e o escondi na areia. Quando o caso se espalhou e o faraó quis me matar, fugi sozinho para Midiã.",
+            "replies": [
+              {
+                "characterId": "zipora",
+                "role": "Defesa junto ao poço (Êx 2.16–20)",
+                "text": "Pastores brutos tentaram expulsar a mim e às minhas seis irmãs do poço, mas aquele egípcio corajoso nos defendeu e ainda tirou água para todo o rebanho! Meu pai Jetro mandou chamá-lo na hora para comer pão conosco."
+              },
+              {
+                "characterId": "jetro",
+                "role": "Um novo lar em Midiã (Êx 2.21–22)",
+                "text": "Moisés concordou em morar conosco, dei-lhe minha filha Zípora por esposa, e quando nasceu o primeiro filho ele o chamou Gérson — pois disse: “Tornei-me estrangeiro em terra estranha.”"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-ex02-clamor-ouvido",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Egito → Céus · O clamor sobe a Deus",
+        "ref": "Êx 2.23–25 · ONBV",
+        "badge": "Êxodo 2 · Parte 3/3 · Deus lembra a aliança",
+        "image": "assets/media/ex_02/ex02_clamor_egito_post.jpg",
+        "mediaHint": "Noite estrelada sobre as casas humildes de Gósen: famílias israelitas erguendo as mãos em clamor silencioso enquanto um primeiro clarão dourado de esperança desponta no horizonte distante do Sinai.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 890,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Muito tempo depois, o antigo rei do Egito morreu, mas a escravidão continuou amarga. Os israelitas gemeram sob o peso da servidão, o clamor subiu até Deus — e "
+          },
+          {
+            "type": "term",
+            "key": "deusOuviuGemido",
+            "value": "Deus ouviu o gemido deles e lembrou-se da sua aliança"
+          },
+          {
+            "type": "text",
+            "value": " com Abraão, Isaque e Jacó!"
+          }
+        ],
+        "verse": {
+          "id": "ex-2-23-25",
+          "ref": "Êxodo 2.23–25",
+          "book": "ex",
+          "chapter": 2,
+          "fromVerse": 23,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.2.NVI"
+        },
+        "contextNote": "Estes três versículos são a dobradiça teológica de todo o Êxodo: Deus não liberta Israel por mérito deles, mas por pura fidelidade à aliança de amor firmada com Abraão, Isaque e Jacó em Gênesis.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex02-1",
+      "eraId": "ex_02",
+      "seriesTitle": "Moisés · A Pequena Arca no Nilo",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex02-1",
+      "characterId": "miria",
+      "videoAsset": "assets/media/ex_02/videos/ex02_cesto_nilo.mp4",
+      "posterAsset": "assets/media/ex_02/ex02_cesto_nilo_post.jpg",
+      "mediaHint": "Vídeo animado: o cesto de papiro flutuando suavemente entre os juncos dourados do Nilo sob o olhar atento de Miriã até ser acolhido nos braços da filha do Faraó.",
+      "durationLabel": "0:12",
+      "likes": 1080,
+      "caption": "Uma pequena arca de papiro no Nilo, uma irmã vigilante e a compaixão inesperada que salvou Moisés.",
+      "subtitle": "“Chamou-o Moisés, dizendo: Das águas o tirei.” — Êx 2.10",
+      "ref": "Êx 2.1–10 · ONBV",
+      "comments": []
+    }
+  ]
+}

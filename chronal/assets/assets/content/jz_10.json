@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "naoPodeConter": {
+      "word": "já não pôde mais conter a sua compaixão",
+      "characterId": "anciaos_israel",
+      "question": "Se o Senhor disse que não os livraria mais, por que mudou?",
+      "characterAnswer": "Não foram as nossas palavras que O moveram, porque palavras nós já tínhamos dito tantas vezes! Foi quando de fato jogamos os deuses estrangeiros fora e voltamos a servi-Lo. A nossa angústia tocou o coração d'Ele.",
+      "appNote": "Jz 10.16 é uma das expressões mais fortes da compaixão divina no livro: literalmente, 'a alma dele se encurtou' diante da miséria de Israel.",
+      "ref": "Jz 10.15–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_10",
+      "title": "Tola, Jair e o Clamor de Israel",
+      "ref": "Jz 10.1–18",
+      "state": "playable",
+      "description": "Tola e Jair julgam Israel por 45 anos. Depois, Israel serve aos deuses de todos os povos vizinhos e é esmagado por filisteus e amonitas por dezoito anos. O povo clama, o Senhor recusa a princípio, mas quando os deuses estrangeiros são lançados fora, Ele não suporta mais o sofrimento de Israel.",
+      "avatars": [
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_10": [
+      {
+        "id": "st-jz10-1",
+        "characterId": "anciaos_israel",
+        "time": "Mispá de Gileade · Diante do Exército de Amom",
+        "image": "assets/media/jz_10/jz10_clamor_israel_post.jpg",
+        "mediaHint": "Israelitas despedaçando e jogando fora ídolos estrangeiros numa colina de Gileade, com o acampamento amonita fumegando no horizonte.",
+        "ref": "Jz 10.1–18 · ONBV",
+        "caption": "Clamamos: 'Pecamos contra o Senhor!'. E Ele nos respondeu: clamem aos deuses que vocês escolheram. Então jogamos fora todos os ídolos e passamos a servir somente a Ele."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_10": [
+      {
+        "id": "post-jz10-clamor-israel",
+        "type": "image",
+        "characterId": "anciaos_israel",
+        "time": "Mispá de Gileade · Diante do Exército de Amom",
+        "ref": "Jz 10.1–18 · ONBV",
+        "badge": "Juízes 10 · Dezoito Anos de Opressão · O Clamor",
+        "image": "assets/media/jz_10/jz10_clamor_israel_post.jpg",
+        "mediaHint": "Israelitas despedaçando e jogando fora ídolos estrangeiros numa colina de Gileade, com o acampamento amonita fumegando no horizonte.",
+        "featuredCharacters": [
+          "anciaos_israel"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Servimos aos baalins, aos deuses de Sidom, de Moabe, de Amom e dos filisteus — e eles não nos salvaram. Hoje jogamos todos fora e dissemos: faça conosco o que achar melhor, mas livra-nos só mais esta vez! E vimos que o Senhor "
+          },
+          {
+            "type": "term",
+            "key": "naoPodeConter",
+            "value": "já não pôde mais conter a sua compaixão"
+          }
+        ],
+        "verse": {
+          "id": "jz-10-1-18",
+          "ref": "Juízes 10.1–18",
+          "book": "jz",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.10.NVI"
+        },
+        "contextNote": "Os 'juízes menores' Tola (Issacar) e Jair (Gileade, com trinta filhos montados em trinta jumentos) marcam períodos de estabilidade sem relatos de batalha (Jz 10.1–5).",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "Os amonitas acamparam em Gileade, e Israel em Mispá. Os chefes de Gileade perguntavam: quem vai começar a luta contra Amom? Esse será o chefe de todos nós."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz10-1",
+      "eraId": "jz_10",
+      "seriesTitle": "Tempo dos Juízes · Gileade em Perigo",
+      "nextLabel": "Ir para Jz 11",
+      "nextReelId": "reel-jz11-1",
+      "characterId": "anciaos_israel",
+      "videoAsset": "assets/media/jz_10/videos/jz10_clamor_israel_reel.mp4",
+      "posterAsset": "assets/media/jz_10/jz10_clamor_israel_post.jpg",
+      "mediaHint": "Israelitas despedaçando e jogando fora ídolos estrangeiros numa colina de Gileade, com o acampamento amonita fumegando no horizonte.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Jogamos fora os ídolos e esperamos. Quem vai nos liderar contra Amom?",
+      "subtitle": "“E o Senhor já não pôde mais conter a sua compaixão por causa da angústia de Israel!” — Jz 10.16",
+      "ref": "Jz 10.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

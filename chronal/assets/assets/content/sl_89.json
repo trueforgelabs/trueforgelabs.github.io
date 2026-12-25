@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "eta": {
+      "id": "eta",
+      "name": "Etã",
+      "handle": "@eta.ezraita",
+      "avatar": "assets/characters/eta/avatar.jpg",
+      "sheetAsset": "assets/characters/eta/sheet.jpg",
+      "status": "Cantarei para sempre o amor do Senhor",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "sl_89",
+      "bio": "Ezraíta, sábio dos dias de Salomão. Cantei a aliança que o Senhor fez com Davi e perguntei, quando a coroa caiu no chão: onde está o seu amor de antes?",
+      "lineage": "Ezraíta"
+    }
+  },
+  "terms": {
+    "salmo89": {
+      "word": "Ó Senhor, onde está o seu antigo amor, que com fidelidade jurou a Davi?",
+      "characterId": "eta",
+      "question": "Você duvidou da aliança?",
+      "characterAnswer": "Eu cantei a aliança primeiro, com toda a força. Depois apresentei a Deus a dor de ver o trono caído. Eu não desisti da promessa; cobrei a promessa de quem a fez.",
+      "appNote": "A aliança com Davi está em 2 Sm 7.12–16. Etã, o ezraíta, é citado entre os sábios em 1 Rs 4.31. O versículo 52 encerra o Terceiro Livro dos Salmos.",
+      "ref": "Sl 89 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_89",
+      "title": "Onde Está o Teu Amor?",
+      "ref": "Sl 89.1–52",
+      "state": "playable",
+      "description": "Etã canta o amor fiel do Senhor e a aliança feita com Davi: o seu trono seria firme para sempre. Mas agora a coroa foi jogada no chão, as muralhas derrubadas e o rei humilhado. Ele pergunta onde está o amor de antes. O Terceiro Livro termina com 'amém e amém'.",
+      "avatars": [
+        "eta",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_89": [
+      {
+        "id": "st-sl89-1",
+        "characterId": "eta",
+        "time": "A Coroa no Chão",
+        "image": "assets/media/sl_89/sl89_salmo_89_post.jpg",
+        "mediaHint": "Uma coroa real caída na lama diante de muralhas derrubadas, enquanto um cantor com uma harpa olha para o céu ao entardecer.",
+        "ref": "Sl 89.1–52 · ONBV",
+        "caption": "Eu cantarei para sempre o grande amor do Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_89": [
+      {
+        "id": "post-sl89-salmo-89",
+        "type": "image",
+        "characterId": "eta",
+        "time": "A Coroa no Chão",
+        "ref": "Sl 89.1–52 · ONBV",
+        "badge": "Salmos 89 · Poema de Etã · A Aliança com Davi",
+        "image": "assets/media/sl_89/sl89_salmo_89_post.jpg",
+        "mediaHint": "Uma coroa real caída na lama diante de muralhas derrubadas, enquanto um cantor com uma harpa olha para o céu ao entardecer.",
+        "featuredCharacters": [
+          "eta"
+        ],
+        "likes": 993,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor disse: fiz uma aliança com Davi, meu servo; o seu trono durará para sempre. Mas agora a coroa do rei foi jogada na lama. "
+          },
+          {
+            "type": "term",
+            "key": "salmo89",
+            "value": "Ó Senhor, onde está o seu antigo amor, que com fidelidade jurou a Davi?"
+          },
+          {
+            "type": "text",
+            "value": " Mesmo assim, bendito seja o Senhor para sempre! Amém e amém!"
+          }
+        ],
+        "verse": {
+          "id": "sl-89-1-52",
+          "ref": "Salmos 89.1–52",
+          "book": "sl",
+          "chapter": 89,
+          "fromVerse": 1,
+          "toVerse": 52,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.89.NVI"
+        },
+        "contextNote": "O Terceiro Livro dos Salmos (73–89) termina com 'Amém e amém!' (Sl 89.52).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl89-1",
+      "eraId": "sl_89",
+      "seriesTitle": "Salmos · Terceiro Livro",
+      "nextLabel": "Ir para Sl 90",
+      "nextReelId": "reel-sl90-1",
+      "characterId": "eta",
+      "videoAsset": "assets/media/sl_89/videos/sl89_salmo_89_reel.mp4",
+      "posterAsset": "assets/media/sl_89/sl89_salmo_89_post.jpg",
+      "mediaHint": "Uma coroa real caída na lama diante de muralhas derrubadas, enquanto um cantor com uma harpa olha para o céu ao entardecer.",
+      "durationLabel": "0:31",
+      "likes": 739,
+      "caption": "Eu cantei a aliança com Davi e perguntei: onde está o seu amor de antes?",
+      "subtitle": "“Ó Senhor, onde está o seu antigo amor, que com fidelidade jurou a Davi?” — Sl 89.49",
+      "ref": "Sl 89.1–52 · ONBV",
+      "comments": []
+    }
+  ]
+}

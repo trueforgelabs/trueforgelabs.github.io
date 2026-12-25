@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo48": {
+      "word": "Vejam como é belo o seu santo monte Sião",
+      "characterId": "coraitas",
+      "question": "Por que contar as torres?",
+      "characterAnswer": "Para guardar na memória o que Deus fez e passar adiante. Nós contávamos as torres para que os nossos filhos soubessem quem defendia a cidade.",
+      "appNote": "Jesus chama Jerusalém de 'cidade do grande Rei' (Mt 5.35), ecoando 48.2. Muitos ligam o salmo ao livramento de Jerusalém no tempo de Ezequias (2 Rs 19.35–36).",
+      "ref": "Sl 48 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_48",
+      "title": "A Cidade do Grande Rei",
+      "ref": "Sl 48.1–14",
+      "state": "playable",
+      "description": "O Senhor é grande na sua cidade, o monte Sião, alegria de toda a terra. Reis se reuniram contra ela, viram-na e fugiram apavorados. O povo medita no amor de Deus dentro do templo e é convidado a percorrer Sião e contar as suas torres.",
+      "avatars": [
+        "coraitas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_48": [
+      {
+        "id": "st-sl48-1",
+        "characterId": "coraitas",
+        "time": "Ao Redor de Sião",
+        "image": "assets/media/sl_48/sl48_salmo_48_post.jpg",
+        "mediaHint": "Peregrinos caminhando ao redor das muralhas de Jerusalém, contando as torres, sob um céu azul com o templo no alto.",
+        "ref": "Sl 48.1–14 · ONBV",
+        "caption": "Nós pensamos no seu amor, ó Deus, dentro do seu templo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_48": [
+      {
+        "id": "post-sl48-salmo-48",
+        "type": "image",
+        "characterId": "coraitas",
+        "time": "Ao Redor de Sião",
+        "ref": "Sl 48.1–14 · ONBV",
+        "badge": "Salmos 48 · Salmo dos Coraítas · Sião, Alegria da Terra",
+        "image": "assets/media/sl_48/sl48_salmo_48_post.jpg",
+        "mediaHint": "Peregrinos caminhando ao redor das muralhas de Jerusalém, contando as torres, sob um céu azul com o templo no alto.",
+        "featuredCharacters": [
+          "coraitas"
+        ],
+        "likes": 1276,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor é grande e digno de louvor na cidade do nosso Deus. "
+          },
+          {
+            "type": "term",
+            "key": "salmo48",
+            "value": "Vejam como é belo o seu santo monte Sião"
+          },
+          {
+            "type": "text",
+            "value": "! Reis se uniram contra ela, olharam e fugiram. Andem ao redor de Sião e contem as suas torres, para contar aos que virão: este Deus é o nosso Deus."
+          }
+        ],
+        "verse": {
+          "id": "sl-48-1-14",
+          "ref": "Salmos 48.1–14",
+          "book": "sl",
+          "chapter": 48,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.48.NVI"
+        },
+        "contextNote": "O salmo termina dizendo que este Deus é o nosso guia eterno (Sl 48.14).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl48-1",
+      "eraId": "sl_48",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 49",
+      "nextReelId": "reel-sl49-1",
+      "characterId": "coraitas",
+      "videoAsset": "assets/media/sl_48/videos/sl48_salmo_48_reel.mp4",
+      "posterAsset": "assets/media/sl_48/sl48_salmo_48_post.jpg",
+      "mediaHint": "Peregrinos caminhando ao redor das muralhas de Jerusalém, contando as torres, sob um céu azul com o templo no alto.",
+      "durationLabel": "0:30",
+      "likes": 858,
+      "caption": "Andem ao redor de Sião e contem as torres. Nós contamos a quem virá.",
+      "subtitle": "“Vejam como é belo o seu santo monte Sião” — Sl 48.2",
+      "ref": "Sl 48.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

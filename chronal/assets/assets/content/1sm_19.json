@@ -1,0 +1,127 @@
+{
+  "characters": {},
+  "terms": {
+    "idoloNaCama": {
+      "word": "ídolo",
+      "characterId": "mical",
+      "question": "Por que havia um ídolo doméstico na casa de vocês?",
+      "characterAnswer": "Era um terafim, uma imagem do lar, do tamanho de um homem deitado. Coloquei na cama e cobri com uma capa para ganhar tempo. Os soldados só descobriram quando abriram as cobertas, e Davi já estava longe.",
+      "appNote": "O terafim (ídolo doméstico) também aparece quando Raquel o rouba de Labão (Gn 31.19, 34). Sua presença na casa de Davi revela práticas religiosas ainda misturadas.",
+      "ref": "1 Sm 19.13–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_19",
+      "title": "Mical Desce Davi pela Janela",
+      "ref": "1 Sm 19.1–24",
+      "state": "playable",
+      "description": "Jônatas defende Davi diante de Saul, mas o rei volta a atirar a lança. Mical ajuda Davi a fugir pela janela e coloca um ídolo na cama. Davi foge para Samuel em Ramá, e os mensageiros de Saul — e o próprio Saul — profetizam ao chegar a Naiote.",
+      "avatars": [
+        "mical",
+        "davi",
+        "saul",
+        "samuel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_19": [
+      {
+        "id": "st-1sm19-1",
+        "characterId": "mical",
+        "time": "Casa de Davi · Noite em Gibeá",
+        "image": "assets/media/1sm_19/1sm19_fuga_janela_post.jpg",
+        "mediaHint": "Mical segurando uma corda enquanto Davi desce por uma janela no muro da casa à luz da lua, com soldados de Saul vigiando a porta da frente.",
+        "ref": "1 Sm 19.1–24 · ONBV",
+        "caption": "Avisei Davi: se você não fugir esta noite, amanhã estará morto. Os homens do meu pai já cercavam a casa."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_19": [
+      {
+        "id": "post-1sm19-fuga-janela",
+        "type": "image",
+        "characterId": "mical",
+        "time": "Casa de Davi · Noite em Gibeá",
+        "ref": "1 Sm 19.1–24 · ONBV",
+        "badge": "1 Samuel 19 · Gibeá · A Fuga pela Janela",
+        "image": "assets/media/1sm_19/1sm19_fuga_janela_post.jpg",
+        "mediaHint": "Mical segurando uma corda enquanto Davi desce por uma janela no muro da casa à luz da lua, com soldados de Saul vigiando a porta da frente.",
+        "featuredCharacters": [
+          "mical",
+          "davi",
+          "saul"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Desci "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " pela janela, deitei um "
+          },
+          {
+            "type": "term",
+            "key": "idoloNaCama",
+            "value": "ídolo"
+          },
+          {
+            "type": "text",
+            "value": " com pelos de cabra na cabeceira e disse aos mensageiros que ele estava doente. Quando meu pai descobriu, me perguntou por que eu o enganei. Eu disse que Davi me ameaçou. Menti para salvar meu marido."
+          }
+        ],
+        "verse": {
+          "id": "1sm-19-1-24",
+          "ref": "1 Samuel 19.1–24",
+          "book": "1sm",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.19.NVI"
+        },
+        "contextNote": "Em Naiote de Ramá, até Saul profetiza deitado o dia e a noite inteira, o que dá origem ao provérbio: 'Saul também está entre os profetas?' (1 Sm 19.24).",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Fugitivo",
+            "text": "Fugi até Ramá e contei a Samuel tudo o que Saul fez comigo."
+          },
+          {
+            "characterId": "saul",
+            "role": "Rei de Israel",
+            "text": "Por que você me enganou assim e deixou fugir o meu inimigo?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm19-1",
+      "eraId": "1sm_19",
+      "seriesTitle": "1 Samuel · Davi, Golias e Jônatas",
+      "nextLabel": "Ir para 1 Sm 20",
+      "nextReelId": "reel-1sm20-1",
+      "characterId": "mical",
+      "videoAsset": "assets/media/1sm_19/videos/1sm19_fuga_janela_reel.mp4",
+      "posterAsset": "assets/media/1sm_19/1sm19_fuga_janela_post.jpg",
+      "mediaHint": "Mical segurando uma corda enquanto Davi desce por uma janela no muro da casa à luz da lua, com soldados de Saul vigiando a porta da frente.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "Uma corda, uma janela e uma esposa corajosa: assim Davi escapou da lança de Saul.",
+      "subtitle": "“Então ela ajudou Davi a descer por uma janela, e de lá ele correu e escapou.” — 1 Sm 19.12",
+      "ref": "1 Sm 19.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

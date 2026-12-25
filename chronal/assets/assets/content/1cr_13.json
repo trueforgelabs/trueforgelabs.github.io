@@ -1,0 +1,162 @@
+{
+  "characters": {
+    "uza": {
+      "id": "uza",
+      "name": "Uzá",
+      "handle": "@uza.carro",
+      "avatar": "assets/characters/uza/avatar.jpg",
+      "sheetAsset": "assets/characters/uza/sheet.jpg",
+      "status": "Estendi a mão para a arca",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "1cr_13",
+      "bio": "Filho de Abinadabe. A arca de Deus ficou anos na casa da minha família em Quiriate-Jearim. Guiei os bois do carro novo que a levava para Jerusalém.",
+      "lineage": "Casa de Abinadabe"
+    },
+    "obede_edom": {
+      "id": "obede_edom",
+      "name": "Obede-Edom",
+      "handle": "@obede.edom",
+      "avatar": "assets/characters/obede_edom/avatar.jpg",
+      "sheetAsset": "assets/characters/obede_edom/sheet.jpg",
+      "status": "A arca na minha casa",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1cr_13",
+      "bio": "Levita de Gate. A arca de Deus ficou três meses na minha casa, e o Senhor abençoou a minha família e tudo o que eu tinha. Depois, meus filhos e eu servimos como guardas das portas.",
+      "lineage": "Levita · Guardas das portas"
+    }
+  },
+  "terms": {
+    "perezUza": {
+      "word": "Perez-Uzá",
+      "characterId": "davi",
+      "question": "Por que Uzá morreu por tentar proteger a arca?",
+      "characterAnswer": "Porque nós a carregamos do nosso jeito, num carro novo, como os filisteus fizeram. A Lei mandava que os levitas a levassem nos ombros. A boa intenção não apagou a desobediência.",
+      "appNote": "Perez-Uzá significa 'irrupção contra Uzá'. A Lei mandava que os coatitas carregassem os objetos sagrados com varas e sem tocá-los (Nm 4.15; 7.9). Relato paralelo em 2 Sm 6.1–11.",
+      "ref": "1 Cr 13.9–11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_13",
+      "title": "Perez-Uzá",
+      "ref": "1 Cr 13.1–14",
+      "state": "playable",
+      "description": "Davi consulta os líderes e decide trazer a arca de Quiriate-Jearim. A arca vem num carro novo, guiado por Uzá e Aiô, com grande festa. Na eira de Quidom, os bois tropeçam, Uzá estende a mão para segurar a arca e morre. Davi, com medo, deixa a arca na casa de Obede-Edom, que é abençoada por três meses.",
+      "avatars": [
+        "davi",
+        "uza",
+        "obede_edom"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_13": [
+      {
+        "id": "st-1cr13-1",
+        "characterId": "davi",
+        "time": "Eira de Quidom · Caminho para Jerusalém",
+        "image": "assets/media/1cr_13/1cr13_perez_uza_post.jpg",
+        "mediaHint": "A arca da aliança num carro novo de bois que tropeçam numa eira, e Uzá estendendo a mão para segurá-la, enquanto a procissão com harpas e címbalos para assustada.",
+        "ref": "1 Cr 13.1–14 · ONBV",
+        "caption": "Eu disse ao povo: vamos trazer de volta a arca do nosso Deus. Desde que Saul se tornou rei, nós a esquecemos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_13": [
+      {
+        "id": "post-1cr13-perez-uza",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Eira de Quidom · Caminho para Jerusalém",
+        "ref": "1 Cr 13.1–14 · ONBV",
+        "badge": "1 Crônicas 13 · Quidom · A Arca e a Santidade de Deus",
+        "image": "assets/media/1cr_13/1cr13_perez_uza_post.jpg",
+        "mediaHint": "A arca da aliança num carro novo de bois que tropeçam numa eira, e Uzá estendendo a mão para segurá-la, enquanto a procissão com harpas e címbalos para assustada.",
+        "featuredCharacters": [
+          "davi",
+          "uza",
+          "obede_edom"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Íamos dançando diante de Deus com harpas, tamborins e címbalos. Na eira de Quidom, os bois tropeçaram, e "
+          },
+          {
+            "type": "mention",
+            "characterId": "uza",
+            "value": "@uza.carro"
+          },
+          {
+            "type": "text",
+            "value": " estendeu a mão para segurar a arca. O Senhor o feriu ali mesmo. Fiquei triste e com medo, e chamei o lugar de "
+          },
+          {
+            "type": "term",
+            "key": "perezUza",
+            "value": "Perez-Uzá"
+          },
+          {
+            "type": "text",
+            "value": ". Levei a arca para a casa de "
+          },
+          {
+            "type": "mention",
+            "characterId": "obede_edom",
+            "value": "@obede.edom"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1cr-13-1-14",
+          "ref": "1 Crônicas 13.1–14",
+          "book": "1cr",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.13.NVI"
+        },
+        "contextNote": "A arca fica três meses na casa de Obede-Edom, e o Senhor abençoa a família dele e tudo o que ele tem (1 Cr 13.14).",
+        "comments": [
+          {
+            "characterId": "obede_edom",
+            "role": "Levita de Gate",
+            "text": "Em três meses, a bênção do Senhor encheu a minha casa."
+          },
+          {
+            "characterId": "uza",
+            "role": "Filho de Abinadabe",
+            "text": "A arca esteve tantos anos na casa do meu pai. Só quis impedir que ela caísse."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr13-1",
+      "eraId": "1cr_13",
+      "seriesTitle": "1 Crônicas · A Arca",
+      "nextLabel": "Ir para 1 Cr 14",
+      "nextReelId": "reel-1cr14-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1cr_13/videos/1cr13_perez_uza_reel.mp4",
+      "posterAsset": "assets/media/1cr_13/1cr13_perez_uza_post.jpg",
+      "mediaHint": "A arca da aliança num carro novo de bois que tropeçam numa eira, e Uzá estendendo a mão para segurá-la, enquanto a procissão com harpas e címbalos para assustada.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Uzá estendeu a mão para segurar a arca, e a nossa festa virou silêncio.",
+      "subtitle": "“o Senhor abençoou Obede-Edom” — 1 Cr 13.14",
+      "ref": "1 Cr 13.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

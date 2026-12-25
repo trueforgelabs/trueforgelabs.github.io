@@ -1,0 +1,129 @@
+{
+  "characters": {},
+  "terms": {
+    "suplicaPisga": {
+      "word": "sobe ao cume do Pisga e contempla com os teus olhos",
+      "characterId": "moises",
+      "question": "Não doeu no seu coração ouvir 'não' depois de liderar Israel por quarenta anos no deserto?",
+      "characterAnswer": "Doeu muito — não escondo de vocês! Eu sonhei com aquela terra boa e com o Líbano desde o dia da sarça ardente. Mas quando o Senhor me disse 'basta, não me fales mais nisso; sobe ao Pisga, olha para o oeste, norte, sul e leste, e fortalece a Josué', encontrei paz: a promessa é maior do que eu, e Deus vai cumpri-la nas mãos da nova geração!",
+      "appNote": "A transparência de Moisés em Dt 3.23–28 mostra liderança madura: em vez de amargura diante de um limite divino, ele investe suas últimas forças em encorajar seu sucessor, Josué.",
+      "ref": "Dt 3.23–28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_03",
+      "title": "Ogue de Basã e a Súplica no Pisga",
+      "ref": "Dt 3.1–29",
+      "state": "playable",
+      "description": "Após a vitória sobre Ogue, rei de Basã, e a distribuição das terras a leste do Jordão, Moisés compartilha sua oração mais íntima pedindo para atravessar o rio — e a ordem de fortalecer Josué.",
+      "avatars": [
+        "moises",
+        "josue",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_03": [
+      {
+        "id": "st-dt03-1",
+        "characterId": "moises",
+        "time": "Cume do Pisga · Oração de Moisés",
+        "image": "assets/media/dt_03/dt03_suplica_pisga_post.jpg",
+        "mediaHint": "Moisés de joelhos em uma colina voltada para o oeste, com lágrimas serenas nos olhos contemplando ao longe as montanhas verdes de Canaã e o Líbano sob luz alaranjada.",
+        "ref": "Dt 3.1–29 · ONBV",
+        "caption": "Eu supliquei ao Senhor: 'Deixa-me atravessar e ver a boa terra além do Jordão!' Ele me disse 'Basta' — mas me concedeu contemplá-la do cume do Pisga e passar o bastão a Josué."
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_03": [
+      {
+        "id": "post-dt03-ogue-pisga",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Diante de Bete-Peor",
+        "ref": "Dt 3.1–29 · ONBV",
+        "badge": "Deuteronômio 3 · Basã & A Súplica de Moisés",
+        "image": "assets/media/dt_03/dt03_suplica_pisga_post.jpg",
+        "mediaHint": "Moisés colocando as mãos firmes sobre os ombros de Josué enquanto ambos olham do cume de uma encosta em direção ao vale verdejante do Jordão e às montanhas de Canaã.",
+        "featuredCharacters": [
+          "moises",
+          "josue",
+          "anciaos_israel"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de vencermos Ogue em Edrei e suas sessenta cidades fortificadas de Basã, e firmarmos com Rúben, Gade e meia tribo de Manassés o compromisso de lutarem ao lado dos seus irmãos até todos descansarem, eu abri o meu coração em oração para cruzar o Jordão. O Senhor me respondeu com firmeza e graça: "
+          },
+          {
+            "type": "term",
+            "key": "suplicaPisga",
+            "value": "sobe ao cume do Pisga e contempla com os teus olhos"
+          },
+          {
+            "type": "text",
+            "value": ". Então eu me volto para você, "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": ": seus olhos viram o que o Senhor fez aos dois reis amorreus; assim Ele fará com todos os reinos adiante. Não tenha medo!"
+          }
+        ],
+        "verse": {
+          "id": "dt-03-1-29",
+          "ref": "Deuteronômio 3.1–29",
+          "book": "dt",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.3.NVI"
+        },
+        "contextNote": "O diálogo de Moisés com Deus em Dt 3.23–28 antecipa emocionalmente o desfecho no Monte Nebo (Dt 34) e sela o apoio público de Moisés à liderança de Josué.",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "Sucessor de Moisés",
+            "text": "Ouvir você abrir essa oração diante de todo o povo me enche de respeito e responsabilidade. Nunca vou esquecer que quem luta por nós é o mesmo Deus que guiou você desde o Sinai.",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "Poucos momentos revelam tanto o coração de um líder quanto aceitar não entrar na terra pela qual lutou quarenta anos — e ainda assim dedicar todo o seu fôlego a fortalecer quem vai atravessar.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt03-1",
+      "eraId": "dt_03",
+      "seriesTitle": "O Cume do Pisga · Passando o Bastão",
+      "nextLabel": "Ir para Dt 4",
+      "nextReelId": "reel-dt04-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_03/videos/dt03_pisga_reel.mp4",
+      "posterAsset": "assets/media/dt_03/dt03_suplica_pisga_post.jpg",
+      "mediaHint": "Moisés contemplando as montanhas de Canaã ao pôr do sol e depois voltando-se para encorajar Josué com a mão firme em seu ombro.",
+      "durationLabel": "0:34",
+      "likes": 896,
+      "caption": "Eu não atravessarei o Jordão — mas meus olhos contemplarão a promessa, e minhas últimas forças são para fortalecer você, Josué!",
+      "subtitle": "“Não os temais, porque o Senhor, vosso Deus, é o que peleja por vós.” — Dt 3.22",
+      "ref": "Dt 3.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

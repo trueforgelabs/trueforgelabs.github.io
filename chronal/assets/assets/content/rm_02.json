@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "romanos2": {
+      "word": "Sua bondade tem a finalidade de levá-lo ao arrependimento",
+      "characterId": "paulo",
+      "question": "Ser judeu não bastava?",
+      "characterAnswer": "Eu sou judeu e me orgulhava disso. Mas eu aprendi que Deus procura corações mudados pelo Espírito, e não só a marca da circuncisão no corpo.",
+      "appNote": "Paulo escreve a uma igreja com judeus e gentios e mostra que todos estão diante do mesmo juízo.",
+      "ref": "Rm 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_02",
+      "title": "Deus Trata a Todos com Igualdade",
+      "ref": "Rm 2.1–29",
+      "state": "playable",
+      "description": "Quem julga os outros condena a si mesmo, porque faz as mesmas coisas. A bondade e a paciência de Deus querem levar ao arrependimento. Deus dará a cada um conforme as suas obras, ao judeu e ao grego. Judeu verdadeiro é aquele cujo coração foi mudado pelo Espírito, e não só pela circuncisão.",
+      "avatars": [
+        "paulo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_02": [
+      {
+        "id": "st-rm02-1",
+        "characterId": "paulo",
+        "time": "Diante de Quem Julga",
+        "image": "assets/media/rm_02/rm02_romanos_2_post.jpg",
+        "mediaHint": "Uma balança de bronze equilibrada sobre uma mesa de pedra, com um rolo da Lei aberto ao lado.",
+        "ref": "Rm 2.1–29 · ONBV",
+        "caption": "Eu também já apontei o dedo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_02": [
+      {
+        "id": "post-rm02-romanos-2",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Diante de Quem Julga",
+        "ref": "Rm 2.1–29 · ONBV",
+        "badge": "Romanos 2 · Roma · O Juízo",
+        "image": "assets/media/rm_02/rm02_romanos_2_post.jpg",
+        "mediaHint": "Uma balança de bronze equilibrada sobre uma mesa de pedra, com um rolo da Lei aberto ao lado.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu cresci na Lei e sei como é fácil condenar os outros. Mas a paciência de Deus tem um propósito: "
+          },
+          {
+            "type": "term",
+            "key": "romanos2",
+            "value": "Sua bondade tem a finalidade de levá-lo ao arrependimento"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-02-1-29",
+          "ref": "Romanos 2.1–29",
+          "book": "rm",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.2.NVI"
+        },
+        "contextNote": "2.11: Deus trata a todos com igualdade.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm02-1",
+      "eraId": "rm_02",
+      "seriesTitle": "Romanos · A Justiça pela Fé",
+      "nextLabel": "Ir para Rm 3",
+      "nextReelId": "reel-rm03-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/rm_02/videos/rm02_romanos_2_reel.mp4",
+      "posterAsset": "assets/media/rm_02/rm02_romanos_2_post.jpg",
+      "mediaHint": "Uma balança de bronze equilibrada sobre uma mesa de pedra, com um rolo da Lei aberto ao lado.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu aprendi: a bondade de Deus quer levar ao arrependimento.",
+      "subtitle": "“Deus trata a todos com igualdade” — Rm 2.11",
+      "ref": "Rm 2.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

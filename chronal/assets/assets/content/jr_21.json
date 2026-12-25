@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias21": {
+      "word": "Vocês têm uma escolha a fazer: o caminho da vida e o caminho da morte!",
+      "characterId": "jeremias",
+      "question": "Mandar o povo se render não era traição?",
+      "characterAnswer": "Muitos me chamaram de traidor. Mas eu falei o que Deus mandou. Resistir era lutar contra o próprio Deus. Às vezes a obediência parece derrota.",
+      "appNote": "Dt 30.15–19 também põe diante do povo a vida e a morte. O Pasur de 21.1, filho de Malquias, é outro homem, não o sacerdote do capítulo 20.",
+      "ref": "Jr 21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_21",
+      "title": "O Caminho da Vida e da Morte",
+      "ref": "Jr 21.1–14",
+      "state": "playable",
+      "description": "Quando Nabucodonosor ataca Jerusalém, o rei Zedequias manda perguntar a Jeremias se Deus fará um milagre como antigamente. A resposta é dura: o próprio Deus vai lutar contra a cidade. Deus coloca diante do povo o caminho da vida e o da morte: quem ficar morrerá; quem se entregar aos babilônios viverá.",
+      "avatars": [
+        "jeremias",
+        "zedequias",
+        "nabucodonosor"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_21": [
+      {
+        "id": "st-jr21-1",
+        "characterId": "jeremias",
+        "time": "Uma Consulta do Rei",
+        "image": "assets/media/jr_21/jr21_jeremias_21_post.jpg",
+        "mediaHint": "Mensageiros do rei Zedequias diante de Jeremias, enquanto ao fundo as tropas babilônicas cercam os muros de Jerusalém.",
+        "ref": "Jr 21.1–14 · ONBV",
+        "caption": "Eu dei ao rei Zedequias a resposta que ele não queria."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_21": [
+      {
+        "id": "post-jr21-jeremias-21",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Uma Consulta do Rei",
+        "ref": "Jr 21.1–14 · ONBV",
+        "badge": "Jeremias 21 · Jerusalém · Uma Escolha",
+        "image": "assets/media/jr_21/jr21_jeremias_21_post.jpg",
+        "mediaHint": "Mensageiros do rei Zedequias diante de Jeremias, enquanto ao fundo as tropas babilônicas cercam os muros de Jerusalém.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei esperava um milagre. Eu respondi com a palavra do Senhor: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias21",
+            "value": "Vocês têm uma escolha a fazer: o caminho da vida e o caminho da morte!"
+          },
+          {
+            "type": "text",
+            "value": ". Quem se render aos babilônios vai viver."
+          }
+        ],
+        "verse": {
+          "id": "jr-21-1-14",
+          "ref": "Jeremias 21.1–14",
+          "book": "jr",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.21.NVI"
+        },
+        "contextNote": "Os capítulos 21–24 reúnem mensagens sobre os últimos reis de Judá.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr21-1",
+      "eraId": "jr_21",
+      "seriesTitle": "Jeremias · Reis e Falsos Profetas",
+      "nextLabel": "Ir para Jr 22",
+      "nextReelId": "reel-jr22-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_21/videos/jr21_jeremias_21_reel.mp4",
+      "posterAsset": "assets/media/jr_21/jr21_jeremias_21_post.jpg",
+      "mediaHint": "Mensageiros do rei Zedequias diante de Jeremias, enquanto ao fundo as tropas babilônicas cercam os muros de Jerusalém.",
+      "durationLabel": "0:35",
+      "likes": 951,
+      "caption": "Eu anunciei: diante de vocês está o caminho da vida e o da morte.",
+      "subtitle": "“Vocês têm uma escolha a fazer: o caminho da vida e o caminho da morte!” — Jr 21.8",
+      "ref": "Jr 21.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

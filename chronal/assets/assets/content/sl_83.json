@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo83": {
+      "word": "só o Senhor, o Altíssimo, domina toda a terra",
+      "characterId": "asafe",
+      "question": "O que você pedia para os inimigos?",
+      "characterAnswer": "Que fossem derrotados e envergonhados, mas para que buscassem o nome do Senhor. Eu queria que conhecessem quem é o verdadeiro Altíssimo.",
+      "appNote": "O salmo relembra a vitória de Gideão sobre Midiã (Jz 7) e de Débora e Baraque sobre Sísera e Jabim (Jz 4–5). Muitos ligam a coalizão a 2 Cr 20.",
+      "ref": "Sl 83 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_83",
+      "title": "Não Te Cales",
+      "ref": "Sl 83.1–18",
+      "state": "playable",
+      "description": "Uma coalizão de povos vizinhos conspira para apagar o nome de Israel. O salmista pede que Deus não fique em silêncio e lembra as vitórias contra Midiã, Sísera e Jabim. Ele pede que os inimigos sejam envergonhados para que reconheçam que só o Senhor é o Altíssimo.",
+      "avatars": [
+        "asafe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_83": [
+      {
+        "id": "st-sl83-1",
+        "characterId": "asafe",
+        "time": "Cercados de Inimigos",
+        "image": "assets/media/sl_83/sl83_salmo_83_post.jpg",
+        "mediaHint": "Exércitos de vários povos se reunindo nas colinas ao redor de Israel, enquanto um cantor ergue as mãos para o céu pedindo ajuda.",
+        "ref": "Sl 83.1–18 · ONBV",
+        "caption": "Ó Deus, não fique em silêncio! Eu vejo os seus inimigos se agitarem."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_83": [
+      {
+        "id": "post-sl83-salmo-83",
+        "type": "image",
+        "characterId": "asafe",
+        "time": "Cercados de Inimigos",
+        "ref": "Sl 83.1–18 · ONBV",
+        "badge": "Salmos 83 · Salmo de Asafe · Só o Senhor é o Altíssimo",
+        "image": "assets/media/sl_83/sl83_salmo_83_post.jpg",
+        "mediaHint": "Exércitos de vários povos se reunindo nas colinas ao redor de Israel, enquanto um cantor ergue as mãos para o céu pedindo ajuda.",
+        "featuredCharacters": [
+          "asafe"
+        ],
+        "likes": 771,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles dizem: vamos apagar o nome de Israel. Edom, Moabe, os filisteus e a Assíria se uniram. Faça com eles o que fez com Midiã, com Sísera e Jabim. Para que eu os veja aprender que "
+          },
+          {
+            "type": "term",
+            "key": "salmo83",
+            "value": "só o Senhor, o Altíssimo, domina toda a terra"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "sl-83-1-18",
+          "ref": "Salmos 83.1–18",
+          "book": "sl",
+          "chapter": 83,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.83.NVI"
+        },
+        "contextNote": "O Sl 83 é o último salmo de Asafe.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl83-1",
+      "eraId": "sl_83",
+      "seriesTitle": "Salmos · Terceiro Livro",
+      "nextLabel": "Ir para Sl 84",
+      "nextReelId": "reel-sl84-1",
+      "characterId": "asafe",
+      "videoAsset": "assets/media/sl_83/videos/sl83_salmo_83_reel.mp4",
+      "posterAsset": "assets/media/sl_83/sl83_salmo_83_post.jpg",
+      "mediaHint": "Exércitos de vários povos se reunindo nas colinas ao redor de Israel, enquanto um cantor ergue as mãos para o céu pedindo ajuda.",
+      "durationLabel": "0:33",
+      "likes": 1093,
+      "caption": "Os povos se uniram para apagar Israel. Eu orei: que saibam que só o Senhor é o Altíssimo.",
+      "subtitle": "“só o Senhor, o Altíssimo, domina toda a terra” — Sl 83.18",
+      "ref": "Sl 83.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

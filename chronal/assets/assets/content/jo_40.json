@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "falei": {
+      "word": "Já falei demais contra o Senhor; duas vezes até. Ficarei calado",
+      "characterId": "jo",
+      "question": "Você recebeu a resposta que pedia?",
+      "characterAnswer": "Não a resposta que eu esperava. Eu queria explicações e recebi a presença dele. Diante dele, as minhas perguntas perderam a força. Eu só pude me calar.",
+      "appNote": "'Beemote' (Jó 40.15) é uma grande criatura terrestre, identificada por muitos com o hipopótamo. A pergunta de Jó 40.8 é o centro do segundo discurso divino.",
+      "ref": "Jó 40.1–24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_40",
+      "title": "Ficarei Calado",
+      "ref": "Jó 40.1–24",
+      "state": "playable",
+      "description": "O Senhor pergunta se Jó ainda quer contender com ele. Jó responde que não é digno e põe a mão sobre a boca. O Senhor continua: Jó vai colocar em dúvida a justiça de Deus para se mostrar justo? E aponta o Beemote, criatura poderosa que só o seu Criador pode dominar.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_40": [
+      {
+        "id": "st-jo40-1",
+        "characterId": "jo",
+        "time": "A Voz na Tempestade",
+        "image": "assets/media/jo_40/jo40_ficarei_calado_post.jpg",
+        "mediaHint": "Jó com a mão sobre a boca, curvado em silêncio, enquanto ao longe um enorme animal descansa entre juncos à margem de um rio.",
+        "ref": "Jó 40.1–24 · ONBV",
+        "caption": "O Senhor me perguntou se eu ainda queria criticá-lo, se ainda queria desafiar o Todo-poderoso."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_40": [
+      {
+        "id": "post-jo40-ficarei-calado",
+        "type": "image",
+        "characterId": "jo",
+        "time": "A Voz na Tempestade",
+        "ref": "Jó 40.1–24 · ONBV",
+        "badge": "Jó 40 · Uz · A Mão sobre a Boca",
+        "image": "assets/media/jo_40/jo40_ficarei_calado_post.jpg",
+        "mediaHint": "Jó com a mão sobre a boca, curvado em silêncio, enquanto ao longe um enorme animal descansa entre juncos à margem de um rio.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 980,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu respondi: sou indigno! Não mereço falar com o Senhor. Ponho a mão sobre a minha boca. "
+          },
+          {
+            "type": "term",
+            "key": "falei",
+            "value": "Já falei demais contra o Senhor; duas vezes até. Ficarei calado"
+          },
+          {
+            "type": "text",
+            "value": ". Então ele perguntou: você vai colocar em dúvida a minha justiça para mostrar que é justo? E me mostrou o Beemote, que ele criou quando me criou."
+          }
+        ],
+        "verse": {
+          "id": "jo-40-1-24",
+          "ref": "Jó 40.1–24",
+          "book": "jo",
+          "chapter": 40,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.40.NVI"
+        },
+        "contextNote": "Jó já tinha dito tudo e esperava a resposta de Deus (Jó 31.35–40).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo40-1",
+      "eraId": "jo_40",
+      "seriesTitle": "Jó · A Voz na Tempestade",
+      "nextLabel": "Ir para Jó 41",
+      "nextReelId": "reel-jo41-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_40/videos/jo40_ficarei_calado_reel.mp4",
+      "posterAsset": "assets/media/jo_40/jo40_ficarei_calado_post.jpg",
+      "mediaHint": "Jó com a mão sobre a boca, curvado em silêncio, enquanto ao longe um enorme animal descansa entre juncos à margem de um rio.",
+      "durationLabel": "0:30",
+      "likes": 1130,
+      "caption": "Pus a mão sobre a boca. Falei demais. Agora vou me calar.",
+      "subtitle": "“Já falei demais contra o Senhor; duas vezes até. Ficarei calado” — Jó 40.5",
+      "ref": "Jó 40.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

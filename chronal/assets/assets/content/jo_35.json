@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "cancoesNaNoite": {
+      "word": "aquele que inspira canções durante a noite",
+      "characterId": "eliu",
+      "question": "O que você quis dizer com canções durante a noite?",
+      "characterAnswer": "Que Deus pode dar alegria e louvor mesmo no escuro. Muitos querem só o alívio da dor, mas não buscam aquele que dá canções na noite. Eu queria que Jó buscasse a Deus, e não só uma resposta.",
+      "appNote": "A ideia de cantar na noite aparece nos Salmos (Sl 42.8; 77.6) e em At 16.25, quando Paulo e Silas cantam na prisão à meia-noite.",
+      "ref": "Jó 35.2–10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_35",
+      "title": "Canções durante a Noite",
+      "ref": "Jó 35.1–16",
+      "state": "playable",
+      "description": "Eliú pergunta a Jó se é certo dizer que é mais justo que Deus. Nem o pecado nem a justiça humana afetam a Deus, que está acima dos céus. Muitos clamam na opressão, mas ninguém procura o Criador, que inspira canções durante a noite.",
+      "avatars": [
+        "eliu",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_35": [
+      {
+        "id": "st-jo35-1",
+        "characterId": "eliu",
+        "time": "O Discurso de Eliú",
+        "image": "assets/media/jo_35/jo35_cancoes_na_noite_post.jpg",
+        "mediaHint": "Um homem cantando sozinho à noite, sob as estrelas, e Eliú apontando para o céu falando com Jó.",
+        "ref": "Jó 35.1–16 · ONBV",
+        "caption": "Eu disse a Jó: olhe para os céus e veja as nuvens, tão mais altas do que você."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_35": [
+      {
+        "id": "post-jo35-cancoes-na-noite",
+        "type": "image",
+        "characterId": "eliu",
+        "time": "O Discurso de Eliú",
+        "ref": "Jó 35.1–16 · ONBV",
+        "badge": "Jó 35 · Buz · O Criador Esquecido",
+        "image": "assets/media/jo_35/jo35_cancoes_na_noite_post.jpg",
+        "mediaHint": "Um homem cantando sozinho à noite, sob as estrelas, e Eliú apontando para o céu falando com Jó.",
+        "featuredCharacters": [
+          "eliu"
+        ],
+        "likes": 795,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Se você pecar, em que isso prejudica a Deus? Se for justo, o que dará a ele? Muitos gritam por causa da opressão, mas ninguém pergunta: onde está Deus, o meu Criador, "
+          },
+          {
+            "type": "term",
+            "key": "cancoesNaNoite",
+            "value": "aquele que inspira canções durante a noite"
+          },
+          {
+            "type": "text",
+            "value": "? Eu vejo que clamam pela dor, não por ele."
+          }
+        ],
+        "verse": {
+          "id": "jo-35-1-16",
+          "ref": "Jó 35.1–16",
+          "book": "jo",
+          "chapter": 35,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.35.NVI"
+        },
+        "contextNote": "Eliú afirma que Deus não ouve clamores vazios, feitos sem fé (Jó 35.13).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo35-1",
+      "eraId": "jo_35",
+      "seriesTitle": "Jó · A Voz de Eliú",
+      "nextLabel": "Ir para Jó 36",
+      "nextReelId": "reel-jo36-1",
+      "characterId": "eliu",
+      "videoAsset": "assets/media/jo_35/videos/jo35_cancoes_na_noite_reel.mp4",
+      "posterAsset": "assets/media/jo_35/jo35_cancoes_na_noite_post.jpg",
+      "mediaHint": "Um homem cantando sozinho à noite, sob as estrelas, e Eliú apontando para o céu falando com Jó.",
+      "durationLabel": "0:33",
+      "likes": 925,
+      "caption": "Eu pergunto: Deus inspira canções durante a noite. Quem o procura no escuro?",
+      "subtitle": "“aquele que inspira canções durante a noite” — Jó 35.10",
+      "ref": "Jó 35.1–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

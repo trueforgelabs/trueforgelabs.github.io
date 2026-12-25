@@ -1,0 +1,122 @@
+{
+  "characters": {},
+  "terms": {
+    "senhorVeja": {
+      "word": "Senhor, veja o que eles estão fazendo. Faça justiça",
+      "characterId": "criacao",
+      "question": "Por que a morte de Zacarias foi tão grave?",
+      "characterAnswer": "Porque Joás matou o filho do homem que salvou a vida dele e o pôs no trono. E matou um profeta dentro do pátio da casa de Deus. A invasão síria e a morte de Joás vieram por causa desse sangue.",
+      "appNote": "Jesus menciona o sangue de Zacarias, morto entre o santuário e o altar (Mt 23.35; Lc 11.51). Como Crônicas fecha as Escrituras hebraicas, muitos entendem que a lista vai de Abel ao último mártir delas.",
+      "ref": "2 Cr 24.17–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_24",
+      "title": "O Senhor Veja e Faça Justiça",
+      "ref": "2 Cr 24.1–27",
+      "state": "playable",
+      "description": "Joás restaura o templo enquanto Joiada vive, com um cofre na porta do templo para as ofertas. Joiada morre com 130 anos e é sepultado entre os reis. Depois, os líderes de Judá levam Joás à idolatria. Zacarias, filho de Joiada, os repreende e é apedrejado no pátio do templo por ordem do rei. A Síria invade Judá, e Joás é morto pelos oficiais.",
+      "avatars": [
+        "joas",
+        "joiada",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_24": [
+      {
+        "id": "st-2cr24-1",
+        "characterId": "criacao",
+        "time": "Pátio do Templo · O Profeta Apedrejado",
+        "image": "assets/media/2cr_24/2cr24_morte_de_zacarias_post.jpg",
+        "mediaHint": "Zacarias, filho do sacerdote Joiada, de pé numa plataforma no pátio do templo falando ao povo, enquanto homens apanham pedras e o rei Joás observa de longe.",
+        "ref": "2 Cr 24.1–27 · ONBV",
+        "caption": "Enquanto o sacerdote Joiada viveu, Joás fez o que era bom aos olhos do Senhor e restaurou o templo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_24": [
+      {
+        "id": "post-2cr24-morte-de-zacarias",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Pátio do Templo · O Profeta Apedrejado",
+        "ref": "2 Cr 24.1–27 · ONBV",
+        "badge": "2 Crônicas 24 · Judá · O Rei que Esqueceu",
+        "image": "assets/media/2cr_24/2cr24_morte_de_zacarias_post.jpg",
+        "mediaHint": "Zacarias, filho do sacerdote Joiada, de pé numa plataforma no pátio do templo falando ao povo, enquanto homens apanham pedras e o rei Joás observa de longe.",
+        "featuredCharacters": [
+          "joas"
+        ],
+        "likes": 988,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois da morte de "
+          },
+          {
+            "type": "mention",
+            "characterId": "joiada",
+            "value": "@joiada.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ", os líderes de Judá levaram "
+          },
+          {
+            "type": "mention",
+            "characterId": "joas",
+            "value": "@joas.juda"
+          },
+          {
+            "type": "text",
+            "value": " a adorar postes de Aserá. O Espírito de Deus veio sobre Zacarias, filho de Joiada: por que vocês desobedecem? Por ordem do rei, ele foi apedrejado no pátio do templo. Suas últimas palavras foram: "
+          },
+          {
+            "type": "term",
+            "key": "senhorVeja",
+            "value": "Senhor, veja o que eles estão fazendo. Faça justiça"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "2cr-24-1-27",
+          "ref": "2 Crônicas 24.1–27",
+          "book": "2cr",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.24.NVI"
+        },
+        "contextNote": "Joás é morto pelos próprios oficiais por causa do sangue dos filhos de Joiada, e não é sepultado no túmulo dos reis (2 Cr 24.25).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr24-1",
+      "eraId": "2cr_24",
+      "seriesTitle": "2 Crônicas · Reis de Judá",
+      "nextLabel": "Ir para 2 Cr 25",
+      "nextReelId": "reel-2cr25-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/2cr_24/videos/2cr24_morte_de_zacarias_reel.mp4",
+      "posterAsset": "assets/media/2cr_24/2cr24_morte_de_zacarias_post.jpg",
+      "mediaHint": "Zacarias, filho do sacerdote Joiada, de pé numa plataforma no pátio do templo falando ao povo, enquanto homens apanham pedras e o rei Joás observa de longe.",
+      "durationLabel": "0:30",
+      "likes": 1074,
+      "caption": "Apedrejaram o filho do sacerdote no pátio do templo: Senhor, veja e faça justiça!",
+      "subtitle": "“Senhor, veja o que eles estão fazendo. Faça justiça!” — 2 Cr 24.22",
+      "ref": "2 Cr 24.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

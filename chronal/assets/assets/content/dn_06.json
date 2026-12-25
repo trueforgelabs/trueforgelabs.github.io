@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "dario_medo": {
+      "id": "dario_medo",
+      "name": "Dario, o medo",
+      "handle": "@dario.o.medo",
+      "avatar": "assets/characters/dario_medo/avatar.jpg",
+      "sheetAsset": "assets/characters/dario_medo/sheet.jpg",
+      "status": "Uma lei que não pode ser mudada",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "dn_06",
+      "bio": "Tomei a Babilônia aos sessenta e dois anos e organizei o reino com cento e vinte governadores. Assinei uma lei sem pensar e vi o meu melhor ministro ser jogado na cova dos leões. Passei a noite sem dormir.",
+      "lineage": "Medo · Rei na Babilônia"
+    }
+  },
+  "terms": {
+    "daniel6": {
+      "word": "O meu Deus mandou o seu anjo para fechar as bocas dos leões",
+      "characterId": "daniel",
+      "question": "Por que Daniel não orou escondido?",
+      "characterAnswer": "Porque eu orava assim todos os dias, antes da lei. Mudar seria dizer que o rei estava acima de Deus. Eu não provoquei ninguém, só continuei sendo fiel.",
+      "appNote": "Hb 11.33 lembra os que fecharam a boca dos leões. A lei dos medos e persas, que não podia ser revogada, aparece também em Et 8.8. Daniel orava voltado para Jerusalém, como Salomão pediu (1 Rs 8.48).",
+      "ref": "Dn 6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dn_06",
+      "title": "A Cova dos Leões",
+      "ref": "Dn 6.1–28",
+      "state": "playable",
+      "description": "Dario, o medo, organiza o reino e pensa pôr Daniel acima de todos. Os outros ministros, com inveja, convencem o rei a assinar uma lei: por trinta dias, ninguém pode orar a outro deus ou homem. Daniel continua orando três vezes por dia, de janelas abertas para Jerusalém. Ele é jogado na cova dos leões. Deus manda o seu anjo fechar a boca dos leões.",
+      "avatars": [
+        "daniel",
+        "dario_medo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dn_06": [
+      {
+        "id": "st-dn06-1",
+        "characterId": "daniel",
+        "time": "A Cova",
+        "image": "assets/media/dn_06/dn06_daniel_6_post.jpg",
+        "mediaHint": "Daniel em pé dentro de uma cova de pedra cercado de leões calmos, enquanto o rei Dario espia de cima ao amanhecer.",
+        "ref": "Dn 6.1–28 · ONBV",
+        "caption": "Eu fui jogado na cova dos leões por orar ao meu Deus."
+      }
+    ]
+  },
+  "postsByEra": {
+    "dn_06": [
+      {
+        "id": "post-dn06-daniel-6",
+        "type": "image",
+        "characterId": "daniel",
+        "time": "A Cova",
+        "ref": "Dn 6.1–28 · ONBV",
+        "badge": "Daniel 6 · Babilônia · O Deus Vivo",
+        "image": "assets/media/dn_06/dn06_daniel_6_post.jpg",
+        "mediaHint": "Daniel em pé dentro de uma cova de pedra cercado de leões calmos, enquanto o rei Dario espia de cima ao amanhecer.",
+        "featuredCharacters": [
+          "daniel"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu sabia da lei e continuei orando de janela aberta. Passei a noite com os leões. De manhã, respondi ao rei: "
+          },
+          {
+            "type": "term",
+            "key": "daniel6",
+            "value": "O meu Deus mandou o seu anjo para fechar as bocas dos leões"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "dn-06-1-28",
+          "ref": "Daniel 6.1–28",
+          "book": "dn",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DAN.6.NVI"
+        },
+        "contextNote": "A identidade de Dario, o medo, é discutida; ele pode ser um governador da Babilônia sob Ciro ou outro nome do próprio Ciro.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dn06-1",
+      "eraId": "dn_06",
+      "seriesTitle": "Daniel · Fiéis na Babilônia",
+      "nextLabel": "Ir para Dn 7",
+      "nextReelId": "reel-dn07-1",
+      "characterId": "daniel",
+      "videoAsset": "assets/media/dn_06/videos/dn06_daniel_6_reel.mp4",
+      "posterAsset": "assets/media/dn_06/dn06_daniel_6_post.jpg",
+      "mediaHint": "Daniel em pé dentro de uma cova de pedra cercado de leões calmos, enquanto o rei Dario espia de cima ao amanhecer.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Eu disse ao rei: o meu Deus fechou a boca dos leões.",
+      "subtitle": "“O meu Deus mandou o seu anjo para fechar as bocas dos leões” — Dn 6.22",
+      "ref": "Dn 6.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

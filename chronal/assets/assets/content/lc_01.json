@@ -1,0 +1,133 @@
+{
+  "characters": {
+    "zacarias_sacerdote": {
+      "id": "zacarias_sacerdote",
+      "name": "Zacarias, o sacerdote",
+      "handle": "@zacarias.sacerdote",
+      "avatar": "assets/characters/zacarias_sacerdote/avatar.jpg",
+      "sheetAsset": "assets/characters/zacarias_sacerdote/sheet.jpg",
+      "status": "O nome dele é João",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lc_01",
+      "bio": "Sacerdote do grupo de Abias, casado com Isabel. Já éramos velhos e sem filhos quando o anjo Gabriel me apareceu no templo. Eu duvidei e fiquei mudo até o nascimento do nosso filho.",
+      "lineage": "Grupo sacerdotal de Abias · Esposo de Isabel"
+    },
+    "isabel": {
+      "id": "isabel",
+      "name": "Isabel",
+      "handle": "@isabel.da.familia.de.arao",
+      "avatar": "assets/characters/isabel/avatar.jpg",
+      "sheetAsset": "assets/characters/isabel/sheet.jpg",
+      "status": "O Senhor tirou a minha vergonha",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lc_01",
+      "bio": "Da família de Arão, esposa do sacerdote Zacarias. Eu era estéril e já idosa quando fiquei grávida de João. Quando Maria me visitou, o bebê pulou no meu ventre.",
+      "lineage": "Família de Arão · Mãe de João"
+    }
+  },
+  "terms": {
+    "lucas1": {
+      "word": "O nome dele é João!",
+      "characterId": "zacarias_sacerdote",
+      "question": "Por que Zacarias ficou mudo?",
+      "characterAnswer": "Porque eu não acreditei. Eu era velho, Isabel também, e pedi uma prova. O silêncio foi a prova. Quando eu obedeci e dei o nome que Deus escolheu, a minha boca se abriu em louvor.",
+      "appNote": "Os sacerdotes serviam no templo em turnos, por grupos, e quem queimava o incenso no santuário era escolhido por sorteio (1.8–9).",
+      "ref": "Lc 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_01",
+      "title": "Para Deus Nada É Impossível",
+      "ref": "Lc 1.1–80",
+      "state": "playable",
+      "description": "Depois de uma investigação completa, Lucas escreve a Teófilo. O anjo Gabriel aparece ao sacerdote Zacarias no templo: Isabel, idosa e sem filhos, terá um filho, João. Zacarias duvida e fica mudo. Seis meses depois, Gabriel anuncia a Maria, em Nazaré, que ela terá um filho pelo Espírito Santo. Maria visita Isabel e louva a Deus. Quando João nasce, Zacarias escreve o nome do menino e volta a falar.",
+      "avatars": [
+        "zacarias_sacerdote",
+        "jesus",
+        "isabel",
+        "maria_mae",
+        "gabriel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_01": [
+      {
+        "id": "st-lc01-1",
+        "characterId": "zacarias_sacerdote",
+        "time": "No Templo",
+        "image": "assets/media/lc_01/lc01_lucas_1_post.jpg",
+        "mediaHint": "Um velho sacerdote sozinho diante do altar do incenso no santuário, com a fumaça subindo e uma luz forte ao lado do altar.",
+        "ref": "Lc 1.1–80 · ONBV",
+        "caption": "Eu fiquei sem voz até o menino nascer."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_01": [
+      {
+        "id": "post-lc01-lucas-1",
+        "type": "image",
+        "characterId": "zacarias_sacerdote",
+        "time": "No Templo",
+        "ref": "Lc 1.1–80 · ONBV",
+        "badge": "Lucas 1 · Templo · O Altar do Incenso",
+        "image": "assets/media/lc_01/lc01_lucas_1_post.jpg",
+        "mediaHint": "Um velho sacerdote sozinho diante do altar do incenso no santuário, com a fumaça subindo e uma luz forte ao lado do altar.",
+        "featuredCharacters": [
+          "zacarias_sacerdote"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu duvidei do anjo e perdi a voz. Quando o menino nasceu, pedi uma tabuinha e escrevi: "
+          },
+          {
+            "type": "term",
+            "key": "lucas1",
+            "value": "O nome dele é João!"
+          },
+          {
+            "type": "text",
+            "value": " Na mesma hora, eu voltei a falar."
+          }
+        ],
+        "verse": {
+          "id": "lc-01-1-80",
+          "ref": "Lucas 1.1–80",
+          "book": "lc",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 80,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.1.NVI"
+        },
+        "contextNote": "Lucas abre o relato dirigido a Teófilo, depois de uma investigação completa (1.3).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc01-1",
+      "eraId": "lc_01",
+      "seriesTitle": "Lucas · O Menino de Belém",
+      "nextLabel": "Ir para Lc 2",
+      "nextReelId": "reel-lc02-1",
+      "characterId": "zacarias_sacerdote",
+      "videoAsset": "assets/media/lc_01/videos/lc01_lucas_1_reel.mp4",
+      "posterAsset": "assets/media/lc_01/lc01_lucas_1_post.jpg",
+      "mediaHint": "Um velho sacerdote sozinho diante do altar do incenso no santuário, com a fumaça subindo e uma luz forte ao lado do altar.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu escrevi: O nome dele é João!",
+      "subtitle": "“para Deus nada é impossível” — Lc 1.37",
+      "ref": "Lc 1.1–80 · ONBV",
+      "comments": []
+    }
+  ]
+}

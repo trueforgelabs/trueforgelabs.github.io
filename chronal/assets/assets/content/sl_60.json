@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo60": {
+      "word": "Com Deus realizaremos grandes feitos",
+      "characterId": "davi",
+      "question": "Como você ganhou essa guerra?",
+      "characterAnswer": "Não com o meu exército. Enquanto eu lutava contra Arã, Joabe voltou e venceu Edom no vale do Sal. Eu aprendi que a vitória vinha de Deus.",
+      "appNote": "As campanhas de Davi contra Arã e Edom estão em 2 Sm 8.3–14 e 1 Cr 18.3–13. Os versículos 5–12 reaparecem no Sl 108.",
+      "ref": "Sl 60 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_60",
+      "title": "Com Deus Faremos Proezas",
+      "ref": "Sl 60.1–12",
+      "state": "playable",
+      "description": "Depois de uma derrota, Davi clama: Deus nos rejeitou e a terra tremeu. Deus responde que Siquém, Gileade, Efraim e Judá são dele, e que Moabe, Edom e a Filístia serão submetidos. A ajuda humana é inútil; com Deus o povo vencerá.",
+      "avatars": [
+        "davi",
+        "joabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_60": [
+      {
+        "id": "st-sl60-1",
+        "characterId": "davi",
+        "time": "Guerra contra Edom",
+        "image": "assets/media/sl_60/sl60_salmo_60_post.jpg",
+        "mediaHint": "O exército de Davi atravessando o vale do Sal sob um céu dramático, com estandartes de Israel erguidos e as terras vizinhas no horizonte.",
+        "ref": "Sl 60.1–12 · ONBV",
+        "caption": "Nós lutávamos ao norte contra Arã, e ao sul Edom nos atacou."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_60": [
+      {
+        "id": "post-sl60-salmo-60",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Guerra contra Edom",
+        "ref": "Sl 60.1–12 · ONBV",
+        "badge": "Salmos 60 · Salmo de Davi · Vitória no Vale do Sal",
+        "image": "assets/media/sl_60/sl60_salmo_60_post.jpg",
+        "mediaHint": "O exército de Davi atravessando o vale do Sal sob um céu dramático, com estandartes de Israel erguidos e as terras vizinhas no horizonte.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1120,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ó Deus, o Senhor nos rejeitou e espalhou as nossas tropas. Mas o Senhor falou no seu santuário: Gileade e Manassés são meus; Judá é o meu cetro. Venha nos ajudar, porque a ajuda do homem é inútil! "
+          },
+          {
+            "type": "term",
+            "key": "salmo60",
+            "value": "Com Deus realizaremos grandes feitos"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "sl-60-1-12",
+          "ref": "Salmos 60.1–12",
+          "book": "sl",
+          "chapter": 60,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.60.NVI"
+        },
+        "contextNote": "O título menciona Arã Naaraim, Arã Zobá e os doze mil edomitas derrotados por Joabe no vale do Sal.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl60-1",
+      "eraId": "sl_60",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 61",
+      "nextReelId": "reel-sl61-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_60/videos/sl60_salmo_60_reel.mp4",
+      "posterAsset": "assets/media/sl_60/sl60_salmo_60_post.jpg",
+      "mediaHint": "O exército de Davi atravessando o vale do Sal sob um céu dramático, com estandartes de Israel erguidos e as terras vizinhas no horizonte.",
+      "durationLabel": "0:34",
+      "likes": 750,
+      "caption": "A ajuda dos homens é inútil. Com Deus, nós faremos grandes feitos.",
+      "subtitle": "“Com Deus realizaremos grandes feitos” — Sl 60.12",
+      "ref": "Sl 60.1–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

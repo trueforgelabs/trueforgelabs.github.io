@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "miqueias3": {
+      "word": "quanto a mim, estou cheio do poder do Espírito do Senhor",
+      "characterId": "miqueias",
+      "question": "De onde vinha a coragem de Miqueias?",
+      "characterAnswer": "Não vinha de mim. Eu estava cheio do Espírito do Senhor e do amor pela justiça. Por isso pude dizer aos poderosos o que ninguém queria ouvir.",
+      "appNote": "Um século depois, os anciãos lembraram que o rei Ezequias ouviu a profecia de 3.12 e buscou o Senhor (Jr 26.18–19).",
+      "ref": "Mq 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mq_03",
+      "title": "Cheio do Espírito",
+      "ref": "Mq 3.1–12",
+      "state": "playable",
+      "description": "Miqueias acusa os líderes que odeiam o bem e amam o mal, e os profetas que prometem paz a quem lhes dá comida. Para eles virá a noite sem visão. Mas Miqueias está cheio do poder do Espírito do Senhor e de coragem para anunciar o pecado de Israel. Juízes vendem sentenças, sacerdotes cobram para ensinar, e por isso Jerusalém será arada como um campo.",
+      "avatars": [
+        "miqueias",
+        "ezequias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mq_03": [
+      {
+        "id": "st-mq03-1",
+        "characterId": "miqueias",
+        "time": "Diante dos Líderes",
+        "image": "assets/media/mq_03/mq03_miqueias_3_post.jpg",
+        "mediaHint": "Juízes recebendo bolsas de prata e sacerdotes cobrando para ensinar, enquanto um profeta firme aponta para o monte do templo coberto de mato.",
+        "ref": "Mq 3.1–12 · ONBV",
+        "caption": "Eu falei aos líderes sem medo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mq_03": [
+      {
+        "id": "post-mq03-miqueias-3",
+        "type": "image",
+        "characterId": "miqueias",
+        "time": "Diante dos Líderes",
+        "ref": "Mq 3.1–12 · ONBV",
+        "badge": "Miqueias 3 · Jerusalém · O Monte que Vira Campo",
+        "image": "assets/media/mq_03/mq03_miqueias_3_post.jpg",
+        "mediaHint": "Juízes recebendo bolsas de prata e sacerdotes cobrando para ensinar, enquanto um profeta firme aponta para o monte do templo coberto de mato.",
+        "featuredCharacters": [
+          "miqueias"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os falsos profetas diziam paz a quem pagava. Mas "
+          },
+          {
+            "type": "term",
+            "key": "miqueias3",
+            "value": "quanto a mim, estou cheio do poder do Espírito do Senhor"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "mq-03-1-12",
+          "ref": "Miqueias 3.1–12",
+          "book": "mq",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MIC.3.NVI"
+        },
+        "contextNote": "3.11 mostra líderes corruptos que ainda dizem que o Senhor está com eles.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mq03-1",
+      "eraId": "mq_03",
+      "seriesTitle": "Miqueias · O Juízo sobre Samaria e Jerusalém",
+      "nextLabel": "Ir para Mq 4",
+      "nextReelId": "reel-mq04-1",
+      "characterId": "miqueias",
+      "videoAsset": "assets/media/mq_03/videos/mq03_miqueias_3_reel.mp4",
+      "posterAsset": "assets/media/mq_03/mq03_miqueias_3_post.jpg",
+      "mediaHint": "Juízes recebendo bolsas de prata e sacerdotes cobrando para ensinar, enquanto um profeta firme aponta para o monte do templo coberto de mato.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu disse: estou cheio do poder do Espírito do Senhor.",
+      "subtitle": "“quanto a mim, estou cheio do poder do Espírito do Senhor” — Mq 3.8",
+      "ref": "Mq 3.1–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

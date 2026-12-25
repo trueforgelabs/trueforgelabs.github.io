@@ -1,0 +1,156 @@
+{
+  "characters": {
+    "jefone": {
+      "id": "jefone",
+      "name": "Jefoné",
+      "handle": "@jefone.juda",
+      "avatar": "assets/characters/jefone/avatar.jpg",
+      "sheetAsset": "assets/characters/jefone/sheet.jpg",
+      "status": "Pai de Calebe · Nm 13",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "nm_13",
+      "bio": "Quenezeu integrado à tribo de Judá, pai de Calebe, o fiel espia que confiou na promessa do Senhor.",
+      "lineage": "Pai de Calebe · Tribo de Judá (Nm 13.6; 32.12; Js 14.6)"
+    }
+  },
+  "terms": {
+    "subamosJa": {
+      "word": "“Subamos já e tomemos posse da terra!”",
+      "characterId": "calebe",
+      "question": "Como você teve coragem de dizer isso diante dos relatos sobre cidades muradas e gigantes?",
+      "characterAnswer": "Eu vi as mesmas muralhas altas e os mesmos filhos de Anaque que os outros dez viram! Não neguei a dificuldade — só me recusei a olhar para nós como gafanhotos quando o próprio Deus que abriu o Mar Vermelho caminha conosco!",
+      "appNote": "Moisés também muda aqui o nome de Oseias (“salvação”) para Josué (“O Senhor salva”, Nm 13.16) — sinal profético de quem conduziria Israel à posse da terra.",
+      "ref": "Nm 13.26–33 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_13",
+      "title": "Os Doze Espias na Terra Prometida",
+      "ref": "Nm 13.1–33",
+      "state": "playable",
+      "description": "À porta de Canaã, doze líderes exploram a terra por quarenta dias e voltam trazendo um cacho de uvas gigantesco do vale de Escol — mas dez enxergam apenas gigantes, enquanto Calebe e Josué enxergam a promessa.",
+      "avatars": [
+        "calebe",
+        "josue",
+        "moises",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_13": [
+      {
+        "id": "st-nm13-1",
+        "characterId": "calebe",
+        "time": "Vale de Escol → Cades-Barneia",
+        "image": "assets/media/nm_13/nm13_doze_espias_escol_post.jpg",
+        "mediaHint": "Dois homens carregando numa vara sobre os ombros um cacho gigantesco de uvas roxas de Escol, com romãs e figos, diante de Israel maravilhado no deserto.",
+        "ref": "Nm 13.23–30 · ONBV",
+        "caption": "A terra realmente mana leite e mel! Trouxemos uvas, romãs e figos nas mãos — não deixem o medo roubar o que Deus já preparou!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_13": [
+      {
+        "id": "post-nm13-espias-canaa",
+        "type": "image",
+        "characterId": "calebe",
+        "time": "Cades · Deserto de Parã",
+        "ref": "Nm 13.1–33 · ONBV",
+        "badge": "Números 13 · Capítulo completo · Fé vs. Medo",
+        "image": "assets/media/nm_13/nm13_doze_espias_escol_post.jpg",
+        "mediaHint": "Calebe de pé à frente do povo em Cades segurando um ramo de frutos de Canaã enquanto dez espias apontam amedrontados para o horizonte e Josué permanece firme ao seu lado.",
+        "featuredCharacters": [
+          "calebe",
+          "josue",
+          "moises",
+          "arao"
+        ],
+        "likes": 912,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Durante quarenta dias percorremos Canaã de ponta a ponta — de Neguebe a Hebrom e ao vale de Escol, de onde trouxemos um cacho de uvas tão grande que dois homens carregaram numa vara! Quando dez companheiros começaram a espalhar pânico falando de gigantes e dizendo que parecíamos gafanhotos, fiz calar o tumulto diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": ": "
+          },
+          {
+            "type": "term",
+            "key": "subamosJa",
+            "value": "“Subamos já e tomemos posse da terra!”"
+          },
+          {
+            "type": "text",
+            "value": " Pois certamente prevaleceremos!"
+          }
+        ],
+        "verse": {
+          "id": "nm-13-1-33",
+          "ref": "Números 13.1–33",
+          "book": "nm",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.13.NVI"
+        },
+        "contextNote": "Os doze espias viram exatamente os mesmos fatos — a diferença esteve em medir os obstáculos contra o próprio tamanho ou contra o poder de Deus.",
+        "comments": [
+          {
+            "characterId": "calebe",
+            "role": "Tribo de Judá",
+            "text": "Parem de tremer! A terra que atravessamos é extraordinariamente boa! Subamos agora mesmo e tomemos posse dela, porque certamente prevaleceremos!",
+            "replies": [
+              {
+                "characterId": "josue",
+                "role": "Sucessor de Moisés",
+                "text": "Eu vi o mesmo vale e as mesmas cidades! Se o Senhor se agradar de nós, Ele nos fará entrar naquela terra!"
+              }
+            ]
+          },
+          {
+            "characterId": "josue",
+            "role": "Sucessor de Moisés",
+            "text": "Estou com você, Calebe! As muralhas são altas, mas nenhuma fortaleza resiste ao Deus que humilhou o império do Egito!",
+            "replies": []
+          },
+          {
+            "characterId": "moises",
+            "role": "Líder de Israel",
+            "text": "O medo contagia rápido quando esquecemos tudo o que o Senhor já fez diante dos nossos olhos.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm13-1",
+      "eraId": "nm_13",
+      "seriesTitle": "Números 13 · Os Doze Espias em Canaã",
+      "nextLabel": "Próximo: A Rebelião em Cades e os 40 Anos",
+      "nextReelId": "reel-nm14-1",
+      "characterId": "calebe",
+      "videoAsset": "assets/media/nm_13/videos/nm13_espias_reel.mp4",
+      "posterAsset": "assets/media/nm_13/nm13_doze_espias_escol_post.jpg",
+      "mediaHint": "Calebe e Josué sob o sol dourado de Canaã contemplando vales férteis de vinhas e oliveiras enquanto o cacho de Escol é erguido.",
+      "durationLabel": "0:35",
+      "likes": 864,
+      "caption": "Dez olhos viram apenas gigantes e gafanhotos — mas eu e Josué vimos a promessa viva do nosso Deus! Subamos já!",
+      "subtitle": "“Subamos já e tomemos posse da terra!” — Nm 13.30",
+      "ref": "Nm 13.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

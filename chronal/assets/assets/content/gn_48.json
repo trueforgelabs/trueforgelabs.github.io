@@ -1,0 +1,320 @@
+{
+  "characters": {
+    "manasses": {
+      "id": "manasses",
+      "name": "Manassés",
+      "handle": "@manasses",
+      "avatar": "assets/characters/manasses/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/manasses/sheet.jpg",
+      "status": "Filho de José · Gn 41; 48",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_48",
+      "bio": "Primogênito de José e Azenate nascido no Egito. Adotado por seu avô Jacó em igualdade com os filhos de Israel, tornou-se patriarca de uma das grandes tribos da nação.",
+      "lineage": "Filho primogênito de José e Azenate · Neto de Jacó (Gn 41.51; 48.1–20)"
+    },
+    "efraim": {
+      "id": "efraim",
+      "name": "Efraim",
+      "handle": "@efraim",
+      "avatar": "assets/characters/efraim/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/efraim/sheet.jpg",
+      "status": "Filho de José · Gn 41; 48",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_48",
+      "bio": "Filho mais novo de José e Azenate. Recebeu a bênção da mão direita de seu avô Israel quando Jacó cruzou deliberadamente os braços — profecia de sua futura liderança entre as tribos do norte.",
+      "lineage": "Segundo filho de José e Azenate · Neto de Jacó (Gn 41.52; 48.1–20)"
+    }
+  },
+  "terms": {
+    "maosCruzadas": {
+      "word": "cruzou propositalmente os braços",
+      "characterId": "jaco",
+      "question": "Por que Jacó cruzou os braços para pôr a mão direita sobre Efraim em vez de Manassés?",
+      "characterAnswer": "José achou que eu tinha me confundido por causa dos meus olhos quase cegos — lembrando até de quando meu próprio pai Isaque não enxergava! Mas desta vez não houve engano nenhum: eu cruzei os braços conscientemente, dizendo “Eu sei, meu filho, eu sei!” — ambos serão grandes, mas Deus muitas vezes escolhe surpreender pela graça o mais novo!",
+      "appNote": "A inversão do primogênito fecha um fio que atravessa todo o livro de Gênesis: Abel antes de Caim, Isaque antes de Ismael, Jacó antes de Esaú, José antes dos irmãos e agora Efraim antes de Manassés!",
+      "ref": "Gn 48.13–20 · ONBV"
+    },
+    "deusMeuPastor": {
+      "word": "o Deus que tem sido o meu pastor",
+      "characterId": "jaco",
+      "question": "Gênesis 48.15 é a primeira vez na Bíblia em que Deus é chamado de “Pastor”?",
+      "characterAnswer": "Sim! Eu passei a vida inteira pastoreando ovelhas em Canaã e em Harã — mas no fim dos meus dias entendi que o tempo todo era o Senhor quem me pastoreava e me livrava de todo o mal!",
+      "appNote": "Essa confissão belíssima de Jacó em Gn 48.15 (“o Deus que tem sido o meu pastor desde o dia em que nasci até hoje, o Anjo que me livrou de todo o mal”) antecipa diretamente o famoso Salmo 23!",
+      "ref": "Gn 48.15–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_48",
+      "title": "As Mãos Cruzadas · Bênção sobre Efraim e Manassés",
+      "ref": "Gn 48.1–22",
+      "state": "playable",
+      "description": "Em seu leito de despedida, Jacó adota Manassés e Efraim como filhos seus, celebra o Deus que foi seu pastor a vida inteira e cruza propositalmente os braços ao abençoá-los.",
+      "avatars": [
+        "jaco",
+        "jose",
+        "manasses",
+        "efraim"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_48": [
+      {
+        "id": "st-gn48-1",
+        "characterId": "jaco",
+        "time": "Gósen · Mais do que eu jamais sonhei",
+        "image": "assets/media/gn_48/gn48_abraco_netos_post.jpg",
+        "mediaHint": "Interior acolhedor da tenda iluminado por luz dourada: Jacó idoso (aparência canônica) abraçando e beijando com ternura os jovens netos Manassés e Efraim (aparências canônicas) diante de um José emocionado.",
+        "ref": "Gn 48.1–12 · ONBV",
+        "caption": "Nunca mais pensei ver o rosto de José — e Deus me concedeu ver até os filhos dele! Efraim e Manassés serão meus como Rúben e Simeão."
+      },
+      {
+        "id": "st-gn48-2",
+        "characterId": "jose",
+        "time": "Leito de Israel · “Eu sei, meu filho, eu sei”",
+        "image": "assets/media/gn_48/gn48_maos_cruzadas_post.jpg",
+        "mediaHint": "Cena solene e luminosa: Jacó sentado na cama com os braços deliberadamente cruzados impondo a mão direita sobre Efraim (mais novo) e a esquerda sobre Manassés (primogênito), enquanto José tenta corrigir surpreso e ouve o pai responder com sabedoria serena.",
+        "ref": "Gn 48.13–22 · ONBV",
+        "caption": "Tentei erguer a mão direita do meu pai para colocá-la sobre o primogênito Manassés — mas meu pai sorriu firme: “Eu sei, meu filho, eu sei!”"
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_48": [
+      {
+        "id": "post-gn48-adocao-netos",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Gósen · Graça além da expectativa",
+        "ref": "Gn 48.1–12 · ONBV",
+        "badge": "Gênesis 48 · Parte 1/3 · Dupla porção a José",
+        "image": "assets/media/gn_48/gn48_abraco_netos_post.jpg",
+        "mediaHint": "Leito de Jacó em Gósen sob luz quente: Israel abraçando os dois filhos de José — Manassés e Efraim (aparências canônicas) — enquanto relembra a promessa de Betel e a saudade de Raquel.",
+        "featuredCharacters": [
+          "jaco",
+          "jose",
+          "manasses",
+          "efraim"
+        ],
+        "likes": 892,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando soube que "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " vinha me visitar com "
+          },
+          {
+            "type": "mention",
+            "characterId": "manasses",
+            "value": "@manasses"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "efraim",
+            "value": "@efraim"
+          },
+          {
+            "type": "text",
+            "value": ", reuni minhas forças e sentei-me na cama. Recordei o encontro com o Todo-Poderoso em Luz (Betel) e adotei os dois meninos como meus próprios filhos — entregando a José a porção dobrada do primogênito! Nunca mais pensei ver seu rosto, e Deus me deixou ver até seus filhos!"
+          }
+        ],
+        "verse": {
+          "id": "gn-48-1-12",
+          "ref": "Gênesis 48.1–12",
+          "book": "gn",
+          "chapter": 48,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.48.NVI"
+        },
+        "contextNote": "Por adotar Efraim e Manassés como duas tribos completas, José recebe a porção dobrada da herança — razão pela qual mais tarde na distribuição de Canaã existem as tribos de Efraim e Manassés (enquanto Levi recebe o sacerdócio sem território próprio, mantendo o total de doze heranças)!",
+        "comments": []
+      },
+      {
+        "id": "post-gn48-maos-cruzadas",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Leito de Israel · O pastor da vida inteira",
+        "ref": "Gn 48.13–22 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · “Eu sei, meu filho, eu sei”",
+        "image": "assets/media/gn_48/gn48_maos_cruzadas_post.jpg",
+        "mediaHint": "Momento icônico em Gósen: Jacó idoso com os braços cruzados abençoando Efraim com a mão direita e Manassés com a esquerda enquanto José segura delicadamente a mão do pai tentando corrigir, sob luz dourada solene.",
+        "featuredCharacters": [
+          "jaco",
+          "jose",
+          "efraim",
+          "manasses"
+        ],
+        "likes": 1034,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mesmo quase sem enxergar, "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " "
+          },
+          {
+            "type": "term",
+            "key": "maosCruzadas",
+            "value": "cruzou propositalmente os braços"
+          },
+          {
+            "type": "text",
+            "value": " ao abençoar "
+          },
+          {
+            "type": "mention",
+            "characterId": "efraim",
+            "value": "@efraim"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "manasses",
+            "value": "@manasses"
+          },
+          {
+            "type": "text",
+            "value": ", celebrando "
+          },
+          {
+            "type": "term",
+            "key": "deusMeuPastor",
+            "value": "o Deus que tem sido o meu pastor"
+          },
+          {
+            "type": "text",
+            "value": " por toda a sua jornada!"
+          }
+        ],
+        "verse": {
+          "id": "gn-48-13-22",
+          "ref": "Gênesis 48.13–22",
+          "book": "gn",
+          "chapter": 48,
+          "fromVerse": 13,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.48.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Que fechamento redentor para Jacó: no passado ele aproveitou a cegueira de Isaque para roubar uma bênção (Gn 27); agora, ele mesmo idoso e quase cego, enxerga mais claro do que nunca pela fé!",
+        "comments": [
+          {
+            "characterId": "jaco",
+            "role": "O Deus que foi o meu pastor (Gn 48.15–16)",
+            "text": "Que o Deus diante de quem andaram meus pais Abraão e Isaque — o Deus que tem sido o meu pastor desde o dia em que nasci até hoje, o Anjo que me livrou de todo o mal — abençoe estes rapazes e faça neles viver o meu nome!",
+            "replies": [
+              {
+                "characterId": "jose",
+                "role": "Tentativa de corrigir o pai (Gn 48.17–18)",
+                "text": "Não é assim, meu pai! Este aqui — Manassés — é o primogênito! Coloque a sua mão direita sobre a cabeça dele!"
+              },
+              {
+                "characterId": "jaco",
+                "role": "Visão espiritual acima da visão física (Gn 48.19–21)",
+                "text": "Eu sei, meu filho, eu sei! Ele também se tornará um grande povo; mas o seu irmão mais novo será ainda maior do que ele, e sua descendência se tornará uma multidão de nações. Eu estou morrendo, mas Deus estará com vocês e os levará de volta à terra de seus pais!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn48-bencao-israel",
+        "type": "image",
+        "characterId": "efraim",
+        "time": "Gósen · “Que Deus te faça como Efraim e Manassés”",
+        "ref": "Gn 48.20 · ONBV",
+        "badge": "Gênesis 48 · Parte 3/3 · Bênção que atravessa séculos",
+        "image": "assets/media/gn_48/gn48_bencao_netos_post.jpg",
+        "mediaHint": "Retrato afetuoso de Efraim e Manassés (aparências canônicas) lado a lado sorrindo em harmonia fraternal após receberem a bênção de seu avô Israel sob luz cálida.",
+        "featuredCharacters": [
+          "efraim",
+          "manasses",
+          "jaco"
+        ],
+        "likes": 718,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nosso avô "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " pronunciou sobre mim e meu irmão uma bênção inesquecível: “Que Deus faça com você como fez com Efraim e "
+          },
+          {
+            "type": "mention",
+            "characterId": "manasses",
+            "value": "@manasses"
+          },
+          {
+            "type": "text",
+            "value": "!” — dois irmãos que receberam destinos diferentes sem nunca se tornarem rivais!"
+          }
+        ],
+        "verse": {
+          "id": "gn-48-20-eco",
+          "ref": "Gênesis 48.20",
+          "book": "gn",
+          "chapter": 48,
+          "fromVerse": 20,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.48.NVI"
+        },
+        "contextNote": "Por que Israel usa Efraim e Manassés como modelo de bênção fraternal até hoje? Porque em todo o livro de Gênesis (Caim/Abel, Ismael/Isaque, Esaú/Jacó, José/irmãos), eles são os primeiros irmãos que não lutam entre si quando a bênção favorece o mais novo!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn48-1",
+      "eraId": "gn_48",
+      "seriesTitle": "As Mãos Cruzadas · O Deus que Foi Meu Pastor",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn48-1",
+      "characterId": "jaco",
+      "videoAsset": "assets/media/gn_48/videos/gn48_maos_cruzadas.mp4",
+      "posterAsset": "assets/media/gn_48/gn48_maos_cruzadas_post.jpg",
+      "mediaHint": "Vídeo animado: luz quente de fim de tarde sobre Jacó cruzando as mãos ao abençoar Efraim e Manassés, celebrando o Deus que foi seu pastor por toda a vida.",
+      "durationLabel": "0:12",
+      "likes": 945,
+      "caption": "No leito de despedida, Israel cruza os braços pela fé e celebra o Deus que o pastoreou desde o nascimento.",
+      "subtitle": "“O Deus que tem sido o meu pastor desde o dia em que nasci até hoje.” — Gn 48.15",
+      "ref": "Gn 48.13–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

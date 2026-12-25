@@ -1,0 +1,101 @@
+{
+  "characters": {},
+  "terms": {
+    "atos26": {
+      "word": "Você acha que em tão pouco tempo pode convencer-me a tornar-me seguidor de Cristo?",
+      "characterId": "agripa",
+      "question": "O que Paulo respondeu ao rei?",
+      "characterAnswer": "Que desejava que, em pouco ou em muito tempo, eu e todos os presentes nos tornássemos como ele, mas sem aquelas correntes. Eu saí dizendo a Festo que ele poderia ser solto, se não tivesse apelado para César.",
+      "appNote": "Paulo conta a visão de Damasco pela terceira vez (9; 22; 26).",
+      "ref": "At 26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_26",
+      "title": "Em Tão Pouco Tempo",
+      "ref": "At 26.1–32",
+      "state": "playable",
+      "description": "Diante do rei Agripa, Paulo conta a sua vida: fariseu e perseguidor, até a luz no caminho de Damasco e a voz de Jesus, que o enviou para abrir os olhos dos gentios e convertê-los das trevas para a luz. Ele diz que não foi desobediente à visão do céu e que anuncia o que Moisés e os profetas disseram: o Cristo sofreria e ressuscitaria. Festo grita que ele está louco. Paulo pergunta se o rei crê nos profetas. Agripa responde: em tão pouco tempo você quer me convencer? Saindo, todos concordam que Paulo não merece morte nem prisão.",
+      "avatars": [
+        "agripa",
+        "paulo",
+        "festo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_26": [
+      {
+        "id": "st-at26-1",
+        "characterId": "agripa",
+        "time": "Na Sala de Audiências",
+        "image": "assets/media/at_26/at26_atos_26_post.jpg",
+        "mediaHint": "Um rei com manto de púrpura sentado ao lado de uma rainha, inclinado para a frente, enquanto um prisioneiro acorrentado fala com o braço estendido.",
+        "ref": "At 26.1–32 · ONBV",
+        "caption": "Eu ouvi um prisioneiro tentar me convencer."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_26": [
+      {
+        "id": "post-at26-atos-26",
+        "type": "image",
+        "characterId": "agripa",
+        "time": "Na Sala de Audiências",
+        "ref": "At 26.1–32 · ONBV",
+        "badge": "Atos 26 · Cesareia · Diante do Rei",
+        "image": "assets/media/at_26/at26_atos_26_post.jpg",
+        "mediaHint": "Um rei com manto de púrpura sentado ao lado de uma rainha, inclinado para a frente, enquanto um prisioneiro acorrentado fala com o braço estendido.",
+        "featuredCharacters": [
+          "agripa"
+        ],
+        "likes": 1062,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Festo achou que ele estava louco. Ele se voltou para mim e perguntou se eu cria nos profetas. Eu respondi: "
+          },
+          {
+            "type": "term",
+            "key": "atos26",
+            "value": "Você acha que em tão pouco tempo pode convencer-me a tornar-me seguidor de Cristo?"
+          }
+        ],
+        "verse": {
+          "id": "at-26-1-32",
+          "ref": "Atos 26.1–32",
+          "book": "at",
+          "chapter": 26,
+          "fromVerse": 1,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.26.NVI"
+        },
+        "contextNote": "Jesus enviou Paulo para que os gentios se convertessem das trevas para a luz (26.18).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at26-1",
+      "eraId": "at_26",
+      "seriesTitle": "Atos · A Caminho de Roma",
+      "nextLabel": "Ir para At 27",
+      "nextReelId": "reel-at27-1",
+      "characterId": "agripa",
+      "videoAsset": "assets/media/at_26/videos/at26_atos_26_reel.mp4",
+      "posterAsset": "assets/media/at_26/at26_atos_26_post.jpg",
+      "mediaHint": "Um rei com manto de púrpura sentado ao lado de uma rainha, inclinado para a frente, enquanto um prisioneiro acorrentado fala com o braço estendido.",
+      "durationLabel": "0:32",
+      "likes": 1156,
+      "caption": "Eu disse a Festo: ele poderia ser posto em liberdade.",
+      "subtitle": "“pudessem tornar-se como eu sou, mas sem estas correntes” — At 26.29",
+      "ref": "At 26.1–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

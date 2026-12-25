@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "temploQueimado": {
+      "word": "o templo do Senhor foi queimado",
+      "characterId": "zedequias",
+      "question": "O que a destruição do templo significou para Judá?",
+      "characterAnswer": "O templo era o lugar onde o Senhor tinha posto o seu nome. Vê-lo queimado parecia o fim de tudo: da cidade, do trono de Davi, da aliança. Mas o Senhor tinha avisado por muitos profetas, e eu não quis ouvir.",
+      "appNote": "Jerusalém caiu em 586 a.C. Jeremias acompanhou o cerco e lamentou a destruição (Jr 39; 52; Lm 1). O livro termina com uma faísca de esperança: Joaquim, da linhagem de Davi, é libertado e come à mesa do rei (2 Rs 25.27–30).",
+      "ref": "2 Rs 25.8–10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_25",
+      "title": "A Queda de Jerusalém",
+      "ref": "2 Rs 25.1–30",
+      "state": "playable",
+      "description": "Zedequias se rebela, e Nabucodonosor cerca Jerusalém. Depois de dois anos de fome, o muro é rompido; Zedequias foge e é capturado nas planícies de Jericó, vê os filhos executados e tem os olhos vazados. Nebuzaradã queima o templo, o palácio e as casas e derruba os muros. Gedalias é nomeado governador e assassinado. No exílio, o rei Joaquim é libertado e come à mesa do rei da Babilônia.",
+      "avatars": [
+        "zedequias",
+        "nabucodonosor"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_25": [
+      {
+        "id": "st-2rs25-1",
+        "characterId": "zedequias",
+        "time": "Jerusalém em Chamas · Quinto Mês",
+        "image": "assets/media/2rs_25/2rs25_queda_jerusalem_post.jpg",
+        "mediaHint": "O templo de Jerusalém em chamas visto à distância, com os muros derrubados e uma fila de exilados acorrentados descendo a encosta em direção à Babilônia sob um céu vermelho.",
+        "ref": "2 Rs 25.1–30 · ONBV",
+        "caption": "A fome tomou a cidade. Naquela noite, abrimos um buraco no muro e fugimos pela porta entre os muros duplos, perto do jardim do rei."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_25": [
+      {
+        "id": "post-2rs25-queda-jerusalem",
+        "type": "image",
+        "characterId": "zedequias",
+        "time": "Jerusalém em Chamas · Quinto Mês",
+        "ref": "2 Rs 25.1–30 · ONBV",
+        "badge": "2 Reis 25 · Jerusalém · O Templo Destruído",
+        "image": "assets/media/2rs_25/2rs25_queda_jerusalem_post.jpg",
+        "mediaHint": "O templo de Jerusalém em chamas visto à distância, com os muros derrubados e uma fila de exilados acorrentados descendo a encosta em direção à Babilônia sob um céu vermelho.",
+        "featuredCharacters": [
+          "zedequias",
+          "nabucodonosor"
+        ],
+        "likes": 1025,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os babilônios me alcançaram nas planícies de Jericó, e todos os meus homens me abandonaram. Executaram os meus filhos diante dos meus olhos e depois vazaram os meus olhos. Fui levado acorrentado para a Babilônia. A última coisa que vi foi o fim da minha casa; depois, "
+          },
+          {
+            "type": "term",
+            "key": "temploQueimado",
+            "value": "o templo do Senhor foi queimado"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2rs-25-1-30",
+          "ref": "2 Reis 25.1–30",
+          "book": "2rs",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.25.NVI"
+        },
+        "contextNote": "Gedalias, nomeado governador em Mispá, é assassinado, e o povo foge para o Egito (2 Rs 25.22–26). Mesmo no exílio, a linhagem de Davi continua viva em Joaquim.",
+        "comments": [
+          {
+            "characterId": "nabucodonosor",
+            "role": "Rei da Babilônia",
+            "text": "Nebuzaradã, o comandante da minha guarda, pôs fogo no templo, no palácio e em todas as casas importantes de Jerusalém."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs25-1",
+      "eraId": "2rs_25",
+      "seriesTitle": "2 Reis · O Exílio",
+      "nextLabel": "Voltar a 2 Rs 1",
+      "nextReelId": "reel-2rs01-1",
+      "characterId": "zedequias",
+      "videoAsset": "assets/media/2rs_25/videos/2rs25_queda_jerusalem_reel.mp4",
+      "posterAsset": "assets/media/2rs_25/2rs25_queda_jerusalem_post.jpg",
+      "mediaHint": "O templo de Jerusalém em chamas visto à distância, com os muros derrubados e uma fila de exilados acorrentados descendo a encosta em direção à Babilônia sob um céu vermelho.",
+      "durationLabel": "0:31",
+      "likes": 1115,
+      "caption": "O templo queimou, e a última coisa que vi foi a queda da minha casa.",
+      "subtitle": "“comia regularmente à mesa do rei” — 2 Rs 25.29",
+      "ref": "2 Rs 25.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

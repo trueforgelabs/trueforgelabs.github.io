@@ -1,0 +1,140 @@
+{
+  "characters": {
+    "ner": {
+      "id": "ner",
+      "name": "Ner",
+      "handle": "@ner.benjamim",
+      "avatar": "assets/characters/ner/avatar.jpg",
+      "sheetAsset": "assets/characters/ner/sheet.jpg",
+      "status": "Pai de Abner · 1 Sm 14",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1sm_14",
+      "bio": "Tio do rei Saul, na tribo de Benjamim, e pai de Abner, o comandante do exército de Israel.",
+      "lineage": "Pai de Abner · Tribo de Benjamim (1 Sm 14.50–51; 1 Cr 8.33)"
+    }
+  },
+  "terms": {
+    "melNaFloresta": {
+      "word": "mel",
+      "characterId": "jonatas",
+      "question": "Por que você criticou o juramento de jejum do seu pai?",
+      "characterAnswer": "Porque o povo estava exausto de tanto perseguir os filisteus! Eu provei só um pouco de mel na ponta da vara e logo recuperei as forças. Se todos tivessem comido, a vitória teria sido muito maior. Um juramento apressado quase custou a minha vida.",
+      "appNote": "O juramento de Saul (1 Sm 14.24) lembra o voto de Jefté (Jz 11.30–31): promessas impulsivas que põem em risco o próprio filho. O povo resgata Jônatas da morte (v. 45).",
+      "ref": "1 Sm 14.27–30, 45 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_14",
+      "title": "Jônatas no Penhasco de Micmás",
+      "ref": "1 Sm 14.1–52",
+      "state": "playable",
+      "description": "Jônatas e seu escudeiro escalam o penhasco até a guarnição filisteia, confiando que o Senhor pode salvar com muitos ou com poucos. A terra treme e os filisteus fogem. Saul impõe um juramento precipitado de jejum; Jônatas come mel sem saber, e o povo o salva da morte.",
+      "avatars": [
+        "jonatas",
+        "saul"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_14": [
+      {
+        "id": "st-1sm14-1",
+        "characterId": "jonatas",
+        "time": "Penhasco de Micmás · Bozez e Sené",
+        "image": "assets/media/1sm_14/1sm14_penhasco_micmas_post.jpg",
+        "mediaHint": "Jônatas escalando com as mãos e os pés um penhasco rochoso entre duas pedras pontiagudas, seguido por seu escudeiro, enquanto sentinelas filisteias olham lá de cima.",
+        "ref": "1 Sm 14.1–52 · ONBV",
+        "caption": "Eu disse ao meu escudeiro: vamos subir! Nada impede o Senhor de dar a vitória, seja com muitos ou com poucos. Subimos o penhasco de mãos e pés."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_14": [
+      {
+        "id": "post-1sm14-penhasco-micmas",
+        "type": "image",
+        "characterId": "jonatas",
+        "time": "Penhasco de Micmás · Bozez e Sené",
+        "ref": "1 Sm 14.1–52 · ONBV",
+        "badge": "1 Samuel 14 · Micmás · Com Muitos ou com Poucos",
+        "image": "assets/media/1sm_14/1sm14_penhasco_micmas_post.jpg",
+        "mediaHint": "Jônatas escalando com as mãos e os pés um penhasco rochoso entre duas pedras pontiagudas, seguido por seu escudeiro, enquanto sentinelas filisteias olham lá de cima.",
+        "featuredCharacters": [
+          "jonatas",
+          "saul"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os filisteus zombaram: subam aqui! Era o sinal que eu esperava. Subimos, a terra tremeu e o acampamento entrou em pânico. Depois, sem saber do juramento do meu pai, provei um pouco de "
+          },
+          {
+            "type": "term",
+            "key": "melNaFloresta",
+            "value": "mel"
+          },
+          {
+            "type": "text",
+            "value": " e meus olhos brilharam. Meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " quis me matar — o povo não deixou."
+          }
+        ],
+        "verse": {
+          "id": "1sm-14-1-52",
+          "ref": "1 Samuel 14.1–52",
+          "book": "1sm",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 52,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.14.NVI"
+        },
+        "contextNote": "As duas rochas do desfiladeiro de Micmás tinham nomes: Bozez ('brilhante') e Sené ('espinhosa') (1 Sm 14.4).",
+        "comments": [
+          {
+            "characterId": "saul",
+            "role": "Rei de Israel",
+            "text": "Que Deus me castigue se você não morrer, Jônatas!",
+            "replies": [
+              {
+                "characterId": "jonatas",
+                "role": "Filho do rei",
+                "text": "Só provei um pouco de mel, pai. Se é para morrer, estou aqui."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm14-1",
+      "eraId": "1sm_14",
+      "seriesTitle": "1 Samuel · Saul, o Primeiro Rei",
+      "nextLabel": "Ir para 1 Sm 15",
+      "nextReelId": "reel-1sm15-1",
+      "characterId": "jonatas",
+      "videoAsset": "assets/media/1sm_14/videos/1sm14_penhasco_micmas_reel.mp4",
+      "posterAsset": "assets/media/1sm_14/1sm14_penhasco_micmas_post.jpg",
+      "mediaHint": "Jônatas escalando com as mãos e os pés um penhasco rochoso entre duas pedras pontiagudas, seguido por seu escudeiro, enquanto sentinelas filisteias olham lá de cima.",
+      "durationLabel": "0:36",
+      "likes": 1264,
+      "caption": "Dois homens e um penhasco. Para o Senhor, tanto faz se somos muitos ou poucos.",
+      "subtitle": "“nada o impedirá de nos dar a vitória, sejamos muitos ou poucos!” — 1 Sm 14.6",
+      "ref": "1 Sm 14.1–52 · ONBV",
+      "comments": []
+    }
+  ]
+}

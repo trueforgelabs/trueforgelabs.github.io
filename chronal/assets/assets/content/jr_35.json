@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias35": {
+      "word": "Não beberemos vinho",
+      "characterId": "jeremias",
+      "question": "O problema era o vinho?",
+      "characterAnswer": "Não. Eu usei o vinho para mostrar a fidelidade deles. Eles guardaram por gerações a palavra de um pai. Judá não guardou a palavra do Pai do céu.",
+      "appNote": "Jonadabe, filho de Recabe, apoiou Jeú contra o culto a Baal (2 Rs 10.15–23). Os recabitas viviam em tendas como nômades.",
+      "ref": "Jr 35 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_35",
+      "title": "Os Recabitas",
+      "ref": "Jr 35.1–19",
+      "state": "playable",
+      "description": "No tempo de Jeoaquim, Deus manda Jeremias levar os recabitas ao templo e oferecer vinho. Eles recusam: o nosso antepassado Jonadabe mandou não beber vinho nem construir casas, e nós obedecemos. Deus usa o exemplo: eles obedecem a um homem há gerações, mas Judá não obedece a Deus. Os recabitas são abençoados.",
+      "avatars": [
+        "jeremias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_35": [
+      {
+        "id": "st-jr35-1",
+        "characterId": "jeremias",
+        "time": "Numa Sala do Templo",
+        "image": "assets/media/jr_35/jr35_jeremias_35_post.jpg",
+        "mediaHint": "Jeremias oferecendo jarros de vinho a uma família de nômades numa sala do templo, enquanto todos recusam com a mão levantada.",
+        "ref": "Jr 35.1–19 · ONBV",
+        "caption": "Eu ofereci vinho aos recabitas, e eles recusaram."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_35": [
+      {
+        "id": "post-jr35-jeremias-35",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Numa Sala do Templo",
+        "ref": "Jr 35.1–19 · ONBV",
+        "badge": "Jeremias 35 · Jerusalém · Uma Família Fiel",
+        "image": "assets/media/jr_35/jr35_jeremias_35_post.jpg",
+        "mediaHint": "Jeremias oferecendo jarros de vinho a uma família de nômades numa sala do templo, enquanto todos recusam com a mão levantada.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 795,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu pus jarros de vinho diante deles. "
+          },
+          {
+            "type": "term",
+            "key": "jeremias35",
+            "value": "Não beberemos vinho"
+          },
+          {
+            "type": "text",
+            "value": ": o nosso antepassado mandou. Se eles obedecem a um homem, por que vocês não obedecem a Deus?"
+          }
+        ],
+        "verse": {
+          "id": "jr-35-1-19",
+          "ref": "Jeremias 35.1–19",
+          "book": "jr",
+          "chapter": 35,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.35.NVI"
+        },
+        "contextNote": "Os recabitas se refugiaram em Jerusalém por causa da invasão babilônica (35.11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr35-1",
+      "eraId": "jr_35",
+      "seriesTitle": "Jeremias · A Queda de Jerusalém",
+      "nextLabel": "Ir para Jr 36",
+      "nextReelId": "reel-jr36-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_35/videos/jr35_jeremias_35_reel.mp4",
+      "posterAsset": "assets/media/jr_35/jr35_jeremias_35_post.jpg",
+      "mediaHint": "Jeremias oferecendo jarros de vinho a uma família de nômades numa sala do templo, enquanto todos recusam com a mão levantada.",
+      "durationLabel": "0:33",
+      "likes": 925,
+      "caption": "Eu ouvi a família recusar: não beberemos vinho.",
+      "subtitle": "“Não beberemos vinho” — Jr 35.6",
+      "ref": "Jr 35.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "lucas6": {
+      "word": "Amem os seus inimigos",
+      "characterId": "mateus",
+      "question": "Por que amar os inimigos?",
+      "characterAnswer": "Porque assim nós nos parecemos com o Deus Altíssimo. Eu, que fui cobrador de impostos, sei o que é ser odiado. Ele me ensinou a responder com o bem, sem esperar nada de volta.",
+      "appNote": "Lucas registra a escolha dos doze depois de uma noite inteira de oração (6.12–13). O sermão acontece numa região plana (6.17).",
+      "ref": "Lc 6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_06",
+      "title": "Felizes os Pobres",
+      "ref": "Lc 6.1–49",
+      "state": "playable",
+      "description": "Jesus responde sobre o sábado e cura um homem de mão atrofiada. Depois de orar a noite toda no monte, escolhe os doze apóstolos. Numa região plana, ensina: felizes os pobres, ai dos ricos. Amem os seus inimigos, tratem os outros como querem ser tratados, sejam misericordiosos como o Pai, não julguem. A árvore boa dá bom fruto, e quem ouve e obedece constrói sobre a rocha.",
+      "avatars": [
+        "mateus",
+        "jesus",
+        "pedro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_06": [
+      {
+        "id": "st-lc06-1",
+        "characterId": "mateus",
+        "time": "Na Planície",
+        "image": "assets/media/lc_06/lc06_lucas_6_post.jpg",
+        "mediaHint": "Uma grande multidão numa região plana ao pé dos montes, com doentes estendendo as mãos para tocar em Jesus.",
+        "ref": "Lc 6.1–49 · ONBV",
+        "caption": "Eu ouvi o meu nome entre os doze."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_06": [
+      {
+        "id": "post-lc06-lucas-6",
+        "type": "image",
+        "characterId": "mateus",
+        "time": "Na Planície",
+        "ref": "Lc 6.1–49 · ONBV",
+        "badge": "Lucas 6 · Galileia · O Sermão na Planície",
+        "image": "assets/media/lc_06/lc06_lucas_6_post.jpg",
+        "mediaHint": "Uma grande multidão numa região plana ao pé dos montes, com doentes estendendo as mãos para tocar em Jesus.",
+        "featuredCharacters": [
+          "mateus"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele passou a noite orando e, de manhã, escolheu os doze. Eu estava entre eles. Depois, na planície, ensinou: "
+          },
+          {
+            "type": "term",
+            "key": "lucas6",
+            "value": "Amem os seus inimigos"
+          }
+        ],
+        "verse": {
+          "id": "lc-06-1-49",
+          "ref": "Lucas 6.1–49",
+          "book": "lc",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 49,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.6.NVI"
+        },
+        "contextNote": "6.31 resume a ética do sermão: tratar os outros como queremos ser tratados.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc06-1",
+      "eraId": "lc_06",
+      "seriesTitle": "Lucas · Na Galileia",
+      "nextLabel": "Ir para Lc 7",
+      "nextReelId": "reel-lc07-1",
+      "characterId": "mateus",
+      "videoAsset": "assets/media/lc_06/videos/lc06_lucas_6_reel.mp4",
+      "posterAsset": "assets/media/lc_06/lc06_lucas_6_post.jpg",
+      "mediaHint": "Uma grande multidão numa região plana ao pé dos montes, com doentes estendendo as mãos para tocar em Jesus.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Eu ouvi: Sejam misericordiosos, assim como o Pai de vocês é misericordioso.",
+      "subtitle": "“Felizes são vocês, os pobres, pois o Reino de Deus pertence a vocês” — Lc 6.20",
+      "ref": "Lc 6.1–49 · ONBV",
+      "comments": []
+    }
+  ]
+}

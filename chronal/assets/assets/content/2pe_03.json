@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "segundaPedro3": {
+      "word": "Para o Senhor um dia é como mil anos, e mil anos são como um dia",
+      "characterId": "pedro",
+      "question": "Por que a demora?",
+      "characterAnswer": "Ele não está sendo vagaroso. Eu escrevi que ele espera com paciência porque não quer que ninguém pereça e está dando mais tempo para os pecadores se arrependerem.",
+      "appNote": "3.15–16 cita as cartas do amado irmão Paulo, que algumas pessoas torciam.",
+      "ref": "2Pe 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2pe_03",
+      "title": "Um Dia como Mil Anos",
+      "ref": "2Pe 3.1–18",
+      "state": "playable",
+      "description": "Na sua segunda carta, Pedro lembra que nos últimos dias viriam zombadores perguntando onde está a vinda prometida. Mas para o Senhor um dia é como mil anos: ele é paciente, porque não quer que ninguém pereça. O dia do Senhor virá como um ladrão, e os irmãos esperam novos céus e nova terra. As cartas do amado irmão Paulo dizem o mesmo.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "paulo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2pe_03": [
+      {
+        "id": "st-2pe03-1",
+        "characterId": "pedro",
+        "time": "À Espera",
+        "image": "assets/media/2pe_03/2pe03_segunda_pedro_3_post.jpg",
+        "mediaHint": "Um céu de madrugada sobre uma cidade adormecida, com a primeira luz surgindo no horizonte.",
+        "ref": "2Pe 3.1–18 · ONBV",
+        "caption": "Eu respondi aos que zombavam da demora."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2pe_03": [
+      {
+        "id": "post-2pe03-segunda-pedro-3",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "À Espera",
+        "ref": "2Pe 3.1–18 · ONBV",
+        "badge": "2 Pedro 3 · Os Últimos Dias · O Ladrão",
+        "image": "assets/media/2pe_03/2pe03_segunda_pedro_3_post.jpg",
+        "mediaHint": "Um céu de madrugada sobre uma cidade adormecida, com a primeira luz surgindo no horizonte.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles zombavam: onde está a vinda que ele prometeu? Eu respondi: "
+          },
+          {
+            "type": "term",
+            "key": "segundaPedro3",
+            "value": "Para o Senhor um dia é como mil anos, e mil anos são como um dia"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2pe-03-1-18",
+          "ref": "2 Pedro 3.1–18",
+          "book": "2pe",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2PE.3.NVI"
+        },
+        "contextNote": "3.13: os irmãos aguardam novos céus e nova terra, onde habita a justiça.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2pe03-1",
+      "eraId": "2pe_03",
+      "seriesTitle": "2 Pedro · Lembrem-se",
+      "nextLabel": "Voltar a 2Pe 1",
+      "nextReelId": "reel-2pe01-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/2pe_03/videos/2pe03_segunda_pedro_3_reel.mp4",
+      "posterAsset": "assets/media/2pe_03/2pe03_segunda_pedro_3_post.jpg",
+      "mediaHint": "Um céu de madrugada sobre uma cidade adormecida, com a primeira luz surgindo no horizonte.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu escrevi: cresçam e conheçam melhor o nosso Senhor e Salvador Jesus Cristo.",
+      "subtitle": "“novos céus e nova terra depois disso tudo, onde habita a justiça” — 2Pe 3.13",
+      "ref": "2Pe 3.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

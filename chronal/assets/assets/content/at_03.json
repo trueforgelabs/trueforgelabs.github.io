@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "atos3": {
+      "word": "Não tenho prata nem ouro para você",
+      "characterId": "joao_apostolo",
+      "question": "De onde veio o poder da cura?",
+      "characterAnswer": "Não veio de nós. Pedro deixou isso claro ao povo: foi a fé no nome de Jesus. Eu estava ali e sabia que nós dois não tínhamos nada nas mãos.",
+      "appNote": "A reunião diária de oração no templo era às três horas da tarde (3.1).",
+      "ref": "At 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_03",
+      "title": "Não Tenho Prata nem Ouro",
+      "ref": "At 3.1–26",
+      "state": "playable",
+      "description": "Pedro e João sobem ao templo para a oração das três horas. Um homem coxo de nascimento pede esmola na porta chamada Formosa. Pedro diz: não tenho prata nem ouro; em nome de Jesus Cristo de Nazaré, ande! O homem salta, anda e entra no templo louvando a Deus. No Alpendre de Salomão, Pedro explica que foi a fé no nome de Jesus, o autor da vida que eles mataram e Deus ressuscitou, e chama o povo a voltar-se para Deus.",
+      "avatars": [
+        "joao_apostolo",
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_03": [
+      {
+        "id": "st-at03-1",
+        "characterId": "joao_apostolo",
+        "time": "Na Porta Formosa",
+        "image": "assets/media/at_03/at03_atos_3_post.jpg",
+        "mediaHint": "Um homem coxo sentado no chão ao lado de uma grande porta do templo, olhando para dois homens simples de pé diante dele.",
+        "ref": "At 3.1–26 · ONBV",
+        "caption": "Eu vi um coxo de nascença pular."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_03": [
+      {
+        "id": "post-at03-atos-3",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Na Porta Formosa",
+        "ref": "At 3.1–26 · ONBV",
+        "badge": "Atos 3 · Templo · A Porta Formosa",
+        "image": "assets/media/at_03/at03_atos_3_post.jpg",
+        "mediaHint": "Um homem coxo sentado no chão ao lado de uma grande porta do templo, olhando para dois homens simples de pé diante dele.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele esperava uma moeda. Pedro olhou para ele comigo e disse: "
+          },
+          {
+            "type": "term",
+            "key": "atos3",
+            "value": "Não tenho prata nem ouro para você"
+          },
+          {
+            "type": "text",
+            "value": ", mas em nome de Jesus Cristo de Nazaré, ande!"
+          }
+        ],
+        "verse": {
+          "id": "at-03-1-26",
+          "ref": "Atos 3.1–26",
+          "book": "at",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.3.NVI"
+        },
+        "contextNote": "Pedro chama Jesus de autor da vida, morto pelo povo e ressuscitado por Deus (3.15).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at03-1",
+      "eraId": "at_03",
+      "seriesTitle": "Atos · Testemunhas em Jerusalém",
+      "nextLabel": "Ir para At 4",
+      "nextReelId": "reel-at04-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/at_03/videos/at03_atos_3_reel.mp4",
+      "posterAsset": "assets/media/at_03/at03_atos_3_post.jpg",
+      "mediaHint": "Um homem coxo sentado no chão ao lado de uma grande porta do templo, olhando para dois homens simples de pé diante dele.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu vi o homem entrar no templo andando, pulando e louvando a Deus.",
+      "subtitle": "“Em nome de Jesus Cristo de Nazaré, eu digo: Ande” — At 3.6",
+      "ref": "At 3.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo30": {
+      "word": "O choro pode durar a noite toda, mas de manhã ele nos devolve a alegria",
+      "characterId": "davi",
+      "question": "O que você aprendeu nessa noite de choro?",
+      "characterAnswer": "Eu pensava que nunca seria abalado, porque tudo ia bem. Quando Deus escondeu o rosto, percebi que a minha segurança vinha dele. Depois da noite, a manhã chegou.",
+      "appNote": "O título liga o salmo à dedicação de uma 'casa', talvez o palácio de Davi (2 Sm 5.11) ou o local do futuro templo (1 Cr 22.1).",
+      "ref": "Sl 30 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_30",
+      "title": "De Manhã Vem a Alegria",
+      "ref": "Sl 30.1–12",
+      "state": "playable",
+      "description": "Davi louva a Deus por tê-lo tirado do mundo dos mortos. Ele tinha se sentido seguro na prosperidade, mas Deus escondeu o rosto e ele ficou aflito. Clamou, e o Senhor transformou o seu lamento em dança e trocou o pano de saco por alegria.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_30": [
+      {
+        "id": "st-sl30-1",
+        "characterId": "davi",
+        "time": "Dedicação da Casa",
+        "image": "assets/media/sl_30/sl30_salmo_30_post.jpg",
+        "mediaHint": "Davi dançando com alegria sobre um pano de saco jogado no chão, num salão iluminado, com músicos tocando ao redor.",
+        "ref": "Sl 30.1–12 · ONBV",
+        "caption": "Eu exaltarei o Senhor, pois me livrou. Os meus inimigos não puderam se alegrar com a minha queda."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_30": [
+      {
+        "id": "post-sl30-salmo-30",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Dedicação da Casa",
+        "ref": "Sl 30.1–12 · ONBV",
+        "badge": "Salmos 30 · Salmo de Davi · Lamento em Dança",
+        "image": "assets/media/sl_30/sl30_salmo_30_post.jpg",
+        "mediaHint": "Davi dançando com alegria sobre um pano de saco jogado no chão, num salão iluminado, com músicos tocando ao redor.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1210,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A ira dele dura um instante, mas o seu favor dura a vida toda. "
+          },
+          {
+            "type": "term",
+            "key": "salmo30",
+            "value": "O choro pode durar a noite toda, mas de manhã ele nos devolve a alegria"
+          },
+          {
+            "type": "text",
+            "value": ". O Senhor transformou o meu lamento em dança, tirou a minha roupa de luto e me vestiu de alegria. Para sempre lhe darei graças!"
+          }
+        ],
+        "verse": {
+          "id": "sl-30-1-12",
+          "ref": "Salmos 30.1–12",
+          "book": "sl",
+          "chapter": 30,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.30.NVI"
+        },
+        "contextNote": "Davi confessa que, na prosperidade, pensou que nunca seria abalado (Sl 30.6).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl30-1",
+      "eraId": "sl_30",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 31",
+      "nextReelId": "reel-sl31-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_30/videos/sl30_salmo_30_reel.mp4",
+      "posterAsset": "assets/media/sl_30/sl30_salmo_30_post.jpg",
+      "mediaHint": "Davi dançando com alegria sobre um pano de saco jogado no chão, num salão iluminado, com músicos tocando ao redor.",
+      "durationLabel": "0:36",
+      "likes": 720,
+      "caption": "O choro durou a noite toda. De manhã, Deus me devolveu a alegria.",
+      "subtitle": "“O choro pode durar a noite toda, mas de manhã ele nos devolve a alegria” — Sl 30.5",
+      "ref": "Sl 30.1–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

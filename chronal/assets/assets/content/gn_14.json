@@ -1,0 +1,355 @@
+{
+  "characters": {
+    "melquisedeque": {
+      "id": "melquisedeque",
+      "name": "Melquisedeque",
+      "handle": "@rei.melquisedeque",
+      "avatar": "assets/characters/melquisedeque/avatar.jpg",
+      "sheetAsset": "assets/characters/melquisedeque/sheet.jpg",
+      "status": "Rei de Salém · Sacerdote",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_14",
+      "bio": "Rei de Salém (“Paz”) e sacerdote do Deus Altíssimo (El Elyon). Saiu ao encontro de Abrão com pão e vinho após o resgate de Ló, pronunciando bênção e recebendo o dízimo.",
+      "lineage": "Rei de Justiça e Paz · Sacerdote do Deus Altíssimo (Gn 14.18–20)"
+    }
+  },
+  "terms": {
+    "abraoHebreu": {
+      "word": "Abrão, o hebreu",
+      "characterId": "criacao",
+      "question": "Esta é a primeira vez que a palavra “hebreu” aparece na Bíblia?",
+      "characterAnswer": "Sim! O nome “hebreu” liga Abrão à linhagem de Héber e identifica aquele que “atravessou para o outro lado” do grande rio Eufrates, vivendo em Canaã como peregrino fiel ao Deus Altíssimo.",
+      "appNote": "Gênesis 14.13 é a estreia absoluta do termo “hebreu” (*ivri*) na Bíblia — ligando Abrão a Héber (Gn 10.21) e à ideia de peregrino vindo de além do rio, respeitado por aliados como Manre, Escol e Aner.",
+      "ref": "Gn 14.13 · ONBV"
+    },
+    "melquisedeque": {
+      "word": "Melquisedeque",
+      "characterId": "melquisedeque",
+      "question": "O que significam “Melquisedeque” e “Rei de Salém”?",
+      "characterAnswer": "Meu nome significa “Rei de Justiça” e minha cidade, Salém, significa “Paz” — a antiga Jerusalém. Sirvo como sacerdote ao Deus Altíssimo, Criador dos céus e da terra.",
+      "appNote": "Melquisedeque reaparece no Salmo 110.4 e na Carta aos Hebreus (Hb 7) como figura enigmática que une realeza e sacerdócio, oferecendo pão e vinho e apontando para o sacerdócio eterno de Cristo.",
+      "ref": "Gn 14.18–20 · ONBV"
+    },
+    "elElyon": {
+      "word": "Deus Altíssimo",
+      "characterId": "melquisedeque",
+      "question": "Por que Melquisedeque chama Deus de “Deus Altíssimo, Criador dos céus e da terra”?",
+      "characterAnswer": "Para lembrar a Abrão — bem diante do rei de Sodoma — que toda vitória e toda riqueza pertencem ao Senhor soberano acima de todos os reis da terra.",
+      "appNote": "Em hebraico, \"El Elyon\" (Deus Altíssimo). Abrão adota imediatamente o mesmo título em Gn 14.22, unindo-o ao nome “Senhor” (YHWH) e recusando depender dos despojos de Sodoma.",
+      "ref": "Gn 14.19, 22 · ONBV"
+    },
+    "dizimo": {
+      "word": "dízimo de tudo",
+      "characterId": "abraao",
+      "question": "O dízimo já existia séculos antes da Lei de Moisés?",
+      "characterAnswer": "Sim! Ao ouvir Melquisedeque reconhecer que a vitória veio do Deus Altíssimo, entreguei espontaneamente a décima parte de tudo em gratidão — séculos antes de existir qualquer mandamento escrito.",
+      "appNote": "Gênesis 14.20 registra o primeiro dízimo voluntário da Bíblia, motivado por gratidão após o livramento — contrastando com a recusa total de Abrão em aceitar recompensa do rei de Sodoma logo em seguida.",
+      "ref": "Gn 14.20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_14",
+      "title": "Resgate de Ló e Melquisedeque",
+      "ref": "Gn 14.1–24",
+      "state": "playable",
+      "description": "A guerra dos quatro reis contra cinco, o sequestro de Ló, o resgate noturno de Abrão com 318 homens e o encontro com Melquisedeque.",
+      "avatars": [
+        "abraao",
+        "lo",
+        "melquisedeque"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_14": [
+      {
+        "id": "st-gn14-1",
+        "characterId": "lo",
+        "time": "Vale de Sidim · Sodoma saqueada",
+        "image": "assets/media/gn_14/gn14_guerra_reis_post.jpg",
+        "mediaHint": "Exércitos dos quatro reis do oriente marchando pelo vale de Sidim com fumaça erguendo-se de Sodoma enquanto prisioneiros são conduzidos rumo ao norte.",
+        "ref": "Gn 14.11–12 · ONBV",
+        "caption": "Quatro reis do oriente derrotaram Sodoma no vale de Sidim e levaram a cidade inteira — fui capturado junto com minha família."
+      },
+      {
+        "id": "st-gn14-2",
+        "characterId": "abraao",
+        "time": "Noite em Dã · 318 homens",
+        "image": "assets/media/gn_14/gn14_resgate_noturno_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) liderando seus 318 homens com tochas discretas sob o céu estrelado descendo pelas colinas de Dã para resgatar Ló.",
+        "ref": "Gn 14.14–16 · ONBV",
+        "caption": "Não importam os erros que Ló cometeu ao escolher o vale: ele continua sendo minha família. Partimos hoje mesmo até Dã para trazê-lo de volta."
+      },
+      {
+        "id": "st-gn14-3",
+        "characterId": "melquisedeque",
+        "time": "Vale de Savé · Pão e vinho",
+        "image": "assets/media/gn_14/gn14_melquisedeque_post.jpg",
+        "mediaHint": "Melquisedeque (aparência canônica: manto real-sacerdotal branco e dourado, coroa discreta) oferecendo pão e uma taça de vinho a Abraão sob luz dourada serena.",
+        "ref": "Gn 14.18–20 · ONBV",
+        "caption": "Bendito seja Abrão pelo Deus Altíssimo, Criador dos céus e da terra — foi Ele quem entregou os inimigos em suas mãos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_14": [
+      {
+        "id": "post-gn14-guerra-quatro-reis",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Vale de Sidim · A primeira guerra bíblica",
+        "ref": "Gn 14.1–12 · ONBV",
+        "badge": "Gênesis 14 · Parte 1/4 · Ló capturado",
+        "image": "assets/media/gn_14/gn14_guerra_reis_post.jpg",
+        "mediaHint": "Batalha antiga no vale árido de Sidim com poços escuros de betume, estandartes dos quatro reis orientais e colunas de poeira enquanto cativos de Sodoma são levados.",
+        "featuredCharacters": [
+          "lo"
+        ],
+        "likes": 435,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A escolha de "
+          },
+          {
+            "type": "mention",
+            "characterId": "lo",
+            "value": "@lo.sobrinho"
+          },
+          {
+            "type": "text",
+            "value": " cobra seu primeiro preço: uma coalizão de quatro reis liderada por Quedorlaomer derrota os cinco reis do vale de Sidim (cheio de poços de betume), saqueia Sodoma e Gomorra e leva Ló prisioneiro com todos os seus bens."
+          }
+        ],
+        "verse": {
+          "id": "gn-14-1-12",
+          "ref": "Gênesis 14.1–12",
+          "book": "gn",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.14.NVI"
+        },
+        "contextNote": "Gênesis 14 é a primeira guerra registrada na Bíblia e traz um contraste dramático: Ló já não apenas acampava perto de Sodoma (Gn 13.12), mas agora “morava em Sodoma” (v. 12).",
+        "comments": []
+      },
+      {
+        "id": "post-gn14-resgate-noturno",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Manre → Dã → Hobá · Operação de resgate",
+        "ref": "Gn 14.13–16 · ONBV",
+        "badge": "Gênesis 14 · Parte 2/4 · 318 homens",
+        "image": "assets/media/gn_14/gn14_resgate_noturno_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) montado ou marchando à frente de seus homens treinados sob luar prateado nas colinas de Dã, resgatando Ló e as famílias cativas.",
+        "featuredCharacters": [
+          "abraao",
+          "lo"
+        ],
+        "likes": 598,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um fugitivo chegou aos carvalhos de Manre me procurando — "
+          },
+          {
+            "type": "term",
+            "key": "abraoHebreu",
+            "value": "eu, o hebreu"
+          },
+          {
+            "type": "text",
+            "value": " — para avisar que meu sobrinho "
+          },
+          {
+            "type": "mention",
+            "characterId": "lo",
+            "value": "@lo.sobrinho"
+          },
+          {
+            "type": "text",
+            "value": " fora levado cativo. Reuni 318 homens treinados nascidos em minha casa, dividi as forças à noite perto de Dã, perseguimos os invasores até além de Damasco e trouxemos Ló, as mulheres e todo o povo de volta em segurança."
+          }
+        ],
+        "verse": {
+          "id": "gn-14-13-16",
+          "ref": "Gênesis 14.13–16",
+          "book": "gn",
+          "chapter": 14,
+          "fromVerse": 13,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.14.NVI"
+        },
+        "contextNote": "Abrão, que em Gn 12 cedeu ao medo no Egito, surge aqui corajoso e leal: arrisca a própria vida por um sobrinho que havia escolhido egoisticamente a melhor terra no capítulo anterior.",
+        "comments": [
+          {
+            "characterId": "lo",
+            "role": "Resgatado",
+            "text": "Quando achei que tudo estava perdido na estrada para Damasco, ouvi a voz do meu tio no meio da noite.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn14-melquisedeque",
+        "type": "image",
+        "characterId": "melquisedeque",
+        "time": "Vale de Savé · Pão, vinho e bênção",
+        "ref": "Gn 14.17–20 · ONBV",
+        "badge": "Gênesis 14 · Parte 3/4 · Rei de Salém",
+        "image": "assets/media/gn_14/gn14_melquisedeque_post.jpg",
+        "mediaHint": "Encontro solene e luminoso: Melquisedeque (aparência canônica: manto sacerdotal branco-ouro) entregando pão e vinho e abençoando Abraão (aparência canônica) inclinado em reverência no Vale de Savé.",
+        "featuredCharacters": [
+          "melquisedeque",
+          "abraao"
+        ],
+        "likes": 692,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No retorno da batalha, saí de Salém ao encontro de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " trazendo pão e vinho. Como "
+          },
+          {
+            "type": "term",
+            "key": "melquisedeque",
+            "value": "rei de justiça e paz"
+          },
+          {
+            "type": "text",
+            "value": ", sacerdote do "
+          },
+          {
+            "type": "term",
+            "key": "elElyon",
+            "value": "Deus Altíssimo"
+          },
+          {
+            "type": "text",
+            "value": ", pronunciei bênção sobre ele — e ele entregou em gratidão o "
+          },
+          {
+            "type": "term",
+            "key": "dizimo",
+            "value": "dízimo de tudo"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-14-17-20",
+          "ref": "Gênesis 14.17–20",
+          "book": "gn",
+          "chapter": 14,
+          "fromVerse": 17,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.14.NVI"
+        },
+        "contextNote": "Repare na cena de dois reis diante de Abrão: Melquisedeque (Rei de Salém/Paz) chega dando pão, vinho e bênção de Deus; logo depois o rei de Sodoma chega propondo barganha material.",
+        "comments": []
+      },
+      {
+        "id": "post-gn14-recusa-sodoma",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Vale do Rei · Integridade diante de Sodoma",
+        "ref": "Gn 14.21–24 · ONBV",
+        "badge": "Diálogo · Parte 4/4 · Nem uma correia de sandália",
+        "image": "assets/media/gn_14/gn14_recusa_sodoma_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) erguendo a mão em juramento firme recusando baús de despojos oferecidos pelo rei de Sodoma no Vale do Rei.",
+        "featuredCharacters": [
+          "abraao"
+        ],
+        "likes": 534,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois da dura lição que aprendi no Egito, recuso qualquer dívida moral com Sodoma — confiando minha riqueza e proteção unicamente ao "
+          },
+          {
+            "type": "term",
+            "key": "elElyon",
+            "value": "Deus Altíssimo"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-14-21-24",
+          "ref": "Gênesis 14.21–24",
+          "book": "gn",
+          "chapter": 14,
+          "fromVerse": 21,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.14.NVI"
+        },
+        "contextNote": "Essa recusa prepara exatamente a primeira frase do próximo capítulo (Gn 15.1): Abrão abriu mão de riquezas e talvez temesse represália dos reis derrotados — e Deus imediatamente lhe diz: “Não temas, Abrão; eu sou o teu escudo e a tua grandíssima recompensa!”",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "A oferta do rei de Sodoma (Gn 14.21)",
+            "text": "O rei de Sodoma propôs a Abrão: “Devolva-me apenas as pessoas, e fique para você com todos os bens recuperados!”",
+            "replies": []
+          },
+          {
+            "characterId": "abraao",
+            "role": "Juramento ao Deus Altíssimo (Gn 14.22–24)",
+            "text": "Levantei minha mão em juramento ao Senhor, o Deus Altíssimo, Criador dos céus e da terra: não aceitarei nem um fio nem uma correia de sandália do que é seu, para que você jamais diga “eu enriqueci Abrão”. Fiquem apenas a parte comida pelos meus jovens e a porção justa dos meus aliados Aner, Escol e Manre.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn14-1",
+      "eraId": "gn_14",
+      "seriesTitle": "Resgate · Parte 1/2 — A Marcha Noturna",
+      "nextLabel": "Parte 2/2 — Melquisedeque, Rei de Salém",
+      "nextReelId": "reel-gn14-2",
+      "characterId": "abraao",
+      "videoAsset": "assets/media/gn_14/videos/gn14_resgate_noturno.mp4",
+      "posterAsset": "assets/media/gn_14/gn14_resgate_noturno_post.jpg",
+      "mediaHint": "Vídeo animado: 318 homens de Abraão marchando sob luar nas colinas de Dã com tochas suaves para libertar Ló.",
+      "durationLabel": "0:12",
+      "likes": 540,
+      "caption": "Por fidelidade à minha família, atravessei a terra à noite com 318 homens treinados e resgatei meu sobrinho Ló.",
+      "subtitle": "“Trouxe de volta seu parente Ló com seus bens, as mulheres e o povo.” — Gn 14.16",
+      "ref": "Gn 14.1–16 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn14-2",
+      "eraId": "gn_14",
+      "seriesTitle": "Resgate · Parte 2/2 — Pão e Vinho em Salém",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn14-1",
+      "characterId": "melquisedeque",
+      "videoAsset": "assets/media/gn_14/videos/gn14_melquisedeque_salem.mp4",
+      "posterAsset": "assets/media/gn_14/gn14_melquisedeque_post.jpg",
+      "mediaHint": "Vídeo animado: Melquisedeque abençoando Abraão com pão e vinho sob luz dourada serena no Vale de Savé.",
+      "durationLabel": "0:12",
+      "likes": 625,
+      "caption": "Saí de Salém com pão e vinho para abençoar Abrão em nome do Deus Altíssimo — um encontro que jamais esquecerei.",
+      "subtitle": "“Bendito seja Abrão pelo Deus Altíssimo, Criador dos céus e da terra!” — Gn 14.19",
+      "ref": "Gn 14.17–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

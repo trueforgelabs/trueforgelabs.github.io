@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "joao6": {
+      "word": "Duzentos denários não seriam suficientes",
+      "characterId": "filipe",
+      "question": "Por que Jesus perguntou a Filipe?",
+      "characterAnswer": "Para me pôr à prova, porque ele já sabia o que ia fazer. Eu pensei em dinheiro e em contas. Ele pensou num rapaz com cinco pães e numa multidão saciada.",
+      "appNote": "Um denário era o salário de um dia de trabalho, e duzentos eram quase o salário de um ano.",
+      "ref": "Jo 6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_06",
+      "title": "O Pão da Vida",
+      "ref": "Jo 6.1–71",
+      "state": "playable",
+      "description": "Perto da Páscoa, uma grande multidão segue Jesus do outro lado do mar da Galileia. Ele pergunta a Filipe onde comprar pão. André aponta um rapaz com cinco pães de cevada e dois peixes, e cinco mil homens comem; sobram doze cestos. Querem fazê-lo rei, e ele se retira. À noite, anda sobre o mar: sou eu, não tenham medo. Em Cafarnaum, diz: eu sou o pão da vida. Muitos o abandonam, e Pedro diz: para quem iremos nós?",
+      "avatars": [
+        "filipe",
+        "jesus",
+        "andre",
+        "pedro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_06": [
+      {
+        "id": "st-joao06-1",
+        "characterId": "filipe",
+        "time": "No Monte, Perto da Páscoa",
+        "image": "assets/media/joao_06/joao06_joao_6_post.jpg",
+        "mediaHint": "Um rapaz entregando um pequeno cesto com pães e dois peixes a um discípulo no alto de um monte coberto de grama, diante de uma multidão.",
+        "ref": "Jo 6.1–71 · ONBV",
+        "caption": "Eu fiz as contas e não fechava."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_06": [
+      {
+        "id": "post-joao06-joao-6",
+        "type": "image",
+        "characterId": "filipe",
+        "time": "No Monte, Perto da Páscoa",
+        "ref": "Jo 6.1–71 · ONBV",
+        "badge": "João 6 · Mar da Galileia · Cinco Pães de Cevada",
+        "image": "assets/media/joao_06/joao06_joao_6_post.jpg",
+        "mediaHint": "Um rapaz entregando um pequeno cesto com pães e dois peixes a um discípulo no alto de um monte coberto de grama, diante de uma multidão.",
+        "featuredCharacters": [
+          "filipe"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele me perguntou onde comprar pão para toda aquela gente. Eu respondi: "
+          },
+          {
+            "type": "term",
+            "key": "joao6",
+            "value": "Duzentos denários não seriam suficientes"
+          },
+          {
+            "type": "text",
+            "value": ". Ele já sabia o que ia fazer."
+          }
+        ],
+        "verse": {
+          "id": "joao-06-1-71",
+          "ref": "João 6.1–71",
+          "book": "joao",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 71,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.6.NVI"
+        },
+        "contextNote": "Quando muitos vão embora, Pedro responde: só o Senhor tem as palavras que dão a vida eterna (6.68).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao06-1",
+      "eraId": "joao_06",
+      "seriesTitle": "João · A Luz do Mundo",
+      "nextLabel": "Ir para Jo 7",
+      "nextReelId": "reel-joao07-1",
+      "characterId": "filipe",
+      "videoAsset": "assets/media/joao_06/videos/joao06_joao_6_reel.mp4",
+      "posterAsset": "assets/media/joao_06/joao06_joao_6_post.jpg",
+      "mediaHint": "Um rapaz entregando um pequeno cesto com pães e dois peixes a um discípulo no alto de um monte coberto de grama, diante de uma multidão.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Eu ouvi: Eu sou o pão da vida.",
+      "subtitle": "“Eu sou o pão da vida. Aquele que vem a mim nunca terá fome” — Jo 6.35",
+      "ref": "Jo 6.1–71 · ONBV",
+      "comments": []
+    }
+  ]
+}

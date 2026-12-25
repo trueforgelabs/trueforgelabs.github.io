@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "segundaJoao1": {
+      "word": "que nos amemos uns aos outros",
+      "characterId": "joao_apostolo",
+      "question": "Por que não receber certos mestres?",
+      "characterAnswer": "Porque alguns negavam que Jesus Cristo veio à terra como ser humano. Eu pedi que não os recebessem em casa, para não se tornarem companheiros das suas obras.",
+      "appNote": "O ancião escreve à senhora eleita e aos seus filhos; muitos entendem que se trata de uma igreja local e dos seus membros.",
+      "ref": "2Jo 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2jo_01",
+      "title": "Andando na Verdade",
+      "ref": "2Jo 1.1–13",
+      "state": "playable",
+      "description": "João, o ancião, escreve à senhora eleita e aos seus filhos. Ele se alegra por encontrar alguns deles vivendo na verdade e lembra o mandamento do princípio: amar uns aos outros. Muitos enganadores negam que Jesus Cristo veio como ser humano; quem leva esse ensino não deve ser recebido em casa. Ele prefere não escrever mais, porque espera visitá-los face a face.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2jo_01": [
+      {
+        "id": "st-2jo01-1",
+        "characterId": "joao_apostolo",
+        "time": "Na Casa da Senhora Eleita",
+        "image": "assets/media/2jo_01/2jo01_segunda_joao_1_post.jpg",
+        "mediaHint": "Uma mulher abrindo a porta da casa para receber irmãos viajantes, com crianças espiando atrás dela.",
+        "ref": "2Jo 1.1–13 · ONBV",
+        "caption": "Eu me alegrei ao ver os filhos dela na verdade."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2jo_01": [
+      {
+        "id": "post-2jo01-segunda-joao-1",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Na Casa da Senhora Eleita",
+        "ref": "2Jo 1.1–13 · ONBV",
+        "badge": "2 João 1 · A Senhora Eleita · Face a Face",
+        "image": "assets/media/2jo_01/2jo01_segunda_joao_1_post.jpg",
+        "mediaHint": "Uma mulher abrindo a porta da casa para receber irmãos viajantes, com crianças espiando atrás dela.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu, o ancião, encontrei alguns dos filhos dela vivendo na verdade. Então lembrei o velho mandamento: "
+          },
+          {
+            "type": "term",
+            "key": "segundaJoao1",
+            "value": "que nos amemos uns aos outros"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2jo-01-1-13",
+          "ref": "2 João 1.1–13",
+          "book": "2jo",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2JN.1.NVI"
+        },
+        "contextNote": "No fim, ele prefere não escrever mais, porque espera visitá-los e conversar face a face.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2jo01-1",
+      "eraId": "2jo_01",
+      "seriesTitle": "2 João · Na Verdade",
+      "nextLabel": "Voltar a 2Jo 1",
+      "nextReelId": "reel-2jo01-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/2jo_01/videos/2jo01_segunda_joao_1_reel.mp4",
+      "posterAsset": "assets/media/2jo_01/2jo01_segunda_joao_1_post.jpg",
+      "mediaHint": "Uma mulher abrindo a porta da casa para receber irmãos viajantes, com crianças espiando atrás dela.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu escrevi: espero ir vê-los face a face em breve.",
+      "subtitle": "“ele nos mandou que amássemos uns aos outros” — 2Jo 1.6",
+      "ref": "2Jo 1.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

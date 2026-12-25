@@ -1,0 +1,139 @@
+{
+  "characters": {},
+  "terms": {
+    "espiritoDiferente": {
+      "word": "“meu servo Calebe tem um espírito diferente”",
+      "characterId": "calebe",
+      "question": "O que você sentiu quando ouviu o Senhor pronunciar seu nome diante de todo Israel?",
+      "characterAnswer": "Senti um tremor de gratidão que nunca vai sair do meu peito! Quando quase nos apedrejaram por dizer a verdade, a glória do Senhor apareceu na Tenda e jurou que eu e meu irmão Josué entraríamos na terra — e que as crianças que o povo temeu ver morrer seriam justamente quem herdaria Canaã!",
+      "appNote": "Na sua intercessão (Nm 14.17–19), Moisés apela às próprias palavras que Deus revelara no Sinai em Êx 34.6–7 (“tardio em irar-se, grande em amor fiel”). Deus perdoa a nação (v. 20), mas mantém a disciplina de um ano no deserto para cada um dos 40 dias de exploração.",
+      "ref": "Nm 14.17–38 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_14",
+      "title": "Rebelião em Cades e os Quarenta Anos no Deserto",
+      "ref": "Nm 14.1–45",
+      "state": "playable",
+      "description": "O povo chora a noite inteira querendo voltar ao Egito e ameaça apedrejar Calebe e Josué. A glória de Deus intervém, Moisés implora perdão — e a geração incrédula peregrinará quarenta anos, exceto Calebe e Josué.",
+      "avatars": [
+        "moises",
+        "calebe",
+        "josue",
+        "arao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_14": [
+      {
+        "id": "st-nm14-1",
+        "characterId": "josue",
+        "time": "Cades-Barneia · Rasgando as Vestes",
+        "image": "assets/media/nm_14/nm14_rebeliao_cades_post.jpg",
+        "mediaHint": "Josué e Calebe com as vestes rasgadas diante da multidão agitada em Cades enquanto a Glória luminosa de Deus surge repentinamente na Tenda do Encontro.",
+        "ref": "Nm 14.6–10 · ONBV",
+        "caption": "Não se rebelem contra o Senhor nem tenham medo! A proteção dos inimigos se foi, e o Senhor está conosco!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_14": [
+      {
+        "id": "post-nm14-cades-quarenta-anos",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Cades-Barneia · Noite de Lamento",
+        "ref": "Nm 14.1–45 · ONBV",
+        "badge": "Números 14 · Capítulo completo · Perdão e consequência",
+        "image": "assets/media/nm_14/nm14_rebeliao_cades_post.jpg",
+        "mediaHint": "Cena de grande tensão em Cades: Moisés e Arão prostrados em oração, Josué e Calebe firmes diante da multidão, e um clarão glorioso irrompendo da Tenda do Encontro.",
+        "featuredCharacters": [
+          "moises",
+          "calebe",
+          "josue",
+          "arao"
+        ],
+        "likes": 895,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A noite inteira o acampamento chorou querendo eleger um chefe para voltar ao Egito! Quando ameaçaram apedrejar "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "calebe",
+            "value": "@calebe.juda"
+          },
+          {
+            "type": "text",
+            "value": ", a glória do Senhor brilhou na Tenda. Intercedi lembrando a misericórdia fiel do Senhor — Ele perdoou o povo para não destruí-lo, declarou que "
+          },
+          {
+            "type": "term",
+            "key": "espiritoDiferente",
+            "value": "“meu servo Calebe tem um espírito diferente”"
+          },
+          {
+            "type": "text",
+            "value": ", mas decretou quarenta anos no deserto até a nova geração entrar em Canaã!"
+          }
+        ],
+        "verse": {
+          "id": "nm-14-1-45",
+          "ref": "Números 14.1–45",
+          "book": "nm",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 45,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.14.NVI"
+        },
+        "contextNote": "A derrota precipitada em Hormá (v. 40–45) prova que obediência atrasada movida por teimosia sem a presença de Deus não substitui a fé na hora certa.",
+        "comments": [
+          {
+            "characterId": "calebe",
+            "role": "Tribo de Judá",
+            "text": "Dói perder quarenta anos à porta da promessa por causa da incredulidade — mas guardo minha fé inteira para o dia em que entraremos!",
+            "replies": []
+          },
+          {
+            "characterId": "josue",
+            "role": "Sucessor de Moisés",
+            "text": "A ironia que me parte o coração: as crianças que o povo disse que morreriam no deserto são exatamente quem o Senhor vai carregar nos braços até Canaã.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm14-1",
+      "eraId": "nm_14",
+      "seriesTitle": "Números 14 · A Virada de Cades-Barneia",
+      "nextLabel": "Próximo: Promessa Futura e as Franjas Azuis",
+      "nextReelId": "reel-nm15-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/nm_14/videos/nm14_cades_reel.mp4",
+      "posterAsset": "assets/media/nm_14/nm14_rebeliao_cades_post.jpg",
+      "mediaHint": "Luz intensa explodindo da Tenda do Encontro detendo a multidão enquanto Moisés intercede pelo povo.",
+      "durationLabel": "0:35",
+      "likes": 842,
+      "caption": "Clamei ao Deus tardio em irar-se e grande em amor fiel — Ele perdoou o povo, mas a incredulidade transformou dias em quarenta anos no deserto.",
+      "subtitle": "“Eu os perdoei, conforme você pediu.” — Nm 14.20",
+      "ref": "Nm 14.1–45 · ONBV",
+      "comments": []
+    }
+  ]
+}

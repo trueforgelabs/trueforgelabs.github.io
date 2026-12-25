@@ -1,0 +1,162 @@
+{
+  "characters": {},
+  "terms": {
+    "escolheAVida": {
+      "word": "escolhe, pois, a vida, para que vivas, tu e a tua descendência",
+      "characterId": "moises",
+      "question": "Depois de tantos dias falando, por que você encerrou seus discursos com essa escolha tão direta entre a vida e a morte?",
+      "characterAnswer": "Porque Deus não nos trata como pedras sem vontade — Ele nos convida a amar de verdade! A Palavra não está escondida lá no alto dos céus nem do outro lado do mar como algo impossível: ela está bem perto, na sua boca e no seu coração! E mesmo se um dia Israel cair lá nos confins da terra, se voltar para Ele, o próprio Senhor restaurará o seu povo e circuncidará o seu coração para amá-lo! Por isso eu imploro: escolham a vida!",
+      "appNote": "Dt 30.6 (o próprio Deus circuncidando o coração para que Israel o ame) antecipa a promessa da Nova Aliança (Jr 31.33; Ez 36.26), e Dt 30.11–14 é citado por Paulo em Rm 10.6–8.",
+      "ref": "Dt 30.6, 11–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_30",
+      "title": "A Palavra Perto do Coração — Escolhe a Vida!",
+      "ref": "Dt 30.1–20",
+      "state": "playable",
+      "description": "O clímax emocionante dos discursos de Moisés: promessa de restauração e coração circuncidado mesmo após o exílio, a Palavra próxima na boca e no coração, e o apelo imortal diante dos céus e da terra: 'Escolhe, pois, a vida!'",
+      "avatars": [
+        "moises",
+        "nova_geracao",
+        "josue",
+        "eleazar",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_30": [
+      {
+        "id": "st-dt30-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · O Grande Apelo",
+        "image": "assets/media/dt_30/dt30_escolhe_vida_post.jpg",
+        "mediaHint": "Moisés de braços erguidos ao céu brilhante de Moabe diante de toda a multidão emocionada de Israel, com luz intensa atravessando o horizonte sobre o rio Jordão.",
+        "ref": "Dt 30.1–20 · ONBV",
+        "caption": "Os céus e a terra tomo hoje por testemunhas contra vocês: pus diante de vocês a vida e a morte, a bênção e a maldição. Escolham, pois, a vida — para que vivam vocês e seus filhos!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_30": [
+      {
+        "id": "post-dt30-restauracao-perto",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Esperança Além do Exílio",
+        "ref": "Dt 30.1–20 · ONBV",
+        "badge": "Deuteronômio 30 · Parte 1/2 · Coração Restaurado",
+        "image": "assets/media/dt_30/dt30_palavra_coracao_post.jpg",
+        "mediaHint": "Luz suave da alvorada sobre um caminho aberto que retorna das montanhas distantes de volta ao vale do Jordão, simbolizando restauração e graça.",
+        "featuredCharacters": [
+          "moises",
+          "nova_geracao",
+          "eleazar"
+        ],
+        "likes": 1054,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mesmo que um dia as dores do exílio alcancem seus descendentes até os confins dos céus, saibam que a misericórdia tem a última palavra: quando se voltarem de todo o coração para o Senhor, Ele terá compaixão, recolherá vocês de volta e Ele mesmo circuncidará o seu coração para que o amem e vivam! Pois este mandamento não está longe nos céus nem além do mar — a Palavra está bem perto de você, na sua boca e no seu coração!"
+          }
+        ],
+        "verse": {
+          "id": "dt-30-1-14",
+          "ref": "Deuteronômio 30.1–14",
+          "book": "dt",
+          "chapter": 30,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.30.NVI"
+        },
+        "contextNote": "Em Dt 30.6, Deus promete realizar aquilo que ordenara em Dt 10.16 — transformando o próprio coração humano por graça.",
+        "comments": [
+          {
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
+            "text": "Saber que o próprio Senhor promete renovar o coração de quem volta para Ele nos enche de esperança para todas as gerações!",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-dt30-escolhe-vida",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Clímax dos Discursos",
+        "ref": "Dt 30.1–20 · ONBV",
+        "badge": "Deuteronômio 30 · Parte 2/2 · Escolhe, Pois, a Vida!",
+        "image": "assets/media/dt_30/dt30_escolhe_vida_post.jpg",
+        "mediaHint": "Moisés com as mãos abertas sob o céu luminoso diante de Josué, Eleazar e toda a nova geração emocionada respondendo ao chamado para escolher a vida.",
+        "featuredCharacters": [
+          "moises",
+          "josue",
+          "nova_geracao",
+          "eleazar"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Chegou a hora da decisão, Israel! Os céus e a terra tomo hoje por testemunhas diante de vocês: pus diante de vocês a vida e a morte, a bênção e a maldição. "
+          },
+          {
+            "type": "term",
+            "key": "escolheAVida",
+            "value": "Escolhe, pois, a vida, para que vivas, tu e a tua descendência"
+          },
+          {
+            "type": "text",
+            "value": " — amando o Senhor, ouvindo a sua voz e apegando-se a Ele! Porque Ele mesmo é a sua vida e a longura dos seus dias na terra prometida a Abraão, Isaque e Jacó!"
+          }
+        ],
+        "verse": {
+          "id": "dt-30-15-20",
+          "ref": "Deuteronômio 30.15–20",
+          "book": "dt",
+          "chapter": 30,
+          "fromVerse": 15,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.30.NVI"
+        },
+        "contextNote": "Dt 30.19–20 é o cume retórico e espiritual de Deuteronômio: a vida não é apenas um prêmio externo, mas o próprio Deus ('pois Ele é a tua vida').",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Herdeiros da Promessa",
+            "text": "Nós escolhemos a vida! Escolhemos amar o Senhor e nos apegar a Ele, hoje e na terra além do Jordão!",
+            "replies": [
+              {
+                "characterId": "josue",
+                "role": "Sucessor de Moisés",
+                "text": "Que os céus e a terra guardem essa resposta nossa hoje em Moabe!"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt30-1",
+      "eraId": "dt_30",
+      "seriesTitle": "Escolhe a Vida · O Clímax de Moabe",
+      "nextLabel": "Ir para Dt 31",
+      "nextReelId": "reel-dt31-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_30/videos/dt30_escolhe_vida_reel.mp4",
+      "posterAsset": "assets/media/dt_30/dt30_palavra_coracao_post.jpg",
+      "mediaHint": "Moisés erguendo os braços ao céu azul dourado diante de toda a nação emocionada nas margens do Jordão.",
+      "durationLabel": "0:38",
+      "likes": 1196,
+      "caption": "Pus diante de vocês a vida e a morte, a bênção e a maldição: escolham, pois, a vida — porque o Senhor é a nossa vida!",
+      "subtitle": "“Escolhe, pois, a vida, para que vivas, tu e a tua descendência.” — Dt 30.19",
+      "ref": "Dt 30.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "characters": {},
+  "terms": {
+    "abraoAbraao": {
+      "word": "mais tarde conhecido como Abraão",
+      "characterId": "criacao",
+      "question": "Por que começar a história de Israel com Adão?",
+      "characterAnswer": "Porque o povo que voltou do exílio precisava saber quem era. As listas ligam Israel ao primeiro homem e mostram que a promessa a Abraão era para abençoar todas as nações.",
+      "appNote": "Os primeiros capítulos de 1 Crônicas resumem Gênesis em nomes. Mateus (1.1–17) e Lucas (3.23–38) também usam genealogias para apresentar Jesus.",
+      "ref": "1 Cr 1.1–4, 27–28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_01",
+      "title": "De Adão a Israel",
+      "ref": "1 Cr 1.1–54",
+      "state": "playable",
+      "description": "As crônicas começam com uma lista de nomes: de Adão a Noé, dos filhos de Noé às nações, de Sem a Abraão. Depois, os filhos de Ismael e de Quetura, Isaque e seus filhos Esaú e Israel, e os reis e chefes de Edom.",
+      "avatars": [
+        "adao",
+        "noe",
+        "abraao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_01": [
+      {
+        "id": "st-1cr01-1",
+        "characterId": "criacao",
+        "time": "Registros das Famílias · De Adão a Edom",
+        "image": "assets/media/1cr_01/1cr01_de_adao_a_israel_post.jpg",
+        "mediaHint": "Um longo rolo de pergaminho aberto sobre uma mesa de escriba, com nomes escritos em colunas e uma árvore genealógica dourada que sobe de Adão até Abraão.",
+        "ref": "1 Cr 1.1–54 · ONBV",
+        "caption": "Adão, Sete, Enos. A história de Israel começa com o primeiro homem."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_01": [
+      {
+        "id": "post-1cr01-de-adao-a-israel",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Registros das Famílias · De Adão a Edom",
+        "ref": "1 Cr 1.1–54 · ONBV",
+        "badge": "1 Crônicas 1 · Genealogias · O Começo de Tudo",
+        "image": "assets/media/1cr_01/1cr01_de_adao_a_israel_post.jpg",
+        "mediaHint": "Um longo rolo de pergaminho aberto sobre uma mesa de escriba, com nomes escritos em colunas e uma árvore genealógica dourada que sobe de Adão até Abraão.",
+        "featuredCharacters": [
+          "adao",
+          "noe",
+          "abraao"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Adão, Sete, Enos, Cainã, Maalalel, Jarede, Enoque, Matusalém, Lameque, Noé. Depois, Sem, Cam e Jafé e as nações. De Sem vem Abrão, "
+          },
+          {
+            "type": "term",
+            "key": "abraoAbraao",
+            "value": "mais tarde conhecido como Abraão"
+          },
+          {
+            "type": "text",
+            "value": ". A lista mostra que Israel não começou do nada: começou com a humanidade inteira."
+          }
+        ],
+        "verse": {
+          "id": "1cr-01-1-54",
+          "ref": "1 Crônicas 1.1–54",
+          "book": "1cr",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 54,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.1.NVI"
+        },
+        "contextNote": "As genealogias (1 Cr 1–9) foram escritas para um povo que voltava do exílio e reconstruía sua identidade (1 Cr 9.1–2).",
+        "comments": [
+          {
+            "characterId": "abraao",
+            "role": "Pai de muitas nações",
+            "text": "Os meus filhos foram Isaque e Ismael. A promessa passou por Isaque."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr01-1",
+      "eraId": "1cr_01",
+      "seriesTitle": "1 Crônicas · As Genealogias",
+      "nextLabel": "Ir para 1 Cr 2",
+      "nextReelId": "reel-1cr02-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1cr_01/videos/1cr01_de_adao_a_israel_reel.mp4",
+      "posterAsset": "assets/media/1cr_01/1cr01_de_adao_a_israel_post.jpg",
+      "mediaHint": "Um longo rolo de pergaminho aberto sobre uma mesa de escriba, com nomes escritos em colunas e uma árvore genealógica dourada que sobe de Adão até Abraão.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Adão, Sete, Enos... a história de Israel começa com o primeiro homem.",
+      "subtitle": "“Adão, Sete, Enos” — 1 Cr 1.1",
+      "ref": "1 Cr 1.1–54 · ONBV",
+      "comments": []
+    }
+  ]
+}

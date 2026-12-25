@@ -1,0 +1,119 @@
+{
+  "characters": {},
+  "terms": {
+    "tristezaEmAlegria": {
+      "word": "a tristeza se transformou em alegria",
+      "characterId": "mordecai",
+      "question": "Por que transformar esse livramento numa festa anual?",
+      "characterAnswer": "Para que nenhuma geração esquecesse. Os nossos filhos e netos precisavam saber que houve um dia marcado para a nossa destruição e que ele virou um dia de festa.",
+      "appNote": "Purim ainda é celebrado pelos judeus com a leitura do livro de Ester. Os judeus não tocaram nos bens dos inimigos (Et 9.10, 15–16), ao contrário do que o decreto permitia (8.11).",
+      "ref": "Et 9.20–28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "et_09",
+      "title": "A Festa de Purim",
+      "ref": "Et 9.1–32",
+      "state": "playable",
+      "description": "Em 13 de adar, o dia em que os inimigos esperavam destruir os judeus, acontece o contrário: os judeus se defendem em todas as províncias, sem tomar os bens dos inimigos. Em Susã, a luta continua mais um dia. Mordecai e Ester escrevem cartas estabelecendo a festa de Purim, para lembrar todos os anos a tristeza transformada em alegria.",
+      "avatars": [
+        "mordecai",
+        "ester"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "et_09": [
+      {
+        "id": "st-et09-1",
+        "characterId": "mordecai",
+        "time": "Todas as Províncias · Dias 14 e 15 de Adar",
+        "image": "assets/media/et_09/et09_purim_post.jpg",
+        "mediaHint": "Famílias judias celebrando com banquetes, trocando porções de comida e dando presentes aos pobres nas ruas de Susã, enquanto Mordecai e Ester selam cartas no palácio.",
+        "ref": "Et 9.1–32 · ONBV",
+        "caption": "No dia em que os inimigos dos judeus esperavam nos dominar, aconteceu exatamente o contrário."
+      }
+    ]
+  },
+  "postsByEra": {
+    "et_09": [
+      {
+        "id": "post-et09-purim",
+        "type": "image",
+        "characterId": "mordecai",
+        "time": "Todas as Províncias · Dias 14 e 15 de Adar",
+        "ref": "Et 9.1–32 · ONBV",
+        "badge": "Ester 9 · Susã · A Tristeza Virou Alegria",
+        "image": "assets/media/et_09/et09_purim_post.jpg",
+        "mediaHint": "Famílias judias celebrando com banquetes, trocando porções de comida e dando presentes aos pobres nas ruas de Susã, enquanto Mordecai e Ester selam cartas no palácio.",
+        "featuredCharacters": [
+          "mordecai",
+          "ester"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Escrevi a todos os judeus do reino: celebrem todos os anos os dias 14 e 15 de adar, com banquetes, presentes uns aos outros e ofertas aos pobres, porque "
+          },
+          {
+            "type": "term",
+            "key": "tristezaEmAlegria",
+            "value": "a tristeza se transformou em alegria"
+          },
+          {
+            "type": "text",
+            "value": ". Chamaram esses dias de Purim, por causa do pur que Hamã lançou. A rainha "
+          },
+          {
+            "type": "mention",
+            "characterId": "ester",
+            "value": "@ester.rainha"
+          },
+          {
+            "type": "text",
+            "value": " confirmou tudo com uma segunda carta."
+          }
+        ],
+        "verse": {
+          "id": "et-09-1-32",
+          "ref": "Ester 9.1–32",
+          "book": "et",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EST.9.NVI"
+        },
+        "contextNote": "A data sorteada por Hamã para a destruição dos judeus tornou-se a data da sua celebração (Et 9.1, 24–26).",
+        "comments": [
+          {
+            "characterId": "ester",
+            "role": "Rainha da Pérsia",
+            "text": "Escrevi junto com Mordecai para confirmar: a festa de Purim deve ser lembrada para sempre."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-et09-1",
+      "eraId": "et_09",
+      "seriesTitle": "Ester · A Reviravolta",
+      "nextLabel": "Ir para Et 10",
+      "nextReelId": "reel-et10-1",
+      "characterId": "mordecai",
+      "videoAsset": "assets/media/et_09/videos/et09_purim_reel.mp4",
+      "posterAsset": "assets/media/et_09/et09_purim_post.jpg",
+      "mediaHint": "Famílias judias celebrando com banquetes, trocando porções de comida e dando presentes aos pobres nas ruas de Susã, enquanto Mordecai e Ester selam cartas no palácio.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "O dia marcado para a nossa destruição virou um dia de festa para sempre.",
+      "subtitle": "“sua tristeza se transformou em alegria” — Et 9.22",
+      "ref": "Et 9.1–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

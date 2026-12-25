@@ -1,0 +1,111 @@
+{
+  "characters": {},
+  "terms": {
+    "tudoVemDeTi": {
+      "word": "Tudo o que temos vem de ti",
+      "characterId": "davi",
+      "question": "Por que você disse que só devolveram a Deus o que já era dele?",
+      "characterAnswer": "Porque o ouro, a prata e até o desejo de dar vieram do Senhor. Somos estrangeiros e peregrinos diante dele, como os nossos antepassados. Dar com alegria é reconhecer de quem tudo é.",
+      "appNote": "A oração de 1 Cr 29.10–19 inspirou a doxologia 'pois teu é o reino, o poder e a glória', acrescentada ao Pai-Nosso em antigas cópias de Mt 6.13.",
+      "ref": "1 Cr 29.10–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_29",
+      "title": "Tudo Vem de Ti",
+      "ref": "1 Cr 29.1–30",
+      "state": "playable",
+      "description": "Davi oferece ouro e prata do seu próprio tesouro para o templo, e os líderes contribuem de boa vontade. O povo se alegra. Davi louva a Deus diante da assembleia: tudo vem do Senhor. No dia seguinte, Salomão é ungido rei pela segunda vez. Davi morre bem velho, depois de quarenta anos de reinado.",
+      "avatars": [
+        "davi",
+        "salomao",
+        "zadoque"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_29": [
+      {
+        "id": "st-1cr29-1",
+        "characterId": "davi",
+        "time": "Assembleia de Israel · Último Louvor de Davi",
+        "image": "assets/media/1cr_29/1cr29_oracao_final_de_davi_post.jpg",
+        "mediaHint": "O idoso rei Davi de pé com os braços erguidos diante de uma assembleia, ao lado de pilhas de ouro, prata e pedras preciosas trazidas pelo povo para o templo.",
+        "ref": "1 Cr 29.1–30 · ONBV",
+        "caption": "O templo não será feito para homens, mas para o Senhor. Dei do meu próprio tesouro, e os líderes deram com alegria."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_29": [
+      {
+        "id": "post-1cr29-oracao-final-de-davi",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Assembleia de Israel · Último Louvor de Davi",
+        "ref": "1 Cr 29.1–30 · ONBV",
+        "badge": "1 Crônicas 29 · Jerusalém · Tudo Vem do Senhor",
+        "image": "assets/media/1cr_29/1cr29_oracao_final_de_davi_post.jpg",
+        "mediaHint": "O idoso rei Davi de pé com os braços erguidos diante de uma assembleia, ao lado de pilhas de ouro, prata e pedras preciosas trazidas pelo povo para o templo.",
+        "featuredCharacters": [
+          "davi",
+          "salomao"
+        ],
+        "likes": 1173,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Seus, ó Senhor, são o poder, a glória, a vitória e a majestade. Tudo nos céus e na terra é seu. Mas quem sou eu, e quem é o meu povo, para podermos dar tanto? "
+          },
+          {
+            "type": "term",
+            "key": "tudoVemDeTi",
+            "value": "Tudo o que temos vem de ti"
+          },
+          {
+            "type": "text",
+            "value": ", e nós apenas te demos o que já era teu."
+          }
+        ],
+        "verse": {
+          "id": "1cr-29-1-30",
+          "ref": "1 Crônicas 29.1–30",
+          "book": "1cr",
+          "chapter": 29,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.29.NVI"
+        },
+        "contextNote": "Davi morre bem velho, rico e cheio de honras, depois de reinar sete anos em Hebrom e trinta e três em Jerusalém (1 Cr 29.26–28).",
+        "comments": [
+          {
+            "characterId": "salomao",
+            "role": "Rei de Israel",
+            "text": "Pela segunda vez me coroaram, e todo o Israel me obedeceu."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr29-1",
+      "eraId": "1cr_29",
+      "seriesTitle": "1 Crônicas · O Lugar do Templo",
+      "nextLabel": "Voltar a 1 Cr 1",
+      "nextReelId": "reel-1cr01-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1cr_29/videos/1cr29_oracao_final_de_davi_reel.mp4",
+      "posterAsset": "assets/media/1cr_29/1cr29_oracao_final_de_davi_post.jpg",
+      "mediaHint": "O idoso rei Davi de pé com os braços erguidos diante de uma assembleia, ao lado de pilhas de ouro, prata e pedras preciosas trazidas pelo povo para o templo.",
+      "durationLabel": "0:35",
+      "likes": 1279,
+      "caption": "Tudo vem de ti, Senhor. Apenas te devolvemos o que já era teu.",
+      "subtitle": "“Seu, ó Senhor, é o reino” — 1 Cr 29.11",
+      "ref": "1 Cr 29.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

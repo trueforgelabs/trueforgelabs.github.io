@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "romanos15": {
+      "word": "Estou planejando fazer uma viagem à Espanha",
+      "characterId": "paulo",
+      "question": "Por que levar dinheiro a Jerusalém?",
+      "characterAnswer": "Porque os irmãos de lá passam dificuldades, e os gentios da Macedônia e da Acaia quiseram ajudar. Eu levo a oferta porque as notícias de Cristo chegaram a eles pela igreja de Jerusalém.",
+      "appNote": "Paulo pede orações para ser protegido dos incrédulos em Jerusalém (15.31); lá ele acabaria preso (At 21.33).",
+      "ref": "Rm 15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_15",
+      "title": "Até a Espanha",
+      "ref": "Rm 15.1–33",
+      "state": "playable",
+      "description": "Os fortes devem suportar os fracos, como Cristo, que não agradou a si mesmo. Judeus e gentios devem acolher uns aos outros como Cristo os acolheu. Paulo conta que pregou desde Jerusalém até o Ilírico, onde Cristo não era conhecido. Agora leva a Jerusalém a oferta da Macedônia e da Acaia e depois pretende passar por Roma a caminho da Espanha.",
+      "avatars": [
+        "paulo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_15": [
+      {
+        "id": "st-rm15-1",
+        "characterId": "paulo",
+        "time": "Antes de Partir para Jerusalém",
+        "image": "assets/media/rm_15/rm15_romanos_15_post.jpg",
+        "mediaHint": "Um mapa desenhado em couro com uma linha de Jerusalém pela Grécia até Roma e uma seta para a Espanha.",
+        "ref": "Rm 15.1–33 · ONBV",
+        "caption": "Eu quero ir aonde Cristo nunca foi anunciado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_15": [
+      {
+        "id": "post-rm15-romanos-15",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Antes de Partir para Jerusalém",
+        "ref": "Rm 15.1–33 · ONBV",
+        "badge": "Romanos 15 · Roma · Planos de Viagem",
+        "image": "assets/media/rm_15/rm15_romanos_15_post.jpg",
+        "mediaHint": "Um mapa desenhado em couro com uma linha de Jerusalém pela Grécia até Roma e uma seta para a Espanha.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu preguei de Jerusalém até o Ilírico. Agora levo uma oferta a Jerusalém e depois sigo adiante: "
+          },
+          {
+            "type": "term",
+            "key": "romanos15",
+            "value": "Estou planejando fazer uma viagem à Espanha"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-15-1-33",
+          "ref": "Romanos 15.1–33",
+          "book": "rm",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.15.NVI"
+        },
+        "contextNote": "15.13: que o Deus da esperança os encha de alegria e de paz.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm15-1",
+      "eraId": "rm_15",
+      "seriesTitle": "Romanos · O Culto Vivo",
+      "nextLabel": "Ir para Rm 16",
+      "nextReelId": "reel-rm16-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/rm_15/videos/rm15_romanos_15_reel.mp4",
+      "posterAsset": "assets/media/rm_15/rm15_romanos_15_post.jpg",
+      "mediaHint": "Um mapa desenhado em couro com uma linha de Jerusalém pela Grécia até Roma e uma seta para a Espanha.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Eu oro: Que o Deus da esperança os encha de alegria e de paz.",
+      "subtitle": "“acolham-se calorosamente uns aos outros, tal como Cristo os acolheu calorosamente” — Rm 15.7",
+      "ref": "Rm 15.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

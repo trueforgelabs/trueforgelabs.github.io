@@ -1,0 +1,120 @@
+{
+  "characters": {},
+  "terms": {
+    "alegriaOuvidaDeLonge": {
+      "word": "a alegria de Jerusalém era ouvida de longe",
+      "characterId": "neemias",
+      "question": "Por que caminhar sobre os muros?",
+      "characterAnswer": "Porque aqueles muros eram a prova de que Deus tinha feito a obra. Os mesmos inimigos que diziam que uma raposa os derrubaria agora ouviam, de longe, um povo cantando em cima deles.",
+      "appNote": "Tobias tinha zombado que o muro cairia se uma raposa subisse nele (Ne 4.3). A lista de sacerdotes e levitas de Ne 12.1–26 vai da geração de Jesua à de Neemias e Esdras.",
+      "ref": "Ne 12.27–43 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ne_12",
+      "title": "A Dedicação dos Muros",
+      "ref": "Ne 12.1–47",
+      "state": "playable",
+      "description": "Para a dedicação dos muros, os levitas vêm de toda parte com címbalos, liras e harpas. Sacerdotes e levitas se purificam e purificam o povo, as portas e os muros. Neemias divide os líderes em dois grandes coros que caminham sobre o muro em direções opostas, Esdras à frente de um deles, e se encontram no templo. A alegria se ouve de longe.",
+      "avatars": [
+        "neemias",
+        "esdras",
+        "jesua"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ne_12": [
+      {
+        "id": "st-ne12-1",
+        "characterId": "neemias",
+        "time": "Sobre os Muros de Jerusalém · Dia da Dedicação",
+        "image": "assets/media/ne_12/ne12_dedicacao_dos_muros_post.jpg",
+        "mediaHint": "Dois longos coros caminhando sobre os muros de Jerusalém em direções opostas, com harpas e címbalos, Esdras à frente de um e Neemias no outro, convergindo para o templo.",
+        "ref": "Ne 12.1–47 · ONBV",
+        "caption": "Chamei os levitas de todos os lugares onde moravam para celebrar a dedicação com cânticos de gratidão."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ne_12": [
+      {
+        "id": "post-ne12-dedicacao-dos-muros",
+        "type": "image",
+        "characterId": "neemias",
+        "time": "Sobre os Muros de Jerusalém · Dia da Dedicação",
+        "ref": "Ne 12.1–47 · ONBV",
+        "badge": "Neemias 12 · Jerusalém · Alegria Ouvida de Longe",
+        "image": "assets/media/ne_12/ne12_dedicacao_dos_muros_post.jpg",
+        "mediaHint": "Dois longos coros caminhando sobre os muros de Jerusalém em direções opostas, com harpas e címbalos, Esdras à frente de um e Neemias no outro, convergindo para o templo.",
+        "featuredCharacters": [
+          "neemias",
+          "esdras"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Levei os líderes de Judá para cima do muro e formei dois grandes coros. Um seguiu para a direita, com "
+          },
+          {
+            "type": "mention",
+            "characterId": "esdras",
+            "value": "@esdras.escriba"
+          },
+          {
+            "type": "text",
+            "value": " à frente; eu fui no outro, para a esquerda. Encontramo-nos no templo. Oferecemos muitos sacrifícios, mulheres e crianças se alegraram, e "
+          },
+          {
+            "type": "term",
+            "key": "alegriaOuvidaDeLonge",
+            "value": "a alegria de Jerusalém era ouvida de longe"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ne-12-1-47",
+          "ref": "Neemias 12.1–47",
+          "book": "ne",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 47,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NEH.12.NVI"
+        },
+        "contextNote": "Foram nomeados encarregados para os depósitos das ofertas, e os cantores e porteiros serviam como nos dias de Davi e Asafe (Ne 12.44–47).",
+        "comments": [
+          {
+            "characterId": "esdras",
+            "role": "Escriba",
+            "text": "Fui à frente do coro sobre o muro, com os instrumentos do rei Davi."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ne12-1",
+      "eraId": "ne_12",
+      "seriesTitle": "Neemias · O Povo",
+      "nextLabel": "Ir para Ne 13",
+      "nextReelId": "reel-ne13-1",
+      "characterId": "neemias",
+      "videoAsset": "assets/media/ne_12/videos/ne12_dedicacao_dos_muros_reel.mp4",
+      "posterAsset": "assets/media/ne_12/ne12_dedicacao_dos_muros_post.jpg",
+      "mediaHint": "Dois longos coros caminhando sobre os muros de Jerusalém em direções opostas, com harpas e címbalos, Esdras à frente de um e Neemias no outro, convergindo para o templo.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Formei dois coros sobre os muros, e a nossa alegria foi ouvida de longe.",
+      "subtitle": "“os sons de alegria do povo de Jerusalém podiam ser ouvidos de longe” — Ne 12.43",
+      "ref": "Ne 12.1–47 · ONBV",
+      "comments": []
+    }
+  ]
+}

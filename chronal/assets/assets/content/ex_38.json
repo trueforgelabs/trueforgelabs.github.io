@@ -1,0 +1,182 @@
+{
+  "characters": {},
+  "terms": {
+    "espelhosDasMulheres": {
+      "word": "bacia de bronze feita com os espelhos das mulheres",
+      "characterId": "bezalel",
+      "question": "Por que a Bacia de Bronze foi feita com espelhos doados por mulheres israelitas?",
+      "characterAnswer": "No Egito antigo, espelhos eram discos de bronze altamente polido — um dos bens pessoais mais queridos das mulheres! As mulheres que serviam à entrada da Tenda do Encontro ofertaram espontaneamente os seus espelhos para formar a bacia de purificação: abriram mão da vaidade pessoal para refletir a santidade de Deus!",
+      "appNote": "Êxodo 38.8 preserva esse gesto lindo de devoção feminina que jamais apareceu no projeto original de Êxodo 30 — nasceu da iniciativa espontânea das mulheres de Israel!",
+      "ref": "Êx 38.8 · ONBV"
+    },
+    "prestacaoDeContas": {
+      "word": "prestação de contas de todo o ouro, prata e bronze",
+      "characterId": "moises",
+      "question": "Por que a Bíblia dedica onze versículos (Êx 38.21–31) a um balanço contábil de metais?",
+      "characterAnswer": "Por transparência absoluta na obra de Deus! Ordenei aos levitas, sob supervisão de Itamar, filho de Arão, que registrassem e publicassem até o último ciclo de ouro (cerca de 1 tonelada), prata (mais de 3,4 toneladas das 603.550 pessoas) e bronze (quase 2,5 toneladas) usados no Tabernáculo!",
+      "appNote": "A prestação de contas pública de Êxodo 38.21–31 é o primeiro relatório financeiro transparente da Escritura — mostrando que integridade administrativa e adoração andam de mãos dadas!",
+      "ref": "Êx 38.21–31 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_38",
+      "title": "O Átrio, os Espelhos e a Prestação de Contas",
+      "ref": "Êx 38.1–31",
+      "state": "playable",
+      "description": "Concluem-se o Altar de Bronze, a Bacia feita com os espelhos das mulheres e o Átrio branco — encerrando com um relatório público e transparente de todo metal ofertado.",
+      "avatars": [
+        "bezalel",
+        "aoliabe",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_38": [
+      {
+        "id": "st-ex38-1",
+        "characterId": "bezalel",
+        "time": "Pátio do Sinai · Bronze e espelhos",
+        "image": "assets/media/ex_38/ex38_bacia_espelhos_post.jpg",
+        "mediaHint": "Pátio luminoso do Tabernáculo quase concluído: a reluzente Bacia de Bronze polido feita com os espelhos ofertados pelas mulheres israelitas ao lado do grande Altar de Bronze e das cortinas brancas do Átrio.",
+        "ref": "Êx 38.1–20 · ONBV",
+        "caption": "As mulheres que serviam à entrada da Tenda doaram seus espelhos de bronze polido para forjarmos a Bacia de purificação! Altar, bacia e todo o Átrio estão prontos!"
+      },
+      {
+        "id": "st-ex38-2",
+        "characterId": "moises",
+        "time": "Sinai · Transparência exemplar",
+        "image": "assets/media/ex_38/ex38_prestacao_contas_post.jpg",
+        "mediaHint": "Mesa ao ar livre diante dos anciãos de Israel: Moisés, Bezalel, Aoliabe e os levitas de Itamar apresentando em pergaminhos o balanço exato de todo o ouro, prata e bronze usados no Tabernáculo.",
+        "ref": "Êx 38.21–31 · ONBV",
+        "caption": "Cada grama de ouro, prata e bronze ofertada pelo povo foi pesada, conferida pelos levitas sob Itamar e prestada em contas públicas diante de todo o Israel!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_38": [
+      {
+        "id": "post-ex38-altar-bacia-espelhos",
+        "type": "image",
+        "characterId": "bezalel",
+        "time": "Oficina do Átrio · Obra externa concluída",
+        "ref": "Êx 38.1–20 · ONBV",
+        "badge": "Êxodo 38 · Parte 1/2 · Altar, Bacia e Átrio",
+        "image": "assets/media/ex_38/ex38_bacia_espelhos_post.jpg",
+        "mediaHint": "O pátio externo pronto sob o sol claro do Sinai: cortinas brancas de linho fino ao redor, o Altar de Bronze dos holocaustos e a Bacia de Bronze espelhado reluzindo cheia de água limpa.",
+        "featuredCharacters": [
+          "bezalel",
+          "aoliabe"
+        ],
+        "likes": 784,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Concluímos o Altar de Bronze dos holocaustos com seus utensílios, a "
+          },
+          {
+            "type": "term",
+            "key": "espelhosDasMulheres",
+            "value": "bacia de bronze feita com os espelhos das mulheres"
+          },
+          {
+            "type": "text",
+            "value": " que serviam à entrada da Tenda do Encontro, e todas as cortinas de linho branco e a entrada multicolorida do Átrio!"
+          }
+        ],
+        "verse": {
+          "id": "ex-38-1-20",
+          "ref": "Êxodo 38.1–20",
+          "book": "ex",
+          "chapter": 38,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.38.NVI"
+        },
+        "contextNote": "A doação dos espelhos de bronze polido pelas mulheres (v. 8) é um dos gestos mais poéticos do livro: o objeto usado para admirar o próprio rosto passa a servir à purificação diante do rosto de Deus!",
+        "comments": []
+      },
+      {
+        "id": "post-ex38-balanco-transparente",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Relatório público de Itamar",
+        "ref": "Êx 38.21–31 · ONBV",
+        "badge": "Êxodo 38 · Parte 2/2 · Prestação de Contas",
+        "image": "assets/media/ex_38/ex38_prestacao_contas_post.jpg",
+        "mediaHint": "Moisés e os levitas revisando diante da comunidade os registros transparentes de todo o ouro, prata e bronze ofertados para o Tabernáculo junto a Bezalel e Aoliabe.",
+        "featuredCharacters": [
+          "moises",
+          "bezalel",
+          "aoliabe"
+        ],
+        "likes": 698,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A integridade financeira também honra a Deus! Sob a coordenação dos levitas e de Itamar, filho de Arão, publicamos a "
+          },
+          {
+            "type": "term",
+            "key": "prestacaoDeContas",
+            "value": "prestação de contas de todo o ouro, prata e bronze"
+          },
+          {
+            "type": "text",
+            "value": " investidos na obra executada por "
+          },
+          {
+            "type": "mention",
+            "characterId": "bezalel",
+            "value": "@bezalel.artesao"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "aoliabe",
+            "value": "@aoliabe.artesao"
+          },
+          {
+            "type": "text",
+            "value": " — cada ciclo registrado às claras!"
+          }
+        ],
+        "verse": {
+          "id": "ex-38-21-31",
+          "ref": "Êxodo 38.21–31",
+          "book": "ex",
+          "chapter": 38,
+          "fromVerse": 21,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.38.NVI"
+        },
+        "contextNote": "O ouro, a prata e o bronze que os egípcios entregaram livremente na noite da Páscoa (Êx 12.35–36) encontram aqui o seu destino final — contabilizados até o último grama com total transparência!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex38-1",
+      "eraId": "ex_38",
+      "seriesTitle": "Obra do Átrio · Espelhos e Transparência",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex38-1",
+      "characterId": "bezalel",
+      "videoAsset": "assets/media/ex_38/videos/ex38_bacia_espelhos.mp4",
+      "posterAsset": "assets/media/ex_38/ex38_bacia_espelhos_post.jpg",
+      "mediaHint": "Vídeo animado: luz refletindo sobre a água limpa na Bacia de Bronze feita dos espelhos das mulheres no Átrio recém-terminado do Tabernáculo.",
+      "durationLabel": "0:12",
+      "likes": 710,
+      "caption": "Dos espelhos ofertados pelas mulheres à prestação de contas transparente: excelência e integridade no serviço a Deus.",
+      "subtitle": "“Fez a bacia de bronze com os espelhos das mulheres que serviam à entrada.” — Êx 38.8",
+      "ref": "Êx 38.8–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

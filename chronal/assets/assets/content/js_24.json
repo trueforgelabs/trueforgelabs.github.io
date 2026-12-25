@@ -1,0 +1,138 @@
+{
+  "characters": {},
+  "terms": {
+    "euEMinhaCasa": {
+      "word": "eu e a minha família serviremos ao Senhor",
+      "characterId": "josue",
+      "question": "Por que você desafiou o povo a 'escolher hoje' se eles já diziam que serviam a Deus?",
+      "characterAnswer": "Porque fé herdada dos pais precisa virar decisão pessoal de cada geração! Não adianta guardar ídolos escondidos enquanto se fala o nome do Senhor. Eu ergui esta pedra debaixo do carvalho em Siquém como testemunha: eu e a minha casa já fizemos nossa escolha!",
+      "appNote": "O pacto de Siquém (Js 24) encerra o livro com três sepultamentos cheios de esperança: Josué em Timnate-Sera, os ossos de José trazidos do Egito (Gn 50.25) em Siquém, e Eleazar em Gibeá.",
+      "ref": "Js 24.14–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_24",
+      "title": "Eu e a Minha Casa Serviremos ao Senhor",
+      "ref": "Js 24.1–33",
+      "state": "playable",
+      "description": "Josué reúne todas as tribos em Siquém, relembra toda a história desde Abraão até Canaã e desafia o povo a escolher a quem servir. O povo renova a aliança, uma grande pedra é erguida como testemunha e Josué descansa aos 110 anos.",
+      "avatars": [
+        "josue",
+        "nova_geracao",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_24": [
+      {
+        "id": "st-js24-1",
+        "characterId": "josue",
+        "time": "Siquém · Grande Assembleia da Aliança",
+        "image": "assets/media/js_24/js24_siquem_alianca_post.jpg",
+        "mediaHint": "Josué idoso erguendo os braços diante de todas as tribos reunidas em Siquém sob o grande carvalho, com uma pedra alta de testemunho ao seu lado e o pôr do sol dourado iluminando o vale.",
+        "ref": "Js 24.1–33 · ONBV",
+        "caption": "Reuni todo Israel aqui em Siquém pela última vez. Contei toda a graça de Deus desde Abraão além do rio até as vinhas que colhemos hoje — e lancei o desafio: escolham hoje a quem vão servir! Quanto a mim e à minha casa, serviremos ao Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_24": [
+      {
+        "id": "post-js24-siquem-alianca",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Siquém · Grande Assembleia da Aliança",
+        "ref": "Js 24.1–33 · ONBV",
+        "badge": "Josué 24 · Aliança em Siquém · Escolha Hoje",
+        "image": "assets/media/js_24/js24_siquem_alianca_post.jpg",
+        "mediaHint": "Josué idoso erguendo os braços diante de todas as tribos reunidas em Siquém sob o grande carvalho, com uma pedra alta de testemunho ao seu lado e o pôr do sol dourado iluminando o vale.",
+        "featuredCharacters": [
+          "josue",
+          "nova_geracao",
+          "anciaos_israel"
+        ],
+        "likes": 1228,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Aqui em Siquém, diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "nova_geracao",
+            "value": "@filhos.deserto"
+          },
+          {
+            "type": "text",
+            "value": " e dos "
+          },
+          {
+            "type": "mention",
+            "characterId": "anciaos_israel",
+            "value": "@anciaos.israel"
+          },
+          {
+            "type": "text",
+            "value": ", relembrei toda a fidelidade de Deus desde Abraão e coloquei a decisão diante de cada família: escolham hoje a quem servir! Quanto a mim, "
+          },
+          {
+            "type": "term",
+            "key": "euEMinhaCasa",
+            "value": "eu e a minha família serviremos ao Senhor"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "js-24-1-33",
+          "ref": "Josué 24.1–33",
+          "book": "js",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.24.NVI"
+        },
+        "contextNote": "O sepultamento dos ossos de José em Siquém (Js 24.32) fecha um arco de mais de quatro séculos iniciado em Gênesis 50.25, selando o cumprimento da promessa.",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Todo o Israel em Siquém",
+            "text": "Longe de nós abandonar o Senhor! Nós também serviremos ao Senhor, porque Ele é o nosso Deus e nos guardou em todo o caminho!",
+            "replies": [
+              {
+                "characterId": "josue",
+                "role": "Servo do Senhor · 110 anos",
+                "text": "Esta pedra debaixo do carvalho ouviu cada palavra de vocês hoje. Posso descansar em paz sabendo que a aliança permanece de pé!"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js24-1",
+      "eraId": "js_24",
+      "seriesTitle": "Aliança em Siquém · O Legado de Josué",
+      "nextLabel": "Voltar a Js 1",
+      "nextReelId": "reel-js01-1",
+      "characterId": "josue",
+      "videoAsset": "assets/media/js_24/videos/js24_siquem_alianca_reel.mp4",
+      "posterAsset": "assets/media/js_24/js24_siquem_alianca_post.jpg",
+      "mediaHint": "Josué idoso erguendo os braços diante de todas as tribos reunidas em Siquém sob o grande carvalho, com uma pedra alta de testemunho ao seu lado e o pôr do sol dourado iluminando o vale.",
+      "durationLabel": "0:32",
+      "likes": 1236,
+      "caption": "Escolham hoje a quem vão servir! Quanto a mim e à minha casa, serviremos ao Senhor!",
+      "subtitle": "“Escolham hoje a quem vão servir... Mas eu e a minha família serviremos ao Senhor.” — Js 24.15",
+      "ref": "Js 24.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

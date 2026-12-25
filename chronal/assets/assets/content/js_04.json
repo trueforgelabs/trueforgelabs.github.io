@@ -1,0 +1,123 @@
+{
+  "characters": {},
+  "terms": {
+    "pedrasMemoria": {
+      "word": "que significam estas pedras",
+      "characterId": "josue",
+      "question": "Para que erguer uma pilha de pedras tiradas do fundo do rio logo ao chegar a Gilgal?",
+      "characterAnswer": "Porque a memória humana esfria depressa! No dia em que nossos filhos e netos passarem por aqui e perguntarem o que significam estas pedras, teremos a resposta pronta na ponta da língua: aqui o Senhor secou o Jordão diante de nós, assim como secou o Mar Vermelho diante de nossos pais!",
+      "appNote": "O memorial de doze pedras em Gilgal transforma a geografia em pedagogia de fé para as próximas gerações (Js 4.6–7, 21–24).",
+      "ref": "Js 4.6–7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_04",
+      "title": "As Doze Pedras de Memória",
+      "ref": "Js 4.1–24",
+      "state": "playable",
+      "description": "Josué escolhe um representante de cada tribo para retirar doze pedras do meio do Jordão e erguer um memorial em Gilgal, para que futuras gerações conheçam o poder do Senhor.",
+      "avatars": [
+        "josue",
+        "levitas_arca",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_04": [
+      {
+        "id": "st-js04-1",
+        "characterId": "josue",
+        "time": "Gilgal · Margem Ocidental do Jordão",
+        "image": "assets/media/js_04/js04_doze_pedras_post.jpg",
+        "mediaHint": "Doze homens das tribos de Israel carregando grandes pedras lisas do leito seco do Jordão sobre os ombros e empilhando um memorial em Gilgal sob o sol dourado.",
+        "ref": "Js 4.1–24 · ONBV",
+        "caption": "Quando todos já estavam do lado de cá, mandei um homem de cada tribo carregar uma pedra do próprio leito onde os sacerdotes pisaram. Erguemos este marco em Gilgal para que nossos filhos jamais esqueçam o dia de hoje!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_04": [
+      {
+        "id": "post-js04-doze-pedras",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Gilgal · Margem Ocidental do Jordão",
+        "ref": "Js 4.1–24 · ONBV",
+        "badge": "Josué 4 · Doze Pedras · Memorial em Gilgal",
+        "image": "assets/media/js_04/js04_doze_pedras_post.jpg",
+        "mediaHint": "Doze homens das tribos de Israel carregando grandes pedras lisas do leito seco do Jordão sobre os ombros e empilhando um memorial em Gilgal sob o sol dourado.",
+        "featuredCharacters": [
+          "josue",
+          "levitas_arca",
+          "anciaos_israel"
+        ],
+        "likes": 888,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Assim que os "
+          },
+          {
+            "type": "mention",
+            "characterId": "levitas_arca",
+            "value": "@levitas.arca"
+          },
+          {
+            "type": "text",
+            "value": " subiram da margem, as águas voltaram a transbordar como antes! Mas aqui em Gilgal ficaram as doze pedras tiradas do fundo do rio. Quando as crianças perguntarem "
+          },
+          {
+            "type": "term",
+            "key": "pedrasMemoria",
+            "value": "que significam estas pedras"
+          },
+          {
+            "type": "text",
+            "value": ", contaremos a cada geração o que o Senhor fez por nós!"
+          }
+        ],
+        "verse": {
+          "id": "js-04-1-24",
+          "ref": "Josué 4.1–24",
+          "book": "js",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.4.NVI"
+        },
+        "contextNote": "Além das doze pedras erguidas em Gilgal, Josué também levantou doze pedras no próprio leito do Jordão onde os sacerdotes haviam permanecido.",
+        "comments": [
+          {
+            "characterId": "anciaos_israel",
+            "role": "Guardiões da memória",
+            "text": "Vamos ensinar essa história de pai para filho. Nenhuma geração em Israel terá desculpa para esquecer a mão poderosa do Senhor!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js04-1",
+      "eraId": "js_04",
+      "seriesTitle": "Conquista da Promessa · Gilgal",
+      "nextLabel": "Ir para Js 5",
+      "nextReelId": "reel-js05-1",
+      "characterId": "josue",
+      "videoAsset": "assets/media/js_04/videos/js04_doze_pedras_reel.mp4",
+      "posterAsset": "assets/media/js_04/js04_doze_pedras_post.jpg",
+      "mediaHint": "Doze homens das tribos de Israel carregando grandes pedras lisas do leito seco do Jordão sobre os ombros e empilhando um memorial em Gilgal sob o sol dourado.",
+      "durationLabel": "0:32",
+      "likes": 856,
+      "caption": "Doze pedras tiradas do fundo do Jordão, uma por cada tribo — para que nossos filhos perguntem e jamais esqueçam o que Deus fez!",
+      "subtitle": "“Para que todos os povos da terra saibam que a mão do Senhor é poderosa.” — Js 4.24",
+      "ref": "Js 4.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

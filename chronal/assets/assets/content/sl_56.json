@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo56": {
+      "word": "Contou e recolheu num jarro todas as minhas lágrimas",
+      "characterId": "davi",
+      "question": "Por que um jarro de lágrimas?",
+      "characterAnswer": "Porque nenhuma das minhas lágrimas foi esquecida por Deus. Eu estava sozinho numa terra estrangeira, mas ele contou cada noite de choro.",
+      "appNote": "O título liga o salmo à prisão de Davi em Gate (1 Sm 21.10–15). A melodia é chamada 'Uma pomba em carvalhos distantes'.",
+      "ref": "Sl 56 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_56",
+      "title": "As Minhas Lágrimas",
+      "ref": "Sl 56.1–13",
+      "state": "playable",
+      "description": "Preso pelos filisteus em Gate, Davi está cercado por inimigos que distorcem as suas palavras. Mas, quando tem medo, confia em Deus. Ele sabe que Deus recolheu todas as suas lágrimas e anotou cada uma. Que pode lhe fazer um mortal?",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_56": [
+      {
+        "id": "st-sl56-1",
+        "characterId": "davi",
+        "time": "Prisioneiro em Gate",
+        "image": "assets/media/sl_56/sl56_salmo_56_post.jpg",
+        "mediaHint": "Davi sentado num canto escuro de uma cidade filisteia, com o rosto molhado de lágrimas, e uma luz suave recolhendo as gotas num jarro.",
+        "ref": "Sl 56.1–13 · ONBV",
+        "caption": "Os filisteus me prenderam em Gate. Os meus inimigos me atacam o dia todo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_56": [
+      {
+        "id": "post-sl56-salmo-56",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Prisioneiro em Gate",
+        "ref": "Sl 56.1–13 · ONBV",
+        "badge": "Salmos 56 · Salmo de Davi · Lágrimas Guardadas",
+        "image": "assets/media/sl_56/sl56_salmo_56_post.jpg",
+        "mediaHint": "Davi sentado num canto escuro de uma cidade filisteia, com o rosto molhado de lágrimas, e uma luz suave recolhendo as gotas num jarro.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 972,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando eu sentir medo, confiarei no Senhor. Em Deus, cuja palavra eu louvo, confio e não temerei. "
+          },
+          {
+            "type": "term",
+            "key": "salmo56",
+            "value": "Contou e recolheu num jarro todas as minhas lágrimas"
+          },
+          {
+            "type": "text",
+            "value": ". O que pode me fazer um simples homem?"
+          }
+        ],
+        "verse": {
+          "id": "sl-56-1-13",
+          "ref": "Salmos 56.1–13",
+          "book": "sl",
+          "chapter": 56,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.56.NVI"
+        },
+        "contextNote": "O refrão diz: em Deus eu confio e não temerei (Sl 56.4, 11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl56-1",
+      "eraId": "sl_56",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 57",
+      "nextReelId": "reel-sl57-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_56/videos/sl56_salmo_56_reel.mp4",
+      "posterAsset": "assets/media/sl_56/sl56_salmo_56_post.jpg",
+      "mediaHint": "Davi sentado num canto escuro de uma cidade filisteia, com o rosto molhado de lágrimas, e uma luz suave recolhendo as gotas num jarro.",
+      "durationLabel": "0:30",
+      "likes": 1186,
+      "caption": "Deus guardou num jarro cada lágrima minha. Quando eu tiver medo, confiarei nele.",
+      "subtitle": "“Contou e recolheu num jarro todas as minhas lágrimas” — Sl 56.8",
+      "ref": "Sl 56.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

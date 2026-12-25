@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "mateus19": {
+      "word": "Mas para Deus, tudo é possível",
+      "characterId": "mateus",
+      "question": "Por que o jovem foi embora?",
+      "characterAnswer": "Porque tinha muitos bens e não conseguiu largá-los. Eu entendi bem a escolha dele, porque um dia estive sentado numa coletoria. A diferença é que eu levantei.",
+      "appNote": "O fundo da agulha é uma imagem exagerada de propósito, para mostrar o impossível. Pedro diz que eles deixaram tudo, e Jesus promete que os primeiros serão últimos (19.27–30).",
+      "ref": "Mt 19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_19",
+      "title": "O Fundo da Agulha",
+      "ref": "Mt 19.1–30",
+      "state": "playable",
+      "description": "A caminho da Judeia, Jesus ensina sobre o casamento e recebe as crianças que os discípulos queriam afastar. Um jovem rico pergunta o que fazer para ter a vida eterna; Jesus manda vender tudo, dar aos pobres e segui-lo, e ele vai embora triste. É mais fácil um camelo passar pelo fundo de uma agulha do que um rico entrar no Reino. Para os homens é impossível, mas para Deus tudo é possível.",
+      "avatars": [
+        "mateus",
+        "jesus",
+        "pedro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_19": [
+      {
+        "id": "st-mt19-1",
+        "characterId": "mateus",
+        "time": "Na Estrada para a Judeia",
+        "image": "assets/media/mt_19/mt19_mateus_19_post.jpg",
+        "mediaHint": "Um jovem bem vestido se afastando triste pela estrada, enquanto mães trazem crianças para perto de Jesus.",
+        "ref": "Mt 19.1–30 · ONBV",
+        "caption": "Eu vi o jovem rico ir embora triste."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_19": [
+      {
+        "id": "post-mt19-mateus-19",
+        "type": "image",
+        "characterId": "mateus",
+        "time": "Na Estrada para a Judeia",
+        "ref": "Mt 19.1–30 · ONBV",
+        "badge": "Mateus 19 · Judeia · Tudo é Possível",
+        "image": "assets/media/mt_19/mt19_mateus_19_post.jpg",
+        "mediaHint": "Um jovem bem vestido se afastando triste pela estrada, enquanto mães trazem crianças para perto de Jesus.",
+        "featuredCharacters": [
+          "mateus"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu também tinha deixado o dinheiro para trás. Quando os discípulos perguntaram quem podia ser salvo, ele disse: "
+          },
+          {
+            "type": "term",
+            "key": "mateus19",
+            "value": "Mas para Deus, tudo é possível"
+          }
+        ],
+        "verse": {
+          "id": "mt-19-1-30",
+          "ref": "Mateus 19.1–30",
+          "book": "mt",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.19.NVI"
+        },
+        "contextNote": "19.14 mostra Jesus recebendo as crianças que os discípulos queriam afastar.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt19-1",
+      "eraId": "mt_19",
+      "seriesTitle": "Mateus · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Mt 20",
+      "nextReelId": "reel-mt20-1",
+      "characterId": "mateus",
+      "videoAsset": "assets/media/mt_19/videos/mt19_mateus_19_reel.mp4",
+      "posterAsset": "assets/media/mt_19/mt19_mateus_19_post.jpg",
+      "mediaHint": "Um jovem bem vestido se afastando triste pela estrada, enquanto mães trazem crianças para perto de Jesus.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "Eu ouvi: para Deus, tudo é possível.",
+      "subtitle": "“Não proíbam que as crianças venham a mim” — Mt 19.14",
+      "ref": "Mt 19.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "leviata": {
+      "word": "prender o Leviatã com linha e anzol",
+      "characterId": "criacao",
+      "question": "O que é o Leviatã?",
+      "characterAnswer": "Uma criatura terrível do mar, que nenhum homem consegue dominar. Se ninguém tem coragem de enfrentar o Leviatã, ninguém pode enfrentar aquele que o criou e o domina.",
+      "appNote": "O Leviatã aparece também no Sl 74.14; 104.26 e em Is 27.1, às vezes como imagem das forças do caos que só Deus vence. Muitos o identificam com o crocodilo. Paulo ecoa Jó 41.11 em Rm 11.35.",
+      "ref": "Jó 41.1–34 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_41",
+      "title": "O Leviatã",
+      "ref": "Jó 41.1–34",
+      "state": "playable",
+      "description": "O Senhor descreve o Leviatã, criatura marinha terrível e invencível: ninguém consegue prendê-lo com anzol nem domá-lo. Se ninguém tem coragem de despertá-lo, quem poderia enfrentar o seu Criador? Tudo o que existe debaixo do céu pertence a Deus.",
+      "avatars": [
+        "criacao",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_41": [
+      {
+        "id": "st-jo41-1",
+        "characterId": "criacao",
+        "time": "A Voz na Tempestade",
+        "image": "assets/media/jo_41/jo41_leviata_post.jpg",
+        "mediaHint": "Uma criatura marinha gigantesca agitando as profundezas do mar, levantando ondas espumantes, enquanto Jó observa da margem com assombro.",
+        "ref": "Jó 41.1–34 · ONBV",
+        "caption": "O Senhor mostrou a Jó o Leviatã, a criatura que reina soberana sobre todos os animais selvagens."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_41": [
+      {
+        "id": "post-jo41-leviata",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "A Voz na Tempestade",
+        "ref": "Jó 41.1–34 · ONBV",
+        "badge": "Jó 41 · Uz · Tudo Pertence a Ele",
+        "image": "assets/media/jo_41/jo41_leviata_post.jpg",
+        "mediaHint": "Uma criatura marinha gigantesca agitando as profundezas do mar, levantando ondas espumantes, enquanto Jó observa da margem com assombro.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 1017,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Você é capaz de "
+          },
+          {
+            "type": "term",
+            "key": "leviata",
+            "value": "prender o Leviatã com linha e anzol"
+          },
+          {
+            "type": "text",
+            "value": " ou prender a sua língua com uma corda? Ninguém tem coragem de acordá-lo. Então, quem poderia ficar diante do Criador? Ninguém lhe deu nada antes, para que ele tenha de devolver. Tudo o que está debaixo dos céus pertence a ele."
+          }
+        ],
+        "verse": {
+          "id": "jo-41-1-34",
+          "ref": "Jó 41.1–34",
+          "book": "jo",
+          "chapter": 41,
+          "fromVerse": 1,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.41.NVI"
+        },
+        "contextNote": "O segundo discurso do Senhor termina com o Leviatã, que reina soberano sobre todos os animais selvagens (Jó 41.34).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo41-1",
+      "eraId": "jo_41",
+      "seriesTitle": "Jó · A Voz na Tempestade",
+      "nextLabel": "Ir para Jó 42",
+      "nextReelId": "reel-jo42-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/jo_41/videos/jo41_leviata_reel.mp4",
+      "posterAsset": "assets/media/jo_41/jo41_leviata_post.jpg",
+      "mediaHint": "Uma criatura marinha gigantesca agitando as profundezas do mar, levantando ondas espumantes, enquanto Jó observa da margem com assombro.",
+      "durationLabel": "0:31",
+      "likes": 1171,
+      "caption": "Se ninguém enfrenta o Leviatã, quem enfrentará o seu Criador?",
+      "subtitle": "“prender o Leviatã com linha e anzol” — Jó 41.1",
+      "ref": "Jó 41.1–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

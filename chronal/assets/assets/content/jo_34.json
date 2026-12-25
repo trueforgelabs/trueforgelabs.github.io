@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "naoFazOMal": {
+      "word": "o Todo-poderoso não faz o mal",
+      "characterId": "eliu",
+      "question": "Você não estava repetindo os outros amigos?",
+      "characterAnswer": "Em parte, sim. Mas eu não estava acusando Jó de crimes. Eu queria que ele parasse de pôr a justiça de Deus em dúvida para afirmar a sua própria.",
+      "appNote": "Eliú resume uma preocupação que Deus mesmo fará a Jó: 'Você ainda vai querer colocar em dúvida a minha justiça, para demonstrar que você é justo?' (Jó 40.8).",
+      "ref": "Jó 34.10–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_34",
+      "title": "Deus Não Comete Injustiça",
+      "ref": "Jó 34.1–37",
+      "state": "playable",
+      "description": "Eliú convoca os sábios a julgarem as palavras de Jó. Ele afirma com veemência que Deus nunca faz o mal nem torce o direito. Deus governa o mundo inteiro, vê todos os passos humanos e não favorece príncipes nem ricos.",
+      "avatars": [
+        "eliu",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_34": [
+      {
+        "id": "st-jo34-1",
+        "characterId": "eliu",
+        "time": "O Discurso de Eliú",
+        "image": "assets/media/jo_34/jo34_deus_nao_e_injusto_post.jpg",
+        "mediaHint": "Eliú de pé falando a um grupo de anciãos, apontando para o céu, enquanto Jó escuta sentado.",
+        "ref": "Jó 34.1–37 · ONBV",
+        "caption": "Vocês que têm bom senso, ouçam-me! Será que Deus faria alguma coisa errada?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_34": [
+      {
+        "id": "post-jo34-deus-nao-e-injusto",
+        "type": "image",
+        "characterId": "eliu",
+        "time": "O Discurso de Eliú",
+        "ref": "Jó 34.1–37 · ONBV",
+        "badge": "Jó 34 · Buz · A Justiça de Deus",
+        "image": "assets/media/jo_34/jo34_deus_nao_e_injusto_post.jpg",
+        "mediaHint": "Eliú de pé falando a um grupo de anciãos, apontando para o céu, enquanto Jó escuta sentado.",
+        "featuredCharacters": [
+          "eliu"
+        ],
+        "likes": 758,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Jó diz: sou inocente, e Deus me nega justiça. Mas "
+          },
+          {
+            "type": "term",
+            "key": "naoFazOMal",
+            "value": "o Todo-poderoso não faz o mal"
+          },
+          {
+            "type": "text",
+            "value": " e não é injusto com os homens. Se ele retirasse o seu sopro, toda carne morreria. Ele não favorece príncipes nem dá mais valor ao rico do que ao pobre, pois todos são obra das suas mãos. Eu defendo a sua justiça."
+          }
+        ],
+        "verse": {
+          "id": "jo-34-1-37",
+          "ref": "Jó 34.1–37",
+          "book": "jo",
+          "chapter": 34,
+          "fromVerse": 1,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.34.NVI"
+        },
+        "contextNote": "Eliú cita palavras de Jó para respondê-las (Jó 34.5–6).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo34-1",
+      "eraId": "jo_34",
+      "seriesTitle": "Jó · A Voz de Eliú",
+      "nextLabel": "Ir para Jó 35",
+      "nextReelId": "reel-jo35-1",
+      "characterId": "eliu",
+      "videoAsset": "assets/media/jo_34/videos/jo34_deus_nao_e_injusto_reel.mp4",
+      "posterAsset": "assets/media/jo_34/jo34_deus_nao_e_injusto_post.jpg",
+      "mediaHint": "Eliú de pé falando a um grupo de anciãos, apontando para o céu, enquanto Jó escuta sentado.",
+      "durationLabel": "0:32",
+      "likes": 884,
+      "caption": "Eu disse a Jó: o Todo-poderoso não faz o mal.",
+      "subtitle": "“o Todo-poderoso não faz o mal” — Jó 34.12",
+      "ref": "Jó 34.1–37 · ONBV",
+      "comments": []
+    }
+  ]
+}

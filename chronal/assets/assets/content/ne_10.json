@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "juramentoDeTodoCoracao": {
+      "word": "fizeram de todo o coração o juramento",
+      "characterId": "neemias",
+      "question": "Por que transformar a fé num acordo por escrito?",
+      "characterAnswer": "Porque o povo tinha prometido muitas vezes e esquecido. Pôr no papel tornava o compromisso concreto: o que fazer com o sábado, com as dívidas, com o templo. Fé que não desce aos detalhes logo se perde.",
+      "appNote": "Os compromissos de Ne 10.30–39 retomam a Lei: casamentos (Dt 7.3), sábado (Êx 20.8–11), ano sabático (Dt 15.1–2) e dízimos (Nm 18.21).",
+      "ref": "Ne 10.28–39 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ne_10",
+      "title": "O Acordo Assinado",
+      "ref": "Ne 10.1–39",
+      "state": "playable",
+      "description": "Neemias, o governador, assina primeiro, seguido dos sacerdotes, levitas e líderes. O povo jura obedecer à Lei de Moisés: não casar com os povos vizinhos, guardar o sábado, perdoar dívidas no sétimo ano, sustentar o templo, trazer lenha para o altar, primícias e dízimos. Não abandonaremos a casa do nosso Deus.",
+      "avatars": [
+        "neemias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ne_10": [
+      {
+        "id": "st-ne10-1",
+        "characterId": "neemias",
+        "time": "Jerusalém · O Selo do Acordo",
+        "image": "assets/media/ne_10/ne10_acordo_assinado_post.jpg",
+        "mediaHint": "Neemias selando um documento com o seu sinete sobre uma mesa, enquanto sacerdotes, levitas e líderes aguardam em fila para assinar.",
+        "ref": "Ne 10.1–39 · ONBV",
+        "caption": "Eu, Neemias, filho de Hacalias, governador, fui o primeiro a assinar o acordo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ne_10": [
+      {
+        "id": "post-ne10-acordo-assinado",
+        "type": "image",
+        "characterId": "neemias",
+        "time": "Jerusalém · O Selo do Acordo",
+        "ref": "Ne 10.1–39 · ONBV",
+        "badge": "Neemias 10 · Jerusalém · Um Compromisso por Escrito",
+        "image": "assets/media/ne_10/ne10_acordo_assinado_post.jpg",
+        "mediaHint": "Neemias selando um documento com o seu sinete sobre uma mesa, enquanto sacerdotes, levitas e líderes aguardam em fila para assinar.",
+        "featuredCharacters": [
+          "neemias"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de mim, assinaram os sacerdotes, os levitas e os chefes do povo. Todos os outros, com suas mulheres e filhos, "
+          },
+          {
+            "type": "term",
+            "key": "juramentoDeTodoCoracao",
+            "value": "fizeram de todo o coração o juramento"
+          },
+          {
+            "type": "text",
+            "value": ": guardar o sábado, sustentar o templo, trazer as primícias e os dízimos. Terminamos dizendo: não abandonaremos a casa do nosso Deus!"
+          }
+        ],
+        "verse": {
+          "id": "ne-10-1-39",
+          "ref": "Neemias 10.1–39",
+          "book": "ne",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 39,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NEH.10.NVI"
+        },
+        "contextNote": "Os mesmos pontos — casamentos, sábado e dízimos — voltam a ser problema em Ne 13.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ne10-1",
+      "eraId": "ne_10",
+      "seriesTitle": "Neemias · O Povo",
+      "nextLabel": "Ir para Ne 11",
+      "nextReelId": "reel-ne11-1",
+      "characterId": "neemias",
+      "videoAsset": "assets/media/ne_10/videos/ne10_acordo_assinado_reel.mp4",
+      "posterAsset": "assets/media/ne_10/ne10_acordo_assinado_post.jpg",
+      "mediaHint": "Neemias selando um documento com o seu sinete sobre uma mesa, enquanto sacerdotes, levitas e líderes aguardam em fila para assinar.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Assinei primeiro: não abandonaremos a casa do nosso Deus!",
+      "subtitle": "“de todo o coração concordamos em fazer este juramento” — Ne 10.29",
+      "ref": "Ne 10.1–39 · ONBV",
+      "comments": []
+    }
+  ]
+}

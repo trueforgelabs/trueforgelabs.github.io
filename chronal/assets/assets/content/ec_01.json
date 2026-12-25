@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "eclesiastes1": {
+      "word": "não há nada de novo debaixo do sol",
+      "characterId": "salomao",
+      "question": "Nada mesmo é novo?",
+      "characterAnswer": "Debaixo do sol, eu não encontrei novidade. As pessoas mudam de nome e de roupa, mas repetem as mesmas buscas. O que é novo de verdade só vem de cima do sol, de Deus.",
+      "appNote": "O título hebraico Qohelet significa algo como 'aquele que reúne a assembleia'; a ONBV traduz por 'Pregador' e o identifica com Salomão (Ec 1.1). A expressão 'debaixo do sol' aparece quase trinta vezes em Eclesiastes e indica a vida vista só pelo lado humano.",
+      "ref": "Ec 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ec_01",
+      "title": "Nada de Novo Debaixo do Sol",
+      "ref": "Ec 1.1–18",
+      "state": "playable",
+      "description": "O Pregador, filho de Davi e rei em Jerusalém, olha para o mundo e declara que tudo é ilusão. O sol nasce e se põe, o vento vai e volta, os rios correm para o mar que nunca enche. Ele se dedicou a estudar tudo com sabedoria e descobriu que mais conhecimento traz mais tristeza.",
+      "avatars": [
+        "salomao",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ec_01": [
+      {
+        "id": "st-ec01-1",
+        "characterId": "salomao",
+        "time": "Jerusalém · O Rei Velho Observa",
+        "image": "assets/media/ec_01/ec01_eclesiastes_1_post.jpg",
+        "mediaHint": "Salomão já idoso no terraço do palácio, olhando o sol se pôr sobre Jerusalém enquanto o vento move as folhas secas.",
+        "ref": "Ec 1.1–18 · ONBV",
+        "caption": "Eu fui rei em Jerusalém e vi tudo o que se faz debaixo do sol."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ec_01": [
+      {
+        "id": "post-ec01-eclesiastes-1",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Jerusalém · O Rei Velho Observa",
+        "ref": "Ec 1.1–18 · ONBV",
+        "badge": "Eclesiastes 1 · Jerusalém · Palavra do Pregador",
+        "image": "assets/media/ec_01/ec01_eclesiastes_1_post.jpg",
+        "mediaHint": "Salomão já idoso no terraço do palácio, olhando o sol se pôr sobre Jerusalém enquanto o vento move as folhas secas.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu observei o sol, o vento e os rios. Tudo gira e volta ao mesmo lugar. "
+          },
+          {
+            "type": "term",
+            "key": "eclesiastes1",
+            "value": "não há nada de novo debaixo do sol"
+          },
+          {
+            "type": "text",
+            "value": ". Eu estudei mais que todos os reis antes de mim e descobri que isso também é correr atrás do vento."
+          }
+        ],
+        "verse": {
+          "id": "ec-01-1-18",
+          "ref": "Eclesiastes 1.1–18",
+          "book": "ec",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ECC.1.NVI"
+        },
+        "contextNote": "A palavra hebraica traduzida por 'ilusão' é hebel, que significa vapor, sopro: algo que não se pode segurar.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ec01-1",
+      "eraId": "ec_01",
+      "seriesTitle": "Eclesiastes · Tudo É Ilusão",
+      "nextLabel": "Ir para Ec 2",
+      "nextReelId": "reel-ec02-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/ec_01/videos/ec01_eclesiastes_1_reel.mp4",
+      "posterAsset": "assets/media/ec_01/ec01_eclesiastes_1_post.jpg",
+      "mediaHint": "Salomão já idoso no terraço do palácio, olhando o sol se pôr sobre Jerusalém enquanto o vento move as folhas secas.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu vi: o sol nasce e se põe, e não há nada de novo debaixo do sol.",
+      "subtitle": "“não há nada de novo debaixo do sol” — Ec 1.9",
+      "ref": "Ec 1.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

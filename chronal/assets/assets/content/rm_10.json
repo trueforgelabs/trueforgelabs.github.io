@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "romanos10": {
+      "word": "Como são bonitos os pés daqueles que pregam o evangelho da paz com Deus",
+      "characterId": "paulo",
+      "question": "Como alguém é salvo?",
+      "characterAnswer": "Eu respondo com simplicidade: confessando com os lábios que Jesus é o Senhor e crendo no coração que Deus o ressuscitou. Não há diferença entre judeus e gentios.",
+      "appNote": "10.15 cita Is 52.7, e 10.13 cita Jl 2.32.",
+      "ref": "Rm 10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_10",
+      "title": "Como São Bonitos os Pés",
+      "ref": "Rm 10.1–21",
+      "state": "playable",
+      "description": "Paulo ora pela salvação de Israel, que tem zelo por Deus sem entendimento. O fim da Lei é Cristo. Quem confessar com os lábios que Jesus é Senhor e crer que Deus o ressuscitou será salvo, judeu ou gentio. Mas como crerão sem ouvir, e como ouvirão sem quem pregue? A fé vem pelo ouvir.",
+      "avatars": [
+        "paulo",
+        "jesus",
+        "isaias",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_10": [
+      {
+        "id": "st-rm10-1",
+        "characterId": "paulo",
+        "time": "Pelas Estradas",
+        "image": "assets/media/rm_10/rm10_romanos_10_post.jpg",
+        "mediaHint": "Sandálias gastas e empoeiradas sobre uma estrada romana de pedras, com o mar ao fundo.",
+        "ref": "Rm 10.1–21 · ONBV",
+        "caption": "Eu gastei as sandálias levando a boa-nova."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_10": [
+      {
+        "id": "post-rm10-romanos-10",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Pelas Estradas",
+        "ref": "Rm 10.1–21 · ONBV",
+        "badge": "Romanos 10 · Roma · A Fé Vem pelo Ouvir",
+        "image": "assets/media/rm_10/rm10_romanos_10_post.jpg",
+        "mediaHint": "Sandálias gastas e empoeiradas sobre uma estrada romana de pedras, com o mar ao fundo.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu já andei por muitas estradas anunciando Cristo. Por isso amo a palavra do profeta: "
+          },
+          {
+            "type": "term",
+            "key": "romanos10",
+            "value": "Como são bonitos os pés daqueles que pregam o evangelho da paz com Deus"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-10-1-21",
+          "ref": "Romanos 10.1–21",
+          "book": "rm",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.10.NVI"
+        },
+        "contextNote": "10.17: a fé vem pelo ouvir o evangelho.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm10-1",
+      "eraId": "rm_10",
+      "seriesTitle": "Romanos · O Mistério de Israel",
+      "nextLabel": "Ir para Rm 11",
+      "nextReelId": "reel-rm11-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/rm_10/videos/rm10_romanos_10_reel.mp4",
+      "posterAsset": "assets/media/rm_10/rm10_romanos_10_post.jpg",
+      "mediaHint": "Sandálias gastas e empoeiradas sobre uma estrada romana de pedras, com o mar ao fundo.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Eu digo: todo aquele que chamar pelo nome do Senhor será salvo.",
+      "subtitle": "“você será salvo” — Rm 10.9",
+      "ref": "Rm 10.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

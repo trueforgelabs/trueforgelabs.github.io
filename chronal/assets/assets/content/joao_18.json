@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "joao18": {
+      "word": "Claro que não",
+      "characterId": "pedro",
+      "question": "Por que Pedro negou depois de lutar?",
+      "characterAnswer": "Porque era mais fácil lutar com a espada do que ficar ao lado dele preso. Eu estava disposto a brigar, não a ser humilhado. Quando o galo cantou, eu soube quem eu era.",
+      "appNote": "Malco é o nome do servo ferido (18.10). O outro discípulo, conhecido do sumo sacerdote, fez Pedro entrar no pátio (18.15–16).",
+      "ref": "Jo 18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_18",
+      "title": "Sou Eu",
+      "ref": "Jo 18.1–40",
+      "state": "playable",
+      "description": "Jesus atravessa o vale do Cedrom com os discípulos até um jardim. Judas chega com soldados e guardas, com tochas e armas. Jesus pergunta: a quem vocês procuram? Quando diz: sou eu, eles recuam e caem. Simão Pedro corta a orelha de Malco, servo do sumo sacerdote. Jesus é levado a Anás e a Caifás. No pátio, Pedro nega três vezes, e o galo canta. Diante de Pilatos, Jesus diz: o meu reino não é deste mundo.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "judas_iscariotes",
+        "caifas",
+        "pilatos"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_18": [
+      {
+        "id": "st-joao18-1",
+        "characterId": "pedro",
+        "time": "No Pátio de Anás",
+        "image": "assets/media/joao_18/joao18_joao_18_post.jpg",
+        "mediaHint": "Um pescador se aquecendo numa fogueira num pátio escuro, rodeado de servos, enquanto uma moça aponta para ele.",
+        "ref": "Jo 18.1–40 · ONBV",
+        "caption": "Eu puxei a espada e depois neguei."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_18": [
+      {
+        "id": "post-joao18-joao-18",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Pátio de Anás",
+        "ref": "Jo 18.1–40 · ONBV",
+        "badge": "João 18 · Jerusalém · A Fogueira",
+        "image": "assets/media/joao_18/joao18_joao_18_post.jpg",
+        "mediaHint": "Um pescador se aquecendo numa fogueira num pátio escuro, rodeado de servos, enquanto uma moça aponta para ele.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No jardim, eu tive coragem de puxar a espada. Perto da fogueira, perguntaram se eu era discípulo dele. Eu disse: "
+          },
+          {
+            "type": "term",
+            "key": "joao18",
+            "value": "Claro que não"
+          }
+        ],
+        "verse": {
+          "id": "joao-18-1-40",
+          "ref": "João 18.1–40",
+          "book": "joao",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.18.NVI"
+        },
+        "contextNote": "Diante de Pilatos, Jesus diz que veio para testemunhar da verdade, e Pilatos pergunta: que é a verdade? (18.37–38).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao18-1",
+      "eraId": "joao_18",
+      "seriesTitle": "João · A Cruz e o Jardim",
+      "nextLabel": "Ir para Jo 19",
+      "nextReelId": "reel-joao19-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/joao_18/videos/joao18_joao_18_reel.mp4",
+      "posterAsset": "assets/media/joao_18/joao18_joao_18_post.jpg",
+      "mediaHint": "Um pescador se aquecendo numa fogueira num pátio escuro, rodeado de servos, enquanto uma moça aponta para ele.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "Eu neguei três vezes, e o galo cantou.",
+      "subtitle": "“O meu reino não é deste mundo” — Jo 18.36",
+      "ref": "Jo 18.1–40 · ONBV",
+      "comments": []
+    }
+  ]
+}

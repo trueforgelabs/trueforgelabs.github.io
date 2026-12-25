@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "colossenses2": {
+      "word": "pregando-a na cruz de Cristo",
+      "characterId": "paulo",
+      "question": "O que era a sombra?",
+      "characterAnswer": "As festas, as luas novas, os sábados e as regras de comida. Eu ensinei que eram sombras temporárias. A realidade que elas apontavam é o próprio Cristo.",
+      "appNote": "Paulo pede que a carta também seja lida na igreja de Laodiceia (4.16).",
+      "ref": "Cl 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "cl_02",
+      "title": "Enraizados Nele",
+      "ref": "Cl 2.1–23",
+      "state": "playable",
+      "description": "Paulo luta em oração pelos colossenses e pelos de Laodiceia. Em Cristo estão escondidos todos os tesouros da sabedoria. Assim como receberam Cristo, devem continuar vivendo nele, enraizados e firmes. Não devem se deixar levar por filosofias humanas: em Cristo habita toda a plenitude de Deus. Ele destruiu a lista das acusações, pregando-a na cruz. Regras sobre comida, festas e sábados eram sombras; a realidade é Cristo.",
+      "avatars": [
+        "paulo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "cl_02": [
+      {
+        "id": "st-cl02-1",
+        "characterId": "paulo",
+        "time": "Em Oração",
+        "image": "assets/media/cl_02/cl02_colossenses_2_post.jpg",
+        "mediaHint": "Uma folha de papiro com uma lista de dívidas pregada num madeiro áspero, sob luz dourada.",
+        "ref": "Cl 2.1–23 · ONBV",
+        "caption": "Eu lutei em oração por quem nunca me viu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "cl_02": [
+      {
+        "id": "post-cl02-colossenses-2",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Em Oração",
+        "ref": "Cl 2.1–23 · ONBV",
+        "badge": "Colossenses 2 · Colossos · A Lista Pregada na Cruz",
+        "image": "assets/media/cl_02/cl02_colossenses_2_post.jpg",
+        "mediaHint": "Uma folha de papiro com uma lista de dívidas pregada num madeiro áspero, sob luz dourada.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu nunca estive em Colossos, mas orava por eles. Eu lembrei que a lista dos nossos pecados foi destruída, "
+          },
+          {
+            "type": "term",
+            "key": "colossenses2",
+            "value": "pregando-a na cruz de Cristo"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "cl-02-1-23",
+          "ref": "Colossenses 2.1–23",
+          "book": "cl",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/COL.2.NVI"
+        },
+        "contextNote": "2.9: em Cristo habita corporalmente toda a plenitude da natureza de Deus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-cl02-1",
+      "eraId": "cl_02",
+      "seriesTitle": "Colossenses · Cristo Acima de Tudo",
+      "nextLabel": "Ir para Cl 3",
+      "nextReelId": "reel-cl03-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/cl_02/videos/cl02_colossenses_2_reel.mp4",
+      "posterAsset": "assets/media/cl_02/cl02_colossenses_2_post.jpg",
+      "mediaHint": "Uma folha de papiro com uma lista de dívidas pregada num madeiro áspero, sob luz dourada.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu escrevi: Deixem que as raízes de vocês se aprofundem nele.",
+      "subtitle": "“Nele estão escondidos todos os tesouros da sabedoria e do conhecimento” — Cl 2.3",
+      "ref": "Cl 2.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

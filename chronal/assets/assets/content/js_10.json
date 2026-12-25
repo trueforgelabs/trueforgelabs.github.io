@@ -1,0 +1,121 @@
+{
+  "characters": {},
+  "terms": {
+    "solDetemTe": {
+      "word": "Sol, pare sobre Gibeom",
+      "characterId": "josue",
+      "question": "Como você teve ousadia de pedir diante de todo o exército que o próprio sol parasse no meio do céu?",
+      "characterAnswer": "Porque o Senhor já tinha me assegurado que nenhum deles resistiria diante de nós! Eu sabia que a noite cairia antes de concluirmos o livramento de Gibeom — então orei crendo que o Criador do sol e da lua ouve a voz de quem luta a batalha dEle. Nunca houve dia igual àquele!",
+      "appNote": "Josué 10.12–14 destaca não apenas o prodígio astronômico, mas o fato extraordinário de 'o Senhor ter ouvido a voz de um homem', pois Deus mesmo pelejava por Israel.",
+      "ref": "Js 10.12–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_10",
+      "title": "O Dia em que o Sol Parou",
+      "ref": "Js 10.1–43",
+      "state": "playable",
+      "description": "Cinco reis amorreus atacam Gibeom por ter feito paz com Israel. Josué marcha a noite inteira em socorro deles; o Senhor lança pedras de granizo do céu e detém o sol sobre Gibeom até a vitória completa no sul.",
+      "avatars": [
+        "josue",
+        "gibeonitas",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_10": [
+      {
+        "id": "st-js10-1",
+        "characterId": "josue",
+        "time": "Gibeom e Vale de Aijalom",
+        "image": "assets/media/js_10/js10_sol_parado_post.jpg",
+        "mediaHint": "Josué de pé sobre um rochedo acima de Gibeom com os braços erguidos para o céu dourado enquanto o sol permanece alto sobre o vale de Aijalom e a lua brilha à distância.",
+        "ref": "Js 10.1–43 · ONBV",
+        "caption": "Marchamos a noite toda desde Gilgal para defender Gibeom contra cinco reis unidos! No auge da batalha, o Senhor lançou granizo do céu — e eu clamei diante de todo Israel: Sol, detém-te em Gibeom, e tu, lua, no vale de Aijalom!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_10": [
+      {
+        "id": "post-js10-sol-parado",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Gibeom e Vale de Aijalom",
+        "ref": "Js 10.1–43 · ONBV",
+        "badge": "Josué 10 · Cinco Reis · O Sol Parado",
+        "image": "assets/media/js_10/js10_sol_parado_post.jpg",
+        "mediaHint": "Josué de pé sobre um rochedo acima de Gibeom com os braços erguidos para o céu dourado enquanto o sol permanece alto sobre o vale de Aijalom e a lua brilha à distância.",
+        "featuredCharacters": [
+          "josue",
+          "gibeonitas"
+        ],
+        "likes": 990,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Honramos nossa aliança com os "
+          },
+          {
+            "type": "mention",
+            "characterId": "gibeonitas",
+            "value": "@gibeonitas"
+          },
+          {
+            "type": "text",
+            "value": " marchando a noite inteira contra cinco reis! O Senhor pelejou por nós com granizo do céu e, quando clamei “"
+          },
+          {
+            "type": "term",
+            "key": "solDetemTe",
+            "value": "Sol, pare sobre Gibeom"
+          },
+          {
+            "type": "text",
+            "value": "”, o sol se deteve no meio do céu até a vitória total sobre o sul de Canaã!"
+          }
+        ],
+        "verse": {
+          "id": "js-10-1-43",
+          "ref": "Josué 10.1–43",
+          "book": "js",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.10.NVI"
+        },
+        "contextNote": "A campanha do sul (Js 10) quebra a coalizão liderada por Adoni-Zedeque de Jerusalém e assegura o controle das cidades estratégicas do sul de Canaã.",
+        "comments": [
+          {
+            "characterId": "gibeonitas",
+            "role": "Aliados de Israel",
+            "text": "Quando vimos o exército chegar de madrugada subindo de Gilgal e o próprio céu lutar por vocês, entendemos de vez que fizemos a melhor escolha da nossa história!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js10-1",
+      "eraId": "js_10",
+      "seriesTitle": "Conquista da Promessa · Gibeom e Aijalom",
+      "nextLabel": "Ir para Js 11",
+      "nextReelId": "reel-js11-1",
+      "characterId": "josue",
+      "videoAsset": "assets/media/js_10/videos/js10_sol_parado_reel.mp4",
+      "posterAsset": "assets/media/js_10/js10_sol_parado_post.jpg",
+      "mediaHint": "Josué de pé sobre um rochedo acima de Gibeom com os braços erguidos para o céu dourado enquanto o sol permanece alto sobre o vale de Aijalom e a lua brilha à distância.",
+      "durationLabel": "0:32",
+      "likes": 970,
+      "caption": "Marchamos a noite toda para cumprir nossa palavra — e o Senhor ouviu minha oração e deteve o sol sobre Gibeom!",
+      "subtitle": "“Não houve dia semelhante a este, nem antes nem depois dele, tendo o Senhor atendido à voz de um homem.” — Js 10.14",
+      "ref": "Js 10.1–43 · ONBV",
+      "comments": []
+    }
+  ]
+}

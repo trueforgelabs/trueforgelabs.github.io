@@ -1,0 +1,232 @@
+{
+  "characters": {},
+  "terms": {
+    "egitoDestruido": {
+      "word": "“Ainda não percebes que o Egito está arruinado?”",
+      "characterId": "criacao",
+      "question": "Até a própria corte do Faraó passou a implorar que Israel fosse libertado?",
+      "characterAnswer": "Sim! Antes mesmo de os gafanhotos chegarem, os oficiais mais próximos do Faraó perderam o medo de contrariar o rei e gritaram: “Até quando este homem será uma armadilha para nós? Deixe-os ir adorar o Senhor! Ainda não percebe que o Egito está arruinado?”",
+      "appNote": "A cegueira espiritual do Faraó atinge o extremo em Êxodo 10: ele prefere ver seu império inteiro reduzido a ruínas a reconhecer que existe um Senhor acima do seu trono.",
+      "ref": "Êx 10.7 · ONBV"
+    },
+    "trevasPalpaveis": {
+      "word": "trevas tão densas que podiam ser apalpadas",
+      "characterId": "moises",
+      "question": "Qual o peso simbólico da nona praga (trevas por três dias) na cultura egípcia?",
+      "characterAnswer": "O deus supremo do Egito era Rá, o deus-sol — e o próprio Faraó se proclamava “filho de Rá”! Quando estendi a mão para o céu e o sol se apagou por três dias inteiros deixando trevas palpáveis sobre o Egito, enquanto havia luz em todas as casas de Israel, Deus desfez a maior divindade egípcia!",
+      "appNote": "A 9ª praga prepara diretamente o clímax da 10ª praga (noite da Páscoa) e encerra o diálogo entre Moisés e Faraó com as palavras proféticas: “Você disse bem: nunca mais verei o seu rosto!”",
+      "ref": "Êx 10.21–29 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_10",
+      "title": "8ª e 9ª Pragas · Gafanhotos e Trevas Densas",
+      "ref": "Êx 10.1–29",
+      "state": "playable",
+      "description": "Gafanhotos devoram tudo o que restou no Egito e trevas palpáveis apagam o sol por três dias enquanto há luz em Gósen — até o rompimento final diante do trono.",
+      "avatars": [
+        "moises",
+        "arao",
+        "farao_exodo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_10": [
+      {
+        "id": "st-ex10-1",
+        "characterId": "moises",
+        "time": "Campos do Egito · 8ª Praga",
+        "image": "assets/media/ex_10/ex10_gafanhotos_post.jpg",
+        "mediaHint": "Vento leste trazendo uma nuvem colossal de gafanhotos sobre as lavouras restantes do Egito enquanto Moisés (aparência canônica) mantém o cajado estendido sobre a terra.",
+        "ref": "Êx 10.1–20 · ONBV",
+        "caption": "O Faraó quis deixar ir apenas os homens e reter mulheres e crianças como reféns! Recusei: “Iremos jovens e idosos, filhos e filhas!” — e o vento leste trouxe nuvens de gafanhotos que cobriram a terra."
+      },
+      {
+        "id": "st-ex10-2",
+        "characterId": "moises",
+        "time": "Egito e Gósen · 9ª Praga",
+        "image": "assets/media/ex_10/ex10_trevas_luz_gosen_post.jpg",
+        "mediaHint": "Contraste visual impressionante: o Egito inteiro e o palácio do Faraó mergulhados em escuridão densa e opressiva por três dias, enquanto ao longe as casas de Gósen brilham envoltas em luz solar límpida.",
+        "ref": "Êx 10.21–29 · ONBV",
+        "caption": "Por três dias ninguém no Egito conseguiu ver o outro nem sair do lugar em meio às trevas palpáveis — mas em todas as casas de Israel havia luz!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_10": [
+      {
+        "id": "post-ex10-gafanhotos",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Egito · 8ª Praga · Gafanhotos",
+        "ref": "Êx 10.1–20 · ONBV",
+        "badge": "Êxodo 10 · Parte 1/3 · 8ª Praga · Gafanhotos",
+        "image": "assets/media/ex_10/ex10_gafanhotos_post.jpg",
+        "mediaHint": "Horizonte escurecido por nuvens densas de gafanhotos vindos do vento leste sobre o Egito enquanto Moisés ergue o cajado e os oficiais egípcios suplicam desesperados ao Faraó.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "farao_exodo"
+        ],
+        "likes": 718,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Até os oficiais de "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_exodo",
+            "value": "@farao.exodo"
+          },
+          {
+            "type": "text",
+            "value": " gritaram: "
+          },
+          {
+            "type": "term",
+            "key": "egitoDestruido",
+            "value": "“Ainda não percebes que o Egito está arruinado?”"
+          },
+          {
+            "type": "text",
+            "value": " O rei tentou deixar ir apenas os homens adultos, mas respondi que iremos com jovens, idosos, filhos, filhas e rebanhos! Fomos expulsos da corte, um vento leste soprou o dia e a noite inteiros e nuvens de gafanhotos devoraram cada folha verde restante do Egito."
+          }
+        ],
+        "verse": {
+          "id": "ex-10-1-20",
+          "ref": "Êxodo 10.1–20",
+          "book": "ex",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.10.NVI"
+        },
+        "contextNote": "Repare no propósito geracional logo em Êxodo 10.2: Deus realizou aqueles sinais também “para que contes aos teus filhos e aos filhos dos teus filhos” — a fé bíblica é transmitida de geração em geração pela memória viva!",
+        "comments": []
+      },
+      {
+        "id": "post-ex10-trevas-densas",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Egito e Gósen · 9ª Praga · Trevas",
+        "ref": "Êx 10.21–23 · ONBV",
+        "badge": "Êxodo 10 · Parte 2/3 · 9ª Praga · Trevas por 3 dias",
+        "image": "assets/media/ex_10/ex10_trevas_luz_gosen_post.jpg",
+        "mediaHint": "Egito envolto em escuridão densa sob um céu sem sol, contrastando dramaticamente com as tendas e casas iluminadas dos israelitas em Gósen.",
+        "featuredCharacters": [
+          "moises",
+          "farao_exodo"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Estendi a mão para o céu e desceram sobre todo o Egito "
+          },
+          {
+            "type": "term",
+            "key": "trevasPalpaveis",
+            "value": "trevas tão densas que podiam ser apalpadas"
+          },
+          {
+            "type": "text",
+            "value": " — derrotando o próprio Rá, deus-sol egípcio! Durante três dias ninguém se levantou do seu lugar no Egito, mas em todas as casas de Israel havia luz!"
+          }
+        ],
+        "verse": {
+          "id": "ex-10-21-23",
+          "ref": "Êxodo 10.21–23",
+          "book": "ex",
+          "chapter": 10,
+          "fromVerse": 21,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.10.NVI"
+        },
+        "contextNote": "O contraste entre trevas no Egito e luz nas casas de Israel ecoa o primeiro dia da Criação (“Haja luz!”, Gn 1.3): o Criador do universo está desconstruindo o caos imperial do Egito para dar à luz um povo livre.",
+        "comments": []
+      },
+      {
+        "id": "post-ex10-ruptura-final",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Palácio Real · “Não ficará nem uma unha!”",
+        "ref": "Êx 10.24–29 · ONBV",
+        "badge": "Diálogo · Parte 3/3 · A última audiência",
+        "image": "assets/media/ex_10/ex10_ruptura_farao_post.jpg",
+        "mediaHint": "Salão tenso iluminado apenas por tochas trêmulas: Moisés (aparência canônica, firme e destemido) encarando o Faraó do Êxodo furioso que o ameaça de morte caso volte à sua presença.",
+        "featuredCharacters": [
+          "moises",
+          "farao_exodo"
+        ],
+        "likes": 856,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Recusei a última tentativa de barganha de "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_exodo",
+            "value": "@farao.exodo"
+          },
+          {
+            "type": "text",
+            "value": ": não deixaremos nem uma unha para trás! Ele me ameaçou de morte — sem saber que antes mesmo de eu sair daquela sala Deus já me entregaria o anúncio da décima e decisiva praga!"
+          }
+        ],
+        "verse": {
+          "id": "ex-10-24-29",
+          "ref": "Êxodo 10.24–29",
+          "book": "ex",
+          "chapter": 10,
+          "fromVerse": 24,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.10.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Falta agora apenas uma praga — e depois dela o Faraó não apenas deixará Israel ir, mas suplicará no meio da noite que saiam depressa!",
+        "comments": [
+          {
+            "characterId": "farao_exodo",
+            "role": "Última barganha (Êx 10.24)",
+            "text": "Vão adorar o Senhor e levem até as crianças — mas deixem suas ovelhas e seus bois aqui comigo como garantia!",
+            "replies": [
+              {
+                "characterId": "moises",
+                "role": "Liberdade inteira (Êx 10.25–26)",
+                "text": "De modo nenhum! Os nossos rebanhos irão conosco — não ficará aqui nem sequer uma unha! Porque é deles que escolheremos para adorar o Senhor nosso Deus."
+              },
+              {
+                "characterId": "farao_exodo",
+                "role": "A ameaça e a resposta profética (Êx 10.28–29)",
+                "text": "Saia da minha frente! Tome cuidado para nunca mais aparecer diante de mim, porque no dia em que vir o meu rosto você morrerá! — E Moisés respondeu sereno: “Você disse bem: nunca mais verei o seu rosto!”"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex10-1",
+      "eraId": "ex_10",
+      "seriesTitle": "As Dez Pragas · Trevas no Egito e Luz em Gósen",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex10-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_10/videos/ex10_trevas_luz.mp4",
+      "posterAsset": "assets/media/ex_10/ex10_trevas_luz_gosen_post.jpg",
+      "mediaHint": "Vídeo animado: o sol se apagando sobre os templos egípcios em trevas palpáveis enquanto as casas de Gósen permanecem banhadas em luz acolhedora.",
+      "durationLabel": "0:12",
+      "likes": 890,
+      "caption": "Três dias de trevas densas apagam o deus-sol do Egito — mas nas casas do povo de Deus a luz nunca se apaga.",
+      "subtitle": "“Todos os israelitas tinham luz nos lugares onde habitavam.” — Êx 10.23",
+      "ref": "Êx 10.21–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

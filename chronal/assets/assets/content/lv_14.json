@@ -1,0 +1,138 @@
+{
+  "characters": {},
+  "terms": {
+    "duasAvesLiberdade": {
+      "word": "a ave viva solta para voar livre em campo aberto",
+      "characterId": "eleazar",
+      "question": "Qual é o simbolismo tocante das duas aves na purificação de quem foi curado?",
+      "characterAnswer": "Quando alguém ficava curado da doença de pele, o sacerdote SAÍA fora do acampamento ao encontro dele! Com duas aves puras, madeira de cedro, fio escarlate e hissopo sobre água corrente, uma ave era oferecida e a outra mergulhada na água e solta para voar livre no céu — anunciando publicamente que aquela pessoa estava livre da enfermidade e de volta à família!",
+      "appNote": "A cerimônia do oitavo dia (óleo na orelha, polegar e pé direito) ecoava a própria consagração dos sacerdotes (Lv 8), devolvendo ao ex-isolado plena dignidade social e espiritual — com versão acessível de duas rolinhas para os pobres (v. 21–22)!",
+      "ref": "Lv 14.1–32 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_14",
+      "title": "A Festa da Cura · As Duas Aves e a Volta para Casa",
+      "ref": "Lv 14.1–57",
+      "state": "playable",
+      "description": "Quando o enfermo é curado, o sacerdote sai ao seu encontro fora do acampamento, liberta a ave viva no céu aberto e restaura plenamente a pessoa à sua família e ao culto.",
+      "avatars": [
+        "eleazar",
+        "arao",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_14": [
+      {
+        "id": "st-lv14-1",
+        "characterId": "eleazar",
+        "time": "Fora do acampamento · Livre para voltar!",
+        "image": "assets/media/lv_14/lv14_ave_liberta_post.jpg",
+        "mediaHint": "Manhã radiante fora do acampamento de Israel: o sacerdote Eleazar (aparência canônica) abrindo as mãos e soltando uma pequena ave branca que alça voo livre no céu azul diante de um homem curado chorando de alegria ao reencontrar sua família.",
+        "ref": "Lv 14.1–32 · ONBV",
+        "caption": "Saí fora do acampamento para encontrar o irmão curado e soltei a ave viva em campo aberto: ele está limpo, restaurado e de volta aos braços da sua família!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_14": [
+      {
+        "id": "post-lv14-reintegracao-duas-aves",
+        "type": "image",
+        "characterId": "eleazar",
+        "time": "Fora do Acampamento → Tenda · Restauração plena",
+        "ref": "Lv 14.1–32 · ONBV",
+        "badge": "Levítico 14 · Parte 1/2 · Volta à Comunidade",
+        "image": "assets/media/lv_14/lv14_ave_liberta_post.jpg",
+        "mediaHint": "A ave branca voando livre sob o sol da manhã enquanto o israelita curado recebe as bênçãos de reintegração junto ao sacerdote Eleazar e volta à entrada da Tenda do Encontro.",
+        "featuredCharacters": [
+          "eleazar",
+          "arao",
+          "moises"
+        ],
+        "likes": 896,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O momento mais alegre do meu ministério é sair ao encontro de quem foi curado! Realizamos o rito com cedro, fio escarlate, hissopo e água corrente, e então solto "
+          },
+          {
+            "type": "term",
+            "key": "duasAvesLiberdade",
+            "value": "a ave viva solta para voar livre em campo aberto"
+          },
+          {
+            "type": "text",
+            "value": "! No oitavo dia, com versão acessível de duas rolinhas para os pobres, aplicamos óleo na orelha, na mão e no pé — restaurando o irmão à comunhão plena!"
+          }
+        ],
+        "verse": {
+          "id": "lv-14-1-32",
+          "ref": "Levítico 14.1–32",
+          "book": "lv",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.14.NVI"
+        },
+        "contextNote": "Séculos depois, quando Jesus curou um leproso (Marcos 1.40–44), enviou-o imediatamente ao sacerdote para cumprir Levítico 14 — garantindo que o homem fosse oficialmente aceito de volta na sociedade!",
+        "comments": []
+      },
+      {
+        "id": "post-lv14-casas-canaa",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Promessa de Canaã · Casas saudáveis",
+        "ref": "Lv 14.33–57 · ONBV",
+        "badge": "Levítico 14 · Parte 2/2 · Mofo em Casas",
+        "image": "assets/media/lv_14/lv14_casa_purificada_post.jpg",
+        "mediaHint": "Casa de pedra ensolarada e renovada em Canaã com paredes recém-rebocadas e limpas sob o olhar cuidadoso dos sacerdotes.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 564,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mesmo ainda morando em tendas no deserto, Deus já prepara Israel com fé para as casas de pedra em Canaã — dando instruções de inspeção, troca de pedras contaminadas, novo reboco e purificação contra fungos e mofo tóxico nas paredes!"
+          }
+        ],
+        "verse": {
+          "id": "lv-14-33-57",
+          "ref": "Levítico 14.33–57",
+          "book": "lv",
+          "chapter": 14,
+          "fromVerse": 33,
+          "toVerse": 57,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.14.NVI"
+        },
+        "contextNote": "Repare na sensibilidade prática de Lv 14.36: o sacerdote mandava esvaziar a casa ANTES de declarar a inspeção, justamente para evitar prejuízo financeiro desnecessário à família com móveis e utensílios que ainda estavam limpos!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv14-1",
+      "eraId": "lv_14",
+      "seriesTitle": "Levítico 14 · A Ave Solta no Céu Aberto",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv14-1",
+      "characterId": "eleazar",
+      "videoAsset": "assets/media/lv_14/videos/lv14_ave_liberta.mp4",
+      "posterAsset": "assets/media/lv_14/lv14_ave_liberta_post.jpg",
+      "mediaHint": "Vídeo animado: uma ave branca alçando voo livre no céu azul sobre o acampamento de Israel celebrando a cura e o retorno à família.",
+      "durationLabel": "0:12",
+      "likes": 835,
+      "caption": "Quando a cura chega, o sacerdote sai ao encontro do enfermo e solta uma ave no céu anunciando: você está de volta para casa!",
+      "subtitle": "“Soltará a ave viva para voar livre em campo aberto.” — Lv 14.7",
+      "ref": "Lv 14.1–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

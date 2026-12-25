@@ -1,0 +1,118 @@
+{
+  "characters": {
+    "filemom": {
+      "id": "filemom",
+      "name": "Filemom",
+      "handle": "@filemom",
+      "avatar": "assets/characters/filemom/avatar.jpg",
+      "sheetAsset": "assets/characters/filemom/sheet.jpg",
+      "status": "A igreja se reúne em casa",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "fm_01",
+      "bio": "Colaborador amado de Paulo. A igreja se reúne na minha casa. Paulo me escreveu da prisão pedindo que eu recebesse Onésimo como receberia a ele.",
+      "lineage": "Colaborador de Paulo"
+    }
+  },
+  "terms": {
+    "filemom1": {
+      "word": "não mais apenas como um escravo, porém algo muito melhor — um irmão amado",
+      "characterId": "onesimo",
+      "question": "Por que Paulo mandou Onésimo de volta?",
+      "characterAnswer": "Ele queria me manter por perto, mas não sem o consentimento de Filemom. Eu voltei levando a carta, e Paulo se ofereceu para pagar qualquer prejuízo que eu tivesse causado.",
+      "appNote": "Onésimo quer dizer útil; por isso Paulo diz que antes ele não foi de muita utilidade, mas agora será de real utilidade (1.11).",
+      "ref": "Fm 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "fm_01",
+      "title": "Mais que um Escravo",
+      "ref": "Fm 1.1–25",
+      "state": "playable",
+      "description": "Preso, Paulo escreve a Filemom, colaborador amado em cuja casa a igreja se reúne. Ele poderia ordenar, mas prefere pedir por amor: que receba de volta Onésimo, que fugiu e que Paulo ganhou para o Senhor na prisão. Antes inútil, agora útil, Onésimo volta não mais apenas como escravo, mas como irmão amado. Se ele causou algum prejuízo, Paulo escreve de próprio punho que pagará.",
+      "avatars": [
+        "onesimo",
+        "paulo",
+        "filemom"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "fm_01": [
+      {
+        "id": "st-fm01-1",
+        "characterId": "onesimo",
+        "time": "À Porta de Filemom",
+        "image": "assets/media/fm_01/fm01_filemom_1_post.jpg",
+        "mediaHint": "Um homem jovem parado diante da porta de uma casa grande, segurando uma carta selada com as duas mãos.",
+        "ref": "Fm 1.1–25 · ONBV",
+        "caption": "Eu voltei para o senhor de quem fugi."
+      }
+    ]
+  },
+  "postsByEra": {
+    "fm_01": [
+      {
+        "id": "post-fm01-filemom-1",
+        "type": "image",
+        "characterId": "onesimo",
+        "time": "À Porta de Filemom",
+        "ref": "Fm 1.1–25 · ONBV",
+        "badge": "Filemom 1 · Casa de Filemom · Um Irmão Amado",
+        "image": "assets/media/fm_01/fm01_filemom_1_post.jpg",
+        "mediaHint": "Um homem jovem parado diante da porta de uma casa grande, segurando uma carta selada com as duas mãos.",
+        "featuredCharacters": [
+          "onesimo"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu fugi, encontrei Paulo na prisão e encontrei Cristo. Voltei com uma carta pedindo que Filemom me recebesse "
+          },
+          {
+            "type": "term",
+            "key": "filemom1",
+            "value": "não mais apenas como um escravo, porém algo muito melhor — um irmão amado"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "fm-01-1-25",
+          "ref": "Filemom 1.1–25",
+          "book": "fm",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PHM.1.NVI"
+        },
+        "contextNote": "A carta também cumprimenta Áfia, Arquipo e a igreja que se reúne na casa de Filemom (1.1–2).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-fm01-1",
+      "eraId": "fm_01",
+      "seriesTitle": "Filemom · Mais que um Escravo",
+      "nextLabel": "Voltar a Fm 1",
+      "nextReelId": "reel-fm01-1",
+      "characterId": "onesimo",
+      "videoAsset": "assets/media/fm_01/videos/fm01_filemom_1_reel.mp4",
+      "posterAsset": "assets/media/fm_01/fm01_filemom_1_post.jpg",
+      "mediaHint": "Um homem jovem parado diante da porta de uma casa grande, segurando uma carta selada com as duas mãos.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu ouvi Paulo dizer: com ele vai o meu próprio coração.",
+      "subtitle": "“um irmão amado” — Fm 1.16",
+      "ref": "Fm 1.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

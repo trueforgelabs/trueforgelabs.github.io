@@ -1,0 +1,163 @@
+{
+  "characters": {},
+  "terms": {
+    "seteFestasSenhor": {
+      "word": "as Sete Festas Solenes do Senhor",
+      "characterId": "moises",
+      "question": "Por que Deus encheu o calendário de Israel com tantas festas anuais?",
+      "characterAnswer": "Porque adoração a Deus não é tristeza nem rotina cinzenta — é celebração alegre da redenção! Começando pelo Sábado semanal, o ano inteiro gira em torno de sete encontros marcados com Deus: Páscoa, Pães sem Fermento, Primícias e Pentecostes na primavera; Trombetas, Dia da Expiação e Tabernáculos no outono!",
+      "appNote": "A palavra hebraica para “festas solenes” (*mo'adim*) significa literalmente “encontros marcados” — datas em que o próprio Deus marca encontro de alegria com seu povo!",
+      "ref": "Lv 23.1–44 · ONBV"
+    },
+    "festaTabernaculos": {
+      "word": "Festa dos Tabernáculos (cabanas de ramos verdes)",
+      "characterId": "moises",
+      "question": "Por que Israel morava sete dias em cabanas de galhos e folhas durante a Festa dos Tabernáculos?",
+      "characterAnswer": "Para que nenhuma geração futura, vivendo confortável em casas de pedra em Canaã, esquecesse o quanto Deus nos abrigou e sustentou em tendas frágeis no deserto! Eram sete dias de alegria total com ramos de palmeira, frutos formosos e gratidão sob as estrelas!",
+      "appNote": "Repare que no meio das instruções da Festa de Pentecostes (v. 22), Deus insere novamente o mandamento de deixar as bordas da colheita para os pobres e estrangeiros: a festa só é completa quando todos celebram!",
+      "ref": "Lv 23.22, 33–43 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_23",
+      "title": "As Sete Festas do Senhor · O Calendário da Alegria",
+      "ref": "Lv 23.1–44",
+      "state": "playable",
+      "description": "O ano inteiro consagrado à memória e à celebração: Sábado, Páscoa, Pães Asmos, Primícias, Pentecostes, Trombetas, Dia da Expiação e os sete dias alegres nas cabanas dos Tabernáculos.",
+      "avatars": [
+        "moises",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_23": [
+      {
+        "id": "st-lv23-1",
+        "characterId": "moises",
+        "time": "Primavera · Páscoa, Primícias e Pentecostes",
+        "image": "assets/media/lv_23/lv23_festas_primavera_post.jpg",
+        "mediaHint": "Cena luminosa de celebração primaveril diante do Tabernáculo: sacerdotes movendo feixes dourados das primícias de cevada e dois pães novos de trigo enquanto famílias agradecem sob céu azul.",
+        "ref": "Lv 23.1–22 · ONBV",
+        "caption": "O Sábado semanal, a Páscoa, os Pães sem Fermento, o primeiro feixe das Primícias e os cinquenta dias até Pentecostes — sempre lembrando de partilhar a colheita com pobres e estrangeiros!"
+      },
+      {
+        "id": "st-lv23-2",
+        "characterId": "arao",
+        "time": "Outono · Trombetas, Expiação e Tabernáculos",
+        "image": "assets/media/lv_23/lv23_tabernaculos_post.jpg",
+        "mediaHint": "Festa vibrante ao entardecer sob lanternas cálidas: famílias israelitas celebrando felizes com ramos de palmeira e galhos floridos sob cabanas de folhagem verde iluminadas pelas estrelas na Festa dos Tabernáculos.",
+        "ref": "Lv 23.23–44 · ONBV",
+        "caption": "Toque de trombetas, purificação do Dia da Expiação e sete dias de pura alegria morando em cabanas de ramos verdes — celebrando o Deus que habitou conosco no deserto!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_23": [
+      {
+        "id": "post-lv23-festas-primavera",
+        "type": "image",
+        "characterId": "moises",
+        "time": "1º ao 3º mês · Encontros da Primavera",
+        "ref": "Lv 23.1–22 · ONBV",
+        "badge": "Levítico 23 · Parte 1/2 · Páscoa a Pentecostes",
+        "image": "assets/media/lv_23/lv23_festas_primavera_post.jpg",
+        "mediaHint": "Arão erguendo o primeiro feixe dourado da colheita de cevada em gesto de gratidão diante do Tabernáculo enquanto famílias celebram Páscoa, Primícias e Pentecostes.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 918,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus santificou o próprio ritmo do tempo instituindo o Sábado semanal e "
+          },
+          {
+            "type": "term",
+            "key": "seteFestasSenhor",
+            "value": "as Sete Festas Solenes do Senhor"
+          },
+          {
+            "type": "text",
+            "value": "! Na primavera celebramos a Páscoa, os sete dias dos Pães sem Fermento, o primeiro feixe das Primícias e, cinquenta dias depois, a Festa das Semanas (Pentecostes) — deixando sempre as bordas da colheita para os pobres e estrangeiros!"
+          }
+        ],
+        "verse": {
+          "id": "lv-23-1-22",
+          "ref": "Levítico 23.1–22",
+          "book": "lv",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.23.NVI"
+        },
+        "contextNote": "As festas da primavera desenhavam um calendário profético de tirar o fôlego: Páscoa (sacrifício do Cordeiro), Primícias (ressurreição) e cinquenta dias depois Pentecostes (derramamento do Espírito em Atos 2)!",
+        "comments": []
+      },
+      {
+        "id": "post-lv23-festas-outono-tabernaculos",
+        "type": "image",
+        "characterId": "arao",
+        "time": "7º mês · Trombetas, Expiação e Cabanas",
+        "ref": "Lv 23.23–44 · ONBV",
+        "badge": "Levítico 23 · Parte 2/2 · Festa dos Tabernáculos",
+        "image": "assets/media/lv_23/lv23_tabernaculos_post.jpg",
+        "mediaHint": "Noite alegre e luminosa de Sucot: famílias e crianças cantando sob cabanas construídas com ramos de palmeiras, salgueiros e árvores frondosas, olhando as estrelas em gratidão.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 1024,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No sétimo mês acontecem os três grandes encontros do outono: a Festa das Trombetas chamando o povo à reflexão, o solene Dia da Expiação e enfim a jubilosa "
+          },
+          {
+            "type": "term",
+            "key": "festaTabernaculos",
+            "value": "Festa dos Tabernáculos (cabanas de ramos verdes)"
+          },
+          {
+            "type": "text",
+            "value": " — sete dias de festa e gratidão lembrando que Deus fez Israel habitar em tendas sob o seu cuidado no deserto!"
+          }
+        ],
+        "verse": {
+          "id": "lv-23-23-44",
+          "ref": "Levítico 23.23–44",
+          "book": "lv",
+          "chapter": 23,
+          "fromVerse": 23,
+          "toVerse": 44,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.23.NVI"
+        },
+        "contextNote": "Repare na ordem espiritual do sétimo mês: despertar (Trombetas) → arrependimento e perdão (Expiação) → sete dias de pura alegria e comunhão (Tabernáculos)!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv23-1",
+      "eraId": "lv_23",
+      "seriesTitle": "As Sete Festas · Alegria na Festa dos Tabernáculos",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv23-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/lv_23/videos/lv23_tabernaculos.mp4",
+      "posterAsset": "assets/media/lv_23/lv23_tabernaculos_post.jpg",
+      "mediaHint": "Vídeo animado: luz de lanternas e estrelas sobre cabanas de ramos verdes onde famílias celebram alegres as Sete Festas do Senhor.",
+      "durationLabel": "0:12",
+      "likes": 965,
+      "caption": "Da Páscoa às cabanas alegres dos Tabernáculos, o calendário de Deus transforma o tempo inteiro em memória de gratidão!",
+      "subtitle": "“Alegrem-se perante o Senhor, o seu Deus, durante sete dias.” — Lv 23.40",
+      "ref": "Lv 23.1–44 · ONBV",
+      "comments": []
+    }
+  ]
+}

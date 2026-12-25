@@ -1,0 +1,302 @@
+{
+  "characters": {},
+  "terms": {
+    "sonhosCumpridos": {
+      "word": "lembrou-se dos sonhos que tivera",
+      "characterId": "jose",
+      "question": "Por que José não revelou quem era assim que os irmãos se curvaram diante dele?",
+      "characterAnswer": "Quando os dez se prostraram com o rosto em terra diante de mim, lembrei na hora dos meus sonhos de juventude! Mas não os testei por vingança — eu precisava descobrir se o coração deles havia mudado depois de vinte anos, ou se tratariam Benjamim com a mesma crueldade com que me trataram.",
+      "appNote": "A aparência egípcia de José (barbeado, com vestes reais e falando por meio de intérprete) impediu que os irmãos o reconhecessem — mas ele os reconheceu de imediato e chorou escondido quando os ouviu confessar a culpa (v. 24)!",
+      "ref": "Gn 42.6–9, 21–24 · ONBV"
+    },
+    "culpaVinteAnos": {
+      "word": "“Com certeza estamos pagando pelo que fizemos ao nosso irmão”",
+      "characterId": "ruben",
+      "question": "Os irmãos ainda carregavam o remorso por José vinte anos depois?",
+      "characterAnswer": "Sim! Por mais de duas décadas escondemos aquele segredo do nosso pai — mas na primeira crise séria no Egito a culpa veio inteira à tona: lembramos da angústia nos olhos de José quando suplicava por misericórdia na cisterna e nós não o ouvimos!",
+      "appNote": "A cena de Gn 42.21–24 é profundamente humana: os irmãos falam em hebraico achando que o governador egípcio não entende uma palavra — e José precisa sair da sala para chorar ao ouvir o arrependimento começando a brotar!",
+      "ref": "Gn 42.21–24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_42",
+      "title": "Os Irmãos no Egito · O Teste do Coração",
+      "ref": "Gn 42.1–38",
+      "state": "playable",
+      "description": "A fome leva os dez irmãos de José até o Egito; eles se curvam sem reconhecê-lo, a culpa de vinte anos desperta e José exige ver o caçula Benjamim.",
+      "avatars": [
+        "jose",
+        "ruben",
+        "simeao",
+        "juda",
+        "jaco",
+        "benjamim"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_42": [
+      {
+        "id": "st-gn42-1",
+        "characterId": "jose",
+        "time": "Palácio de Comércio · Vinte anos depois",
+        "image": "assets/media/gn_42/gn42_irmaos_curvam_post.jpg",
+        "mediaHint": "Salão egípcio imponente: os dez irmãos vindos de Canaã (incluindo Rúben, Simeão e Judá em aparências canônicas) curvados até o chão diante do governador José (aparência canônica, com expressão contida e emocionada), que os reconhece imediatamente.",
+        "ref": "Gn 42.6–9 · ONBV",
+        "caption": "Dez homens de Canaã se curvaram com o rosto no chão diante de mim hoje. Eu os reconheci no mesmo segundo — mas eles não fazem ideia de quem eu sou."
+      },
+      {
+        "id": "st-gn42-2",
+        "characterId": "jose",
+        "time": "Câmara lateral · Lágrimas escondidas",
+        "image": "assets/media/gn_42/gn42_lagrimas_jose_post.jpg",
+        "mediaHint": "Corredor reservado atrás de uma cortina egípcia: José (aparência canônica) virando o rosto para enxugar lágrimas silenciosas ao ouvir seus irmãos confessarem em hebraico o remorso pela venda dele há vinte anos.",
+        "ref": "Gn 42.21–24 · ONBV",
+        "caption": "Eles acharam que eu não entendia hebraico e confessaram entre si a angústia que viram em mim na cisterna. Precisei sair da sala para chorar."
+      },
+      {
+        "id": "st-gn42-3",
+        "characterId": "jaco",
+        "time": "Canaã · Prata nos sacos",
+        "image": "assets/media/gn_42/gn42_prata_sacos_post.jpg",
+        "mediaHint": "Acampamento em Canaã ao entardecer: sacos de trigo abertos revelando bolsas de prata devolvidas, deixando os irmãos espantados e Jacó (aparência canônica) abraçando protetoramente o jovem Benjamim.",
+        "ref": "Gn 42.29–38 · ONBV",
+        "caption": "José já não existe, Simeão ficou preso no Egito e ainda querem levar Benjamim?! Meu caçula não irá com vocês!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_42": [
+      {
+        "id": "post-gn42-dez-irmaos-egito",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Egito · Os feixes se curvam",
+        "ref": "Gn 42.1–17 · ONBV",
+        "badge": "Gênesis 42 · Parte 1/3 · Reencontro oculto",
+        "image": "assets/media/gn_42/gn42_irmaos_curvam_post.jpg",
+        "mediaHint": "Salão administrativo do Egito: os dez irmãos de Canaã prostrados diante do governador José (aparência canônica), que fala através de um intérprete mantendo o semblante severo para sondar o caráter deles.",
+        "featuredCharacters": [
+          "jose",
+          "ruben",
+          "simeao",
+          "juda"
+        ],
+        "likes": 918,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A fome alcançou Canaã e meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " enviou dez dos meus irmãos para comprar trigo — retendo em casa o meu irmão caçula "
+          },
+          {
+            "type": "mention",
+            "characterId": "benjamim",
+            "value": "@benjamim"
+          },
+          {
+            "type": "text",
+            "value": ". Quando eles se prostraram diante de mim, "
+          },
+          {
+            "type": "term",
+            "key": "sonhosCumpridos",
+            "value": "lembrou-se dos sonhos que tivera"
+          },
+          {
+            "type": "text",
+            "value": "! Falei com rigor através de um intérprete e os acusei de espionagem para descobrir se nosso pai ainda vivia e como estavam tratando Benjamim."
+          }
+        ],
+        "verse": {
+          "id": "gn-42-1-17",
+          "ref": "Gênesis 42.1–17",
+          "book": "gn",
+          "chapter": 42,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.42.NVI"
+        },
+        "contextNote": "Fica evidente que José não busca vingança, mas restauração: ao prendê-los por três dias, ele os faz provar por instantes o desamparo que ele próprio sofreu na cisterna e na prisão — abrindo espaço para a consciência despertar!",
+        "comments": []
+      },
+      {
+        "id": "post-gn42-remorso-hebraico",
+        "type": "image",
+        "characterId": "ruben",
+        "time": "Egito · Consciência desperta",
+        "ref": "Gn 42.18–25 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · O segredo de 20 anos",
+        "image": "assets/media/gn_42/gn42_lagrimas_jose_post.jpg",
+        "mediaHint": "Cena emotiva dividida: os irmãos conversando angustiados em hebraico enquanto Simeão é retido sob custódia e, atrás de uma coluna, José (aparência canônica) chora silenciosamente ao ouvi-los.",
+        "featuredCharacters": [
+          "jose",
+          "ruben",
+          "simeao",
+          "juda"
+        ],
+        "likes": 884,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Bastou o governador dizer “eu temo a Deus” para a nossa consciência de vinte anos explodir em voz alta: "
+          },
+          {
+            "type": "term",
+            "key": "culpaVinteAnos",
+            "value": "“Com certeza estamos pagando pelo que fizemos ao nosso irmão”"
+          },
+          {
+            "type": "text",
+            "value": ". "
+          },
+          {
+            "type": "mention",
+            "characterId": "simeao",
+            "value": "@simeao"
+          },
+          {
+            "type": "text",
+            "value": " ficou detido como garantia até voltarmos com "
+          },
+          {
+            "type": "mention",
+            "characterId": "benjamim",
+            "value": "@benjamim"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-42-18-25",
+          "ref": "Gênesis 42.18–25",
+          "book": "gn",
+          "chapter": 42,
+          "fromVerse": 18,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.42.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare na escolha precisa de José: ele não prende Rúben (que tentou salvá-lo em Gn 37.21), mas retém Simeão, o segundo mais velho — e devolve o dinheiro deles como um teste extra de honestidade!",
+        "comments": [
+          {
+            "characterId": "jose",
+            "role": "“Eu temo a Deus” (Gn 42.18–20)",
+            "text": "No terceiro dia lhes disse: “Façam o seguinte e viverão, pois eu temo a Deus: apenas um de vocês ficará retido na prisão; os outros levem trigo para matar a fome de suas famílias e tragam-me o irmão mais novo.”",
+            "replies": [
+              {
+                "characterId": "juda",
+                "role": "Culpa confessada em hebraico (Gn 42.21)",
+                "text": "Com certeza estamos pagando pelo que fizemos ao nosso irmão! Vimos a angústia da alma dele quando nos suplicava por misericórdia, e não o ouvimos — por isso toda esta aflição caiu sobre nós!"
+              },
+              {
+                "characterId": "ruben",
+                "role": "O lamento de Rúben (Gn 42.22–24)",
+                "text": "Eu não avisei a vocês para não pecarem contra o menino?! Vocês não me ouviram, e agora estamos prestando contas do sangue dele! (Sem sabermos, o governador entendia cada palavra — afastou-se para chorar, mandou reter Simeão e ainda devolveu secretamente nossa prata dentro dos sacos!)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn42-retorno-canaa",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Canaã · “Tudo está contra mim”",
+        "ref": "Gn 42.26–38 · ONBV",
+        "badge": "Gênesis 42 · Parte 3/3 · Medo de perder Benjamim",
+        "image": "assets/media/gn_42/gn42_prata_sacos_post.jpg",
+        "mediaHint": "Acampamento de Jacó em Canaã: sacos de cereal abertos no chão mostrando as bolsas de prata devolvidas enquanto Jacó (aparência canônica) recusa deixar Benjamim partir e os irmãos ficam tomados de pavor.",
+        "featuredCharacters": [
+          "jaco",
+          "ruben",
+          "benjamim"
+        ],
+        "likes": 712,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando os meninos esvaziaram os sacos de trigo em casa, a prata de cada um estava de volta lá dentro — e todos tremeram: “O que é isso que Deus fez conosco?” "
+          },
+          {
+            "type": "mention",
+            "characterId": "ruben",
+            "value": "@ruben"
+          },
+          {
+            "type": "text",
+            "value": " ainda tentou oferecer seus próprios filhos como garantia, mas recusei: "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " está morto, "
+          },
+          {
+            "type": "mention",
+            "characterId": "simeao",
+            "value": "@simeao"
+          },
+          {
+            "type": "text",
+            "value": " ficou preso e "
+          },
+          {
+            "type": "mention",
+            "characterId": "benjamim",
+            "value": "@benjamim"
+          },
+          {
+            "type": "text",
+            "value": " não descerá ao Egito!"
+          }
+        ],
+        "verse": {
+          "id": "gn-42-26-38",
+          "ref": "Gênesis 42.26–38",
+          "book": "gn",
+          "chapter": 42,
+          "fromVerse": 26,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.42.NVI"
+        },
+        "contextNote": "A ironia comovente de Gn 42.36: Jacó chora dizendo “tudo está contra mim!” — exatamente no momento em que Deus, nos bastidores do Egito, está trabalhando para devolver a ele José, Simeão, comida e vida!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn42-1",
+      "eraId": "gn_42",
+      "seriesTitle": "O Reencontro Oculto · Os Sonhos se Cumprem",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn42-1",
+      "characterId": "jose",
+      "videoAsset": "assets/media/gn_42/videos/gn42_irmaos_curvam.mp4",
+      "posterAsset": "assets/media/gn_42/gn42_irmaos_curvam_post.jpg",
+      "mediaHint": "Vídeo animado: os dez irmãos prostrados diante do governador do Egito seguido pelo instante silencioso em que José se afasta para chorar ao ouvir o remorso deles.",
+      "durationLabel": "0:12",
+      "likes": 910,
+      "caption": "Vinte anos depois, meus irmãos se curvaram diante de mim sem me reconhecer — e vi a consciência deles finalmente despertar.",
+      "subtitle": "“José afastou-se deles e chorou.” — Gn 42.24",
+      "ref": "Gn 42.6–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

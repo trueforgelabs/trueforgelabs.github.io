@@ -1,0 +1,514 @@
+{
+  "characters": {
+    "serpente": {
+      "id": "serpente",
+      "name": "A Serpente",
+      "handle": "@serpente",
+      "avatar": "assets/characters/serpente/avatar.jpg",
+      "sheetAsset": "assets/characters/serpente/sheet.jpg",
+      "status": "A mais astuta · Gn 3",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "gn_03",
+      "bio": "A mais astuta de todas as criaturas selvagens do campo. Com uma única pergunta sutil, lançou dúvida sobre a bondade da palavra de Deus no centro do jardim.",
+      "lineage": "Personagem da tentação no Éden (Gn 3.1–15)"
+    }
+  },
+  "terms": {
+    "astuta": {
+      "word": "astuta",
+      "characterId": "criacao",
+      "question": "Por que o texto chama a serpente de “astuta” logo após falar que Adão e Eva estavam nus?",
+      "characterAnswer": "Há um contraste deliberado de sons no original: a inocência sem malícia do casal encontra pela primeira vez uma esperteza calculada.",
+      "appNote": "No hebraico, \"arumim\" (nus, Gn 2.25) e \"arum\" (astuta, Gn 3.1) quase rimam. O narrador usa o trocadilho para marcar a virada da inocência transparente para a desconfiança.",
+      "ref": "Gn 3.1 · ONBV"
+    },
+    "protoevangelho": {
+      "word": "esmagará a cabeça",
+      "characterId": "criacao",
+      "question": "Por que Gênesis 3.15 é chamado de primeira promessa de redenção?",
+      "characterAnswer": "Mesmo no instante mais sombrio do jardim, Deus já anuncia que a descendência da mulher terá vitória definitiva sobre o mal — ainda que ao custo de um ferimento.",
+      "appNote": "Conhecido na teologia como \"Protoevangelho\" (primeiro anúncio das boas-novas): a inimizade entre as descendências culmina num golpe fatal na cabeça da serpente, enquanto o descendente é ferido no calcanhar.",
+      "ref": "Gn 3.15 · ONBV"
+    },
+    "nomeEva": {
+      "word": "Eva",
+      "characterId": "adao",
+      "question": "Por que Adão só dá o nome “Eva” depois do juízo em Gênesis 3?",
+      "characterAnswer": "Ouvimos a sentença da morte e do retorno ao pó — mas também ouvimos a promessa sobre a sua descendência. Chamei-a de Eva, que significa vida, como ato de fé no futuro.",
+      "appNote": "Em hebraico, \"Chavah\" está ligada ao verbo viver (\"chayah\"). Nomear Eva como \"mãe de todos os viventes\" logo após o anúncio da morte (Gn 3.19) mostra esperança na promessa de Gn 3.15.",
+      "ref": "Gn 3.20 · ONBV"
+    },
+    "tunicasDePele": {
+      "word": "roupas de pele",
+      "characterId": "eva",
+      "question": "Por que Deus trocou as folhas de figueira por vestes de pele?",
+      "characterAnswer": "Nossas folhas rasgavam e secavam rápido demais, mas o próprio Senhor nos cobriu com vestes duradouras — cuidando da nossa vergonha mesmo ao nos enviar para fora do jardim.",
+      "appNote": "As vestes de pele (Gn 3.21) representam o primeiro ato de cobertura graciosa feito pelo próprio Deus e prenunciam o tema bíblico do sacrifício que cobre a culpa humana.",
+      "ref": "Gn 3.21 · ONBV"
+    },
+    "querubins": {
+      "word": "querubins",
+      "characterId": "criacao",
+      "question": "Quem são os querubins colocados a leste do jardim?",
+      "characterAnswer": "Guardiões celestiais majestosos junto à lâmina flamejante que gira em todas as direções, protegendo o caminho de acesso à Árvore da Vida.",
+      "appNote": "No Antigo Testamento, querubins são guardiões do espaço sagrado de Deus — depois bordados no véu do Tabernáculo e esculpidos sobre a Arca da Aliança (Êx 25–26). A expulsão também protegeu a humanidade de viver eternamente em estado corrompido.",
+      "ref": "Gn 3.24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_03",
+      "title": "A Queda e a Promessa",
+      "ref": "Gn 3.1–24",
+      "state": "playable",
+      "description": "O diálogo com a serpente, a ruptura no centro do Éden, a primeira promessa de redenção e a saída sob os olhos dos querubins.",
+      "avatars": [
+        "criacao",
+        "adao",
+        "eva",
+        "serpente"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_03": [
+      {
+        "id": "st-gn03-1",
+        "characterId": "criacao",
+        "time": "Éden · Sombra no centro",
+        "image": "assets/media/gn_03/gn03_tentacao_post.jpg",
+        "mediaHint": "A serpente entre os galhos da Árvore do Conhecimento conversando com Eva sob luz filtrada.",
+        "ref": "Gn 3.1–5 · ONBV",
+        "caption": "Uma única pergunta distorcida bastou para transformar a liberdade inteira do jardim em desconfiança."
+      },
+      {
+        "id": "st-gn03-2",
+        "characterId": "adao",
+        "time": "Éden · Brisa da tarde",
+        "image": "assets/media/gn_03/gn03_escondidos_post.jpg",
+        "mediaHint": "Adão e Eva escondidos entre árvores densas ao ouvirem o som da presença de Deus caminhando na viração do dia.",
+        "ref": "Gn 3.8–10 · ONBV",
+        "caption": "Pela primeira vez ouvi os passos do Senhor na brisa da tarde e senti vontade de me esconder."
+      },
+      {
+        "id": "st-gn03-3",
+        "characterId": "eva",
+        "time": "Leste do Éden · Partida",
+        "image": "assets/media/gn_03/gn03_expulsao_querubins_post.jpg",
+        "mediaHint": "Adão e Eva com túnicas de pele deixando o Éden ao entardecer enquanto querubins e uma luz flamejante guardam a entrada leste.",
+        "ref": "Gn 3.21–24 · ONBV",
+        "caption": "Deixamos o jardim para trás vestindo as túnicas que o próprio Senhor preparou — carregando dor, mas também a promessa."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_03": [
+      {
+        "id": "post-gn03-tentacao",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Éden · Junto à árvore central",
+        "ref": "Gn 3.1–7 · ONBV",
+        "badge": "Gênesis 3 · Parte 1/5 · Tentação",
+        "slides": [
+          {
+            "image": "assets/media/gn_03/gn03_tentacao_post.jpg",
+            "label": "1/2 · O diálogo junto à árvore proibida (Gn 3.1–5)",
+            "mediaHint": "Eva (aparência canônica exata) olhando o fruto brilhante enquanto a serpente enroscada no galho fala com ela sob sombras douradas.",
+            "featuredCharacters": [
+              "eva",
+              "serpente"
+            ]
+          },
+          {
+            "image": "assets/media/gn_03/gn03_olhos_abertos_post.jpg",
+            "label": "2/2 · Olhos abertos e folhas de figueira (Gn 3.6–7)",
+            "mediaHint": "Adão e Eva (aparência canônica exata) subitamente tomados por inquietação e vergonha, costurando folhas de figueira sob a sombra das árvores.",
+            "featuredCharacters": [
+              "adao",
+              "eva"
+            ]
+          }
+        ],
+        "likes": 612,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A serpente, mais "
+          },
+          {
+            "type": "term",
+            "key": "astuta",
+            "value": "astuta"
+          },
+          {
+            "type": "text",
+            "value": " que todos os animais do campo, distorceu a generosidade de Deus em uma pergunta venenosa. Em segundos, "
+          },
+          {
+            "type": "mention",
+            "characterId": "eva",
+            "value": "@eva"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "adao",
+            "value": "@adao"
+          },
+          {
+            "type": "text",
+            "value": " trocaram a confiança plena pela busca de autonomia — e a inocência deu lugar ao primeiro sentimento de vergonha."
+          }
+        ],
+        "verse": {
+          "id": "gn-3-1-7",
+          "ref": "Gênesis 3.1–7",
+          "book": "gn",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.3.NVI"
+        },
+        "contextNote": "Repare nos três degraus da tentação: primeiro a serpente exagera o limite (“de nenhuma árvore?”); Eva acrescenta “nem tocar”; por fim, a serpente acusa Deus de egoísmo. Note também em Gn 3.6 que Adão estava “com ela” em silêncio — ambos compartilham a responsabilidade. Nota visual: embora o texto bíblico registre a nudez antes da queda, as ilustrações mantêm túnicas simples por convenção artística; as folhas de figueira simbolizam a tentativa humana de cobrir a vergonha e a culpa.",
+        "comments": [
+          {
+            "characterId": "serpente",
+            "role": "A dúvida plantada (Gn 3.1)",
+            "text": "É verdade mesmo que Deus proibiu vocês de comerem de qualquer árvore deste jardim?",
+            "replies": [
+              {
+                "characterId": "eva",
+                "role": "Resposta de Eva (Gn 3.2–3)",
+                "text": "Podemos comer dos frutos das árvores do jardim; só da árvore que fica no centro Deus avisou que não devemos comer nem tocar, para que não morramos."
+              },
+              {
+                "characterId": "serpente",
+                "role": "A contradição aberta (Gn 3.4–5)",
+                "text": "Vocês certamente não morrerão! Deus sabe que no instante em que comerem dela seus olhos se abrirão e vocês serão como Deus, conhecendo o bem e o mal."
+              }
+            ]
+          },
+          {
+            "characterId": "criacao",
+            "role": "A queda (Gn 3.6–7)",
+            "text": "Vendo o fruto apetitoso, belo aos olhos e atraente para dar sabedoria, Eva o colheu, comeu e entregou também a Adão, que estava ao seu lado. Naquele instante os olhos dos dois se abriram — perceberam a própria nudez e entrelaçaram folhas de figueira para se cobrir.",
+            "replies": []
+          },
+          {
+            "characterId": "eva",
+            "role": "Depois do ocorrido",
+            "text": "O fruto prometia nos elevar como Deus, mas só nos deixou pequenos e com medo.",
+            "replies": []
+          }
+        ],
+        "featuredCharacters": [
+          "eva",
+          "serpente"
+        ]
+      },
+      {
+        "id": "post-gn03-onde-estas",
+        "type": "image",
+        "characterId": "adao",
+        "time": "Éden · Na brisa da tarde",
+        "ref": "Gn 3.8–13 · ONBV",
+        "badge": "Gênesis 3 · Parte 2/5 · “Onde você está?”",
+        "image": "assets/media/gn_03/gn03_escondidos_post.jpg",
+        "mediaHint": "Adão e Eva (aparência canônica exata) escondidos atrás de árvores espessas do Éden enquanto raios dourados da tarde atravessam a floresta.",
+        "featuredCharacters": [
+          "adao",
+          "eva"
+        ],
+        "likes": 534,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A primeira pergunta de Deus quando nos escondemos não foi de fúria, mas de busca: “Onde você está?” Mesmo assim, o pecado quebrou na hora a comunhão entre mim, "
+          },
+          {
+            "type": "mention",
+            "characterId": "eva",
+            "value": "@eva"
+          },
+          {
+            "type": "text",
+            "value": " e o Criador — o poema de alegria que nasceu quando nos vimos pela primeira vez deu lugar ao medo e a acusações mútuas."
+          }
+        ],
+        "verse": {
+          "id": "gn-3-8-13",
+          "ref": "Gênesis 3.8–13",
+          "book": "gn",
+          "chapter": 3,
+          "fromVerse": 8,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.3.NVI"
+        },
+        "contextNote": "Em Gn 2.23 Adão celebrava “osso dos meus ossos”; em Gn 3.12 ele diz “a mulher que Tu me deste”, culpando simultaneamente Eva e o próprio Deus. A ruptura espiritual gera imediatamente ruptura relacional.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "O chamado na viração do dia (Gn 3.8–9)",
+            "text": "Ao ouvirem o som do Senhor Deus caminhando pelo jardim na brisa suave da tarde, Adão e Eva se esconderam entre a folhagem. Mas a voz divina ecoou em busca deles: “Onde você está?”",
+            "replies": []
+          },
+          {
+            "characterId": "adao",
+            "role": "Medo e transferência de culpa (Gn 3.10–12)",
+            "text": "Ouvi Teus passos no jardim e tive medo por estar nu, por isso me escondi. Quando Ele perguntou se eu havia comido da árvore proibida, acabei apontando para longe de mim: foi a mulher que Tu me deste quem me entregou o fruto.",
+            "replies": []
+          },
+          {
+            "characterId": "eva",
+            "role": "A resposta de Eva (Gn 3.13)",
+            "text": "Quando o Senhor voltou-se para mim e perguntou o que eu fizera, só consegui dizer: a serpente me enganou, e eu comi.",
+            "replies": []
+          },
+          {
+            "characterId": "adao",
+            "role": "Autor",
+            "text": "Ele não perguntou ‘onde você está’ por não saber onde eu estava — Ele queria que eu mesmo encarasse até onde eu tinha me afastado.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn03-promessa",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Éden · A primeira promessa",
+        "ref": "Gn 3.14–15 · ONBV",
+        "badge": "Gênesis 3 · Parte 3/5 · Protoevangelho",
+        "image": "assets/media/gn_03/gn03_promessa_luz_post.jpg",
+        "mediaHint": "Cena simbólica editorial: um feixe de luz dourada irrompendo através da névoa sombria no chão do jardim enquanto a serpente rasteja na poeira.",
+        "featuredCharacters": [
+          "serpente"
+        ],
+        "likes": 689,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao pronunciar a sentença sobre a "
+          },
+          {
+            "type": "mention",
+            "characterId": "serpente",
+            "value": "@serpente"
+          },
+          {
+            "type": "text",
+            "value": ", Deus acende a primeira fagulha de esperança em meio à ruína: a descendência da mulher lhe "
+          },
+          {
+            "type": "term",
+            "key": "protoevangelho",
+            "value": "esmagará a cabeça"
+          },
+          {
+            "type": "text",
+            "value": ", embora a serpente lhe fira o calcanhar."
+          }
+        ],
+        "verse": {
+          "id": "gn-3-14-15",
+          "ref": "Gênesis 3.14–15",
+          "book": "gn",
+          "chapter": 3,
+          "fromVerse": 14,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.3.NVI"
+        },
+        "contextNote": "Antes mesmo de anunciar as consequências dolorosas para Eva e Adão, Deus promete derrota definitiva para o mal. Todo o restante da Bíblia — de Sete e Noé até Abraão, Davi e Jesus — acompanha o desdobramento dessa descendência prometida.",
+        "comments": [
+          {
+            "characterId": "eva",
+            "role": "Guardando a palavra",
+            "text": "No meio do choro, foi essa promessa que nos deu forças para continuar olhando para frente.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn03-consequencias",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Éden · Espinhos e suor",
+        "ref": "Gn 3.16–19 · ONBV",
+        "badge": "Gênesis 3 · Parte 4/5 · Consequências",
+        "image": "assets/media/gn_03/gn03_terra_espinhos_post.jpg",
+        "mediaHint": "Contraste visual editorial: além dos limites verdes do Éden, campos áridos com cardos e espinhos sob sol intenso anunciando o trabalho árduo.",
+        "likes": 465,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A desobediência fere as duas vocações recebidas na criação: gerar a vida passa a carregar dores no parto e tensão nos relacionamentos, e cultivar o solo transforma-se em luta contra espinhos, cardos e suor — até o retorno ao "
+          },
+          {
+            "type": "term",
+            "key": "poDaTerra",
+            "value": "pó da terra"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-3-16-19",
+          "ref": "Gênesis 3.16–19",
+          "book": "gn",
+          "chapter": 3,
+          "fromVerse": 16,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.3.NVI"
+        },
+        "contextNote": "Repare que Deus amaldiçoa a serpente (v. 14) e o solo (v. 17), mas nunca amaldiçoa diretamente Adão nem Eva. A maternidade e o trabalho continuam existindo como bênçãos, porém agora marcados pela resistência de um mundo fraturado.",
+        "comments": [
+          {
+            "characterId": "adao",
+            "role": "Olhando além do jardim",
+            "text": "A terra que antes respondia ao meu toque agora exige suor e paciência a cada colheita.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn03-tunicas-expulsao",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Leste do Éden · Graça e exílio",
+        "ref": "Gn 3.20–24 · ONBV",
+        "badge": "Gênesis 3 · Parte 5/5 · Saída do Éden",
+        "slides": [
+          {
+            "image": "assets/media/gn_03/gn03_tunicas_pele_post.jpg",
+            "label": "1/2 · O nome “Eva” e as túnicas de pele (Gn 3.20–21)",
+            "mediaHint": "Adão e Eva (aparência canônica exata) recebendo vestes simples e resistentes de pele natural em um momento sereno de consolo antes da partida.",
+            "featuredCharacters": [
+              "adao",
+              "eva"
+            ]
+          },
+          {
+            "image": "assets/media/gn_03/gn03_expulsao_querubins_post.jpg",
+            "label": "2/2 · Expulsão e os querubins a leste do jardim (Gn 3.22–24)",
+            "mediaHint": "Adão e Eva (aparência canônica exata) caminhando para fora do Éden ao crepúsculo enquanto querubins luminosos e uma espada flamejante guardam a passagem à Árvore da Vida.",
+            "featuredCharacters": [
+              "adao",
+              "eva"
+            ]
+          }
+        ],
+        "likes": 640,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mesmo diante da morte anunciada, "
+          },
+          {
+            "type": "mention",
+            "characterId": "adao",
+            "value": "@adao"
+          },
+          {
+            "type": "text",
+            "value": " chama sua esposa de "
+          },
+          {
+            "type": "term",
+            "key": "nomeEva",
+            "value": "Eva"
+          },
+          {
+            "type": "text",
+            "value": " — mãe de todos os viventes. O Senhor prepara "
+          },
+          {
+            "type": "term",
+            "key": "tunicasDePele",
+            "value": "roupas de pele"
+          },
+          {
+            "type": "text",
+            "value": " para vesti-los e os envia para fora do Éden, colocando "
+          },
+          {
+            "type": "term",
+            "key": "querubins",
+            "value": "querubins"
+          },
+          {
+            "type": "text",
+            "value": " e uma espada flamejante a leste para guardar o caminho da Árvore da Vida."
+          }
+        ],
+        "verse": {
+          "id": "gn-3-20-24",
+          "ref": "Gênesis 3.20–24",
+          "book": "gn",
+          "chapter": 3,
+          "fromVerse": 20,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.3.NVI"
+        },
+        "contextNote": "A saída do Éden une justiça e misericórdia: Deus fecha o acesso à Árvore da Vida para impedir que a humanidade fique presa eternamente sob o pecado, mas envia o casal vestido por Suas próprias mãos e acompanhado de uma promessa.",
+        "comments": [
+          {
+            "characterId": "eva",
+            "role": "Olhando para trás",
+            "text": "O brilho dos querubins ainda iluminava o horizonte atrás de nós quando demos os primeiros passos fora do jardim.",
+            "replies": [
+              {
+                "characterId": "adao",
+                "role": "Ao lado de Eva",
+                "text": "Mas não saímos abandonados — saímos vestidos pela graça Dele."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn03-1",
+      "eraId": "gn_03",
+      "seriesTitle": "A Queda · Parte 1/2 — Sombra no Jardim",
+      "nextLabel": "Parte 2/2 — Saída do Éden e os Querubins",
+      "nextReelId": "reel-gn03-2",
+      "characterId": "eva",
+      "videoAsset": "assets/media/gn_03/videos/gn03_tentacao_queda.mp4",
+      "posterAsset": "assets/media/gn_03/gn03_tentacao_post.jpg",
+      "mediaHint": "Vídeo animado: o contraste da luz dourada do Éden escurecendo sutilmente durante a conversa junto à árvore central e as folhas caindo na brisa da tarde.",
+      "durationLabel": "0:12",
+      "likes": 540,
+      "caption": "Da serenidade do Éden à dúvida sussurrada junto à árvore central e ao silêncio pesado na brisa da tarde.",
+      "subtitle": "“O Senhor Deus chamou o homem e perguntou: — Onde você está?” — Gn 3.9",
+      "ref": "Gn 3.1–13 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn03-2",
+      "eraId": "gn_03",
+      "seriesTitle": "A Queda · Parte 2/2 — Promessa e Partida",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn03-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/gn_03/videos/gn03_saida_eden.mp4",
+      "posterAsset": "assets/media/gn_03/gn03_expulsao_querubins_post.jpg",
+      "mediaHint": "Vídeo animado: Adão e Eva caminhando para fora do Éden ao entardecer enquanto a luz flamejante dos querubins cintila suavemente na entrada leste.",
+      "durationLabel": "0:14",
+      "likes": 615,
+      "caption": "Vestidos com túnicas de pele e guardando a promessa de que o mal será vencido, Adão e Eva dão os primeiros passos além dos portões do Éden.",
+      "subtitle": "“Colocou querubins e uma espada flamejante a leste do jardim, guardando o caminho da árvore da vida.” — Gn 3.24",
+      "ref": "Gn 3.14–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

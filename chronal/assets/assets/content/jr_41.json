@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias41": {
+      "word": "Ismael e seus companheiros puxaram suas espadas e assassinaram Gedalias",
+      "characterId": "jeremias",
+      "question": "Por que matar o governador?",
+      "characterAnswer": "Eu vi inveja e política: Ismael era de família real e trabalhava para o rei de Amom. Ele não aceitou um governador escolhido pela Babilônia.",
+      "appNote": "O jejum do sétimo mês (Zc 7.5; 8.19) lembrava a morte de Gedalias; os judeus ainda o guardam como Jejum de Gedalias. O poço de 41.9 tinha sido feito no tempo do rei Asa (1 Rs 15.22).",
+      "ref": "Jr 41 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_41",
+      "title": "Traição à Mesa",
+      "ref": "Jr 41.1–18",
+      "state": "playable",
+      "description": "Ismael, filho de Netanias, de família real, come com Gedalias em Mispá e, durante a refeição, o mata junto com judeus e babilônios. No dia seguinte, ele mata peregrinos que levavam ofertas ao templo e joga os corpos num poço. Joanã persegue Ismael e liberta os cativos, mas Ismael foge para Amom. O povo, com medo, quer fugir para o Egito.",
+      "avatars": [
+        "jeremias",
+        "gedalias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_41": [
+      {
+        "id": "st-jr41-1",
+        "characterId": "jeremias",
+        "time": "Uma Refeição em Mispá",
+        "image": "assets/media/jr_41/jr41_jeremias_41_post.jpg",
+        "mediaHint": "Homens armados se levantando de uma mesa de refeição em Mispá com espadas, enquanto o governador olha surpreso.",
+        "ref": "Jr 41.1–18 · ONBV",
+        "caption": "Eu vi o recomeço acabar numa traição à mesa."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_41": [
+      {
+        "id": "post-jr41-jeremias-41",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Uma Refeição em Mispá",
+        "ref": "Jr 41.1–18 · ONBV",
+        "badge": "Jeremias 41 · Mispá · O Medo do Egito",
+        "image": "assets/media/jr_41/jr41_jeremias_41_post.jpg",
+        "mediaHint": "Homens armados se levantando de uma mesa de refeição em Mispá com espadas, enquanto o governador olha surpreso.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 1017,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi: Gedalias confiou em quem comia com ele. "
+          },
+          {
+            "type": "term",
+            "key": "jeremias41",
+            "value": "Ismael e seus companheiros puxaram suas espadas e assassinaram Gedalias"
+          },
+          {
+            "type": "text",
+            "value": ". Depois disso, o povo só pensava em fugir para o Egito."
+          }
+        ],
+        "verse": {
+          "id": "jr-41-1-18",
+          "ref": "Jeremias 41.1–18",
+          "book": "jr",
+          "chapter": 41,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.41.NVI"
+        },
+        "contextNote": "Este Ismael, filho de Netanias, não tem relação com Ismael, filho de Abraão.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr41-1",
+      "eraId": "jr_41",
+      "seriesTitle": "Jeremias · A Queda de Jerusalém",
+      "nextLabel": "Ir para Jr 42",
+      "nextReelId": "reel-jr42-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_41/videos/jr41_jeremias_41_reel.mp4",
+      "posterAsset": "assets/media/jr_41/jr41_jeremias_41_post.jpg",
+      "mediaHint": "Homens armados se levantando de uma mesa de refeição em Mispá com espadas, enquanto o governador olha surpreso.",
+      "durationLabel": "0:31",
+      "likes": 1171,
+      "caption": "Eu vi Ismael trair Gedalias à mesa.",
+      "subtitle": "“Ismael e seus companheiros puxaram suas espadas e assassinaram Gedalias” — Jr 41.2",
+      "ref": "Jr 41.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

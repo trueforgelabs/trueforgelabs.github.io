@@ -1,0 +1,145 @@
+{
+  "characters": {
+    "fineias": {
+      "id": "fineias",
+      "name": "Fineias",
+      "handle": "@fineias.sacerdote",
+      "avatar": "assets/characters/fineias/avatar.jpg",
+      "sheetAsset": "assets/characters/fineias/sheet.jpg",
+      "status": "Aliança de paz perpétua",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "nm_25",
+      "bio": "Filho de Eleazar e neto de Arão. Quando a idolatria em Baal-Peor trouxe praga sobre o acampamento em Sitim, seu zelo corajoso pela santidade de Deus deteve a mortandade e selou uma aliança de paz.",
+      "lineage": "Filho de Eleazar · Neto de Arão"
+    }
+  },
+  "terms": {
+    "aliancaDePaz": {
+      "word": "minha aliança de paz",
+      "characterId": "fineias",
+      "question": "Por que Deus respondeu ao seu gesto com uma “aliança de paz”?",
+      "characterAnswer": "Porque em Sitim a idolatria de Baal-Peor já tinha derrubado milhares de vidas e um líder israelita desafiou abertamente o Senhor bem diante da Tenda onde toda a congregação chorava! Ao impedir que o veneno da corrupção destruísse o povo inteiro, o Senhor deteve a praga e prometeu paz e sacerdócio fiel à minha descendência.",
+      "appNote": "Mais tarde (Nm 31.16), revela-se que foi o próprio Balaão quem aconselhou os midianitas a seduzirem Israel em Baal-Peor: não podendo amaldiçoar por fora, tentaram corromper por dentro!",
+      "ref": "Nm 25.10–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_25",
+      "title": "A Queda em Baal-Peor e o Zelo de Fineias",
+      "ref": "Nm 25.1–18",
+      "state": "playable",
+      "description": "O que nenhuma maldição de fora conseguiu fazer, a sedução da idolatria tentou fazer por dentro em Sitim. Enquanto o povo chora diante da praga, o jovem sacerdote Fineias age com zelo decisivo e recebe de Deus uma aliança de paz.",
+      "avatars": [
+        "fineias",
+        "eleazar",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_25": [
+      {
+        "id": "st-nm25-1",
+        "characterId": "fineias",
+        "time": "Sitim · Zelo que Protege o Povo",
+        "image": "assets/media/nm_25/nm25_zelo_fineias_post.jpg",
+        "mediaHint": "Fineias de pé diante da Tenda do Encontro em Sitim enquanto a nuvem escura da praga se dissipa e a luz da manhã volta a iluminar a comunidade em pranto.",
+        "ref": "Nm 25.6–13 · ONBV",
+        "caption": "Quando o desafio aberto à santidade ameaçou destruir todo o acampamento, não pude ficar parado — e o Senhor deteve a praga e firmou conosco sua aliança de paz!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_25": [
+      {
+        "id": "post-nm25-baal-peor-fineias",
+        "type": "image",
+        "characterId": "fineias",
+        "time": "Sitim · Campinas de Moabe",
+        "ref": "Nm 25.1–18 · ONBV",
+        "badge": "Números 25 · Capítulo completo · Proteção por dentro",
+        "image": "assets/media/nm_25/nm25_zelo_fineias_post.jpg",
+        "mediaHint": "Cena solene em Sitim: a congregação chorando à entrada da Tenda enquanto Moisés, Eleazar e Fineias recebem a palavra de paz que encerra a praga.",
+        "featuredCharacters": [
+          "fineias",
+          "eleazar",
+          "moises"
+        ],
+        "likes": 735,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O que nenhuma maldição de fora conseguiu fazer, a sedução dos banquetes de Baal-Peor quase destruiu por dentro em Sitim. Enquanto toda a comunidade chorava à entrada da Tenda diante da praga, um líder desafiou o Senhor abertamente diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": ". Agi com zelo pela honra do Senhor, a praga cessou imediatamente, e Deus declarou a meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e a mim: concedo-lhe a "
+          },
+          {
+            "type": "term",
+            "key": "aliancaDePaz",
+            "value": "minha aliança de paz"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "nm-25-1-18",
+          "ref": "Números 25.1–18",
+          "book": "nm",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.25.NVI"
+        },
+        "contextNote": "Baal-Peor foi a última grande queda antes de cruzar o Jordão — preparando a transição definitiva para a nova geração recenseada no capítulo seguinte.",
+        "comments": [
+          {
+            "characterId": "eleazar",
+            "role": "Sacerdote · Filho de Arão",
+            "text": "Meu pai Arão correu com o incensário no meio da praga; hoje você, meu filho, guardou o povo com a mesma coragem. Que a paz do Senhor acompanhe nossa casa.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm25-1",
+      "eraId": "nm_25",
+      "seriesTitle": "Números 25 · O Zelo e a Aliança de Paz",
+      "nextLabel": "Próximo: O Segundo Censo da Nova Geração",
+      "nextReelId": "reel-nm26-1",
+      "characterId": "fineias",
+      "videoAsset": "assets/media/nm_25/videos/nm25_fineias_reel.mp4",
+      "posterAsset": "assets/media/nm_25/nm25_zelo_fineias_post.jpg",
+      "mediaHint": "Nuvens escuras se abrindo em céu limpo sobre o acampamento em Sitim diante da Tenda do Encontro.",
+      "durationLabel": "0:28",
+      "likes": 688,
+      "caption": "O que o inimigo não venceu com maldições, tentou destruir com sedução — mas o zelo fiel deteve a praga e trouxe a aliança de paz!",
+      "subtitle": "“Faço com ele a minha aliança de paz.” — Nm 25.12",
+      "ref": "Nm 25.10–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

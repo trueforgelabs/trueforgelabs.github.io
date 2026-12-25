@@ -1,0 +1,323 @@
+{
+  "terms": {
+    "hospitalidadeManre": {
+      "word": "hospitalidade em Manre",
+      "characterId": "abraao",
+      "question": "Por que Abraão correu tanto para servir três viajantes desconhecidos no calor do meio-dia?",
+      "characterAnswer": "No deserto, acolher um viajante cansado é honra sagrada. Só depois que servimos a água, o pão fresco de Sara e o banquete percebemos que estávamos diante do próprio Senhor e Seus mensageiros!",
+      "appNote": "A carta aos Hebreus (Hb 13.2) lembra exatamente esta cena de Manre ao exortar: “Não se esqueçam da hospitalidade; foi praticando-a que alguns acolheram anjos sem o saber.”",
+      "ref": "Gn 18.1–8 · ONBV"
+    },
+    "dificilDemais": {
+      "word": "Existe alguma coisa difícil demais para o Senhor?",
+      "characterId": "sara",
+      "question": "Por que Sara riu escondida atrás da porta da tenda?",
+      "characterAnswer": "Noventa anos esperando, décadas de silêncio... o meu riso foi um misto de cansaço e medo de me decepcionar outra vez. Quando o visitante ouviu até o meu pensamento silencioso, entendi que nada é impossível para Ele.",
+      "appNote": "A pergunta de Gn 18.14 (“Existe algo maravilhoso/difícil demais para o Senhor?”) ressoa no anúncio do anjo Gabriel a Maria em Lucas 1.37 (“Para Deus nada é impossível”).",
+      "ref": "Gn 18.12–14 · ONBV"
+    },
+    "juizTodaTerra": {
+      "word": "Juiz de toda a terra",
+      "characterId": "abraao",
+      "question": "Abraão podia realmente barganhar com Deus por Sodoma?",
+      "characterAnswer": "Não foi arrogância — eu me chamei de “pó e cinza” diante Dele! Mas apelei ao próprio caráter de Deus: o Juiz de toda a terra sempre age com justiça e misericórdia.",
+      "appNote": "A intercessão de Gn 18.22–33 (50 → 45 → 40 → 30 → 20 → 10 justos) é o primeiro grande diálogo intercessório da Bíblia — revelando que Deus convida Seus amigos a partilhar Sua compaixão pelo mundo.",
+      "ref": "Gn 18.25–32 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_18",
+      "title": "Manre e a Intercessão por Sodoma",
+      "ref": "Gn 18.1–33",
+      "state": "playable",
+      "description": "Três visitantes chegam no calor do meio-dia em Manre, Sara ri atrás da tenda e Abraão intercede audaciosamente por Sodoma.",
+      "avatars": [
+        "abraao",
+        "sara",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_18": [
+      {
+        "id": "st-gn18-1",
+        "characterId": "abraao",
+        "time": "Manre · Calor do meio-dia",
+        "image": "assets/media/gn_18/gn18_visitantes_manre_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) correndo acolhedoramente sob os carvalhos de Manre para receber três visitantes serenos de vestes claras no sol forte do meio-dia.",
+        "ref": "Gn 18.1–8 · ONBV",
+        "caption": "Três viajantes pararam diante da tenda no auge do calor. Corremos para preparar pão fresco, coalhada, leite e o melhor vitelo."
+      },
+      {
+        "id": "st-gn18-2",
+        "characterId": "sara",
+        "time": "Atrás da tenda · O riso",
+        "image": "assets/media/gn_18/gn18_riso_sara_post.jpg",
+        "mediaHint": "Sara (aparência canônica madura) junto à cortina de entrada da tenda levando a mão à boca num riso contido de espanto ao ouvir a promessa vinda lá de fora.",
+        "ref": "Gn 18.10–15 · ONBV",
+        "caption": "Ri sozinha em silêncio atrás da cortina da tenda — mas Ele ouviu meu pensamento e perguntou: existe alguma coisa difícil demais para o Senhor?"
+      },
+      {
+        "id": "st-gn18-3",
+        "characterId": "criacao",
+        "time": "Mirante para Sodoma · Intercessão",
+        "image": "assets/media/gn_18/gn18_intercessao_sodoma_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) em pé num mirante rochoso olhando o vale distante de Sodoma ao entardecer enquanto intercede humildemente diante da presença luminosa do Senhor.",
+        "ref": "Gn 18.22–33 · ONBV",
+        "caption": "De cinquenta até dez justos: diante do mirante para o vale, Abraão descobre o quanto o coração de Deus deseja poupar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_18": [
+      {
+        "id": "post-gn18-hospitalidade",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Carvalhos de Manre · Meio-dia",
+        "ref": "Gn 18.1–8 · ONBV",
+        "badge": "Gênesis 18 · Parte 1/4 · Três visitantes",
+        "image": "assets/media/gn_18/gn18_visitantes_manre_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) servindo uma refeição farta de pão fresco, leite, coalhada e carne sob a sombra dos grandes carvalhos de Manre para três visitantes luminosos.",
+        "featuredCharacters": [
+          "abraao",
+          "sara"
+        ],
+        "likes": 612,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No calor mais forte do dia, três homens apareceram diante da minha tenda. Em gesto de "
+          },
+          {
+            "type": "term",
+            "key": "hospitalidadeManre",
+            "value": "hospitalidade em Manre"
+          },
+          {
+            "type": "text",
+            "value": ", corri para recebê-los: trouxe água para lavarem os pés, pedi a "
+          },
+          {
+            "type": "mention",
+            "characterId": "sara",
+            "value": "@sara"
+          },
+          {
+            "type": "text",
+            "value": " que assasse pães da melhor farinha, preparei um vitelo tenro com coalhada e leite — e permaneci de pé junto a eles debaixo da árvore enquanto comiam."
+          }
+        ],
+        "verse": {
+          "id": "gn-18-1-8",
+          "ref": "Gênesis 18.1–8",
+          "book": "gn",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.18.NVI"
+        },
+        "contextNote": "Abraão, aos 99 anos e senhor de uma grande casa, “corre” três vezes na narrativa (v. 2, 6, 7) para servir viajantes que ainda nem sabia quem eram — um retrato inesquecível de generosidade.",
+        "comments": []
+      },
+      {
+        "id": "post-gn18-riso-sara",
+        "type": "image",
+        "characterId": "sara",
+        "time": "Entrada da tenda · “Nada é difícil demais”",
+        "ref": "Gn 18.9–15 · ONBV",
+        "badge": "Diálogo · Parte 2/4 · O riso de Sara",
+        "image": "assets/media/gn_18/gn18_riso_sara_post.jpg",
+        "mediaHint": "Sara (aparência canônica madura) junto à abertura da tenda em Manre surpresa e emocionada ao ouvir sua própria risada silenciosa ser respondida com ternura.",
+        "featuredCharacters": [
+          "sara",
+          "abraao"
+        ],
+        "likes": 684,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ouvindo a promessa atrás da entrada da tenda, ri em silêncio da minha própria velhice — e ouvi a pergunta que desarmou toda a minha incredulidade: “"
+          },
+          {
+            "type": "term",
+            "key": "dificilDemais",
+            "value": "Existe alguma coisa difícil demais para o Senhor?"
+          },
+          {
+            "type": "text",
+            "value": "”"
+          }
+        ],
+        "verse": {
+          "id": "gn-18-9-15",
+          "ref": "Gênesis 18.9–15",
+          "book": "gn",
+          "chapter": 18,
+          "fromVerse": 9,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.18.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Deus confronta gentilmente a incredulidade de Sara sem retirar a promessa — transformando medo e ceticismo em futura alegria (Gn 21.6).",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "A promessa com prazo marcado (Gn 18.9–10)",
+            "text": "Os visitantes perguntaram por Sara — já sabendo seu novo nome — e o Senhor declarou: “Voltarei a você na primavera do ano que vem, e Sara terá um filho!”",
+            "replies": []
+          },
+          {
+            "characterId": "sara",
+            "role": "O riso em segredo (Gn 18.11–13)",
+            "text": "Eu escutava atrás da cortina da tenda. Já somos idosos, passou o tempo de eu ter filhos — não resisti e ri comigo mesma em silêncio: depois de envelhecida, ainda terei essa alegria?",
+            "replies": []
+          },
+          {
+            "characterId": "sara",
+            "role": "A pergunta que muda tudo (Gn 18.14–15)",
+            "text": "Ele perguntou a Abraão por que eu tinha rido e disse: “Existe alguma coisa difícil demais para o Senhor?” Tive medo e neguei: “Eu não ri!” — mas Ele respondeu com firmeza mansa: “Riu, sim.”",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn18-clamor-sodoma",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Caminho para Sodoma · O clamor do vale",
+        "ref": "Gn 18.16–21 · ONBV",
+        "badge": "Gênesis 18 · Parte 3/4 · Amigo de Deus",
+        "image": "assets/media/gn_18/gn18_caminho_sodoma_post.jpg",
+        "mediaHint": "Abraão acompanhando os três visitantes pela crista da montanha de Hebrom enquanto olham ao longe para o vale sombrio de Sodoma e Gomorra.",
+        "featuredCharacters": [
+          "abraao"
+        ],
+        "likes": 472,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Enquanto os visitantes se voltam na direção de Sodoma, o Senhor escolhe não ocultar de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " o que está prestes a fazer: o clamor de injustiça contra Sodoma e Gomorra chegou aos céus, e Deus decide descer para averiguar pessoalmente antes de julgar."
+          }
+        ],
+        "verse": {
+          "id": "gn-18-16-21",
+          "ref": "Gênesis 18.16–21",
+          "book": "gn",
+          "chapter": 18,
+          "fromVerse": 16,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.18.NVI"
+        },
+        "contextNote": "A palavra “clamor” (*tsaaqah*) em hebraico é o grito das vítimas oprimidas (a mesma usada para o sangue de Abel em Gn 4.10 e para os escravos hebreus no Egito em Êx 3.7). E Deus investiga antes de julgar.",
+        "comments": []
+      },
+      {
+        "id": "post-gn18-intercessao",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Mirante de Manre · De 50 até 10 justos",
+        "ref": "Gn 18.22–33 · ONBV",
+        "badge": "Diálogo · Parte 4/4 · Intercessão",
+        "image": "assets/media/gn_18/gn18_intercessao_sodoma_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) de pé em súplica humilde no mirante rochoso olhando para o vale distante de Sodoma sob o entardecer dramático.",
+        "featuredCharacters": [
+          "abraao"
+        ],
+        "likes": 718,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "De pé diante do Senhor, intercedi por Sodoma apelando à justiça do "
+          },
+          {
+            "type": "term",
+            "key": "juizTodaTerra",
+            "value": "Juiz de toda a terra"
+          },
+          {
+            "type": "text",
+            "value": " — descobrindo que Deus parou de conceder somente quando eu parei de pedir."
+          }
+        ],
+        "verse": {
+          "id": "gn-18-22-33",
+          "ref": "Gênesis 18.22–33",
+          "book": "gn",
+          "chapter": 18,
+          "fromVerse": 22,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.18.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. O número 10 provavelmente representava na mente de Abraão a família inteira de Ló (Ló, esposa, filhas e genros) — mas no capítulo seguinte veremos que nem dez justos existiam em Sodoma.",
+        "comments": [
+          {
+            "characterId": "abraao",
+            "role": "Apelando à justiça divina (Gn 18.23–26)",
+            "text": "Os dois mensageiros seguiram para Sodoma, mas permaneci diante do Senhor pensando em Ló e em todos os inocentes lá embaixo: “Destruirias o justo junto com o ímpio? Se houver cinquenta justos na cidade, não a pouparias por amor a eles? Não agirá com justiça o Juiz de toda a terra?” E o Senhor respondeu: por amor aos cinquenta, pouparei todo o lugar!",
+            "replies": []
+          },
+          {
+            "characterId": "abraao",
+            "role": "45, 40, 30, 20... (Gn 18.27–31)",
+            "text": "Embora eu seja apenas pó e cinza, ousei insistir passo a passo: e se faltarem cinco para cinquenta? E se houver quarenta? Trinta? Vinte? A cada pedido, o Senhor respondeu com paciência sem fim: não a destruirei.",
+            "replies": []
+          },
+          {
+            "characterId": "abraao",
+            "role": "Por amor a dez justos (Gn 18.32–33)",
+            "text": "Arrisquei uma última vez: “Não se ire o Senhor, mas e se houver apenas dez justos ali?” Ele respondeu: “Por amor aos dez, não a destruirei.” Então o Senhor partiu, e voltei para minha tenda com o coração apertado por @lo.sobrinho.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn18-1",
+      "eraId": "gn_18",
+      "seriesTitle": "Manre · Parte 1/2 — Três Visitantes",
+      "nextLabel": "Parte 2/2 — A Intercessão por Sodoma",
+      "nextReelId": "reel-gn18-2",
+      "characterId": "sara",
+      "videoAsset": "assets/media/gn_18/videos/gn18_visitantes_manre.mp4",
+      "posterAsset": "assets/media/gn_18/gn18_visitantes_manre_post.jpg",
+      "mediaHint": "Vídeo animado: folhas dos carvalhos de Manre balançando ao sol do meio-dia durante a hospitalidade de Abraão e o riso surpreso de Sara na porta da tenda.",
+      "durationLabel": "0:12",
+      "likes": 584,
+      "caption": "No calor do meio-dia em Manre, recebemos o próprio Senhor — e o meu riso cansado encontrou a pergunta que vence o impossível.",
+      "subtitle": "“Existe alguma coisa difícil demais para o Senhor?” — Gn 18.14",
+      "ref": "Gn 18.1–15 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn18-2",
+      "eraId": "gn_18",
+      "seriesTitle": "Manre · Parte 2/2 — O Juiz de Toda a Terra",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn18-1",
+      "characterId": "abraao",
+      "videoAsset": "assets/media/gn_18/videos/gn18_intercessao_sodoma.mp4",
+      "posterAsset": "assets/media/gn_18/gn18_intercessao_sodoma_post.jpg",
+      "mediaHint": "Vídeo animado: entardecer dramático no mirante de Hebrom olhando o vale distante de Sodoma enquanto Abraão permanece em intercessão.",
+      "durationLabel": "0:13",
+      "likes": 640,
+      "caption": "De cinquenta a dez justos: permaneci diante do Juiz de toda a terra clamando por misericórdia.",
+      "subtitle": "“Não agirá com justiça o Juiz de toda a terra?” — Gn 18.25",
+      "ref": "Gn 18.16–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

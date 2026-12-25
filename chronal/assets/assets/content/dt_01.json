@@ -1,0 +1,169 @@
+{
+  "characters": {
+    "anciaos_israel": {
+      "id": "anciaos_israel",
+      "name": "Anciãos de Israel",
+      "handle": "@anciaos.israel",
+      "avatar": "assets/characters/anciaos_israel/avatar.jpg",
+      "sheetAsset": "assets/characters/anciaos_israel/sheet.jpg",
+      "status": "Guardiões da memória e da justiça",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "dt_01",
+      "bio": "Líderes experientes escolhidos em cada tribo para julgar com equidade, guardar a aliança e conduzir as famílias de Israel às portas de Canaã.",
+      "lineage": "Chefes e Juízes das Doze Tribos de Israel"
+    }
+  },
+  "terms": {
+    "carregouComoPai": {
+      "word": "carregou vocês como um pai carrega o filho",
+      "characterId": "moises",
+      "question": "Mesmo depois das murmurações em Cades-Barneia, por que você faz questão de começar lembrando do cuidado de Deus no deserto?",
+      "characterAnswer": "Porque o medo só vence quando a gente esquece quem caminha na nossa frente! No deserto inteiro, nos dias mais secos e perigosos, eu vi o Senhor carregar este povo no colo como um pai segura o filho pequeno — indo adiante em fogo à noite e em nuvem de dia para achar o lugar do acampamento.",
+      "appNote": "A imagem paternal de Dt 1.31 ('como um homem leva seu filho') estabelece o tom afetivo de todo Deuteronômio: a Lei nasce da graça e do cuidado de um Pai, não de um tirano.",
+      "ref": "Dt 1.29–33 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_01",
+      "title": "De Horebe às Campinas de Moabe",
+      "ref": "Dt 1.1–46",
+      "state": "playable",
+      "description": "No quadragésimo ano, às margens do Jordão, Moisés abre sua despedida relembrando a saída de Horebe, a escolha de juízes sábios, o medo em Cades-Barneia e a fidelidade de Calebe e Josué.",
+      "avatars": [
+        "moises",
+        "josue",
+        "calebe",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_01": [
+      {
+        "id": "st-dt01-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · 40º Ano, 11º Mês",
+        "image": "assets/media/dt_01/dt01_moabe_discurso_post.jpg",
+        "mediaHint": "Moisés idoso, sereno e vigoroso, com cajado de madeira diante de uma imensa multidão das doze tribos reunida nas campinas douradas de Moabe, com o rio Jordão brilhando ao fundo.",
+        "ref": "Dt 1.1–46 · ONBV",
+        "caption": "Quarenta anos depois de deixarmos o Egito, reuni toda esta nova geração nas campinas de Moabe. Antes de vocês atravessarem o Jordão, preciso abrir o coração e lembrar de onde o Senhor nos trouxe!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_01": [
+      {
+        "id": "post-dt01-discurso-moabe",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Além do Jordão",
+        "ref": "Dt 1.1–46 · ONBV",
+        "badge": "Deuteronômio 1 · 1º Discurso · Memória de Cades",
+        "image": "assets/media/dt_01/dt01_moabe_discurso_post.jpg",
+        "mediaHint": "Moisés falando do alto de uma elevação rochosa em Moabe diante de Josué, Calebe, anciãos e famílias israelitas, apontando em direção ao vale do Jordão e às colinas de Canaã.",
+        "featuredCharacters": [
+          "moises",
+          "josue",
+          "calebe",
+          "anciaos_israel"
+        ],
+        "likes": 948,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "São apenas onze dias de caminhada de Horebe até Cades-Barneia — e levamos quarenta anos para chegar aqui. Hoje, diante dos "
+          },
+          {
+            "type": "mention",
+            "characterId": "anciaos_israel",
+            "value": "@anciaos.israel"
+          },
+          {
+            "type": "text",
+            "value": ", de "
+          },
+          {
+            "type": "mention",
+            "characterId": "calebe",
+            "value": "@calebe.juda"
+          },
+          {
+            "type": "text",
+            "value": " e de "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": ", eu lembro a cada família: não tenham pavor das muralhas lá na frente! No deserto inteiro o Senhor "
+          },
+          {
+            "type": "term",
+            "key": "carregouComoPai",
+            "value": "carregou vocês como um pai carrega o filho"
+          },
+          {
+            "type": "text",
+            "value": ". A incredulidade atrasou a geração passada; agora a promessa está bem diante dos seus olhos!"
+          }
+        ],
+        "verse": {
+          "id": "dt-01-1-46",
+          "ref": "Deuteronômio 1.1–46",
+          "book": "dt",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 46,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.1.NVI"
+        },
+        "contextNote": "Deuteronômio significa 'Segunda Lei' (repetição solene da aliança à nova geração). O 1º discurso (Dt 1–4) revisita a história recente para despertar confiança e obediência.",
+        "comments": [
+          {
+            "characterId": "calebe",
+            "role": "Fiel de coração inteiro",
+            "text": "Eu nunca esqueci o peso daqueles cachos de uvas que trouxemos de Escol — e menos ainda o dia em que o medo fez tantos duvidarem de quem já tinha aberto o mar diante de nós!",
+            "replies": [
+              {
+                "characterId": "josue",
+                "role": "Sucessor de Moisés",
+                "text": "Cada palavra sua hoje nos fortalece, meu mestre. Desta vez não vamos recuar diante de nenhum muro!"
+              }
+            ]
+          },
+          {
+            "characterId": "anciaos_israel",
+            "role": "Juízes das tribos",
+            "text": "Guardamos no peito aquela regra que recebemos desde o começo: ouvir o pequeno tanto quanto o grande, sem jamais torcer o juízo por medo de ninguém.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt01-1",
+      "eraId": "dt_01",
+      "seriesTitle": "A Despedida de Moisés · Margens do Jordão",
+      "nextLabel": "Ir para Dt 2",
+      "nextReelId": "reel-dt02-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_01/videos/dt01_moabe_reel.mp4",
+      "posterAsset": "assets/media/dt_01/dt01_moabe_discurso_post.jpg",
+      "mediaHint": "Câmera lenta cinematográfica percorrendo o acampamento de Israel ao amanhecer nas campinas de Moabe, chegando até o rosto sereno de Moisés erguendo a voz diante da nova geração.",
+      "durationLabel": "0:32",
+      "likes": 912,
+      "caption": "Onze dias de caminho viraram quarenta anos de aprendizado. Agora, às margens do Jordão, abro minhas últimas palavras a todo Israel!",
+      "subtitle": "“O Senhor, teu Deus, te carregou como um pai carrega o filho.” — Dt 1.31",
+      "ref": "Dt 1.1–46 · ONBV",
+      "comments": []
+    }
+  ]
+}

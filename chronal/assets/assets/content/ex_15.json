@@ -1,0 +1,168 @@
+{
+  "characters": {},
+  "terms": {
+    "canticoDoMar": {
+      "word": "“Cantarei ao Senhor, pois triunfou gloriosamente!”",
+      "characterId": "miria",
+      "question": "Por que o Cântico de Moisés e Miriã em Êxodo 15 é tão famoso na história bíblica?",
+      "characterAnswer": "Foi a explosão de alegria de um povo que enfim podia respirar livre! Peguei o tamboril e todas as mulheres vieram atrás de mim com tamboris e danças celebrando a vitória do Senhor — nossa força, nosso cântico e nossa salvação!",
+      "appNote": "Miriã é chamada aqui de “a profetisa” (v. 20) — a primeira mulher na Bíblia a receber esse título! O cântico também já olha adiante para a chegada ao monte santo de Deus (v. 17).",
+      "ref": "Êx 15.1–21 · ONBV"
+    },
+    "senhorQueSara": {
+      "word": "“Eu sou o Senhor que te sara”",
+      "characterId": "moises",
+      "question": "O que aconteceu em Mara apenas três dias depois da alegria do Mar Vermelho?",
+      "characterAnswer": "Caminhamos três dias sem água no deserto de Sur e, quando achamos água em Mara, era amarga e intragável! O povo já murmurou contra mim; clamei ao Senhor, Ele me mostrou um pedaço de madeira que lancei na água — e a água amarga ficou doce! Ali Ele se revelou como YHWH Rapha: o Senhor que cura!",
+      "appNote": "Logo após a prova de Mara, Deus conduz Israel ao oásis abundante de Elim — doze fontes de água (uma para cada tribo!) e setenta palmeiras (lembrando os 70 anciãos)!",
+      "ref": "Êx 15.22–27 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_15",
+      "title": "O Cântico do Mar · Mara e o Oásis de Elim",
+      "ref": "Êx 15.1–27",
+      "state": "playable",
+      "description": "Moisés e Miriã lideram a festa de louvor na margem livre do mar; três dias depois, Deus transforma as águas amargas de Mara em doçura e conduz o povo às doze fontes de Elim.",
+      "avatars": [
+        "miria",
+        "moises",
+        "arao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_15": [
+      {
+        "id": "st-ex15-1",
+        "characterId": "miria",
+        "time": "Margem do Mar · Tamboril e dança",
+        "image": "assets/media/ex_15/ex15_cantico_miria_post.jpg",
+        "mediaHint": "Praia luminosa do Mar Vermelho sob o sol da manhã: Miriã (aparência canônica) erguendo um tamboril sorridente liderando dezenas de mulheres israelitas em cântico e dança de celebração enquanto Moisés e o povo louvam ao fundo.",
+        "ref": "Êx 15.1–21 · ONBV",
+        "caption": "Peguei o tamboril e todas as mulheres dançaram comigo na praia: “Cantem ao Senhor, pois triunfou gloriosamente!”"
+      },
+      {
+        "id": "st-ex15-2",
+        "characterId": "moises",
+        "time": "Mara → Elim · Do amargo ao oásis",
+        "image": "assets/media/ex_15/ex15_mara_elim_post.jpg",
+        "mediaHint": "Oásis verdejante de Elim no deserto do Sinai com doze fontes cristalinas e setenta palmeiras exuberantes onde as famílias de Israel descansam e matam a sede em paz.",
+        "ref": "Êx 15.22–27 · ONBV",
+        "caption": "Em Mara, Deus transformou água amarga em doce e se revelou como o Senhor que sara; logo adiante nos esperava o oásis de Elim com doze fontes e setenta palmeiras!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_15": [
+      {
+        "id": "post-ex15-cantico-moises-miria",
+        "type": "image",
+        "characterId": "miria",
+        "time": "Margem Oriental · Primeiro hino da redenção",
+        "ref": "Êx 15.1–21 · ONBV",
+        "badge": "Êxodo 15 · Parte 1/2 · Cântico de Vitória",
+        "image": "assets/media/ex_15/ex15_cantico_miria_post.jpg",
+        "mediaHint": "Celebração vibrante na costa do Mar Vermelho sob luz solar dourada: Moisés entoando o hino de adoração e Miriã (aparência canônica) conduzindo o coro das mulheres com tamboris e alegria contagiante.",
+        "featuredCharacters": [
+          "miria",
+          "moises",
+          "arao"
+        ],
+        "likes": 1192,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A emoção da liberdade virou música na praia! "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " e toda a congregação cantaram “O Senhor é a minha força e o meu cântico; Ele é a minha salvação!” — e eu tomei o tamboril à frente das mulheres respondendo: "
+          },
+          {
+            "type": "term",
+            "key": "canticoDoMar",
+            "value": "“Cantarei ao Senhor, pois triunfou gloriosamente!”"
+          }
+        ],
+        "verse": {
+          "id": "ex-15-1-21",
+          "ref": "Êxodo 15.1–21",
+          "book": "ex",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.15.NVI"
+        },
+        "contextNote": "Repare na teologia de Êxodo 15.11: a libertação não é apenas política — ela revela a santidade e a beleza incomparável do Deus que resgata com “amor fiel” (*hesed*)!",
+        "comments": []
+      },
+      {
+        "id": "post-ex15-mara-elim",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Deserto de Sur · Mara e Elim",
+        "ref": "Êx 15.22–27 · ONBV",
+        "badge": "Êxodo 15 · Parte 2/2 · Águas doces e 12 fontes",
+        "image": "assets/media/ex_15/ex15_mara_elim_post.jpg",
+        "mediaHint": "Cena serena do oásis de Elim cercado por setenta palmeiras e doze nascentes límpidas após o milagre das águas doces em Mara.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 864,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Bastaram três dias no deserto de Sur sem água para os cânticos virarem queixa diante das águas amargas de Mara. Clamei ao Senhor, lancei na água o madeiro que Ele me mostrou e as águas ficaram doces! Ali Deus declarou: "
+          },
+          {
+            "type": "term",
+            "key": "senhorQueSara",
+            "value": "“Eu sou o Senhor que te sara”"
+          },
+          {
+            "type": "text",
+            "value": " — e logo adiante acampamos no oásis de Elim, com doze fontes de água e setenta palmeiras!"
+          }
+        ],
+        "verse": {
+          "id": "ex-15-22-27",
+          "ref": "Êxodo 15.22–27",
+          "book": "ex",
+          "chapter": 15,
+          "fromVerse": 22,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.15.NVI"
+        },
+        "contextNote": "O contraste entre Mara e Elim ensina a dinâmica real do deserto: momentos de sede e prova servem para revelar quem Deus é (o que cura), e são sempre seguidos pela provisão generosa do oásis.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex15-1",
+      "eraId": "ex_15",
+      "seriesTitle": "Cântico do Mar · O Tamboril de Miriã",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex15-1",
+      "characterId": "miria",
+      "videoAsset": "assets/media/ex_15/videos/ex15_cantico_miria.mp4",
+      "posterAsset": "assets/media/ex_15/ex15_cantico_miria_post.jpg",
+      "mediaHint": "Vídeo animado: alegria vibrante na praia do Mar Vermelho com Miriã e as mulheres celebrando ao som de tamboris sob o sol matinal.",
+      "durationLabel": "0:12",
+      "likes": 1120,
+      "caption": "Na margem da liberdade, ergui meu tamboril e cantei com todas as mulheres de Israel o grande hino de vitória ao Senhor!",
+      "subtitle": "“O Senhor é a minha força e o meu cântico; Ele é a minha salvação!” — Êx 15.2",
+      "ref": "Êx 15.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

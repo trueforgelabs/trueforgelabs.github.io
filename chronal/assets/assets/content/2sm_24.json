@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "naoDeGraca": {
+      "word": "não desejo oferecer ao Senhor, o meu Deus, sacrifício daquilo que não me custou nada",
+      "characterId": "davi",
+      "question": "Por que pagar pela eira se Araúna ofereceu tudo de graça?",
+      "characterAnswer": "Porque uma oferta que não me custa nada não é minha; é de outro. Eu tinha pecado contando o povo como se fosse meu. Agora queria entregar ao Senhor algo que fosse de fato meu sacrifício.",
+      "appNote": "A eira de Araúna (Ornã, em 1 Cr 21) torna-se o local do templo de Salomão, no monte Moriá (2 Cr 3.1), ligado por tradição ao sacrifício de Isaque (Gn 22).",
+      "ref": "2 Sm 24.24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_24",
+      "title": "A Eira de Araúna",
+      "ref": "2 Sm 24.1–25",
+      "state": "playable",
+      "description": "Davi ordena um censo de Israel, contra o conselho de Joabe, e se arrepende. O profeta Gade lhe oferece três castigos; Davi prefere cair nas mãos do Senhor. A praga para na eira de Araúna, o jebuseu, que Davi compra para erguer um altar, recusando oferecer ao Senhor o que não lhe custou nada.",
+      "avatars": [
+        "davi",
+        "joabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_24": [
+      {
+        "id": "st-2sm24-1",
+        "characterId": "davi",
+        "time": "Eira de Araúna · Monte de Jerusalém",
+        "image": "assets/media/2sm_24/2sm24_eira_arauna_post.jpg",
+        "mediaHint": "Davi pagando com moedas de prata a Araúna, o jebuseu, numa eira no alto do monte de Jerusalém, com um altar sendo erguido e um anjo de espada embainhando-a no céu.",
+        "ref": "2 Sm 24.1–25 · ONBV",
+        "caption": "Mandei Joabe contar o povo. Ele resistiu, mas obedeceu. Quando terminaram, meu coração doeu: pequei gravemente."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_24": [
+      {
+        "id": "post-2sm24-eira-arauna",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Eira de Araúna · Monte de Jerusalém",
+        "ref": "2 Sm 24.1–25 · ONBV",
+        "badge": "2 Samuel 24 · Jerusalém · Um Sacrifício que Custa",
+        "image": "assets/media/2sm_24/2sm24_eira_arauna_post.jpg",
+        "mediaHint": "Davi pagando com moedas de prata a Araúna, o jebuseu, numa eira no alto do monte de Jerusalém, com um altar sendo erguido e um anjo de espada embainhando-a no céu.",
+        "featuredCharacters": [
+          "davi",
+          "joabe"
+        ],
+        "likes": 988,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Escolhi cair nas mãos do Senhor, porque a sua misericórdia é grande. A praga parou junto à eira de Araúna. Ele quis me dar tudo de graça, mas respondi: "
+          },
+          {
+            "type": "term",
+            "key": "naoDeGraca",
+            "value": "não desejo oferecer ao Senhor, o meu Deus, sacrifício daquilo que não me custou nada"
+          },
+          {
+            "type": "text",
+            "value": " Comprei a eira e os bois por cinquenta peças de prata e ergui ali um altar ao Senhor."
+          }
+        ],
+        "verse": {
+          "id": "2sm-24-1-25",
+          "ref": "2 Samuel 24.1–25",
+          "book": "2sm",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.24.NVI"
+        },
+        "contextNote": "2 Samuel termina com um altar no lugar onde será construído o templo, apontando para 1 Reis e para o filho de Davi que edificará a casa do Senhor.",
+        "comments": [
+          {
+            "characterId": "joabe",
+            "role": "Comandante do exército",
+            "text": "Que o Senhor multiplique o povo cem vezes! Mas por que o rei quer fazer isso?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm24-1",
+      "eraId": "2sm_24",
+      "seriesTitle": "2 Samuel · Últimos Anos de Davi",
+      "nextLabel": "Voltar a 2 Sm 1",
+      "nextReelId": "reel-2sm01-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/2sm_24/videos/2sm24_eira_arauna_reel.mp4",
+      "posterAsset": "assets/media/2sm_24/2sm24_eira_arauna_post.jpg",
+      "mediaHint": "Davi pagando com moedas de prata a Araúna, o jebuseu, numa eira no alto do monte de Jerusalém, com um altar sendo erguido e um anjo de espada embainhando-a no céu.",
+      "durationLabel": "0:30",
+      "likes": 1074,
+      "caption": "Não ofereço ao Senhor o que não me custou nada.",
+      "subtitle": "“não desejo oferecer ao Senhor, o meu Deus, sacrifício daquilo que não me custou nada” — 2 Sm 24.24",
+      "ref": "2 Sm 24.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

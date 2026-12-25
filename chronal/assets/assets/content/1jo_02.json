@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "primeiraJoao2": {
+      "word": "todo aquele que ama o seu irmão permanece na luz",
+      "characterId": "joao_apostolo",
+      "question": "Como saber se conhecemos a Deus?",
+      "characterAnswer": "Obedecendo aos seus mandamentos. Eu escrevi que quem diz que o conhece mas não faz o que Cristo manda é mentiroso. Quem diz ser dele deve viver como ele viveu.",
+      "appNote": "2.19 fala de pessoas que deixaram as igrejas, mostrando que nunca tinham sido de fato do grupo.",
+      "ref": "1Jo 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1jo_02",
+      "title": "Meus Filhinhos",
+      "ref": "1Jo 2.1–29",
+      "state": "playable",
+      "description": "Se alguém pecar, há quem interceda junto ao Pai. Quem diz conhecer a Deus deve obedecer e viver como Cristo viveu. Quem ama o irmão está na luz; quem odeia está na escuridão. Ele escreve a filhos, pais e jovens, e pede que não amem o mundo, que passa. Alguns saíram do grupo e negam que Jesus é o Cristo; os que ficaram devem permanecer nele.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1jo_02": [
+      {
+        "id": "st-1jo02-1",
+        "characterId": "joao_apostolo",
+        "time": "Na Hora Final",
+        "image": "assets/media/1jo_02/1jo02_primeira_joao_2_post.jpg",
+        "mediaHint": "Um ancião sentado entre jovens e crianças à porta de uma casa, falando com as mãos abertas.",
+        "ref": "1Jo 2.1–29 · ONBV",
+        "caption": "Eu chamei os irmãos de filhinhos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1jo_02": [
+      {
+        "id": "post-1jo02-primeira-joao-2",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Na Hora Final",
+        "ref": "1Jo 2.1–29 · ONBV",
+        "badge": "1 João 2 · A Comunidade · Os que Saíram",
+        "image": "assets/media/1jo_02/1jo02_primeira_joao_2_post.jpg",
+        "mediaHint": "Um ancião sentado entre jovens e crianças à porta de uma casa, falando com as mãos abertas.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Alguns saíram do nosso meio. Eu escrevi aos que ficaram: "
+          },
+          {
+            "type": "term",
+            "key": "primeiraJoao2",
+            "value": "todo aquele que ama o seu irmão permanece na luz"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1jo-02-1-29",
+          "ref": "1 João 2.1–29",
+          "book": "1jo",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1JN.2.NVI"
+        },
+        "contextNote": "2.1: se alguém pecar, existe alguém para interceder diante do Pai.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1jo02-1",
+      "eraId": "1jo_02",
+      "seriesTitle": "1 João · Deus É Luz",
+      "nextLabel": "Ir para 1Jo 3",
+      "nextReelId": "reel-1jo03-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/1jo_02/videos/1jo02_primeira_joao_2_reel.mp4",
+      "posterAsset": "assets/media/1jo_02/1jo02_primeira_joao_2_post.jpg",
+      "mediaHint": "Um ancião sentado entre jovens e crianças à porta de uma casa, falando com as mãos abertas.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu escrevi: Deixem de amar este mundo mau.",
+      "subtitle": "“todo aquele que perseverar em fazer a vontade de Deus viverá para sempre” — 1Jo 2.17",
+      "ref": "1Jo 2.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

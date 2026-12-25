@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo132": {
+      "word": "enquanto não encontrar um lugar apropriado para a arca do Senhor",
+      "characterId": "criacao",
+      "question": "Por que esse cântico estava entre os da peregrinação?",
+      "characterAnswer": "Porque os peregrinos subiam ao lugar escolhido por Deus. Ao cantar, eles lembravam o zelo de Davi pela arca e a promessa de Deus de manter a sua linhagem.",
+      "appNote": "A subida da arca está em 2 Sm 6 e a promessa a Davi em 2 Sm 7. Salomão cita 132.8–10 na dedicação do templo (2 Cr 6.41–42).",
+      "ref": "Sl 132 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_132",
+      "title": "Um Lugar para a Arca",
+      "ref": "Sl 132.1–18",
+      "state": "playable",
+      "description": "O salmista lembra o voto de Davi: não dormiria até encontrar um lugar para a arca do Senhor. A arca foi levada a Sião. Então o Senhor fez um juramento a Davi: um filho dele ocuparia o trono para sempre. Sião é o lugar que Deus escolheu para morar.",
+      "avatars": [
+        "criacao",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_132": [
+      {
+        "id": "st-sl132-1",
+        "characterId": "criacao",
+        "time": "A Arca em Sião",
+        "image": "assets/media/sl_132/sl132_salmo_132_post.jpg",
+        "mediaHint": "A arca da aliança sendo levada em procissão para uma tenda em Sião, com sacerdotes vestidos de branco e Davi à frente dançando.",
+        "ref": "Sl 132.1–18 · ONBV",
+        "caption": "O salmista lembra: Senhor, lembre-se de Davi e de todas as suas lutas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_132": [
+      {
+        "id": "post-sl132-salmo-132",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "A Arca em Sião",
+        "ref": "Sl 132.1–18 · ONBV",
+        "badge": "Salmos 132 · Cântico de Peregrinação · O Juramento a Davi",
+        "image": "assets/media/sl_132/sl132_salmo_132_post.jpg",
+        "mediaHint": "A arca da aliança sendo levada em procissão para uma tenda em Sião, com sacerdotes vestidos de branco e Davi à frente dançando.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 784,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Davi jurou que não descansaria "
+          },
+          {
+            "type": "term",
+            "key": "salmo132",
+            "value": "enquanto não encontrar um lugar apropriado para a arca do Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". A arca foi levada a Sião. E o Senhor jurou a Davi: um filho seu ocupará o trono depois de você. Sião é o lugar do meu descanso para sempre."
+          }
+        ],
+        "verse": {
+          "id": "sl-132-1-18",
+          "ref": "Salmos 132.1–18",
+          "book": "sl",
+          "chapter": 132,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.132.NVI"
+        },
+        "contextNote": "Davi fez um voto ao Poderoso de Israel (Sl 132.2).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl132-1",
+      "eraId": "sl_132",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 133",
+      "nextReelId": "reel-sl133-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_132/videos/sl132_salmo_132_reel.mp4",
+      "posterAsset": "assets/media/sl_132/sl132_salmo_132_post.jpg",
+      "mediaHint": "A arca da aliança sendo levada em procissão para uma tenda em Sião, com sacerdotes vestidos de branco e Davi à frente dançando.",
+      "durationLabel": "0:34",
+      "likes": 702,
+      "caption": "Davi não descansou até achar um lugar para a arca. E Deus jurou manter o seu trono.",
+      "subtitle": "“enquanto não encontrar um lugar apropriado para a arca do Senhor” — Sl 132.5",
+      "ref": "Sl 132.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

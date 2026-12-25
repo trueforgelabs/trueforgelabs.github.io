@@ -1,0 +1,264 @@
+{
+  "characters": {
+    "potifar": {
+      "id": "potifar",
+      "name": "Potifar",
+      "handle": "@potifar.egito",
+      "avatar": "assets/characters/potifar/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/potifar/sheet.jpg",
+      "status": "Capitão da guarda · Gn 39",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_39",
+      "bio": "Oficial do faraó e capitão da guarda real no Egito. Comprou José dos ismaelitas e, ao ver que Deus abençoava tudo o que o jovem hebreu fazia, confiou-lhe a administração completa de sua casa.",
+      "lineage": "Oficial do Faraó · Capitão da Guarda no Egito (Gn 37.36; 39.1–20)"
+    }
+  },
+  "terms": {
+    "senhorEstavaComJose": {
+      "word": "O Senhor estava com José",
+      "characterId": "jose",
+      "question": "Por que essa frase aparece quatro vezes em Gênesis 39 — inclusive dentro da prisão?",
+      "characterAnswer": "Porque a presença de Deus não depende de estarmos em um palácio ou numa cela! Fui vendido como escravo, caluniado injustamente e lançado no cárcere, mas tanto na casa de Potifar quanto nas grades da prisão o Senhor nunca me deixou sozinho.",
+      "appNote": "O refrão “O Senhor estava com José” aparece no começo e no fim do capítulo (Gn 39.2, 3, 21, 23), provando que estar nos planos de Deus não significa ausência de sofrimento, mas fidelidade invencível em meio a ele.",
+      "ref": "Gn 39.2–3, 21–23 · ONBV"
+    },
+    "pecarContraDeus": {
+      "word": "como poderia eu cometer tamanha maldade e pecar contra Deus?",
+      "characterId": "jose",
+      "question": "O que sustentou a integridade de José longe da família e dos pais?",
+      "characterAnswer": "Ninguém de Canaã estava me vendo no Egito, e ninguém saberia se eu cedesse. Mas eu sabia quem me via: meu senhor confiou tudo a mim, e acima dele estava o meu Deus. Preferi perder a capa e a liberdade do que perder a consciência limpa.",
+      "appNote": "A integridade de José contrasta diretamente com o tropeço de Judá no capítulo anterior (Gn 38): duas vezes José perde uma veste nas mãos de outros (a túnica em Gn 37 e a capa em Gn 39), mas jamais entrega o próprio caráter.",
+      "ref": "Gn 39.7–12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_39",
+      "title": "José no Egito · Casa de Potifar e Prisão",
+      "ref": "Gn 39.1–23",
+      "state": "playable",
+      "description": "Mesmo como escravo na casa de Potifar, o Senhor abençoa tudo o que José faz; ao escolher a integridade, sofre falsa acusação e vai preso — mas Deus permanece com ele até no cárcere.",
+      "avatars": [
+        "jose",
+        "potifar",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_39": [
+      {
+        "id": "st-gn39-1",
+        "characterId": "potifar",
+        "time": "Residência em Mênfis · Mordomo fiel",
+        "image": "assets/media/gn_39/gn39_casa_potifar_post.jpg",
+        "mediaHint": "Pátio majestoso de uma mansão egípcia com colunas pintadas e papiros: Potifar (aparência canônica, nobre egípcio com colar dourado) entregando rolos de contabilidade e chaves a José (aparência canônica, jovem íntegro de veste branca egípcia).",
+        "ref": "Gn 39.1–6 · ONBV",
+        "caption": "Nunca vi um administrador como este jovem hebreu! O Deus dele faz prosperar absolutamente tudo o que passa pelas mãos de José — confiei toda a minha casa a ele."
+      },
+      {
+        "id": "st-gn39-2",
+        "characterId": "jose",
+        "time": "Casa de Potifar · Fuga íntegra",
+        "image": "assets/media/gn_39/gn39_integridade_jose_post.jpg",
+        "mediaHint": "Corredor iluminado de colunas egípcias: José (aparência canônica) saindo apressado e resoluto para fora da casa enquanto deixa sua capa de linho para trás, escolhendo a honra e a fidelidade a Deus.",
+        "ref": "Gn 39.7–18 · ONBV",
+        "caption": "Fugi da tentação deixando minha capa para trás — e a mentira me custou a liberdade. Mas prefiro a prisão com a consciência limpa do que trair a Deus."
+      },
+      {
+        "id": "st-gn39-3",
+        "characterId": "jose",
+        "time": "Prisão do Rei · Luz nas grades",
+        "image": "assets/media/gn_39/gn39_jose_prisao_post.jpg",
+        "mediaHint": "Interior de pedra da prisão real egípcia com um feixe de sol entrando pela janela alta: José (aparência canônica, sereno e prestativo) organizando provisões e cuidando dos demais prisioneiros enquanto o carcereiro observa com plena confiança.",
+        "ref": "Gn 39.19–23 · ONBV",
+        "caption": "Das vestes de mordomo às correntes do cárcere real — mas aqui dentro também o Senhor está comigo!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_39": [
+      {
+        "id": "post-gn39-casa-potifar",
+        "type": "image",
+        "characterId": "potifar",
+        "time": "Egito · Bênção sobre toda a casa",
+        "ref": "Gn 39.1–6 · ONBV",
+        "badge": "Gênesis 39 · Parte 1/3 · Mordomo da casa",
+        "image": "assets/media/gn_39/gn39_casa_potifar_post.jpg",
+        "mediaHint": "Mansão egípcia ensolarada com jardim de palmeiras e lago de lótus: José (aparência canônica) administrando registros e colheitas com excelência enquanto Potifar (aparência canônica) o observa satisfeito.",
+        "featuredCharacters": [
+          "jose",
+          "potifar"
+        ],
+        "likes": 818,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Comprei "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " dos mercadores ismaelitas e logo percebi algo extraordinário: "
+          },
+          {
+            "type": "term",
+            "key": "senhorEstavaComJose",
+            "value": "O Senhor estava com José"
+          },
+          {
+            "type": "text",
+            "value": "! Desde que o coloquei como administrador da minha casa e das minhas terras, tudo o que possuo prosperou — já nem me preocupo com nada além da comida que como."
+          }
+        ],
+        "verse": {
+          "id": "gn-39-1-6",
+          "ref": "Gênesis 39.1–6",
+          "book": "gn",
+          "chapter": 39,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.39.NVI"
+        },
+        "contextNote": "A promessa de Abraão (“em ti serão abençoadas todas as famílias da terra”) começa a se cumprir até através de um escravo hebreu abençoando uma casa egípcia!",
+        "comments": []
+      },
+      {
+        "id": "post-gn39-integridade-calunia",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Casa de Potifar · O teste do caráter",
+        "ref": "Gn 39.7–18 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · Firmeza na tentação",
+        "image": "assets/media/gn_39/gn39_integridade_jose_post.jpg",
+        "mediaHint": "Pórtico egípcio iluminado por luz forte de meio-dia: José (aparência canônica) virando as costas com dignidade e correndo para o pátio externo enquanto a capa permanece para trás como futura falsa prova.",
+        "featuredCharacters": [
+          "jose",
+          "potifar"
+        ],
+        "likes": 962,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Dia após dia recusei ceder à pressão na casa de "
+          },
+          {
+            "type": "mention",
+            "characterId": "potifar",
+            "value": "@potifar.egito"
+          },
+          {
+            "type": "text",
+            "value": ": "
+          },
+          {
+            "type": "term",
+            "key": "pecarContraDeus",
+            "value": "como poderia eu cometer tamanha maldade e pecar contra Deus?"
+          },
+          {
+            "type": "text",
+            "value": " Fazer o que é certo me custou a liberdade hoje — mas preservou o que tenho de mais precioso: minha fidelidade a Deus."
+          }
+        ],
+        "verse": {
+          "id": "gn-39-7-18",
+          "ref": "Gênesis 39.7–18",
+          "book": "gn",
+          "chapter": 39,
+          "fromVerse": 7,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.39.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare que Potifar não executou José (punição comum para escravos acusados desse crime), mas o colocou justamente na prisão dos presos políticos do faraó — o lugar exato onde José conheceria o copeiro do rei!",
+        "comments": [
+          {
+            "characterId": "jose",
+            "role": "Recusa firme dia após dia (Gn 39.8–10)",
+            "text": "Meu senhor não se preocupa com nada em sua casa porque confiou tudo nas minhas mãos. Ele não me restringiu absolutamente nada, exceto a senhora, porque é esposa dele. Como poderia eu cometer tamanha maldade e pecar contra Deus?!",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "A fuga e a calúnia (Gn 39.11–15)",
+            "text": "Certo dia, quando não havia nenhum servo em casa, a mulher de Potifar agarrou José pela capa; mas ele deixou a capa nas mãos dela e fugiu para fora. Ferida no orgulho, ela usou a capa para acusar falsamente o jovem inocente diante de toda a casa.",
+            "replies": []
+          },
+          {
+            "characterId": "jose",
+            "role": "Inocente, mas julgado (Gn 39.16–20)",
+            "text": "Pela segunda vez na minha vida uma roupa foi usada para contar uma mentira sobre mim. Não pude me defender, e fui lançado na prisão onde ficam os prisioneiros do rei.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn39-presenca-prisao",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Cárcere Real do Egito · Fidelidade nas sombras",
+        "ref": "Gn 39.19–23 · ONBV",
+        "badge": "Gênesis 39 · Parte 3/3 · Deus na prisão",
+        "image": "assets/media/gn_39/gn39_jose_prisao_post.jpg",
+        "mediaHint": "Prisão de pedra do faraó iluminada por um feixe quente de luz solar descendo pela abertura alta: José (aparência canônica) servindo os prisioneiros com dignidade e serenidade enquanto o carcereiro lhe entrega a gestão do cárcere.",
+        "featuredCharacters": [
+          "jose"
+        ],
+        "likes": 910,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mesmo atrás das grades da prisão real, eu não desisti de servir com excelência — porque "
+          },
+          {
+            "type": "term",
+            "key": "senhorEstavaComJose",
+            "value": "o Senhor estava comigo"
+          },
+          {
+            "type": "text",
+            "value": " também aqui! Deus me concedeu favor diante do carcereiro, que colocou todos os prisioneiros sob os meus cuidados."
+          }
+        ],
+        "verse": {
+          "id": "gn-39-19-23",
+          "ref": "Gênesis 39.19–23",
+          "book": "gn",
+          "chapter": 39,
+          "fromVerse": 19,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.39.NVI"
+        },
+        "contextNote": "José não ficou amargurado nem paralisado pela injustiça: serviu com excelência na casa de Potifar e serviu com a mesma excelência na prisão. Essa atitude logo o colocará diante de dois altos oficiais do faraó em Gn 40!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn39-1",
+      "eraId": "gn_39",
+      "seriesTitle": "José no Egito · O Senhor Estava com Ele",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn39-1",
+      "characterId": "jose",
+      "videoAsset": "assets/media/gn_39/videos/gn39_jose_prisao.mp4",
+      "posterAsset": "assets/media/gn_39/gn39_jose_prisao_post.jpg",
+      "mediaHint": "Vídeo animado: um raio de sol dourado cruzando as grades da prisão egípcia sobre José em serenidade inabalável — mostrando que a presença de Deus não se prende a muros.",
+      "durationLabel": "0:12",
+      "likes": 920,
+      "caption": "Da casa de Potifar às grades da prisão real, escolhi permanecer íntegro — porque o Senhor nunca me abandonou.",
+      "subtitle": "“O Senhor estava com José e fazia prosperar tudo o que ele realizava.” — Gn 39.23",
+      "ref": "Gn 39.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

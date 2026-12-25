@@ -1,0 +1,156 @@
+{
+  "characters": {
+    "boaz": {
+      "id": "boaz",
+      "name": "Boaz",
+      "handle": "@boaz.belem",
+      "avatar": "assets/characters/boaz/avatar.jpg",
+      "sheetAsset": "assets/characters/boaz/sheet.jpg",
+      "status": "O parente resgatador de Belém",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "rt_02",
+      "bio": "Proprietário respeitado em Belém, do clã de Elimeleque. Saúdo meus ceifeiros em nome do Senhor, deixei espigas caírem de propósito para uma estrangeira e resgatei, diante de dez anciãos na porta da cidade, a herança da família.",
+      "lineage": "Tribo de Judá · Filho de Salmom"
+    }
+  },
+  "terms": {
+    "respigar": {
+      "word": "respigar",
+      "characterId": "boaz",
+      "question": "O que é respigar, e por que você deixou Rute fazer isso no seu campo?",
+      "characterAnswer": "Respigar é recolher as espigas que ficam para trás depois dos ceifeiros. O Senhor ordenou que não colhêssemos até a beira do campo nem voltássemos para pegar o que caiu, para que o pobre, o estrangeiro e a viúva tivessem pão. Eu só fui um pouco além: mandei deixar cair mais!",
+      "appNote": "A lei da respiga (Lv 19.9–10; Dt 24.19) funcionava como proteção social. Os 'mais de vinte quilos' de cevada de Rt 2.17 equivaliam a várias semanas de alimento.",
+      "ref": "Rt 2.2–3, 15–17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rt_02",
+      "title": "Espigas nos Campos de Boaz",
+      "ref": "Rt 2.1–23",
+      "state": "playable",
+      "description": "Rute vai respigar atrás dos ceifeiros e entra, sem saber, no campo de Boaz, parente de Elimeleque. Boaz a protege, a convida para comer e manda deixar espigas caírem para ela. Noemi reconhece a bondade do Senhor: Boaz é um dos resgatadores da família.",
+      "avatars": [
+        "rute",
+        "boaz",
+        "noemi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rt_02": [
+      {
+        "id": "st-rt02-1",
+        "characterId": "boaz",
+        "time": "Campos de Cevada · Belém",
+        "image": "assets/media/rt_02/rt02_campos_boaz_post.jpg",
+        "mediaHint": "Rute recolhendo espigas de cevada atrás dos ceifeiros num campo dourado de Belém, enquanto Boaz, de pé à sombra do abrigo, conversa com o capataz e a observa.",
+        "ref": "Rt 2.1–23 · ONBV",
+        "caption": "Cheguei de Belém e saudei meus ceifeiros: o Senhor esteja com vocês! Então vi uma moça recolhendo espigas desde cedo, quase sem descansar. Perguntei ao capataz de quem ela era."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rt_02": [
+      {
+        "id": "post-rt02-campos-boaz",
+        "type": "image",
+        "characterId": "boaz",
+        "time": "Campos de Cevada · Belém",
+        "ref": "Rt 2.1–23 · ONBV",
+        "badge": "Rute 2 · Respigar na Colheita · Sob as Asas do Senhor",
+        "image": "assets/media/rt_02/rt02_campos_boaz_post.jpg",
+        "mediaHint": "Rute recolhendo espigas de cevada atrás dos ceifeiros num campo dourado de Belém, enquanto Boaz, de pé à sombra do abrigo, conversa com o capataz e a observa.",
+        "featuredCharacters": [
+          "boaz",
+          "rute",
+          "noemi"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ouvi tudo o que "
+          },
+          {
+            "type": "mention",
+            "characterId": "rute",
+            "value": "@rute.moabita"
+          },
+          {
+            "type": "text",
+            "value": " fez pela sogra dela, "
+          },
+          {
+            "type": "mention",
+            "characterId": "noemi",
+            "value": "@noemi.belem"
+          },
+          {
+            "type": "text",
+            "value": ". Pedi que ficasse no meu campo, bebesse das nossas vasilhas e comesse com os ceifeiros. E combinei com os rapazes: deixem cair algumas espigas dos feixes para ela, de propósito. É o mínimo para quem veio se abrigar sob as asas do Senhor. Nossa Lei manda deixar o "
+          },
+          {
+            "type": "term",
+            "key": "respigar",
+            "value": "respigar"
+          },
+          {
+            "type": "text",
+            "value": " para o estrangeiro e a viúva."
+          }
+        ],
+        "verse": {
+          "id": "rt-02-1-23",
+          "ref": "Rute 2.1–23",
+          "book": "rt",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.2.NVI"
+        },
+        "contextNote": "Noemi identifica Boaz como 'um dos nossos resgatadores' (Rt 2.20): o parente próximo que tinha o direito e o dever de resgatar terras e pessoas da família (Lv 25.25).",
+        "comments": [
+          {
+            "characterId": "rute",
+            "role": "Respigadora estrangeira",
+            "text": "Por que o senhor é tão bom para mim, se eu sou apenas uma estrangeira? O senhor falou ao coração da sua serva.",
+            "replies": [
+              {
+                "characterId": "boaz",
+                "role": "Dono do campo",
+                "text": "Que o Senhor, o Deus de Israel, a recompense ricamente por tudo o que você fez, minha filha!"
+              }
+            ]
+          },
+          {
+            "characterId": "noemi",
+            "role": "Sogra de Rute",
+            "text": "Que o Senhor o abençoe! Esse homem é um dos nossos parentes mais chegados — um dos nossos resgatadores!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rt02-1",
+      "eraId": "rt_02",
+      "seriesTitle": "Rute · Os Campos de Belém",
+      "nextLabel": "Ir para Rt 3",
+      "nextReelId": "reel-rt03-1",
+      "characterId": "boaz",
+      "videoAsset": "assets/media/rt_02/videos/rt02_campos_boaz_reel.mp4",
+      "posterAsset": "assets/media/rt_02/rt02_campos_boaz_post.jpg",
+      "mediaHint": "Rute recolhendo espigas de cevada atrás dos ceifeiros num campo dourado de Belém, enquanto Boaz, de pé à sombra do abrigo, conversa com o capataz e a observa.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Mandei os ceifeiros deixarem cair espigas de propósito. A bondade do Senhor também se colhe no campo.",
+      "subtitle": "“Eu desejo que o Senhor, o Deus de Israel, sob cuja proteção você veio se colocar, a recompense ricamente por tudo que você fez!” — Rt 2.12",
+      "ref": "Rt 2.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

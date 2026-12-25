@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "proverbios4": {
+      "word": "Acima de tudo, meu filho, cuide bem do seu coração porque dele depende toda a sua vida",
+      "characterId": "salomao",
+      "question": "Por que o coração?",
+      "characterAnswer": "Porque no pensamento hebraico o coração é o centro das decisões. Tudo o que eu fiz, de bom e de mau, saiu primeiro do meu coração. Se ele se perde, a vida inteira se perde.",
+      "appNote": "Salomão lembra o ensino de Davi, seu pai (4.3–4; 1 Rs 2.1–4). Jesus diz que do coração saem os maus pensamentos (Mt 15.19).",
+      "ref": "Pv 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_04",
+      "title": "Guarde o Seu Coração",
+      "ref": "Pv 4.1–27",
+      "state": "playable",
+      "description": "O pai conta o que aprendeu com o próprio pai e passa adiante: adquira sabedoria acima de tudo. O caminho do justo é como a luz da aurora, que brilha cada vez mais. Acima de tudo, guarde o coração, porque dele depende toda a vida.",
+      "avatars": [
+        "salomao",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_04": [
+      {
+        "id": "st-pv04-1",
+        "characterId": "salomao",
+        "time": "Três Gerações",
+        "image": "assets/media/pv_04/pv04_proverbios_4_post.jpg",
+        "mediaHint": "Davi idoso, Salomão adulto e um menino sentados juntos à luz da aurora, com o sol nascendo atrás deles.",
+        "ref": "Pv 4.1–27 · ONBV",
+        "caption": "Eu também fui filho. O meu pai me ensinou e disse: guarde as minhas palavras."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_04": [
+      {
+        "id": "post-pv04-proverbios-4",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Três Gerações",
+        "ref": "Pv 4.1–27 · ONBV",
+        "badge": "Provérbios 4 · Jerusalém · A Luz da Aurora",
+        "image": "assets/media/pv_04/pv04_proverbios_4_post.jpg",
+        "mediaHint": "Davi idoso, Salomão adulto e um menino sentados juntos à luz da aurora, com o sol nascendo atrás deles.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O meu pai me dizia: adquira sabedoria! O caminho do justo é como a luz do nascer do sol, que brilha cada vez mais. "
+          },
+          {
+            "type": "term",
+            "key": "proverbios4",
+            "value": "Acima de tudo, meu filho, cuide bem do seu coração porque dele depende toda a sua vida"
+          },
+          {
+            "type": "text",
+            "value": ". Olhe para frente e não se desvie."
+          }
+        ],
+        "verse": {
+          "id": "pv-04-1-27",
+          "ref": "Provérbios 4.1–27",
+          "book": "pv",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.4.NVI"
+        },
+        "contextNote": "O pai pede ao filho que guarde a boca, os olhos e os pés (Pv 4.24–27).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv04-1",
+      "eraId": "pv_04",
+      "seriesTitle": "Provérbios · O Pai e a Sabedoria",
+      "nextLabel": "Ir para Pv 5",
+      "nextReelId": "reel-pv05-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/pv_04/videos/pv04_proverbios_4_reel.mp4",
+      "posterAsset": "assets/media/pv_04/pv04_proverbios_4_post.jpg",
+      "mediaHint": "Davi idoso, Salomão adulto e um menino sentados juntos à luz da aurora, com o sol nascendo atrás deles.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "O meu pai me ensinou, e eu ensino: acima de tudo, guarde o coração.",
+      "subtitle": "“Acima de tudo, meu filho, cuide bem do seu coração” — Pv 4.23",
+      "ref": "Pv 4.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "romanos7": {
+      "word": "Quando quero fazer o bem, não o faço",
+      "characterId": "paulo",
+      "question": "A Lei é má?",
+      "characterAnswer": "Não. A Lei é santa, justa e boa. Eu é que sou fraco. A Lei me mostrou o pecado, mas não me deu forças para vencê-lo.",
+      "appNote": "7.24–25 termina o lamento com ação de graças: a resposta vem por Jesus Cristo.",
+      "ref": "Rm 7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_07",
+      "title": "Quem Me Livrará?",
+      "ref": "Rm 7.1–25",
+      "state": "playable",
+      "description": "A Lei vale enquanto a pessoa vive; os irmãos morreram para a Lei para pertencer a Cristo. A Lei é santa, justa e boa, mas o pecado usou o mandamento. Paulo descreve a luta: quer fazer o bem e não faz; faz o mal que não quer. Quem o livrará deste corpo de morte? Graças a Deus por Jesus Cristo.",
+      "avatars": [
+        "paulo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_07": [
+      {
+        "id": "st-rm07-1",
+        "characterId": "paulo",
+        "time": "Na Luta Interior",
+        "image": "assets/media/rm_07/rm07_romanos_7_post.jpg",
+        "mediaHint": "Um homem sozinho à noite numa sala vazia, com a cabeça entre as mãos ao lado de uma lamparina quase apagada.",
+        "ref": "Rm 7.1–25 · ONBV",
+        "caption": "Eu faço o mal que não quero."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_07": [
+      {
+        "id": "post-rm07-romanos-7",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Na Luta Interior",
+        "ref": "Rm 7.1–25 · ONBV",
+        "badge": "Romanos 7 · Roma · A Luta",
+        "image": "assets/media/rm_07/rm07_romanos_7_post.jpg",
+        "mediaHint": "Um homem sozinho à noite numa sala vazia, com a cabeça entre as mãos ao lado de uma lamparina quase apagada.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu conheço a Lei e a amo, mas descobri outra força dentro de mim. "
+          },
+          {
+            "type": "term",
+            "key": "romanos7",
+            "value": "Quando quero fazer o bem, não o faço"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-07-1-25",
+          "ref": "Romanos 7.1–25",
+          "book": "rm",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.7.NVI"
+        },
+        "contextNote": "Paulo usa o casamento como exemplo: a morte desfaz o laço com a Lei (7.1–4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm07-1",
+      "eraId": "rm_07",
+      "seriesTitle": "Romanos · Vida no Espírito",
+      "nextLabel": "Ir para Rm 8",
+      "nextReelId": "reel-rm08-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/rm_07/videos/rm07_romanos_7_reel.mp4",
+      "posterAsset": "assets/media/rm_07/rm07_romanos_7_post.jpg",
+      "mediaHint": "Um homem sozinho à noite numa sala vazia, com a cabeça entre as mãos ao lado de uma lamparina quase apagada.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Eu clamei: Quem é que me livrará deste corpo que me leva à morte?",
+      "subtitle": "“Mas graças a Deus por meio de Jesus Cristo, nosso Senhor” — Rm 7.25",
+      "ref": "Rm 7.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

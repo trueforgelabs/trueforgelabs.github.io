@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ateUmaArvore": {
+      "word": "Até uma árvore tem esperança",
+      "characterId": "jo",
+      "question": "Você acreditava que havia vida depois da morte?",
+      "characterAnswer": "Eu fazia a pergunta com o coração apertado. Desejava que Deus me escondesse na sepultura até passar a sua ira e depois se lembrasse de mim. Aquela pergunta era já uma pequena esperança.",
+      "appNote": "A pergunta de Jó 14.14 ganha resposta mais firme em 19.25–27 e, no Novo Testamento, na ressurreição de Cristo (1 Co 15.20).",
+      "ref": "Jó 14.1–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_14",
+      "title": "Até uma Árvore Tem Esperança",
+      "ref": "Jó 14.1–22",
+      "state": "playable",
+      "description": "Jó medita sobre a brevidade da vida humana, que murcha como uma flor e passa como uma sombra. Até uma árvore cortada pode brotar de novo, mas o homem morre e não se levanta. Ainda assim, ele pergunta: quando o homem morre, tornará a viver?",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_14": [
+      {
+        "id": "st-jo14-1",
+        "characterId": "jo",
+        "time": "Meditação sobre a Vida",
+        "image": "assets/media/jo_14/jo14_ate_uma_arvore_post.jpg",
+        "mediaHint": "Um toco de árvore cortada com um broto verde nascendo, e Jó sentado ao lado olhando para ele em silêncio.",
+        "ref": "Jó 14.1–22 · ONBV",
+        "caption": "Eu penso: como é curta a vida do homem nascido de mulher, cheia de medo e de sofrimento!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_14": [
+      {
+        "id": "post-jo14-ate-uma-arvore",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Meditação sobre a Vida",
+        "ref": "Jó 14.1–22 · ONBV",
+        "badge": "Jó 14 · Uz · Uma Pergunta sobre a Morte",
+        "image": "assets/media/jo_14/jo14_ate_uma_arvore_post.jpg",
+        "mediaHint": "Um toco de árvore cortada com um broto verde nascendo, e Jó sentado ao lado olhando para ele em silêncio.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu nasço como uma flor e logo murcho. "
+          },
+          {
+            "type": "term",
+            "key": "ateUmaArvore",
+            "value": "Até uma árvore tem esperança"
+          },
+          {
+            "type": "text",
+            "value": ": se é cortada, pode voltar a brotar. Mas o homem morre e não se levanta. Quando o homem morre, tornará a viver? Essa esperança me faz suportar os meus dias até a minha mudança chegar."
+          }
+        ],
+        "verse": {
+          "id": "jo-14-1-22",
+          "ref": "Jó 14.1–22",
+          "book": "jo",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.14.NVI"
+        },
+        "contextNote": "Com este discurso termina a primeira rodada de debates entre Jó e os três amigos (Jó 4–14).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo14-1",
+      "eraId": "jo_14",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 15",
+      "nextReelId": "reel-jo15-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_14/videos/jo14_ate_uma_arvore_reel.mp4",
+      "posterAsset": "assets/media/jo_14/jo14_ate_uma_arvore_post.jpg",
+      "mediaHint": "Um toco de árvore cortada com um broto verde nascendo, e Jó sentado ao lado olhando para ele em silêncio.",
+      "durationLabel": "0:36",
+      "likes": 1264,
+      "caption": "Até uma árvore cortada pode brotar de novo. E eu?",
+      "subtitle": "“Até uma árvore tem esperança” — Jó 14.7",
+      "ref": "Jó 14.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

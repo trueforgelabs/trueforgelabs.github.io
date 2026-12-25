@@ -1,0 +1,133 @@
+{
+  "characters": {
+    "sabios_oriente": {
+      "id": "sabios_oriente",
+      "name": "Sábios das terras do Oriente",
+      "handle": "@sabios.do.oriente",
+      "avatar": "assets/characters/sabios_oriente/avatar.jpg",
+      "sheetAsset": "assets/characters/sabios_oriente/sheet.jpg",
+      "status": "Seguindo a estrela",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_02",
+      "bio": "Somos estudiosos das estrelas, vindos das terras do Oriente. Vimos a estrela do rei dos judeus e viajamos até Belém para adorar o menino, com ouro, incenso e mirra.",
+      "lineage": "Terras do Oriente"
+    },
+    "herodes_grande": {
+      "id": "herodes_grande",
+      "name": "Rei Herodes",
+      "handle": "@rei.herodes",
+      "avatar": "assets/characters/herodes_grande/avatar.jpg",
+      "sheetAsset": "assets/characters/herodes_grande/sheet.jpg",
+      "status": "Ninguém toma o meu trono",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_02",
+      "bio": "Rei da Judeia nomeado por Roma. Quando sábios do Oriente perguntaram pelo recém-nascido rei dos judeus, eu fiquei perturbado e mandei matar os meninos de Belém.",
+      "lineage": "Rei da Judeia"
+    }
+  },
+  "terms": {
+    "mateus2": {
+      "word": "Onde está o recém-nascido rei dos judeus?",
+      "characterId": "sabios_oriente",
+      "question": "Por que estrangeiros vieram adorar?",
+      "characterAnswer": "Nós vimos a estrela e não conseguimos ficar parados. Eu trouxe ouro, os outros incenso e mirra. Os sacerdotes sabiam o lugar pelos profetas, mas nós é que viajamos para ver.",
+      "appNote": "Os sacerdotes citam Mq 5.2 para indicar Belém (2.5–6). A volta do Egito lembra Os 11.1, e o choro de Raquel vem de Jr 31.15. Herodes, o Grande, morreu por volta de 4 a.C.",
+      "ref": "Mt 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_02",
+      "title": "A Estrela de Belém",
+      "ref": "Mt 2.1–23",
+      "state": "playable",
+      "description": "Jesus nasce em Belém nos dias do rei Herodes. Sábios do Oriente chegam a Jerusalém perguntando pelo rei dos judeus que acabou de nascer, porque viram a sua estrela. Herodes fica perturbado. A estrela os leva até a casa, onde adoram o menino e oferecem ouro, incenso e mirra. Avisado em sonho, José foge com o menino e Maria para o Egito, e Herodes manda matar os meninos de Belém.",
+      "avatars": [
+        "sabios_oriente",
+        "maria_mae",
+        "jesus",
+        "jose_nazare",
+        "herodes_grande"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_02": [
+      {
+        "id": "st-mt02-1",
+        "characterId": "sabios_oriente",
+        "time": "Sob a Estrela",
+        "image": "assets/media/mt_02/mt02_mateus_2_post.jpg",
+        "mediaHint": "Viajantes do Oriente ajoelhados diante de um menino no colo da mãe numa casa simples de Belém, com presentes abertos no chão e uma estrela brilhando lá fora.",
+        "ref": "Mt 2.1–23 · ONBV",
+        "caption": "Nós seguimos a estrela até Belém."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_02": [
+      {
+        "id": "post-mt02-mateus-2",
+        "type": "image",
+        "characterId": "sabios_oriente",
+        "time": "Sob a Estrela",
+        "ref": "Mt 2.1–23 · ONBV",
+        "badge": "Mateus 2 · Belém · Ouro, Incenso e Mirra",
+        "image": "assets/media/mt_02/mt02_mateus_2_post.jpg",
+        "mediaHint": "Viajantes do Oriente ajoelhados diante de um menino no colo da mãe numa casa simples de Belém, com presentes abertos no chão e uma estrela brilhando lá fora.",
+        "featuredCharacters": [
+          "sabios_oriente"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nós viajamos de longe e perguntamos em Jerusalém: "
+          },
+          {
+            "type": "term",
+            "key": "mateus2",
+            "value": "Onde está o recém-nascido rei dos judeus?"
+          },
+          {
+            "type": "text",
+            "value": " A estrela nos levou até a casa."
+          }
+        ],
+        "verse": {
+          "id": "mt-02-1-23",
+          "ref": "Mateus 2.1–23",
+          "book": "mt",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.2.NVI"
+        },
+        "contextNote": "A fuga para o Egito e a volta repetem em pequeno a história de Israel.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt02-1",
+      "eraId": "mt_02",
+      "seriesTitle": "Mateus · O Rei que Nasceu",
+      "nextLabel": "Ir para Mt 3",
+      "nextReelId": "reel-mt03-1",
+      "characterId": "sabios_oriente",
+      "videoAsset": "assets/media/mt_02/videos/mt02_mateus_2_reel.mp4",
+      "posterAsset": "assets/media/mt_02/mt02_mateus_2_post.jpg",
+      "mediaHint": "Viajantes do Oriente ajoelhados diante de um menino no colo da mãe numa casa simples de Belém, com presentes abertos no chão e uma estrela brilhando lá fora.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Nós seguimos a estrela e adoramos o menino em Belém.",
+      "subtitle": "“Onde está o recém-nascido rei dos judeus?” — Mt 2.2",
+      "ref": "Mt 2.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

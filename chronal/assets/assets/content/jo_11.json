@@ -1,0 +1,106 @@
+{
+  "characters": {},
+  "terms": {
+    "misteriosDeDeus": {
+      "word": "Por acaso você conhece os mistérios de Deus?",
+      "characterId": "zofar",
+      "question": "Você também não conhecia os mistérios de Deus, não é?",
+      "characterAnswer": "Eu falei dos mistérios de Deus como se eu mesmo os conhecesse. Eu tinha certeza do que Jó merecia. Foi a minha maior contradição.",
+      "appNote": "Zofar diz que Deus 'esquece parte da culpa' de Jó (Jó 11.6), afirmando que ele merecia ainda mais sofrimento. É o mais curto e mais ríspido dos primeiros discursos.",
+      "ref": "Jó 11.7–18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_11",
+      "title": "Os Mistérios de Deus",
+      "ref": "Jó 11.1–20",
+      "state": "playable",
+      "description": "Zofar, de Naamate, acusa Jó de falar demais e se dizer puro. Deseja que Deus fale e mostre a Jó que ele merecia até mais castigo. Os mistérios de Deus são mais altos que os céus e mais profundos que o abismo. Se Jó se afastar do pecado, terá paz.",
+      "avatars": [
+        "zofar",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_11": [
+      {
+        "id": "st-jo11-1",
+        "characterId": "zofar",
+        "time": "Primeira Rodada · Zofar Fala",
+        "image": "assets/media/jo_11/jo11_misterios_de_deus_post.jpg",
+        "mediaHint": "Zofar apontando para o céu alto e depois para o fundo de um abismo escuro, falando severamente com Jó sentado nas cinzas.",
+        "ref": "Jó 11.1–20 · ONBV",
+        "caption": "Tanto falatório não vai ficar sem resposta, Jó. Você diz que é puro, mas eu queria que Deus falasse com você."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_11": [
+      {
+        "id": "post-jo11-misterios-de-deus",
+        "type": "image",
+        "characterId": "zofar",
+        "time": "Primeira Rodada · Zofar Fala",
+        "ref": "Jó 11.1–20 · ONBV",
+        "badge": "Jó 11 · Naamate · O Primeiro Discurso",
+        "image": "assets/media/jo_11/jo11_misterios_de_deus_post.jpg",
+        "mediaHint": "Zofar apontando para o céu alto e depois para o fundo de um abismo escuro, falando severamente com Jó sentado nas cinzas.",
+        "featuredCharacters": [
+          "zofar",
+          "jo"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "misteriosDeDeus",
+            "value": "Por acaso você conhece os mistérios de Deus?"
+          },
+          {
+            "type": "text",
+            "value": " É capaz de compreender o Todo-poderoso? São mais altos que os céus, mais profundos que o mundo dos mortos. Mas eu lhe garanto: se consagrar o seu coração e afastar o pecado das mãos, você viverá tranquilo e dormirá em segurança."
+          }
+        ],
+        "verse": {
+          "id": "jo-11-1-20",
+          "ref": "Jó 11.1–20",
+          "book": "jo",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.11.NVI"
+        },
+        "contextNote": "Zofar é o único dos três amigos que não fala na terceira rodada (Jó 22–27).",
+        "comments": [
+          {
+            "characterId": "jo",
+            "role": "Morador de Uz",
+            "text": "Sem dúvida vocês são a voz do povo, e a sabedoria morrerá com vocês! Eu também tenho inteligência."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo11-1",
+      "eraId": "jo_11",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 12",
+      "nextReelId": "reel-jo12-1",
+      "characterId": "zofar",
+      "videoAsset": "assets/media/jo_11/videos/jo11_misterios_de_deus_reel.mp4",
+      "posterAsset": "assets/media/jo_11/jo11_misterios_de_deus_post.jpg",
+      "mediaHint": "Zofar apontando para o céu alto e depois para o fundo de um abismo escuro, falando severamente com Jó sentado nas cinzas.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Eu perguntei a Jó: você conhece os mistérios de Deus?",
+      "subtitle": "“Por acaso você conhece os mistérios de Deus?” — Jó 11.7",
+      "ref": "Jó 11.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

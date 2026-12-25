@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "proverbios13": {
+      "word": "Aquele que procura a companhia dos sábios se tornará sábio também",
+      "characterId": "salomao",
+      "question": "A companhia muda alguém?",
+      "characterAnswer": "Muda. A gente se parece com quem anda junto. Eu vi o meu filho ouvir os conselheiros jovens e perder metade do reino.",
+      "appNote": "Roboão, filho de Salomão, rejeitou o conselho dos anciãos e seguiu os jovens, dividindo o reino (1 Rs 12.6–16). Paulo cita algo parecido: as más companhias corrompem os bons costumes (1 Co 15.33).",
+      "ref": "Pv 13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_13",
+      "title": "Andando com os Sábios",
+      "ref": "Pv 13.1–25",
+      "state": "playable",
+      "description": "O filho sábio aceita a correção do pai. A esperança adiada adoece o coração, mas o desejo cumprido é árvore de vida. Quem anda com os sábios fica sábio. O bom deixa herança para os netos.",
+      "avatars": [
+        "salomao",
+        "roboao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_13": [
+      {
+        "id": "st-pv13-1",
+        "characterId": "salomao",
+        "time": "A Companhia Certa",
+        "image": "assets/media/pv_13/pv13_proverbios_13_post.jpg",
+        "mediaHint": "Um jovem caminhando ao lado de anciãos sábios numa estrada, enquanto outro jovem, mais atrás, ri com um grupo barulhento.",
+        "ref": "Pv 13.1–25 · ONBV",
+        "caption": "Eu aprendi a escolher bem com quem andar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_13": [
+      {
+        "id": "post-pv13-proverbios-13",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "A Companhia Certa",
+        "ref": "Pv 13.1–25 · ONBV",
+        "badge": "Provérbios 13 · Provérbios de Salomão · Árvore de Vida",
+        "image": "assets/media/pv_13/pv13_proverbios_13_post.jpg",
+        "mediaHint": "Um jovem caminhando ao lado de anciãos sábios numa estrada, enquanto outro jovem, mais atrás, ri com um grupo barulhento.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um sonho que demora deixa o coração doente, mas o desejo realizado é árvore de vida. "
+          },
+          {
+            "type": "term",
+            "key": "proverbios13",
+            "value": "Aquele que procura a companhia dos sábios se tornará sábio também"
+          },
+          {
+            "type": "text",
+            "value": "; quem anda com os tolos acaba mal. O homem bom deixa herança até para os netos. Eu digo isso aos jovens."
+          }
+        ],
+        "verse": {
+          "id": "pv-13-1-25",
+          "ref": "Provérbios 13.1–25",
+          "book": "pv",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.13.NVI"
+        },
+        "contextNote": "O filho sábio segue os conselhos do pai (Pv 13.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv13-1",
+      "eraId": "pv_13",
+      "seriesTitle": "Provérbios · Os Ditados de Salomão",
+      "nextLabel": "Ir para Pv 14",
+      "nextReelId": "reel-pv14-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/pv_13/videos/pv13_proverbios_13_reel.mp4",
+      "posterAsset": "assets/media/pv_13/pv13_proverbios_13_post.jpg",
+      "mediaHint": "Um jovem caminhando ao lado de anciãos sábios numa estrada, enquanto outro jovem, mais atrás, ri com um grupo barulhento.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Quem anda com os sábios fica sábio. Eu vi o contrário acontecer na minha casa.",
+      "subtitle": "“Aquele que procura a companhia dos sábios se tornará sábio também” — Pv 13.20",
+      "ref": "Pv 13.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

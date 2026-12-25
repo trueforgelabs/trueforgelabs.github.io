@@ -1,0 +1,116 @@
+{
+  "characters": {
+    "lemuel": {
+      "id": "lemuel",
+      "name": "Lemuel",
+      "handle": "@rei.lemuel",
+      "avatar": "assets/characters/lemuel/avatar.jpg",
+      "sheetAsset": "assets/characters/lemuel/sheet.jpg",
+      "status": "O que a minha mãe me ensinou",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "pv_31",
+      "bio": "Rei. Guardo os conselhos que a minha mãe me deu quando eu era menino: não gastar a força com mulheres nem com vinho, defender os pobres e valorizar uma esposa fiel.",
+      "lineage": "Rei · Ensinado pela mãe"
+    }
+  },
+  "terms": {
+    "proverbios31": {
+      "word": "Se você encontrar uma esposa fiel e dedicada, achou um tesouro mais valioso que ouro e pedras preciosas",
+      "characterId": "lemuel",
+      "question": "Por que terminar com o retrato de uma mulher?",
+      "characterAnswer": "Porque a sabedoria que nós buscamos aparece viva no dia a dia de uma mulher que teme o Senhor. A minha mãe me ensinou a reconhecer esse tesouro.",
+      "appNote": "Pv 31.10–31 é um acróstico: cada versículo começa com uma letra do alfabeto hebraico. Na tradição judaica, é recitado na sexta-feira à noite em honra das esposas. Rute é chamada 'mulher virtuosa' (Rt 3.11).",
+      "ref": "Pv 31 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_31",
+      "title": "A Mulher Virtuosa",
+      "ref": "Pv 31.1–31",
+      "state": "playable",
+      "description": "O rei Lemuel registra os conselhos da mãe: não gastar a força com mulheres, não beber vinho, abrir a boca em favor dos que não podem se defender. Depois vem um poema acróstico sobre a esposa forte: trabalha, negocia, cuida da casa, ajuda os pobres e fala com sabedoria. A beleza passa, mas a mulher que teme o Senhor será louvada.",
+      "avatars": [
+        "lemuel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_31": [
+      {
+        "id": "st-pv31-1",
+        "characterId": "lemuel",
+        "time": "Os Conselhos de uma Mãe",
+        "image": "assets/media/pv_31/pv31_proverbios_31_post.jpg",
+        "mediaHint": "Uma mulher trabalhando ao amanhecer, tecendo com uma lamparina acesa, enquanto os filhos e o marido a olham com admiração; ao lado, uma rainha-mãe aconselha o jovem rei.",
+        "ref": "Pv 31.1–31 · ONBV",
+        "caption": "A minha mãe me ensinou estas palavras quando eu era menino."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_31": [
+      {
+        "id": "post-pv31-proverbios-31",
+        "type": "image",
+        "characterId": "lemuel",
+        "time": "Os Conselhos de uma Mãe",
+        "ref": "Pv 31.1–31 · ONBV",
+        "badge": "Provérbios 31 · Os Ditados de Lemuel · Mais Valiosa que Joias",
+        "image": "assets/media/pv_31/pv31_proverbios_31_post.jpg",
+        "mediaHint": "Uma mulher trabalhando ao amanhecer, tecendo com uma lamparina acesa, enquanto os filhos e o marido a olham com admiração; ao lado, uma rainha-mãe aconselha o jovem rei.",
+        "featuredCharacters": [
+          "lemuel"
+        ],
+        "likes": 1247,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A minha mãe me disse: ó meu filho, não convém aos reis beber vinho. Abra a boca em favor dos que não podem se defender. E ela me ensinou: "
+          },
+          {
+            "type": "term",
+            "key": "proverbios31",
+            "value": "Se você encontrar uma esposa fiel e dedicada, achou um tesouro mais valioso que ouro e pedras preciosas"
+          },
+          {
+            "type": "text",
+            "value": ". Os encantos passam e a beleza não dura, mas a mulher que teme o Senhor será louvada."
+          }
+        ],
+        "verse": {
+          "id": "pv-31-1-31",
+          "ref": "Provérbios 31.1–31",
+          "book": "pv",
+          "chapter": 31,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.31.NVI"
+        },
+        "contextNote": "Lemuel só aparece em Pv 31; a sua mãe o consagrou ao Senhor (Pv 31.2).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv31-1",
+      "eraId": "pv_31",
+      "seriesTitle": "Provérbios · Agur e Lemuel",
+      "nextLabel": "Voltar a Pv 1",
+      "nextReelId": "reel-pv01-1",
+      "characterId": "lemuel",
+      "videoAsset": "assets/media/pv_31/videos/pv31_proverbios_31_reel.mp4",
+      "posterAsset": "assets/media/pv_31/pv31_proverbios_31_post.jpg",
+      "mediaHint": "Uma mulher trabalhando ao amanhecer, tecendo com uma lamparina acesa, enquanto os filhos e o marido a olham com admiração; ao lado, uma rainha-mãe aconselha o jovem rei.",
+      "durationLabel": "0:37",
+      "likes": 761,
+      "caption": "A minha mãe me ensinou: a mulher que teme o Senhor vale mais que joias.",
+      "subtitle": "“Se você encontrar uma esposa fiel e dedicada, achou um tesouro” — Pv 31.10",
+      "ref": "Pv 31.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

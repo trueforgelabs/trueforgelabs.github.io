@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "hebreus3": {
+      "word": "Hoje, se vocês ouvirem a sua voz",
+      "characterId": "irmaos_fe",
+      "question": "Qual era o perigo dos irmãos?",
+      "characterAnswer": "Nós corríamos o risco de nos cansar e voltar atrás, como o povo que viu as obras de Deus por quarenta anos e mesmo assim não confiou. Por isso precisávamos nos animar uns aos outros a cada dia.",
+      "appNote": "3.7–11 cita o Salmo 95, sobre a rebelião de Israel no deserto.",
+      "ref": "Hb 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "hb_03",
+      "title": "Hoje, Se Ouvirem a Sua Voz",
+      "ref": "Hb 3.1–19",
+      "state": "playable",
+      "description": "Jesus foi fiel a Deus, como Moisés também foi na casa de Deus; mas Moisés era servo, e Cristo é o Filho responsável pela casa. O Salmo lembra o povo que endureceu o coração no deserto durante quarenta anos e não entrou no descanso. Por isso os irmãos devem se animar uns aos outros todos os dias, enquanto se diz hoje.",
+      "avatars": [
+        "irmaos_fe",
+        "jesus",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "hb_03": [
+      {
+        "id": "st-hb03-1",
+        "characterId": "irmaos_fe",
+        "time": "Todos os Dias",
+        "image": "assets/media/hb_03/hb03_hebreus_3_post.jpg",
+        "mediaHint": "Um caminho de deserto pedregoso ao entardecer, com marcas de um antigo acampamento abandonado.",
+        "ref": "Hb 3.1–19 · ONBV",
+        "caption": "Nós nos lembramos do povo no deserto."
+      }
+    ]
+  },
+  "postsByEra": {
+    "hb_03": [
+      {
+        "id": "post-hb03-hebreus-3",
+        "type": "image",
+        "characterId": "irmaos_fe",
+        "time": "Todos os Dias",
+        "ref": "Hb 3.1–19 · ONBV",
+        "badge": "Hebreus 3 · A Comunidade · Moisés e o Filho",
+        "image": "assets/media/hb_03/hb03_hebreus_3_post.jpg",
+        "mediaHint": "Um caminho de deserto pedregoso ao entardecer, com marcas de um antigo acampamento abandonado.",
+        "featuredCharacters": [
+          "irmaos_fe"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nossos antepassados saíram do Egito e endureceram o coração no deserto. Por isso nós repetíamos uns aos outros: "
+          },
+          {
+            "type": "term",
+            "key": "hebreus3",
+            "value": "Hoje, se vocês ouvirem a sua voz"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "hb-03-1-19",
+          "ref": "Hebreus 3.1–19",
+          "book": "hb",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/HEB.3.NVI"
+        },
+        "contextNote": "Moisés foi fiel como servo na casa de Deus; Cristo é fiel como Filho, responsável pela casa (3.5–6).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-hb03-1",
+      "eraId": "hb_03",
+      "seriesTitle": "Hebreus · O Filho Superior",
+      "nextLabel": "Ir para Hb 4",
+      "nextReelId": "reel-hb04-1",
+      "characterId": "irmaos_fe",
+      "videoAsset": "assets/media/hb_03/videos/hb03_hebreus_3_reel.mp4",
+      "posterAsset": "assets/media/hb_03/hb03_hebreus_3_post.jpg",
+      "mediaHint": "Um caminho de deserto pedregoso ao entardecer, com marcas de um antigo acampamento abandonado.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Nós ouvimos: não permitam que o coração de vocês se endureça.",
+      "subtitle": "“Falem diariamente uns com os outros a respeito destas coisas durante o dia de hoje” — Hb 3.13",
+      "ref": "Hb 3.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

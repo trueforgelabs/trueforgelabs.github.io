@@ -1,0 +1,126 @@
+{
+  "characters": {
+    "bartimeu": {
+      "id": "bartimeu",
+      "name": "Bartimeu, filho de Timeu",
+      "handle": "@bartimeu.de.jerico",
+      "avatar": "assets/characters/bartimeu/avatar.jpg",
+      "sheetAsset": "assets/characters/bartimeu/sheet.jpg",
+      "status": "Eu quero ver!",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mc_10",
+      "bio": "Mendigo cego na saída de Jericó. Quando soube que Jesus de Nazaré passava, gritei mais alto do que todos que mandavam eu me calar. Joguei a capa e saí enxergando.",
+      "lineage": "Filho de Timeu · Jericó"
+    },
+    "timeu": {
+      "id": "timeu",
+      "name": "Timeu",
+      "handle": "@timeu.jerico",
+      "avatar": "assets/characters/timeu/avatar.jpg",
+      "sheetAsset": "assets/characters/timeu/sheet.jpg",
+      "status": "Pai de Bartimeu · Mc 10",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mc_10",
+      "bio": "Pai de Bartimeu, o mendigo cego curado por Jesus à saída de Jericó.",
+      "lineage": "Pai de Bartimeu · Jericó (Mc 10.46)"
+    }
+  },
+  "terms": {
+    "marcos10": {
+      "word": "eu quero ver!",
+      "characterId": "bartimeu",
+      "question": "Por que Bartimeu jogou a capa?",
+      "characterAnswer": "Porque a capa era tudo o que eu tinha, onde eu recebia as esmolas. Eu não precisava mais dela. Quando abri os olhos, a primeira coisa que fiz foi segui-lo pela estrada.",
+      "appNote": "Bartimeu quer dizer filho de Timeu. Ele chama Jesus de Filho de Davi, um título do Messias, logo antes da entrada em Jerusalém. 10.45 resume a missão de Jesus.",
+      "ref": "Mc 10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_10",
+      "title": "Eu Quero Ver!",
+      "ref": "Mc 10.1–52",
+      "state": "playable",
+      "description": "Jesus ensina sobre o casamento, abençoa as crianças e ama o homem rico que vai embora triste. Anuncia pela terceira vez a sua morte. Tiago e João pedem os lugares de honra, e ele diz que o Filho do Homem veio para servir e dar a vida. Na saída de Jericó, o cego Bartimeu grita: Jesus, Filho de Davi, tenha misericórdia de mim! Ele joga a capa, recebe a vista e segue Jesus.",
+      "avatars": [
+        "bartimeu",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_10": [
+      {
+        "id": "st-mc10-1",
+        "characterId": "bartimeu",
+        "time": "Na Saída de Jericó",
+        "image": "assets/media/mc_10/mc10_marcos_10_post.jpg",
+        "mediaHint": "Um mendigo cego saltando em pé na beira da estrada de Jericó, com a capa jogada no chão, enquanto a multidão abre caminho.",
+        "ref": "Mc 10.1–52 · ONBV",
+        "caption": "Eu gritei mais alto quando mandaram eu calar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_10": [
+      {
+        "id": "post-mc10-marcos-10",
+        "type": "image",
+        "characterId": "bartimeu",
+        "time": "Na Saída de Jericó",
+        "ref": "Mc 10.1–52 · ONBV",
+        "badge": "Marcos 10 · Jericó · A Capa no Chão",
+        "image": "assets/media/mc_10/mc10_marcos_10_post.jpg",
+        "mediaHint": "Um mendigo cego saltando em pé na beira da estrada de Jericó, com a capa jogada no chão, enquanto a multidão abre caminho.",
+        "featuredCharacters": [
+          "bartimeu"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mandaram eu ficar quieto, mas eu gritei ainda mais. Ele perguntou o que eu queria. Eu respondi: "
+          },
+          {
+            "type": "term",
+            "key": "marcos10",
+            "value": "eu quero ver!"
+          }
+        ],
+        "verse": {
+          "id": "mc-10-1-52",
+          "ref": "Marcos 10.1–52",
+          "book": "mc",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 52,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.10.NVI"
+        },
+        "contextNote": "O homem rico vai embora triste com os seus bens; Bartimeu larga a capa e segue.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc10-1",
+      "eraId": "mc_10",
+      "seriesTitle": "Marcos · O Caminho da Cruz",
+      "nextLabel": "Ir para Mc 11",
+      "nextReelId": "reel-mc11-1",
+      "characterId": "bartimeu",
+      "videoAsset": "assets/media/mc_10/videos/mc10_marcos_10_reel.mp4",
+      "posterAsset": "assets/media/mc_10/mc10_marcos_10_post.jpg",
+      "mediaHint": "Um mendigo cego saltando em pé na beira da estrada de Jericó, com a capa jogada no chão, enquanto a multidão abre caminho.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Eu gritei: Jesus, Filho de Davi, tenha misericórdia de mim!",
+      "subtitle": "“Vá! A sua fé curou você” — Mc 10.52",
+      "ref": "Mc 10.1–52 · ONBV",
+      "comments": []
+    }
+  ]
+}

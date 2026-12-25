@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "marcos8": {
+      "word": "O Senhor é o Cristo",
+      "characterId": "pedro",
+      "question": "Por que Pedro foi repreendido?",
+      "characterAnswer": "Porque eu queria um Cristo sem cruz. Eu falei pensando como homem. Ele me mostrou que segui-lo é tomar a cruz, não fugir dela.",
+      "appNote": "A cura do cego em duas etapas (8.22–26) vem logo antes de Pedro começar a enxergar quem Jesus é. 8.31 é o primeiro dos três anúncios da paixão em Marcos.",
+      "ref": "Mc 8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_08",
+      "title": "Quem Vocês Dizem que Eu Sou?",
+      "ref": "Mc 8.1–38",
+      "state": "playable",
+      "description": "Jesus alimenta quatro mil pessoas, avisa sobre o fermento dos fariseus e de Herodes e cura um cego de Betsaida em duas etapas. Perto de Cesareia de Filipe, pergunta: quem vocês dizem que eu sou? Pedro responde: o Senhor é o Cristo. Então Jesus começa a ensinar que o Filho do Homem vai sofrer, morrer e ressuscitar. Pedro o repreende e é repreendido. Quem quiser segui-lo, tome a sua cruz.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_08": [
+      {
+        "id": "st-mc08-1",
+        "characterId": "pedro",
+        "time": "Em Cesareia de Filipe",
+        "image": "assets/media/mc_08/mc08_marcos_8_post.jpg",
+        "mediaHint": "Discípulos parados numa estrada de pedras perto de Cesareia de Filipe, enquanto Pedro responde de pé diante de Jesus.",
+        "ref": "Mc 8.1–38 · ONBV",
+        "caption": "Eu acertei e errei no mesmo dia."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_08": [
+      {
+        "id": "post-mc08-marcos-8",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Em Cesareia de Filipe",
+        "ref": "Mc 8.1–38 · ONBV",
+        "badge": "Marcos 8 · Cesareia de Filipe · A Cruz",
+        "image": "assets/media/mc_08/mc08_marcos_8_post.jpg",
+        "mediaHint": "Discípulos parados numa estrada de pedras perto de Cesareia de Filipe, enquanto Pedro responde de pé diante de Jesus.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele perguntou quem nós achávamos que ele era. Eu respondi: "
+          },
+          {
+            "type": "term",
+            "key": "marcos8",
+            "value": "O Senhor é o Cristo"
+          },
+          {
+            "type": "text",
+            "value": ". Minutos depois, eu quis impedir a cruz."
+          }
+        ],
+        "verse": {
+          "id": "mc-08-1-38",
+          "ref": "Marcos 8.1–38",
+          "book": "mc",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.8.NVI"
+        },
+        "contextNote": "O capítulo 8 é o ponto central de Marcos: daí em diante, o caminho leva a Jerusalém.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc08-1",
+      "eraId": "mc_08",
+      "seriesTitle": "Marcos · O Servo na Galileia",
+      "nextLabel": "Ir para Mc 9",
+      "nextReelId": "reel-mc09-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mc_08/videos/mc08_marcos_8_reel.mp4",
+      "posterAsset": "assets/media/mc_08/mc08_marcos_8_post.jpg",
+      "mediaHint": "Discípulos parados numa estrada de pedras perto de Cesareia de Filipe, enquanto Pedro responde de pé diante de Jesus.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Eu disse a ele: o Senhor é o Cristo.",
+      "subtitle": "“qual é o proveito que um homem tira se ele ganhar o mundo inteiro e perder a sua alma?” — Mc 8.36",
+      "ref": "Mc 8.1–38 · ONBV",
+      "comments": []
+    }
+  ]
+}

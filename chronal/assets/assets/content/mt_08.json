@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "mateus8": {
+      "word": "Quem é este",
+      "characterId": "pedro",
+      "question": "Quem é este homem?",
+      "characterAnswer": "Essa pergunta ficou na minha cabeça. Eu vi ele curar com um toque, curar de longe com uma palavra e calar o vento. Nenhum homem faz isso.",
+      "appNote": "O capitão romano comandava cem soldados. Tocar um leproso tornava a pessoa impura pela lei (Lv 13.45–46), mas aqui é a pureza de Jesus que passa para o doente.",
+      "ref": "Mt 8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_08",
+      "title": "Até o Vento Obedece",
+      "ref": "Mt 8.1–34",
+      "state": "playable",
+      "description": "Descendo do monte, Jesus toca e cura um leproso. Em Cafarnaum, um capitão romano pede a cura do seu servo e diz que basta uma palavra; Jesus se admira da sua fé. Na casa de Pedro, cura a sogra com febre. No mar, uma tempestade enche o barco enquanto ele dorme; ele repreende o vento e as ondas, e tudo se acalma. Na terra dos gadarenos, liberta dois homens endemoninhados.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_08": [
+      {
+        "id": "st-mt08-1",
+        "characterId": "pedro",
+        "time": "No Barco",
+        "image": "assets/media/mt_08/mt08_mateus_8_post.jpg",
+        "mediaHint": "Um barco de pesca no meio de uma tempestade no mar da Galileia, com discípulos apavorados e um homem de pé erguendo a mão sobre as ondas.",
+        "ref": "Mt 8.1–34 · ONBV",
+        "caption": "Eu vi o mar obedecer."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_08": [
+      {
+        "id": "post-mt08-mateus-8",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Barco",
+        "ref": "Mt 8.1–34 · ONBV",
+        "badge": "Mateus 8 · Mar da Galileia · A Tempestade",
+        "image": "assets/media/mt_08/mt08_mateus_8_post.jpg",
+        "mediaHint": "Um barco de pesca no meio de uma tempestade no mar da Galileia, com discípulos apavorados e um homem de pé erguendo a mão sobre as ondas.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A minha sogra tinha sido curada naquela semana. Depois, no barco, o mar quase nos afundou, e ele dormia. Nós perguntamos: "
+          },
+          {
+            "type": "term",
+            "key": "mateus8",
+            "value": "Quem é este"
+          }
+        ],
+        "verse": {
+          "id": "mt-08-1-34",
+          "ref": "Mateus 8.1–34",
+          "book": "mt",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.8.NVI"
+        },
+        "contextNote": "Os capítulos 8 e 9 reúnem dez milagres que mostram a autoridade de Jesus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt08-1",
+      "eraId": "mt_08",
+      "seriesTitle": "Mateus · O Reino na Galileia",
+      "nextLabel": "Ir para Mt 9",
+      "nextReelId": "reel-mt09-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mt_08/videos/mt08_mateus_8_reel.mp4",
+      "posterAsset": "assets/media/mt_08/mt08_mateus_8_post.jpg",
+      "mediaHint": "Um barco de pesca no meio de uma tempestade no mar da Galileia, com discípulos apavorados e um homem de pé erguendo a mão sobre as ondas.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Eu vi até os ventos e o mar obedecerem a ele.",
+      "subtitle": "“que até mesmo os ventos e o mar lhe obedecem?” — Mt 8.27",
+      "ref": "Mt 8.1–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

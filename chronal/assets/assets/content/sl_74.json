@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo74": {
+      "word": "Incendiaram o seu templo",
+      "characterId": "asafe",
+      "question": "Como cantar diante do templo destruído?",
+      "characterAnswer": "Lembrando quem Deus é. O templo caiu, mas o Rei que dividiu o mar continuava no trono. Nós clamamos a ele que se lembrasse da sua aliança.",
+      "appNote": "O Sl 74 descreve a destruição do templo, provavelmente pelos babilônios em 586 a.C. (2 Rs 25.9), escrito por um cantor da família de Asafe.",
+      "ref": "Sl 74 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_74",
+      "title": "O Santuário em Ruínas",
+      "ref": "Sl 74.1–23",
+      "state": "playable",
+      "description": "Os inimigos invadiram o santuário, quebraram tudo a machado e o incendiaram. Não há mais profetas, e ninguém sabe até quando. O salmista lembra que Deus é rei desde a antiguidade, dividiu o mar e criou o dia e a noite, e pede que ele se lembre da sua aliança.",
+      "avatars": [
+        "asafe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_74": [
+      {
+        "id": "st-sl74-1",
+        "characterId": "asafe",
+        "time": "Depois do Incêndio",
+        "image": "assets/media/sl_74/sl74_salmo_74_post.jpg",
+        "mediaHint": "As ruínas do templo de Jerusalém ainda fumegando, com portas entalhadas quebradas no chão e um cantor sentado entre os escombros.",
+        "ref": "Sl 74.1–23 · ONBV",
+        "caption": "Nós vimos os inimigos destruírem com machados os entalhes do santuário."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_74": [
+      {
+        "id": "post-sl74-salmo-74",
+        "type": "image",
+        "characterId": "asafe",
+        "time": "Depois do Incêndio",
+        "ref": "Sl 74.1–23 · ONBV",
+        "badge": "Salmos 74 · Salmo de Asafe · Lembra-te da Aliança",
+        "image": "assets/media/sl_74/sl74_salmo_74_post.jpg",
+        "mediaHint": "As ruínas do templo de Jerusalém ainda fumegando, com portas entalhadas quebradas no chão e um cantor sentado entre os escombros.",
+        "featuredCharacters": [
+          "asafe"
+        ],
+        "likes": 1038,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo74",
+            "value": "Incendiaram o seu templo"
+          },
+          {
+            "type": "text",
+            "value": "; profanaram o lugar da sua habitação. Não há mais sinais nem profetas. Até quando, ó Deus? Mas Deus é o meu rei desde o começo: ele dividiu o mar e fez a luz e o sol. Lembre-se da sua aliança!"
+          }
+        ],
+        "verse": {
+          "id": "sl-74-1-23",
+          "ref": "Salmos 74.1–23",
+          "book": "sl",
+          "chapter": 74,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.74.NVI"
+        },
+        "contextNote": "O salmista pede: 'Lembre-se do seu povo' e da aliança (Sl 74.2, 20).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl74-1",
+      "eraId": "sl_74",
+      "seriesTitle": "Salmos · Terceiro Livro",
+      "nextLabel": "Ir para Sl 75",
+      "nextReelId": "reel-sl75-1",
+      "characterId": "asafe",
+      "videoAsset": "assets/media/sl_74/videos/sl74_salmo_74_reel.mp4",
+      "posterAsset": "assets/media/sl_74/sl74_salmo_74_post.jpg",
+      "mediaHint": "As ruínas do templo de Jerusalém ainda fumegando, com portas entalhadas quebradas no chão e um cantor sentado entre os escombros.",
+      "durationLabel": "0:32",
+      "likes": 724,
+      "caption": "Nós vimos o santuário queimar. E lembramos que Deus é rei desde o começo.",
+      "subtitle": "“Incendiaram o seu templo” — Sl 74.7",
+      "ref": "Sl 74.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

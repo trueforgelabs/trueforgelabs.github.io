@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "temorDeDeus": {
+      "word": "Vocês deveriam andar no temor do nosso Deus",
+      "characterId": "neemias",
+      "question": "Por que você abriu mão da comida de governador?",
+      "characterAnswer": "Porque o povo já carregava um peso grande demais. Os governadores antes de mim exigiam pão, vinho e prata. Eu não fiz isso por temor de Deus. Preferi alimentar à minha mesa cento e cinquenta pessoas com o meu próprio dinheiro.",
+      "appNote": "A Lei proibia cobrar juros dos irmãos pobres (Êx 22.25; Lv 25.35–37). Neemias governou de 445 a 433 a.C. (Ne 5.14).",
+      "ref": "Ne 5.6–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ne_05",
+      "title": "Somos Irmãos Deles",
+      "ref": "Ne 5.1–19",
+      "state": "playable",
+      "description": "Há um grande clamor do povo: famílias hipotecam campos e vendem filhos como escravos para pagar dívidas e impostos aos próprios irmãos judeus. Neemias se indigna, repreende os nobres e os faz devolver terras e juros. Durante doze anos como governador, ele não aceita a comida a que tinha direito, para não pesar sobre o povo.",
+      "avatars": [
+        "neemias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ne_05": [
+      {
+        "id": "st-ne05-1",
+        "characterId": "neemias",
+        "time": "Assembleia em Jerusalém · Dívidas e Juros",
+        "image": "assets/media/ne_05/ne05_clamor_do_povo_post.jpg",
+        "mediaHint": "Neemias diante de uma assembleia, sacudindo a faixa do seu manto, enquanto nobres de cabeça baixa devolvem documentos de terras a famílias pobres.",
+        "ref": "Ne 5.1–19 · ONBV",
+        "caption": "Houve um grande clamor de homens e mulheres contra os seus irmãos judeus: estamos vendendo os nossos filhos como escravos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ne_05": [
+      {
+        "id": "post-ne05-clamor-do-povo",
+        "type": "image",
+        "characterId": "neemias",
+        "time": "Assembleia em Jerusalém · Dívidas e Juros",
+        "ref": "Ne 5.1–19 · ONBV",
+        "badge": "Neemias 5 · Jerusalém · Justiça entre Irmãos",
+        "image": "assets/media/ne_05/ne05_clamor_do_povo_post.jpg",
+        "mediaHint": "Neemias diante de uma assembleia, sacudindo a faixa do seu manto, enquanto nobres de cabeça baixa devolvem documentos de terras a famílias pobres.",
+        "featuredCharacters": [
+          "neemias"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fiquei muito irado. Chamei os nobres: vocês cobram juros dos seus próprios irmãos! "
+          },
+          {
+            "type": "term",
+            "key": "temorDeDeus",
+            "value": "Vocês deveriam andar no temor do nosso Deus"
+          },
+          {
+            "type": "text",
+            "value": ", por causa das nações inimigas que zombam de nós. Eles devolveram os campos, as vinhas e os juros. Sacudi a faixa do meu manto: assim Deus sacuda quem não cumprir essa promessa!"
+          }
+        ],
+        "verse": {
+          "id": "ne-05-1-19",
+          "ref": "Neemias 5.1–19",
+          "book": "ne",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NEH.5.NVI"
+        },
+        "contextNote": "Neemias encerra com uma oração: ó meu Deus, lembra-te de mim para o meu bem, por tudo o que fiz por este povo (Ne 5.19).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ne05-1",
+      "eraId": "ne_05",
+      "seriesTitle": "Neemias · Os Muros",
+      "nextLabel": "Ir para Ne 6",
+      "nextReelId": "reel-ne06-1",
+      "characterId": "neemias",
+      "videoAsset": "assets/media/ne_05/videos/ne05_clamor_do_povo_reel.mp4",
+      "posterAsset": "assets/media/ne_05/ne05_clamor_do_povo_post.jpg",
+      "mediaHint": "Neemias diante de uma assembleia, sacudindo a faixa do seu manto, enquanto nobres de cabeça baixa devolvem documentos de terras a famílias pobres.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Somos irmãos deles, e nossos filhos estão sendo vendidos como escravos!",
+      "subtitle": "“vocês deveriam andar no temor de nosso Deus” — Ne 5.9",
+      "ref": "Ne 5.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "banqueteInimigos": {
+      "word": "servir um banquete aos inimigos",
+      "characterId": "eliseu",
+      "question": "Por que você mandou alimentar o exército inimigo?",
+      "characterAnswer": "Porque não foram capturados pela espada do rei, mas pelo Senhor. Dei pão e água e os mandei de volta ao seu senhor. Depois disso, os bandos sírios pararam de invadir a terra de Israel.",
+      "appNote": "O ferro do machado flutua (6.6) porque era emprestado e caro. O cerco que vem depois (6.24–33) leva Samaria a vender cabeça de jumento por oitenta peças de prata.",
+      "ref": "2 Rs 6.21–23 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_06",
+      "title": "Os Montes Cheios de Cavalos de Fogo",
+      "ref": "2 Rs 6.1–33",
+      "state": "playable",
+      "description": "O machado emprestado cai no Jordão e o ferro flutua. Eliseu revela ao rei de Israel os planos do rei da Síria, que manda um exército cercar Dotã. O servo de Eliseu se apavora, mas seus olhos se abrem para ver carros de fogo. Os sírios ficam cegos, são levados a Samaria, alimentados e libertados. Depois, Ben-Hadade cerca Samaria, e a fome chega ao extremo.",
+      "avatars": [
+        "eliseu"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_06": [
+      {
+        "id": "st-2rs06-1",
+        "characterId": "eliseu",
+        "time": "Dotã · Amanhecer do Cerco",
+        "image": "assets/media/2rs_06/2rs06_cavalos_de_fogo_post.jpg",
+        "mediaHint": "Eliseu e seu jovem servo nas muralhas de Dotã ao amanhecer, cercados por soldados sírios, enquanto as colinas ao redor brilham cobertas de cavalos e carros de fogo.",
+        "ref": "2 Rs 6.1–33 · ONBV",
+        "caption": "Meu ajudante acordou cedo e viu a cidade cercada de cavalos e carros: ai, meu senhor! O que faremos?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_06": [
+      {
+        "id": "post-2rs06-cavalos-de-fogo",
+        "type": "image",
+        "characterId": "eliseu",
+        "time": "Dotã · Amanhecer do Cerco",
+        "ref": "2 Rs 6.1–33 · ONBV",
+        "badge": "2 Reis 6 · Dotã · Mais São os que Estão Conosco",
+        "image": "assets/media/2rs_06/2rs06_cavalos_de_fogo_post.jpg",
+        "mediaHint": "Eliseu e seu jovem servo nas muralhas de Dotã ao amanhecer, cercados por soldados sírios, enquanto as colinas ao redor brilham cobertas de cavalos e carros de fogo.",
+        "featuredCharacters": [
+          "eliseu"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Não tenha medo: aqueles que estão conosco são mais numerosos do que eles. Orei: Senhor, abre os olhos dele! E ele viu os montes cheios de cavalos e carros de fogo ao meu redor. Depois pedi que os sírios ficassem cegos e os levei até Samaria. O rei quis matá-los, mas mandei "
+          },
+          {
+            "type": "term",
+            "key": "banqueteInimigos",
+            "value": "servir um banquete aos inimigos"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2rs-06-1-33",
+          "ref": "2 Reis 6.1–33",
+          "book": "2rs",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.6.NVI"
+        },
+        "contextNote": "O rei de Israel culpa Eliseu pela fome e jura matá-lo; a resposta de Deus vem no capítulo seguinte (2 Rs 6.31–7.2).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs06-1",
+      "eraId": "2rs_06",
+      "seriesTitle": "2 Reis · Os Milagres de Eliseu",
+      "nextLabel": "Ir para 2 Rs 7",
+      "nextReelId": "reel-2rs07-1",
+      "characterId": "eliseu",
+      "videoAsset": "assets/media/2rs_06/videos/2rs06_cavalos_de_fogo_reel.mp4",
+      "posterAsset": "assets/media/2rs_06/2rs06_cavalos_de_fogo_post.jpg",
+      "mediaHint": "Eliseu e seu jovem servo nas muralhas de Dotã ao amanhecer, cercados por soldados sírios, enquanto as colinas ao redor brilham cobertas de cavalos e carros de fogo.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Abre os olhos dele, Senhor! E os montes estavam cheios de cavalos de fogo.",
+      "subtitle": "“Aqueles que estão conosco são muito maiores e muito mais fortes do que eles” — 2 Rs 6.16",
+      "ref": "2 Rs 6.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

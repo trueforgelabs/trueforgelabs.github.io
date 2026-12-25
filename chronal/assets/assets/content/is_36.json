@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "isaias36": {
+      "word": "o povo ficou em silêncio",
+      "characterId": "senaqueribe",
+      "question": "Por que ninguém respondeu?",
+      "characterAnswer": "Porque Ezequias mandou ficar calado. Eu queria que eles discutissem e duvidassem. O silêncio deles foi a resposta mais forte que eu recebi.",
+      "appNote": "Os capítulos 36–39 repetem, com pequenas diferenças, 2 Rs 18.13–20.19. Os anais de Senaqueribe dizem que ele prendeu Ezequias em Jerusalém como um pássaro numa gaiola, mas não dizem que tomou a cidade.",
+      "ref": "Is 36 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "is_36",
+      "title": "O Comandante Assírio",
+      "ref": "Is 36.1–22",
+      "state": "playable",
+      "description": "No décimo quarto ano de Ezequias, Senaqueribe, rei da Assíria, toma as cidades fortificadas de Judá e manda o seu comandante a Jerusalém. Junto ao aqueduto, ele zomba em hebraico para o povo ouvir: em quem vocês confiam? Nenhum deus salvou os outros povos. O povo fica em silêncio, como o rei mandou.",
+      "avatars": [
+        "senaqueribe",
+        "ezequias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "is_36": [
+      {
+        "id": "st-is36-1",
+        "characterId": "senaqueribe",
+        "time": "Às Portas de Jerusalém",
+        "image": "assets/media/is_36/is36_isaias_36_post.jpg",
+        "mediaHint": "Um comandante assírio gritando junto ao muro de Jerusalém, enquanto o povo, de pé no alto da muralha, guarda silêncio.",
+        "ref": "Is 36.1–22 · ONBV",
+        "caption": "Eu mandei o meu comandante perguntar a Ezequias em quem ele confiava."
+      }
+    ]
+  },
+  "postsByEra": {
+    "is_36": [
+      {
+        "id": "post-is36-isaias-36",
+        "type": "image",
+        "characterId": "senaqueribe",
+        "time": "Às Portas de Jerusalém",
+        "ref": "Is 36.1–22 · ONBV",
+        "badge": "Isaías 36 · Jerusalém · O Desafio da Assíria",
+        "image": "assets/media/is_36/is36_isaias_36_post.jpg",
+        "mediaHint": "Um comandante assírio gritando junto ao muro de Jerusalém, enquanto o povo, de pé no alto da muralha, guarda silêncio.",
+        "featuredCharacters": [
+          "senaqueribe"
+        ],
+        "likes": 832,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu tomei todas as cidades fortes de Judá. O meu comandante falou ao povo de Ezequias: em que vocês estão baseando a sua confiança? Nenhum deus salvou as nações da minha mão. Mas "
+          },
+          {
+            "type": "term",
+            "key": "isaias36",
+            "value": "o povo ficou em silêncio"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "is-36-1-22",
+          "ref": "Isaías 36.1–22",
+          "book": "is",
+          "chapter": 36,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ISA.36.NVI"
+        },
+        "contextNote": "O comandante fala no mesmo lugar onde Isaías encontrou Acaz (7.3): o aqueduto do açude Superior.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-is36-1",
+      "eraId": "is_36",
+      "seriesTitle": "Isaías · Ezequias e a Assíria",
+      "nextLabel": "Ir para Is 37",
+      "nextReelId": "reel-is37-1",
+      "characterId": "senaqueribe",
+      "videoAsset": "assets/media/is_36/videos/is36_isaias_36_reel.mp4",
+      "posterAsset": "assets/media/is_36/is36_isaias_36_post.jpg",
+      "mediaHint": "Um comandante assírio gritando junto ao muro de Jerusalém, enquanto o povo, de pé no alto da muralha, guarda silêncio.",
+      "durationLabel": "0:34",
+      "likes": 966,
+      "caption": "Eu zombei de Jerusalém, e o povo ficou em silêncio.",
+      "subtitle": "“o povo ficou em silêncio” — Is 36.21",
+      "ref": "Is 36.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

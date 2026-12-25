@@ -1,0 +1,117 @@
+{
+  "characters": {},
+  "terms": {
+    "enigma": {
+      "word": "enigma",
+      "characterId": "sansao",
+      "question": "Era justo propor um enigma que só você poderia resolver?",
+      "characterAnswer": "Confesso que eu queria ganhar trinta camisas e trinta trajes de festa sem perder nada. Ninguém sabia do leão nem do mel — nem meus pais! Mas a brincadeira virou ameaça de morte contra a família da minha noiva e acabou em sangue em Ascalom.",
+      "appNote": "Ao tirar mel de um cadáver, Sansão toca algo morto, contrariando o espírito do voto de nazireu (Nm 6.6), e esconde isso dos pais (Jz 14.9).",
+      "ref": "Jz 14.12–18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_14",
+      "title": "O Enigma do Leão",
+      "ref": "Jz 14.1–20",
+      "state": "playable",
+      "description": "Sansão quer se casar com uma filistéia de Timna, rasga um leão com as mãos e depois encontra mel em seu cadáver. Na festa de casamento propõe um enigma aos trinta convidados, que arrancam a resposta por meio da noiva. Sansão paga a aposta matando trinta homens em Ascalom.",
+      "avatars": [
+        "sansao",
+        "manoa"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_14": [
+      {
+        "id": "st-jz14-1",
+        "characterId": "sansao",
+        "time": "Vinhas de Timna · A Caminho do Casamento",
+        "image": "assets/media/jz_14/jz14_enigma_leao_post.jpg",
+        "mediaHint": "Sansão de longas tranças retirando mel de um enxame de abelhas dentro da carcaça de um leão nas vinhas de Timna, com o sol forte do meio-dia.",
+        "ref": "Jz 14.1–20 · ONBV",
+        "caption": "Um leão novo veio rugindo contra mim nas vinhas de Timna, e o Espírito do Senhor me deu força para rasgá-lo com as mãos. Dias depois, havia um enxame de abelhas com mel no cadáver."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_14": [
+      {
+        "id": "post-jz14-enigma-leao",
+        "type": "image",
+        "characterId": "sansao",
+        "time": "Vinhas de Timna · A Caminho do Casamento",
+        "ref": "Jz 14.1–20 · ONBV",
+        "badge": "Juízes 14 · Timna · Do Forte Saiu Doçura",
+        "image": "assets/media/jz_14/jz14_enigma_leao_post.jpg",
+        "mediaHint": "Sansão de longas tranças retirando mel de um enxame de abelhas dentro da carcaça de um leão nas vinhas de Timna, com o sol forte do meio-dia.",
+        "featuredCharacters": [
+          "sansao",
+          "manoa"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na festa do casamento lancei um "
+          },
+          {
+            "type": "term",
+            "key": "enigma",
+            "value": "enigma"
+          },
+          {
+            "type": "text",
+            "value": " aos trinta convidados filisteus: do comedor saiu comida, e do forte saiu doçura. Eles pressionaram a minha noiva até ela arrancar a resposta de mim. Se não tivessem arado com a minha novilha, nunca teriam descoberto!"
+          }
+        ],
+        "verse": {
+          "id": "jz-14-1-20",
+          "ref": "Juízes 14.1–20",
+          "book": "jz",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.14.NVI"
+        },
+        "contextNote": "O texto observa que o desejo de Sansão por uma filisteia 'vinha do Senhor', que buscava ocasião contra os filisteus (Jz 14.4) — Deus age apesar das escolhas imperfeitas do seu juiz.",
+        "comments": [
+          {
+            "characterId": "manoa",
+            "role": "Pai de Sansão",
+            "text": "Meu filho, não há mulher entre as filhas dos seus parentes, em todo o nosso povo, para você ir buscar esposa entre os filisteus?",
+            "replies": [
+              {
+                "characterId": "sansao",
+                "role": "Nazireu de Dã",
+                "text": "Pai, pegue essa para mim, porque é dela que eu gosto!"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz14-1",
+      "eraId": "jz_14",
+      "seriesTitle": "Tempo dos Juízes · A Saga de Sansão",
+      "nextLabel": "Ir para Jz 15",
+      "nextReelId": "reel-jz15-1",
+      "characterId": "sansao",
+      "videoAsset": "assets/media/jz_14/videos/jz14_enigma_leao_reel.mp4",
+      "posterAsset": "assets/media/jz_14/jz14_enigma_leao_post.jpg",
+      "mediaHint": "Sansão de longas tranças retirando mel de um enxame de abelhas dentro da carcaça de um leão nas vinhas de Timna, com o sol forte do meio-dia.",
+      "durationLabel": "0:36",
+      "likes": 1264,
+      "caption": "Do comedor saiu comida, e do forte saiu doçura. Quem decifra?",
+      "subtitle": "“Do comedor saiu comida, e do forte saiu doçura” — Jz 14.14",
+      "ref": "Jz 14.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

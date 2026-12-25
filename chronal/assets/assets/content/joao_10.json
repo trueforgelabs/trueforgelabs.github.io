@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "joao10": {
+      "word": "O bom Pastor dá a sua vida pelas ovelhas",
+      "characterId": "joao_apostolo",
+      "question": "Qual a diferença entre o pastor e o empregado?",
+      "characterAnswer": "O empregado foge quando vê o lobo, porque as ovelhas não são dele. Eu vi o pastor ficar. Ele disse que daria a vida por nós, e depois eu vi que estava falando sério.",
+      "appNote": "A Festa da Dedicação, no inverno (10.22), lembrava a nova consagração do templo no tempo dos macabeus.",
+      "ref": "Jo 10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_10",
+      "title": "O Bom Pastor",
+      "ref": "Jo 10.1–42",
+      "state": "playable",
+      "description": "Jesus fala do pastor que entra pela porta, chama as ovelhas pelo nome, e elas conhecem a sua voz. Eu sou o bom Pastor; o bom Pastor dá a sua vida pelas ovelhas. Ninguém poderá arrancá-las da sua mão. Na Festa da Dedicação, no inverno, perguntam se ele é o Cristo, e ele diz: eu e o Pai somos um. Querem apedrejá-lo, e ele se retira para o outro lado do Jordão, onde muitos creem.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_10": [
+      {
+        "id": "st-joao10-1",
+        "characterId": "joao_apostolo",
+        "time": "No Pórtico de Salomão",
+        "image": "assets/media/joao_10/joao10_joao_10_post.jpg",
+        "mediaHint": "Um pastor à porta de um curral de pedra chamando ovelhas que saem uma a uma, numa colina da Judeia ao amanhecer.",
+        "ref": "Jo 10.1–42 · ONBV",
+        "caption": "Eu reconheci a voz do pastor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_10": [
+      {
+        "id": "post-joao10-joao-10",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "No Pórtico de Salomão",
+        "ref": "Jo 10.1–42 · ONBV",
+        "badge": "João 10 · Jerusalém · Festa da Dedicação",
+        "image": "assets/media/joao_10/joao10_joao_10_post.jpg",
+        "mediaHint": "Um pastor à porta de um curral de pedra chamando ovelhas que saem uma a uma, numa colina da Judeia ao amanhecer.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu ouvi ele falar das ovelhas que conhecem a voz do pastor. Depois disse: "
+          },
+          {
+            "type": "term",
+            "key": "joao10",
+            "value": "O bom Pastor dá a sua vida pelas ovelhas"
+          }
+        ],
+        "verse": {
+          "id": "joao-10-1-42",
+          "ref": "João 10.1–42",
+          "book": "joao",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 42,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.10.NVI"
+        },
+        "contextNote": "10.30 traz uma das afirmações mais fortes: eu e o Pai somos um.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao10-1",
+      "eraId": "joao_10",
+      "seriesTitle": "João · A Luz do Mundo",
+      "nextLabel": "Ir para Jo 11",
+      "nextReelId": "reel-joao11-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/joao_10/videos/joao10_joao_10_reel.mp4",
+      "posterAsset": "assets/media/joao_10/joao10_joao_10_post.jpg",
+      "mediaHint": "Um pastor à porta de um curral de pedra chamando ovelhas que saem uma a uma, numa colina da Judeia ao amanhecer.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Eu ouvi: Eu sou o bom Pastor.",
+      "subtitle": "“Eu vim para que tenham vida, e vida completa” — Jo 10.10",
+      "ref": "Jo 10.1–42 · ONBV",
+      "comments": []
+    }
+  ]
+}

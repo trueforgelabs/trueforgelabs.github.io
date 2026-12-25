@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "profetizarComHarpas": {
+      "word": "profetizava ao som das harpas",
+      "characterId": "asafe",
+      "question": "Como se pode profetizar com instrumentos?",
+      "characterAnswer": "O louvor também é uma forma de anunciar quem Deus é. Quando cantávamos e tocávamos diante dele, as palavras e a música proclamavam a sua grandeza e falavam ao coração do povo.",
+      "appNote": "Jedutum aparece nos títulos dos Sl 39, 62 e 77. Os vinte e quatro turnos de músicos correspondem aos vinte e quatro turnos dos sacerdotes (1 Cr 24–25).",
+      "ref": "1 Cr 25.1–7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_25",
+      "title": "Profetizar com Harpas",
+      "ref": "1 Cr 25.1–31",
+      "state": "playable",
+      "description": "Davi e os chefes separam os filhos de Asafe, Hemã e Jedutum para profetizar com liras, harpas e címbalos. São 288 mestres na música, todos preparados para louvar ao Senhor. Os turnos dos músicos também são definidos por sorteio, sem distinção entre jovens e velhos, mestres e alunos.",
+      "avatars": [
+        "asafe",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_25": [
+      {
+        "id": "st-1cr25-1",
+        "characterId": "asafe",
+        "time": "Casa do Senhor · Turnos de Louvor",
+        "image": "assets/media/1cr_25/1cr25_musicos_profetas_post.jpg",
+        "mediaHint": "Músicos levitas de várias idades tocando harpas, liras e címbalos em fileiras, com Asafe regendo e um jovem aprendiz tocando ao lado de um mestre idoso.",
+        "ref": "1 Cr 25.1–31 · ONBV",
+        "caption": "O rei separou os meus filhos, os de Hemã e os de Jedutum para profetizar ao som de liras, harpas e címbalos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_25": [
+      {
+        "id": "post-1cr25-musicos-profetas",
+        "type": "image",
+        "characterId": "asafe",
+        "time": "Casa do Senhor · Turnos de Louvor",
+        "ref": "1 Cr 25.1–31 · ONBV",
+        "badge": "1 Crônicas 25 · Louvor · Duzentos e Oitenta e Oito Mestres",
+        "image": "assets/media/1cr_25/1cr25_musicos_profetas_post.jpg",
+        "mediaHint": "Músicos levitas de várias idades tocando harpas, liras e címbalos em fileiras, com Asafe regendo e um jovem aprendiz tocando ao lado de um mestre idoso.",
+        "featuredCharacters": [
+          "asafe",
+          "davi"
+        ],
+        "likes": 1025,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Meus filhos ficavam sob a minha direção, e eu "
+          },
+          {
+            "type": "term",
+            "key": "profetizarComHarpas",
+            "value": "profetizava ao som das harpas"
+          },
+          {
+            "type": "text",
+            "value": " sob a orientação do rei. Éramos duzentos e oitenta e oito mestres na música. Na hora de dividir os turnos, tiramos a sorte: jovens e velhos, mestres e alunos, todos iguais."
+          }
+        ],
+        "verse": {
+          "id": "1cr-25-1-31",
+          "ref": "1 Crônicas 25.1–31",
+          "book": "1cr",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.25.NVI"
+        },
+        "contextNote": "O sorteio igualava todos: 'sem levar em conta a idade ou importância' (1 Cr 25.8).",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Rei de Israel",
+            "text": "Separem os filhos de Asafe, de Hemã e de Jedutum para o serviço de louvor."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr25-1",
+      "eraId": "1cr_25",
+      "seriesTitle": "1 Crônicas · O Lugar do Templo",
+      "nextLabel": "Ir para 1 Cr 26",
+      "nextReelId": "reel-1cr26-1",
+      "characterId": "asafe",
+      "videoAsset": "assets/media/1cr_25/videos/1cr25_musicos_profetas_reel.mp4",
+      "posterAsset": "assets/media/1cr_25/1cr25_musicos_profetas_post.jpg",
+      "mediaHint": "Músicos levitas de várias idades tocando harpas, liras e címbalos em fileiras, com Asafe regendo e um jovem aprendiz tocando ao lado de um mestre idoso.",
+      "durationLabel": "0:31",
+      "likes": 1115,
+      "caption": "Jovens e velhos, mestres e alunos: todos nós tiramos a sorte para louvar.",
+      "subtitle": "“por sorteio, sem levar em conta a idade ou importância” — 1 Cr 25.8",
+      "ref": "1 Cr 25.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

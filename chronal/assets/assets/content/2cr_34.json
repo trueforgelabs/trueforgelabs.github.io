@@ -1,0 +1,119 @@
+{
+  "characters": {},
+  "terms": {
+    "renoveiAlianca": {
+      "word": "renovamos a aliança com o Senhor",
+      "characterId": "josias",
+      "question": "Você já estava fazendo a reforma. O que mudou quando o livro foi encontrado?",
+      "characterAnswer": "Eu buscava o Senhor, mas sem conhecer tudo o que ele tinha dito. O livro me mostrou o tamanho do nosso afastamento. A reforma deixou de ser só destruir ídolos e virou voltar à aliança.",
+      "appNote": "Crônicas mostra que a reforma começou antes da descoberta do livro (2 Cr 34.3–7), enquanto 2 Rs 22–23 a narra depois. Relato paralelo em 2 Rs 22.",
+      "ref": "2 Cr 34.29–33 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_34",
+      "title": "Ainda Jovem, Buscou a Deus",
+      "ref": "2 Cr 34.1–33",
+      "state": "playable",
+      "description": "Josias começa a reinar aos oito anos. Aos dezesseis, começa a buscar o Deus de Davi; aos vinte, purifica Judá, Jerusalém e até as cidades do norte. No décimo oitavo ano, durante a reforma do templo, Hilquias encontra o Livro da Lei. Josias rasga as vestes, consulta a profetisa Hulda e renova a aliança com todo o povo.",
+      "avatars": [
+        "josias",
+        "hulda"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_34": [
+      {
+        "id": "st-2cr34-1",
+        "characterId": "josias",
+        "time": "Jerusalém · Os Anos da Reforma",
+        "image": "assets/media/2cr_34/2cr34_josias_busca_post.jpg",
+        "mediaHint": "O jovem rei Josias derrubando altares de Baal com seus homens, enquanto ao fundo, no templo em reforma, um sacerdote ergue um rolo antigo encontrado entre o entulho.",
+        "ref": "2 Cr 34.1–33 · ONBV",
+        "caption": "No oitavo ano do meu reinado, ainda jovem, comecei a buscar o Deus de Davi, meu antepassado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_34": [
+      {
+        "id": "post-2cr34-josias-busca",
+        "type": "image",
+        "characterId": "josias",
+        "time": "Jerusalém · Os Anos da Reforma",
+        "ref": "2 Cr 34.1–33 · ONBV",
+        "badge": "2 Crônicas 34 · Judá · Uma Busca que Começou Cedo",
+        "image": "assets/media/2cr_34/2cr34_josias_busca_post.jpg",
+        "mediaHint": "O jovem rei Josias derrubando altares de Baal com seus homens, enquanto ao fundo, no templo em reforma, um sacerdote ergue um rolo antigo encontrado entre o entulho.",
+        "featuredCharacters": [
+          "josias",
+          "hulda"
+        ],
+        "likes": 758,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Aos dezesseis anos comecei a buscar o Senhor; aos vinte, derrubei os altares de Baal e queimei os ossos dos sacerdotes dos ídolos sobre eles. Quando o sacerdote Hilquias encontrou o Livro da Lei, rasguei as vestes. "
+          },
+          {
+            "type": "mention",
+            "characterId": "hulda",
+            "value": "@hulda.profetisa"
+          },
+          {
+            "type": "text",
+            "value": " disse que o Senhor viu o meu coração humilhado. Reuni o povo e "
+          },
+          {
+            "type": "term",
+            "key": "renoveiAlianca",
+            "value": "renovamos a aliança com o Senhor"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2cr-34-1-33",
+          "ref": "2 Crônicas 34.1–33",
+          "book": "2cr",
+          "chapter": 34,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.34.NVI"
+        },
+        "contextNote": "Enquanto Josias viveu, o povo não deixou de seguir o Senhor, o Deus dos seus antepassados (2 Cr 34.33).",
+        "comments": [
+          {
+            "characterId": "hulda",
+            "role": "Profetisa",
+            "text": "Já que você se humilhou diante de Deus quando ouviu as suas palavras, ele ouviu a sua oração."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr34-1",
+      "eraId": "2cr_34",
+      "seriesTitle": "2 Crônicas · Os Últimos Reis",
+      "nextLabel": "Ir para 2 Cr 35",
+      "nextReelId": "reel-2cr35-1",
+      "characterId": "josias",
+      "videoAsset": "assets/media/2cr_34/videos/2cr34_josias_busca_reel.mp4",
+      "posterAsset": "assets/media/2cr_34/2cr34_josias_busca_post.jpg",
+      "mediaHint": "O jovem rei Josias derrubando altares de Baal com seus homens, enquanto ao fundo, no templo em reforma, um sacerdote ergue um rolo antigo encontrado entre o entulho.",
+      "durationLabel": "0:32",
+      "likes": 884,
+      "caption": "Ainda jovem, comecei a buscar o Deus de Davi.",
+      "subtitle": "“começou a buscar o Deus de seu antepassado Davi” — 2 Cr 34.3",
+      "ref": "2 Cr 34.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

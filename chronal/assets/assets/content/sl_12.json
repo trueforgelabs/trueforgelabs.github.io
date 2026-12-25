@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo12": {
+      "word": "puras como a prata refinada sete vezes num forno",
+      "characterId": "davi",
+      "question": "Por que comparar as palavras de Deus à prata?",
+      "characterAnswer": "Porque a prata refinada sete vezes já não tem impureza nenhuma. Eu estava cercado de mentiras e lisonjas; só a palavra de Deus era totalmente confiável.",
+      "appNote": "O contraste do salmo é entre a língua enganosa dos homens (12.2–4) e a palavra pura do Senhor (12.6). Cf. Pv 30.5.",
+      "ref": "Sl 12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_12",
+      "title": "Palavras Puras",
+      "ref": "Sl 12.1–8",
+      "state": "playable",
+      "description": "Davi clama porque os fiéis estão desaparecendo e todos falam mentiras e bajulações. O Senhor promete se levantar por causa dos pobres oprimidos. Diferente das palavras humanas, as palavras do Senhor são puras.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_12": [
+      {
+        "id": "st-sl12-1",
+        "characterId": "davi",
+        "time": "Tempo de Mentiras",
+        "image": "assets/media/sl_12/sl12_salmo_12_post.jpg",
+        "mediaHint": "Um ourives derretendo prata num forno com chamas altas, e ao lado pessoas cochichando com rostos falsos.",
+        "ref": "Sl 12.1–8 · ONBV",
+        "caption": "Salve-nos, Senhor! Eu não encontro mais gente fiel; todos mentem uns para os outros."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_12": [
+      {
+        "id": "post-sl12-salmo-12",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Tempo de Mentiras",
+        "ref": "Sl 12.1–8 · ONBV",
+        "badge": "Salmos 12 · Salmo de Davi · Prata Refinada",
+        "image": "assets/media/sl_12/sl12_salmo_12_post.jpg",
+        "mediaHint": "Um ourives derretendo prata num forno com chamas altas, e ao lado pessoas cochichando com rostos falsos.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Todos falam com lábios bajuladores e coração falso. Mas o Senhor diz: agora vou me levantar por causa dos pobres. As palavras do Senhor são "
+          },
+          {
+            "type": "term",
+            "key": "salmo12",
+            "value": "puras como a prata refinada sete vezes num forno"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "sl-12-1-8",
+          "ref": "Salmos 12.1–8",
+          "book": "sl",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.12.NVI"
+        },
+        "contextNote": "O título traz 'em oitava', como o Sl 6.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl12-1",
+      "eraId": "sl_12",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 13",
+      "nextReelId": "reel-sl13-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_12/videos/sl12_salmo_12_reel.mp4",
+      "posterAsset": "assets/media/sl_12/sl12_salmo_12_post.jpg",
+      "mediaHint": "Um ourives derretendo prata num forno com chamas altas, e ao lado pessoas cochichando com rostos falsos.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Num tempo de mentiras, eu me apoio nas palavras do Senhor, puras como prata.",
+      "subtitle": "“puras como a prata refinada sete vezes num forno” — Sl 12.6",
+      "ref": "Sl 12.1–8 · ONBV",
+      "comments": []
+    }
+  ]
+}

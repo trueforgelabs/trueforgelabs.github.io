@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "isaias1": {
+      "word": "Venham, vamos discutir este assunto juntos!",
+      "characterId": "isaias",
+      "question": "Deus quer discutir com o povo?",
+      "characterAnswer": "Eu entendi que é um convite ao tribunal, mas com perdão no fim. Deus mostra a culpa para limpar, não para destruir. Ele quer que nós voltemos.",
+      "appNote": "Uzias, Jotão, Acaz e Ezequias reinaram em Judá por volta de 790–686 a.C. (2 Rs 15–20). Sodoma e Gomorra (1.9–10) são citadas como exemplo de cidades corrompidas.",
+      "ref": "Is 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "is_01",
+      "title": "Brancos como a Neve",
+      "ref": "Is 1.1–31",
+      "state": "playable",
+      "description": "Isaías, filho de Amoz, recebe visões nos dias de Uzias, Jotão, Acaz e Ezequias. Deus acusa Judá: o boi conhece o dono, mas o povo não conhece o seu Deus. Os sacrifícios sem justiça cansam o Senhor. Mesmo assim, ele convida: venham discutir, e os pecados vermelhos ficarão brancos como a neve.",
+      "avatars": [
+        "isaias",
+        "uzias",
+        "acaz",
+        "ezequias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "is_01": [
+      {
+        "id": "st-is01-1",
+        "characterId": "isaias",
+        "time": "Jerusalém · A Acusação do Senhor",
+        "image": "assets/media/is_01/is01_isaias_1_post.jpg",
+        "mediaHint": "Isaías de pé numa praça de Jerusalém, apontando para o céu, enquanto sacerdotes oferecem sacrifícios e órfãos esperam esquecidos na porta.",
+        "ref": "Is 1.1–31 · ONBV",
+        "caption": "Eu ouvi o Senhor chamar os céus e a terra como testemunhas contra o seu povo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "is_01": [
+      {
+        "id": "post-is01-isaias-1",
+        "type": "image",
+        "characterId": "isaias",
+        "time": "Jerusalém · A Acusação do Senhor",
+        "ref": "Is 1.1–31 · ONBV",
+        "badge": "Isaías 1 · Judá · A Visão de Isaías",
+        "image": "assets/media/is_01/is01_isaias_1_post.jpg",
+        "mediaHint": "Isaías de pé numa praça de Jerusalém, apontando para o céu, enquanto sacerdotes oferecem sacrifícios e órfãos esperam esquecidos na porta.",
+        "featuredCharacters": [
+          "isaias"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi a cidade cheia de festas religiosas e de mãos sujas de sangue. Mas o Senhor ainda chama: "
+          },
+          {
+            "type": "term",
+            "key": "isaias1",
+            "value": "Venham, vamos discutir este assunto juntos!"
+          },
+          {
+            "type": "text",
+            "value": ". Aprendam a fazer o bem, defendam o órfão e a viúva."
+          }
+        ],
+        "verse": {
+          "id": "is-01-1-31",
+          "ref": "Isaías 1.1–31",
+          "book": "is",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ISA.1.NVI"
+        },
+        "contextNote": "O capítulo 1 funciona como abertura de Isaías: pecado, chamado ao arrependimento, juízo e restauração.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-is01-1",
+      "eraId": "is_01",
+      "seriesTitle": "Isaías · A Visão sobre Judá",
+      "nextLabel": "Ir para Is 2",
+      "nextReelId": "reel-is02-1",
+      "characterId": "isaias",
+      "videoAsset": "assets/media/is_01/videos/is01_isaias_1_reel.mp4",
+      "posterAsset": "assets/media/is_01/is01_isaias_1_post.jpg",
+      "mediaHint": "Isaías de pé numa praça de Jerusalém, apontando para o céu, enquanto sacerdotes oferecem sacrifícios e órfãos esperam esquecidos na porta.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu ouvi Deus dizer: os pecados vermelhos ficarão brancos como a neve.",
+      "subtitle": "“Venham, vamos discutir este assunto juntos!” — Is 1.18",
+      "ref": "Is 1.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

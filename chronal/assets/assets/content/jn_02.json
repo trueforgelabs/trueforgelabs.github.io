@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jonas2": {
+      "word": "só o Senhor é capaz de me salvar",
+      "characterId": "jonas",
+      "question": "Como orar num lugar desses?",
+      "characterAnswer": "Do jeito que deu: com a alma desesperada e algas na cabeça. Eu achei que Deus tinha me expulsado da presença dele, mas ele me ouviu até ali.",
+      "appNote": "Jesus compara os três dias de Jonas no peixe ao tempo em que o Filho do Homem ficaria no coração da terra (Mt 12.40). A oração de Jonas usa várias frases dos Salmos.",
+      "ref": "Jn 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jn_02",
+      "title": "Dentro do Peixe",
+      "ref": "Jn 2.1–10",
+      "state": "playable",
+      "description": "Dentro do peixe, Jonas ora ao Senhor. Ele lembra como afundou no coração dos mares, com algas enroladas na cabeça, até a base das montanhas. Quando já tinha perdido a esperança, lembrou-se do Senhor, e a sua oração chegou ao santo templo. Jonas promete cumprir os seus votos, porque a salvação vem do Senhor. Então Deus manda o peixe vomitá-lo em terra firme.",
+      "avatars": [
+        "jonas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jn_02": [
+      {
+        "id": "st-jn02-1",
+        "characterId": "jonas",
+        "time": "No Fundo do Mar",
+        "image": "assets/media/jn_02/jn02_jonas_2_post.jpg",
+        "mediaHint": "Um homem orando no escuro dentro de um grande peixe, cercado de algas, com uma luz fraca vinda de cima.",
+        "ref": "Jn 2.1–10 · ONBV",
+        "caption": "Eu orei de dentro do peixe, e Deus ouviu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jn_02": [
+      {
+        "id": "post-jn02-jonas-2",
+        "type": "image",
+        "characterId": "jonas",
+        "time": "No Fundo do Mar",
+        "ref": "Jn 2.1–10 · ONBV",
+        "badge": "Jonas 2 · No Coração dos Mares · Três Dias",
+        "image": "assets/media/jn_02/jn02_jonas_2_post.jpg",
+        "mediaHint": "Um homem orando no escuro dentro de um grande peixe, cercado de algas, com uma luz fraca vinda de cima.",
+        "featuredCharacters": [
+          "jonas"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu afundei até a base das montanhas. Lá no fundo, eu orei e descobri que "
+          },
+          {
+            "type": "term",
+            "key": "jonas2",
+            "value": "só o Senhor é capaz de me salvar"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jn-02-1-10",
+          "ref": "Jonas 2.1–10",
+          "book": "jn",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JON.2.NVI"
+        },
+        "contextNote": "O capítulo 2 é um salmo de ação de graças, cantado antes mesmo de sair do peixe.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jn02-1",
+      "eraId": "jn_02",
+      "seriesTitle": "Jonas · A Fuga e o Peixe",
+      "nextLabel": "Ir para Jn 3",
+      "nextReelId": "reel-jn03-1",
+      "characterId": "jonas",
+      "videoAsset": "assets/media/jn_02/videos/jn02_jonas_2_reel.mp4",
+      "posterAsset": "assets/media/jn_02/jn02_jonas_2_post.jpg",
+      "mediaHint": "Um homem orando no escuro dentro de um grande peixe, cercado de algas, com uma luz fraca vinda de cima.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu orei no fundo do mar: só o Senhor pode me salvar.",
+      "subtitle": "“Em meu desespero gritei ao Senhor pedindo ajuda, e ele me respondeu” — Jn 2.2",
+      "ref": "Jn 2.1–10 · ONBV",
+      "comments": []
+    }
+  ]
+}

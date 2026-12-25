@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "daniel12": {
+      "word": "os sábios brilharão como o sol",
+      "characterId": "daniel",
+      "question": "Como Daniel terminou a vida?",
+      "characterAnswer": "Eu não recebi todas as respostas que pedi. Mas recebi a promessa: vou descansar e me levantar no fim dos dias para a minha herança. Isso me bastou.",
+      "appNote": "12.2 é uma das promessas mais claras de ressurreição no Antigo Testamento, retomada por Jesus em Jo 5.28–29. Mt 13.43 ecoa 12.3: os justos brilharão como o sol.",
+      "ref": "Dn 12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dn_12",
+      "title": "Brilhar como as Estrelas",
+      "ref": "Dn 12.1–13",
+      "state": "playable",
+      "description": "Miguel, o grande príncipe, se levantará num tempo de angústia como nunca houve, e o povo inscrito no livro será salvo. Muitos que dormem no pó vão acordar, uns para a vida eterna, outros para a vergonha. Os sábios brilharão como o céu, e os que levam muitos à justiça, como as estrelas. Daniel deve selar as palavras e seguir até o fim, porque vai descansar e se levantar para receber a sua herança.",
+      "avatars": [
+        "daniel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dn_12": [
+      {
+        "id": "st-dn12-1",
+        "characterId": "daniel",
+        "time": "O Fim da Visão",
+        "image": "assets/media/dn_12/dn12_daniel_12_post.jpg",
+        "mediaHint": "Daniel idoso fechando e selando um rolo à beira de um rio, sob um céu cheio de estrelas.",
+        "ref": "Dn 12.1–13 · ONBV",
+        "caption": "Eu ouvi que os sábios vão brilhar como as estrelas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "dn_12": [
+      {
+        "id": "post-dn12-daniel-12",
+        "type": "image",
+        "characterId": "daniel",
+        "time": "O Fim da Visão",
+        "ref": "Dn 12.1–13 · ONBV",
+        "badge": "Daniel 12 · Babilônia · A Última Palavra",
+        "image": "assets/media/dn_12/dn12_daniel_12_post.jpg",
+        "mediaHint": "Daniel idoso fechando e selando um rolo à beira de um rio, sob um céu cheio de estrelas.",
+        "featuredCharacters": [
+          "daniel"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu ouvi que os mortos vão acordar e que "
+          },
+          {
+            "type": "term",
+            "key": "daniel12",
+            "value": "os sábios brilharão como o sol"
+          },
+          {
+            "type": "text",
+            "value": ". No fim, o mensageiro me disse para seguir em paz até o meu descanso."
+          }
+        ],
+        "verse": {
+          "id": "dn-12-1-13",
+          "ref": "Daniel 12.1–13",
+          "book": "dn",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DAN.12.NVI"
+        },
+        "contextNote": "Daniel termina como começou: fiel a Deus até o fim, na terra do exílio.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dn12-1",
+      "eraId": "dn_12",
+      "seriesTitle": "Daniel · As Visões dos Reinos",
+      "nextLabel": "Voltar a Dn 1",
+      "nextReelId": "reel-dn01-1",
+      "characterId": "daniel",
+      "videoAsset": "assets/media/dn_12/videos/dn12_daniel_12_reel.mp4",
+      "posterAsset": "assets/media/dn_12/dn12_daniel_12_post.jpg",
+      "mediaHint": "Daniel idoso fechando e selando um rolo à beira de um rio, sob um céu cheio de estrelas.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Eu ouvi: os sábios vão brilhar como o sol.",
+      "subtitle": "“os sábios brilharão como o sol” — Dn 12.3",
+      "ref": "Dn 12.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

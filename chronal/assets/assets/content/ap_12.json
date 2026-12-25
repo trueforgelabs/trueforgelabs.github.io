@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse12": {
+      "word": "o derrotaram pelo sangue do Cordeiro e pelo testemunho deles",
+      "characterId": "joao_apostolo",
+      "question": "Quem é o dragão?",
+      "characterAnswer": "Eu vi quem ele é: a antiga serpente chamada diabo ou Satanás, aquele que engana o mundo todo. Ele tem grande fúria, mas sabe que lhe resta pouco tempo.",
+      "appNote": "Miguel também aparece em Daniel como o grande príncipe que protege o povo de Deus (Dn 12.1).",
+      "ref": "Ap 12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_12",
+      "title": "A Mulher e o Dragão",
+      "ref": "Ap 12.1–17",
+      "state": "playable",
+      "description": "Aparece no céu uma mulher vestida de sol, com a lua debaixo dos pés e uma coroa de doze estrelas, prestes a dar à luz. Um enorme dragão vermelho espera para devorar o filho, mas o menino que governará as nações é arrebatado para junto de Deus, e a mulher foge para o deserto. Há guerra no céu: Miguel e os seus anjos vencem o dragão, a antiga serpente, que é lançado na terra e persegue o povo de Deus.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_12": [
+      {
+        "id": "st-ap12-1",
+        "characterId": "joao_apostolo",
+        "time": "No Céu e no Deserto",
+        "image": "assets/media/ap_12/ap12_apocalipse_12_post.jpg",
+        "mediaHint": "Uma mulher vestida de sol com a lua sob os pés e uma coroa de doze estrelas, diante de um enorme dragão vermelho no céu noturno.",
+        "ref": "Ap 12.1–17 · ONBV",
+        "caption": "Eu vi o dragão ser lançado fora."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_12": [
+      {
+        "id": "post-ap12-apocalipse-12",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "No Céu e no Deserto",
+        "ref": "Ap 12.1–17 · ONBV",
+        "badge": "Apocalipse 12 · O Céu · Miguel e o Dragão",
+        "image": "assets/media/ap_12/ap12_apocalipse_12_post.jpg",
+        "mediaHint": "Uma mulher vestida de sol com a lua sob os pés e uma coroa de doze estrelas, diante de um enorme dragão vermelho no céu noturno.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi uma guerra no céu. O dragão foi lançado na terra, e uma voz anunciou que os nossos irmãos "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse12",
+            "value": "o derrotaram pelo sangue do Cordeiro e pelo testemunho deles"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ap-12-1-17",
+          "ref": "Apocalipse 12.1–17",
+          "book": "ap",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.12.NVI"
+        },
+        "contextNote": "O menino que governará todas as nações é arrebatado para junto de Deus e do seu trono (12.5).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap12-1",
+      "eraId": "ap_12",
+      "seriesTitle": "Apocalipse · O Dragão e o Cordeiro",
+      "nextLabel": "Ir para Ap 13",
+      "nextReelId": "reel-ap13-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_12/videos/ap12_apocalipse_12_reel.mp4",
+      "posterAsset": "assets/media/ap_12/ap12_apocalipse_12_post.jpg",
+      "mediaHint": "Uma mulher vestida de sol com a lua sob os pés e uma coroa de doze estrelas, diante de um enorme dragão vermelho no céu noturno.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Eu vi Miguel e os seus anjos lutarem contra o dragão.",
+      "subtitle": "“o acusador dos nossos irmãos foi lançado fora” — Ap 12.10",
+      "ref": "Ap 12.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "characters": {
+    "dario": {
+      "id": "dario",
+      "name": "Dario",
+      "handle": "@dario.persia",
+      "avatar": "assets/characters/dario/avatar.jpg",
+      "sheetAsset": "assets/characters/dario/sheet.jpg",
+      "status": "Rei da Pérsia",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ed_06",
+      "bio": "Rei da Pérsia. Mandei procurar nos arquivos o decreto de Ciro sobre o templo de Jerusalém. Quando o encontraram em Ecbatana, ordenei que a obra continuasse e fosse paga com os impostos do rei.",
+      "lineage": "Rei da Pérsia"
+    }
+  },
+  "terms": {
+    "temploDedicado": {
+      "word": "o templo foi dedicado com grande alegria",
+      "characterId": "dario",
+      "question": "Por que um rei persa pagaria pelo templo de Jerusalém?",
+      "characterAnswer": "Porque o decreto de Ciro estava nos meus arquivos, e a palavra de um rei da Pérsia não podia ser desfeita. E porque era sábio ter o Deus do céu a favor do meu reino.",
+      "appNote": "O templo foi concluído em 516 a.C., cerca de setenta anos depois da destruição do primeiro (2 Rs 25.9). Na dedicação, ofereceram doze bodes, um para cada tribo de Israel (Ed 6.17).",
+      "ref": "Ed 6.1–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ed_06",
+      "title": "O Templo Concluído",
+      "ref": "Ed 6.1–22",
+      "state": "playable",
+      "description": "Dario manda procurar nos arquivos, e o decreto de Ciro é encontrado em Ecbatana. O rei ordena que ninguém atrapalhe a obra e que os custos sejam pagos pelos impostos reais. Animados pelos profetas, os judeus terminam o templo no sexto ano de Dario e o dedicam com alegria. Depois celebram a Páscoa.",
+      "avatars": [
+        "dario",
+        "zorobabel",
+        "ageu"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ed_06": [
+      {
+        "id": "st-ed06-1",
+        "characterId": "dario",
+        "time": "Ecbatana e Jerusalém · Sexto Ano de Dario",
+        "image": "assets/media/ed_06/ed06_templo_concluido_post.jpg",
+        "mediaHint": "Escribas persas desenrolando um antigo pergaminho nos arquivos de Ecbatana diante do rei Dario, enquanto em Jerusalém sacerdotes dedicam o templo terminado.",
+        "ref": "Ed 6.1–22 · ONBV",
+        "caption": "Mandei procurar nos arquivos da Babilônia. O documento de Ciro foi encontrado no palácio de Ecbatana, na Média."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ed_06": [
+      {
+        "id": "post-ed06-templo-concluido",
+        "type": "image",
+        "characterId": "dario",
+        "time": "Ecbatana e Jerusalém · Sexto Ano de Dario",
+        "ref": "Ed 6.1–22 · ONBV",
+        "badge": "Esdras 6 · Jerusalém · Dedicado com Alegria",
+        "image": "assets/media/ed_06/ed06_templo_concluido_post.jpg",
+        "mediaHint": "Escribas persas desenrolando um antigo pergaminho nos arquivos de Ecbatana diante do rei Dario, enquanto em Jerusalém sacerdotes dedicam o templo terminado.",
+        "featuredCharacters": [
+          "dario",
+          "zorobabel"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O decreto de Ciro dizia: a casa de Deus em Jerusalém deve ser reconstruída. Ordenei: não interrompam a construção. Paguem os custos com os meus impostos e deem aos sacerdotes o que precisarem para os sacrifícios, para que orem pela vida do rei e de seus filhos. No sexto ano do meu reinado, "
+          },
+          {
+            "type": "term",
+            "key": "temploDedicado",
+            "value": "o templo foi dedicado com grande alegria"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ed-06-1-22",
+          "ref": "Esdras 6.1–22",
+          "book": "ed",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZR.6.NVI"
+        },
+        "contextNote": "Na Páscoa, comeram também os que se separaram das práticas dos povos da terra para buscar o Senhor (Ed 6.21).",
+        "comments": [
+          {
+            "characterId": "ageu",
+            "role": "Profeta do Senhor",
+            "text": "A glória deste templo será maior que a glória do primeiro, diz o Senhor dos Exércitos."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ed06-1",
+      "eraId": "ed_06",
+      "seriesTitle": "Esdras · O Novo Templo",
+      "nextLabel": "Ir para Ed 7",
+      "nextReelId": "reel-ed07-1",
+      "characterId": "dario",
+      "videoAsset": "assets/media/ed_06/videos/ed06_templo_concluido_reel.mp4",
+      "posterAsset": "assets/media/ed_06/ed06_templo_concluido_post.jpg",
+      "mediaHint": "Escribas persas desenrolando um antigo pergaminho nos arquivos de Ecbatana diante do rei Dario, enquanto em Jerusalém sacerdotes dedicam o templo terminado.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Encontrei o decreto esquecido de Ciro, e o templo foi concluído.",
+      "subtitle": "“o templo de Deus foi dedicado com grande alegria” — Ed 6.16",
+      "ref": "Ed 6.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

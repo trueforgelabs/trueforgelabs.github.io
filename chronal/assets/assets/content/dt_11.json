@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "olhosDoSenhor": {
+      "word": "os olhos do Senhor estão sobre ela continuamente, do começo ao fim do ano",
+      "characterId": "moises",
+      "question": "Por que você comparou o sistema de irrigação do Egito com as chuvas das montanhas de Canaã?",
+      "characterAnswer": "No Egito o rio Nilo dava a ilusão de controle humano com canais e rodas d'água tocadas com os pés. Em Canaã, a colheita depende das chuvas do céu — para que cada lavrador levante os olhos para o alto o ano inteiro e viva em confiança diária com o Criador!",
+      "appNote": "Dt 11 fecha a grande introdução exortativa do segundo discurso (Dt 5–11) e introduz o rito dos montes Gerizim e Ebal que será cumprido em Dt 27 e Js 8.",
+      "ref": "Dt 11.10–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_11",
+      "title": "A Terra sob os Olhos do Senhor",
+      "ref": "Dt 11.1–32",
+      "state": "playable",
+      "description": "Moisés compara o Egito irrigado à força dos pés com Canaã que bebe a chuva do céu sob os olhos constantes de Deus — colocando diante de Israel a bênção no Monte Gerizim e a maldição no Monte Ebal.",
+      "avatars": [
+        "moises",
+        "nova_geracao",
+        "levitas_arca",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_11": [
+      {
+        "id": "st-dt11-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Chuva do Céu",
+        "image": "assets/media/dt_11/dt11_chuva_canaa_post.jpg",
+        "mediaHint": "Montanhas e vales verdes de Canaã recebendo uma chuva suave e luminosa sob nuvens douradas, enquanto ao longe se destacam os montes gêmeos Gerizim e Ebal.",
+        "ref": "Dt 11.1–32 · ONBV",
+        "caption": "Canaã não é como o Egito que você regava com o esforço do pé: é terra de montes e vales que bebe a chuva do céu — os olhos do Senhor estão sobre ela do início ao fim do ano!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_11": [
+      {
+        "id": "post-dt11-gerizim-ebal",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Dois Caminhos",
+        "ref": "Dt 11.1–32 · ONBV",
+        "badge": "Deuteronômio 11 · Chuvas do Céu & Dois Montes",
+        "image": "assets/media/dt_11/dt11_chuva_canaa_post.jpg",
+        "mediaHint": "Panorama dos montes Gerizim (verdejante) e Ebal em Siquém sob céu aberto com raios de sol atravessando nuvens de chuva benéfica.",
+        "featuredCharacters": [
+          "moises",
+          "nova_geracao",
+          "levitas_arca"
+        ],
+        "likes": 874,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A terra para onde vocês atravessam o Jordão não depende de valas cavadas como no Egito: ela bebe a chuva que cai do céu, e "
+          },
+          {
+            "type": "term",
+            "key": "olhosDoSenhor",
+            "value": "os olhos do Senhor estão sobre ela continuamente, do começo ao fim do ano"
+          },
+          {
+            "type": "text",
+            "value": "! Guardem estas palavras no coração, ensinem-nas aos filhos para que seus dias sejam como os dias dos céus sobre a terra. Eis que hoje ponho diante de vocês a bênção e a maldição — quando entrarem na terra, pronunciarão a bênção sobre o Monte Gerizim e a maldição sobre o Monte Ebal!"
+          }
+        ],
+        "verse": {
+          "id": "dt-11-1-32",
+          "ref": "Deuteronômio 11.1–32",
+          "book": "dt",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.11.NVI"
+        },
+        "contextNote": "Dt 11.26–32 faz a ponte perfeita entre os princípios do coração (Dt 5–11) e o código prático de vida comunitária (Dt 12–26).",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Herdeiros da Promessa",
+            "text": "Saber que os olhos do Senhor acompanham a terra do primeiro ao último dia do ano transforma até o trabalho no campo em oração!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt11-1",
+      "eraId": "dt_11",
+      "seriesTitle": "Terra de Chuva · Bênção e Decisão",
+      "nextLabel": "Ir para Dt 12",
+      "nextReelId": "reel-dt12-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_11/videos/dt11_chuva_reel.mp4",
+      "posterAsset": "assets/media/dt_11/dt11_chuva_canaa_post.jpg",
+      "mediaHint": "Chuva mansa caindo sobre vales floridos e montanhas de Canaã com raios dourados de sol rompendo as nuvens.",
+      "durationLabel": "0:29",
+      "likes": 842,
+      "caption": "Uma terra que bebe a chuva do céu, sob os olhos atentos do Senhor do começo ao fim do ano!",
+      "subtitle": "“Eis que hoje ponho diante de vós a bênção e a maldição.” — Dt 11.26",
+      "ref": "Dt 11.1–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

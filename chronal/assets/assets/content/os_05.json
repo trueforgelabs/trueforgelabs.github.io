@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "oseias5": {
+      "word": "Eu sei que em sua aflição eles me procurarão",
+      "characterId": "oseias",
+      "question": "Por que Deus se afasta?",
+      "characterAnswer": "Para que o povo sinta a falta dele. Eu vi Deus esperar, não por desprezo, mas para que eles voltassem de verdade.",
+      "appNote": "O alarme em Gibeá, Ramá e Bete-Áven (5.8) aponta para a guerra siro-efraimita, quando Israel e Judá lutaram entre si por volta de 734 a.C. (2 Rs 16.5).",
+      "ref": "Os 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "os_05",
+      "title": "Até que Me Busquem",
+      "ref": "Os 5.1–15",
+      "state": "playable",
+      "description": "O juízo cai sobre sacerdotes, povo e família real, porque espalharam armadilhas em Mispá e no Tabor. Efraim está doente e Judá está ferido, mas eles vão pedir ajuda à Assíria, que não pode curar. Deus diz que será como um leão para eles e voltará para o seu lugar até que reconheçam a culpa e busquem a sua face.",
+      "avatars": [
+        "oseias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "os_05": [
+      {
+        "id": "st-os05-1",
+        "characterId": "oseias",
+        "time": "Toque de Alarme",
+        "image": "assets/media/os_05/os05_oseias_5_post.jpg",
+        "mediaHint": "Uma trombeta soando sobre os montes de Gibeá e Ramá, enquanto mensageiros partem a cavalo para a Assíria.",
+        "ref": "Os 5.1–15 · ONBV",
+        "caption": "Eu toquei o alarme em Gibeá e em Ramá."
+      }
+    ]
+  },
+  "postsByEra": {
+    "os_05": [
+      {
+        "id": "post-os05-oseias-5",
+        "type": "image",
+        "characterId": "oseias",
+        "time": "Toque de Alarme",
+        "ref": "Os 5.1–15 · ONBV",
+        "badge": "Oseias 5 · Israel · O Remédio Errado",
+        "image": "assets/media/os_05/os05_oseias_5_post.jpg",
+        "mediaHint": "Uma trombeta soando sobre os montes de Gibeá e Ramá, enquanto mensageiros partem a cavalo para a Assíria.",
+        "featuredCharacters": [
+          "oseias"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Israel ficou doente e correu para a Assíria. Eu ouvi Deus dizer: "
+          },
+          {
+            "type": "term",
+            "key": "oseias5",
+            "value": "Eu sei que em sua aflição eles me procurarão"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "os-05-1-15",
+          "ref": "Oseias 5.1–15",
+          "book": "os",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/HOS.5.NVI"
+        },
+        "contextNote": "O capítulo termina com Deus esperando o arrependimento do povo (5.15).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-os05-1",
+      "eraId": "os_05",
+      "seriesTitle": "Oseias · O Amor que Não Desiste",
+      "nextLabel": "Ir para Os 6",
+      "nextReelId": "reel-os06-1",
+      "characterId": "oseias",
+      "videoAsset": "assets/media/os_05/videos/os05_oseias_5_reel.mp4",
+      "posterAsset": "assets/media/os_05/os05_oseias_5_post.jpg",
+      "mediaHint": "Uma trombeta soando sobre os montes de Gibeá e Ramá, enquanto mensageiros partem a cavalo para a Assíria.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu ouvi Deus dizer: na aflição, eles vão me procurar.",
+      "subtitle": "“Eu sei que em sua aflição eles me procurarão” — Os 5.15",
+      "ref": "Os 5.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

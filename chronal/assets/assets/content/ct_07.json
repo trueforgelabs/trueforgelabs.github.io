@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "canticos7": {
+      "word": "Como você é linda! Como você é agradável, meu amor!",
+      "characterId": "salomao",
+      "question": "Por que tantas imagens de lugares na descrição?",
+      "characterAnswer": "Porque eu queria dizer que nela vejo a beleza da terra inteira: os açudes de Hesbom, o monte Carmelo, as palmeiras. Para mim, ela é tão preciosa quanto a terra que Deus nos deu.",
+      "appNote": "Hesbom era uma cidade a leste do Jordão, famosa pelos açudes. O Carmelo é o monte onde Elias enfrentou os profetas de Baal (1 Rs 18).",
+      "ref": "Ct 7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ct_07",
+      "title": "Como uma Palmeira",
+      "ref": "Ct 7.1–13",
+      "state": "playable",
+      "description": "O rei descreve de novo a beleza da amada, agora dos pés à cabeça: os pés bonitos, o porte de rainha, os olhos como os açudes de Hesbom, a cabeça como o monte Carmelo. Ela é alta como uma palmeira. Ela responde: eu sou do meu amado. E o convida para ir ao campo ver as vinhas florescendo.",
+      "avatars": [
+        "sulamita",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ct_07": [
+      {
+        "id": "st-ct07-1",
+        "characterId": "salomao",
+        "time": "Nas Vilas do Campo",
+        "image": "assets/media/ct_07/ct07_canticos_7_post.jpg",
+        "mediaHint": "Uma jovem alta e elegante como uma palmeira, caminhando com o amado entre vinhas e romãzeiras em flor numa manhã de primavera.",
+        "ref": "Ct 7.1–13 · ONBV",
+        "caption": "Eu olho para ela e vejo o porte de uma rainha."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ct_07": [
+      {
+        "id": "post-ct07-canticos-7",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Nas Vilas do Campo",
+        "ref": "Ct 7.1–13 · ONBV",
+        "badge": "Cânticos 7 · Campos de Israel · O Porte de uma Rainha",
+        "image": "assets/media/ct_07/ct07_canticos_7_post.jpg",
+        "mediaHint": "Uma jovem alta e elegante como uma palmeira, caminhando com o amado entre vinhas e romãzeiras em flor numa manhã de primavera.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Como são bonitos os seus pés! Você tem o porte de uma rainha. Eu digo: "
+          },
+          {
+            "type": "term",
+            "key": "canticos7",
+            "value": "Como você é linda! Como você é agradável, meu amor!"
+          },
+          {
+            "type": "text",
+            "value": ". E ela me responde: venha, meu amado, vamos ao campo ver se as vinhas já brotaram."
+          }
+        ],
+        "verse": {
+          "id": "ct-07-1-13",
+          "ref": "Cânticos 7.1–13",
+          "book": "ct",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/SNG.7.NVI"
+        },
+        "contextNote": "A frase de 7.10, 'Eu sou do meu amado', repete o refrão de 2.16 e 6.3, agora acrescentando que ele sente saudades dela.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ct07-1",
+      "eraId": "ct_07",
+      "seriesTitle": "Cânticos · Forte como a Morte",
+      "nextLabel": "Ir para Ct 8",
+      "nextReelId": "reel-ct08-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/ct_07/videos/ct07_canticos_7_reel.mp4",
+      "posterAsset": "assets/media/ct_07/ct07_canticos_7_post.jpg",
+      "mediaHint": "Uma jovem alta e elegante como uma palmeira, caminhando com o amado entre vinhas e romãzeiras em flor numa manhã de primavera.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Eu digo: como você é linda, meu amor!",
+      "subtitle": "“Como você é linda! Como você é agradável, meu amor!” — Ct 7.6",
+      "ref": "Ct 7.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

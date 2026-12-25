@@ -1,0 +1,116 @@
+{
+  "characters": {
+    "josafa": {
+      "id": "josafa",
+      "name": "Josafá",
+      "handle": "@josafa.juda",
+      "avatar": "assets/characters/josafa/avatar.jpg",
+      "sheetAsset": "assets/characters/josafa/sheet.jpg",
+      "status": "A batalha é do Senhor",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2cr_17",
+      "bio": "Filho de Asa, rei de Judá. Mandei levitas ensinarem o Livro da Lei em todas as cidades. Quando três nações marcharam contra nós, eu disse ao Senhor: não sabemos o que fazer, mas os nossos olhos estão em ti.",
+      "lineage": "Filho de Asa · Rei de Judá"
+    }
+  },
+  "terms": {
+    "copiasDaLei": {
+      "word": "levando cópias do Livro da Lei",
+      "characterId": "josafa",
+      "question": "Por que mandar ensinar a Lei nas cidades?",
+      "characterAnswer": "Porque um povo que não conhece a palavra do Senhor logo volta aos ídolos. Reformar o culto sem ensinar o povo seria construir sem alicerce.",
+      "appNote": "O nome Josafá significa 'o Senhor julga'. A missão de ensino de 2 Cr 17.7–9 antecipa a leitura pública da Lei por Esdras (Ne 8).",
+      "ref": "2 Cr 17.7–10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_17",
+      "title": "Josafá Ensina a Lei",
+      "ref": "2 Cr 17.1–19",
+      "state": "playable",
+      "description": "Josafá, filho de Asa, fortifica Judá e segue os caminhos de Davi, sem buscar Baal. No terceiro ano, envia oficiais, levitas e sacerdotes para ensinar o Livro da Lei em todas as cidades de Judá. O temor do Senhor cai sobre os reinos vizinhos, e até filisteus e árabes trazem presentes.",
+      "avatars": [
+        "josafa"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_17": [
+      {
+        "id": "st-2cr17-1",
+        "characterId": "josafa",
+        "time": "Cidades de Judá · Mestres da Lei",
+        "image": "assets/media/2cr_17/2cr17_livro_da_lei_josafa_post.jpg",
+        "mediaHint": "Levitas e sacerdotes lendo um rolo da Lei para moradores reunidos na praça de uma cidade de Judá, enquanto o rei Josafá observa de pé.",
+        "ref": "2 Cr 17.1–19 · ONBV",
+        "caption": "No terceiro ano do meu reinado, mandei meus oficiais com levitas e sacerdotes percorrerem as cidades de Judá."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_17": [
+      {
+        "id": "post-2cr17-livro-da-lei-josafa",
+        "type": "image",
+        "characterId": "josafa",
+        "time": "Cidades de Judá · Mestres da Lei",
+        "ref": "2 Cr 17.1–19 · ONBV",
+        "badge": "2 Crônicas 17 · Judá · A Lei em Todas as Cidades",
+        "image": "assets/media/2cr_17/2cr17_livro_da_lei_josafa_post.jpg",
+        "mediaHint": "Levitas e sacerdotes lendo um rolo da Lei para moradores reunidos na praça de uma cidade de Judá, enquanto o rei Josafá observa de pé.",
+        "featuredCharacters": [
+          "josafa"
+        ],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Derrubei os altares das colinas e os postes de Aserá. Mas não bastava destruir ídolos: o povo precisava conhecer o Senhor. Meus levitas percorreram todas as cidades de Judá "
+          },
+          {
+            "type": "term",
+            "key": "copiasDaLei",
+            "value": "levando cópias do Livro da Lei"
+          },
+          {
+            "type": "text",
+            "value": ". O temor do Senhor caiu sobre os reinos ao redor, e ninguém declarou guerra contra nós."
+          }
+        ],
+        "verse": {
+          "id": "2cr-17-1-19",
+          "ref": "2 Crônicas 17.1–19",
+          "book": "2cr",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.17.NVI"
+        },
+        "contextNote": "Josafá era corajoso em seguir os caminhos do Senhor (2 Cr 17.6).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr17-1",
+      "eraId": "2cr_17",
+      "seriesTitle": "2 Crônicas · Josafá",
+      "nextLabel": "Ir para 2 Cr 18",
+      "nextReelId": "reel-2cr18-1",
+      "characterId": "josafa",
+      "videoAsset": "assets/media/2cr_17/videos/2cr17_livro_da_lei_josafa_reel.mp4",
+      "posterAsset": "assets/media/2cr_17/2cr17_livro_da_lei_josafa_post.jpg",
+      "mediaHint": "Levitas e sacerdotes lendo um rolo da Lei para moradores reunidos na praça de uma cidade de Judá, enquanto o rei Josafá observa de pé.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "Mandei a Lei do Senhor a todas as cidades de Judá.",
+      "subtitle": "“levando cópias do Livro da Lei do Senhor” — 2 Cr 17.9",
+      "ref": "2 Cr 17.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

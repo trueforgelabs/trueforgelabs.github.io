@@ -1,0 +1,113 @@
+{
+  "characters": {
+    "cego_nascenca": {
+      "id": "cego_nascenca",
+      "name": "Homem que tinha nascido cego",
+      "handle": "@cego.de.siloe",
+      "avatar": "assets/characters/cego_nascenca/avatar.jpg",
+      "sheetAsset": "assets/characters/cego_nascenca/sheet.jpg",
+      "status": "Eu era cego e agora vejo",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "joao_09",
+      "bio": "Nasci cego e mendigava em Jerusalém. Jesus pôs barro nos meus olhos e me mandou lavar no tanque de Siloé. Voltei enxergando e fui expulso da sinagoga por dizer o que tinha acontecido.",
+      "lineage": "Jerusalém"
+    }
+  },
+  "terms": {
+    "joao9": {
+      "word": "eu era cego e agora vejo!",
+      "characterId": "cego_nascenca",
+      "question": "Por que os pais dele não responderam?",
+      "characterAnswer": "Porque tinham medo de serem expulsos da sinagoga. Eu entendo. Mas eu não podia negar o que tinha acontecido nos meus olhos. Fui expulso, e ele veio me procurar.",
+      "appNote": "Siloé quer dizer enviado (9.7). O tanque recebia água pelo túnel cavado no tempo do rei Ezequias (2 Rs 20.20).",
+      "ref": "Jo 9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_09",
+      "title": "Eu Era Cego e Agora Vejo",
+      "ref": "Jo 9.1–41",
+      "state": "playable",
+      "description": "Jesus vê um homem cego de nascença. Os discípulos perguntam quem pecou, e ele responde: nem ele nem os pais, mas para que o poder de Deus se manifeste. Faz barro com saliva, põe nos olhos dele e o manda lavar-se no tanque de Siloé. O homem volta enxergando. Os fariseus interrogam a ele e aos pais, e o expulsam. Jesus o procura, e ele diz: eu creio, Senhor.",
+      "avatars": [
+        "cego_nascenca",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_09": [
+      {
+        "id": "st-joao09-1",
+        "characterId": "cego_nascenca",
+        "time": "No Tanque de Siloé",
+        "image": "assets/media/joao_09/joao09_joao_9_post.jpg",
+        "mediaHint": "Um homem de olhos lavados olhando a luz pela primeira vez na escadaria de um tanque de pedra em Jerusalém.",
+        "ref": "Jo 9.1–41 · ONBV",
+        "caption": "Eu vi a luz pela primeira vez."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_09": [
+      {
+        "id": "post-joao09-joao-9",
+        "type": "image",
+        "characterId": "cego_nascenca",
+        "time": "No Tanque de Siloé",
+        "ref": "Jo 9.1–41 · ONBV",
+        "badge": "João 9 · Jerusalém · Siloé",
+        "image": "assets/media/joao_09/joao09_joao_9_post.jpg",
+        "mediaHint": "Um homem de olhos lavados olhando a luz pela primeira vez na escadaria de um tanque de pedra em Jerusalém.",
+        "featuredCharacters": [
+          "cego_nascenca"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles queriam que eu chamasse Jesus de pecador. Eu respondi: Eu não sei se ele é pecador ou não, porém isto eu sei: "
+          },
+          {
+            "type": "term",
+            "key": "joao9",
+            "value": "eu era cego e agora vejo!"
+          }
+        ],
+        "verse": {
+          "id": "joao-09-1-41",
+          "ref": "João 9.1–41",
+          "book": "joao",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 41,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.9.NVI"
+        },
+        "contextNote": "No início, os discípulos perguntam quem pecou para ele nascer cego; Jesus diz que não foi ele nem os pais (9.2–3).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao09-1",
+      "eraId": "joao_09",
+      "seriesTitle": "João · A Luz do Mundo",
+      "nextLabel": "Ir para Jo 10",
+      "nextReelId": "reel-joao10-1",
+      "characterId": "cego_nascenca",
+      "videoAsset": "assets/media/joao_09/videos/joao09_joao_9_reel.mp4",
+      "posterAsset": "assets/media/joao_09/joao09_joao_9_post.jpg",
+      "mediaHint": "Um homem de olhos lavados olhando a luz pela primeira vez na escadaria de um tanque de pedra em Jerusalém.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Eu disse: eu era cego e agora vejo!",
+      "subtitle": "““Sim, Senhor”, disse o homem, “eu creio!”” — Jo 9.38",
+      "ref": "Jo 9.1–41 · ONBV",
+      "comments": []
+    }
+  ]
+}

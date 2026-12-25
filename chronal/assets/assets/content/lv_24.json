@@ -1,0 +1,162 @@
+{
+  "characters": {},
+  "terms": {
+    "dozePaesPresenca": {
+      "word": "doze pães da Presença renovados a cada sábado",
+      "characterId": "arao",
+      "question": "O que simbolizavam os doze pães colocados em duas fileiras de seis sobre a mesa de ouro?",
+      "characterAnswer": "Um pão para cada uma das doze tribos de Israel, sempre quentinhos e renovados todo sábado diante do Senhor — lembrando que todas as tribos têm lugar garantido na mesa da comunhão com Deus, enquanto o azeite puro mantém a luz da Menorá acesa continuamente!",
+      "appNote": "A luz contínua (v. 1–4) e os doze pães (v. 5–9) representam a adoração constante e a provisão fiel de Deus diante do Véu.",
+      "ref": "Lv 24.1–9 · ONBV"
+    },
+    "umaSoLeiIgual": {
+      "word": "“Vocês terão uma só lei, tanto para o estrangeiro quanto para o israelita”",
+      "characterId": "moises",
+      "question": "Por que o episódio da briga e da blasfêmia em Levítico 24 termina proclamando igualdade perante a lei?",
+      "characterAnswer": "Um jovem filho de mãe israelita (Selomite, da tribo de Dã) e pai egípcio envolveu-se numa briga e blasfemou o Santo Nome do Senhor. Ao julgar o caso sob direção de Deus, ficou selado um princípio jurídico histórico em Israel: nenhuma injustiça fica impune, a pena nunca pode exceder o dano causado e existe UMA SÓ LEI justa — igual para o estrangeiro e para o natural da terra!",
+      "appNote": "Levítico 24.22 (“uma só lei tanto para o estrangeiro quanto para o natural da terra”) é um marco civilizatório extraordinário no mundo antigo, onde estrangeiros raramente tinham direitos jurídicos iguais aos cidadãos.",
+      "ref": "Lv 24.10–23 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_24",
+      "title": "A Luz, os Doze Pães e Uma Só Lei para Todos",
+      "ref": "Lv 24.1–23",
+      "state": "playable",
+      "description": "O azeite puro mantém acesa a Menorá e os doze pães celebram a aliança a cada sábado; diante de um episódio de blasfêmia, Deus estabelece justiça proporcional e uma só lei para israelitas e estrangeiros.",
+      "avatars": [
+        "arao",
+        "moises",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_24": [
+      {
+        "id": "st-lv24-1",
+        "characterId": "arao",
+        "time": "Lugar Santo · Luz e Pães todo sábado",
+        "image": "assets/media/lv_24/lv24_luz_paes_post.jpg",
+        "mediaHint": "Interior acolhedor e dourado do Lugar Santo: Arão (aparência canônica) dispondo duas fileiras ordenadas de seis pães dourados sobre a mesa de ouro puro sob o brilho contínuo das sete lâmpadas da Menorá.",
+        "ref": "Lv 24.1–9 · ONBV",
+        "caption": "Todo sábado renovamos os doze pães da Presença diante do Senhor e mantemos acesas as sete lâmpadas com azeite puro — sinal de uma aliança eterna!"
+      },
+      {
+        "id": "st-lv24-2",
+        "characterId": "moises",
+        "time": "Sinai · Igualdade perante a lei",
+        "image": "assets/media/lv_24/lv24_uma_so_lei_post.jpg",
+        "mediaHint": "Assembleia solene no acampamento sob luz clara: Moisés (aparência canônica) declarando diante de israelitas e estrangeiros residentes o decreto de justiça proporcional e uma única lei igual para todos.",
+        "ref": "Lv 24.10–23 · ONBV",
+        "caption": "Diante de um grave caso de blasfêmia numa briga no acampamento, o Senhor selou uma regra eterna: honra ao Nome santo e uma só lei igual para o estrangeiro e para o natural da terra!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_24": [
+      {
+        "id": "post-lv24-menora-doze-paes",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Lugar Santo · Aliança eterna",
+        "ref": "Lv 24.1–9 · ONBV",
+        "badge": "Levítico 24 · Parte 1/2 · Luz e Pães da Presença",
+        "image": "assets/media/lv_24/lv24_luz_paes_post.jpg",
+        "mediaHint": "A Mesa de Ouro com doze pães frescos em duas fileiras de seis ao lado do Candelabro aceso em chamas serenas dentro do Lugar Santo.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 712,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No coração do Lugar Santo, dois sinais silenciosos jamais cessam: o azeite puro das sete lâmpadas brilhando continuamente e os "
+          },
+          {
+            "type": "term",
+            "key": "dozePaesPresenca",
+            "value": "doze pães da Presença renovados a cada sábado"
+          },
+          {
+            "type": "text",
+            "value": " com incenso puro — representando todas as doze tribos diante do Senhor como aliança perpétua!"
+          }
+        ],
+        "verse": {
+          "id": "lv-24-1-9",
+          "ref": "Levítico 24.1–9",
+          "book": "lv",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.24.NVI"
+        },
+        "contextNote": "O pão semanal da Presença (que nunca faltava para nenhuma das doze tribos) mostra que mesmo a menor tribo tem lugar igual à maior diante de Deus.",
+        "comments": []
+      },
+      {
+        "id": "post-lv24-blasfemia-igualdade",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Acampamento · Justiça sem parcialidade",
+        "ref": "Lv 24.10–23 · ONBV",
+        "badge": "Levítico 24 · Parte 2/2 · Uma Só Lei",
+        "image": "assets/media/lv_24/lv24_uma_so_lei_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) ensinando solenemente aos juízes e a toda a comunidade reunida o princípio de justiça igualitária e reverência pelo Nome santo de Deus.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 665,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Hoje um episódio grave abalou o acampamento: um homem de origem mista brigou entre as tendas e blasfemou o Nome do Senhor. Consultamos o Senhor antes de agir, o juízo solene foi cumprido e Deus proclamou o princípio que governará todo o Israel: "
+          },
+          {
+            "type": "term",
+            "key": "umaSoLeiIgual",
+            "value": "“Vocês terão uma só lei, tanto para o estrangeiro quanto para o israelita”"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "lv-24-10-23",
+          "ref": "Levítico 24.10–23",
+          "book": "lv",
+          "chapter": 24,
+          "fromVerse": 10,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.24.NVI"
+        },
+        "contextNote": "Repare na prudência de Moisés em Lv 24.12: ninguém agiu por linchamento impulsivo — o acusado foi mantido sob guarda até haver julgamento justo sob a direção clara de Deus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv24-1",
+      "eraId": "lv_24",
+      "seriesTitle": "Levítico 24 · Luz Contínua e Uma Só Lei",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv24-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/lv_24/videos/lv24_luz_paes.mp4",
+      "posterAsset": "assets/media/lv_24/lv24_luz_paes_post.jpg",
+      "mediaHint": "Vídeo animado: as sete chamas da Menorá iluminando os doze pães da Presença renovados a cada sábado no coração do santuário.",
+      "durationLabel": "0:12",
+      "likes": 680,
+      "caption": "Luz que não se apaga, doze pães representando todo Israel e uma única lei justa para israelitas e estrangeiros.",
+      "subtitle": "“Vocês terão uma só lei, tanto para o estrangeiro quanto para o natural.” — Lv 24.22",
+      "ref": "Lv 24.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

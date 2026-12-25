@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "lucas22": {
+      "word": "Jesus voltou o olhar para Pedro",
+      "characterId": "pedro",
+      "question": "O que Jesus tinha dito a Pedro?",
+      "characterAnswer": "Que tinha orado por mim, para que não me faltasse fé, e que eu fortalecesse os meus irmãos depois de voltar. Eu caí, mas ele já tinha orado pela minha volta.",
+      "appNote": "Lucas conta que Jesus tocou na orelha do servo ferido na prisão e o curou (22.51).",
+      "ref": "Lc 22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_22",
+      "title": "O Olhar",
+      "ref": "Lc 22.1–71",
+      "state": "playable",
+      "description": "Satanás entra em Judas, que combina a entrega. Pedro e João preparam a Páscoa. Na ceia, Jesus parte o pão e dá o cálice da nova aliança. Os discípulos discutem quem é o maior, e ele diz: eu estou entre vocês como quem serve. No monte das Oliveiras, ora em agonia. Judas chega com a multidão. No pátio do sumo sacerdote, Pedro nega três vezes, o galo canta, e Jesus olha para ele.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "joao_apostolo",
+        "judas_iscariotes"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_22": [
+      {
+        "id": "st-lc22-1",
+        "characterId": "pedro",
+        "time": "No Pátio, de Madrugada",
+        "image": "assets/media/lc_22/lc22_lucas_22_post.jpg",
+        "mediaHint": "Um pescador perto de uma fogueira num pátio escuro, encontrando o olhar de Jesus preso do outro lado, enquanto um galo canta.",
+        "ref": "Lc 22.1–71 · ONBV",
+        "caption": "Eu cruzei o olhar com ele depois de negar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_22": [
+      {
+        "id": "post-lc22-lucas-22",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Pátio, de Madrugada",
+        "ref": "Lc 22.1–71 · ONBV",
+        "badge": "Lucas 22 · Jerusalém · O Galo",
+        "image": "assets/media/lc_22/lc22_lucas_22_post.jpg",
+        "mediaHint": "Um pescador perto de uma fogueira num pátio escuro, encontrando o olhar de Jesus preso do outro lado, enquanto um galo canta.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu jurei ir com ele até a morte. Perto da fogueira, neguei três vezes. O galo cantou e "
+          },
+          {
+            "type": "term",
+            "key": "lucas22",
+            "value": "Jesus voltou o olhar para Pedro"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "lc-22-1-71",
+          "ref": "Lucas 22.1–71",
+          "book": "lc",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 71,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.22.NVI"
+        },
+        "contextNote": "Na ceia, Jesus diz: entre vocês eu estou como quem serve (22.27).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc22-1",
+      "eraId": "lc_22",
+      "seriesTitle": "Lucas · A Cruz e Emaús",
+      "nextLabel": "Ir para Lc 23",
+      "nextReelId": "reel-lc23-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/lc_22/videos/lc22_lucas_22_reel.mp4",
+      "posterAsset": "assets/media/lc_22/lc22_lucas_22_post.jpg",
+      "mediaHint": "Um pescador perto de uma fogueira num pátio escuro, encontrando o olhar de Jesus preso do outro lado, enquanto um galo canta.",
+      "durationLabel": "0:36",
+      "likes": 992,
+      "caption": "Eu fui para fora do pátio, chorando amargamente.",
+      "subtitle": "“eu quero fazer a sua vontade, e não a minha” — Lc 22.42",
+      "ref": "Lc 22.1–71 · ONBV",
+      "comments": []
+    }
+  ]
+}

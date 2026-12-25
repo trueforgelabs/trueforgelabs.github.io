@@ -1,0 +1,146 @@
+{
+  "characters": {
+    "dalila": {
+      "id": "dalila",
+      "name": "Dalila",
+      "handle": "@dalila.soreque",
+      "avatar": "assets/characters/dalila/avatar.jpg",
+      "sheetAsset": "assets/characters/dalila/sheet.jpg",
+      "status": "Do vale de Soreque, comprada pelos filisteus",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "jz_16",
+      "bio": "Moro no vale de Soreque. Os chefes filisteus me prometeram mil e cem moedas de prata cada um se eu descobrisse o segredo da força de Sansão — e eu insisti até ele abrir o coração.",
+      "lineage": "Vale de Soreque"
+    }
+  },
+  "terms": {
+    "dagom": {
+      "word": "Dagom",
+      "characterId": "sansao",
+      "question": "Quem era Dagom, e por que os filisteus fizeram festa no templo dele?",
+      "characterAnswer": "Era o deus dos cereais que os filisteus adoravam em Gaza. Eles cantavam que Dagom tinha entregado o inimigo nas mãos deles — e eu estava ali, cego, como prova. Mas o meu Deus ainda ouvia a minha voz.",
+      "appNote": "Dagom era uma divindade semítica associada aos grãos. Mais tarde, a arca da aliança derrubará a estátua de Dagom em Asdode (1 Sm 5).",
+      "ref": "Jz 16.23–30 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_16",
+      "title": "Dalila e as Colunas de Dagom",
+      "ref": "Jz 16.1–31",
+      "state": "playable",
+      "description": "Sansão carrega as portas de Gaza até Hebrom. Dalila, subornada pelos chefes filisteus, insiste até descobrir o segredo de sua força; o cabelo é cortado, os olhos furados, e Sansão gira o moinho em Gaza. No templo de Dagom, ele ora uma última vez e derruba as colunas.",
+      "avatars": [
+        "sansao",
+        "dalila",
+        "manoa"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_16": [
+      {
+        "id": "st-jz16-1",
+        "characterId": "sansao",
+        "time": "Templo de Dagom · Gaza",
+        "image": "assets/media/jz_16/jz16_colunas_dagom_post.jpg",
+        "mediaHint": "Sansão cego, com o cabelo começando a crescer, empurrando duas colunas centrais do templo de Dagom em Gaza enquanto o teto lotado de filisteus começa a ruir.",
+        "ref": "Jz 16.1–31 · ONBV",
+        "caption": "Os filisteus me trouxeram ao templo de Dagom para fazê-los rir. Pedi ao menino que me guiava para me deixar apalpar as colunas. Meu cabelo voltou a crescer — e eu voltei a orar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_16": [
+      {
+        "id": "post-jz16-colunas-dagom",
+        "type": "image",
+        "characterId": "sansao",
+        "time": "Templo de Dagom · Gaza",
+        "ref": "Jz 16.1–31 · ONBV",
+        "badge": "Juízes 16 · Gaza · Só Mais Esta Vez",
+        "image": "assets/media/jz_16/jz16_colunas_dagom_post.jpg",
+        "mediaHint": "Sansão cego, com o cabelo começando a crescer, empurrando duas colunas centrais do templo de Dagom em Gaza enquanto o teto lotado de filisteus começa a ruir.",
+        "featuredCharacters": [
+          "sansao",
+          "dalila"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Abri todo o meu coração a "
+          },
+          {
+            "type": "mention",
+            "characterId": "dalila",
+            "value": "@dalila.soreque"
+          },
+          {
+            "type": "text",
+            "value": ", e ela chamou o homem que cortou minhas sete tranças. Perdi a força, perdi os olhos e girei o moinho na prisão de Gaza. No templo de "
+          },
+          {
+            "type": "term",
+            "key": "dagom",
+            "value": "Dagom"
+          },
+          {
+            "type": "text",
+            "value": ", orei: Senhor, lembra-te de mim, só mais esta vez! E empurrei as colunas."
+          }
+        ],
+        "verse": {
+          "id": "jz-16-1-31",
+          "ref": "Juízes 16.1–31",
+          "book": "jz",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.16.NVI"
+        },
+        "contextNote": "Jz 16.22 observa discretamente que o cabelo de Sansão 'começou a crescer de novo', preparando a oração final do herói e o cumprimento parcial da promessa de Jz 13.5.",
+        "comments": [
+          {
+            "characterId": "dalila",
+            "role": "Do vale de Soreque",
+            "text": "Três vezes ele zombou de mim. Na quarta, perguntei como podia dizer que me amava se não confiava em mim... e ele abriu o coração.",
+            "replies": [
+              {
+                "characterId": "sansao",
+                "role": "Nazireu de Dã",
+                "text": "Achei que o Senhor continuaria comigo como das outras vezes. Eu não sabia que Ele tinha se afastado de mim."
+              }
+            ]
+          },
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "Os irmãos e toda a família de Sansão desceram, levaram seu corpo e o sepultaram entre Zorá e Estaol, no túmulo de Manoá, seu pai."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz16-1",
+      "eraId": "jz_16",
+      "seriesTitle": "Tempo dos Juízes · A Saga de Sansão",
+      "nextLabel": "Ir para Jz 17",
+      "nextReelId": "reel-jz17-1",
+      "characterId": "sansao",
+      "videoAsset": "assets/media/jz_16/videos/jz16_colunas_dagom_reel.mp4",
+      "posterAsset": "assets/media/jz_16/jz16_colunas_dagom_post.jpg",
+      "mediaHint": "Sansão cego, com o cabelo começando a crescer, empurrando duas colunas centrais do templo de Dagom em Gaza enquanto o teto lotado de filisteus começa a ruir.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Cego, preso e humilhado, fiz a oração mais sincera da minha vida: lembra-te de mim!",
+      "subtitle": "“Peço que se lembre de mim, e que só mais esta vez me dê força” — Jz 16.28",
+      "ref": "Jz 16.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

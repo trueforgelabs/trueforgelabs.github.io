@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel28": {
+      "word": "Você era um exemplo de perfeição",
+      "characterId": "ezequiel",
+      "question": "Esse texto fala de Satanás?",
+      "characterAnswer": "Eu falei do rei de Tiro, com imagens do Éden e dos querubins. Muitos leitores veem nele também a queda do inimigo de Deus, que caiu por orgulho.",
+      "appNote": "Is 14.12–15 tem uma imagem parecida sobre o rei da Babilônia. As pedras preciosas de 28.13 lembram as do peitoral do sumo sacerdote (Êx 28.17–20).",
+      "ref": "Ez 28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_28",
+      "title": "O Querubim Expulso",
+      "ref": "Ez 28.1–26",
+      "state": "playable",
+      "description": "O príncipe de Tiro diz no coração: eu sou um deus. Ele se acha mais sábio que Daniel. Deus responde que ele é homem e morrerá. Depois, um lamento pelo rei de Tiro: você estava no Éden, era querubim da guarda, perfeito até que se achou maldade em você. Por isso foi lançado do monte de Deus. Sidom também será julgada.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_28": [
+      {
+        "id": "st-ez28-1",
+        "characterId": "ezequiel",
+        "time": "O Rei que Se Achou Deus",
+        "image": "assets/media/ez_28/ez28_ezequiel_28_post.jpg",
+        "mediaHint": "Um rei coberto de joias num trono à beira do mar, caindo enquanto um jardim brilhante desaparece atrás dele.",
+        "ref": "Ez 28.1–26 · ONBV",
+        "caption": "Eu cantei sobre o rei que se achou um deus."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_28": [
+      {
+        "id": "post-ez28-ezequiel-28",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "O Rei que Se Achou Deus",
+        "ref": "Ez 28.1–26 · ONBV",
+        "badge": "Ezequiel 28 · Tiro · Do Éden ao Chão",
+        "image": "assets/media/ez_28/ez28_ezequiel_28_post.jpg",
+        "mediaHint": "Um rei coberto de joias num trono à beira do mar, caindo enquanto um jardim brilhante desaparece atrás dele.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 1136,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei de Tiro dizia: eu sou um deus. Eu cantei o lamento de Deus sobre ele: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel28",
+            "value": "Você era um exemplo de perfeição"
+          },
+          {
+            "type": "text",
+            "value": ". Mas o orgulho o derrubou."
+          }
+        ],
+        "verse": {
+          "id": "ez-28-1-26",
+          "ref": "Ezequiel 28.1–26",
+          "book": "ez",
+          "chapter": 28,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.28.NVI"
+        },
+        "contextNote": "A comparação com Daniel (28.3) mostra que a sabedoria de Daniel já era famosa na Babilônia.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez28-1",
+      "eraId": "ez_28",
+      "seriesTitle": "Ezequiel · Mensagens às Nações",
+      "nextLabel": "Ir para Ez 29",
+      "nextReelId": "reel-ez29-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_28/videos/ez28_ezequiel_28_reel.mp4",
+      "posterAsset": "assets/media/ez_28/ez28_ezequiel_28_post.jpg",
+      "mediaHint": "Um rei coberto de joias num trono à beira do mar, caindo enquanto um jardim brilhante desaparece atrás dele.",
+      "durationLabel": "0:34",
+      "likes": 1238,
+      "caption": "Eu cantei: você era um exemplo de perfeição, até o orgulho.",
+      "subtitle": "“Você era um exemplo de perfeição” — Ez 28.12",
+      "ref": "Ez 28.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

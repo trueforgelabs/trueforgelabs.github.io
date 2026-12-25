@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo50": {
+      "word": "todos os animais das florestas, todo o gado que pasta sobre os montes, são meus",
+      "characterId": "asafe",
+      "question": "O que Deus queria do povo?",
+      "characterAnswer": "Não animais, que já eram dele. Ele queria gratidão e vida sincera. Eu cantei esse aviso para que ninguém pensasse que podia comprar Deus com ofertas.",
+      "appNote": "Asafe foi um levita nomeado por Davi como chefe dos cantores (1 Cr 16.4–5). O Sl 50 é o único salmo de Asafe fora do Terceiro Livro (73–83).",
+      "ref": "Sl 50 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_50",
+      "title": "O Gado dos Mil Montes",
+      "ref": "Sl 50.1–23",
+      "state": "playable",
+      "description": "Deus convoca a terra para julgar o seu povo. Ele não precisa de sacrifícios de animais, porque todos os animais já são dele. O que ele quer é gratidão, fidelidade e um clamor sincero no dia da angústia. Os que recitam a aliança e vivem no mal são advertidos.",
+      "avatars": [
+        "asafe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_50": [
+      {
+        "id": "st-sl50-1",
+        "characterId": "asafe",
+        "time": "Um Tribunal Divino",
+        "image": "assets/media/sl_50/sl50_salmo_50_post.jpg",
+        "mediaHint": "Montes cobertos de rebanhos sob um céu de fogo, e um altar com animais diante de um povo reunido em silêncio.",
+        "ref": "Sl 50.1–23 · ONBV",
+        "caption": "Eu ouvi Deus convocar toda a terra, do nascer ao pôr do sol."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_50": [
+      {
+        "id": "post-sl50-salmo-50",
+        "type": "image",
+        "characterId": "asafe",
+        "time": "Um Tribunal Divino",
+        "ref": "Sl 50.1–23 · ONBV",
+        "badge": "Salmos 50 · Salmo de Asafe · Deus Não Tem Fome",
+        "image": "assets/media/sl_50/sl50_salmo_50_post.jpg",
+        "mediaHint": "Montes cobertos de rebanhos sob um céu de fogo, e um altar com animais diante de um povo reunido em silêncio.",
+        "featuredCharacters": [
+          "asafe"
+        ],
+        "likes": 750,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus diz: não vou repreendê-los pelos sacrifícios. "
+          },
+          {
+            "type": "term",
+            "key": "salmo50",
+            "value": "todos os animais das florestas, todo o gado que pasta sobre os montes, são meus"
+          },
+          {
+            "type": "text",
+            "value": "! Se eu tivesse fome, não diria a vocês. Ofereçam um coração grato e cumpram as suas promessas. Clamem a mim na dificuldade, e eu os salvarei."
+          }
+        ],
+        "verse": {
+          "id": "sl-50-1-23",
+          "ref": "Salmos 50.1–23",
+          "book": "sl",
+          "chapter": 50,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.50.NVI"
+        },
+        "contextNote": "Deus convida: 'Clamem a mim quando estiverem em dificuldade, e eu os salvarei' (Sl 50.15).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl50-1",
+      "eraId": "sl_50",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 51",
+      "nextReelId": "reel-sl51-1",
+      "characterId": "asafe",
+      "videoAsset": "assets/media/sl_50/videos/sl50_salmo_50_reel.mp4",
+      "posterAsset": "assets/media/sl_50/sl50_salmo_50_post.jpg",
+      "mediaHint": "Montes cobertos de rebanhos sob um céu de fogo, e um altar com animais diante de um povo reunido em silêncio.",
+      "durationLabel": "0:32",
+      "likes": 940,
+      "caption": "Deus não precisa dos nossos animais. Eu cantei: ele quer um coração grato.",
+      "subtitle": "“todos os animais das florestas, todo o gado que pasta sobre os montes, são meus” — Sl 50.10",
+      "ref": "Sl 50.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

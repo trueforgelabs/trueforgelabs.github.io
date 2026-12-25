@@ -1,0 +1,133 @@
+{
+  "characters": {
+    "tiago_irmao": {
+      "id": "tiago_irmao",
+      "name": "Tiago, irmão do Senhor",
+      "handle": "@tiago.de.jerusalem",
+      "avatar": "assets/characters/tiago_irmao/avatar.jpg",
+      "sheetAsset": "assets/characters/tiago_irmao/sheet.jpg",
+      "status": "Não vamos impor peso aos gentios",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_15",
+      "bio": "Líder da igreja de Jerusalém. Quando a discussão sobre os gentios chegou até nós, ouvi Pedro, Paulo e Barnabé e propus não impor a eles as nossas leis. Recebi Paulo na sua última visita a Jerusalém.",
+      "lineage": "Irmão do Senhor · Igreja de Jerusalém"
+    },
+    "silas": {
+      "id": "silas",
+      "name": "Silas",
+      "handle": "@silas.companheiro",
+      "avatar": "assets/characters/silas/avatar.jpg",
+      "sheetAsset": "assets/characters/silas/sheet.jpg",
+      "status": "Cantando à meia-noite",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_15",
+      "bio": "Um dos líderes da igreja de Jerusalém e profeta, enviado com a carta aos gentios. Viajei com Paulo pela Macedônia, fui açoitado em Filipos e cantei hinos na prisão.",
+      "lineage": "Líder da igreja de Jerusalém"
+    }
+  },
+  "terms": {
+    "atos15": {
+      "word": "nós não devemos insistir que os gentios que se convertem a Deus devam obedecer às nossas leis judaicas",
+      "characterId": "tiago_irmao",
+      "question": "O que a carta pediu aos gentios?",
+      "characterAnswer": "Pouca coisa: que se guardassem da comida oferecida aos ídolos, da carne de animais estrangulados sem sangrar e da imoralidade sexual. Nós escrevemos que pareceu bem ao Espírito Santo e a nós não impor mais nada.",
+      "appNote": "A reunião de Jerusalém decidiu que os gentios não precisavam obedecer às leis judaicas para seguir Jesus. Paulo conta mais tarde que este Tiago era irmão do Senhor (Gl 1.19).",
+      "ref": "At 15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_15",
+      "title": "Salvos pela Graça",
+      "ref": "At 15.1–41",
+      "state": "playable",
+      "description": "Alguns ensinam que os gentios precisam ser circuncidados para serem salvos. Paulo e Barnabé sobem a Jerusalém, e os apóstolos e presbíteros se reúnem. Pedro lembra que Deus deu o Espírito também aos gentios e que todos são salvos pela graça do Senhor Jesus. Tiago propõe não impor as leis judaicas aos gentios, apenas pedir que evitem alguns costumes. Uma carta é enviada com Judas Barsabás e Silas. Depois, Paulo e Barnabé se separam por causa de João Marcos, e Paulo escolhe Silas.",
+      "avatars": [
+        "tiago_irmao",
+        "pedro",
+        "paulo",
+        "barnabe",
+        "silas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_15": [
+      {
+        "id": "st-at15-1",
+        "characterId": "tiago_irmao",
+        "time": "Em Jerusalém",
+        "image": "assets/media/at_15/at15_atos_15_post.jpg",
+        "mediaHint": "Anciãos sentados em círculo numa sala de Jerusalém, ouvindo um homem de barba grisalha falar de pé, enquanto uma carta é escrita ao lado.",
+        "ref": "At 15.1–41 · ONBV",
+        "caption": "Eu ouvi todos e dei a minha opinião."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_15": [
+      {
+        "id": "post-at15-atos-15",
+        "type": "image",
+        "characterId": "tiago_irmao",
+        "time": "Em Jerusalém",
+        "ref": "At 15.1–41 · ONBV",
+        "badge": "Atos 15 · Jerusalém · A Grande Reunião",
+        "image": "assets/media/at_15/at15_atos_15_post.jpg",
+        "mediaHint": "Anciãos sentados em círculo numa sala de Jerusalém, ouvindo um homem de barba grisalha falar de pé, enquanto uma carta é escrita ao lado.",
+        "featuredCharacters": [
+          "tiago_irmao"
+        ],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A discussão foi longa. Depois de ouvir Pedro, Paulo e Barnabé, eu disse que "
+          },
+          {
+            "type": "term",
+            "key": "atos15",
+            "value": "nós não devemos insistir que os gentios que se convertem a Deus devam obedecer às nossas leis judaicas"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "at-15-1-41",
+          "ref": "Atos 15.1–41",
+          "book": "at",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 41,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.15.NVI"
+        },
+        "contextNote": "Pedro afirma que todos são salvos pela graça de nosso Senhor Jesus, judeus e gentios (15.11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at15-1",
+      "eraId": "at_15",
+      "seriesTitle": "Atos · As Viagens de Paulo",
+      "nextLabel": "Ir para At 16",
+      "nextReelId": "reel-at16-1",
+      "characterId": "tiago_irmao",
+      "videoAsset": "assets/media/at_15/videos/at15_atos_15_reel.mp4",
+      "posterAsset": "assets/media/at_15/at15_atos_15_post.jpg",
+      "mediaHint": "Anciãos sentados em círculo numa sala de Jerusalém, ouvindo um homem de barba grisalha falar de pé, enquanto uma carta é escrita ao lado.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Eu disse: não vamos impor aos gentios as nossas leis.",
+      "subtitle": "“todos são salvos pela graça de nosso Senhor Jesus” — At 15.11",
+      "ref": "At 15.1–41 · ONBV",
+      "comments": []
+    }
+  ]
+}

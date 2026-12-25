@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "oseias12": {
+      "word": "Oh, voltem-se para o seu Deus!",
+      "characterId": "oseias",
+      "question": "Por que contar a história de Jacó?",
+      "characterAnswer": "Porque Israel tinha o nome dele e esqueceu o caminho dele. Eu lembrei que Jacó também era enganador, mas encontrou Deus e mudou. Ainda havia tempo.",
+      "appNote": "Os episódios estão em Gn 25.26 (o calcanhar de Esaú), Gn 32.24–30 (a luta em Peniel), Gn 28 e 35 (Betel) e Gn 29 (o trabalho por Raquel).",
+      "ref": "Os 12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "os_12",
+      "title": "A História de Jacó",
+      "ref": "Os 12.1–14",
+      "state": "playable",
+      "description": "Israel corre atrás do vento e faz aliança com a Assíria e o Egito. Deus lembra a história de Jacó: segurou o irmão no ventre, lutou com Deus, chorou e pediu bênção, e encontrou Deus em Betel. Jacó fugiu para a Síria e cuidou de ovelhas por uma esposa; Deus tirou Israel do Egito por um profeta. Por isso: voltem para o seu Deus.",
+      "avatars": [
+        "oseias",
+        "jaco"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "os_12": [
+      {
+        "id": "st-os12-1",
+        "characterId": "oseias",
+        "time": "Lembrando os Pais",
+        "image": "assets/media/os_12/os12_oseias_12_post.jpg",
+        "mediaHint": "O profeta contando a história de Jacó lutando com o anjo à beira de um rio, diante de mercadores com balanças falsas.",
+        "ref": "Os 12.1–14 · ONBV",
+        "caption": "Eu lembrei Israel de onde ele veio."
+      }
+    ]
+  },
+  "postsByEra": {
+    "os_12": [
+      {
+        "id": "post-os12-oseias-12",
+        "type": "image",
+        "characterId": "oseias",
+        "time": "Lembrando os Pais",
+        "ref": "Os 12.1–14 · ONBV",
+        "badge": "Oseias 12 · Israel · O Filho que Lutou com Deus",
+        "image": "assets/media/os_12/os12_oseias_12_post.jpg",
+        "mediaHint": "O profeta contando a história de Jacó lutando com o anjo à beira de um rio, diante de mercadores com balanças falsas.",
+        "featuredCharacters": [
+          "oseias"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu contei de novo a história de Jacó, que chorou e pediu bênção. E chamei: "
+          },
+          {
+            "type": "term",
+            "key": "oseias12",
+            "value": "Oh, voltem-se para o seu Deus!"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "os-12-1-14",
+          "ref": "Oseias 12.1–14",
+          "book": "os",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/HOS.12.NVI"
+        },
+        "contextNote": "12.13 fala de Moisés como o profeta por quem Deus tirou Israel do Egito.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-os12-1",
+      "eraId": "os_12",
+      "seriesTitle": "Oseias · O Amor que Não Desiste",
+      "nextLabel": "Ir para Os 13",
+      "nextReelId": "reel-os13-1",
+      "characterId": "oseias",
+      "videoAsset": "assets/media/os_12/videos/os12_oseias_12_reel.mp4",
+      "posterAsset": "assets/media/os_12/os12_oseias_12_post.jpg",
+      "mediaHint": "O profeta contando a história de Jacó lutando com o anjo à beira de um rio, diante de mercadores com balanças falsas.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Eu chamei: voltem para o seu Deus, como Jacó voltou.",
+      "subtitle": "“Oh, voltem-se para o seu Deus!” — Os 12.6",
+      "ref": "Os 12.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

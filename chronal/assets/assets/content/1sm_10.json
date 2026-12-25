@@ -1,0 +1,125 @@
+{
+  "characters": {},
+  "terms": {
+    "bagagem": {
+      "word": "bagagem",
+      "characterId": "saul",
+      "question": "Por que o rei escolhido estava escondido no meio da bagagem?",
+      "characterAnswer": "Eu já sabia que tinha sido ungido, mas tive medo do peso diante de todas as tribos. Preferi me esconder entre as cargas. Só depois que o Senhor respondeu onde eu estava, eles correram e me trouxeram.",
+      "appNote": "Saul começa humilde e hesitante (1 Sm 9.21; 10.22), mas alguns 'vadios' o desprezam (10.27), um conflito que ele inicialmente ignora com sabedoria.",
+      "ref": "1 Sm 10.21–24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_10",
+      "title": "Viva o Rei!",
+      "ref": "1 Sm 10.1–27",
+      "state": "playable",
+      "description": "Samuel unge Saul em segredo e lhe dá três sinais, que se cumprem: Saul profetiza com um grupo de profetas. Em Mispá, a sorte cai sobre Benjamim, sobre a família de Matri e sobre Saul, que está escondido entre a bagagem. O povo grita: 'Viva o rei!'.",
+      "avatars": [
+        "saul",
+        "samuel",
+        "anciaos_israel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_10": [
+      {
+        "id": "st-1sm10-1",
+        "characterId": "saul",
+        "time": "Mispá · Sorteio do Rei",
+        "image": "assets/media/1sm_10/1sm10_viva_o_rei_post.jpg",
+        "mediaHint": "Saul sendo puxado de trás de uma pilha de bagagens no acampamento de Mispá, enquanto Samuel o apresenta ao povo e todos erguem os braços gritando.",
+        "ref": "1 Sm 10.1–27 · ONBV",
+        "caption": "Samuel derramou azeite na minha cabeça e me beijou. No caminho de volta, tudo o que ele disse aconteceu — e eu profetizei no meio dos profetas!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_10": [
+      {
+        "id": "post-1sm10-viva-o-rei",
+        "type": "image",
+        "characterId": "saul",
+        "time": "Mispá · Sorteio do Rei",
+        "ref": "1 Sm 10.1–27 · ONBV",
+        "badge": "1 Samuel 10 · Mispá · O Primeiro Rei",
+        "image": "assets/media/1sm_10/1sm10_viva_o_rei_post.jpg",
+        "mediaHint": "Saul sendo puxado de trás de uma pilha de bagagens no acampamento de Mispá, enquanto Samuel o apresenta ao povo e todos erguem os braços gritando.",
+        "featuredCharacters": [
+          "saul",
+          "samuel"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando a sorte caiu sobre o meu nome, eu estava escondido no meio da "
+          },
+          {
+            "type": "term",
+            "key": "bagagem",
+            "value": "bagagem"
+          },
+          {
+            "type": "text",
+            "value": ". Me trouxeram para o meio do povo — eu era o mais alto de todos. "
+          },
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": " perguntou: vocês estão vendo o homem que o Senhor escolheu? E todos gritaram: viva o rei!"
+          }
+        ],
+        "verse": {
+          "id": "1sm-10-1-27",
+          "ref": "1 Samuel 10.1–27",
+          "book": "1sm",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.10.NVI"
+        },
+        "contextNote": "Samuel escreve 'os direitos e deveres do rei' num rolo e o deposita diante do Senhor (1 Sm 10.25), uma monarquia limitada pela palavra de Deus.",
+        "comments": [
+          {
+            "characterId": "anciaos_israel",
+            "role": "Povo de Israel",
+            "text": "Viva o rei! Agora temos alguém à nossa frente como as outras nações!"
+          },
+          {
+            "characterId": "samuel",
+            "role": "Profeta de Israel",
+            "text": "O Espírito do Senhor veio sobre você, Saul. Faça o que a sua mão encontrar para fazer, porque Deus está com você."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm10-1",
+      "eraId": "1sm_10",
+      "seriesTitle": "1 Samuel · Saul, o Primeiro Rei",
+      "nextLabel": "Ir para 1 Sm 11",
+      "nextReelId": "reel-1sm11-1",
+      "characterId": "saul",
+      "videoAsset": "assets/media/1sm_10/videos/1sm10_viva_o_rei_reel.mp4",
+      "posterAsset": "assets/media/1sm_10/1sm10_viva_o_rei_post.jpg",
+      "mediaHint": "Saul sendo puxado de trás de uma pilha de bagagens no acampamento de Mispá, enquanto Samuel o apresenta ao povo e todos erguem os braços gritando.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Escondido entre as bagagens, ouvi todo Israel gritar: viva o rei!",
+      "subtitle": "“Viva o rei!” — 1 Sm 10.24",
+      "ref": "1 Sm 10.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

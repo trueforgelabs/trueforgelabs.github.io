@@ -1,0 +1,106 @@
+{
+  "characters": {},
+  "terms": {
+    "justoComTodos": {
+      "word": "foi um rei justo, tratando com igualdade todo o povo",
+      "characterId": "joabe",
+      "question": "O que mudou em Israel depois das vitórias de Davi?",
+      "characterAnswer": "Pela primeira vez, as tribos tinham paz nas fronteiras e um governo organizado: eu no exército, sacerdotes no santuário, um secretário e um cronista. E o rei julgava com retidão. Eu cuidava das guerras; ele cuidava do povo.",
+      "appNote": "2 Sm 8 resume o auge do reino davídico. A promessa feita a Abraão sobre a terra 'do rio do Egito até o Eufrates' (Gn 15.18) se aproxima do cumprimento.",
+      "ref": "2 Sm 8.15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_08",
+      "title": "As Vitórias de Davi",
+      "ref": "2 Sm 8.1–18",
+      "state": "playable",
+      "description": "Davi derrota filisteus, moabitas, Zobá, os arameus e edomitas, consagrando ao Senhor o ouro e a prata do despojo. Ele reina com justiça sobre Israel e organiza seus oficiais: Joabe no exército, Zadoque e Aimeleque como sacerdotes.",
+      "avatars": [
+        "davi",
+        "joabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_08": [
+      {
+        "id": "st-2sm08-1",
+        "characterId": "joabe",
+        "time": "Campanhas do Rei · De Gate a Damasco",
+        "image": "assets/media/2sm_08/2sm08_vitorias_davi_post.jpg",
+        "mediaHint": "Mapa ilustrado em estilo de pergaminho com as campanhas de Davi, de Gate à Filístia até Damasco e Edom, com Joabe à frente de soldados sob o estandarte real.",
+        "ref": "2 Sm 8.1–18 · ONBV",
+        "caption": "Por onde o rei ia, o Senhor lhe dava vitória. Comandei as tropas de Gate até o Eufrates."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_08": [
+      {
+        "id": "post-2sm08-vitorias-davi",
+        "type": "image",
+        "characterId": "joabe",
+        "time": "Campanhas do Rei · De Gate a Damasco",
+        "ref": "2 Sm 8.1–18 · ONBV",
+        "badge": "2 Samuel 8 · O Reino se Expande · Justiça e Retidão",
+        "image": "assets/media/2sm_08/2sm08_vitorias_davi_post.jpg",
+        "mediaHint": "Mapa ilustrado em estilo de pergaminho com as campanhas de Davi, de Gate à Filístia até Damasco e Edom, com Joabe à frente de soldados sob o estandarte real.",
+        "featuredCharacters": [
+          "joabe",
+          "davi"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Vencemos filisteus, moabitas, arameus e edomitas. O ouro e a prata do despojo, o rei não guardou para si: consagrou tudo ao Senhor. Eu comando o exército, mas o que todos comentam é que o rei "
+          },
+          {
+            "type": "term",
+            "key": "justoComTodos",
+            "value": "foi um rei justo, tratando com igualdade todo o povo"
+          }
+        ],
+        "verse": {
+          "id": "2sm-08-1-18",
+          "ref": "2 Samuel 8.1–18",
+          "book": "2sm",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.8.NVI"
+        },
+        "contextNote": "A lista de oficiais (2 Sm 8.16–18) inclui os 'queretitas e peletitas', a guarda pessoal de mercenários estrangeiros de Davi.",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Rei de Israel",
+            "text": "Não foi a minha espada. O Senhor me deu vitória por onde eu fui."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm08-1",
+      "eraId": "2sm_08",
+      "seriesTitle": "2 Samuel · Davi Rei",
+      "nextLabel": "Ir para 2 Sm 9",
+      "nextReelId": "reel-2sm09-1",
+      "characterId": "joabe",
+      "videoAsset": "assets/media/2sm_08/videos/2sm08_vitorias_davi_reel.mp4",
+      "posterAsset": "assets/media/2sm_08/2sm08_vitorias_davi_post.jpg",
+      "mediaHint": "Mapa ilustrado em estilo de pergaminho com as campanhas de Davi, de Gate à Filístia até Damasco e Edom, com Joabe à frente de soldados sob o estandarte real.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "O Senhor deu vitória a Davi por onde ele foi — e Davi reinou com justiça.",
+      "subtitle": "“Davi foi um rei justo, tratando com igualdade todo o povo de Israel.” — 2 Sm 8.15",
+      "ref": "2 Sm 8.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "senhorQueSantifica": {
+      "word": "“Eu sou o Senhor que os santifica”",
+      "characterId": "moises",
+      "question": "Qual o consolo escondido em Levítico 20.8 em meio a advertências tão sérias?",
+      "characterAnswer": "Deus não joga sobre nós um peso impossível para cumprirmos sozinhos! Ele mesmo declara: “Eu sou o Senhor que os santifica!” — é a presença e a graça dele que nos separam para pertencer a Ele, acima da crueldade de Moloque e da feitiçaria das nações vizinhas!",
+      "appNote": "Repare na responsabilidade comunitária em Lv 20.4–5: se a sociedade fechar os olhos e fingir não ver quando crianças são sacrificadas a Moloque, a omissão também traz culpa — ninguém pode ficar indiferente à violência contra inocentes!",
+      "ref": "Lv 20.1–8, 22–26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_20",
+      "title": "Fidelidade Inegociável · “Eu Vos Santifico”",
+      "ref": "Lv 20.1–27",
+      "state": "playable",
+      "description": "Advertências solenes contra o culto a Moloque, ocultismo e violência familiar — sustentadas pela promessa de pertença: “Vocês serão meus, pois eu sou o Senhor que os santifica.”",
+      "avatars": [
+        "moises",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_20": [
+      {
+        "id": "st-lv20-1",
+        "characterId": "moises",
+        "time": "Sinai · Povo separado para Deus",
+        "image": "assets/media/lv_20/lv20_povo_separado_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) falando solenemente diante dos anciãos e pais de Israel sob o céu claro do Sinai, convocando o povo a proteger a vida infantil e viver separado para Deus.",
+        "ref": "Lv 20.1–27 · ONBV",
+        "caption": "“Não fechem os olhos diante da crueldade contra inocentes! Consagrem-se e sejam santos, porque eu sou o Senhor que os separa para serem meus!”"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_20": [
+      {
+        "id": "post-lv20-moloque-santificacao",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Proteção aos inocentes",
+        "ref": "Lv 20.1–27 · ONBV",
+        "badge": "Levítico 20 · Capítulo completo · “Sereis meus”",
+        "image": "assets/media/lv_20/lv20_povo_separado_post.jpg",
+        "mediaHint": "Comunidade israelita reunida diante de Moisés sob o olhar protetor da nuvem no Sinai, renovando o compromisso com a vida, a família e a fidelidade exclusiva ao Senhor.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 642,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor deixa clara a gravidade das violações que destroem a vida no meio do povo — especialmente sacrificar filhos a Moloque (condenando até a omissão da comunidade!), o ocultismo e a ruína da família — ancorando tudo na promessa de pertença: "
+          },
+          {
+            "type": "term",
+            "key": "senhorQueSantifica",
+            "value": "“Eu sou o Senhor que os santifica”"
+          },
+          {
+            "type": "text",
+            "value": " — “separei vocês dentre os povos para serem meus!”"
+          }
+        ],
+        "verse": {
+          "id": "lv-20-1-27",
+          "ref": "Levítico 20.1–27",
+          "book": "lv",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.20.NVI"
+        },
+        "contextNote": "Repare no fim do capítulo (v. 26): a santidade de Israel não nasce de orgulho superior, mas de ser amado e separado por Deus (“separei vocês para serem MEUS”)!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv20-1",
+      "eraId": "lv_20",
+      "seriesTitle": "Levítico 20 · “Separei Vocês Para Serem Meus”",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv20-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/lv_20/videos/lv20_povo_separado.mp4",
+      "posterAsset": "assets/media/lv_20/lv20_povo_separado_post.jpg",
+      "mediaHint": "Vídeo animado: luz dourada sobre o acampamento de Israel reunido sob a nuvem da aliança, celebrando o Deus que santifica e guarda seu povo.",
+      "durationLabel": "0:12",
+      "likes": 610,
+      "caption": "Deus defende os inocentes e chama Israel à fidelidade: “Eu sou o Senhor que os santifica.”",
+      "subtitle": "“Separei vocês dentre os povos para serem meus.” — Lv 20.26",
+      "ref": "Lv 20.7–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

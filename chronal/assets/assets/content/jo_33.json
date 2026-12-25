@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "deusSeRevela": {
+      "word": "Deus se revela ao homem, de um modo ou de outro",
+      "characterId": "eliu",
+      "question": "O que você trouxe de diferente dos outros amigos?",
+      "characterAnswer": "Eu não disse que Jó sofria por um pecado escondido. Eu disse que Deus pode usar o sofrimento para ensinar e livrar o homem. Eu também fui feito de barro, como ele.",
+      "appNote": "Eliú introduz a ideia do sofrimento como instrução e da intervenção de um mediador que oferece um 'resgate' (Jó 33.23–24), retomando o anseio de Jó (9.33; 16.19).",
+      "ref": "Jó 33.14–28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_33",
+      "title": "Deus Fala de Muitas Maneiras",
+      "ref": "Jó 33.1–33",
+      "state": "playable",
+      "description": "Eliú se dirige a Jó como um igual, feito do mesmo barro. Ele contesta a ideia de que Deus não responde: Deus fala por sonhos, visões da noite e até pela dor na cama. E se houver um anjo mediador, Deus resgata a pessoa da cova.",
+      "avatars": [
+        "eliu",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_33": [
+      {
+        "id": "st-jo33-1",
+        "characterId": "eliu",
+        "time": "O Discurso de Eliú",
+        "image": "assets/media/jo_33/jo33_deus_fala_post.jpg",
+        "mediaHint": "Eliú sentado diante de Jó, falando com calma, enquanto ao fundo um homem dorme e tem um sonho luminoso.",
+        "ref": "Jó 33.1–33 · ONBV",
+        "caption": "Jó, ouça bem as minhas palavras. O Espírito de Deus me criou, e o sopro do Todo-poderoso me dá vida."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_33": [
+      {
+        "id": "post-jo33-deus-fala",
+        "type": "image",
+        "characterId": "eliu",
+        "time": "O Discurso de Eliú",
+        "ref": "Jó 33.1–33 · ONBV",
+        "badge": "Jó 33 · Buz · Deus Não Está Calado",
+        "image": "assets/media/jo_33/jo33_deus_fala_post.jpg",
+        "mediaHint": "Eliú sentado diante de Jó, falando com calma, enquanto ao fundo um homem dorme e tem um sonho luminoso.",
+        "featuredCharacters": [
+          "eliu"
+        ],
+        "likes": 721,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Você diz que Deus não lhe responde. Mas eu afirmo que "
+          },
+          {
+            "type": "term",
+            "key": "deusSeRevela",
+            "value": "Deus se revela ao homem, de um modo ou de outro"
+          },
+          {
+            "type": "text",
+            "value": ": em sonhos, em visões da noite, quando o sono cai sobre os homens. Às vezes fala pela dor na cama. Se houver um anjo, um entre mil, que diga: salve esse homem, aqui está o resgate, a pessoa volta à luz."
+          }
+        ],
+        "verse": {
+          "id": "jo-33-1-33",
+          "ref": "Jó 33.1–33",
+          "book": "jo",
+          "chapter": 33,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.33.NVI"
+        },
+        "contextNote": "Eliú pede que Jó lhe responda se tiver algo a dizer (Jó 33.32).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo33-1",
+      "eraId": "jo_33",
+      "seriesTitle": "Jó · A Voz de Eliú",
+      "nextLabel": "Ir para Jó 34",
+      "nextReelId": "reel-jo34-1",
+      "characterId": "eliu",
+      "videoAsset": "assets/media/jo_33/videos/jo33_deus_fala_reel.mp4",
+      "posterAsset": "assets/media/jo_33/jo33_deus_fala_post.jpg",
+      "mediaHint": "Eliú sentado diante de Jó, falando com calma, enquanto ao fundo um homem dorme e tem um sonho luminoso.",
+      "durationLabel": "0:31",
+      "likes": 843,
+      "caption": "Eu disse a Jó: Deus fala, de um modo ou de outro, mesmo quando não percebemos.",
+      "subtitle": "“Deus se revela ao homem, de um modo ou de outro” — Jó 33.14",
+      "ref": "Jó 33.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "mateus22": {
+      "word": "deem a César o que é dele, e deem a Deus tudo quanto pertence a Deus",
+      "characterId": "mateus",
+      "question": "Qual é o maior mandamento?",
+      "characterAnswer": "Eu ouvi a resposta e vi que não havia mais o que perguntar. Amar a Deus com tudo e amar o próximo como a si mesmo: a Lei inteira cabia nisso.",
+      "appNote": "O primeiro mandamento vem de Dt 6.5, e o segundo de Lv 19.18. A moeda do imposto tinha a imagem do imperador.",
+      "ref": "Mt 22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_22",
+      "title": "O Maior Mandamento",
+      "ref": "Mt 22.1–46",
+      "state": "playable",
+      "description": "Jesus conta a parábola do banquete de casamento: os convidados recusam, e o rei chama todos das ruas. Fariseus tentam pegá-lo com a pergunta sobre o imposto a César, e ele responde: deem a César o que é de César e a Deus o que é de Deus. Responde aos saduceus sobre a ressurreição. Perguntado sobre o maior mandamento, resume: amar a Deus de todo o coração e ao próximo como a si mesmo.",
+      "avatars": [
+        "mateus",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_22": [
+      {
+        "id": "st-mt22-1",
+        "characterId": "mateus",
+        "time": "No Templo",
+        "image": "assets/media/mt_22/mt22_mateus_22_post.jpg",
+        "mediaHint": "Mestres da lei cercando Jesus no pátio do templo, um deles segurando uma moeda romana com o rosto de César.",
+        "ref": "Mt 22.1–46 · ONBV",
+        "caption": "Eu vi as armadilhas falharem uma por uma."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_22": [
+      {
+        "id": "post-mt22-mateus-22",
+        "type": "image",
+        "characterId": "mateus",
+        "time": "No Templo",
+        "ref": "Mt 22.1–46 · ONBV",
+        "badge": "Mateus 22 · Jerusalém · César e Deus",
+        "image": "assets/media/mt_22/mt22_mateus_22_post.jpg",
+        "mediaHint": "Mestres da lei cercando Jesus no pátio do templo, um deles segurando uma moeda romana com o rosto de César.",
+        "featuredCharacters": [
+          "mateus"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles mostraram a moeda para pegá-lo. Eu, que conhecia bem os impostos, ouvi a resposta: "
+          },
+          {
+            "type": "term",
+            "key": "mateus22",
+            "value": "deem a César o que é dele, e deem a Deus tudo quanto pertence a Deus"
+          }
+        ],
+        "verse": {
+          "id": "mt-22-1-46",
+          "ref": "Mateus 22.1–46",
+          "book": "mt",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 46,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.22.NVI"
+        },
+        "contextNote": "No fim do capítulo, ninguém mais tem coragem de fazer perguntas a Jesus (22.46).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt22-1",
+      "eraId": "mt_22",
+      "seriesTitle": "Mateus · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Mt 23",
+      "nextReelId": "reel-mt23-1",
+      "characterId": "mateus",
+      "videoAsset": "assets/media/mt_22/videos/mt22_mateus_22_reel.mp4",
+      "posterAsset": "assets/media/mt_22/mt22_mateus_22_post.jpg",
+      "mediaHint": "Mestres da lei cercando Jesus no pátio do templo, um deles segurando uma moeda romana com o rosto de César.",
+      "durationLabel": "0:36",
+      "likes": 992,
+      "caption": "Eu ouvi: deem a César o que é dele, e deem a Deus tudo quanto pertence a Deus.",
+      "subtitle": "“Ame ao Senhor seu Deus de todo o seu coração, de toda a sua mente e de toda a sua alma” — Mt 22.37",
+      "ref": "Mt 22.1–46 · ONBV",
+      "comments": []
+    }
+  ]
+}

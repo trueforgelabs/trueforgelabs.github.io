@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "sangueDosValentes": {
+      "word": "ela é o próprio sangue desses homens",
+      "characterId": "davi",
+      "question": "Por que você derramou a água em vez de bebê-la?",
+      "characterAnswer": "Porque aquela água custou o risco da vida dos meus homens. Beber seria tratar o sacrifício deles como coisa pequena. Só o Senhor era digno daquela oferta.",
+      "appNote": "A história aparece também em 2 Sm 23.13–17. Joabe ganha o comando do exército por ser o primeiro a atacar Jebus (1 Cr 11.6).",
+      "ref": "1 Cr 11.17–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_11",
+      "title": "A Água do Poço de Belém",
+      "ref": "1 Cr 11.1–47",
+      "state": "playable",
+      "description": "Todo Israel vai a Hebrom e unge Davi rei. Davi toma Jerusalém, e Joabe se torna comandante por ser o primeiro a atacar os jebuseus. Seguem os valentes de Davi; três deles atravessam o acampamento filisteu para trazer água do poço de Belém, e Davi a derrama como oferta ao Senhor.",
+      "avatars": [
+        "davi",
+        "joabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_11": [
+      {
+        "id": "st-1cr11-1",
+        "characterId": "davi",
+        "time": "Caverna de Adulão · Acampamento Filisteu",
+        "image": "assets/media/1cr_11/1cr11_agua_de_belem_post.jpg",
+        "mediaHint": "Davi de pé numa fortaleza no deserto derramando no chão a água de um cântaro diante de três guerreiros cansados e empoeirados, com Belém ocupada pelos filisteus ao fundo.",
+        "ref": "1 Cr 11.1–47 · ONBV",
+        "caption": "Um dia, com saudade de casa, eu disse em voz alta: quem me dera beber da água do poço de Belém, junto ao portão!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_11": [
+      {
+        "id": "post-1cr11-agua-de-belem",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Caverna de Adulão · Acampamento Filisteu",
+        "ref": "1 Cr 11.1–47 · ONBV",
+        "badge": "1 Crônicas 11 · Belém · O Sangue dos Valentes",
+        "image": "assets/media/1cr_11/1cr11_agua_de_belem_post.jpg",
+        "mediaHint": "Davi de pé numa fortaleza no deserto derramando no chão a água de um cântaro diante de três guerreiros cansados e empoeirados, com Belém ocupada pelos filisteus ao fundo.",
+        "featuredCharacters": [
+          "davi",
+          "joabe"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Três dos meus valentes atravessaram o acampamento dos filisteus e trouxeram a água do poço de Belém. Não consegui beber. Derramei a água como oferta ao Senhor: "
+          },
+          {
+            "type": "term",
+            "key": "sangueDosValentes",
+            "value": "ela é o próprio sangue desses homens"
+          },
+          {
+            "type": "text",
+            "value": ", homens que arriscaram a vida para ir até lá."
+          }
+        ],
+        "verse": {
+          "id": "1cr-11-1-47",
+          "ref": "1 Crônicas 11.1–47",
+          "book": "1cr",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 47,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.11.NVI"
+        },
+        "contextNote": "Davi é ungido rei sobre todo Israel em Hebrom, 'conforme o Senhor havia falado a Samuel' (1 Cr 11.3).",
+        "comments": [
+          {
+            "characterId": "joabe",
+            "role": "Comandante do exército",
+            "text": "Fui o primeiro a subir contra os jebuseus. Agora comando o exército de Davi."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr11-1",
+      "eraId": "1cr_11",
+      "seriesTitle": "1 Crônicas · O Reino de Davi",
+      "nextLabel": "Ir para 1 Cr 12",
+      "nextReelId": "reel-1cr12-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1cr_11/videos/1cr11_agua_de_belem_reel.mp4",
+      "posterAsset": "assets/media/1cr_11/1cr11_agua_de_belem_post.jpg",
+      "mediaHint": "Davi de pé numa fortaleza no deserto derramando no chão a água de um cântaro diante de três guerreiros cansados e empoeirados, com Belém ocupada pelos filisteus ao fundo.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Meus valentes trouxeram água de Belém. Derramei-a como oferta ao Senhor.",
+      "subtitle": "“Ela é o próprio sangue desses homens” — 1 Cr 11.19",
+      "ref": "1 Cr 11.1–47 · ONBV",
+      "comments": []
+    }
+  ]
+}

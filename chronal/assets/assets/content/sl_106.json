@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo106": {
+      "word": "Trocaram o Deus glorioso pela imagem de um bezerro que come capim",
+      "characterId": "criacao",
+      "question": "Por que lembrar tantas falhas?",
+      "characterAnswer": "Porque a confissão abre caminho para a misericórdia. O salmo é uma oração do povo disperso pedindo para voltar, e confia num Deus que, apesar de tudo, nunca rompeu a aliança.",
+      "appNote": "O salmo resume a história de Êxodo a Juízes. Moisés implorou pelo povo, e Deus não o destruiu (106.23; Êx 32.11–14). O versículo 48 encerra o Quarto Livro dos Salmos.",
+      "ref": "Sl 106 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_106",
+      "title": "Nós Pecamos como os Nossos Pais",
+      "ref": "Sl 106.1–48",
+      "state": "playable",
+      "description": "Uma confissão coletiva: Israel pecou como os pais. Esqueceu as maravilhas do Egito, invejou Moisés, fez o bezerro de ouro, desprezou a terra, adorou Baal e sacrificou filhos. Mas Deus ouviu o clamor, lembrou da aliança e teve compaixão. O Quarto Livro termina com 'Amém! Aleluia!'.",
+      "avatars": [
+        "criacao",
+        "moises",
+        "arao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_106": [
+      {
+        "id": "st-sl106-1",
+        "characterId": "criacao",
+        "time": "Uma Confissão do Povo",
+        "image": "assets/media/sl_106/sl106_salmo_106_post.jpg",
+        "mediaHint": "O povo reunido no exílio olhando ao longe para imagens do passado: o bezerro de ouro, o deserto e a terra prometida, com as cabeças baixas.",
+        "ref": "Sl 106.1–48 · ONBV",
+        "caption": "O salmista confessa: nós pecamos, como os nossos pais."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_106": [
+      {
+        "id": "post-sl106-salmo-106",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Uma Confissão do Povo",
+        "ref": "Sl 106.1–48 · ONBV",
+        "badge": "Salmos 106 · Salmo · O Amor que Não Desiste",
+        "image": "assets/media/sl_106/sl106_salmo_106_post.jpg",
+        "mediaHint": "O povo reunido no exílio olhando ao longe para imagens do passado: o bezerro de ouro, o deserto e a terra prometida, com as cabeças baixas.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 1022,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os pais esqueceram as maravilhas de Deus. No Horebe fizeram um bezerro. "
+          },
+          {
+            "type": "term",
+            "key": "salmo106",
+            "value": "Trocaram o Deus glorioso pela imagem de um bezerro que come capim"
+          },
+          {
+            "type": "text",
+            "value": "! Moisés implorou por eles, e o povo foi poupado. Muitas vezes Deus os livrou, e eles se rebelaram. Mas ele ouviu o seu clamor e se lembrou da aliança."
+          }
+        ],
+        "verse": {
+          "id": "sl-106-1-48",
+          "ref": "Salmos 106.1–48",
+          "book": "sl",
+          "chapter": 106,
+          "fromVerse": 1,
+          "toVerse": 48,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.106.NVI"
+        },
+        "contextNote": "O povo pede: reúna-nos dentre as nações (Sl 106.47), sugerindo o tempo do exílio.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl106-1",
+      "eraId": "sl_106",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 107",
+      "nextReelId": "reel-sl107-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_106/videos/sl106_salmo_106_reel.mp4",
+      "posterAsset": "assets/media/sl_106/sl106_salmo_106_post.jpg",
+      "mediaHint": "O povo reunido no exílio olhando ao longe para imagens do passado: o bezerro de ouro, o deserto e a terra prometida, com as cabeças baixas.",
+      "durationLabel": "0:32",
+      "likes": 836,
+      "caption": "O povo trocou a glória de Deus por um bezerro. E ainda assim Deus se lembrou da aliança.",
+      "subtitle": "“Trocaram o Deus glorioso pela imagem de um bezerro que come capim” — Sl 106.20",
+      "ref": "Sl 106.1–48 · ONBV",
+      "comments": []
+    }
+  ]
+}

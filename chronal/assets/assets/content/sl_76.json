@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo76": {
+      "word": "Deus é conhecido em Judá",
+      "characterId": "asafe",
+      "question": "Que vitória o salmo celebra?",
+      "characterAnswer": "Uma em que o povo não lutou. Os inimigos dormiram e não acordaram mais. Nós só pudemos ver e cantar: foi Deus quem fez.",
+      "appNote": "A Septuaginta liga o Sl 76 aos assírios; muitos pensam no exército de Senaqueribe derrotado diante de Jerusalém (2 Rs 19.35). Salém é o antigo nome de Jerusalém (Gn 14.18).",
+      "ref": "Sl 76 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_76",
+      "title": "O Leão de Sião",
+      "ref": "Sl 76.1–12",
+      "state": "playable",
+      "description": "Deus é conhecido em Judá; a sua morada é em Salém e em Sião. Lá ele quebrou as flechas, o escudo e a espada. Os valentes dormiram o último sono, e cavalo e cavaleiro ficaram paralisados com a sua repreensão. Até a revolta dos homens aumenta a sua glória.",
+      "avatars": [
+        "asafe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_76": [
+      {
+        "id": "st-sl76-1",
+        "characterId": "asafe",
+        "time": "Um Exército Derrotado",
+        "image": "assets/media/sl_76/sl76_salmo_76_post.jpg",
+        "mediaHint": "Um acampamento inimigo silencioso ao amanhecer aos pés de Jerusalém, com armas quebradas espalhadas e cavalos imóveis.",
+        "ref": "Sl 76.1–12 · ONBV",
+        "caption": "Nós vimos as armas do inimigo quebradas diante de Sião."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_76": [
+      {
+        "id": "post-sl76-salmo-76",
+        "type": "image",
+        "characterId": "asafe",
+        "time": "Um Exército Derrotado",
+        "ref": "Sl 76.1–12 · ONBV",
+        "badge": "Salmos 76 · Salmo de Asafe · O Sono dos Valentes",
+        "image": "assets/media/sl_76/sl76_salmo_76_post.jpg",
+        "mediaHint": "Um acampamento inimigo silencioso ao amanhecer aos pés de Jerusalém, com armas quebradas espalhadas e cavalos imóveis.",
+        "featuredCharacters": [
+          "asafe"
+        ],
+        "likes": 1112,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo76",
+            "value": "Deus é conhecido em Judá"
+          },
+          {
+            "type": "text",
+            "value": "; o seu nome é grande em Israel. A sua casa está em Salém, no monte Sião. Lá ele quebrou as flechas, os escudos e as espadas. Eu canto: diante da sua repreensão, cavalo e cavaleiro ficaram imóveis."
+          }
+        ],
+        "verse": {
+          "id": "sl-76-1-12",
+          "ref": "Salmos 76.1–12",
+          "book": "sl",
+          "chapter": 76,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.76.NVI"
+        },
+        "contextNote": "Quando o homem se revolta contra Deus, a glória dele só aumenta (Sl 76.10).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl76-1",
+      "eraId": "sl_76",
+      "seriesTitle": "Salmos · Terceiro Livro",
+      "nextLabel": "Ir para Sl 77",
+      "nextReelId": "reel-sl77-1",
+      "characterId": "asafe",
+      "videoAsset": "assets/media/sl_76/videos/sl76_salmo_76_reel.mp4",
+      "posterAsset": "assets/media/sl_76/sl76_salmo_76_post.jpg",
+      "mediaHint": "Um acampamento inimigo silencioso ao amanhecer aos pés de Jerusalém, com armas quebradas espalhadas e cavalos imóveis.",
+      "durationLabel": "0:34",
+      "likes": 806,
+      "caption": "Os valentes dormiram o último sono diante de Sião. Nós cantamos a vitória de Deus.",
+      "subtitle": "“Deus é conhecido em Judá” — Sl 76.1",
+      "ref": "Sl 76.1–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

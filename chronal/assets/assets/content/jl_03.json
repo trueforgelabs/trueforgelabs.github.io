@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "joel3": {
+      "word": "Derretam os seus arados, façam deles espadas",
+      "characterId": "joel",
+      "question": "Por que transformar arados em espadas?",
+      "characterAnswer": "Porque as nações iam enfrentar o próprio Deus. Eu sabia que nenhuma arma ia bastar. O fim que eu vi foi Sião em paz, com fonte no templo.",
+      "appNote": "Is 2.4 e Mq 4.3 invertem a imagem: espadas viram arados quando vem a paz. Josafá quer dizer o Senhor julga. Ap 14.15–20 retoma a foice e o tanque de espremer uvas.",
+      "ref": "Jl 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jl_03",
+      "title": "O Vale da Decisão",
+      "ref": "Jl 3.1–21",
+      "state": "playable",
+      "description": "Deus vai trazer o seu povo de volta e reunir as nações no vale de Josafá para julgá-las por terem espalhado Israel e vendido os seus filhos. Tiro, Sidom e a Filístia são chamados à conta. As nações transformam arados em espadas, mas multidões esperam a sentença no vale do Julgamento. O Senhor ruge de Sião, é refúgio para o seu povo, e das montanhas vai escorrer vinho.",
+      "avatars": [
+        "joel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jl_03": [
+      {
+        "id": "st-jl03-1",
+        "characterId": "joel",
+        "time": "No Vale do Julgamento",
+        "image": "assets/media/jl_03/jl03_joel_3_post.jpg",
+        "mediaHint": "Multidões enchendo um vale entre montanhas ao anoitecer, enquanto o sol e a lua escurecem sobre Jerusalém.",
+        "ref": "Jl 3.1–21 · ONBV",
+        "caption": "Eu vi as nações reunidas para o julgamento."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jl_03": [
+      {
+        "id": "post-jl03-joel-3",
+        "type": "image",
+        "characterId": "joel",
+        "time": "No Vale do Julgamento",
+        "ref": "Jl 3.1–21 · ONBV",
+        "badge": "Joel 3 · Jerusalém · Multidões no Vale",
+        "image": "assets/media/jl_03/jl03_joel_3_post.jpg",
+        "mediaHint": "Multidões enchendo um vale entre montanhas ao anoitecer, enquanto o sol e a lua escurecem sobre Jerusalém.",
+        "featuredCharacters": [
+          "joel"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu ouvi Deus chamar as nações para a guerra: "
+          },
+          {
+            "type": "term",
+            "key": "joel3",
+            "value": "Derretam os seus arados, façam deles espadas"
+          },
+          {
+            "type": "text",
+            "value": ". Mas o Senhor é o refúgio do seu povo."
+          }
+        ],
+        "verse": {
+          "id": "jl-03-1-21",
+          "ref": "Joel 3.1–21",
+          "book": "jl",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOL.3.NVI"
+        },
+        "contextNote": "Am 9.13 também fala do vinho correndo de todas as colinas.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jl03-1",
+      "eraId": "jl_03",
+      "seriesTitle": "Joel · O Dia do Senhor",
+      "nextLabel": "Voltar a Jl 1",
+      "nextReelId": "reel-jl01-1",
+      "characterId": "joel",
+      "videoAsset": "assets/media/jl_03/videos/jl03_joel_3_reel.mp4",
+      "posterAsset": "assets/media/jl_03/jl03_joel_3_post.jpg",
+      "mediaHint": "Multidões enchendo um vale entre montanhas ao anoitecer, enquanto o sol e a lua escurecem sobre Jerusalém.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu vi: o Senhor é o refúgio do seu povo.",
+      "subtitle": "“o Senhor é um refúgio para o seu povo” — Jl 3.16",
+      "ref": "Jl 3.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

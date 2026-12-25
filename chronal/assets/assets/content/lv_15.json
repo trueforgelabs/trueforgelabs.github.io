@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "purezaCorporal": {
+      "word": "lavar-se em água corrente e preservar o santuário",
+      "characterId": "arao",
+      "question": "Qual era o sentido das leis de pureza corporal de homens e mulheres em Levítico 15?",
+      "characterAnswer": "O Senhor trata com respeito e sobriedade tanto condições naturais passageiras quanto enfermidades prolongadas, pedindo lavagem em água corrente e tempo de cuidado antes de voltar ao Tabernáculo. Não são tabus de vergonha — são cuidado sanitário e reverência porque o Deus santo habita no meio das nossas tendas!",
+      "appNote": "A higiene com “água corrente” (v. 13) prevenia infecções em todo o acampamento, e o versículo 31 resume o objetivo espiritual de todos os capítulos 11–15: “para que não contaminem o meu Tabernáculo, que está no meio deles.”",
+      "ref": "Lv 15.1–33 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_15",
+      "title": "Reverência à Vida · Higiene e Pureza no Acampamento",
+      "ref": "Lv 15.1–33",
+      "state": "playable",
+      "description": "Leis de higiene em água corrente e pureza ritual para homens e mulheres, encerrando o bloco da pureza cotidiana com respeito à vida e preparo para o Dia da Expiação.",
+      "avatars": [
+        "moises",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_15": [
+      {
+        "id": "st-lv15-1",
+        "characterId": "moises",
+        "time": "Acampamento · Onde Deus habita",
+        "image": "assets/media/lv_15/lv15_agua_corrente_post.jpg",
+        "mediaHint": "Fonte límpida de água corrente junto às colinas do acampamento sob luz suave da tarde com o Tabernáculo ao fundo, simbolizando higiene, renovação e reverência à presença de Deus no meio do povo.",
+        "ref": "Lv 15.1–33 · ONBV",
+        "caption": "Com sobriedade, equilíbrio entre homens e mulheres e lavagem em água corrente, Deus ensina Israel a honrar o corpo e manter santo o acampamento onde Ele habita."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_15": [
+      {
+        "id": "post-lv15-higiene-reverencia",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Corpo, higiene e santidade",
+        "ref": "Lv 15.1–33 · ONBV",
+        "badge": "Levítico 15 · Capítulo completo · Pureza e Vida",
+        "image": "assets/media/lv_15/lv15_agua_corrente_post.jpg",
+        "mediaHint": "Riacho cristalino de água viva passando ao lado do acampamento de Israel sob céu dourado, evocando pureza, saúde e respeito ao santuário central.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 612,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Completando as orientações sobre discernimento e cuidado no cotidiano do acampamento, o Senhor dá normas simétricas para homens e mulheres sobre "
+          },
+          {
+            "type": "term",
+            "key": "purezaCorporal",
+            "value": "lavar-se em água corrente e preservar o santuário"
+          },
+          {
+            "type": "text",
+            "value": " — tanto em ciclos naturais passageiros quanto na cura de fluxos enfermos, com oferta simples de duas rolinhas. Toda essa reverência prepara o coração de Israel para o grande Dia da Expiação!"
+          }
+        ],
+        "verse": {
+          "id": "lv-15-1-33",
+          "ref": "Levítico 15.1–33",
+          "book": "lv",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.15.NVI"
+        },
+        "contextNote": "Séculos depois, nos Evangelhos (Marcos 5.25–34), a mulher que sofria há doze anos de um fluxo de sangue crônico (Lv 15.25) tocou o manto de Jesus — e em vez de Jesus ficar impuro, a pureza e o poder dele jorraram para curá-la instantaneamente!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv15-1",
+      "eraId": "lv_15",
+      "seriesTitle": "Levítico 15 · Água Corrente e Reverência",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv15-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/lv_15/videos/lv15_agua_corrente.mp4",
+      "posterAsset": "assets/media/lv_15/lv15_agua_corrente_post.jpg",
+      "mediaHint": "Vídeo animado: água cristalina fluindo sob a luz do sol no deserto com o Tabernáculo visível ao fundo, preparando o clímax do Dia da Expiação.",
+      "durationLabel": "0:12",
+      "likes": 580,
+      "caption": "Higiene, respeito ao corpo e reverência pela presença do Deus santo habitando no centro de Israel.",
+      "subtitle": "“Para que preservem santo o meu Tabernáculo, que está no meio deles.” — Lv 15.31",
+      "ref": "Lv 15.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

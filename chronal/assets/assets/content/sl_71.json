@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo71": {
+      "word": "Ó Deus, desde a minha juventude o Senhor tem me ensinado",
+      "characterId": "criacao",
+      "question": "O que o salmista quer na velhice?",
+      "characterAnswer": "Não descanso nem conforto, mas tempo para contar às crianças o que Deus fez. A fé de uma vida inteira precisava ser passada adiante.",
+      "appNote": "O Sl 71 não tem título; muitos o ligam a Davi na velhice. O começo (71.1–3) repete o Sl 31.1–3.",
+      "ref": "Sl 71 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_71",
+      "title": "Agora que Estou Velho",
+      "ref": "Sl 71.1–24",
+      "state": "playable",
+      "description": "Um salmista idoso olha para a sua vida: confiou no Senhor desde a juventude e até antes de nascer. Agora, de cabelos brancos, pede que Deus não o abandone para que ele ainda conte o seu poder às próximas gerações.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_71": [
+      {
+        "id": "st-sl71-1",
+        "characterId": "criacao",
+        "time": "Os Cabelos Brancos",
+        "image": "assets/media/sl_71/sl71_salmo_71_post.jpg",
+        "mediaHint": "Um homem idoso de cabelos brancos sentado com crianças ao redor, contando histórias, com uma harpa nas mãos.",
+        "ref": "Sl 71.1–24 · ONBV",
+        "caption": "O salmista idoso diz: desde a minha juventude eu confio no Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_71": [
+      {
+        "id": "post-sl71-salmo-71",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Os Cabelos Brancos",
+        "ref": "Sl 71.1–24 · ONBV",
+        "badge": "Salmos 71 · Salmo · Para a Próxima Geração",
+        "image": "assets/media/sl_71/sl71_salmo_71_post.jpg",
+        "mediaHint": "Um homem idoso de cabelos brancos sentado com crianças ao redor, contando histórias, com uma harpa nas mãos.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 927,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor é a esperança do salmista desde a juventude. "
+          },
+          {
+            "type": "term",
+            "key": "salmo71",
+            "value": "Ó Deus, desde a minha juventude o Senhor tem me ensinado"
+          },
+          {
+            "type": "text",
+            "value": ". Agora que ele está velho e de cabelos brancos, pede que Deus não o abandone, para anunciar o seu poder à próxima geração."
+          }
+        ],
+        "verse": {
+          "id": "sl-71-1-24",
+          "ref": "Salmos 71.1–24",
+          "book": "sl",
+          "chapter": 71,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.71.NVI"
+        },
+        "contextNote": "O salmista promete louvar a Deus com harpa e lira (Sl 71.22).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl71-1",
+      "eraId": "sl_71",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 72",
+      "nextReelId": "reel-sl72-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_71/videos/sl71_salmo_71_reel.mp4",
+      "posterAsset": "assets/media/sl_71/sl71_salmo_71_post.jpg",
+      "mediaHint": "Um homem idoso de cabelos brancos sentado com crianças ao redor, contando histórias, com uma harpa nas mãos.",
+      "durationLabel": "0:37",
+      "likes": 1201,
+      "caption": "Desde a juventude até os cabelos brancos, o Senhor foi a sua esperança.",
+      "subtitle": "“Ó Deus, desde a minha juventude o Senhor tem me ensinado” — Sl 71.17",
+      "ref": "Sl 71.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

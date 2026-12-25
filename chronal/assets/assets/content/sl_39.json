@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo39": {
+      "word": "Mostre-me como a vida é curta",
+      "characterId": "davi",
+      "question": "Por que pedir para lembrar que a vida é curta?",
+      "characterAnswer": "Porque, quando eu esqueço, vivo como se tudo dependesse de mim e corro atrás do que passa. Lembrar que sou um sopro me leva a pôr a esperança no que fica.",
+      "appNote": "O título cita Jedutum, um dos músicos de Davi (1 Cr 16.41). Tg 4.14 compara a vida à neblina do amanhecer.",
+      "ref": "Sl 39 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_39",
+      "title": "A Vida é um Sopro",
+      "ref": "Sl 39.1–13",
+      "state": "playable",
+      "description": "Davi tentou ficar calado diante dos maus, mas o fogo ardia dentro dele. Então pede que Deus lhe mostre como a vida é breve: um palmo, um sopro, uma sombra. A sua esperança está somente no Senhor.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_39": [
+      {
+        "id": "st-sl39-1",
+        "characterId": "davi",
+        "time": "Diante da Brevidade",
+        "image": "assets/media/sl_39/sl39_salmo_39_post.jpg",
+        "mediaHint": "Davi observando a fumaça de uma lamparina se desfazer no ar, numa sala vazia, com o rosto pensativo.",
+        "ref": "Sl 39.1–13 · ONBV",
+        "caption": "Eu pensei: vou tomar cuidado com o que falo. Mas, calado, a minha dor só aumentou."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_39": [
+      {
+        "id": "post-sl39-salmo-39",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Diante da Brevidade",
+        "ref": "Sl 39.1–13 · ONBV",
+        "badge": "Salmos 39 · Salmo de Davi · Um Palmo de Vida",
+        "image": "assets/media/sl_39/sl39_salmo_39_post.jpg",
+        "mediaHint": "Davi observando a fumaça de uma lamparina se desfazer no ar, numa sala vazia, com o rosto pensativo.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 943,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Senhor, mostre-me o fim da minha vida. "
+          },
+          {
+            "type": "term",
+            "key": "salmo39",
+            "value": "Mostre-me como a vida é curta"
+          },
+          {
+            "type": "text",
+            "value": " e me faça conhecer a minha fragilidade. A minha vida é só um palmo diante do Senhor; todo homem é apenas um sopro. A minha esperança está no Senhor."
+          }
+        ],
+        "verse": {
+          "id": "sl-39-1-13",
+          "ref": "Salmos 39.1–13",
+          "book": "sl",
+          "chapter": 39,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.39.NVI"
+        },
+        "contextNote": "Davi se vê como hóspede e peregrino diante de Deus, como seus antepassados (Sl 39.12).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl39-1",
+      "eraId": "sl_39",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 40",
+      "nextReelId": "reel-sl40-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_39/videos/sl39_salmo_39_reel.mp4",
+      "posterAsset": "assets/media/sl_39/sl39_salmo_39_post.jpg",
+      "mediaHint": "Davi observando a fumaça de uma lamparina se desfazer no ar, numa sala vazia, com o rosto pensativo.",
+      "durationLabel": "0:37",
+      "likes": 1089,
+      "caption": "A minha vida é só um palmo. A minha esperança está no Senhor.",
+      "subtitle": "“Mostre-me como a vida é curta” — Sl 39.4",
+      "ref": "Sl 39.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

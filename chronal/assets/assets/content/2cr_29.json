@@ -1,0 +1,109 @@
+{
+  "characters": {},
+  "terms": {
+    "emTaoPoucoTempo": {
+      "word": "O povo se alegrou com o que Deus fez em tão pouco tempo",
+      "characterId": "ezequias",
+      "question": "Por que você começou pelo templo, e não pela política?",
+      "characterAnswer": "Porque a raiz dos problemas de Judá era o abandono do Senhor. As portas fechadas pelo meu pai mostravam um povo que tinha virado as costas para Deus. Abrir o templo era abrir o caminho de volta.",
+      "appNote": "Os levitas se mostraram mais dispostos a se santificar do que os sacerdotes (2 Cr 29.34). Ezequias manda cantar com as palavras de Davi e do vidente Asafe (29.30).",
+      "ref": "2 Cr 29.3–11, 36 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_29",
+      "title": "As Portas Abertas de Novo",
+      "ref": "2 Cr 29.1–36",
+      "state": "playable",
+      "description": "Logo no primeiro mês do seu reinado, Ezequias abre as portas do templo e manda os levitas se consagrarem e tirarem a impureza da casa do Senhor. Em dezesseis dias, o templo é purificado. Ezequias oferece sacrifícios pelo pecado de todo Israel, e o louvor de Davi e Asafe volta a ser cantado.",
+      "avatars": [
+        "ezequias",
+        "asafe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_29": [
+      {
+        "id": "st-2cr29-1",
+        "characterId": "ezequias",
+        "time": "Templo de Jerusalém · Primeiro Mês",
+        "image": "assets/media/2cr_29/2cr29_portas_abertas_post.jpg",
+        "mediaHint": "O rei Ezequias abrindo as grandes portas do templo de Jerusalém, enquanto levitas carregam para fora objetos impuros e outros entram com tochas e vassouras.",
+        "ref": "2 Cr 29.1–36 · ONBV",
+        "caption": "No primeiro mês do meu reinado, abri as portas do templo e as consertei. Chamei os sacerdotes e os levitas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_29": [
+      {
+        "id": "post-2cr29-portas-abertas",
+        "type": "image",
+        "characterId": "ezequias",
+        "time": "Templo de Jerusalém · Primeiro Mês",
+        "ref": "2 Cr 29.1–36 · ONBV",
+        "badge": "2 Crônicas 29 · Jerusalém · O Templo Purificado",
+        "image": "assets/media/2cr_29/2cr29_portas_abertas_post.jpg",
+        "mediaHint": "O rei Ezequias abrindo as grandes portas do templo de Jerusalém, enquanto levitas carregam para fora objetos impuros e outros entram com tochas e vassouras.",
+        "featuredCharacters": [
+          "ezequias"
+        ],
+        "likes": 1173,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nossos pais fecharam as portas do templo e apagaram as lâmpadas. Eu disse aos levitas: consagrem-se e tirem a sujeira do santuário! Em dezesseis dias, o templo estava limpo. Quando as ofertas começaram, recomeçou o louvor, com os instrumentos de Davi. "
+          },
+          {
+            "type": "term",
+            "key": "emTaoPoucoTempo",
+            "value": "O povo se alegrou com o que Deus fez em tão pouco tempo"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2cr-29-1-36",
+          "ref": "2 Crônicas 29.1–36",
+          "book": "2cr",
+          "chapter": 29,
+          "fromVerse": 1,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.29.NVI"
+        },
+        "contextNote": "Crônicas dedica quatro capítulos à reforma de Ezequias (2 Cr 29–32), mais do que ao seu confronto com a Assíria.",
+        "comments": [
+          {
+            "characterId": "asafe",
+            "role": "Família dos cantores",
+            "text": "As palavras de Davi e de Asafe voltaram a ser cantadas na casa do Senhor."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr29-1",
+      "eraId": "2cr_29",
+      "seriesTitle": "2 Crônicas · Ezequias",
+      "nextLabel": "Ir para 2 Cr 30",
+      "nextReelId": "reel-2cr30-1",
+      "characterId": "ezequias",
+      "videoAsset": "assets/media/2cr_29/videos/2cr29_portas_abertas_reel.mp4",
+      "posterAsset": "assets/media/2cr_29/2cr29_portas_abertas_post.jpg",
+      "mediaHint": "O rei Ezequias abrindo as grandes portas do templo de Jerusalém, enquanto levitas carregam para fora objetos impuros e outros entram com tochas e vassouras.",
+      "durationLabel": "0:35",
+      "likes": 1279,
+      "caption": "Abri as portas que meu pai tinha fechado, e o louvor voltou ao templo.",
+      "subtitle": "“Ezequias abriu de novo as portas do templo” — 2 Cr 29.3",
+      "ref": "2 Cr 29.1–36 · ONBV",
+      "comments": []
+    }
+  ]
+}

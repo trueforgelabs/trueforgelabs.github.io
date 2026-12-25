@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "proverbios17": {
+      "word": "O amigo é sempre leal, mas na hora da dificuldade ele se torna mais que um amigo; ele passa a ser um irmão",
+      "characterId": "salomao",
+      "question": "Como reconhecer um amigo de verdade?",
+      "characterAnswer": "Na dificuldade. Muitos estão perto na festa. O amigo de verdade aparece quando tudo vai mal. O meu pai teve um amigo assim em Jônatas.",
+      "appNote": "A amizade de Davi e Jônatas é o grande exemplo bíblico de lealdade (1 Sm 18.1–4; 20.17). Pv 17.22 deu origem ao ditado 'alegria é o melhor remédio'.",
+      "ref": "Pv 17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_17",
+      "title": "O Amigo e o Irmão",
+      "ref": "Pv 17.1–28",
+      "state": "playable",
+      "description": "Melhor pão seco com paz do que banquete com briga. O amigo ama em todo tempo e, na dificuldade, se torna um irmão. Quem cobre a ofensa promove o amor. O coração alegre é bom remédio. Até o tolo, calado, parece sábio.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_17": [
+      {
+        "id": "st-pv17-1",
+        "characterId": "salomao",
+        "time": "Amizade Verdadeira",
+        "image": "assets/media/pv_17/pv17_proverbios_17_post.jpg",
+        "mediaHint": "Dois amigos dividindo um pedaço de pão sentados numa pedra, felizes, enquanto ao fundo, numa casa luxuosa, uma família discute à mesa.",
+        "ref": "Pv 17.1–28 · ONBV",
+        "caption": "Eu aprendi a valorizar a paz mais que o banquete."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_17": [
+      {
+        "id": "post-pv17-proverbios-17",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Amizade Verdadeira",
+        "ref": "Pv 17.1–28 · ONBV",
+        "badge": "Provérbios 17 · Provérbios de Salomão · Mais que um Amigo",
+        "image": "assets/media/pv_17/pv17_proverbios_17_post.jpg",
+        "mediaHint": "Dois amigos dividindo um pedaço de pão sentados numa pedra, felizes, enquanto ao fundo, numa casa luxuosa, uma família discute à mesa.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "É melhor comer pão seco em paz do que um banquete com briga. "
+          },
+          {
+            "type": "term",
+            "key": "proverbios17",
+            "value": "O amigo é sempre leal, mas na hora da dificuldade ele se torna mais que um amigo; ele passa a ser um irmão"
+          },
+          {
+            "type": "text",
+            "value": ". O coração alegre é bom remédio. Até o tolo, quando se cala, passa por sábio. Eu já vi isso muitas vezes."
+          }
+        ],
+        "verse": {
+          "id": "pv-17-1-28",
+          "ref": "Provérbios 17.1–28",
+          "book": "pv",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.17.NVI"
+        },
+        "contextNote": "Quem perdoa a ofensa promove o amor; quem a repete separa os amigos (Pv 17.9).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv17-1",
+      "eraId": "pv_17",
+      "seriesTitle": "Provérbios · Os Ditados de Salomão",
+      "nextLabel": "Ir para Pv 18",
+      "nextReelId": "reel-pv18-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/pv_17/videos/pv17_proverbios_17_reel.mp4",
+      "posterAsset": "assets/media/pv_17/pv17_proverbios_17_post.jpg",
+      "mediaHint": "Dois amigos dividindo um pedaço de pão sentados numa pedra, felizes, enquanto ao fundo, numa casa luxuosa, uma família discute à mesa.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "Eu vi: o amigo de verdade vira irmão na hora da dificuldade.",
+      "subtitle": "“O amigo é sempre leal” — Pv 17.17",
+      "ref": "Pv 17.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

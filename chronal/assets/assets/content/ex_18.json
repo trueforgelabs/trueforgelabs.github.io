@@ -1,0 +1,235 @@
+{
+  "characters": {
+    "eliezer_moises": {
+      "id": "eliezer_moises",
+      "name": "Eliézer (filho de Moisés)",
+      "handle": "@eliezer.moises",
+      "avatar": "assets/characters/eliezer_moises/avatar.jpg",
+      "sheetAsset": "assets/characters/eliezer_moises/sheet.jpg",
+      "status": "Segundo filho de Moisés · Êx 18",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_18",
+      "bio": "Segundo filho de Moisés e Zípora. Seu nome significa “o meu Deus é socorro”, lembrando o livramento da espada do Faraó.",
+      "lineage": "Segundo filho de Moisés e Zípora · Tribo de Levi (Êx 18.4; 1 Cr 23.15)"
+    }
+  },
+  "terms": {
+    "maiorTodosDeuses": {
+      "word": "“Agora sei que o Senhor é maior do que todos os deuses!”",
+      "characterId": "jetro",
+      "question": "Qual o significado da confissão de fé de Jetro, um sacerdote midianita?",
+      "characterAnswer": "Eu já ouvia falar das maravilhas no Egito, mas quando ouvi da boca de Moisés cada detalhe da libertação e do Mar Vermelho, meu coração se alegrou em Deus! Ofereci holocausto e sacrifícios e parti o pão diante do Senhor com Moisés, Arão e todos os anciãos de Israel!",
+      "appNote": "A adoração genuína de Jetro (Êx 18.10–12) contrasta diretamente com o ataque hostil de Amaleque no capítulo anterior: povos estrangeiros que abençoam Israel são acolhidos à mesa diante de Deus!",
+      "ref": "Êx 18.8–12 · ONBV"
+    },
+    "conselhoDelegacao": {
+      "word": "homens capazes, tementes a Deus, dignos de confiança",
+      "characterId": "jetro",
+      "question": "Por que o conselho de Jetro em Êxodo 18 é estudado até hoje como modelo de liderança saudável?",
+      "characterAnswer": "Vi Moisés sentado da manhã até a noite resolvendo sozinho todas as causas de um povo inteiro! Falei com franqueza de sogro: “O que você faz não é bom — tanto você quanto o povo ficarão esgotados!” Sugeri que ensinasse as leis a todos e delegasse líderes íntegros sobre grupos de mil, cem, cinquenta e dez!",
+      "appNote": "A humildade de Moisés em ouvir o conselho de seu sogro (v. 24) mostra verdadeira grandeza: ele não centralizou o poder em si mesmo, mas compartilhou a carga com líderes íntegros.",
+      "ref": "Êx 18.13–26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_18",
+      "title": "A Visita de Jetro · Reencontro e Sabedoria",
+      "ref": "Êx 18.1–27",
+      "state": "playable",
+      "description": "Jetro traz Zípora e os filhos de Moisés de volta ao acampamento, celebra o Deus de Israel e ensina Moisés a delegar justiça a líderes íntegros para não se esgotar.",
+      "avatars": [
+        "jetro",
+        "moises",
+        "zipora",
+        "arao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_18": [
+      {
+        "id": "st-ex18-1",
+        "characterId": "zipora",
+        "time": "Monte de Deus · Família reunida",
+        "image": "assets/media/ex_18/ex18_reencontro_jetro_post.jpg",
+        "mediaHint": "Acampamento junto ao monte de Deus sob sol acolhedor: Moisés (aparência canônica) abraçando emocionado seu sogro Jetro (aparência canônica), sua esposa Zípora (aparência canônica) e os dois filhos Gérson e Eliézer.",
+        "ref": "Êx 18.1–12 · ONBV",
+        "caption": "Meu pai Jetro nos trouxe de volta até Moisés junto ao monte de Deus! Celebramos juntos com Arão e os anciãos todas as maravilhas do Senhor — o Deus de Eliézer, meu socorro!"
+      },
+      {
+        "id": "st-ex18-2",
+        "characterId": "jetro",
+        "time": "Acampamento · O sábio conselho",
+        "image": "assets/media/ex_18/ex18_conselho_jetro_post.jpg",
+        "mediaHint": "Sombra de tenda diante de longa fila de israelitas esperando julgamento: Jetro (aparência canônica) aconselhando com carinho e firmeza um Moisés exausto (aparência canônica) a compartilhar a responsabilidade com juízes íntegros.",
+        "ref": "Êx 18.13–27 · ONBV",
+        "caption": "“O que você está fazendo não é bom! Você vai se esgotar!” Aconselhei Moisés a escolher líderes capazes e honestos que detestem ganho desonesto — e ele ouviu com humildade!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_18": [
+      {
+        "id": "post-ex18-chegada-jetro-zipora",
+        "type": "image",
+        "characterId": "jetro",
+        "time": "Deserto do Sinai · Reencontro e gratidão",
+        "ref": "Êx 18.1–12 · ONBV",
+        "badge": "Êxodo 18 · Parte 1/2 · Adoração de um estrangeiro",
+        "image": "assets/media/ex_18/ex18_reencontro_jetro_post.jpg",
+        "mediaHint": "Reencontro afetuoso à entrada da tenda no Sinai: Moisés inclinando-se e beijando Jetro enquanto abraça Zípora e seus dois filhos Gérson e Eliézer, seguido de refeição comunitária com Arão e os anciãos.",
+        "featuredCharacters": [
+          "jetro",
+          "moises",
+          "zipora",
+          "arao"
+        ],
+        "likes": 782,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Trouxe minha filha "
+          },
+          {
+            "type": "mention",
+            "characterId": "zipora",
+            "value": "@zipora"
+          },
+          {
+            "type": "text",
+            "value": " e os dois filhos — Gérson e Eliézer (“o Deus de meu pai foi meu socorro”) — de volta a "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": ". Quando ouvi tudo o que o Senhor fez pelo povo no Egito e no mar, proclamei de coração cheio: "
+          },
+          {
+            "type": "term",
+            "key": "maiorTodosDeuses",
+            "value": "“Agora sei que o Senhor é maior do que todos os deuses!”"
+          },
+          {
+            "type": "text",
+            "value": " E comemos pão diante de Deus com "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e todos os anciãos!"
+          }
+        ],
+        "verse": {
+          "id": "ex-18-1-12",
+          "ref": "Êxodo 18.1–12",
+          "book": "ex",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.18.NVI"
+        },
+        "contextNote": "Repare na hospitalidade ecumênica da graça: Jetro, um sacerdote estrangeiro de Midiã, torna-se o primeiro a oferecer sacrifícios e partir o pão diante de Deus junto ao Monte Sinai com Arão e os anciãos!",
+        "comments": []
+      },
+      {
+        "id": "post-ex18-conselho-delegacao",
+        "type": "image",
+        "characterId": "jetro",
+        "time": "Acampamento do Sinai · Liderança compartilhada",
+        "ref": "Êx 18.13–27 · ONBV",
+        "badge": "Diálogo · Parte 2/2 · “O que fazes não é bom”",
+        "image": "assets/media/ex_18/ex18_conselho_jetro_post.jpg",
+        "mediaHint": "Moisés ouvindo atentamente o conselho sábio de Jetro (aparências canônicas) diante da multidão de israelitas que aguardava atendimento desde a manhã até o cair da tarde.",
+        "featuredCharacters": [
+          "jetro",
+          "moises"
+        ],
+        "likes": 896,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Aconselhei "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " a não tentar carregar um povo inteiro sozinho, mas escolher "
+          },
+          {
+            "type": "term",
+            "key": "conselhoDelegacao",
+            "value": "homens capazes, tementes a Deus, dignos de confiança"
+          },
+          {
+            "type": "text",
+            "value": " — e sua humildade em ouvir preparou Israel para o grande encontro que nos aguarda no Monte Sinai!"
+          }
+        ],
+        "verse": {
+          "id": "ex-18-13-27",
+          "ref": "Êxodo 18.13–27",
+          "book": "ex",
+          "chapter": 18,
+          "fromVerse": 13,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.18.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare nos quatro critérios de caráter para liderança em Êxodo 18.21: capacidade, temor a Deus, confiabilidade e integridade financeira (“detestar ganho desonesto”).",
+        "comments": [
+          {
+            "characterId": "jetro",
+            "role": "Diagnóstico franco (Êx 18.14, 17–18)",
+            "text": "Por que você fica sentado aí sozinho julgando o povo desde a manhã até o entardecer?! O que você está fazendo não é bom! Tanto você quanto este povo ficarão completamente esgotados, porque o peso é grande demais para uma pessoa só!",
+            "replies": []
+          },
+          {
+            "characterId": "jetro",
+            "role": "O plano de delegação (Êx 18.19–22)",
+            "text": "Represente o povo diante de Deus e ensine-lhes os decretos e o caminho em que devem andar. Mas escolha no meio do povo homens capazes, tementes a Deus, dignos de confiança e que detestem ganho desonesto — chefes de mil, cem, cinquenta e dez — para julgar as causas simples, trazendo a você apenas as difíceis!",
+            "replies": [
+              {
+                "characterId": "moises",
+                "role": "Humildade para ouvir (Êx 18.24–27)",
+                "text": "Ouvi a voz do meu sogro e fiz exatamente como ele aconselhou! A carga foi repartida, o povo voltou em paz às suas tendas — e Jetro voltou para a sua terra deixando um legado permanente na organização de Israel."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex18-1",
+      "eraId": "ex_18",
+      "seriesTitle": "Conselho de Jetro · Liderança Compartilhada",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex18-1",
+      "characterId": "jetro",
+      "videoAsset": "assets/media/ex_18/videos/ex18_conselho_jetro.mp4",
+      "posterAsset": "assets/media/ex_18/ex18_conselho_jetro_post.jpg",
+      "mediaHint": "Vídeo animado: o reencontro acolhedor da família de Moisés no deserto e o diálogo sábio com Jetro que transforma o governo de Israel antes do Sinai.",
+      "durationLabel": "0:12",
+      "likes": 775,
+      "caption": "Trouxe Zípora e meus netos ao acampamento, celebrei o Deus de Israel e aconselhei meu genro Moisés a dividir a carga com líderes íntegros.",
+      "subtitle": "“O peso é grande demais para você; divida a carga com eles.” — Êx 18.18, 22",
+      "ref": "Êx 18.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

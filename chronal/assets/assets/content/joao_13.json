@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "joao13": {
+      "word": "O Senhor nunca lavará os meus pés!",
+      "characterId": "pedro",
+      "question": "Por que lavar os pés?",
+      "characterAnswer": "Lavar os pés era serviço de escravo. Eu achei aquilo errado para o meu Mestre. Ele queria me ensinar que o maior é quem serve, e que eu devia fazer o mesmo com os outros.",
+      "appNote": "Nas refeições de festa, os convidados ficavam reclinados, e o discípulo a quem Jesus amava estava ao lado dele (13.23).",
+      "ref": "Jo 13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_13",
+      "title": "Ele Lavou os Nossos Pés",
+      "ref": "Jo 13.1–38",
+      "state": "playable",
+      "description": "Antes da Páscoa, sabendo que chegou a sua hora, Jesus amou os seus até o fim. Durante a ceia, levanta-se, pega uma toalha e lava os pés dos discípulos. Pedro protesta: o Senhor nunca lavará os meus pés! Jesus diz que eles devem lavar os pés uns dos outros. Anuncia que um deles o trairá e dá o pão molhado a Judas, que sai na noite. Dá um novo mandamento: amem-se uns aos outros. Avisa Pedro da negação.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "joao_apostolo",
+        "judas_iscariotes"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_13": [
+      {
+        "id": "st-joao13-1",
+        "characterId": "pedro",
+        "time": "Na Ceia",
+        "image": "assets/media/joao_13/joao13_joao_13_post.jpg",
+        "mediaHint": "Um homem de joelhos com uma toalha na cintura lavando os pés de um pescador constrangido, com uma bacia de barro no chão.",
+        "ref": "Jo 13.1–38 · ONBV",
+        "caption": "Eu não queria que ele lavasse os meus pés."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_13": [
+      {
+        "id": "post-joao13-joao-13",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Na Ceia",
+        "ref": "Jo 13.1–38 · ONBV",
+        "badge": "João 13 · Jerusalém · A Bacia e a Toalha",
+        "image": "assets/media/joao_13/joao13_joao_13_post.jpg",
+        "mediaHint": "Um homem de joelhos com uma toalha na cintura lavando os pés de um pescador constrangido, com uma bacia de barro no chão.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele se ajoelhou com a bacia diante de mim. Eu disse: "
+          },
+          {
+            "type": "term",
+            "key": "joao13",
+            "value": "O Senhor nunca lavará os meus pés!"
+          },
+          {
+            "type": "text",
+            "value": " Ele respondeu que, sem aquilo, eu não teria parte com ele."
+          }
+        ],
+        "verse": {
+          "id": "joao-13-1-38",
+          "ref": "João 13.1–38",
+          "book": "joao",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.13.NVI"
+        },
+        "contextNote": "13.34–35: o amor entre os discípulos mostra ao mundo de quem eles são.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao13-1",
+      "eraId": "joao_13",
+      "seriesTitle": "João · A Última Noite",
+      "nextLabel": "Ir para Jo 14",
+      "nextReelId": "reel-joao14-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/joao_13/videos/joao13_joao_13_reel.mp4",
+      "posterAsset": "assets/media/joao_13/joao13_joao_13_post.jpg",
+      "mediaHint": "Um homem de joelhos com uma toalha na cintura lavando os pés de um pescador constrangido, com uma bacia de barro no chão.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Eu ouvi: Amem-se uns aos outros. Como eu os amei, vocês devem amar-se uns aos outros.",
+      "subtitle": "“tendo amado os seus que estavam no mundo, amou-os até o fim” — Jo 13.1",
+      "ref": "Jo 13.1–38 · ONBV",
+      "comments": []
+    }
+  ]
+}

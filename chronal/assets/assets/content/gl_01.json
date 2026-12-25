@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "galatas1": {
+      "word": "já estão seguindo outro evangelho",
+      "characterId": "paulo",
+      "question": "De onde veio o evangelho de Paulo?",
+      "characterAnswer": "Não de pessoa alguma. Eu o recebi do próprio Jesus Cristo. Eu perseguia a igreja sem misericórdia, e Deus me chamou pela graça para anunciar o seu Filho aos gentios.",
+      "appNote": "Depois de três anos, Paulo passou quinze dias com Pedro em Jerusalém e viu também Tiago, irmão do Senhor (1.18–19).",
+      "ref": "Gl 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gl_01",
+      "title": "Não Há Outro Evangelho",
+      "ref": "Gl 1.1–24",
+      "state": "playable",
+      "description": "Paulo, apóstolo chamado por Jesus Cristo e não por homens, escreve às igrejas da Galácia e se admira de que tão depressa sigam outro evangelho. Mesmo que um anjo pregue outro evangelho, seja maldito. Ele conta que perseguia a igreja sem misericórdia, mas Deus o chamou pela graça e revelou o seu Filho. Foi à Arábia, voltou a Damasco e, três anos depois, passou quinze dias com Pedro em Jerusalém.",
+      "avatars": [
+        "paulo",
+        "jesus",
+        "pedro",
+        "tiago_irmao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gl_01": [
+      {
+        "id": "st-gl01-1",
+        "characterId": "paulo",
+        "time": "Às Igrejas da Galácia",
+        "image": "assets/media/gl_01/gl01_galatas_1_post.jpg",
+        "mediaHint": "Estradas de terra subindo pelas montanhas da Galácia, com pequenas vilas de pedra ao longe.",
+        "ref": "Gl 1.1–24 · ONBV",
+        "caption": "Eu estou admirado com eles."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gl_01": [
+      {
+        "id": "post-gl01-galatas-1",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Às Igrejas da Galácia",
+        "ref": "Gl 1.1–24 · ONBV",
+        "badge": "Gálatas 1 · Galácia · O Evangelho",
+        "image": "assets/media/gl_01/gl01_galatas_1_post.jpg",
+        "mediaHint": "Estradas de terra subindo pelas montanhas da Galácia, com pequenas vilas de pedra ao longe.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu mesmo levei o evangelho a eles. Agora soube que "
+          },
+          {
+            "type": "term",
+            "key": "galatas1",
+            "value": "já estão seguindo outro evangelho"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gl-01-1-24",
+          "ref": "Gálatas 1.1–24",
+          "book": "gl",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GAL.1.NVI"
+        },
+        "contextNote": "1.23: as igrejas ouviam que o antigo perseguidor agora anunciava a fé.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gl01-1",
+      "eraId": "gl_01",
+      "seriesTitle": "Gálatas · Um Só Evangelho",
+      "nextLabel": "Ir para Gl 2",
+      "nextReelId": "reel-gl02-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/gl_01/videos/gl01_galatas_1_reel.mp4",
+      "posterAsset": "assets/media/gl_01/gl01_galatas_1_post.jpg",
+      "mediaHint": "Estradas de terra subindo pelas montanhas da Galácia, com pequenas vilas de pedra ao longe.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu digo: não estou procurando agradar a homens.",
+      "subtitle": "“estou buscando agradar a Deus” — Gl 1.10",
+      "ref": "Gl 1.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

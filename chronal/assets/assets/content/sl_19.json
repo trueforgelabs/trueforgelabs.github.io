@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo19": {
+      "word": "Os céus anunciam a glória de Deus",
+      "characterId": "davi",
+      "question": "Por que o salmo junta o sol e a lei?",
+      "characterAnswer": "Porque os dois revelam o mesmo Deus. O céu mostra a sua glória a todos os povos; a lei mostra a sua vontade ao coração. Eu preciso dos dois.",
+      "appNote": "Paulo cita 19.4 em Rm 10.18. C. S. Lewis considerava o Sl 19 'o maior poema do Saltério'. A oração final (19.14) é usada em muitas tradições antes da pregação.",
+      "ref": "Sl 19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_19",
+      "title": "Os Céus Anunciam",
+      "ref": "Sl 19.1–14",
+      "state": "playable",
+      "description": "Os céus falam da glória de Deus sem palavras, e a sua voz chega a toda a terra. O sol percorre o céu como um noivo alegre. A lei do Senhor também revela Deus: é perfeita, restaura a alma e é mais doce que o mel. Davi pede pureza de coração.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_19": [
+      {
+        "id": "st-sl19-1",
+        "characterId": "davi",
+        "time": "O Sol e a Lei",
+        "image": "assets/media/sl_19/sl19_salmo_19_post.jpg",
+        "mediaHint": "O sol nascendo sobre montanhas com raios dourados enchendo o céu, e em primeiro plano um rolo da lei aberto sobre uma pedra ao lado de um favo de mel.",
+        "ref": "Sl 19.1–14 · ONBV",
+        "caption": "Eu olho para os céus e eles me falam de Deus sem dizer uma palavra."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_19": [
+      {
+        "id": "post-sl19-salmo-19",
+        "type": "image",
+        "characterId": "davi",
+        "time": "O Sol e a Lei",
+        "ref": "Sl 19.1–14 · ONBV",
+        "badge": "Salmos 19 · Salmo de Davi · Duas Revelações",
+        "image": "assets/media/sl_19/sl19_salmo_19_post.jpg",
+        "mediaHint": "O sol nascendo sobre montanhas com raios dourados enchendo o céu, e em primeiro plano um rolo da lei aberto sobre uma pedra ao lado de um favo de mel.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo19",
+            "value": "Os céus anunciam a glória de Deus"
+          },
+          {
+            "type": "text",
+            "value": ". Um dia conta ao outro, sem palavras, e a sua voz chega a toda a terra. A lei do Senhor é perfeita e restaura a alma, mais doce que o mel. Que as palavras da minha boca agradem ao Senhor, minha Rocha."
+          }
+        ],
+        "verse": {
+          "id": "sl-19-1-14",
+          "ref": "Salmos 19.1–14",
+          "book": "sl",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.19.NVI"
+        },
+        "contextNote": "Davi chama a lei de mais preciosa que o ouro e mais doce que o mel do favo (Sl 19.10).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl19-1",
+      "eraId": "sl_19",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 20",
+      "nextReelId": "reel-sl20-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_19/videos/sl19_salmo_19_reel.mp4",
+      "posterAsset": "assets/media/sl_19/sl19_salmo_19_post.jpg",
+      "mediaHint": "O sol nascendo sobre montanhas com raios dourados enchendo o céu, e em primeiro plano um rolo da lei aberto sobre uma pedra ao lado de um favo de mel.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "Os céus me falam da glória de Deus, e a sua lei é mais doce que o mel.",
+      "subtitle": "“Os céus anunciam a glória de Deus” — Sl 19.1",
+      "ref": "Sl 19.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

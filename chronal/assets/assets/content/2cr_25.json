@@ -1,0 +1,114 @@
+{
+  "characters": {
+    "amazias": {
+      "id": "amazias",
+      "name": "Amazias",
+      "handle": "@amazias.juda",
+      "avatar": "assets/characters/amazias/avatar.jpg",
+      "sheetAsset": "assets/characters/amazias/sheet.jpg",
+      "status": "Rei de Judá · 2 Rs 14; 2 Cr 25",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2cr_25",
+      "bio": "Filho de Joás, rei de Judá. Começou o reinado fazendo o que era reto e venceu os edomitas, mas o orgulho após a vitória o levou a adorar ídolos estrangeiros e a provocar Israel.",
+      "lineage": "Filho de Joás · Pai de Uzias · Rei de Judá (2 Rs 14.1–20; 2 Cr 25)"
+    }
+  },
+  "terms": {
+    "muitoMaisDoQueIsto": {
+      "word": "o Senhor pode dar a você muito mais do que isto",
+      "characterId": "criacao",
+      "question": "O que a história de Amazias ensina?",
+      "characterAnswer": "Que obedecer pode custar caro, mas o Senhor é capaz de devolver muito mais. E que a vitória pode virar armadilha: o rei que obedeceu antes da batalha caiu na idolatria depois dela.",
+      "appNote": "Relato paralelo em 2 Rs 14. Os soldados dispensados, irritados, atacam cidades de Judá (2 Cr 25.13).",
+      "ref": "2 Cr 25.6–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_25",
+      "title": "O Senhor Pode Dar Muito Mais",
+      "ref": "2 Cr 25.1–28",
+      "state": "playable",
+      "description": "Amazias contrata cem mil soldados de Israel, mas um homem de Deus o adverte a dispensá-los. Ele obedece, apesar da prata perdida, e vence Edom. Mas traz os deuses de Edom e os adora. Desafia Jeoás de Israel, é derrotado, e Jerusalém é saqueada. Ele é morto em Láquis.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_25": [
+      {
+        "id": "st-2cr25-1",
+        "characterId": "criacao",
+        "time": "Jerusalém · O Exército Dispensado",
+        "image": "assets/media/2cr_25/2cr25_amazias_post.jpg",
+        "mediaHint": "O rei Amazias olhando com pesar para sacos de prata enquanto soldados contratados de Israel vão embora, e um profeta aponta para o céu ao seu lado.",
+        "ref": "2 Cr 25.1–28 · ONBV",
+        "caption": "Amazias contratou cem mil soldados de Israel por três toneladas e meia de prata. Um homem de Deus veio: não deixe esse exército ir com você."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_25": [
+      {
+        "id": "post-2cr25-amazias",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Jerusalém · O Exército Dispensado",
+        "ref": "2 Cr 25.1–28 · ONBV",
+        "badge": "2 Crônicas 25 · Judá · Obediência e Orgulho",
+        "image": "assets/media/2cr_25/2cr25_amazias_post.jpg",
+        "mediaHint": "O rei Amazias olhando com pesar para sacos de prata enquanto soldados contratados de Israel vão embora, e um profeta aponta para o céu ao seu lado.",
+        "featuredCharacters": [],
+        "likes": 1025,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Amazias perguntou: e a prata que paguei? O profeta respondeu: "
+          },
+          {
+            "type": "term",
+            "key": "muitoMaisDoQueIsto",
+            "value": "o Senhor pode dar a você muito mais do que isto"
+          },
+          {
+            "type": "text",
+            "value": "! Ele dispensou os soldados e venceu Edom. Mas, na volta, trouxe os deuses dos edomitas e começou a adorá-los. Um profeta perguntou: por que buscar deuses que não salvaram nem o próprio povo?"
+          }
+        ],
+        "verse": {
+          "id": "2cr-25-1-28",
+          "ref": "2 Crônicas 25.1–28",
+          "book": "2cr",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.25.NVI"
+        },
+        "contextNote": "A derrota diante de Jeoás vem de Deus, porque Amazias buscou os deuses de Edom (2 Cr 25.20).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr25-1",
+      "eraId": "2cr_25",
+      "seriesTitle": "2 Crônicas · Reis de Judá",
+      "nextLabel": "Ir para 2 Cr 26",
+      "nextReelId": "reel-2cr26-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/2cr_25/videos/2cr25_amazias_reel.mp4",
+      "posterAsset": "assets/media/2cr_25/2cr25_amazias_post.jpg",
+      "mediaHint": "O rei Amazias olhando com pesar para sacos de prata enquanto soldados contratados de Israel vão embora, e um profeta aponta para o céu ao seu lado.",
+      "durationLabel": "0:31",
+      "likes": 1115,
+      "caption": "E a prata que eu paguei? O Senhor pode dar muito mais do que isto!",
+      "subtitle": "“O Senhor pode dar a você muito mais do que isto!” — 2 Cr 25.9",
+      "ref": "2 Cr 25.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

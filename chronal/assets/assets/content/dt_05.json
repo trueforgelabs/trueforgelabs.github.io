@@ -1,0 +1,179 @@
+{
+  "characters": {
+    "nova_geracao": {
+      "id": "nova_geracao",
+      "name": "Nova Geração de Israel",
+      "handle": "@filhos.deserto",
+      "avatar": "assets/characters/nova_geracao/avatar.jpg",
+      "sheetAsset": "assets/characters/nova_geracao/sheet.jpg",
+      "status": "Prontos para atravessar o Jordão",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "dt_05",
+      "bio": "Filhos e filhas que cresceram sob a coluna de nuvem e o maná do deserto — agora reunidos nas campinas de Moabe para ouvir a despedida de Moisés e entrar na Terra Prometida.",
+      "lineage": "Herdeiros da Promessa · Doze Tribos"
+    }
+  },
+  "terms": {
+    "conoscoHoje": {
+      "word": "conosco, todos os que estamos hoje aqui vivos",
+      "characterId": "nova_geracao",
+      "question": "Muitos de vocês eram crianças ou nem tinham nascido no Sinai — o que sentiram ao ouvir Moisés dizer que a aliança é com vocês hoje?",
+      "characterAnswer": "Foi como se a história deixasse de ser só uma memória dos nossos avós e se tornasse a nossa própria decisão! A aliança não é um documento antigo guardado num baú: cada geração precisa ouvir a voz do Senhor de novo e responder sim com o próprio coração!",
+      "appNote": "Note a diferença intencional no 4º mandamento em Dt 5.15 comparado a Êx 20.11: além de celebrar a Criação, o sábado em Deuteronômio celebra a libertação da escravidão no Egito, garantindo descanso a servos, estrangeiros e animais.",
+      "ref": "Dt 5.2–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_05",
+      "title": "Os Dez Mandamentos à Nova Geração",
+      "ref": "Dt 5.1–33",
+      "state": "playable",
+      "description": "Moisés inaugura o segundo discurso reafirmando que a aliança do Sinai é viva hoje para a nova geração, proclama novamente os Dez Mandamentos — ligando o sábado à libertação do Egito — e recorda seu papel de mediador.",
+      "avatars": [
+        "moises",
+        "nova_geracao",
+        "eleazar",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_05": [
+      {
+        "id": "st-dt05-1",
+        "characterId": "nova_geracao",
+        "time": "Campinas de Moabe · Aliança Viva Hoje",
+        "image": "assets/media/dt_05/dt05_dez_mandamentos_post.jpg",
+        "mediaHint": "Jovens pais, mães e filhos da nova geração de Israel ouvindo emocionados Moisés proclamar os Dez Mandamentos nas campinas de Moabe sob céu luminoso.",
+        "ref": "Dt 5.1–33 · ONBV",
+        "caption": "Quando Moisés olhou nos nossos olhos e disse: 'Não foi só com nossos pais — é conosco, todos os que estamos hoje aqui vivos!', percebemos que o Sinai está acontecendo dentro do nosso coração agora!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_05": [
+      {
+        "id": "post-dt05-alianca-hoje",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · 2º Discurso",
+        "ref": "Dt 5.1–33 · ONBV",
+        "badge": "Deuteronômio 5 · Parte 1/2 · Aliança Presente",
+        "image": "assets/media/dt_05/dt05_dez_mandamentos_post.jpg",
+        "mediaHint": "Moisés diante da assembleia vibrante da nova geração de Israel erguendo as mãos ao proclamar os Dez Mandamentos sob luz solar clara nas campinas de Moabe.",
+        "featuredCharacters": [
+          "moises",
+          "nova_geracao",
+          "eleazar",
+          "anciaos_israel"
+        ],
+        "likes": 1024,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ouçam, ó Israel! Não foi somente com os nossos pais que o Senhor firmou a aliança em Horebe, mas "
+          },
+          {
+            "type": "term",
+            "key": "conoscoHoje",
+            "value": "conosco, todos os que estamos hoje aqui vivos"
+          },
+          {
+            "type": "text",
+            "value": "! Eu estou aqui, como naquele dia entre o fogo e vocês, para repetir cada uma das Dez Palavras que o Senhor escreveu em tábuas de pedra: nenhum outro deus, nenhuma imagem, honra ao seu Nome, descanso no sábado para que até o teu servo e a tua serva descansem como tu — pois lembra-te de que foste escravo no Egito!"
+          }
+        ],
+        "verse": {
+          "id": "dt-05-1-21",
+          "ref": "Deuteronômio 5.1–21",
+          "book": "dt",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.5.NVI"
+        },
+        "contextNote": "O Decálogo em Dt 5 fundamenta o descanso semanal na memória social da libertação: quem foi liberto da opressão não pode reproduzir opressão sobre servos ou estrangeiros.",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Herdeiros da Promessa",
+            "text": "Essa parte sobre o sábado mexeu demais conosco: descansar não é só parar de trabalhar — é lembrar que ninguém mais é escravo no meio do nosso povo!",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-dt05-coracao-sempre",
+        "type": "image",
+        "characterId": "nova_geracao",
+        "time": "Campinas de Moabe · Eco do Sinai",
+        "ref": "Dt 5.1–33 · ONBV",
+        "badge": "Deuteronômio 5 · Parte 2/2 · O Desejo de Deus",
+        "image": "assets/media/dt_05/dt05_mediador_fogo_post.jpg",
+        "mediaHint": "Famílias da nova geração conversando em torno de Moisés ao fim da tarde, relembrando a montanha envolta em nuvem e fogo onde Deus expressou o anseio de que o coração deles permanecesse fiel.",
+        "featuredCharacters": [
+          "nova_geracao",
+          "moises",
+          "anciaos_israel"
+        ],
+        "likes": 884,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ouvir "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " contar o que o Senhor lhe disse em segredo no monte nos emocionou profundamente: 'Quem dera tivessem sempre este coração para me temer e guardar meus mandamentos, para que tudo vá bem com eles e com seus filhos para sempre!' Não é peso — é o desejo de um Pai pelo nosso bem!"
+          }
+        ],
+        "verse": {
+          "id": "dt-05-22-33",
+          "ref": "Deuteronômio 5.22–33",
+          "book": "dt",
+          "chapter": 5,
+          "fromVerse": 22,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.5.NVI"
+        },
+        "contextNote": "Dt 5.29 ('Quem dera tivessem sempre este coração...') revela o coração emocional de Deus na Escritura: obediência desejada para o florescimento duradouro de pais e filhos.",
+        "comments": [
+          {
+            "characterId": "moises",
+            "role": "Líder de Israel",
+            "text": "Guardem essa frase dentro do peito: cada mandamento do Senhor existe para que vocês vivam, floresçam e permaneçam em paz na terra!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt05-1",
+      "eraId": "dt_05",
+      "seriesTitle": "As Dez Palavras · Aliança Viva Hoje",
+      "nextLabel": "Ir para Dt 6",
+      "nextReelId": "reel-dt06-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_05/videos/dt05_mandamentos_reel.mp4",
+      "posterAsset": "assets/media/dt_05/dt05_dez_mandamentos_post.jpg",
+      "mediaHint": "Rostos atentos da nova geração — jovens, crianças e idosos — ouvindo Moisés proclamar os Dez Mandamentos sob o céu luminoso de Moabe.",
+      "durationLabel": "0:36",
+      "likes": 990,
+      "caption": "Não foi só com nossos antepassados no Sinai — o Senhor fala conosco hoje, vivos diante dEle!",
+      "subtitle": "“Quem dera tivessem sempre tal coração, para que tudo lhes vá bem!” — Dt 5.29",
+      "ref": "Dt 5.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

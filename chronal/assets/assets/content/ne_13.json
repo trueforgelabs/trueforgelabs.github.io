@@ -1,0 +1,119 @@
+{
+  "characters": {},
+  "terms": {
+    "lembraTeDeMim": {
+      "word": "lembra-te de mim, meu Deus, para o meu bem",
+      "characterId": "neemias",
+      "question": "Por que o livro termina com tantas reformas desfeitas?",
+      "characterAnswer": "Porque o povo esqueceu rápido o acordo que tinha assinado. Muros se reconstroem; corações precisam ser reconstruídos sempre de novo. Eu fiz o que pude e entreguei a Deus a minha fidelidade.",
+      "appNote": "Neemias lembra que até Salomão pecou por causa de casamentos com mulheres estrangeiras (Ne 13.26; 1 Rs 11.1–8). Malaquias, profeta do mesmo período, denuncia os mesmos problemas (Ml 1–3).",
+      "ref": "Ne 13.4–31 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ne_13",
+      "title": "Lembra-te de Mim, Meu Deus",
+      "ref": "Ne 13.1–31",
+      "state": "playable",
+      "description": "Neemias volta a Artaxerxes e, ao retornar a Jerusalém, encontra Tobias morando numa sala do templo cedida pelo sacerdote Eliasibe. Ele joga fora os móveis, restaura o sustento dos levitas, fecha as portas da cidade no sábado e repreende os que se casaram com mulheres de Asdode, Amom e Moabe. Termina pedindo: lembra-te de mim, meu Deus.",
+      "avatars": [
+        "neemias",
+        "tobias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ne_13": [
+      {
+        "id": "st-ne13-1",
+        "characterId": "neemias",
+        "time": "Pátios do Templo · A Volta de Neemias",
+        "image": "assets/media/ne_13/ne13_lembra_te_de_mim_post.jpg",
+        "mediaHint": "Neemias jogando pela porta de uma sala do templo os móveis de Tobias, enquanto levitas observam e, ao fundo, as portas de Jerusalém se fecham ao anoitecer de sexta-feira.",
+        "ref": "Ne 13.1–31 · ONBV",
+        "caption": "Eu tinha voltado para o rei no trigésimo segundo ano de Artaxerxes. Quando regressei a Jerusalém, descobri o que Eliasibe tinha feito."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ne_13": [
+      {
+        "id": "post-ne13-lembra-te-de-mim",
+        "type": "image",
+        "characterId": "neemias",
+        "time": "Pátios do Templo · A Volta de Neemias",
+        "ref": "Ne 13.1–31 · ONBV",
+        "badge": "Neemias 13 · Jerusalém · Reformas de Novo",
+        "image": "assets/media/ne_13/ne13_lembra_te_de_mim_post.jpg",
+        "mediaHint": "Neemias jogando pela porta de uma sala do templo os móveis de Tobias, enquanto levitas observam e, ao fundo, as portas de Jerusalém se fecham ao anoitecer de sexta-feira.",
+        "featuredCharacters": [
+          "neemias",
+          "tobias"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O sacerdote Eliasibe tinha dado a "
+          },
+          {
+            "type": "mention",
+            "characterId": "tobias",
+            "value": "@tobias.amonita"
+          },
+          {
+            "type": "text",
+            "value": " uma sala nos pátios do templo! Fiquei irado e joguei fora todos os móveis dele. Chamei os levitas de volta, fechei as portas da cidade no sábado e enfrentei os que quebraram o acordo. A cada passo, orava: "
+          },
+          {
+            "type": "term",
+            "key": "lembraTeDeMim",
+            "value": "lembra-te de mim, meu Deus, para o meu bem"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ne-13-1-31",
+          "ref": "Neemias 13.1–31",
+          "book": "ne",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NEH.13.NVI"
+        },
+        "contextNote": "As reformas finais atacam os mesmos pontos do acordo de Ne 10: o templo, o sábado e os casamentos.",
+        "comments": [
+          {
+            "characterId": "tobias",
+            "role": "Oficial amonita",
+            "text": "Eliasibe é meu parente. Ele me ofereceu a sala."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ne13-1",
+      "eraId": "ne_13",
+      "seriesTitle": "Neemias · O Povo",
+      "nextLabel": "Voltar a Ne 1",
+      "nextReelId": "reel-ne01-1",
+      "characterId": "neemias",
+      "videoAsset": "assets/media/ne_13/videos/ne13_lembra_te_de_mim_reel.mp4",
+      "posterAsset": "assets/media/ne_13/ne13_lembra_te_de_mim_post.jpg",
+      "mediaHint": "Neemias jogando pela porta de uma sala do templo os móveis de Tobias, enquanto levitas observam e, ao fundo, as portas de Jerusalém se fecham ao anoitecer de sexta-feira.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Fiz tudo o que pude. Lembra-te de mim, meu Deus, para o meu bem.",
+      "subtitle": "“Lembre-se de mim, meu Deus, em sua bondade” — Ne 13.31",
+      "ref": "Ne 13.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

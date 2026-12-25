@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo66": {
+      "word": "Venham todos, venham ver os grandes feitos de Deus",
+      "characterId": "criacao",
+      "question": "O que muda quando o salmista fala de si mesmo?",
+      "characterAnswer": "Primeiro ele lembra o que Deus fez pelo povo no mar e no Jordão. Depois conta o que Deus fez por ele. A história de todos se torna a sua história também.",
+      "appNote": "O salmo lembra a travessia do mar Vermelho (Êx 14) e do Jordão (Js 3). A imagem da prata refinada aparece também em Ml 3.3.",
+      "ref": "Sl 66 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_66",
+      "title": "Venham e Vejam",
+      "ref": "Sl 66.1–20",
+      "state": "playable",
+      "description": "Toda a terra é chamada a louvar a Deus. O salmista lembra o mar dividido e o rio atravessado a pé. Deus provou o seu povo como a prata no fogo, mas o levou a um lugar de abundância. Então o salmista conta o que Deus fez por ele pessoalmente.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_66": [
+      {
+        "id": "st-sl66-1",
+        "characterId": "criacao",
+        "time": "Do Mar à Abundância",
+        "image": "assets/media/sl_66/sl66_salmo_66_post.jpg",
+        "mediaHint": "Um povo atravessando a pé o leito seco do mar entre paredes de água, chegando a uma terra verde e cheia de frutos.",
+        "ref": "Sl 66.1–20 · ONBV",
+        "caption": "O salmista convida: gritem louvores a Deus, povos de toda a terra!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_66": [
+      {
+        "id": "post-sl66-salmo-66",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Do Mar à Abundância",
+        "ref": "Sl 66.1–20 · ONBV",
+        "badge": "Salmos 66 · Salmo · Provados como Prata",
+        "image": "assets/media/sl_66/sl66_salmo_66_post.jpg",
+        "mediaHint": "Um povo atravessando a pé o leito seco do mar entre paredes de água, chegando a uma terra verde e cheia de frutos.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 742,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo66",
+            "value": "Venham todos, venham ver os grandes feitos de Deus"
+          },
+          {
+            "type": "text",
+            "value": "! Ele transformou o mar em terra seca; o povo atravessou o rio a pé. Ele nos provou como a prata no fogo, mas nos levou a um lugar de fartura. Venham ouvir o que ele fez por mim!"
+          }
+        ],
+        "verse": {
+          "id": "sl-66-1-20",
+          "ref": "Salmos 66.1–20",
+          "book": "sl",
+          "chapter": 66,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.66.NVI"
+        },
+        "contextNote": "O salmo passa do louvor coletivo (Sl 66.1–12) ao testemunho pessoal (66.13–20).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl66-1",
+      "eraId": "sl_66",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 67",
+      "nextReelId": "reel-sl67-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_66/videos/sl66_salmo_66_reel.mp4",
+      "posterAsset": "assets/media/sl_66/sl66_salmo_66_post.jpg",
+      "mediaHint": "Um povo atravessando a pé o leito seco do mar entre paredes de água, chegando a uma terra verde e cheia de frutos.",
+      "durationLabel": "0:32",
+      "likes": 996,
+      "caption": "Venham e vejam o que Deus fez: ele nos levou pelo fogo até a fartura.",
+      "subtitle": "“Venham todos, venham ver os grandes feitos de Deus” — Sl 66.5",
+      "ref": "Sl 66.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

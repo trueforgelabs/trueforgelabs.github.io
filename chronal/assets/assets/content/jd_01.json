@@ -1,0 +1,120 @@
+{
+  "characters": {
+    "judas_tiago": {
+      "id": "judas_tiago",
+      "name": "Judas, irmão de Tiago",
+      "handle": "@judas.irmao.de.tiago",
+      "avatar": "assets/characters/judas_tiago/avatar.jpg",
+      "sheetAsset": "assets/characters/judas_tiago/sheet.jpg",
+      "status": "Defendam bravamente a fé",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jd_01",
+      "bio": "Eu sou servo de Jesus Cristo e irmão de Tiago. Eu planejava escrever sobre a salvação, mas precisei insistir com os irmãos para que defendessem a fé que Deus entregou ao seu povo de uma vez por todas.",
+      "lineage": "Servo de Jesus Cristo · Irmão de Tiago"
+    }
+  },
+  "terms": {
+    "judas1": {
+      "word": "Àquele que é poderoso para guardá-los de escorregar e cair",
+      "characterId": "judas_tiago",
+      "question": "O que fazer com quem duvida?",
+      "characterAnswer": "Ter compaixão. Eu escrevi que alguns precisam ser arrancados do fogo, e com outros é preciso misericórdia, tomando cuidado para não se contaminar.",
+      "appNote": "Judas menciona o anjo Miguel discutindo com o Diabo sobre o corpo de Moisés, e cita uma profecia de Enoque, a sétima geração depois de Adão.",
+      "ref": "Jd 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jd_01",
+      "title": "Defendam a Fé",
+      "ref": "Jd 1.1–25",
+      "state": "playable",
+      "description": "Judas, servo de Jesus Cristo e irmão de Tiago, queria escrever sobre a salvação, mas precisa pedir que os irmãos defendam a fé, porque homens ímpios se infiltraram e usam a graça como desculpa. Ele lembra o povo tirado do Egito, os anjos rebeldes, Sodoma e Gomorra, Caim, Balaão e Coré, e a profecia de Enoque. Os irmãos devem orar, ter misericórdia e permanecer no amor de Deus.",
+      "avatars": [
+        "judas_tiago",
+        "jesus",
+        "enoque",
+        "caim",
+        "balaao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jd_01": [
+      {
+        "id": "st-jd01-1",
+        "characterId": "judas_tiago",
+        "time": "Entre os Infiltrados",
+        "image": "assets/media/jd_01/jd01_judas_1_post.jpg",
+        "mediaHint": "Nuvens escuras passando sobre um campo seco sem deixar cair chuva, com uma árvore sem frutos no centro.",
+        "ref": "Jd 1.1–25 · ONBV",
+        "caption": "Eu mudei de assunto para alertar os irmãos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jd_01": [
+      {
+        "id": "post-jd01-judas-1",
+        "type": "image",
+        "characterId": "judas_tiago",
+        "time": "Entre os Infiltrados",
+        "ref": "Jd 1.1–25 · ONBV",
+        "badge": "Judas 1 · Caim, Balaão e Coré · A Doxologia",
+        "image": "assets/media/jd_01/jd01_judas_1_post.jpg",
+        "mediaHint": "Nuvens escuras passando sobre um campo seco sem deixar cair chuva, com uma árvore sem frutos no centro.",
+        "featuredCharacters": [
+          "judas_tiago"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu queria escrever sobre a salvação, mas homens ímpios tinham se infiltrado. No fim, entreguei os irmãos ao Deus que guarda: "
+          },
+          {
+            "type": "term",
+            "key": "judas1",
+            "value": "Àquele que é poderoso para guardá-los de escorregar e cair"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jd-01-1-25",
+          "ref": "Judas 1.1–25",
+          "book": "jd",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JUD.1.NVI"
+        },
+        "contextNote": "Os ímpios são comparados a nuvens sem chuva e árvores sem fruto na colheita.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jd01-1",
+      "eraId": "jd_01",
+      "seriesTitle": "Judas · Defendam a Fé",
+      "nextLabel": "Voltar a Jd 1",
+      "nextReelId": "reel-jd01-1",
+      "characterId": "judas_tiago",
+      "videoAsset": "assets/media/jd_01/videos/jd01_judas_1_reel.mp4",
+      "posterAsset": "assets/media/jd_01/jd01_judas_1_post.jpg",
+      "mediaHint": "Nuvens escuras passando sobre um campo seco sem deixar cair chuva, com uma árvore sem frutos no centro.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu escrevi: Tenham compaixão daqueles que duvidam.",
+      "subtitle": "“Continuem vivendo no amor de Deus” — Jd 1.21",
+      "ref": "Jd 1.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

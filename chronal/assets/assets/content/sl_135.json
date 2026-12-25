@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo135": {
+      "word": "O Senhor cumpriu toda a sua vontade nos céus e na terra",
+      "characterId": "criacao",
+      "question": "Por que este hino repete outros salmos?",
+      "characterAnswer": "Porque o povo cantava a mesma fé com palavras conhecidas. Ele junta trechos sobre a criação, a história e os ídolos num só louvor.",
+      "appNote": "Os versículos 15–18 repetem Sl 115.4–8. Os reis Seom e Ogue (135.11) foram vencidos em Nm 21.21–35.",
+      "ref": "Sl 135 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_135",
+      "title": "O Senhor Faz o Que Quer",
+      "ref": "Sl 135.1–21",
+      "state": "playable",
+      "description": "Um hino que reúne trechos de outros cânticos. O Senhor escolheu Jacó, é maior que todos os deuses e faz tudo o que deseja nos céus, na terra e nos mares. Ele feriu os primogênitos do Egito e deu a terra ao seu povo. Os ídolos não têm vida.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_135": [
+      {
+        "id": "st-sl135-1",
+        "characterId": "criacao",
+        "time": "Hino da História",
+        "image": "assets/media/sl_135/sl135_salmo_135_post.jpg",
+        "mediaHint": "O céu com nuvens e relâmpagos sobre o mar e a terra, e uma estátua de ídolo caída e quebrada no chão.",
+        "ref": "Sl 135.1–21 · ONBV",
+        "caption": "O salmista chama: Aleluia! Louvem o nome do Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_135": [
+      {
+        "id": "post-sl135-salmo-135",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Hino da História",
+        "ref": "Sl 135.1–21 · ONBV",
+        "badge": "Salmos 135 · Salmo · Maior que Todos os Deuses",
+        "image": "assets/media/sl_135/sl135_salmo_135_post.jpg",
+        "mediaHint": "O céu com nuvens e relâmpagos sobre o mar e a terra, e uma estátua de ídolo caída e quebrada no chão.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 895,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor é maior que todos os deuses. "
+          },
+          {
+            "type": "term",
+            "key": "salmo135",
+            "value": "O Senhor cumpriu toda a sua vontade nos céus e na terra"
+          },
+          {
+            "type": "text",
+            "value": ". Ele faz subir as nuvens e manda o vento. Feriu os primogênitos do Egito e deu a terra a Israel. Os ídolos têm boca e não falam."
+          }
+        ],
+        "verse": {
+          "id": "sl-135-1-21",
+          "ref": "Salmos 135.1–21",
+          "book": "sl",
+          "chapter": 135,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.135.NVI"
+        },
+        "contextNote": "O salmo menciona os reis Seom, dos amorreus, e Ogue, de Basã (Sl 135.11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl135-1",
+      "eraId": "sl_135",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 136",
+      "nextReelId": "reel-sl136-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_135/videos/sl135_salmo_135_reel.mp4",
+      "posterAsset": "assets/media/sl_135/sl135_salmo_135_post.jpg",
+      "mediaHint": "O céu com nuvens e relâmpagos sobre o mar e a terra, e uma estátua de ídolo caída e quebrada no chão.",
+      "durationLabel": "0:37",
+      "likes": 825,
+      "caption": "O Senhor faz o que quer nos céus e na terra. Os ídolos nem falam.",
+      "subtitle": "“O Senhor cumpriu toda a sua vontade nos céus e na terra” — Sl 135.6",
+      "ref": "Sl 135.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

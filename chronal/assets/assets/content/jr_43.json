@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias43": {
+      "word": "Chegaram ao Egito e foram viver na cidade de Tafnes",
+      "characterId": "jeremias",
+      "question": "Por que Jeremias foi junto?",
+      "characterAnswer": "Eu não tive escolha; levaram o povo todo. Mas eu também não abandonaria o meu povo. Profetizei até o fim, mesmo no lugar errado.",
+      "appNote": "Tafnes era uma fortaleza na fronteira leste do Egito. Nabucodonosor invadiu o Egito em 568–567 a.C., segundo um texto babilônico.",
+      "ref": "Jr 43 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_43",
+      "title": "Levado para o Egito",
+      "ref": "Jr 43.1–13",
+      "state": "playable",
+      "description": "Azarias, Joanã e outros chamam Jeremias de mentiroso e dizem que Baruque o incitou. Eles levam todo o remanescente para o Egito, incluindo Jeremias e Baruque, até Tafnes. Lá, Deus manda Jeremias enterrar pedras grandes na entrada do palácio do faraó: Nabucodonosor vai armar ali a sua tenda real e ferir o Egito.",
+      "avatars": [
+        "jeremias",
+        "baruque"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_43": [
+      {
+        "id": "st-jr43-1",
+        "characterId": "jeremias",
+        "time": "Em Tafnes",
+        "image": "assets/media/jr_43/jr43_jeremias_43_post.jpg",
+        "mediaHint": "Jeremias enterrando grandes pedras no barro do pavimento diante do palácio do faraó, observado pelos judeus refugiados.",
+        "ref": "Jr 43.1–13 · ONBV",
+        "caption": "Eu fui levado à força para o Egito."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_43": [
+      {
+        "id": "post-jr43-jeremias-43",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Em Tafnes",
+        "ref": "Jr 43.1–13 · ONBV",
+        "badge": "Jeremias 43 · Egito · Pedras no Pavimento",
+        "image": "assets/media/jr_43/jr43_jeremias_43_post.jpg",
+        "mediaHint": "Jeremias enterrando grandes pedras no barro do pavimento diante do palácio do faraó, observado pelos judeus refugiados.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 1091,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles me chamaram de mentiroso e me arrastaram para o Egito. "
+          },
+          {
+            "type": "term",
+            "key": "jeremias43",
+            "value": "Chegaram ao Egito e foram viver na cidade de Tafnes"
+          },
+          {
+            "type": "text",
+            "value": ". Mas até ali Deus me deu uma palavra."
+          }
+        ],
+        "verse": {
+          "id": "jr-43-1-13",
+          "ref": "Jeremias 43.1–13",
+          "book": "jr",
+          "chapter": 43,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.43.NVI"
+        },
+        "contextNote": "Esta é a última notícia segura sobre a vida de Jeremias; uma tradição antiga diz que ele morreu no Egito.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr43-1",
+      "eraId": "jr_43",
+      "seriesTitle": "Jeremias · A Queda de Jerusalém",
+      "nextLabel": "Ir para Jr 44",
+      "nextReelId": "reel-jr44-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_43/videos/jr43_jeremias_43_reel.mp4",
+      "posterAsset": "assets/media/jr_43/jr43_jeremias_43_post.jpg",
+      "mediaHint": "Jeremias enterrando grandes pedras no barro do pavimento diante do palácio do faraó, observado pelos judeus refugiados.",
+      "durationLabel": "0:33",
+      "likes": 1253,
+      "caption": "Eu fui levado para Tafnes, no Egito.",
+      "subtitle": "“Chegaram ao Egito e foram viver na cidade de Tafnes” — Jr 43.7",
+      "ref": "Jr 43.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

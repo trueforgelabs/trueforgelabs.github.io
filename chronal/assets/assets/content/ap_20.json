@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse20": {
+      "word": "cada um de acordo com as obras que tinha praticado",
+      "characterId": "joao_apostolo",
+      "question": "O que acontece com a morte?",
+      "characterAnswer": "Eu vi a morte e o Hades serem jogados no lago de fogo. Até a morte é julgada. Depois disso, ela não manda mais.",
+      "appNote": "Gogue e Magogue lembram a profecia de Ezequiel contra os inimigos do povo de Deus (Ez 38–39).",
+      "ref": "Ap 20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_20",
+      "title": "O Grande Trono Branco",
+      "ref": "Ap 20.1–15",
+      "state": "playable",
+      "description": "Um anjo prende o dragão no abismo por mil anos. Os que foram mortos pelo testemunho de Jesus reinam com Cristo: é a primeira ressurreição. Depois dos mil anos, Satanás é solto, reúne as nações com Gogue e Magogue, e fogo do céu as consome; o diabo é lançado no lago de fogo. João vê um grande trono branco, e os mortos são julgados conforme as suas obras. A morte e o Hades também são lançados no lago de fogo.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_20": [
+      {
+        "id": "st-ap20-1",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Trono Branco",
+        "image": "assets/media/ap_20/ap20_apocalipse_20_post.jpg",
+        "mediaHint": "Um imenso trono branco brilhando no vazio, com uma multidão de pessoas de todas as idades em pé diante dele.",
+        "ref": "Ap 20.1–15 · ONBV",
+        "caption": "Eu vi os mortos diante do trono."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_20": [
+      {
+        "id": "post-ap20-apocalipse-20",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Trono Branco",
+        "ref": "Ap 20.1–15 · ONBV",
+        "badge": "Apocalipse 20 · O Trono Branco · Mil Anos",
+        "image": "assets/media/ap_20/ap20_apocalipse_20_post.jpg",
+        "mediaHint": "Um imenso trono branco brilhando no vazio, com uma multidão de pessoas de todas as idades em pé diante dele.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi um grande trono branco. Os mortos, grandes e pequenos, estavam em pé, julgados "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse20",
+            "value": "cada um de acordo com as obras que tinha praticado"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ap-20-1-15",
+          "ref": "Apocalipse 20.1–15",
+          "book": "ap",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.20.NVI"
+        },
+        "contextNote": "Os que tomam parte na primeira ressurreição reinam com Cristo mil anos (20.6).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap20-1",
+      "eraId": "ap_20",
+      "seriesTitle": "Apocalipse · A Nova Jerusalém",
+      "nextLabel": "Ir para Ap 21",
+      "nextReelId": "reel-ap21-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_20/videos/ap20_apocalipse_20_reel.mp4",
+      "posterAsset": "assets/media/ap_20/ap20_apocalipse_20_post.jpg",
+      "mediaHint": "Um imenso trono branco brilhando no vazio, com uma multidão de pessoas de todas as idades em pé diante dele.",
+      "durationLabel": "0:34",
+      "likes": 910,
+      "caption": "Eu vi a morte ser jogada no lago de fogo.",
+      "subtitle": "“Felizes e santos aqueles que tomam parte na primeira ressurreição” — Ap 20.6",
+      "ref": "Ap 20.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

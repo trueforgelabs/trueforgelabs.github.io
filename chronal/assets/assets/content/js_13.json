@@ -1,0 +1,143 @@
+{
+  "characters": {},
+  "terms": {
+    "herancaDeLevi": {
+      "word": "o Senhor é a herança deles",
+      "characterId": "josue",
+      "question": "Por que a tribo de Levi não recebeu um grande território como as outras tribos na divisão de Canaã?",
+      "characterAnswer": "Porque os levitas foram separados para servir diretamente no santuário e ensinar a Lei em todo Israel! Em vez de um lote de terra isolado, o próprio Senhor — e as ofertas dedicadas ao Seu altar — é a herança deles no meio de todas as tribos.",
+      "appNote": "A repetição de que 'o Senhor é a herança de Levi' (Js 13.14, 33) lembra que a vocação sacerdotal transcende posse territorial.",
+      "ref": "Js 13.14, 33 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_13",
+      "title": "A Terra Ainda por Conquistar",
+      "ref": "Js 13.1–33",
+      "state": "playable",
+      "description": "Josué já está em idade avançada, mas o Senhor lhe mostra as regiões que ainda restam e ordena que reparta toda a terra por herança às nove tribos e meia, reafirmando que a herança de Levi é o próprio Senhor.",
+      "avatars": [
+        "josue",
+        "eleazar",
+        "anciaos_israel",
+        "levitas_arca",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_13": [
+      {
+        "id": "st-js13-1",
+        "characterId": "josue",
+        "time": "Gilgal · Início da Partilha da Terra",
+        "image": "assets/media/js_13/js13_partilha_inicio_post.jpg",
+        "mediaHint": "Josué idoso, com cabelos grisalhos e olhar firme, inclinado sobre mapas e rolos de fronteiras junto a Eleazar e anciãos em Gilgal.",
+        "ref": "Js 13.1–33 · ONBV",
+        "caption": "Os anos pesam sobre o meu corpo, e o Senhor me lembrou hoje: ainda há muita terra para tomar posse, mas já é hora de repartir a herança entre as tribos! E a tribo de Levi não recebe território porque o próprio Senhor é a sua herança!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_13": [
+      {
+        "id": "post-js13-partilha-inicio",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Gilgal · Início da Partilha da Terra",
+        "ref": "Js 13.1–33 · ONBV",
+        "badge": "Josué 13 · Partilha da Herança · Porção de Levi",
+        "image": "assets/media/js_13/js13_partilha_inicio_post.jpg",
+        "mediaHint": "Josué idoso, com cabelos grisalhos e olhar firme, inclinado sobre mapas e rolos de fronteiras junto a Eleazar e anciãos em Gilgal.",
+        "featuredCharacters": [
+          "josue",
+          "eleazar",
+          "anciaos_israel",
+          "levitas_arca"
+        ],
+        "likes": 1041,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Já estou avançado em idade, mas a missão não parou! Junto a "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e aos "
+          },
+          {
+            "type": "mention",
+            "characterId": "anciaos_israel",
+            "value": "@anciaos.israel"
+          },
+          {
+            "type": "text",
+            "value": ", começo hoje a repartir a terra por sorteio. E lembro a todos sobre os "
+          },
+          {
+            "type": "mention",
+            "characterId": "levitas_arca",
+            "value": "@levitas.arca"
+          },
+          {
+            "type": "text",
+            "value": ": "
+          },
+          {
+            "type": "term",
+            "key": "herancaDeLevi",
+            "value": "o Senhor é a herança deles"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "js-13-1-33",
+          "ref": "Josué 13.1–33",
+          "book": "js",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.13.NVI"
+        },
+        "contextNote": "Josué 13 abre a seção da partilha da terra, confirmando a herança de Rúben, Gade e meia tribo de Manassés a leste do Jordão.",
+        "comments": [
+          {
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
+            "text": "Faremos cada sorteio diante do Senhor com total retidão, para que cada família receba sua porção em paz.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js13-1",
+      "eraId": "js_13",
+      "seriesTitle": "Herança em Canaã · Gilgal",
+      "nextLabel": "Ir para Js 14",
+      "nextReelId": "reel-js14-1",
+      "characterId": "josue",
+      "videoAsset": "assets/media/js_13/videos/js13_partilha_inicio_reel.mp4",
+      "posterAsset": "assets/media/js_13/js13_partilha_inicio_post.jpg",
+      "mediaHint": "Josué idoso, com cabelos grisalhos e olhar firme, inclinado sobre mapas e rolos de fronteiras junto a Eleazar e anciãos em Gilgal.",
+      "durationLabel": "0:32",
+      "likes": 1027,
+      "caption": "Os anos avançam, mas a promessa continua viva: começamos a repartir a herança entre as tribos de Israel!",
+      "subtitle": "“O Senhor, o Deus de Israel, é a herança deles, conforme lhes prometeu.” — Js 13.33",
+      "ref": "Js 13.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

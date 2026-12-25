@@ -1,0 +1,112 @@
+{
+  "characters": {},
+  "terms": {
+    "novoDecreto": {
+      "word": "um novo decreto",
+      "characterId": "mordecai",
+      "question": "Se o primeiro decreto não podia ser anulado, como vocês foram salvos?",
+      "characterAnswer": "Com uma segunda lei que dava ao meu povo o direito de se defender. A primeira continuava valendo, mas agora ninguém nos atacaria sem resposta. Muitos de outros povos até se juntaram a nós.",
+      "appNote": "O novo decreto foi escrito em 23 de sivã, mais de dois meses depois do primeiro (Et 8.9). O anel do rei, dado antes a Hamã (3.10), agora está com Mordecai (8.2).",
+      "ref": "Et 8.7–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "et_08",
+      "title": "Um Novo Decreto",
+      "ref": "Et 8.1–17",
+      "state": "playable",
+      "description": "O rei dá a Ester a casa de Hamã e a Mordecai o seu anel. Mas o primeiro decreto não pode ser revogado. Ester chora aos pés do rei, que autoriza um novo decreto: os judeus podem se reunir e se defender em 13 de adar. Mordecai sai vestido de azul, branco e púrpura, e há alegria nas cidades.",
+      "avatars": [
+        "mordecai",
+        "ester",
+        "xerxes"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "et_08": [
+      {
+        "id": "st-et08-1",
+        "characterId": "mordecai",
+        "time": "Susã · Mensageiros nos Cavalos do Rei",
+        "image": "assets/media/et_08/et08_novo_decreto_post.jpg",
+        "mediaHint": "Mordecai saindo do palácio de Susã vestido de azul e branco, com coroa de ouro e manto de púrpura, enquanto mensageiros partem a galope com o novo decreto.",
+        "ref": "Et 8.1–17 · ONBV",
+        "caption": "O rei tirou o anel que tinha tomado de Hamã e o deu a mim. Ester me pôs como administrador dos bens de Hamã."
+      }
+    ]
+  },
+  "postsByEra": {
+    "et_08": [
+      {
+        "id": "post-et08-novo-decreto",
+        "type": "image",
+        "characterId": "mordecai",
+        "time": "Susã · Mensageiros nos Cavalos do Rei",
+        "ref": "Et 8.1–17 · ONBV",
+        "badge": "Ester 8 · Susã · Alegria entre os Judeus",
+        "image": "assets/media/et_08/et08_novo_decreto_post.jpg",
+        "mediaHint": "Mordecai saindo do palácio de Susã vestido de azul e branco, com coroa de ouro e manto de púrpura, enquanto mensageiros partem a galope com o novo decreto.",
+        "featuredCharacters": [
+          "mordecai",
+          "ester",
+          "xerxes"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Uma lei selada com o anel do rei não pode ser revogada. Por isso escrevemos "
+          },
+          {
+            "type": "term",
+            "key": "novoDecreto",
+            "value": "um novo decreto"
+          },
+          {
+            "type": "text",
+            "value": ", em nome do rei: os judeus de cada cidade podem se reunir e defender suas vidas. Os mensageiros partiram nos cavalos do rei. Saí vestido de azul e branco, e Susã se alegrou."
+          }
+        ],
+        "verse": {
+          "id": "et-08-1-17",
+          "ref": "Ester 8.1–17",
+          "book": "et",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EST.8.NVI"
+        },
+        "contextNote": "Em cada cidade, quando chegava o decreto, os judeus se enchiam de alegria, com banquetes e festas (Et 8.17).",
+        "comments": [
+          {
+            "characterId": "ester",
+            "role": "Rainha da Pérsia",
+            "text": "Como posso suportar ver a desgraça cair sobre o meu povo e sobre a minha família?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-et08-1",
+      "eraId": "et_08",
+      "seriesTitle": "Ester · A Reviravolta",
+      "nextLabel": "Ir para Et 9",
+      "nextReelId": "reel-et09-1",
+      "characterId": "mordecai",
+      "videoAsset": "assets/media/et_08/videos/et08_novo_decreto_reel.mp4",
+      "posterAsset": "assets/media/et_08/et08_novo_decreto_post.jpg",
+      "mediaHint": "Mordecai saindo do palácio de Susã vestido de azul e branco, com coroa de ouro e manto de púrpura, enquanto mensageiros partem a galope com o novo decreto.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Escrevemos um novo decreto em nome do rei, e a tristeza virou alegria.",
+      "subtitle": "“os judeus se enchiam de alegria” — Et 8.17",
+      "ref": "Et 8.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

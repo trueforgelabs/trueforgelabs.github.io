@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "ageu1": {
+      "word": "Acaso é hora de vocês morarem em casas luxuosas e confortáveis, enquanto a minha casa continua em ruínas?",
+      "characterId": "ageu",
+      "question": "Por que nada dava certo para eles?",
+      "characterAnswer": "Porque tinham colocado Deus por último. Eu mostrei que o trabalho deles escorria como dinheiro em bolso furado. Quando voltaram a pôr Deus em primeiro lugar, ele disse: eu estou com vocês.",
+      "appNote": "As obras do templo pararam por cerca de dezesseis anos por causa da oposição dos vizinhos (Ed 4.4–5, 24). Ageu e Zacarias animaram o povo a recomeçar em 520 a.C. (Ed 5.1–2).",
+      "ref": "Ag 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ag_01",
+      "title": "Bolsos Furados",
+      "ref": "Ag 1.1–15",
+      "state": "playable",
+      "description": "No segundo ano de Dario, Ageu leva a palavra do Senhor a Zorobabel, o governador, e a Josué, o sumo sacerdote. O povo diz que ainda não é hora de reconstruir o templo, mas mora em casas confortáveis enquanto a casa de Deus está em ruínas. Por isso plantam muito e colhem pouco, e o salário some como em bolsos furados. O povo ouve, teme o Senhor e, vinte e três dias depois, começa a trabalhar.",
+      "avatars": [
+        "ageu",
+        "zorobabel",
+        "jesua"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ag_01": [
+      {
+        "id": "st-ag01-1",
+        "characterId": "ageu",
+        "time": "Em Jerusalém",
+        "image": "assets/media/ag_01/ag01_ageu_1_post.jpg",
+        "mediaHint": "Casas bem acabadas com painéis de madeira ao lado das ruínas do templo cobertas de mato, enquanto um profeta aponta para os montes onde há madeira.",
+        "ref": "Ag 1.1–15 · ONBV",
+        "caption": "Eu perguntei: é hora de morar bem e deixar o templo em ruínas?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ag_01": [
+      {
+        "id": "post-ag01-ageu-1",
+        "type": "image",
+        "characterId": "ageu",
+        "time": "Em Jerusalém",
+        "ref": "Ag 1.1–15 · ONBV",
+        "badge": "Ageu 1 · Jerusalém · Pensem nos Seus Caminhos",
+        "image": "assets/media/ag_01/ag01_ageu_1_post.jpg",
+        "mediaHint": "Casas bem acabadas com painéis de madeira ao lado das ruínas do templo cobertas de mato, enquanto um profeta aponta para os montes onde há madeira.",
+        "featuredCharacters": [
+          "ageu"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O povo dizia que ainda não era hora. Eu levei a pergunta de Deus: "
+          },
+          {
+            "type": "term",
+            "key": "ageu1",
+            "value": "Acaso é hora de vocês morarem em casas luxuosas e confortáveis, enquanto a minha casa continua em ruínas?"
+          }
+        ],
+        "verse": {
+          "id": "ag-01-1-15",
+          "ref": "Ageu 1.1–15",
+          "book": "ag",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/HAG.1.NVI"
+        },
+        "contextNote": "Ageu é um dos poucos profetas que viu o povo obedecer logo à mensagem (1.12).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ag01-1",
+      "eraId": "ag_01",
+      "seriesTitle": "Ageu · Reconstruam a Casa",
+      "nextLabel": "Ir para Ag 2",
+      "nextReelId": "reel-ag02-1",
+      "characterId": "ageu",
+      "videoAsset": "assets/media/ag_01/videos/ag01_ageu_1_reel.mp4",
+      "posterAsset": "assets/media/ag_01/ag01_ageu_1_post.jpg",
+      "mediaHint": "Casas bem acabadas com painéis de madeira ao lado das ruínas do templo cobertas de mato, enquanto um profeta aponta para os montes onde há madeira.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu perguntei: é hora de morar bem enquanto a casa de Deus está em ruínas?",
+      "subtitle": "“Acaso é hora de vocês morarem em casas luxuosas e confortáveis, enquanto a minha casa continua em ruínas?” — Ag 1.4",
+      "ref": "Ag 1.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "lucas11": {
+      "word": "Senhor, ensine-nos a orar",
+      "characterId": "joao_apostolo",
+      "question": "Por que pedir se Deus já sabe?",
+      "characterAnswer": "Ele contou de um amigo que bate à porta à meia-noite até receber pão. Eu aprendi que o Pai gosta de ser procurado e dá o Espírito Santo a quem pede.",
+      "appNote": "A forma do Pai Nosso registrada por Lucas é mais curta que a de Mateus (Mt 6.9–13).",
+      "ref": "Lc 11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_11",
+      "title": "Ensine-nos a Orar",
+      "ref": "Lc 11.1–54",
+      "state": "playable",
+      "description": "Depois de vê-lo orar, um discípulo pede: Senhor, ensine-nos a orar. Jesus ensina a chamar Deus de Pai, conta do amigo que bate à porta à meia-noite e diz: peçam, procurem, batam. Acusado de expulsar demônios por Belzebu, responde. Fala do sinal de Jonas, da lâmpada do corpo e denuncia a hipocrisia de fariseus e especialistas da lei.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_11": [
+      {
+        "id": "st-lc11-1",
+        "characterId": "joao_apostolo",
+        "time": "Depois da Oração",
+        "image": "assets/media/lc_11/lc11_lucas_11_post.jpg",
+        "mediaHint": "Discípulos sentados em volta de Jesus num lugar afastado, ao amanhecer, ouvindo enquanto ele termina de orar.",
+        "ref": "Lc 11.1–54 · ONBV",
+        "caption": "Eu vi ele orar e quis aprender."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_11": [
+      {
+        "id": "post-lc11-lucas-11",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Depois da Oração",
+        "ref": "Lc 11.1–54 · ONBV",
+        "badge": "Lucas 11 · Na Estrada · O Pai Nosso",
+        "image": "assets/media/lc_11/lc11_lucas_11_post.jpg",
+        "mediaHint": "Discípulos sentados em volta de Jesus num lugar afastado, ao amanhecer, ouvindo enquanto ele termina de orar.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um de nós pediu: "
+          },
+          {
+            "type": "term",
+            "key": "lucas11",
+            "value": "Senhor, ensine-nos a orar"
+          },
+          {
+            "type": "text",
+            "value": " Ele nos ensinou a chamar Deus de Pai."
+          }
+        ],
+        "verse": {
+          "id": "lc-11-1-54",
+          "ref": "Lucas 11.1–54",
+          "book": "lc",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 54,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.11.NVI"
+        },
+        "contextNote": "11.13 promete que o Pai dá o Espírito Santo àqueles que o pedirem.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc11-1",
+      "eraId": "lc_11",
+      "seriesTitle": "Lucas · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Lc 12",
+      "nextReelId": "reel-lc12-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/lc_11/videos/lc11_lucas_11_reel.mp4",
+      "posterAsset": "assets/media/lc_11/lc11_lucas_11_post.jpg",
+      "mediaHint": "Discípulos sentados em volta de Jesus num lugar afastado, ao amanhecer, ouvindo enquanto ele termina de orar.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Eu ouvi: Peçam e vocês receberão; procurem e vocês acharão.",
+      "subtitle": "“Peçam e vocês receberão; procurem e vocês acharão; batam, e a porta se abrirá” — Lc 11.9",
+      "ref": "Lc 11.1–54 · ONBV",
+      "comments": []
+    }
+  ]
+}

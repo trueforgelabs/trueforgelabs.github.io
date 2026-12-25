@@ -1,0 +1,160 @@
+{
+  "characters": {},
+  "terms": {
+    "bondadeAoInimigo": {
+      "word": "ajude até o animal do seu inimigo",
+      "characterId": "moises",
+      "question": "A lei de Moisés já ordenava praticar o bem ao inimigo?",
+      "characterAnswer": "Sim! Foi o próprio Senhor quem ordenou: “Se você encontrar o boi ou o jumento extraviado do seu inimigo, devolva-o sem falta! Se vir o jumento de quem o odeia caído debaixo da carga, não passe de largo — ajude-o a levantá-lo!” A compaixão prática supera a inimizade!",
+      "appNote": "A ética de Êxodo 23.1–9 combina integridade judicial (não espalhar boatos falsos, não seguir a multidão no erro, rejeitar suborno) com bondade ativa até para com adversários!",
+      "ref": "Êx 23.1–9 · ONBV"
+    },
+    "tresGrandesFestas": {
+      "word": "três festas anuais de celebração",
+      "characterId": "criacao",
+      "question": "Quais eram as três grandes festas anuais instituídas no Sinai?",
+      "characterAnswer": "Três momentos de alegria e gratidão ao longo do calendário agrícola: (1) Pães sem Fermento / Páscoa (memória da libertação do Egito), (2) Festa da Colheita / Semanas (gratidão pelos primeiros frutos do trigo) e (3) Festa da Colheita Final / Tabernáculos (celebração no fim do ano agrícola)! Ninguém ficava excluído da alegria!",
+      "appNote": "O capítulo também institui o ano sabático (v. 10–11): a cada sete anos a terra descansava e o que brotava espontaneamente alimentava os pobres e os animais selvagens!",
+      "ref": "Êx 23.10–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_23",
+      "title": "O Livro da Aliança (III) · Integridade, Festas e o Anjo",
+      "ref": "Êx 23.1–33",
+      "state": "playable",
+      "description": "Justiça sem suborno, bondade prática até ao inimigo, ano sabático para a terra e os pobres, as três festas anuais de gratidão e a promessa do Anjo guiando Israel a Canaã.",
+      "avatars": [
+        "moises",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_23": [
+      {
+        "id": "st-ex23-1",
+        "characterId": "moises",
+        "time": "Sinai · Verdade e bondade",
+        "image": "assets/media/ex_23/ex23_bondade_inimigo_post.jpg",
+        "mediaHint": "Estrada poeirenta entre colinas iluminada pelo sol: um israelita parando com generosidade para ajudar seu adversário a erguer um jumento caído sob o peso da carga.",
+        "ref": "Êx 23.1–9 · ONBV",
+        "caption": "“Não espalhe boatos falsos, não siga a maioria para fazer o mal, não aceite suborno — e ajude a levantar até o jumento caído de quem o odeia!”"
+      },
+      {
+        "id": "st-ex23-2",
+        "characterId": "criacao",
+        "time": "Sinai · O Anjo adiante do caminho",
+        "image": "assets/media/ex_23/ex23_festas_anjo_post.jpg",
+        "mediaHint": "Visão poética luminosa da Terra Prometida ao longe com campos fartos em descanso sabático e festas alegres de colheita sob a proteção radiante do Anjo do Senhor.",
+        "ref": "Êx 23.10–33 · ONBV",
+        "caption": "Ano sabático para a terra descansar, três grandes festas de gratidão e a promessa: “Envio um Anjo adiante de vocês para guardá-los pelo caminho!”"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_23": [
+      {
+        "id": "post-ex23-justica-bondade",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Verdade sem suborno",
+        "ref": "Êx 23.1–9 · ONBV",
+        "badge": "Êxodo 23 · Parte 1/2 · Ética judicial e misericórdia",
+        "image": "assets/media/ex_23/ex23_bondade_inimigo_post.jpg",
+        "mediaHint": "Dois homens antes distantes trabalhando lado a lado numa estrada rural para erguer a carga de um jumento, ilustrando o mandamento de bondade prática até ao inimigo.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 814,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A justiça de Deus não cede à pressão da multidão nem ao dinheiro: “Não espalhe boatos falsos, não acompanhe a maioria no erro, não aceite suborno porque o suborno cega os que veem claro — e "
+          },
+          {
+            "type": "term",
+            "key": "bondadeAoInimigo",
+            "value": "ajude até o animal do seu inimigo"
+          },
+          {
+            "type": "text",
+            "value": " caído no caminho!”"
+          }
+        ],
+        "verse": {
+          "id": "ex-23-1-9",
+          "ref": "Êxodo 23.1–9",
+          "book": "ex",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.23.NVI"
+        },
+        "contextNote": "Olhe a empatia psicológica de Êxodo 23.9: “vocês conhecem a alma (*nefesh*) de um estrangeiro!” — a memória do sofrimento passado deve transformar-se em empatia concreta pelos vulneráveis.",
+        "comments": []
+      },
+      {
+        "id": "post-ex23-sabado-festas-anjo",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Sinai · Ritmo de graça e promessa",
+        "ref": "Êx 23.10–33 · ONBV",
+        "badge": "Êxodo 23 · Parte 2/2 · Ano Sabático, Festas e o Anjo",
+        "image": "assets/media/ex_23/ex23_festas_anjo_post.jpg",
+        "mediaHint": "Cena panorâmica celebrativa de colheita dourada e mesas comunitárias em gratidão, com luz celeste simbolizando o Anjo do Senhor guiando Israel rumo à Terra Prometida.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 742,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus dá descanso até à própria terra no sétimo ano para alimentar pobres e animais, institui as "
+          },
+          {
+            "type": "term",
+            "key": "tresGrandesFestas",
+            "value": "três festas anuais de celebração"
+          },
+          {
+            "type": "text",
+            "value": " e encerra o Livro da Aliança com promessa viva: “Eis que envio o meu Anjo adiante de vocês para guardá-los pelo caminho e levá-los à terra que preparei!”"
+          }
+        ],
+        "verse": {
+          "id": "ex-23-10-33",
+          "ref": "Êxodo 23.10–33",
+          "book": "ex",
+          "chapter": 23,
+          "fromVerse": 10,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.23.NVI"
+        },
+        "contextNote": "Repare no cuidado ecológico de Êxodo 23.10–11 e 23.29–30: Deus protege o solo exausto com descanso periódico e concede a terra gradualmente para que a natureza não fique abandonada!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex23-1",
+      "eraId": "ex_23",
+      "seriesTitle": "Livro da Aliança · Verdade, Descanso e Festas",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex23-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_23/videos/ex23_festas_anjo.mp4",
+      "posterAsset": "assets/media/ex_23/ex23_festas_anjo_post.jpg",
+      "mediaHint": "Vídeo animado: campos dourados em descanso sabático, celebração de gratidão das colheitas e a luz protetora do Anjo guiando Israel adiante.",
+      "durationLabel": "0:12",
+      "likes": 710,
+      "caption": "Justiça sem suborno, bondade até ao inimigo, descanso para a terra e a promessa do Anjo adiante do caminho.",
+      "subtitle": "“Envio um Anjo adiante de você para protegê-lo no caminho.” — Êx 23.20",
+      "ref": "Êx 23.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

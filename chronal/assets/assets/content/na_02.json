@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "naum2": {
+      "word": "Onde está agora a cova dos leões",
+      "characterId": "naum",
+      "question": "Por que comparar Nínive a um leão?",
+      "characterAnswer": "Porque a Assíria se gabava de ser leão e caçava as nações para encher as suas cavernas. Eu vi o caçador virar caça.",
+      "appNote": "Os reis assírios se retratavam caçando leões nos seus palácios. Babilônios e medos tomaram Nínive em 612 a.C., e antigos relatos falam de uma enchente que ajudou a derrubar os muros.",
+      "ref": "Na 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "na_02",
+      "title": "A Cova dos Leões",
+      "ref": "Na 2.1–13",
+      "state": "playable",
+      "description": "Nínive é cercada. Escudos vermelhos brilham, os carros de guerra correm pelas ruas como relâmpagos. As comportas do rio se abrem e o palácio entra em pânico. A cidade é como um açude rompido: os soldados fogem e a prata e o ouro são saqueados. Onde está agora a cova dos leões, onde a Assíria guardava as suas presas?",
+      "avatars": [
+        "naum"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "na_02": [
+      {
+        "id": "st-na02-1",
+        "characterId": "naum",
+        "time": "O Cerco de Nínive",
+        "image": "assets/media/na_02/na02_naum_2_post.jpg",
+        "mediaHint": "Soldados com escudos vermelhos invadindo Nínive pelas comportas abertas do rio, enquanto carros de guerra correm em chamas pelas ruas.",
+        "ref": "Na 2.1–13 · ONBV",
+        "caption": "Eu vi a cova dos leões ficar vazia."
+      }
+    ]
+  },
+  "postsByEra": {
+    "na_02": [
+      {
+        "id": "post-na02-naum-2",
+        "type": "image",
+        "characterId": "naum",
+        "time": "O Cerco de Nínive",
+        "ref": "Na 2.1–13 · ONBV",
+        "badge": "Naum 2 · Nínive · O Açude Rompido",
+        "image": "assets/media/na_02/na02_naum_2_post.jpg",
+        "mediaHint": "Soldados com escudos vermelhos invadindo Nínive pelas comportas abertas do rio, enquanto carros de guerra correm em chamas pelas ruas.",
+        "featuredCharacters": [
+          "naum"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nínive caçava as nações como um leão. Eu perguntei: "
+          },
+          {
+            "type": "term",
+            "key": "naum2",
+            "value": "Onde está agora a cova dos leões"
+          },
+          {
+            "type": "text",
+            "value": " O Senhor dos Exércitos se voltou contra ela."
+          }
+        ],
+        "verse": {
+          "id": "na-02-1-13",
+          "ref": "Naum 2.1–13",
+          "book": "na",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NAM.2.NVI"
+        },
+        "contextNote": "2.2 lembra que, no meio da queda de Nínive, Deus vai restaurar a honra de Israel.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-na02-1",
+      "eraId": "na_02",
+      "seriesTitle": "Naum · A Queda de Nínive",
+      "nextLabel": "Ir para Na 3",
+      "nextReelId": "reel-na03-1",
+      "characterId": "naum",
+      "videoAsset": "assets/media/na_02/videos/na02_naum_2_reel.mp4",
+      "posterAsset": "assets/media/na_02/na02_naum_2_post.jpg",
+      "mediaHint": "Soldados com escudos vermelhos invadindo Nínive pelas comportas abertas do rio, enquanto carros de guerra correm em chamas pelas ruas.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu perguntei: onde está agora a cova dos leões?",
+      "subtitle": "“Onde está agora a cova dos leões” — Na 2.11",
+      "ref": "Na 2.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

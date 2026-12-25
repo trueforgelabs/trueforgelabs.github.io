@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "lucas20": {
+      "word": "entreguem a César o que é de César, e a Deus o que é de Deus",
+      "characterId": "mateus",
+      "question": "Qual era a armadilha?",
+      "characterAnswer": "Se ele dissesse para não pagar, seria entregue ao governador. Se dissesse para pagar, perderia o povo. Eu vi ele sair da armadilha e deixar todos calados.",
+      "appNote": "O denário trazia o retrato e o nome do imperador (20.24).",
+      "ref": "Lc 20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_20",
+      "title": "A Pedra Rejeitada",
+      "ref": "Lc 20.1–47",
+      "state": "playable",
+      "description": "No templo, os líderes questionam a autoridade de Jesus, e ele pergunta sobre o batismo de João. Conta a parábola dos lavradores que matam o filho do dono da vinha: a pedra rejeitada se tornou a principal. Espiões perguntam sobre o imposto a César. Os saduceus perguntam sobre a ressurreição, e ele responde que Deus é Deus de vivos. Ele alerta contra os mestres da lei.",
+      "avatars": [
+        "mateus",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_20": [
+      {
+        "id": "st-lc20-1",
+        "characterId": "mateus",
+        "time": "No Templo",
+        "image": "assets/media/lc_20/lc20_lucas_20_post.jpg",
+        "mediaHint": "Uma moeda romana de prata na palma da mão de um espião, com o retrato do imperador, diante de Jesus no pátio do templo.",
+        "ref": "Lc 20.1–47 · ONBV",
+        "caption": "Eu reconheci a armadilha da moeda."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_20": [
+      {
+        "id": "post-lc20-lucas-20",
+        "type": "image",
+        "characterId": "mateus",
+        "time": "No Templo",
+        "ref": "Lc 20.1–47 · ONBV",
+        "badge": "Lucas 20 · Templo · A Moeda de César",
+        "image": "assets/media/lc_20/lc20_lucas_20_post.jpg",
+        "mediaHint": "Uma moeda romana de prata na palma da mão de um espião, com o retrato do imperador, diante de Jesus no pátio do templo.",
+        "featuredCharacters": [
+          "mateus"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu cobrei impostos para Roma e conhecia bem aquela pergunta. Ele pediu um denário e respondeu: "
+          },
+          {
+            "type": "term",
+            "key": "lucas20",
+            "value": "entreguem a César o que é de César, e a Deus o que é de Deus"
+          }
+        ],
+        "verse": {
+          "id": "lc-20-1-47",
+          "ref": "Lucas 20.1–47",
+          "book": "lc",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 47,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.20.NVI"
+        },
+        "contextNote": "20.38: Deus não é Deus de mortos, mas de vivos.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc20-1",
+      "eraId": "lc_20",
+      "seriesTitle": "Lucas · A Cruz e Emaús",
+      "nextLabel": "Ir para Lc 21",
+      "nextReelId": "reel-lc21-1",
+      "characterId": "mateus",
+      "videoAsset": "assets/media/lc_20/videos/lc20_lucas_20_reel.mp4",
+      "posterAsset": "assets/media/lc_20/lc20_lucas_20_post.jpg",
+      "mediaHint": "Uma moeda romana de prata na palma da mão de um espião, com o retrato do imperador, diante de Jesus no pátio do templo.",
+      "durationLabel": "0:34",
+      "likes": 910,
+      "caption": "Eu ouvi: entreguem a César o que é de César, e a Deus o que é de Deus!",
+      "subtitle": "“A pedra que os construtores rejeitaram acabou se tornando a pedra mais importante de toda a construção” — Lc 20.17",
+      "ref": "Lc 20.1–47 · ONBV",
+      "comments": []
+    }
+  ]
+}

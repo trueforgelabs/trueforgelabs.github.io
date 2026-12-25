@@ -1,0 +1,247 @@
+{
+  "characters": {},
+  "terms": {
+    "maanaim": {
+      "word": "Maanaim",
+      "characterId": "jaco",
+      "question": "Por que Jacó chamou o lugar de Maanaim (“Dois Acampamentos”)?",
+      "characterAnswer": "Assim que pisei nas fronteiras de Canaã, anjos de Deus vieram ao meu encontro! Percebi que não estávamos sozinhos: além do meu frágil acampamento humano, havia o acampamento invisível de Deus nos guardando.",
+      "appNote": "Maanaim funciona como um par perfeito com Betel (Gn 28): na saída de Canaã, Jacó viu anjos subindo e descendo; na volta a Canaã, os anjos de Deus vêm recebê-lo na fronteira!",
+      "ref": "Gn 32.1–2 · ONBV"
+    },
+    "nomeIsrael": {
+      "word": "Israel",
+      "characterId": "jaco",
+      "question": "O que significa a mudança de nome de Jacó para Israel?",
+      "characterAnswer": "“Jacó” carregava a marca do “enganador que agarra o calcanhar”. Naquela madrugada junto ao Jaboque, depois que confessei meu nome verdadeiro e me agarrei à bênção, Deus me chamou de “Israel” — aquele que lutou com Deus e com os homens e prevaleceu!",
+      "appNote": "Em hebraico, “Yisra'el” une “lutar/perseverar” + “El” (Deus). É o ponto de virada espiritual de Jacó: ele sai de Peniel ferido na coxa (mancando para o resto da vida), mas finalmente transformado pela graça.",
+      "ref": "Gn 32.27–28 · ONBV"
+    },
+    "peniel": {
+      "word": "Peniel",
+      "characterId": "jaco",
+      "question": "Por que Jacó chamou aquele lugar à beira do riacho de Peniel?",
+      "characterAnswer": "“Peniel” significa “Face de Deus” — porque vi a Deus face a face e a minha vida foi preservada! Quando o sol nasceu sobre mim mancando, eu era um homem novo.",
+      "appNote": "Repare na conexão com o capítulo seguinte: após ver a “face de Deus” em Peniel (Gn 32.30), Jacó dirá ao irmão reconciliado em Gn 33.10: “ver a tua face foi como ver a face de Deus!”",
+      "ref": "Gn 32.30–31 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_32",
+      "title": "A Luta em Peniel · Jacó se Torna Israel",
+      "ref": "Gn 32.1–32",
+      "state": "playable",
+      "description": "Diante da notícia de que Esaú vem ao seu encontro com 400 homens, Jacó ora humildemente, fica sozinho no vau de Jaboque e luta até o amanhecer — recebendo o novo nome: Israel.",
+      "avatars": [
+        "jaco",
+        "esau",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_32": [
+      {
+        "id": "st-gn32-1",
+        "characterId": "jaco",
+        "time": "Maanaim · 400 homens a caminho",
+        "image": "assets/media/gn_32/gn32_oracao_jaboque_post.jpg",
+        "mediaHint": "Entardecer tenso junto às colinas de Jaboque: Jacó (aparência canônica) ajoelhado em oração intensa com as mãos erguidas enquanto ao longe seus servos conduzem presentes de rebanhos pela estrada poeirenta.",
+        "ref": "Gn 32.1–21 · ONBV",
+        "caption": "Meus mensageiros voltaram com a notícia que eu mais temia: Esaú está vindo ao meu encontro com quatrocentos homens. Não sou digno de toda a bondade do Senhor — livra-me, Deus!"
+      },
+      {
+        "id": "st-gn32-2",
+        "characterId": "jaco",
+        "time": "Vau de Jaboque · Até o raiar do dia",
+        "image": "assets/media/gn_32/gn32_luta_peniel_post.jpg",
+        "mediaHint": "Cena dramática e luminosa na margem nebulosa do riacho Jaboque antes da aurora: Jacó (aparência canônica) lutando intensamente com uma figura misteriosa envolta em luz dourada suave enquanto os primeiros raios do sol rompem no horizonte.",
+        "ref": "Gn 32.22–32 · ONBV",
+        "caption": "Fiquei sozinho na margem do Jaboque e lutei a noite inteira. “Não te deixarei ir se não me abençoares!” O sol nasceu sobre Peniel — saí mancando, mas agora me chamo Israel."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_32": [
+      {
+        "id": "post-gn32-maanaim-oracao",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Maanaim · Medo e oração",
+        "ref": "Gn 32.1–21 · ONBV",
+        "badge": "Gênesis 32 · Parte 1/3 · “Não sou digno”",
+        "image": "assets/media/gn_32/gn32_oracao_jaboque_post.jpg",
+        "mediaHint": "Acampamento dividido ao crepúsculo em Maanaim: Jacó (aparência canônica) prostrado em oração humilde diante do céu estrelado, enquanto rebanhos de presente seguem adiante pela estrada de Edom.",
+        "featuredCharacters": [
+          "jaco",
+          "esau"
+        ],
+        "likes": 814,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os anjos de Deus me receberam em "
+          },
+          {
+            "type": "term",
+            "key": "maanaim",
+            "value": "Maanaim"
+          },
+          {
+            "type": "text",
+            "value": ", mas meu coração gelou ao saber que "
+          },
+          {
+            "type": "mention",
+            "characterId": "esau",
+            "value": "@esau.cacador"
+          },
+          {
+            "type": "text",
+            "value": " vem ao meu encontro com quatrocentos homens! Dividi o acampamento, enviei presentes generosos à frente e orei como nunca antes: “Saí daqui apenas com o meu cajado; não sou digno de toda a tua misericórdia — livra-me das mãos do meu irmão!”"
+          }
+        ],
+        "verse": {
+          "id": "gn-32-1-21",
+          "ref": "Gênesis 32.1–21",
+          "book": "gn",
+          "chapter": 32,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.32.NVI"
+        },
+        "contextNote": "A oração de Gn 32.9–12 é a mais longa e humilde de Jacó em toda a Bíblia: pela primeira vez ele não tenta barganhar com Deus como em Betel (Gn 28), mas se coloca inteiramente dependente da graça.",
+        "comments": []
+      },
+      {
+        "id": "post-gn32-luta-jaboque",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Vau de Jaboque · Madrugada de luta",
+        "ref": "Gn 32.22–28 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · “Qual é o teu nome?”",
+        "image": "assets/media/gn_32/gn32_luta_peniel_post.jpg",
+        "mediaHint": "Margem do riacho Jaboque na aurora cinza-dourada: Jacó (aparência canônica) segurando firme o misterioso lutador luminoso, exausto e ferido na articulação da coxa, mas irredutível em busca da bênção.",
+        "featuredCharacters": [
+          "jaco"
+        ],
+        "likes": 1190,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No passado, quando meu pai cego perguntou quem eu era, eu menti e disse “Esaú”. Nesta madrugada no vau de Jaboque, enfim confessei meu nome verdadeiro — e recebi de Deus o novo nome: "
+          },
+          {
+            "type": "term",
+            "key": "nomeIsrael",
+            "value": "Israel"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-32-22-28",
+          "ref": "Gênesis 32.22–28",
+          "book": "gn",
+          "chapter": 32,
+          "fromVerse": 22,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.32.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Em Gn 27.18 Isaque perguntou “Quem é você?” e Jacó mentiu. Aqui em Gn 32.27 Deus pergunta “Qual é o seu nome?” e Jacó finalmente fala a verdade — é o instante da cura interior!",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Sozinho no escuro (Gn 32.24–25)",
+            "text": "Depois de fazer sua família atravessar o riacho Jaboque, Jacó ficou inteiramente sozinho. E um homem misterioso lutou com ele até o romper da aurora — tocando-lhe a articulação da coxa, que se deslocou durante a luta.",
+            "replies": []
+          },
+          {
+            "characterId": "jaco",
+            "role": "O grito desesperado (Gn 32.26)",
+            "text": "Já está amanhecendo, mas eu não te deixarei ir se não me abençoares!",
+            "replies": []
+          },
+          {
+            "characterId": "jaco",
+            "role": "A confissão e o novo nome (Gn 32.27–28)",
+            "text": "Quando Ele perguntou “Qual é o teu nome?”, tive de confessar quem eu sempre fui: “Jacó” — o enganador. E Ele respondeu: “Seu nome não será mais apenas Jacó, mas Israel, porque você lutou com Deus e com os homens e prevaleceu!”",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn32-amanhecer-peniel",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Peniel · O sol nasce sobre Israel",
+        "ref": "Gn 32.29–32 · ONBV",
+        "badge": "Gênesis 32 · Parte 3/3 · Mancando, mas abençoado",
+        "image": "assets/media/gn_32/gn32_sol_peniel_post.jpg",
+        "mediaHint": "Sol dourado da manhã nascendo atrás das montanhas sobre o riacho Jaboque: Jacó/Israel (aparência canônica) caminhando apoiado no seu cajado, mancando da coxa, com expressão de paz profunda e coragem renovada.",
+        "featuredCharacters": [
+          "jaco"
+        ],
+        "likes": 964,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele me abençoou ali mesmo. Chamei aquele lugar de "
+          },
+          {
+            "type": "term",
+            "key": "peniel",
+            "value": "Peniel"
+          },
+          {
+            "type": "text",
+            "value": ", pois vi a Deus face a face e a minha vida foi poupada. O sol nasceu sobre mim enquanto eu atravessava o vale mancando — mais fraco nas minhas próprias forças, porém finalmente pronto para encarar meu irmão "
+          },
+          {
+            "type": "mention",
+            "characterId": "esau",
+            "value": "@esau.cacador"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-32-29-32",
+          "ref": "Gênesis 32.29–32",
+          "book": "gn",
+          "chapter": 32,
+          "fromVerse": 29,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.32.NVI"
+        },
+        "contextNote": "Que imagem memorável: Jacó entra em Jaboque correndo e planejando estratégias; sai de Peniel mancando — carregando para o resto da vida a marca física de que sua verdadeira força não está na astúcia, mas em Deus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn32-1",
+      "eraId": "gn_32",
+      "seriesTitle": "Peniel · A Luta que Mudou um Nome",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn32-1",
+      "characterId": "jaco",
+      "videoAsset": "assets/media/gn_32/videos/gn32_luta_peniel.mp4",
+      "posterAsset": "assets/media/gn_32/gn32_luta_peniel_post.jpg",
+      "mediaHint": "Vídeo animado: névoa sobre as águas do Jaboque iluminada pelo raiar do sol dourado enquanto Jacó recebe o novo nome Israel e segue adiante mancando em paz.",
+      "durationLabel": "0:12",
+      "likes": 1150,
+      "caption": "Na madrugada do vau de Jaboque, o enganador confessa quem é — e o sol nasce sobre Israel.",
+      "subtitle": "“Seu nome não será mais Jacó, mas Israel.” — Gn 32.28",
+      "ref": "Gn 32.22–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

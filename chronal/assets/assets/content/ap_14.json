@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse14": {
+      "word": "porque as suas boas obras os acompanharão",
+      "characterId": "joao_apostolo",
+      "question": "Qual era a mensagem do anjo?",
+      "characterAnswer": "Eu vi um anjo levando o evangelho eterno a toda nação, tribo, língua e povo. Ele dizia: temam a Deus e louvem a grandeza dele. Antes do julgamento, ainda havia anúncio de boas notícias.",
+      "appNote": "Babilônia, aqui, é a grande cidade que seduziu as nações do mundo (14.8).",
+      "ref": "Ap 14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_14",
+      "title": "A Colheita",
+      "ref": "Ap 14.1–20",
+      "state": "playable",
+      "description": "O Cordeiro está de pé no monte Sião com os 144.000 que têm o nome dele e do seu Pai na testa. Um anjo voa levando o evangelho eterno a toda nação: temam a Deus. Outro anuncia: caiu Babilônia. Um terceiro avisa quem adorar a besta. Uma voz chama felizes os mártires, porque as suas obras os acompanham. Alguém semelhante a um filho do homem, numa nuvem branca, passa a foice pela terra.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_14": [
+      {
+        "id": "st-ap14-1",
+        "characterId": "joao_apostolo",
+        "time": "No Monte Sião",
+        "image": "assets/media/ap_14/ap14_apocalipse_14_post.jpg",
+        "mediaHint": "Um cordeiro de pé no alto de um monte com uma grande multidão ao redor, enquanto um anjo voa pelo céu levando uma mensagem.",
+        "ref": "Ap 14.1–20 · ONBV",
+        "caption": "Eu vi o Cordeiro de pé no monte Sião."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_14": [
+      {
+        "id": "post-ap14-apocalipse-14",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "No Monte Sião",
+        "ref": "Ap 14.1–20 · ONBV",
+        "badge": "Apocalipse 14 · Monte Sião · O Evangelho Eterno",
+        "image": "assets/media/ap_14/ap14_apocalipse_14_post.jpg",
+        "mediaHint": "Um cordeiro de pé no alto de um monte com uma grande multidão ao redor, enquanto um anjo voa pelo céu levando uma mensagem.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu ouvi uma voz nos céus falar dos mártires: eles descansarão das suas fadigas, "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse14",
+            "value": "porque as suas boas obras os acompanharão"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ap-14-1-20",
+          "ref": "Apocalipse 14.1–20",
+          "book": "ap",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.14.NVI"
+        },
+        "contextNote": "Alguém semelhante a um filho do homem, sentado numa nuvem branca, passa a foice pela terra e faz a colheita (14.14–16).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap14-1",
+      "eraId": "ap_14",
+      "seriesTitle": "Apocalipse · O Dragão e o Cordeiro",
+      "nextLabel": "Ir para Ap 15",
+      "nextReelId": "reel-ap15-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_14/videos/ap14_apocalipse_14_reel.mp4",
+      "posterAsset": "assets/media/ap_14/ap14_apocalipse_14_post.jpg",
+      "mediaHint": "Um cordeiro de pé no alto de um monte com uma grande multidão ao redor, enquanto um anjo voa pelo céu levando uma mensagem.",
+      "durationLabel": "0:36",
+      "likes": 1264,
+      "caption": "Eu vi um anjo levar o evangelho eterno a toda nação.",
+      "subtitle": "“Adorem aquele que fez os céus e a terra, o mar e todas as fontes das águas” — Ap 14.7",
+      "ref": "Ap 14.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "characters": {},
+  "terms": {
+    "marcos9": {
+      "word": "Eu creio; ajude-me a ter mais fé!",
+      "characterId": "pedro",
+      "question": "Pode crer e duvidar ao mesmo tempo?",
+      "characterAnswer": "Eu também vivi isso. Aquele pai tinha fé e tinha dúvida, e levou as duas a Jesus. Ele não foi rejeitado: o filho foi curado.",
+      "appNote": "Na transfiguração, Pedro não sabia o que dizer (9.6). 9.35 traz a regra do Reino: quem quiser ser o primeiro será o último e o servo de todos.",
+      "ref": "Mc 9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_09",
+      "title": "Eu Creio; Ajude-me",
+      "ref": "Mc 9.1–50",
+      "state": "playable",
+      "description": "No monte, Jesus se transfigura diante de Pedro, Tiago e João, e a voz diz: este é o meu Filho amado; escutem o que ele diz. Descendo, encontram um pai desesperado com o filho possesso. Jesus diz que tudo é possível para quem crê, e o pai grita: eu creio; ajude-me a ter mais fé! O menino é liberto. No caminho, os discípulos discutem quem é o maior, e Jesus abraça uma criança.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "moises",
+        "elias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_09": [
+      {
+        "id": "st-mc09-1",
+        "characterId": "pedro",
+        "time": "Ao Pé do Monte",
+        "image": "assets/media/mc_09/mc09_marcos_9_post.jpg",
+        "mediaHint": "Um pai segurando o filho que se debate no chão, gritando para Jesus, enquanto discípulos olham sem saber o que fazer.",
+        "ref": "Mc 9.1–50 · ONBV",
+        "caption": "Eu vi um pai gritar a oração mais honesta."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_09": [
+      {
+        "id": "post-mc09-marcos-9",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Ao Pé do Monte",
+        "ref": "Mc 9.1–50 · ONBV",
+        "badge": "Marcos 9 · Galileia · A Fé que Pede Ajuda",
+        "image": "assets/media/mc_09/mc09_marcos_9_post.jpg",
+        "mediaHint": "Um pai segurando o filho que se debate no chão, gritando para Jesus, enquanto discípulos olham sem saber o que fazer.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nós descemos do monte e encontramos um pai em desespero. Ele disse a Jesus a frase que eu nunca esqueci: "
+          },
+          {
+            "type": "term",
+            "key": "marcos9",
+            "value": "Eu creio; ajude-me a ter mais fé!"
+          }
+        ],
+        "verse": {
+          "id": "mc-09-1-50",
+          "ref": "Marcos 9.1–50",
+          "book": "mc",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 50,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.9.NVI"
+        },
+        "contextNote": "Os discípulos não conseguiram libertar o menino; Jesus diz que essa espécie só sai com oração e jejum (9.29).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc09-1",
+      "eraId": "mc_09",
+      "seriesTitle": "Marcos · O Caminho da Cruz",
+      "nextLabel": "Ir para Mc 10",
+      "nextReelId": "reel-mc10-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mc_09/videos/mc09_marcos_9_reel.mp4",
+      "posterAsset": "assets/media/mc_09/mc09_marcos_9_post.jpg",
+      "mediaHint": "Um pai segurando o filho que se debate no chão, gritando para Jesus, enquanto discípulos olham sem saber o que fazer.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Eu ouvi um pai gritar: Eu creio; ajude-me a ter mais fé!",
+      "subtitle": "“Este é o meu Filho amado. Escutem o que ele diz!” — Mc 9.7",
+      "ref": "Mc 9.1–50 · ONBV",
+      "comments": []
+    }
+  ]
+}

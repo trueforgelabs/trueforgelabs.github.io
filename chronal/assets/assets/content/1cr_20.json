@@ -1,0 +1,123 @@
+{
+  "characters": {},
+  "terms": {
+    "gigantesDeGate": {
+      "word": "Os descendentes dos gigantes de Gate",
+      "characterId": "criacao",
+      "question": "Por que lembrar esses gigantes depois de Golias?",
+      "characterAnswer": "Porque a vitória sobre Golias não foi um acaso. Geração após geração, os inimigos que pareciam invencíveis caíram diante de quem confiava no Senhor.",
+      "appNote": "Crônicas não narra o pecado de Davi com Bate-Seba, que aconteceu durante o cerco de Rabá (2 Sm 11–12). Relato paralelo em 2 Sm 21.18–22.",
+      "ref": "1 Cr 20.4–8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_20",
+      "title": "Os Gigantes de Gate",
+      "ref": "1 Cr 20.1–8",
+      "state": "playable",
+      "description": "Na primavera, Joabe cerca e destrói Rabá, e Davi coloca na cabeça a coroa do rei de Rabá. Depois, nas guerras contra os filisteus, os valentes de Davi matam descendentes dos gigantes, entre eles o irmão de Golias e um homem com seis dedos em cada mão e em cada pé.",
+      "avatars": [
+        "davi",
+        "joabe",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_20": [
+      {
+        "id": "st-1cr20-1",
+        "characterId": "criacao",
+        "time": "Rabá e Gate · Guerras contra os Gigantes",
+        "image": "assets/media/1cr_20/1cr20_gigantes_de_gate_post.jpg",
+        "mediaHint": "Um guerreiro israelita enfrentando um gigante filisteu com seis dedos em cada mão, segurando uma lança enorme, enquanto Davi observa a coroa de ouro de Rabá nas mãos.",
+        "ref": "1 Cr 20.1–8 · ONBV",
+        "caption": "Joabe destruiu Rabá, e Davi tirou da cabeça do rei a coroa de ouro com pedras preciosas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_20": [
+      {
+        "id": "post-1cr20-gigantes-de-gate",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Rabá e Gate · Guerras contra os Gigantes",
+        "ref": "1 Cr 20.1–8 · ONBV",
+        "badge": "1 Crônicas 20 · Gate · Os Últimos Gigantes",
+        "image": "assets/media/1cr_20/1cr20_gigantes_de_gate_post.jpg",
+        "mediaHint": "Um guerreiro israelita enfrentando um gigante filisteu com seis dedos em cada mão, segurando uma lança enorme, enquanto Davi observa a coroa de ouro de Rabá nas mãos.",
+        "featuredCharacters": [
+          "davi",
+          "joabe"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Sibecai matou Sipai, Elanã matou Lami, irmão de "
+          },
+          {
+            "type": "mention",
+            "characterId": "golias",
+            "value": "@golias.gate"
+          },
+          {
+            "type": "text",
+            "value": ", e Jônatas, sobrinho de Davi, matou o gigante de seis dedos que desafiava Israel. "
+          },
+          {
+            "type": "term",
+            "key": "gigantesDeGate",
+            "value": "Os descendentes dos gigantes de Gate"
+          },
+          {
+            "type": "text",
+            "value": " caíram pelas mãos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " e dos seus soldados."
+          }
+        ],
+        "verse": {
+          "id": "1cr-20-1-8",
+          "ref": "1 Crônicas 20.1–8",
+          "book": "1cr",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.20.NVI"
+        },
+        "contextNote": "A coroa do rei de Rabá pesava cerca de trinta e cinco quilos de ouro, enfeitada com pedras preciosas (1 Cr 20.2).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr20-1",
+      "eraId": "1cr_20",
+      "seriesTitle": "1 Crônicas · O Reino de Davi",
+      "nextLabel": "Ir para 1 Cr 21",
+      "nextReelId": "reel-1cr21-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1cr_20/videos/1cr20_gigantes_de_gate_reel.mp4",
+      "posterAsset": "assets/media/1cr_20/1cr20_gigantes_de_gate_post.jpg",
+      "mediaHint": "Um guerreiro israelita enfrentando um gigante filisteu com seis dedos em cada mão, segurando uma lança enorme, enquanto Davi observa a coroa de ouro de Rabá nas mãos.",
+      "durationLabel": "0:34",
+      "likes": 910,
+      "caption": "O irmão de Golias e o gigante de seis dedos também caíram.",
+      "subtitle": "“Esses gigantes eram descendentes dos gigantes de Gate” — 1 Cr 20.8",
+      "ref": "1 Cr 20.1–8 · ONBV",
+      "comments": []
+    }
+  ]
+}

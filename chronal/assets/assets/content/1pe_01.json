@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "primeiraPedro1": {
+      "word": "Vocês o amam, embora nunca o tenham visto",
+      "characterId": "pedro",
+      "question": "Por que as provações?",
+      "characterAnswer": "Elas provam a fé como o fogo prova o ouro. Eu passei pelo fogo na noite em que neguei o meu Senhor. A fé que sai da provação vale mais que o ouro.",
+      "appNote": "Ponto, Galácia, Capadócia, Ásia e Bitínia eram regiões da Ásia Menor, na atual Turquia (1.1).",
+      "ref": "1Pe 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1pe_01",
+      "title": "Uma Esperança Viva",
+      "ref": "1Pe 1.1–25",
+      "state": "playable",
+      "description": "Pedro, apóstolo de Jesus Cristo, escreve aos escolhidos espalhados pelo Ponto, Galácia, Capadócia, Ásia e Bitínia. Deus nos fez nascer de novo para uma esperança viva e uma herança guardada no céu. As provações provam a fé como o fogo prova o ouro. Eles amam Jesus sem tê-lo visto. Foram resgatados pelo precioso sangue de Cristo e devem ser santos.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1pe_01": [
+      {
+        "id": "st-1pe01-1",
+        "characterId": "pedro",
+        "time": "Aos Peregrinos",
+        "image": "assets/media/1pe_01/1pe01_primeira_pedro_1_post.jpg",
+        "mediaHint": "Uma pequena fornalha de ourives com ouro derretendo num cadinho, iluminando o rosto atento do artesão.",
+        "ref": "1Pe 1.1–25 · ONBV",
+        "caption": "Eu escrevi aos peregrinos espalhados."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1pe_01": [
+      {
+        "id": "post-1pe01-primeira-pedro-1",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Aos Peregrinos",
+        "ref": "1Pe 1.1–25 · ONBV",
+        "badge": "1 Pedro 1 · Do Ponto à Bitínia · O Ouro no Fogo",
+        "image": "assets/media/1pe_01/1pe01_primeira_pedro_1_post.jpg",
+        "mediaHint": "Uma pequena fornalha de ourives com ouro derretendo num cadinho, iluminando o rosto atento do artesão.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi Jesus com os meus olhos. Os irmãos a quem escrevi nunca o viram e, mesmo assim, "
+          },
+          {
+            "type": "term",
+            "key": "primeiraPedro1",
+            "value": "Vocês o amam, embora nunca o tenham visto"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1pe-01-1-25",
+          "ref": "1 Pedro 1.1–25",
+          "book": "1pe",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1PE.1.NVI"
+        },
+        "contextNote": "1.19: o resgate não foi ouro nem prata, mas o precioso sangue de Cristo, como de um cordeiro sem defeito.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1pe01-1",
+      "eraId": "1pe_01",
+      "seriesTitle": "1 Pedro · Pedras Vivas",
+      "nextLabel": "Ir para 1Pe 2",
+      "nextReelId": "reel-1pe02-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/1pe_01/videos/1pe01_primeira_pedro_1_reel.mp4",
+      "posterAsset": "assets/media/1pe_01/1pe01_primeira_pedro_1_post.jpg",
+      "mediaHint": "Uma pequena fornalha de ourives com ouro derretendo num cadinho, iluminando o rosto atento do artesão.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu lembrei a palavra do Senhor: Sejam santos, pois eu sou santo.",
+      "subtitle": "“nos deu o privilégio de nascer de novo” — 1Pe 1.3",
+      "ref": "1Pe 1.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

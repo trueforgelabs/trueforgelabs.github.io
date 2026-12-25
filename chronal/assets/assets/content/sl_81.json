@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo81": {
+      "word": "Eu sou o Senhor, o seu Deus, que tirei Israel da terra do Egito",
+      "characterId": "asafe",
+      "question": "Qual era a tristeza de Deus nesse cântico?",
+      "characterAnswer": "Ele queria encher o seu povo de coisas boas, mas o povo preferiu outros caminhos. Eu cantava esse lamento de Deus no meio da festa, para que ouvíssemos a tempo.",
+      "appNote": "O salmo pode ter sido usado na festa das Trombetas e na das Tendas (Lv 23.24, 34). O versículo 10 cita o primeiro mandamento (Êx 20.2–3).",
+      "ref": "Sl 81 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_81",
+      "title": "Abre Bem a Tua Boca",
+      "ref": "Sl 81.1–16",
+      "state": "playable",
+      "description": "Um convite para cantar na festa com tamborim, lira e trombeta. Então Deus fala: ele livrou Israel da escravidão e o provou nas águas de Meribá. Pediu que o povo não tivesse outros deuses, mas o povo não ouviu. Se ouvisse, Deus o alimentaria com o melhor trigo e mel da rocha.",
+      "avatars": [
+        "asafe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_81": [
+      {
+        "id": "st-sl81-1",
+        "characterId": "asafe",
+        "time": "Dia de Festa",
+        "image": "assets/media/sl_81/sl81_salmo_81_post.jpg",
+        "mediaHint": "Músicos tocando trombetas, liras e tamborins numa festa de lua nova em Jerusalém, com pães de trigo e favos de mel sobre as mesas.",
+        "ref": "Sl 81.1–16 · ONBV",
+        "caption": "Nós cantamos com alegria a Deus, que é a nossa força!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_81": [
+      {
+        "id": "post-sl81-salmo-81",
+        "type": "image",
+        "characterId": "asafe",
+        "time": "Dia de Festa",
+        "ref": "Sl 81.1–16 · ONBV",
+        "badge": "Salmos 81 · Salmo de Asafe · Se o Meu Povo Ouvisse",
+        "image": "assets/media/sl_81/sl81_salmo_81_post.jpg",
+        "mediaHint": "Músicos tocando trombetas, liras e tamborins numa festa de lua nova em Jerusalém, com pães de trigo e favos de mel sobre as mesas.",
+        "featuredCharacters": [
+          "asafe"
+        ],
+        "likes": 1297,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Toquem a trombeta na lua nova! Deus diz: tirei o peso dos seus ombros. "
+          },
+          {
+            "type": "term",
+            "key": "salmo81",
+            "value": "Eu sou o Senhor, o seu Deus, que tirei Israel da terra do Egito"
+          },
+          {
+            "type": "text",
+            "value": ". Mas o meu povo não me ouviu. Se me ouvisse, eu o alimentaria com o melhor trigo e com mel da rocha. Eu canto esse convite."
+          }
+        ],
+        "verse": {
+          "id": "sl-81-1-16",
+          "ref": "Salmos 81.1–16",
+          "book": "sl",
+          "chapter": 81,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.81.NVI"
+        },
+        "contextNote": "Deus lembra a prova nas águas de Meribá (Sl 81.7; Êx 17.7).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl81-1",
+      "eraId": "sl_81",
+      "seriesTitle": "Salmos · Terceiro Livro",
+      "nextLabel": "Ir para Sl 82",
+      "nextReelId": "reel-sl82-1",
+      "characterId": "asafe",
+      "videoAsset": "assets/media/sl_81/videos/sl81_salmo_81_reel.mp4",
+      "posterAsset": "assets/media/sl_81/sl81_salmo_81_post.jpg",
+      "mediaHint": "Músicos tocando trombetas, liras e tamborins numa festa de lua nova em Jerusalém, com pães de trigo e favos de mel sobre as mesas.",
+      "durationLabel": "0:31",
+      "likes": 1011,
+      "caption": "Deus queria nos encher de coisas boas. Eu cantei: abram a boca e ouçam.",
+      "subtitle": "“Eu sou o Senhor, o seu Deus, que tirei Israel da terra do Egito” — Sl 81.10",
+      "ref": "Sl 81.1–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

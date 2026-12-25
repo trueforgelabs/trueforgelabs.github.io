@@ -1,0 +1,121 @@
+{
+  "characters": {},
+  "terms": {
+    "canticoDoArco": {
+      "word": "Cântico do Arco",
+      "characterId": "davi",
+      "question": "Por que você chorou a morte de Saul, que tentou matá-lo tantas vezes?",
+      "characterAnswer": "Porque Saul era o ungido do Senhor e o rei do meu povo. E Jônatas era meu irmão de aliança. Não comemorei o fim de quem me perseguia: rasguei as roupas e mandei que Israel inteiro aprendesse a chorar por eles.",
+      "appNote": "O lamento de Davi (2 Sm 1.19–27) é citado do 'Livro de Jasar', uma antiga coleção de poemas também mencionada em Js 10.13. O título 'Arco' lembra a arma de Jônatas.",
+      "ref": "2 Sm 1.17–27 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_01",
+      "title": "O Cântico do Arco",
+      "ref": "2 Sm 1.1–27",
+      "state": "playable",
+      "description": "Um amalequita chega a Ziclague com a coroa de Saul, dizendo que o matou. Davi o condena por erguer a mão contra o ungido do Senhor e compõe o lamento por Saul e Jônatas: como caíram os valentes!",
+      "avatars": [
+        "davi",
+        "saul",
+        "jonatas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_01": [
+      {
+        "id": "st-2sm01-1",
+        "characterId": "davi",
+        "time": "Ziclague · Notícia de Gilboa",
+        "image": "assets/media/2sm_01/2sm01_lamento_arco_post.jpg",
+        "mediaHint": "Davi rasgando as próprias roupas diante de um mensageiro amalequita que segura a coroa e o bracelete de Saul, com seus homens de luto ao redor em Ziclague.",
+        "ref": "2 Sm 1.1–27 · ONBV",
+        "caption": "Um homem chegou do monte Gilboa com a roupa rasgada e me entregou a coroa e o bracelete de Saul. Rasguei as minhas roupas, e todos nós choramos e jejuamos até a tarde."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_01": [
+      {
+        "id": "post-2sm01-lamento-arco",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Ziclague · Notícia de Gilboa",
+        "ref": "2 Sm 1.1–27 · ONBV",
+        "badge": "2 Samuel 1 · Ziclague · Como Caíram os Valentes",
+        "image": "assets/media/2sm_01/2sm01_lamento_arco_post.jpg",
+        "mediaHint": "Davi rasgando as próprias roupas diante de um mensageiro amalequita que segura a coroa e o bracelete de Saul, com seus homens de luto ao redor em Ziclague.",
+        "featuredCharacters": [
+          "davi",
+          "jonatas",
+          "saul"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Compus um lamento para Saul e para meu irmão "
+          },
+          {
+            "type": "mention",
+            "characterId": "jonatas",
+            "value": "@jonatas.principe"
+          },
+          {
+            "type": "text",
+            "value": ", e mandei ensiná-lo aos homens de Judá: é o "
+          },
+          {
+            "type": "term",
+            "key": "canticoDoArco",
+            "value": "Cântico do Arco"
+          },
+          {
+            "type": "text",
+            "value": ". Como caíram os valentes! O seu amor por mim, Jônatas, era mais precioso do que o amor de mulheres."
+          }
+        ],
+        "verse": {
+          "id": "2sm-01-1-27",
+          "ref": "2 Samuel 1.1–27",
+          "book": "2sm",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.1.NVI"
+        },
+        "contextNote": "O relato do amalequita contradiz 1 Sm 31.4: ele provavelmente mentiu para ganhar o favor de Davi, e pagou com a vida.",
+        "comments": [
+          {
+            "characterId": "jonatas",
+            "role": "Em memória",
+            "text": "Fizemos aliança diante do Senhor. Que a minha descendência encontre bondade na sua casa."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm01-1",
+      "eraId": "2sm_01",
+      "seriesTitle": "2 Samuel · Davi Rei",
+      "nextLabel": "Ir para 2 Sm 2",
+      "nextReelId": "reel-2sm02-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/2sm_01/videos/2sm01_lamento_arco_reel.mp4",
+      "posterAsset": "assets/media/2sm_01/2sm01_lamento_arco_post.jpg",
+      "mediaHint": "Davi rasgando as próprias roupas diante de um mensageiro amalequita que segura a coroa e o bracelete de Saul, com seus homens de luto ao redor em Ziclague.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Como caíram os valentes! Chorei por Saul e pelo meu irmão Jônatas.",
+      "subtitle": "“heróis poderosos caíram!” — 2 Sm 1.19",
+      "ref": "2 Sm 1.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

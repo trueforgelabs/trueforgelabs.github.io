@@ -1,0 +1,132 @@
+{
+  "characters": {
+    "lidia": {
+      "id": "lidia",
+      "name": "Lídia de Tiatira",
+      "handle": "@lidia.purpura",
+      "avatar": "assets/characters/lidia/avatar.jpg",
+      "sheetAsset": "assets/characters/lidia/sheet.jpg",
+      "status": "Minha casa está aberta",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_16",
+      "bio": "Vendedora de tecido de púrpura da cidade de Tiatira, adoradora de Deus. À beira do rio, em Filipos, o Senhor abriu o meu coração. Fui batizada com a minha casa e recebi Paulo e Silas.",
+      "lineage": "Tiatira · Filipos"
+    },
+    "timoteo": {
+      "id": "timoteo",
+      "name": "Timóteo",
+      "handle": "@timoteo.de.listra",
+      "avatar": "assets/characters/timoteo/avatar.jpg",
+      "sheetAsset": "assets/characters/timoteo/sheet.jpg",
+      "status": "Viajando com Paulo",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_16",
+      "bio": "Discípulo de Listra, filho de mãe judia cristã e de pai grego. Os irmãos de Listra e Icônio me respeitavam, e Paulo me levou na viagem. Fui enviado à Macedônia e acompanhei Paulo até a Ásia.",
+      "lineage": "Listra · Auxiliar de Paulo"
+    }
+  },
+  "terms": {
+    "atos16": {
+      "word": "o Senhor abriu seu coração",
+      "characterId": "lidia",
+      "question": "O que aconteceu na prisão de Filipos?",
+      "characterAnswer": "Paulo e Silas foram açoitados e presos. À meia-noite, oravam e cantavam. Um terremoto abriu as portas, e o carcereiro perguntou o que devia fazer para ser salvo. Quando saíram, eles voltaram para a minha casa.",
+      "appNote": "Filipos era uma colônia romana na Macedônia (16.12). A partir de 16.10, o relato passa a dizer nós.",
+      "ref": "At 16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_16",
+      "title": "O Senhor Abriu Seu Coração",
+      "ref": "At 16.1–40",
+      "state": "playable",
+      "description": "Paulo leva Timóteo, de Listra. O Espírito os impede de pregar na Ásia, e numa visão um homem da Macedônia pede: venha nos ajudar. Em Filipos, à beira do rio, Lídia, vendedora de púrpura de Tiatira, ouve Paulo; o Senhor abre o seu coração, e ela é batizada com a sua casa. Paulo liberta uma escrava adivinha, e os donos fazem açoitar e prender Paulo e Silas. À meia-noite eles cantam, um terremoto abre as portas, e o carcereiro pergunta o que deve fazer para ser salvo.",
+      "avatars": [
+        "lidia",
+        "paulo",
+        "silas",
+        "timoteo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_16": [
+      {
+        "id": "st-at16-1",
+        "characterId": "lidia",
+        "time": "À Beira do Rio",
+        "image": "assets/media/at_16/at16_atos_16_post.jpg",
+        "mediaHint": "Mulheres sentadas à beira de um rio fora dos muros de Filipos, com tecidos cor de púrpura dobrados ao lado, ouvindo um viajante.",
+        "ref": "At 16.1–40 · ONBV",
+        "caption": "Eu abri a minha casa para eles."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_16": [
+      {
+        "id": "post-at16-atos-16",
+        "type": "image",
+        "characterId": "lidia",
+        "time": "À Beira do Rio",
+        "ref": "At 16.1–40 · ONBV",
+        "badge": "Atos 16 · Filipos · A Vendedora de Púrpura",
+        "image": "assets/media/at_16/at16_atos_16_post.jpg",
+        "mediaHint": "Mulheres sentadas à beira de um rio fora dos muros de Filipos, com tecidos cor de púrpura dobrados ao lado, ouvindo um viajante.",
+        "featuredCharacters": [
+          "lidia"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vendia tecido de púrpura e adorava a Deus. À beira do rio, ouvi Paulo, e "
+          },
+          {
+            "type": "term",
+            "key": "atos16",
+            "value": "o Senhor abriu seu coração"
+          },
+          {
+            "type": "text",
+            "value": ". Fui batizada com a minha casa."
+          }
+        ],
+        "verse": {
+          "id": "at-16-1-40",
+          "ref": "Atos 16.1–40",
+          "book": "at",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.16.NVI"
+        },
+        "contextNote": "O carcereiro ouviu: Creia no Senhor Jesus, e será salvo você e a sua casa (16.31).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at16-1",
+      "eraId": "at_16",
+      "seriesTitle": "Atos · As Viagens de Paulo",
+      "nextLabel": "Ir para At 17",
+      "nextReelId": "reel-at17-1",
+      "characterId": "lidia",
+      "videoAsset": "assets/media/at_16/videos/at16_atos_16_reel.mp4",
+      "posterAsset": "assets/media/at_16/at16_atos_16_post.jpg",
+      "mediaHint": "Mulheres sentadas à beira de um rio fora dos muros de Filipos, com tecidos cor de púrpura dobrados ao lado, ouvindo um viajante.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Eu insisti que ficassem na minha casa.",
+      "subtitle": "“Creia no Senhor Jesus, e será salvo você e a sua casa” — At 16.31",
+      "ref": "At 16.1–40 · ONBV",
+      "comments": []
+    }
+  ]
+}

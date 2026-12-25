@@ -1,0 +1,116 @@
+{
+  "characters": {
+    "miqueias": {
+      "id": "miqueias",
+      "name": "Miqueias",
+      "handle": "@miqueias.de.moresete",
+      "avatar": "assets/characters/miqueias/avatar.jpg",
+      "sheetAsset": "assets/characters/miqueias/sheet.jpg",
+      "status": "Praticar a justiça, amar a fidelidade",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mq_01",
+      "bio": "Profeta de Moresete, uma vila do interior de Judá, nos dias de Jotão, Acaz e Ezequias. Denunciei os poderosos que tomavam as casas dos pobres e anunciei que de Belém sairia o rei de Israel.",
+      "lineage": "De Moresete · Profeta em Judá"
+    }
+  },
+  "terms": {
+    "miqueias1": {
+      "word": "a ferida do meu povo é profunda demais para ser curada",
+      "characterId": "miqueias",
+      "question": "Por que o profeta chora?",
+      "characterAnswer": "Porque eu não anunciava castigo para gente distante. Era o meu povo. Eu chorei como quem perde a família, porque o pecado tinha chegado ao coração de Judá.",
+      "appNote": "Samaria caiu diante da Assíria em 722 a.C. (2 Rs 17.6). As cidades de 1.10–16, como Laquis, ficavam perto de Moresete, no caminho do exército assírio.",
+      "ref": "Mq 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mq_01",
+      "title": "O Senhor Desce do Céu",
+      "ref": "Mq 1.1–16",
+      "state": "playable",
+      "description": "Miqueias, de Moresete, recebe mensagens para Samaria e Jerusalém nos dias de Jotão, Acaz e Ezequias. O Senhor deixa o seu trono e vem à terra, e os montes derretem sob os seus pés. Samaria vai virar um monte de entulho por causa dos seus ídolos. A ferida chega às portas de Jerusalém, e Miqueias chora e anda descalço pelas cidades de Judá.",
+      "avatars": [
+        "miqueias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mq_01": [
+      {
+        "id": "st-mq01-1",
+        "characterId": "miqueias",
+        "time": "Nas Colinas de Judá",
+        "image": "assets/media/mq_01/mq01_miqueias_1_post.jpg",
+        "mediaHint": "Um profeta descalço andando pelas colinas de Judá, enquanto ao longe as muralhas de Samaria desabam em ruínas.",
+        "ref": "Mq 1.1–16 · ONBV",
+        "caption": "Eu chorei e andei descalço pelo meu povo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mq_01": [
+      {
+        "id": "post-mq01-miqueias-1",
+        "type": "image",
+        "characterId": "miqueias",
+        "time": "Nas Colinas de Judá",
+        "ref": "Mq 1.1–16 · ONBV",
+        "badge": "Miqueias 1 · Moresete · A Ferida que Chega a Jerusalém",
+        "image": "assets/media/mq_01/mq01_miqueias_1_post.jpg",
+        "mediaHint": "Um profeta descalço andando pelas colinas de Judá, enquanto ao longe as muralhas de Samaria desabam em ruínas.",
+        "featuredCharacters": [
+          "miqueias"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi o juízo cair sobre Samaria e chegar até Jerusalém. Eu lamentei: "
+          },
+          {
+            "type": "term",
+            "key": "miqueias1",
+            "value": "a ferida do meu povo é profunda demais para ser curada"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "mq-01-1-16",
+          "ref": "Miqueias 1.1–16",
+          "book": "mq",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MIC.1.NVI"
+        },
+        "contextNote": "Miqueias foi contemporâneo de Isaías, e as suas mensagens se parecem em vários pontos.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mq01-1",
+      "eraId": "mq_01",
+      "seriesTitle": "Miqueias · O Juízo sobre Samaria e Jerusalém",
+      "nextLabel": "Ir para Mq 2",
+      "nextReelId": "reel-mq02-1",
+      "characterId": "miqueias",
+      "videoAsset": "assets/media/mq_01/videos/mq01_miqueias_1_reel.mp4",
+      "posterAsset": "assets/media/mq_01/mq01_miqueias_1_post.jpg",
+      "mediaHint": "Um profeta descalço andando pelas colinas de Judá, enquanto ao longe as muralhas de Samaria desabam em ruínas.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu chorei: a ferida do meu povo chegou a Jerusalém.",
+      "subtitle": "“a ferida do meu povo é profunda demais para ser curada” — Mq 1.9",
+      "ref": "Mq 1.1–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

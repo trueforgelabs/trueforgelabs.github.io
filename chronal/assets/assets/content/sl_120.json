@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo120": {
+      "word": "Quando estou cercado de problemas, peço ajuda ao Senhor e ele me atende",
+      "characterId": "criacao",
+      "question": "O que são os cânticos de peregrinação?",
+      "characterAnswer": "São quinze cânticos curtos (120–134) que os peregrinos cantavam subindo a Jerusalém para as festas. Este é o primeiro: a partida de um lugar hostil rumo à casa de Deus.",
+      "appNote": "Meseque ficava ao norte, perto do mar Negro; Quedar era uma tribo árabe do deserto (Gn 10.2; 25.13). Os nomes descrevem gente distante e hostil.",
+      "ref": "Sl 120 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_120",
+      "title": "Longe de Casa, Entre os Que Odeiam a Paz",
+      "ref": "Sl 120.1–7",
+      "state": "playable",
+      "description": "O primeiro dos cânticos de peregrinação. O salmista vive longe, entre gente de língua mentirosa, em Meseque e Quedar. Ele quer a paz, mas os outros querem a guerra. Na aflição, clama ao Senhor e é respondido.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_120": [
+      {
+        "id": "st-sl120-1",
+        "characterId": "criacao",
+        "time": "O Começo da Peregrinação",
+        "image": "assets/media/sl_120/sl120_salmo_120_post.jpg",
+        "mediaHint": "Um homem saindo de um acampamento de tendas escuras no deserto, com o olhar voltado para o longe, onde ficaria Jerusalém.",
+        "ref": "Sl 120.1–7 · ONBV",
+        "caption": "O peregrino diz: na minha aflição, clamei ao Senhor e ele me respondeu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_120": [
+      {
+        "id": "post-sl120-salmo-120",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "O Começo da Peregrinação",
+        "ref": "Sl 120.1–7 · ONBV",
+        "badge": "Salmos 120 · Cântico de Peregrinação · Eu Quero a Paz",
+        "image": "assets/media/sl_120/sl120_salmo_120_post.jpg",
+        "mediaHint": "Um homem saindo de um acampamento de tendas escuras no deserto, com o olhar voltado para o longe, onde ficaria Jerusalém.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 940,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo120",
+            "value": "Quando estou cercado de problemas, peço ajuda ao Senhor e ele me atende"
+          },
+          {
+            "type": "text",
+            "value": ". Livre-me, Senhor, dos lábios mentirosos! Ai do peregrino que mora em Meseque e nas tendas de Quedar. Ele quer a paz, mas, quando fala, os outros querem guerra."
+          }
+        ],
+        "verse": {
+          "id": "sl-120-1-7",
+          "ref": "Salmos 120.1–7",
+          "book": "sl",
+          "chapter": 120,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.120.NVI"
+        },
+        "contextNote": "Os Sl 120 a 134 levam o título 'Cântico de peregrinação'.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl120-1",
+      "eraId": "sl_120",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 121",
+      "nextReelId": "reel-sl121-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_120/videos/sl120_salmo_120_reel.mp4",
+      "posterAsset": "assets/media/sl_120/sl120_salmo_120_post.jpg",
+      "mediaHint": "Um homem saindo de um acampamento de tendas escuras no deserto, com o olhar voltado para o longe, onde ficaria Jerusalém.",
+      "durationLabel": "0:30",
+      "likes": 810,
+      "caption": "O peregrino deixa uma terra de guerra e começa a subida para Sião.",
+      "subtitle": "“Quando estou cercado de problemas, peço ajuda ao Senhor e ele me atende” — Sl 120.1",
+      "ref": "Sl 120.1–7 · ONBV",
+      "comments": []
+    }
+  ]
+}

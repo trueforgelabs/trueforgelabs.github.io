@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "gabriel": {
+      "id": "gabriel",
+      "name": "Gabriel",
+      "handle": "@anjo.gabriel",
+      "avatar": "assets/characters/gabriel/avatar.jpg",
+      "sheetAsset": "assets/characters/gabriel/sheet.jpg",
+      "status": "Enviado para explicar a visão",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "dn_08",
+      "bio": "Fui enviado a Daniel junto ao rio Ulai para explicar a visão do carneiro e do bode. Depois voei até ele na hora do sacrifício da tarde para falar das setenta semanas.",
+      "lineage": "Anjo · Mensageiro de Deus"
+    }
+  },
+  "terms": {
+    "daniel8": {
+      "word": "Os dois chifres do carneiro que você viu representam os reis da Média e da Pérsia",
+      "characterId": "daniel",
+      "question": "A visão se cumpriu?",
+      "characterAnswer": "Eu vi nomes que ainda não existiam como impérios. Depois, a Pérsia caiu diante da Grécia de Alexandre, e o reino dele foi dividido em quatro. Deus conhecia a história antes de ela acontecer.",
+      "appNote": "O bode com um chifre grande (8.21) é a Grécia de Alexandre, que morreu em 323 a.C.; o reino foi dividido entre quatro generais. O chifre pequeno costuma ser ligado a Antíoco IV, que profanou o templo em 167 a.C.",
+      "ref": "Dn 8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dn_08",
+      "title": "O Carneiro e o Bode",
+      "ref": "Dn 8.1–27",
+      "state": "playable",
+      "description": "No terceiro ano de Belsazar, Daniel se vê em Susã, junto ao rio Ulai. Um carneiro com dois chifres avança para todos os lados, até que um bode com um chifre grande vem do ocidente e o derrota. O chifre se quebra e dá lugar a quatro; de um deles sai um chifre pequeno que se exalta contra o santuário. Gabriel explica: Média e Pérsia, e Grécia.",
+      "avatars": [
+        "daniel",
+        "gabriel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dn_08": [
+      {
+        "id": "st-dn08-1",
+        "characterId": "daniel",
+        "time": "Junto ao Rio Ulai",
+        "image": "assets/media/dn_08/dn08_daniel_8_post.jpg",
+        "mediaHint": "Um carneiro de dois chifres sendo derrubado por um bode veloz com um chifre entre os olhos, às margens de um rio em Susã.",
+        "ref": "Dn 8.1–27 · ONBV",
+        "caption": "Eu vi um carneiro e um bode lutando junto ao rio Ulai."
+      }
+    ]
+  },
+  "postsByEra": {
+    "dn_08": [
+      {
+        "id": "post-dn08-daniel-8",
+        "type": "image",
+        "characterId": "daniel",
+        "time": "Junto ao Rio Ulai",
+        "ref": "Dn 8.1–27 · ONBV",
+        "badge": "Daniel 8 · Susã · A Explicação de Gabriel",
+        "image": "assets/media/dn_08/dn08_daniel_8_post.jpg",
+        "mediaHint": "Um carneiro de dois chifres sendo derrubado por um bode veloz com um chifre entre os olhos, às margens de um rio em Susã.",
+        "featuredCharacters": [
+          "daniel"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu não entendia a visão, até que ouvi uma voz: Gabriel, explique a ele. O anjo me disse: "
+          },
+          {
+            "type": "term",
+            "key": "daniel8",
+            "value": "Os dois chifres do carneiro que você viu representam os reis da Média e da Pérsia"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "dn-08-1-27",
+          "ref": "Daniel 8.1–27",
+          "book": "dn",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DAN.8.NVI"
+        },
+        "contextNote": "Com o capítulo 8, o texto volta ao hebraico até o fim.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dn08-1",
+      "eraId": "dn_08",
+      "seriesTitle": "Daniel · As Visões dos Reinos",
+      "nextLabel": "Ir para Dn 9",
+      "nextReelId": "reel-dn09-1",
+      "characterId": "daniel",
+      "videoAsset": "assets/media/dn_08/videos/dn08_daniel_8_reel.mp4",
+      "posterAsset": "assets/media/dn_08/dn08_daniel_8_post.jpg",
+      "mediaHint": "Um carneiro de dois chifres sendo derrubado por um bode veloz com um chifre entre os olhos, às margens de um rio em Susã.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Eu ouvi Gabriel: o carneiro são os reis da Média e da Pérsia.",
+      "subtitle": "“Os dois chifres do carneiro que você viu representam os reis da Média e da Pérsia” — Dn 8.20",
+      "ref": "Dn 8.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

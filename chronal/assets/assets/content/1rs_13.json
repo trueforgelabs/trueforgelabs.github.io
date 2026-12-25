@@ -1,0 +1,118 @@
+{
+  "characters": {},
+  "terms": {
+    "ordemDeNaoComer": {
+      "word": "a ordem de não comer nem beber em Betel",
+      "characterId": "criacao",
+      "question": "Por que o profeta de Judá foi punido, se foi enganado?",
+      "characterAnswer": "Porque ele tinha ouvido a ordem diretamente do Senhor e preferiu a palavra de um homem que dizia ter visto um anjo. A mensagem contra Betel exigia que o mensageiro não tivesse comunhão com aquele altar. Até um homem de Deus precisa obedecer ao que ouviu.",
+      "appNote": "A profecia sobre Josias (1 Rs 13.2) se cumpre cerca de três séculos depois, em 2 Rs 23.15–18, quando Josias poupa o túmulo desse profeta.",
+      "ref": "1 Rs 13.7–24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_13",
+      "title": "O Profeta de Judá e o Altar de Betel",
+      "ref": "1 Rs 13.1–34",
+      "state": "playable",
+      "description": "Um homem de Deus vindo de Judá anuncia contra o altar de Betel que um rei chamado Josias nascerá da casa de Davi. A mão de Jeroboão seca e o altar se parte. O profeta recebe ordem de não comer nem beber em Betel, mas é enganado por um velho profeta e é morto por um leão.",
+      "avatars": [
+        "jeroboao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_13": [
+      {
+        "id": "st-1rs13-1",
+        "characterId": "jeroboao",
+        "time": "Altar de Betel · Dia da Festa",
+        "image": "assets/media/1rs_13/1rs13_altar_betel_post.jpg",
+        "mediaHint": "Um profeta de Judá apontando para o altar de Betel que se racha ao meio, com as cinzas se espalhando, enquanto Jeroboão estende a mão seca e paralisada em direção a ele.",
+        "ref": "1 Rs 13.1–34 · ONBV",
+        "caption": "Estendi a mão do altar e gritei: prendam esse homem! A minha mão secou e não consegui recolhê-la."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_13": [
+      {
+        "id": "post-1rs13-altar-betel",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Altar de Betel · Dia da Festa",
+        "ref": "1 Rs 13.1–34 · ONBV",
+        "badge": "1 Reis 13 · Betel · A Palavra contra o Altar",
+        "image": "assets/media/1rs_13/1rs13_altar_betel_post.jpg",
+        "mediaHint": "Um profeta de Judá apontando para o altar de Betel que se racha ao meio, com as cinzas se espalhando, enquanto Jeroboão estende a mão seca e paralisada em direção a ele.",
+        "featuredCharacters": [
+          "jeroboao"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Enquanto "
+          },
+          {
+            "type": "mention",
+            "characterId": "jeroboao",
+            "value": "@jeroboao.nebate"
+          },
+          {
+            "type": "text",
+            "value": " queimava incenso em Betel, um homem de Deus de Judá clamou contra o altar: um menino chamado Josias nascerá na casa de Davi e queimará ossos humanos sobre você! O altar se partiu, e a mão do rei secou. Mas o próprio profeta desobedeceu "
+          },
+          {
+            "type": "term",
+            "key": "ordemDeNaoComer",
+            "value": "a ordem de não comer nem beber em Betel"
+          },
+          {
+            "type": "text",
+            "value": " e não voltou para casa."
+          }
+        ],
+        "verse": {
+          "id": "1rs-13-1-34",
+          "ref": "1 Reis 13.1–34",
+          "book": "1rs",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.13.NVI"
+        },
+        "contextNote": "Mesmo depois disso, Jeroboão não abandona seu mau caminho e continua nomeando sacerdotes de qualquer família (1 Rs 13.33–34).",
+        "comments": [
+          {
+            "characterId": "jeroboao",
+            "role": "Rei de Israel",
+            "text": "Ore ao Senhor, o seu Deus, para que a minha mão seja restaurada!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs13-1",
+      "eraId": "1rs_13",
+      "seriesTitle": "1 Reis · A Divisão do Reino",
+      "nextLabel": "Ir para 1 Rs 14",
+      "nextReelId": "reel-1rs14-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1rs_13/videos/1rs13_altar_betel_reel.mp4",
+      "posterAsset": "assets/media/1rs_13/1rs13_altar_betel_post.jpg",
+      "mediaHint": "Um profeta de Judá apontando para o altar de Betel que se racha ao meio, com as cinzas se espalhando, enquanto Jeroboão estende a mão seca e paralisada em direção a ele.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "O altar de Betel se partiu, e um nome foi anunciado séculos antes: Josias.",
+      "subtitle": "“um menino chamado Josias nascerá na família de Davi” — 1 Rs 13.2",
+      "ref": "1 Rs 13.1–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

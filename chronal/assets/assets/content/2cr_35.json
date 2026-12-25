@@ -1,0 +1,133 @@
+{
+  "characters": {
+    "jeremias": {
+      "id": "jeremias",
+      "name": "Jeremias",
+      "handle": "@jeremias.profeta",
+      "avatar": "assets/characters/jeremias/avatar.jpg",
+      "sheetAsset": "assets/characters/jeremias/sheet.jpg",
+      "status": "Profeta em Jerusalém",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2cr_35",
+      "bio": "Profeta do Senhor nos dias de Josias e dos últimos reis de Judá. Compus um lamento pelo rei Josias e anunciei setenta anos de desolação para a terra.",
+      "lineage": "Sacerdote de Anatote · Profeta"
+    }
+  },
+  "terms": {
+    "lamentoDeJeremias": {
+      "word": "compus um cântico de lamento por ele",
+      "characterId": "jeremias",
+      "question": "Por que você lamentou tanto a morte de Josias?",
+      "characterAnswer": "Porque ele foi o último rei que buscou o Senhor de todo o coração. Com ele morreu a última esperança de Judá antes do exílio. Depois dele, vieram reis que não ouviram a palavra do Senhor.",
+      "appNote": "Neco avisou que Deus o enviara e que Josias não devia se intrometer (2 Cr 35.21). Zc 12.11 lembra o 'pranto de Hadade-Rimom, no vale de Megido'.",
+      "ref": "2 Cr 35.20–25 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_35",
+      "title": "O Lamento por Josias",
+      "ref": "2 Cr 35.1–27",
+      "state": "playable",
+      "description": "Josias celebra uma Páscoa como não se via desde Samuel, com milhares de animais doados pelo rei. Treze anos depois, o faraó Neco marcha para Carquemis. Josias vai ao seu encontro, ignora a advertência de Neco e é ferido por flecheiros em Megido. Ele morre em Jerusalém, e o profeta Jeremias compõe um lamento por ele.",
+      "avatars": [
+        "jeremias",
+        "josias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_35": [
+      {
+        "id": "st-2cr35-1",
+        "characterId": "jeremias",
+        "time": "Jerusalém · Luto pelo Rei",
+        "image": "assets/media/2cr_35/2cr35_lamento_por_josias_post.jpg",
+        "mediaHint": "O profeta Jeremias de pé entre cantores e cantoras de luto em Jerusalém, com um rolo de lamentos nas mãos, enquanto o corpo do rei Josias é levado num carro de guerra.",
+        "ref": "2 Cr 35.1–27 · ONBV",
+        "caption": "Os oficiais tiraram o rei do carro ferido e o trouxeram para Jerusalém. Ali ele morreu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_35": [
+      {
+        "id": "post-2cr35-lamento-por-josias",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Jerusalém · Luto pelo Rei",
+        "ref": "2 Cr 35.1–27 · ONBV",
+        "badge": "2 Crônicas 35 · Jerusalém · Cânticos de Lamento",
+        "image": "assets/media/2cr_35/2cr35_lamento_por_josias_post.jpg",
+        "mediaHint": "O profeta Jeremias de pé entre cantores e cantoras de luto em Jerusalém, com um rolo de lamentos nas mãos, enquanto o corpo do rei Josias é levado num carro de guerra.",
+        "featuredCharacters": [
+          "jeremias",
+          "josias"
+        ],
+        "likes": 795,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Vi a maior Páscoa desde os dias de Samuel, celebrada pelo rei "
+          },
+          {
+            "type": "mention",
+            "characterId": "josias",
+            "value": "@josias.juda"
+          },
+          {
+            "type": "text",
+            "value": ". Depois, ele foi enfrentar o faraó Neco em Megido, disfarçado, e os flecheiros o feriram. Todo Judá chorou. Eu "
+          },
+          {
+            "type": "term",
+            "key": "lamentoDeJeremias",
+            "value": "compus um cântico de lamento por ele"
+          },
+          {
+            "type": "text",
+            "value": ", e até hoje os cantores e as cantoras o cantam."
+          }
+        ],
+        "verse": {
+          "id": "2cr-35-1-27",
+          "ref": "2 Crônicas 35.1–27",
+          "book": "2cr",
+          "chapter": 35,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.35.NVI"
+        },
+        "contextNote": "Nenhum rei de Israel celebrou uma Páscoa como a de Josias (2 Cr 35.18).",
+        "comments": [
+          {
+            "characterId": "josias",
+            "role": "Rei de Judá",
+            "text": "Tirem-me da batalha. Estou seriamente ferido."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr35-1",
+      "eraId": "2cr_35",
+      "seriesTitle": "2 Crônicas · Os Últimos Reis",
+      "nextLabel": "Ir para 2 Cr 36",
+      "nextReelId": "reel-2cr36-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/2cr_35/videos/2cr35_lamento_por_josias_reel.mp4",
+      "posterAsset": "assets/media/2cr_35/2cr35_lamento_por_josias_post.jpg",
+      "mediaHint": "O profeta Jeremias de pé entre cantores e cantoras de luto em Jerusalém, com um rolo de lamentos nas mãos, enquanto o corpo do rei Josias é levado num carro de guerra.",
+      "durationLabel": "0:33",
+      "likes": 925,
+      "caption": "Chorei pelo último rei que buscou o Senhor de todo o coração.",
+      "subtitle": "“O profeta Jeremias compôs um cântico de lamento” — 2 Cr 35.25",
+      "ref": "2 Cr 35.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

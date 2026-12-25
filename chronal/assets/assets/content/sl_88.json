@@ -1,0 +1,112 @@
+{
+  "characters": {
+    "hema": {
+      "id": "hema",
+      "name": "Hemã",
+      "handle": "@hema.ezraita",
+      "avatar": "assets/characters/hema/avatar.jpg",
+      "sheetAsset": "assets/characters/hema/sheet.jpg",
+      "status": "Dia e noite eu clamo",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "sl_88",
+      "bio": "Ezraíta, conhecido pela sabedoria nos dias de Salomão. Escrevi o cântico mais escuro de Israel: uma oração que termina na escuridão, sem deixar de chamar o Senhor de meu Salvador.",
+      "lineage": "Ezraíta"
+    }
+  },
+  "terms": {
+    "salmo88": {
+      "word": "Ó Senhor, Deus meu Salvador, dia e noite, sem parar, imploro a sua ajuda",
+      "characterId": "hema",
+      "question": "Por que o seu cântico termina sem esperança?",
+      "characterAnswer": "Porque foi assim que eu me senti. Não inventei um final feliz. Mas repare: eu continuei falando com o Deus da minha salvação. Mesmo no escuro, eu não deixei de orar.",
+      "appNote": "O Sl 88 é o único salmo que termina sem nenhuma palavra de esperança. Hemã, o ezraíta, é citado entre os sábios em 1 Rs 4.31. Mahalath leannoth talvez signifique 'sobre doença, para humilhar'.",
+      "ref": "Sl 88 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_88",
+      "title": "A Escuridão é a Minha Companhia",
+      "ref": "Sl 88.1–18",
+      "state": "playable",
+      "description": "O cântico mais sombrio de Israel. Hemã clama dia e noite, sente-se perto da morte, esquecido como os que estão na sepultura. Amigos o abandonaram. Ele pergunta se os mortos louvam a Deus. Não há resolução: o salmo termina na escuridão, mas ainda dirigido ao Deus da salvação.",
+      "avatars": [
+        "hema"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_88": [
+      {
+        "id": "st-sl88-1",
+        "characterId": "hema",
+        "time": "Na Escuridão",
+        "image": "assets/media/sl_88/sl88_salmo_88_post.jpg",
+        "mediaHint": "Um homem sozinho num poço escuro e profundo, com o rosto voltado para uma fresta de luz muito distante lá no alto.",
+        "ref": "Sl 88.1–18 · ONBV",
+        "caption": "Ó Senhor, Deus da minha salvação, dia e noite eu clamo a você."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_88": [
+      {
+        "id": "post-sl88-salmo-88",
+        "type": "image",
+        "characterId": "hema",
+        "time": "Na Escuridão",
+        "ref": "Sl 88.1–18 · ONBV",
+        "badge": "Salmos 88 · Poema de Hemã · Sem Resposta",
+        "image": "assets/media/sl_88/sl88_salmo_88_post.jpg",
+        "mediaHint": "Um homem sozinho num poço escuro e profundo, com o rosto voltado para uma fresta de luz muito distante lá no alto.",
+        "featuredCharacters": [
+          "hema"
+        ],
+        "likes": 956,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo88",
+            "value": "Ó Senhor, Deus meu Salvador, dia e noite, sem parar, imploro a sua ajuda"
+          },
+          {
+            "type": "text",
+            "value": ". A minha vida está perto da sepultura. O Senhor afastou de mim os meus amigos. Os mortos louvam você? Toda manhã eu oro. Hoje, a minha única companhia é a escuridão."
+          }
+        ],
+        "verse": {
+          "id": "sl-88-1-18",
+          "ref": "Salmos 88.1–18",
+          "book": "sl",
+          "chapter": 88,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.88.NVI"
+        },
+        "contextNote": "O título liga o salmo aos coraítas e a Hemã, o ezraíta.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl88-1",
+      "eraId": "sl_88",
+      "seriesTitle": "Salmos · Terceiro Livro",
+      "nextLabel": "Ir para Sl 89",
+      "nextReelId": "reel-sl89-1",
+      "characterId": "hema",
+      "videoAsset": "assets/media/sl_88/videos/sl88_salmo_88_reel.mp4",
+      "posterAsset": "assets/media/sl_88/sl88_salmo_88_post.jpg",
+      "mediaHint": "Um homem sozinho num poço escuro e profundo, com o rosto voltado para uma fresta de luz muito distante lá no alto.",
+      "durationLabel": "0:30",
+      "likes": 698,
+      "caption": "Dia e noite eu clamo. A escuridão é a minha companhia, e ainda assim eu oro.",
+      "subtitle": "“Ó Senhor, Deus meu Salvador, dia e noite, sem parar, imploro a sua ajuda” — Sl 88.1",
+      "ref": "Sl 88.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias44": {
+      "word": "Vamos fazer nossa própria vontade!",
+      "characterId": "jeremias",
+      "question": "Por que o povo culpou o fim da idolatria pela desgraça?",
+      "characterAnswer": "Porque eles leram a história ao contrário. Josias tirou os ídolos, e depois vieram os problemas. Eles concluíram que a culpa era de Deus. Eu vi que o coração teimoso sempre acha uma explicação.",
+      "appNote": "A Rainha do Céu (44.17) era provavelmente Istar ou Astarte, deusa da fertilidade; os bolos para ela já aparecem em 7.18. O faraó Hofra foi morto numa revolta por volta de 570 a.C.",
+      "ref": "Jr 44 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_44",
+      "title": "A Rainha do Céu",
+      "ref": "Jr 44.1–30",
+      "state": "playable",
+      "description": "No Egito, Jeremias fala aos judeus espalhados por várias cidades: vocês viram o que aconteceu a Jerusalém por causa da idolatria. Mas eles respondem com teimosia: vamos continuar queimando incenso à Rainha do Céu, porque quando fazíamos isso tínhamos fartura. Deus anuncia que poucos escaparão, e o faraó Hofra será entregue aos inimigos.",
+      "avatars": [
+        "jeremias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_44": [
+      {
+        "id": "st-jr44-1",
+        "characterId": "jeremias",
+        "time": "Entre os Judeus do Egito",
+        "image": "assets/media/jr_44/jr44_jeremias_44_post.jpg",
+        "mediaHint": "Mulheres judias assando bolos com a imagem de uma deusa e queimando incenso nos telhados de uma cidade egípcia.",
+        "ref": "Jr 44.1–30 · ONBV",
+        "caption": "Eu ouvi o povo dizer que não ia me obedecer."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_44": [
+      {
+        "id": "post-jr44-jeremias-44",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Entre os Judeus do Egito",
+        "ref": "Jr 44.1–30 · ONBV",
+        "badge": "Jeremias 44 · Egito · A Última Recusa",
+        "image": "assets/media/jr_44/jr44_jeremias_44_post.jpg",
+        "mediaHint": "Mulheres judias assando bolos com a imagem de uma deusa e queimando incenso nos telhados de uma cidade egípcia.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 1128,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu lembrei o que aconteceu com Jerusalém. E eles responderam: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias44",
+            "value": "Vamos fazer nossa própria vontade!"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "jr-44-1-30",
+          "ref": "Jeremias 44.1–30",
+          "book": "jr",
+          "chapter": 44,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.44.NVI"
+        },
+        "contextNote": "Migdol, Tafnes, Mênfis e Patros (44.1) eram cidades do norte e do sul do Egito.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr44-1",
+      "eraId": "jr_44",
+      "seriesTitle": "Jeremias · A Queda de Jerusalém",
+      "nextLabel": "Ir para Jr 45",
+      "nextReelId": "reel-jr45-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_44/videos/jr44_jeremias_44_reel.mp4",
+      "posterAsset": "assets/media/jr_44/jr44_jeremias_44_post.jpg",
+      "mediaHint": "Mulheres judias assando bolos com a imagem de uma deusa e queimando incenso nos telhados de uma cidade egípcia.",
+      "durationLabel": "0:34",
+      "likes": 694,
+      "caption": "Eu ouvi a resposta: vamos fazer a nossa própria vontade!",
+      "subtitle": "“Vamos fazer nossa própria vontade!” — Jr 44.17",
+      "ref": "Jr 44.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

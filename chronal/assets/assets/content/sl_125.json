@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo125": {
+      "word": "Assim como os montes cercam a cidade de Jerusalém, o Senhor cerca e protege o seu povo",
+      "characterId": "criacao",
+      "question": "Por que os peregrinos lembravam dos montes?",
+      "characterAnswer": "Porque ao chegar a Jerusalém eles viam a cidade cercada de montes. Aquela paisagem se tornava uma imagem da proteção de Deus ao redor do seu povo.",
+      "appNote": "Jerusalém é rodeada pelo monte das Oliveiras a leste e por outras colinas ao sul e ao oeste.",
+      "ref": "Sl 125 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_125",
+      "title": "Como os Montes ao Redor de Jerusalém",
+      "ref": "Sl 125.1–5",
+      "state": "playable",
+      "description": "Os que confiam no Senhor são como o monte Sião, que não se abala. Como os montes cercam Jerusalém, o Senhor cerca o seu povo. O cetro dos maus não ficará sobre a terra dos justos. Paz sobre Israel!",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_125": [
+      {
+        "id": "st-sl125-1",
+        "characterId": "criacao",
+        "time": "Cercados pelo Senhor",
+        "image": "assets/media/sl_125/sl125_salmo_125_post.jpg",
+        "mediaHint": "Jerusalém vista de cima, rodeada de montes por todos os lados, como braços protegendo a cidade.",
+        "ref": "Sl 125.1–5 · ONBV",
+        "caption": "Os peregrinos veem os montes ao redor de Jerusalém e cantam."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_125": [
+      {
+        "id": "post-sl125-salmo-125",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Cercados pelo Senhor",
+        "ref": "Sl 125.1–5 · ONBV",
+        "badge": "Salmos 125 · Cântico de Peregrinação · Firmes como Sião",
+        "image": "assets/media/sl_125/sl125_salmo_125_post.jpg",
+        "mediaHint": "Jerusalém vista de cima, rodeada de montes por todos os lados, como braços protegendo a cidade.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 1125,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os que confiam no Senhor são como o monte Sião, que não pode ser abalado. "
+          },
+          {
+            "type": "term",
+            "key": "salmo125",
+            "value": "Assim como os montes cercam a cidade de Jerusalém, o Senhor cerca e protege o seu povo"
+          },
+          {
+            "type": "text",
+            "value": ", hoje e para sempre. Faça o bem, Senhor, aos que são bons. Paz sobre Israel!"
+          }
+        ],
+        "verse": {
+          "id": "sl-125-1-5",
+          "ref": "Salmos 125.1–5",
+          "book": "sl",
+          "chapter": 125,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.125.NVI"
+        },
+        "contextNote": "O salmo termina com a bênção: paz sobre Israel (Sl 125.5).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl125-1",
+      "eraId": "sl_125",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 126",
+      "nextReelId": "reel-sl126-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_125/videos/sl125_salmo_125_reel.mp4",
+      "posterAsset": "assets/media/sl_125/sl125_salmo_125_post.jpg",
+      "mediaHint": "Jerusalém vista de cima, rodeada de montes por todos os lados, como braços protegendo a cidade.",
+      "durationLabel": "0:35",
+      "likes": 1015,
+      "caption": "Como os montes cercam Jerusalém, o Senhor cerca o seu povo.",
+      "subtitle": "“Assim como os montes cercam a cidade de Jerusalém, o Senhor cerca e protege o seu povo” — Sl 125.2",
+      "ref": "Sl 125.1–5 · ONBV",
+      "comments": []
+    }
+  ]
+}

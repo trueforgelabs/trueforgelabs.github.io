@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "proverbios18": {
+      "word": "O Senhor é uma fortaleza segura",
+      "characterId": "salomao",
+      "question": "O que significa correr para o nome do Senhor?",
+      "characterAnswer": "Significa confiar em quem ele é, e não em muralhas ou riquezas. O rico pensa que o dinheiro o protege. Eu tinha muralhas e soldados, mas a única torre segura é o Senhor.",
+      "appNote": "O 'nome' representa o próprio caráter de Deus (Êx 34.5–7). Tg 1.19 ecoa 18.13: ser pronto para ouvir e tardio para falar.",
+      "ref": "Pv 18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_18",
+      "title": "A Torre Forte",
+      "ref": "Pv 18.1–24",
+      "state": "playable",
+      "description": "O nome do Senhor é uma torre forte: o justo corre para ela e fica seguro. Quem responde antes de ouvir é tolo. A língua tem poder de vida e de morte. Há amigos mais chegados que um irmão.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_18": [
+      {
+        "id": "st-pv18-1",
+        "characterId": "salomao",
+        "time": "Uma Torre Segura",
+        "image": "assets/media/pv_18/pv18_proverbios_18_post.jpg",
+        "mediaHint": "Uma torre alta de pedra no meio de uma planície, com pessoas correndo para dentro dela enquanto nuvens escuras se aproximam.",
+        "ref": "Pv 18.1–24 · ONBV",
+        "caption": "Eu aprendi onde se esconder quando o perigo chega."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_18": [
+      {
+        "id": "post-pv18-proverbios-18",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Uma Torre Segura",
+        "ref": "Pv 18.1–24 · ONBV",
+        "badge": "Provérbios 18 · Provérbios de Salomão · O Nome do Senhor",
+        "image": "assets/media/pv_18/pv18_proverbios_18_post.jpg",
+        "mediaHint": "Uma torre alta de pedra no meio de uma planície, com pessoas correndo para dentro dela enquanto nuvens escuras se aproximam.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "proverbios18",
+            "value": "O Senhor é uma fortaleza segura"
+          },
+          {
+            "type": "text",
+            "value": "; nele os justos encontram proteção. O rico pensa que o seu dinheiro é uma muralha. Responder antes de ouvir é tolice. A língua tem poder para construir ou destruir uma vida. Eu medi isso no tribunal."
+          }
+        ],
+        "verse": {
+          "id": "pv-18-1-24",
+          "ref": "Provérbios 18.1–24",
+          "book": "pv",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.18.NVI"
+        },
+        "contextNote": "Há amigos mais achegados que um irmão (Pv 18.24).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv18-1",
+      "eraId": "pv_18",
+      "seriesTitle": "Provérbios · Os Ditados de Salomão",
+      "nextLabel": "Ir para Pv 19",
+      "nextReelId": "reel-pv19-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/pv_18/videos/pv18_proverbios_18_reel.mp4",
+      "posterAsset": "assets/media/pv_18/pv18_proverbios_18_post.jpg",
+      "mediaHint": "Uma torre alta de pedra no meio de uma planície, com pessoas correndo para dentro dela enquanto nuvens escuras se aproximam.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "O nome do Senhor é a minha torre forte. Eu corro para ela.",
+      "subtitle": "“O Senhor é uma fortaleza segura” — Pv 18.10",
+      "ref": "Pv 18.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

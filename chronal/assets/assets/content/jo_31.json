@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "queMeResponda": {
+      "word": "Que o Todo-poderoso me responda",
+      "characterId": "jo",
+      "question": "O que você esperava ao fazer esse juramento?",
+      "characterAnswer": "Eu esperava que Deus finalmente falasse. Coloquei a minha vida inteira diante dele, até os pensamentos. Disse tudo o que eu tinha a dizer. Depois disso, eu me calei.",
+      "appNote": "O juramento de Jó 31 vai além das ações: inclui o olhar (31.1), o coração (31.7, 9) e a confiança no dinheiro (31.24–25). O trecho termina assim: 'Jó terminou a sua defesa' (31.40).",
+      "ref": "Jó 31.1–40 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_31",
+      "title": "Minha Última Defesa",
+      "ref": "Jó 31.1–40",
+      "state": "playable",
+      "description": "Jó faz um juramento de inocência: nunca olhou com desejo para uma moça, não cometeu adultério, não desprezou o direito dos seus servos, não comeu sozinho sem repartir com o órfão, não confiou no ouro, não se alegrou com a desgraça do inimigo e abriu a porta ao viajante. Ele assina a sua defesa e pede que Deus responda.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_31": [
+      {
+        "id": "st-jo31-1",
+        "characterId": "jo",
+        "time": "O Juramento Final",
+        "image": "assets/media/jo_31/jo31_ultima_defesa_post.jpg",
+        "mediaHint": "Jó assinando um pergaminho com a sua defesa e erguendo-o para o céu, com a porta da sua casa aberta para um viajante ao fundo.",
+        "ref": "Jó 31.1–40 · ONBV",
+        "caption": "Quando eu era jovem, fiz um trato com os meus olhos: nunca olharia para uma mulher com intenções impuras."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_31": [
+      {
+        "id": "post-jo31-ultima-defesa",
+        "type": "image",
+        "characterId": "jo",
+        "time": "O Juramento Final",
+        "ref": "Jó 31.1–40 · ONBV",
+        "badge": "Jó 31 · Uz · Que Deus me Responda",
+        "image": "assets/media/jo_31/jo31_ultima_defesa_post.jpg",
+        "mediaHint": "Jó assinando um pergaminho com a sua defesa e erguendo-o para o céu, com a porta da sua casa aberta para um viajante ao fundo.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 1247,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Se explorei os pobres, se comi o meu pão sozinho sem dividir com o órfão, se deixei alguém morrer de frio, que o meu braço caia! Nenhum estrangeiro dormiu na rua: a minha porta sempre esteve aberta. Eis a minha defesa. "
+          },
+          {
+            "type": "term",
+            "key": "queMeResponda",
+            "value": "Que o Todo-poderoso me responda"
+          },
+          {
+            "type": "text",
+            "value": "; que o meu adversário escreva a sua acusação."
+          }
+        ],
+        "verse": {
+          "id": "jo-31-1-40",
+          "ref": "Jó 31.1–40",
+          "book": "jo",
+          "chapter": 31,
+          "fromVerse": 1,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.31.NVI"
+        },
+        "contextNote": "Com este juramento terminam as palavras de Jó até que Deus fale (Jó 31.40).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo31-1",
+      "eraId": "jo_31",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 32",
+      "nextReelId": "reel-jo32-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_31/videos/jo31_ultima_defesa_reel.mp4",
+      "posterAsset": "assets/media/jo_31/jo31_ultima_defesa_post.jpg",
+      "mediaHint": "Jó assinando um pergaminho com a sua defesa e erguendo-o para o céu, com a porta da sua casa aberta para um viajante ao fundo.",
+      "durationLabel": "0:37",
+      "likes": 761,
+      "caption": "Coloquei a minha vida inteira diante de Deus e pedi: responda-me.",
+      "subtitle": "“Que o Todo-poderoso me responda” — Jó 31.35",
+      "ref": "Jó 31.1–40 · ONBV",
+      "comments": []
+    }
+  ]
+}

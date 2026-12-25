@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "naoAbroMao": {
+      "word": "Nunca abrirei mão da minha justiça",
+      "characterId": "jo",
+      "question": "Você não tinha medo de parecer orgulhoso?",
+      "characterAnswer": "Mentir para agradar os meus amigos seria pior. Eu não dizia que nunca tinha pecado, mas que não havia feito nada que explicasse aquele sofrimento. Isso eu não podia negar.",
+      "appNote": "Desde o começo, Deus chama Jó de 'íntegro' (Jó 1.8; 2.3). A integridade de Jó, que a esposa questiona (2.9), é o que ele se recusa a abandonar (27.5–6).",
+      "ref": "Jó 27.2–6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_27",
+      "title": "Não Abrirei Mão da Minha Justiça",
+      "ref": "Jó 27.1–23",
+      "state": "playable",
+      "description": "Jó jura pela vida de Deus que não mentirá: não dará razão aos amigos e manterá a sua integridade até a morte. Sua consciência está limpa. Ele também reconhece que o perverso não tem esperança quando Deus tira a sua vida.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_27": [
+      {
+        "id": "st-jo27-1",
+        "characterId": "jo",
+        "time": "Um Juramento de Integridade",
+        "image": "assets/media/jo_27/jo27_nao_abro_mao_post.jpg",
+        "mediaHint": "Jó de pé com a mão erguida para o céu, fazendo um juramento solene diante dos três amigos em silêncio.",
+        "ref": "Jó 27.1–23 · ONBV",
+        "caption": "Enquanto eu tiver fôlego e o sopro de Deus estiver no meu nariz, meus lábios não vão falar mentira."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_27": [
+      {
+        "id": "post-jo27-nao-abro-mao",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Um Juramento de Integridade",
+        "ref": "Jó 27.1–23 · ONBV",
+        "badge": "Jó 27 · Uz · A Consciência Limpa",
+        "image": "assets/media/jo_27/jo27_nao_abro_mao_post.jpg",
+        "mediaHint": "Jó de pé com a mão erguida para o céu, fazendo um juramento solene diante dos três amigos em silêncio.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 1099,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nunca darei razão a vocês. Vou afirmar a minha inocência até a morte. "
+          },
+          {
+            "type": "term",
+            "key": "naoAbroMao",
+            "value": "Nunca abrirei mão da minha justiça"
+          },
+          {
+            "type": "text",
+            "value": "; a minha consciência está limpa por toda a minha vida. Mas que esperança tem o perverso quando Deus lhe tira a vida? Deus ouvirá o seu clamor no dia da aflição?"
+          }
+        ],
+        "verse": {
+          "id": "jo-27-1-23",
+          "ref": "Jó 27.1–23",
+          "book": "jo",
+          "chapter": 27,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.27.NVI"
+        },
+        "contextNote": "Jó continua o seu discurso depois que os amigos param de responder (Jó 27.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo27-1",
+      "eraId": "jo_27",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 28",
+      "nextReelId": "reel-jo28-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_27/videos/jo27_nao_abro_mao_reel.mp4",
+      "posterAsset": "assets/media/jo_27/jo27_nao_abro_mao_post.jpg",
+      "mediaHint": "Jó de pé com a mão erguida para o céu, fazendo um juramento solene diante dos três amigos em silêncio.",
+      "durationLabel": "0:33",
+      "likes": 1197,
+      "caption": "Não vou abrir mão da minha integridade até a morte.",
+      "subtitle": "“Nunca abrirei mão da minha justiça” — Jó 27.6",
+      "ref": "Jó 27.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

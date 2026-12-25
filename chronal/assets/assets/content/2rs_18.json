@@ -1,0 +1,146 @@
+{
+  "characters": {
+    "ezequias": {
+      "id": "ezequias",
+      "name": "Ezequias",
+      "handle": "@ezequias.juda",
+      "avatar": "assets/characters/ezequias/avatar.jpg",
+      "sheetAsset": "assets/characters/ezequias/sheet.jpg",
+      "status": "Confio no Senhor",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2rs_18",
+      "bio": "Filho de Acaz, rei de Judá. Derrubei os altares idólatras e despedacei a serpente de bronze que o povo adorava. Quando o exército da Assíria cercou Jerusalém, estendi a carta do inimigo diante do Senhor.",
+      "lineage": "Filho de Acaz · Rei de Judá"
+    },
+    "senaqueribe": {
+      "id": "senaqueribe",
+      "name": "Senaqueribe",
+      "handle": "@senaqueribe.assiria",
+      "avatar": "assets/characters/senaqueribe/avatar.jpg",
+      "sheetAsset": "assets/characters/senaqueribe/sheet.jpg",
+      "status": "O grande rei da Assíria",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2rs_18",
+      "bio": "Rei da Assíria. Tomei todas as cidades fortificadas de Judá e acampei em Láquis. Os deuses das nações não livraram os seus povos da minha mão.",
+      "lineage": "Rei da Assíria · Nínive"
+    }
+  },
+  "terms": {
+    "emQueConfia": {
+      "word": "em que vocês baseiam sua confiança",
+      "characterId": "ezequias",
+      "question": "Por que o comandante assírio falou em hebraico?",
+      "characterAnswer": "Porque não queria só negociar comigo; queria quebrar o ânimo do povo nos muros. Meus oficiais pediram que falasse em aramaico. Ele gritou ainda mais alto. Eu ordenei: não respondam.",
+      "appNote": "O ataque está registrado nos anais de Senaqueribe, que se gaba de ter prendido Ezequias 'como um pássaro na gaiola', mas não diz que tomou Jerusalém. Os relevos de Láquis mostram o cerco da cidade (2 Rs 18.14, 17).",
+      "ref": "2 Rs 18.19–36 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_18",
+      "title": "Em Que Você Baseia sua Confiança?",
+      "ref": "2 Rs 18.1–37",
+      "state": "playable",
+      "description": "Ezequias reina em Judá e confia no Senhor como nenhum outro rei: derruba os altares idólatras e despedaça a serpente de bronze de Moisés. Senaqueribe, rei da Assíria, toma as cidades fortificadas de Judá; Ezequias paga tributo com o ouro do templo. Mesmo assim, o comandante assírio vem de Láquis e zomba em hebraico, junto ao açude superior, da confiança de Jerusalém no Senhor.",
+      "avatars": [
+        "ezequias",
+        "senaqueribe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_18": [
+      {
+        "id": "st-2rs18-1",
+        "characterId": "ezequias",
+        "time": "Açude Superior · Muros de Jerusalém",
+        "image": "assets/media/2rs_18/2rs18_ezequias_confia_post.jpg",
+        "mediaHint": "O comandante assírio gritando ao lado do aqueduto do açude superior, diante do povo em silêncio sobre os muros de Jerusalém e de três oficiais de Ezequias de vestes rasgadas.",
+        "ref": "2 Rs 18.1–37 · ONBV",
+        "caption": "Mandei despedaçar a serpente de bronze que Moisés tinha feito. O povo queimava incenso para ela e a chamava de Neustã."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_18": [
+      {
+        "id": "post-2rs18-ezequias-confia",
+        "type": "image",
+        "characterId": "ezequias",
+        "time": "Açude Superior · Muros de Jerusalém",
+        "ref": "2 Rs 18.1–37 · ONBV",
+        "badge": "2 Reis 18 · Jerusalém · A Ameaça da Assíria",
+        "image": "assets/media/2rs_18/2rs18_ezequias_confia_post.jpg",
+        "mediaHint": "O comandante assírio gritando ao lado do aqueduto do açude superior, diante do povo em silêncio sobre os muros de Jerusalém e de três oficiais de Ezequias de vestes rasgadas.",
+        "featuredCharacters": [
+          "ezequias",
+          "senaqueribe"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Derrubei os altares das colinas e os postes de Aserá. Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "senaqueribe",
+            "value": "@senaqueribe.assiria"
+          },
+          {
+            "type": "text",
+            "value": " tomou as cidades de Judá, paguei o tributo, e ele mandou o seu comandante mesmo assim. Junto ao açude, ele gritou em hebraico para o povo nos muros: "
+          },
+          {
+            "type": "term",
+            "key": "emQueConfia",
+            "value": "em que vocês baseiam sua confiança"
+          },
+          {
+            "type": "text",
+            "value": "? Mandei o povo ficar calado."
+          }
+        ],
+        "verse": {
+          "id": "2rs-18-1-37",
+          "ref": "2 Reis 18.1–37",
+          "book": "2rs",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.18.NVI"
+        },
+        "contextNote": "O povo de Samaria tinha sido levado para a Assíria poucos anos antes (2 Rs 18.9–12), e a mesma ameaça chega agora a Jerusalém.",
+        "comments": [
+          {
+            "characterId": "senaqueribe",
+            "role": "Rei da Assíria",
+            "text": "Que nenhum dos deuses das nações livrou a sua terra da minha mão! Como o Senhor livrará Jerusalém?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs18-1",
+      "eraId": "2rs_18",
+      "seriesTitle": "2 Reis · Ezequias e a Assíria",
+      "nextLabel": "Ir para 2 Rs 19",
+      "nextReelId": "reel-2rs19-1",
+      "characterId": "ezequias",
+      "videoAsset": "assets/media/2rs_18/videos/2rs18_ezequias_confia_reel.mp4",
+      "posterAsset": "assets/media/2rs_18/2rs18_ezequias_confia_post.jpg",
+      "mediaHint": "O comandante assírio gritando ao lado do aqueduto do açude superior, diante do povo em silêncio sobre os muros de Jerusalém e de três oficiais de Ezequias de vestes rasgadas.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "O comandante assírio gritou ao meu povo: em que vocês baseiam sua confiança?",
+      "subtitle": "“Ezequias tinha uma grande confiança no Senhor” — 2 Rs 18.5",
+      "ref": "2 Rs 18.1–37 · ONBV",
+      "comments": []
+    }
+  ]
+}

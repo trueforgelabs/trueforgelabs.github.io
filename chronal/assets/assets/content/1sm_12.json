@@ -1,0 +1,112 @@
+{
+  "characters": {},
+  "terms": {
+    "longeDeMim": {
+      "word": "longe de mim pecar contra o Senhor",
+      "characterId": "samuel",
+      "question": "Por que você disse que deixar de orar pelo povo seria pecado?",
+      "characterAnswer": "Porque o Senhor colocou esse povo diante de mim, mesmo quando eles me rejeitaram ao pedir um rei. Interceder é o meu serviço até o fim. Deixar de orar por eles seria abandonar o que Deus me confiou.",
+      "appNote": "1 Sm 12 marca a transição formal do período dos juízes para a monarquia. Chuva na colheita do trigo (maio–junho) era quase inédita na região.",
+      "ref": "1 Sm 12.17–23 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_12",
+      "title": "O Discurso de Samuel em Gilgal",
+      "ref": "1 Sm 12.1–25",
+      "state": "playable",
+      "description": "Samuel presta contas de sua liderança: não tomou boi nem jumento de ninguém. Relembra a história de Israel, pede um sinal, e o Senhor manda trovões e chuva na colheita do trigo. O povo reconhece o pecado de pedir um rei; Samuel promete não deixar de orar por eles.",
+      "avatars": [
+        "samuel",
+        "saul",
+        "anciaos_israel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_12": [
+      {
+        "id": "st-1sm12-1",
+        "characterId": "samuel",
+        "time": "Gilgal · Tempo da Colheita do Trigo",
+        "image": "assets/media/1sm_12/1sm12_despedida_samuel_post.jpg",
+        "mediaHint": "Samuel idoso de braços abertos diante do povo em Gilgal, enquanto nuvens de tempestade e raios irrompem sobre os campos de trigo maduro.",
+        "ref": "1 Sm 12.1–25 · ONBV",
+        "caption": "Estou velho e de cabelos brancos. Diante do Senhor e do seu ungido, perguntei: de quem tomei um boi? Quem enganei? Ninguém pôde me acusar de nada."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_12": [
+      {
+        "id": "post-1sm12-despedida-samuel",
+        "type": "image",
+        "characterId": "samuel",
+        "time": "Gilgal · Tempo da Colheita do Trigo",
+        "ref": "1 Sm 12.1–25 · ONBV",
+        "badge": "1 Samuel 12 · Gilgal · Prestação de Contas",
+        "image": "assets/media/1sm_12/1sm12_despedida_samuel_post.jpg",
+        "mediaHint": "Samuel idoso de braços abertos diante do povo em Gilgal, enquanto nuvens de tempestade e raios irrompem sobre os campos de trigo maduro.",
+        "featuredCharacters": [
+          "samuel",
+          "anciaos_israel",
+          "saul"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pedi ao Senhor, e Ele trovejou em plena colheita do trigo. O povo tremeu e me pediu: ore por nós! Respondi: "
+          },
+          {
+            "type": "term",
+            "key": "longeDeMim",
+            "value": "longe de mim pecar contra o Senhor"
+          },
+          {
+            "type": "text",
+            "value": " de deixar de orar por vocês. Temam o Senhor, sirvam-no de todo o coração — e lembrem-se das grandes coisas que Ele fez."
+          }
+        ],
+        "verse": {
+          "id": "1sm-12-1-25",
+          "ref": "1 Samuel 12.1–25",
+          "book": "1sm",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.12.NVI"
+        },
+        "contextNote": "Samuel lista os libertadores Jerubaal (Gideão), Baraque, Jefté e ele próprio (1 Sm 12.11), costurando a história de Juízes ao novo reinado.",
+        "comments": [
+          {
+            "characterId": "anciaos_israel",
+            "role": "Povo de Israel",
+            "text": "Ore ao Senhor, o seu Deus, por nós, para que não morramos! Ao pedir um rei, acrescentamos mais um mal a todos os nossos pecados."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm12-1",
+      "eraId": "1sm_12",
+      "seriesTitle": "1 Samuel · Saul, o Primeiro Rei",
+      "nextLabel": "Ir para 1 Sm 13",
+      "nextReelId": "reel-1sm13-1",
+      "characterId": "samuel",
+      "videoAsset": "assets/media/1sm_12/videos/1sm12_despedida_samuel_reel.mp4",
+      "posterAsset": "assets/media/1sm_12/1sm12_despedida_samuel_post.jpg",
+      "mediaHint": "Samuel idoso de braços abertos diante do povo em Gilgal, enquanto nuvens de tempestade e raios irrompem sobre os campos de trigo maduro.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Nunca vou deixar de orar por vocês. Temam o Senhor e sirvam-no de todo o coração.",
+      "subtitle": "“Confiem no Senhor e adorem a ele de todo o coração” — 1 Sm 12.24",
+      "ref": "1 Sm 12.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

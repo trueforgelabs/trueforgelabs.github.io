@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "proverbios5": {
+      "word": "Seja bendita a sua casa e alegre-se com a mulher da sua mocidade",
+      "characterId": "salomao",
+      "question": "Você, com tantas esposas, dava esse conselho?",
+      "characterAnswer": "Dava. E as minhas muitas mulheres desviaram o meu coração na velhice. Eu sei, melhor que ninguém, o preço de não seguir este conselho.",
+      "appNote": "Salomão teve setecentas esposas e trezentas concubinas, e elas desviaram o seu coração para outros deuses (1 Rs 11.3–4).",
+      "ref": "Pv 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_05",
+      "title": "A Mulher da Sua Mocidade",
+      "ref": "Pv 5.1–23",
+      "state": "playable",
+      "description": "O pai adverte contra a mulher adúltera: os seus lábios são doces, mas o fim é amargo como veneno. Quem a segue perde a honra, os bens e a saúde. Ele aconselha o filho a beber da própria fonte e a se alegrar com a esposa da sua juventude, porque Deus vê todos os caminhos.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_05": [
+      {
+        "id": "st-pv05-1",
+        "characterId": "salomao",
+        "time": "Um Aviso Sério",
+        "image": "assets/media/pv_05/pv05_proverbios_5_post.jpg",
+        "mediaHint": "Uma fonte de água limpa no quintal de uma casa com um casal feliz, e ao longe uma estrada escura para uma casa com portas abertas.",
+        "ref": "Pv 5.1–23 · ONBV",
+        "caption": "Meu filho, ouça os meus conselhos. Escute a voz da experiência."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_05": [
+      {
+        "id": "post-pv05-proverbios-5",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Um Aviso Sério",
+        "ref": "Pv 5.1–23 · ONBV",
+        "badge": "Provérbios 5 · Jerusalém · Beba da Sua Fonte",
+        "image": "assets/media/pv_05/pv05_proverbios_5_post.jpg",
+        "mediaHint": "Uma fonte de água limpa no quintal de uma casa com um casal feliz, e ao longe uma estrada escura para uma casa com portas abertas.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os lábios da mulher adúltera são doces como mel, mas o fim é amargo. Eu aviso: fique longe da porta da casa dela. Beba água da sua própria fonte. "
+          },
+          {
+            "type": "term",
+            "key": "proverbios5",
+            "value": "Seja bendita a sua casa e alegre-se com a mulher da sua mocidade"
+          },
+          {
+            "type": "text",
+            "value": ". Os caminhos do homem estão diante dos olhos do Senhor."
+          }
+        ],
+        "verse": {
+          "id": "pv-05-1-23",
+          "ref": "Provérbios 5.1–23",
+          "book": "pv",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.5.NVI"
+        },
+        "contextNote": "O pai lembra que o Senhor examina todos os passos do homem (Pv 5.21).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv05-1",
+      "eraId": "pv_05",
+      "seriesTitle": "Provérbios · O Pai e a Sabedoria",
+      "nextLabel": "Ir para Pv 6",
+      "nextReelId": "reel-pv06-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/pv_05/videos/pv05_proverbios_5_reel.mp4",
+      "posterAsset": "assets/media/pv_05/pv05_proverbios_5_post.jpg",
+      "mediaHint": "Uma fonte de água limpa no quintal de uma casa com um casal feliz, e ao longe uma estrada escura para uma casa com portas abertas.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Alegre-se com a esposa da sua juventude. Eu dei o conselho e paguei o preço de não seguir.",
+      "subtitle": "“Seja bendita a sua casa e alegre-se com a mulher da sua mocidade” — Pv 5.18",
+      "ref": "Pv 5.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

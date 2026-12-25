@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "naoFaltouNada": {
+      "word": "durante estes quarenta anos nada lhes faltou",
+      "characterId": "moises",
+      "question": "Como um povo tão grande sobreviveu trinta e oito anos contornando desertos e montanhas sem saquear seus vizinhos?",
+      "characterAnswer": "Porque o Senhor conhece cada passo nosso no grande deserto! Mesmo nos anos de disciplina depois de Cades, Ele não retirou a sua bênção das nossas mãos: tivemos sustento, água e provisão para comprar comida com prata quando cruzamos a fronteira dos nossos parentes.",
+      "appNote": "Dt 2.5–19 revela que Deus governa as fronteiras de todas as nações — inclusive Edom (descendentes de Esaú), Moabe e Amom (descendentes de Ló) — proibindo Israel de invadir suas terras.",
+      "ref": "Dt 2.4–9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_02",
+      "title": "Respeito aos Irmãos e Vitória sobre Siom",
+      "ref": "Dt 2.1–37",
+      "state": "playable",
+      "description": "Moisés recorda os trinta e oito anos rodeando Seir, a ordem de respeitar as terras de Edom, Moabe e Amom, e a vitória decisiva sobre o rei Siom em Hesbom.",
+      "avatars": [
+        "moises",
+        "anciaos_israel",
+        "josue",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_02": [
+      {
+        "id": "st-dt02-1",
+        "characterId": "moises",
+        "time": "Ribeiro de Zerede e Arnom · Memória",
+        "image": "assets/media/dt_02/dt02_arnom_siom_post.jpg",
+        "mediaHint": "Desfiladeiro majestoso do vale do Arnom sob luz de fim de tarde, com as colunas organizadas de Israel marchando em paz pelas fronteiras de Edom e Moabe até a fronteira de Hesbom.",
+        "ref": "Dt 2.1–37 · ONBV",
+        "caption": "O Senhor não nos mandou conquistar tudo pelo caminho: Ele nos ensinou a respeitar a herança de Edom, Moabe e Amom — e pagamos cada pão e cada gole de água que compramos!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_02": [
+      {
+        "id": "post-dt02-fronteiras-siom",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Vale do Arnom · Fronteira de Hesbom",
+        "ref": "Dt 2.1–37 · ONBV",
+        "badge": "Deuteronômio 2 · Fronteiras & Siom",
+        "image": "assets/media/dt_02/dt02_arnom_siom_post.jpg",
+        "mediaHint": "Acampamento israelita nas escarpas do ribeiro de Arnom enquanto mensageiros de paz retornam de Hesbom trazendo a recusa hostil do rei Siom.",
+        "featuredCharacters": [
+          "moises",
+          "josue",
+          "anciaos_israel"
+        ],
+        "likes": 782,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Por trinta e oito anos caminhamos até cruzar o ribeiro de Zerede, e "
+          },
+          {
+            "type": "term",
+            "key": "naoFaltouNada",
+            "value": "durante estes quarenta anos nada lhes faltou"
+          },
+          {
+            "type": "text",
+            "value": ". Respeitamos as terras dos filhos de Esaú em Seir e dos filhos de Ló em Moabe e Amom. Até ao rei Siom de Hesbom eu enviei mensageiros oferecendo paz e passagem pela estrada real — mas ele saiu armado contra nós em Jaza, e o Senhor o entregou nas nossas mãos sem deixar uma cidade sequer invencível!"
+          }
+        ],
+        "verse": {
+          "id": "dt-02-1-37",
+          "ref": "Deuteronômio 2.1–37",
+          "book": "dt",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.2.NVI"
+        },
+        "contextNote": "O contraste entre a passagem pacífica por Edom/Moabe/Amom e o ataque de Siom demonstra a fidelidade de Israel aos limites morais estabelecidos por Deus.",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "Sucessor de Moisés",
+            "text": "A vitória em Jaza acendeu uma certeza no coração desta nova geração: nenhuma muralha é alta demais quando o Senhor caminha à nossa frente.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt02-1",
+      "eraId": "dt_02",
+      "seriesTitle": "Quarenta Anos · Nada Nos Faltou",
+      "nextLabel": "Ir para Dt 3",
+      "nextReelId": "reel-dt03-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_02/videos/dt02_arnom_reel.mp4",
+      "posterAsset": "assets/media/dt_02/dt02_arnom_siom_post.jpg",
+      "mediaHint": "Travessia solene do vale do ribeiro de Arnom ao entardecer com nuvens douradas sobre as colinas de Moabe.",
+      "durationLabel": "0:28",
+      "likes": 754,
+      "caption": "Aprendemos a respeitar as fronteiras dos nossos irmãos — e vimos que, quando nos atacam, o próprio Deus luta por nós!",
+      "subtitle": "“Estes quarenta anos o Senhor esteve contigo; nada te faltou.” — Dt 2.7",
+      "ref": "Dt 2.1–37 · ONBV",
+      "comments": []
+    }
+  ]
+}

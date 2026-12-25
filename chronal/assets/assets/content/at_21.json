@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "atos21": {
+      "word": "eu estou pronto não somente a ser preso em Jerusalém, mas também a morrer por causa do Senhor Jesus",
+      "characterId": "filipe_evangelista",
+      "question": "Por que os amigos desistiram de impedir Paulo?",
+      "characterAnswer": "Porque ninguém mudava a decisão dele. Eu vi todos pararem de insistir e dizerem: seja feita a vontade do Senhor.",
+      "appNote": "Filipe era um dos sete escolhidos em Jerusalém (6.5; 21.8). As suas quatro filhas tinham o dom da profecia (21.9).",
+      "ref": "At 21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_21",
+      "title": "Pronto para Morrer",
+      "ref": "At 21.1–40",
+      "state": "playable",
+      "description": "A caminho de Jerusalém, Paulo fica em Cesareia na casa de Filipe, que tem quatro filhas que profetizam. O profeta Ágabo amarra os próprios pés e mãos com o cinto de Paulo: assim ele será amarrado em Jerusalém. Todos suplicam que ele não vá, mas Paulo está pronto até para morrer pelo Senhor Jesus. Em Jerusalém, Tiago e os presbíteros o recebem. Dias depois, judeus da Ásia o acusam no templo, a cidade se alvoroça, e o comandante romano o prende com duas correntes; Paulo pede para falar ao povo.",
+      "avatars": [
+        "filipe_evangelista",
+        "paulo",
+        "tiago_irmao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_21": [
+      {
+        "id": "st-at21-1",
+        "characterId": "filipe_evangelista",
+        "time": "Em Cesareia",
+        "image": "assets/media/at_21/at21_atos_21_post.jpg",
+        "mediaHint": "Um profeta idoso amarrando os próprios pés com um cinto de couro numa sala, enquanto amigos olham para um viajante com lágrimas nos olhos.",
+        "ref": "At 21.1–40 · ONBV",
+        "caption": "Eu recebi Paulo na minha casa em Cesareia."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_21": [
+      {
+        "id": "post-at21-atos-21",
+        "type": "image",
+        "characterId": "filipe_evangelista",
+        "time": "Em Cesareia",
+        "ref": "At 21.1–40 · ONBV",
+        "badge": "Atos 21 · Cesareia · O Cinto de Paulo",
+        "image": "assets/media/at_21/at21_atos_21_post.jpg",
+        "mediaHint": "Um profeta idoso amarrando os próprios pés com um cinto de couro numa sala, enquanto amigos olham para um viajante com lágrimas nos olhos.",
+        "featuredCharacters": [
+          "filipe_evangelista"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ágabo amarrou os próprios pés e mãos com o cinto de Paulo. Nós choramos e pedimos que ele não fosse. Ele respondeu: "
+          },
+          {
+            "type": "term",
+            "key": "atos21",
+            "value": "eu estou pronto não somente a ser preso em Jerusalém, mas também a morrer por causa do Senhor Jesus"
+          }
+        ],
+        "verse": {
+          "id": "at-21-1-40",
+          "ref": "Atos 21.1–40",
+          "book": "at",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.21.NVI"
+        },
+        "contextNote": "Em Jerusalém, Paulo é arrastado para fora do templo e salvo da multidão pelo comandante romano (21.30–33).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at21-1",
+      "eraId": "at_21",
+      "seriesTitle": "Atos · A Caminho de Roma",
+      "nextLabel": "Ir para At 22",
+      "nextReelId": "reel-at22-1",
+      "characterId": "filipe_evangelista",
+      "videoAsset": "assets/media/at_21/videos/at21_atos_21_reel.mp4",
+      "posterAsset": "assets/media/at_21/at21_atos_21_post.jpg",
+      "mediaHint": "Um profeta idoso amarrando os próprios pés com um cinto de couro numa sala, enquanto amigos olham para um viajante com lágrimas nos olhos.",
+      "durationLabel": "0:35",
+      "likes": 951,
+      "caption": "Eu ouvi: Seja feita a vontade do Senhor.",
+      "subtitle": "“Seja feita a vontade do Senhor” — At 21.14",
+      "ref": "At 21.1–40 · ONBV",
+      "comments": []
+    }
+  ]
+}

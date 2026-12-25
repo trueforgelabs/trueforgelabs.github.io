@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo96": {
+      "word": "Cantem ao Senhor uma nova canção",
+      "characterId": "criacao",
+      "question": "Por que a criação se alegra com o julgamento?",
+      "characterAnswer": "Porque o julgamento de Deus põe tudo no lugar certo. Para a terra cansada de injustiça, a chegada do Juiz justo é motivo de festa.",
+      "appNote": "O Sl 96 aparece quase inteiro no cântico de Davi quando a arca chegou a Jerusalém (1 Cr 16.23–33).",
+      "ref": "Sl 96 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_96",
+      "title": "Cantem às Nações",
+      "ref": "Sl 96.1–13",
+      "state": "playable",
+      "description": "Toda a terra é chamada a cantar um cântico novo e a anunciar a glória do Senhor entre as nações. Os deuses dos povos são ídolos, mas o Senhor fez os céus. Os campos, as árvores e o mar se alegram, porque ele vem julgar a terra com justiça.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_96": [
+      {
+        "id": "st-sl96-1",
+        "characterId": "criacao",
+        "time": "A Terra Inteira Canta",
+        "image": "assets/media/sl_96/sl96_salmo_96_post.jpg",
+        "mediaHint": "Pessoas de muitas nações cantando juntas, enquanto árvores balançam, o mar se agita em festa e os campos se enchem de flores.",
+        "ref": "Sl 96.1–13 · ONBV",
+        "caption": "O salmista convida: cantem ao Senhor um cântico novo, toda a terra!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_96": [
+      {
+        "id": "post-sl96-salmo-96",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "A Terra Inteira Canta",
+        "ref": "Sl 96.1–13 · ONBV",
+        "badge": "Salmos 96 · Salmo · Ele Vem Julgar",
+        "image": "assets/media/sl_96/sl96_salmo_96_post.jpg",
+        "mediaHint": "Pessoas de muitas nações cantando juntas, enquanto árvores balançam, o mar se agita em festa e os campos se enchem de flores.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 1252,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo96",
+            "value": "Cantem ao Senhor uma nova canção"
+          },
+          {
+            "type": "text",
+            "value": "! Anunciem a sua glória entre as nações. Os deuses dos povos são ídolos, mas o Senhor fez os céus. Que as árvores da floresta cantem de alegria, porque ele vem julgar a terra com justiça."
+          }
+        ],
+        "verse": {
+          "id": "sl-96-1-13",
+          "ref": "Salmos 96.1–13",
+          "book": "sl",
+          "chapter": 96,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.96.NVI"
+        },
+        "contextNote": "O salmista manda anunciar às nações: o Senhor é o Rei da terra (Sl 96.10).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl96-1",
+      "eraId": "sl_96",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 97",
+      "nextReelId": "reel-sl97-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_96/videos/sl96_salmo_96_reel.mp4",
+      "posterAsset": "assets/media/sl_96/sl96_salmo_96_post.jpg",
+      "mediaHint": "Pessoas de muitas nações cantando juntas, enquanto árvores balançam, o mar se agita em festa e os campos se enchem de flores.",
+      "durationLabel": "0:30",
+      "likes": 1026,
+      "caption": "Cantem um cântico novo: até as árvores se alegram, porque o Senhor vem.",
+      "subtitle": "“Cantem ao Senhor uma nova canção” — Sl 96.1",
+      "ref": "Sl 96.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

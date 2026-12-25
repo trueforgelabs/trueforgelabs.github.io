@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo52": {
+      "word": "Mas eu viverei por muito tempo ainda, protegido pelo Senhor",
+      "characterId": "davi",
+      "question": "O que aconteceu em Nobe?",
+      "characterAnswer": "Eu passei por lá fugindo de Saul, e o sacerdote me ajudou. Doegue contou tudo, e depois matou oitenta e cinco sacerdotes por ordem de Saul. Eu carreguei essa dor.",
+      "appNote": "1 Sm 21.1–9 e 22.9–19 contam a visita de Davi a Nobe e o massacre feito por Doegue. Só Abiatar escapou e fugiu para Davi.",
+      "ref": "Sl 52 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_52",
+      "title": "A Oliveira na Casa de Deus",
+      "ref": "Sl 52.1–9",
+      "state": "playable",
+      "description": "Davi denuncia Doegue, o edomita, que o delatou a Saul e depois matou os sacerdotes de Nobe. A língua dele é como navalha afiada. Deus o derrubará. Mas Davi se vê como uma oliveira verde na casa de Deus, confiando no seu amor para sempre.",
+      "avatars": [
+        "davi",
+        "saul"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_52": [
+      {
+        "id": "st-sl52-1",
+        "characterId": "davi",
+        "time": "Depois do Massacre de Nobe",
+        "image": "assets/media/sl_52/sl52_salmo_52_post.jpg",
+        "mediaHint": "Uma oliveira verde e carregada no pátio do santuário, enquanto ao longe um homem de olhar frio se afasta com uma espada manchada.",
+        "ref": "Sl 52.1–9 · ONBV",
+        "caption": "Doegue viu quando eu fui à casa do sacerdote Abimeleque, e correu contar a Saul."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_52": [
+      {
+        "id": "post-sl52-salmo-52",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Depois do Massacre de Nobe",
+        "ref": "Sl 52.1–9 · ONBV",
+        "badge": "Salmos 52 · Salmo de Davi · A Língua como Navalha",
+        "image": "assets/media/sl_52/sl52_salmo_52_post.jpg",
+        "mediaHint": "Uma oliveira verde e carregada no pátio do santuário, enquanto ao longe um homem de olhar frio se afasta com uma espada manchada.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 824,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Por que você se orgulha do mal, homem poderoso? A sua língua é como navalha afiada. Deus vai arrancá-lo da terra. "
+          },
+          {
+            "type": "term",
+            "key": "salmo52",
+            "value": "Mas eu viverei por muito tempo ainda, protegido pelo Senhor"
+          },
+          {
+            "type": "text",
+            "value": ", como uma oliveira que floresce na casa de Deus."
+          }
+        ],
+        "verse": {
+          "id": "sl-52-1-9",
+          "ref": "Salmos 52.1–9",
+          "book": "sl",
+          "chapter": 52,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.52.NVI"
+        },
+        "contextNote": "O título diz que o salmo foi escrito quando o edomita Doegue contou a Saul que Davi tinha ido à casa de Abimeleque.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl52-1",
+      "eraId": "sl_52",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 53",
+      "nextReelId": "reel-sl53-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_52/videos/sl52_salmo_52_reel.mp4",
+      "posterAsset": "assets/media/sl_52/sl52_salmo_52_post.jpg",
+      "mediaHint": "Uma oliveira verde e carregada no pátio do santuário, enquanto ao longe um homem de olhar frio se afasta com uma espada manchada.",
+      "durationLabel": "0:34",
+      "likes": 1022,
+      "caption": "Doegue confiou na sua força. Eu confio no amor de Deus, como uma oliveira na casa dele.",
+      "subtitle": "“Mas eu viverei por muito tempo ainda, protegido pelo Senhor” — Sl 52.8",
+      "ref": "Sl 52.1–9 · ONBV",
+      "comments": []
+    }
+  ]
+}

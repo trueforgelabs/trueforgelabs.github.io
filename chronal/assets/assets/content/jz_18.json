@@ -1,0 +1,109 @@
+{
+  "characters": {},
+  "terms": {
+    "lais": {
+      "word": "Laís",
+      "characterId": "mica",
+      "question": "O que aconteceu com a cidade para onde os homens de Dã foram?",
+      "characterAnswer": "Laís era tranquila e segura, longe de Sidom e sem aliança com ninguém. Os danitas a atacaram, queimaram e reconstruíram com o nome do antepassado deles, Dã. E instalaram lá a imagem que tinham tirado de mim.",
+      "appNote": "Laís ficava no extremo norte, nas nascentes do Jordão. A cidade de Dã se tornará mais tarde um centro de culto idólatra com o bezerro de ouro de Jeroboão (1 Rs 12.29).",
+      "ref": "Jz 18.7, 27–29 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_18",
+      "title": "Dã Conquista Laís",
+      "ref": "Jz 18.1–31",
+      "state": "playable",
+      "description": "A tribo de Dã envia espias, que passam pela casa de Mica. Seiscentos guerreiros voltam, levam os ídolos e o levita de Mica e atacam Laís, uma cidade tranquila e isolada, renomeando-a Dã e instalando ali o culto às imagens.",
+      "avatars": [
+        "mica",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_18": [
+      {
+        "id": "st-jz18-1",
+        "characterId": "mica",
+        "time": "Estrada de Laís · Ao Norte",
+        "image": "assets/media/jz_18/jz18_da_lais_post.jpg",
+        "mediaHint": "Seiscentos guerreiros danitas marchando para o norte carregando ídolos e um éfode, com o jovem levita entre eles, enquanto Mica corre atrás gritando na estrada empoeirada.",
+        "ref": "Jz 18.1–31 · ONBV",
+        "caption": "Seiscentos homens armados de Dã pararam diante da minha porta. Enquanto conversavam no portão, levaram a minha imagem, o éfode, os ídolos — e até o meu sacerdote foi com eles, feliz!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_18": [
+      {
+        "id": "post-jz18-da-lais",
+        "type": "image",
+        "characterId": "mica",
+        "time": "Estrada de Laís · Ao Norte",
+        "ref": "Jz 18.1–31 · ONBV",
+        "badge": "Juízes 18 · Migração de Dã · Os Deuses Roubados",
+        "image": "assets/media/jz_18/jz18_da_lais_post.jpg",
+        "mediaHint": "Seiscentos guerreiros danitas marchando para o norte carregando ídolos e um éfode, com o jovem levita entre eles, enquanto Mica corre atrás gritando na estrada empoeirada.",
+        "featuredCharacters": [
+          "mica"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Corri atrás deles gritando: vocês levaram os deuses que eu fiz e o meu sacerdote! O que mais me resta? Responderam que, se eu insistisse, homens furiosos me atacariam. Voltei para casa de mãos vazias. Eles seguiram para "
+          },
+          {
+            "type": "term",
+            "key": "lais",
+            "value": "Laís"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jz-18-1-31",
+          "ref": "Juízes 18.1–31",
+          "book": "jz",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.18.NVI"
+        },
+        "contextNote": "O sacerdote de Dã é identificado como Jônatas, neto de Moisés (Jz 18.30; muitos manuscritos trazem 'Manassés' para poupar o nome de Moisés), indicando como a apostasia chegou cedo à família do legislador.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "Os danitas mantiveram a imagem de Mica durante todo o tempo em que a casa de Deus esteve em Siló."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz18-1",
+      "eraId": "jz_18",
+      "seriesTitle": "Tempo dos Juízes · Quando Não Havia Rei",
+      "nextLabel": "Ir para Jz 19",
+      "nextReelId": "reel-jz19-1",
+      "characterId": "mica",
+      "videoAsset": "assets/media/jz_18/videos/jz18_da_lais_reel.mp4",
+      "posterAsset": "assets/media/jz_18/jz18_da_lais_post.jpg",
+      "mediaHint": "Seiscentos guerreiros danitas marchando para o norte carregando ídolos e um éfode, com o jovem levita entre eles, enquanto Mica corre atrás gritando na estrada empoeirada.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "A tribo de Dã roubou deuses feitos à mão e conquistou uma cidade que vivia em paz.",
+      "subtitle": "“Israel não tinha rei naquela época” — Jz 18.1",
+      "ref": "Jz 18.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "characters": {},
+  "terms": {
+    "fiadorBenjamim": {
+      "word": "“Eu mesmo serei fiador dele”",
+      "characterId": "juda",
+      "question": "Qual a diferença entre a oferta de Rúben em Gn 42 e a de Judá em Gn 43?",
+      "characterAnswer": "Rúben ofereceu a vida dos próprios filhos — algo que nosso pai jamais aceitaria. Eu coloquei a MINHA própria vida e a minha culpa eterna como garantia por Benjamim! O homem que um dia propôs vender José agora assume a responsabilidade inteira pelo caçula.",
+      "appNote": "A postura madura e abnegada de Judá em Gn 43.8–9 marca o fruto visível de sua transformação iniciada em Gn 38 — e convence finalmente o coração temeroso de Jacó!",
+      "ref": "Gn 43.8–14 · ONBV"
+    },
+    "porcaoCincoVezes": {
+      "word": "cinco vezes maior",
+      "characterId": "jose",
+      "question": "Por que José mandou servir a Benjamim uma porção cinco vezes maior no banquete?",
+      "characterAnswer": "Foi o meu grande teste de ciúme! Há vinte anos meus irmãos odiaram o favoritismo da minha túnica colorida. Eu precisava ver se, ao verem o outro filho de Raquel receber honra cinco vezes maior à mesa, eles ainda sentiriam inveja — ou se celebrariam juntos em paz!",
+      "appNote": "Além do teste brilhante da porção quíntupla, José também os assenta na ordem exata de nascimento (do primogênito ao caçula, v. 33) — deixando todos maravilhados e perplexos!",
+      "ref": "Gn 43.31–34 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_43",
+      "title": "Benjamim no Egito · O Banquete na Casa de José",
+      "ref": "Gn 43.1–34",
+      "state": "playable",
+      "description": "Quando o trigo acaba, Judá se coloca como fiador de Benjamim; no Egito, José se emociona ao rever o caçula e testa o coração dos irmãos num banquete surpreendente.",
+      "avatars": [
+        "juda",
+        "jaco",
+        "benjamim",
+        "jose",
+        "simeao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_43": [
+      {
+        "id": "st-gn43-1",
+        "characterId": "juda",
+        "time": "Canaã · Palavra de honra",
+        "image": "assets/media/gn_43/gn43_juda_fiador_post.jpg",
+        "mediaHint": "Entrada da tenda em Canaã: Judá (aparência canônica, firme e sincero) colocando a mão no ombro de Benjamim (aparência canônica) enquanto convence o pai Jacó (aparência canônica) a confiar o caçula aos seus cuidados.",
+        "ref": "Gn 43.1–14 · ONBV",
+        "caption": "O trigo acabou e a fome aperta. Prometi ao meu pai: “Eu mesmo serei fiador de Benjamim; se eu não o trouxer de volta, levarei a culpa diante do senhor para o resto da vida.”"
+      },
+      {
+        "id": "st-gn43-2",
+        "characterId": "jose",
+        "time": "Casa de José · Emoção ao ver Benjamim",
+        "image": "assets/media/gn_43/gn43_banquete_jose_post.jpg",
+        "mediaHint": "Salão elegante da casa de José no Egito: mesa farta de banquete onde os onze irmãos sentam em ordem exata de idade maravilhados, enquanto Benjamim (aparência canônica) recebe uma bandeja generosa e José (aparência canônica) os observa com ternura contida.",
+        "ref": "Gn 43.26–34 · ONBV",
+        "caption": "Quando vi meu irmãozinho Benjamim, filho da minha própria mãe Raquel, meu coração transbordou! Corri para o meu quarto para chorar antes de voltar e servir o banquete."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_43": [
+      {
+        "id": "post-gn43-juda-fiador",
+        "type": "image",
+        "characterId": "juda",
+        "time": "Canaã · “Envie o menino comigo”",
+        "ref": "Gn 43.1–15 · ONBV",
+        "badge": "Diálogo · Parte 1/3 · O novo Judá",
+        "image": "assets/media/gn_43/gn43_juda_fiador_post.jpg",
+        "mediaHint": "Tenda de Israel em Canaã: Jacó idoso (aparência canônica) ouvindo com emoção a promessa solene de Judá (aparência canônica) enquanto os irmãos preparam presentes de bálsamo, mel, pistache, amêndoas e prata em dobro.",
+        "featuredCharacters": [
+          "juda",
+          "jaco",
+          "benjamim"
+        ],
+        "likes": 782,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A fome apertou em Canaã e "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " finalmente confiou "
+          },
+          {
+            "type": "mention",
+            "characterId": "benjamim",
+            "value": "@benjamim"
+          },
+          {
+            "type": "text",
+            "value": " a mim quando declarei: "
+          },
+          {
+            "type": "term",
+            "key": "fiadorBenjamim",
+            "value": "“Eu mesmo serei fiador dele”"
+          },
+          {
+            "type": "text",
+            "value": ". Partimos de volta ao Egito com prata em dobro e presentes, entregues à misericórdia do "
+          },
+          {
+            "type": "term",
+            "key": "elShaddai",
+            "value": "Deus Todo-Poderoso"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-43-1-15",
+          "ref": "Gênesis 43.1–15",
+          "book": "gn",
+          "chapter": 43,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.43.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare na entrega espiritual de Jacó no v. 14 (“se eu ficar sem filhos, que fique”): quando Jacó finalmente solta o controle e entrega Benjamim ao Todo-Poderoso, Deus começa a devolver tudo o que ele julgava perdido!",
+        "comments": [
+          {
+            "characterId": "juda",
+            "role": "Firmeza e verdade (Gn 43.3–5, 8–9)",
+            "text": "Meu pai, aquele homem nos advertiu solenemente que nem veríamos o rosto dele sem o nosso irmão mais novo! Envie Benjamim comigo para que vivamos e não morramos de fome. Eu mesmo serei fiador dele; de mim o senhor o cobrará!",
+            "replies": [
+              {
+                "characterId": "jaco",
+                "role": "Entrega a El Shaddai (Gn 43.11–14)",
+                "text": "Se precisa ser assim, levem dos melhores frutos desta terra — bálsamo, mel, especiarias, mirra, pistache e amêndoas —, levem prata em dobro para devolver o que veio nos sacos e levem o seu irmão. Que o Deus Todo-Poderoso lhes conceda misericórdia diante daquele homem!"
+              },
+              {
+                "characterId": "jaco",
+                "role": "Rendição final (Gn 43.14)",
+                "text": "Quanto a mim, se eu tiver de ficar sem filhos, que fique... Vão em paz sob a graça do Todo-Poderoso."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn43-paz-casa-jose",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Residência de José · “Deus seja gracioso, meu filho”",
+        "ref": "Gn 43.16–30 · ONBV",
+        "badge": "Gênesis 43 · Parte 2/3 · Rever Benjamim",
+        "image": "assets/media/gn_43/gn43_reencontro_benjamim_post.jpg",
+        "mediaHint": "Pátio ensolarado da casa de José no Egito: Simeão liberto reunido aos irmãos enquanto José (aparência canônica) olha com profunda ternura e olhos marejados para o irmão caçula Benjamim (aparência canônica).",
+        "featuredCharacters": [
+          "jose",
+          "benjamim",
+          "simeao",
+          "juda"
+        ],
+        "likes": 974,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando meu mordomo os levou para minha casa e libertou "
+          },
+          {
+            "type": "mention",
+            "characterId": "simeao",
+            "value": "@simeao"
+          },
+          {
+            "type": "text",
+            "value": ", eles temeram ser escravizados por causa da prata devolvida — mas meu mordomo os tranquilizou: “Paz seja com vocês! O Deus de vocês pôs esse tesouro nos sacos.” Depois entrei, perguntei se nosso pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " ainda vivia e, ao olhar para "
+          },
+          {
+            "type": "mention",
+            "characterId": "benjamim",
+            "value": "@benjamim"
+          },
+          {
+            "type": "text",
+            "value": ", abençoei-o e precisei correr ao meu quarto para chorar!"
+          }
+        ],
+        "verse": {
+          "id": "gn-43-16-30",
+          "ref": "Gênesis 43.16–30",
+          "book": "gn",
+          "chapter": 43,
+          "fromVerse": 16,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.43.NVI"
+        },
+        "contextNote": "É a segunda vez que José chora escondido (Gn 42.24 e 43.30). Apesar da postura firme do teste, seu coração não guarda rancor algum — transborda de amor pela família.",
+        "comments": []
+      },
+      {
+        "id": "post-gn43-banquete-porcao",
+        "type": "image",
+        "characterId": "benjamim",
+        "time": "Casa de José · O banquete misterioso",
+        "ref": "Gn 43.31–34 · ONBV",
+        "badge": "Gênesis 43 · Parte 3/3 · Cinco vezes maior",
+        "image": "assets/media/gn_43/gn43_banquete_jose_post.jpg",
+        "mediaHint": "Banquete luminoso no salão egípcio: os onze irmãos sentados em fila exatamente da maior para a menor idade olhando espantados uns para os outros, enquanto Benjamim (aparência canônica) sorri diante de uma porção cinco vezes maior servida da mesa de José.",
+        "featuredCharacters": [
+          "benjamim",
+          "jose",
+          "juda",
+          "simeao"
+        ],
+        "likes": 826,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ficamos todos de boca aberta no banquete: o governador mandou nos assentar na ordem exata de nascimento — do mais velho até mim — e da própria mesa dele me serviu uma porção "
+          },
+          {
+            "type": "term",
+            "key": "porcaoCincoVezes",
+            "value": "cinco vezes maior"
+          },
+          {
+            "type": "text",
+            "value": " do que a dos outros! E o mais lindo: nenhum dos meus irmãos demonstrou ciúme — celebramos e nos alegramos juntos!"
+          }
+        ],
+        "verse": {
+          "id": "gn-43-31-34",
+          "ref": "Gênesis 43.31–34",
+          "book": "gn",
+          "chapter": 43,
+          "fromVerse": 31,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.43.NVI"
+        },
+        "contextNote": "A probabilidade matemática de acertar aleatoriamente a ordem exata de nascimento de 11 irmãos é de 1 em quase 40 milhões! Eles passaram no teste do ciúme — falta agora o teste definitivo da lealdade em Gn 44!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn43-1",
+      "eraId": "gn_43",
+      "seriesTitle": "Banquete no Egito · Ordem Exata e Porção Quíntupla",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn43-1",
+      "characterId": "jose",
+      "videoAsset": "assets/media/gn_43/videos/gn43_banquete_jose.mp4",
+      "posterAsset": "assets/media/gn_43/gn43_banquete_jose_post.jpg",
+      "mediaHint": "Vídeo animado: o banquete acolhedor na casa de José onde os irmãos se entreolham maravilhados pela ordem de nascimento e celebram sem ciúme a porção cinco vezes maior de Benjamim.",
+      "durationLabel": "0:12",
+      "likes": 855,
+      "caption": "Ao rever meu caçula Benjamim, corri para chorar escondido — e testei o coração dos meus irmãos servindo-lhe uma porção cinco vezes maior.",
+      "subtitle": "“Deus seja gracioso com você, meu filho!” — Gn 43.29",
+      "ref": "Gn 43.26–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

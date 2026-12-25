@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel44": {
+      "word": "Esta porta permanecerá fechada",
+      "characterId": "ezequiel",
+      "question": "Por que fechar a porta para sempre?",
+      "characterAnswer": "Porque o próprio Senhor entrou por ela. Eu entendi que ninguém mais deveria passar por onde Deus passou. A porta fechada é a garantia de que ele não vai sair de novo.",
+      "appNote": "Zadoque foi sacerdote fiel a Davi e Salomão (1 Rs 1.32–39; 2.35). A atual Porta Dourada de Jerusalém, no muro leste, está fechada desde o período otomano.",
+      "ref": "Ez 44 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_44",
+      "title": "A Porta Fechada",
+      "ref": "Ez 44.1–31",
+      "state": "playable",
+      "description": "A porta oriental fica fechada para sempre, porque o Senhor entrou por ela; só o príncipe pode sentar ali para comer. Estrangeiros incircuncisos de coração não entram no santuário. Os levitas que serviram aos ídolos ficam nas tarefas de fora. Só os sacerdotes filhos de Zadoque, que foram fiéis, servem no altar e ensinam o povo a distinguir o santo do comum.",
+      "avatars": [
+        "ezequiel",
+        "zadoque"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_44": [
+      {
+        "id": "st-ez44-1",
+        "characterId": "ezequiel",
+        "time": "Diante da Porta Leste",
+        "image": "assets/media/ez_44/ez44_ezequiel_44_post.jpg",
+        "mediaHint": "A grande porta oriental do templo fechada, e sacerdotes de linho branco servindo no altar no pátio interior.",
+        "ref": "Ez 44.1–31 · ONBV",
+        "caption": "Eu vi a porta oriental fechada para sempre."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_44": [
+      {
+        "id": "post-ez44-ezequiel-44",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "Diante da Porta Leste",
+        "ref": "Ez 44.1–31 · ONBV",
+        "badge": "Ezequiel 44 · O Novo Templo · Os Filhos de Zadoque",
+        "image": "assets/media/ez_44/ez44_ezequiel_44_post.jpg",
+        "mediaHint": "A grande porta oriental do templo fechada, e sacerdotes de linho branco servindo no altar no pátio interior.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 1128,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor me disse: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel44",
+            "value": "Esta porta permanecerá fechada"
+          },
+          {
+            "type": "text",
+            "value": ". Os sacerdotes fiéis vão ensinar o povo a distinguir o santo do comum."
+          }
+        ],
+        "verse": {
+          "id": "ez-44-1-31",
+          "ref": "Ezequiel 44.1–31",
+          "book": "ez",
+          "chapter": 44,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.44.NVI"
+        },
+        "contextNote": "Os capítulos 44–46 descrevem o serviço no novo templo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez44-1",
+      "eraId": "ez_44",
+      "seriesTitle": "Ezequiel · O Novo Templo",
+      "nextLabel": "Ir para Ez 45",
+      "nextReelId": "reel-ez45-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_44/videos/ez44_ezequiel_44_reel.mp4",
+      "posterAsset": "assets/media/ez_44/ez44_ezequiel_44_post.jpg",
+      "mediaHint": "A grande porta oriental do templo fechada, e sacerdotes de linho branco servindo no altar no pátio interior.",
+      "durationLabel": "0:34",
+      "likes": 694,
+      "caption": "Eu ouvi Deus: esta porta vai ficar fechada.",
+      "subtitle": "“Esta porta permanecerá fechada” — Ez 44.2",
+      "ref": "Ez 44.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

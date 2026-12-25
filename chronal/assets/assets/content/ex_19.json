@@ -1,0 +1,172 @@
+{
+  "characters": {},
+  "terms": {
+    "reinoDeSacerdotes": {
+      "word": "tesouro pessoal, reino de sacerdotes e nação santa",
+      "characterId": "moises",
+      "question": "Qual era o propósito de Deus ao chamar Israel de “reino de sacerdotes” no Monte Sinai?",
+      "characterAnswer": "Um sacerdote serve como ponte entre Deus e as pessoas! Deus declarou que “toda a terra é minha” — e escolheu Israel não por elitismo, mas para ser uma nação inteira de pontes vivas revelando o caráter do Deus vivo para todas as nações do mundo!",
+      "appNote": "Repare na ordem da graça em Êxodo 19.4–6: primeiro Deus lembra o que JÁ fez (“eu os carreguei sobre asas de águia e os trouxe a mim”); só depois propõe a obediência da aliança!",
+      "ref": "Êx 19.4–6 · ONBV"
+    },
+    "teofaniaSinai": {
+      "word": "trovões, relâmpagos, nuvem densa e fortíssimo toque de trombeta",
+      "characterId": "criacao",
+      "question": "Por que a chegada de Deus ao Monte Sinai foi acompanhada de fogo, fumaça e terremoto?",
+      "characterAnswer": "Para gravar para sempre na memória do povo a santidade majestosa do Criador! O monte inteiro tremia como uma fornalha de fumaça, e o som da trombeta crescia cada vez mais — preparando Israel para ouvir a própria voz de Deus proclamando os Dez Mandamentos!",
+      "appNote": "Cumpriu-se literalmente o sinal prometido a Moisés na Sarça Ardente em Êxodo 3.12: “Quando você tirar o povo do Egito, vocês adorarão a Deus neste mesmo monte!”",
+      "ref": "Êx 19.16–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_19",
+      "title": "Chegada ao Monte Sinai · Reino de Sacerdotes",
+      "ref": "Êx 19.1–25",
+      "state": "playable",
+      "description": "No terceiro mês após o Egito, Israel acampa diante do Monte Sinai; Deus propõe a aliança (“sobre asas de águia os trouxe a mim”) e desce em fogo, trovões e nuvem sobre o cume.",
+      "avatars": [
+        "moises",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_19": [
+      {
+        "id": "st-ex19-1",
+        "characterId": "moises",
+        "time": "Monte Sinai · Sobre asas de águia",
+        "image": "assets/media/ex_19/ex19_sinai_acampamento_post.jpg",
+        "mediaHint": "Imenso acampamento organizado das doze tribos diante do majestoso Monte Sinai sob céu luminoso: Moisés (aparência canônica) anunciando aos anciãos o convite da aliança enquanto o povo responde a uma só voz.",
+        "ref": "Êx 19.1–9 · ONBV",
+        "caption": "Três meses depois da saída do Egito, chegamos ao monte prometido na Sarça Ardente! “Sobre asas de águia eu os carreguei e os trouxe a mim.”"
+      },
+      {
+        "id": "st-ex19-2",
+        "characterId": "criacao",
+        "time": "Manhã do 3º dia · O monte treme",
+        "image": "assets/media/ex_19/ex19_teofania_sinai_post.jpg",
+        "mediaHint": "Espetáculo épico e reverente no cume do Monte Sinai: nuvem densa, clarões de relâmpagos dourados, colunas de fogo e fumaça sobre o topo rochoso enquanto Israel permanece consagrado ao pé do monte em silêncio admirado.",
+        "ref": "Êx 19.16–25 · ONBV",
+        "caption": "Ao amanhecer do terceiro dia, trovões, relâmpagos, fumaça e um fortíssimo som de trombeta anunciaram que o próprio Senhor descera sobre o cume do Monte Sinai!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_19": [
+      {
+        "id": "post-ex19-asas-de-aguia",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Deserto do Sinai · 3º mês",
+        "ref": "Êx 19.1–9 · ONBV",
+        "badge": "Êxodo 19 · Parte 1/2 · Proposta da Aliança",
+        "image": "assets/media/ex_19/ex19_sinai_acampamento_post.jpg",
+        "mediaHint": "Vale amplo diante da montanha monumental do Sinai com as tendas de Israel em semicírculo: Moisés apresentando aos anciãos o chamado de Deus para serem reino de sacerdotes e nação santa.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 1068,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No terceiro mês chegamos ao Sinai e subi ao monte. O Senhor enviou uma mensagem inesquecível ao povo: “Vocês viram o que fiz ao Egito e como os carreguei sobre asas de águia e os trouxe a mim. Se guardarem minha aliança, vocês serão meu "
+          },
+          {
+            "type": "term",
+            "key": "reinoDeSacerdotes",
+            "value": "tesouro pessoal, reino de sacerdotes e nação santa"
+          },
+          {
+            "type": "text",
+            "value": "!” E o povo inteiro respondeu em coro: “Faremos tudo o que o Senhor disse!”"
+          }
+        ],
+        "verse": {
+          "id": "ex-19-1-9",
+          "ref": "Êxodo 19.1–9",
+          "book": "ex",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.19.NVI"
+        },
+        "contextNote": "Israel permanecerá acampado diante do Monte Sinai do capítulo 19 até o fim do livro de Êxodo (e até Números 10) — quase um ano inteiro recebendo a Aliança, a Lei e o Tabernáculo!",
+        "comments": []
+      },
+      {
+        "id": "post-ex19-descida-sinai",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Manhã do 3º dia · Fogo sobre o Sinai",
+        "ref": "Êx 19.10–25 · ONBV",
+        "badge": "Êxodo 19 · Parte 2/2 · O Senhor desce",
+        "image": "assets/media/ex_19/ex19_teofania_sinai_post.jpg",
+        "mediaHint": "O cume do Monte Sinai envolto em fogo celeste, fumaça e raios sob céu dramático enquanto Moisés conduz o povo lavado e consagrado até o limite demarcado ao pé da montanha.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 1245,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Após dois dias de consagração, roupas lavadas e limites marcados em torno da montanha, chegou a manhã do terceiro dia com "
+          },
+          {
+            "type": "term",
+            "key": "teofaniaSinai",
+            "value": "trovões, relâmpagos, nuvem densa e fortíssimo toque de trombeta"
+          },
+          {
+            "type": "text",
+            "value": ". O Monte Sinai inteiro fumegava e tremia violentamente — "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " falou, e Deus respondeu no trovão!"
+          }
+        ],
+        "verse": {
+          "id": "ex-19-10-25",
+          "ref": "Êxodo 19.10–25",
+          "book": "ex",
+          "chapter": 19,
+          "fromVerse": 10,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.19.NVI"
+        },
+        "contextNote": "A santidade e o temor de Êxodo 19 preparam o momento único na história da humanidade que acontece logo na frase seguinte (Êx 20.1): uma nação inteira ouvindo diretamente a voz de Deus proclamar os Dez Mandamentos!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex19-1",
+      "eraId": "ex_19",
+      "seriesTitle": "Monte Sinai · O Senhor Desce em Fogo e Glória",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex19-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_19/videos/ex19_teofania_sinai.mp4",
+      "posterAsset": "assets/media/ex_19/ex19_teofania_sinai_post.jpg",
+      "mediaHint": "Vídeo animado: relâmpagos dourados, nuvens densas e colunas de fogo envolvendo o cume do Monte Sinai enquanto o acampamento de Israel permanece reverente ao pé da montanha.",
+      "durationLabel": "0:12",
+      "likes": 1190,
+      "caption": "Três meses após o Egito, Deus desce em fogo e trovão sobre o Sinai e chama Israel de reino de sacerdotes.",
+      "subtitle": "“Sobre asas de águia os carreguei e os trouxe a mim.” — Êx 19.4",
+      "ref": "Êx 19.4–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

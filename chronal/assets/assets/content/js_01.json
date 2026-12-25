@@ -1,0 +1,127 @@
+{
+  "characters": {},
+  "terms": {
+    "seForteECorajoso": {
+      "word": "seja forte e muito corajoso",
+      "characterId": "josue",
+      "question": "Depois de tantos anos servindo ao lado de Moisés, como você encontra coragem para assumir a liderança diante de cidades fortificadas?",
+      "characterAnswer": "Eu não tiro coragem da minha espada nem do tamanho do nosso exército! Minha firmeza vem da promessa que o Senhor repetiu três vezes para mim: Ele mesmo vai conosco, e se eu guardar a Sua Lei na boca e no coração dia e noite, nada poderá nos deter.",
+      "appNote": "O comando 'sê forte e corajoso' (Js 1.6,7,9) liga coragem diretamente à meditação contínua na Torá e à presença garantida de Deus.",
+      "ref": "Js 1.6–9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_01",
+      "title": "Sê Forte e Corajoso",
+      "ref": "Js 1.1–18",
+      "state": "playable",
+      "description": "Após a morte de Moisés, o Senhor confirma Josué como líder de Israel, ordena que medite na Lei dia e noite e prepara o povo para atravessar o Jordão em três dias.",
+      "avatars": [
+        "josue",
+        "nova_geracao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_01": [
+      {
+        "id": "st-js01-1",
+        "characterId": "josue",
+        "time": "Acampamento de Sitim · Margem Oriental do Jordão",
+        "image": "assets/media/js_01/js01_chamado_josue_post.jpg",
+        "mediaHint": "Josué em pé diante das tendas de Israel ao amanhecer em Sitim, segurando o rolo da Lei enquanto olha para o rio Jordão e as colinas de Canaã ao horizonte.",
+        "ref": "Js 1.1–18 · ONBV",
+        "caption": "Moisés descansou, e o peso de conduzir todo este povo caiu sobre os meus ombros. Mas hoje ouvi a voz do Senhor ecoar fundo no meu peito: sê forte e corajoso, porque eu estarei com você por onde andar!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_01": [
+      {
+        "id": "post-js01-chamado-josue",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Acampamento de Sitim · Margem Oriental do Jordão",
+        "ref": "Js 1.1–18 · ONBV",
+        "badge": "Josué 1 · Chamado · Travessia Iminente",
+        "image": "assets/media/js_01/js01_chamado_josue_post.jpg",
+        "mediaHint": "Josué em pé diante das tendas de Israel ao amanhecer em Sitim, segurando o rolo da Lei enquanto olha para o rio Jordão e as colinas de Canaã ao horizonte.",
+        "featuredCharacters": [
+          "josue",
+          "nova_geracao"
+        ],
+        "likes": 837,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O silêncio depois da despedida de Moisés parecia imenso, mas o Senhor falou comigo hoje e ordenou: preparem as provisões, pois em três dias vamos atravessar este Jordão! Ele me disse para que eu "
+          },
+          {
+            "type": "term",
+            "key": "seForteECorajoso",
+            "value": "seja forte e muito corajoso"
+          },
+          {
+            "type": "text",
+            "value": ". Já avisei os líderes e convoquei "
+          },
+          {
+            "type": "mention",
+            "characterId": "nova_geracao",
+            "value": "@filhos.deserto"
+          },
+          {
+            "type": "text",
+            "value": " — todos responderam a uma só voz que caminharemos unidos!"
+          }
+        ],
+        "verse": {
+          "id": "js-01-1-18",
+          "ref": "Josué 1.1–18",
+          "book": "js",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.1.NVI"
+        },
+        "contextNote": "Josué 1 faz a transição direta de Deuteronômio 34: o sucessor de Moisés recebe a mesma promessa de presença divina e o compromisso das tribos da Transjordânia.",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Filhos da Promessa",
+            "text": "Tudo o que você nos ordenar nós faremos, e aonde nos enviar nós iremos! Que o Senhor esteja com você assim como esteve com Moisés!",
+            "replies": [
+              {
+                "characterId": "josue",
+                "role": "Líder de Israel",
+                "text": "Essa unidade aquece minha alma! Preparem suas tendas e mantenham o coração firme no Senhor."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js01-1",
+      "eraId": "js_01",
+      "seriesTitle": "Conquista da Promessa · Sitim",
+      "nextLabel": "Ir para Js 2",
+      "nextReelId": "reel-js02-1",
+      "characterId": "josue",
+      "videoAsset": "assets/media/js_01/videos/js01_chamado_josue_reel.mp4",
+      "posterAsset": "assets/media/js_01/js01_chamado_josue_post.jpg",
+      "mediaHint": "Josué em pé diante das tendas de Israel ao amanhecer em Sitim, segurando o rolo da Lei enquanto olha para o rio Jordão e as colinas de Canaã ao horizonte.",
+      "durationLabel": "0:32",
+      "likes": 799,
+      "caption": "Em três dias atravessaremos o Jordão. O Senhor me garantiu: não temas nem te espantes, porque Eu sou contigo!",
+      "subtitle": "“Seja forte e corajoso! Não tenha medo, nem fique desanimado.” — Js 1.9",
+      "ref": "Js 1.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

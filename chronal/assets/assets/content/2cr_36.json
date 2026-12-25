@@ -1,0 +1,126 @@
+{
+  "characters": {
+    "ciro": {
+      "id": "ciro",
+      "name": "Ciro",
+      "handle": "@ciro.persia",
+      "avatar": "assets/characters/ciro/avatar.jpg",
+      "sheetAsset": "assets/characters/ciro/sheet.jpg",
+      "status": "Rei da Pérsia",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2cr_36",
+      "bio": "Rei da Pérsia. O Senhor, o Deus dos céus, me deu todos os reinos da terra e despertou o meu coração para proclamar que o seu povo volte a Jerusalém e construa o seu templo.",
+      "lineage": "Rei da Pérsia"
+    }
+  },
+  "terms": {
+    "voltemParaJerusalem": {
+      "word": "Todos os que são povo do Senhor, voltem para Jerusalém",
+      "characterId": "ciro",
+      "question": "Por que um rei estrangeiro mandaria reconstruir o templo do Senhor?",
+      "characterAnswer": "Porque o Senhor despertou o meu coração. Setenta anos tinham se completado, como o profeta Jeremias anunciou. A história de Judá não terminou nas cinzas de Jerusalém; terminou com um convite para voltar.",
+      "appNote": "Os setenta anos de Jr 25.11–12 e 29.10 se cumprem com Ciro (2 Cr 36.21–22). Isaías chama Ciro pelo nome (Is 44.28; 45.1). O decreto abre o livro de Esdras (Ed 1.1–4).",
+      "ref": "2 Cr 36.22–23 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_36",
+      "title": "O Decreto de Ciro",
+      "ref": "2 Cr 36.1–23",
+      "state": "playable",
+      "description": "Jeoacaz, Jeoaquim, Joaquim e Zedequias reinam pouco e fazem o mal. O povo zomba dos mensageiros de Deus até não haver mais remédio. Os babilônios queimam o templo, derrubam os muros e levam o povo para a Babilônia. A terra descansa setenta anos, como Jeremias anunciou. No primeiro ano de Ciro, rei da Pérsia, o Senhor desperta o seu coração, e ele manda o povo voltar e reconstruir o templo.",
+      "avatars": [
+        "ciro",
+        "jeremias",
+        "zedequias",
+        "nabucodonosor"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_36": [
+      {
+        "id": "st-2cr36-1",
+        "characterId": "ciro",
+        "time": "Pérsia · Primeiro Ano de Ciro",
+        "image": "assets/media/2cr_36/2cr36_decreto_de_ciro_post.jpg",
+        "mediaHint": "O rei Ciro da Pérsia selando um decreto em seu palácio, enquanto mensageiros partem com cópias e, ao longe, exilados judeus olham na direção de Jerusalém.",
+        "ref": "2 Cr 36.1–23 · ONBV",
+        "caption": "O Senhor, o Deus dos céus, despertou o meu coração. Mandei proclamar por todo o meu reino, por escrito."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_36": [
+      {
+        "id": "post-2cr36-decreto-de-ciro",
+        "type": "image",
+        "characterId": "ciro",
+        "time": "Pérsia · Primeiro Ano de Ciro",
+        "ref": "2 Cr 36.1–23 · ONBV",
+        "badge": "2 Crônicas 36 · Pérsia · Voltem para Jerusalém",
+        "image": "assets/media/2cr_36/2cr36_decreto_de_ciro_post.jpg",
+        "mediaHint": "O rei Ciro da Pérsia selando um decreto em seu palácio, enquanto mensageiros partem com cópias e, ao longe, exilados judeus olham na direção de Jerusalém.",
+        "featuredCharacters": [
+          "ciro",
+          "jeremias"
+        ],
+        "likes": 832,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Assim declara Ciro, rei da Pérsia: o Senhor, o Deus dos céus, me deu todos os reinos da terra e me mandou construir um templo para ele em Jerusalém. "
+          },
+          {
+            "type": "term",
+            "key": "voltemParaJerusalem",
+            "value": "Todos os que são povo do Senhor, voltem para Jerusalém"
+          },
+          {
+            "type": "text",
+            "value": ", e que o Senhor esteja com vocês!"
+          }
+        ],
+        "verse": {
+          "id": "2cr-36-1-23",
+          "ref": "2 Crônicas 36.1–23",
+          "book": "2cr",
+          "chapter": 36,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.36.NVI"
+        },
+        "contextNote": "O povo zombava dos mensageiros de Deus até que já não houve remédio (2 Cr 36.15–16). As Escrituras hebraicas terminam aqui, com o convite: 'suba'.",
+        "comments": [
+          {
+            "characterId": "jeremias",
+            "role": "Profeta do Senhor",
+            "text": "Eu disse que seriam setenta anos de desolação. O Senhor cumpriu cada dia, e agora abre o caminho de volta."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr36-1",
+      "eraId": "2cr_36",
+      "seriesTitle": "2 Crônicas · O Exílio e a Volta",
+      "nextLabel": "Voltar a 2 Cr 1",
+      "nextReelId": "reel-2cr01-1",
+      "characterId": "ciro",
+      "videoAsset": "assets/media/2cr_36/videos/2cr36_decreto_de_ciro_reel.mp4",
+      "posterAsset": "assets/media/2cr_36/2cr36_decreto_de_ciro_post.jpg",
+      "mediaHint": "O rei Ciro da Pérsia selando um decreto em seu palácio, enquanto mensageiros partem com cópias e, ao longe, exilados judeus olham na direção de Jerusalém.",
+      "durationLabel": "0:34",
+      "likes": 966,
+      "caption": "O Senhor despertou o meu coração: voltem para Jerusalém!",
+      "subtitle": "“voltem para Jerusalém, e que o Senhor esteja com vocês” — 2 Cr 36.23",
+      "ref": "2 Cr 36.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

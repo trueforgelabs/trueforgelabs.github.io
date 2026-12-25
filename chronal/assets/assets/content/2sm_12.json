@@ -1,0 +1,149 @@
+{
+  "characters": {
+    "salomao": {
+      "id": "salomao",
+      "name": "Salomão",
+      "handle": "@salomao.jedidias",
+      "avatar": "assets/characters/salomao/avatar.jpg",
+      "sheetAsset": "assets/characters/salomao/sheet.jpg",
+      "status": "Amado do Senhor",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2sm_12",
+      "bio": "Filho de Davi e Bate-Seba, nascido em Jerusalém. O Senhor me amou e mandou o profeta Natã me chamar de Jedidias, 'amado do Senhor'.",
+      "lineage": "Filho de Davi e Bate-Seba"
+    }
+  },
+  "terms": {
+    "ovelhaDoPobre": {
+      "word": "ovelha",
+      "characterId": "nata",
+      "question": "Por que você contou uma história em vez de acusar o rei diretamente?",
+      "characterAnswer": "Porque o rei era pastor antes de ser rei. Eu sabia que ele defenderia o pobre e a ovelhinha. Deixei que ele mesmo pronunciasse a sentença — e então mostrei de quem era a história.",
+      "appNote": "A parábola de Natã (2 Sm 12.1–4) é um dos exemplos mais antigos de confronto profético a um rei. O nome Jedidias significa 'amado do Senhor' (v. 25).",
+      "ref": "2 Sm 12.1–7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_12",
+      "title": "Você É Esse Homem",
+      "ref": "2 Sm 12.1–31",
+      "state": "playable",
+      "description": "Natã conta a Davi a história do rico que tomou a única ovelha do pobre. Davi se indigna, e Natã responde: você é esse homem. Davi confessa: pequei contra o Senhor. O filho de Bate-Seba morre; depois nasce Salomão, amado do Senhor. Rabá é conquistada.",
+      "avatars": [
+        "nata",
+        "davi",
+        "bate_seba",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_12": [
+      {
+        "id": "st-2sm12-1",
+        "characterId": "nata",
+        "time": "Sala do Trono · Jerusalém",
+        "image": "assets/media/2sm_12/2sm12_voce_e_o_homem_post.jpg",
+        "mediaHint": "O profeta Natã apontando firmemente para Davi sentado no trono, que se inclina para frente com o rosto em choque; ao lado, uma pequena ilustração de um pobre abraçado a uma única ovelhinha.",
+        "ref": "2 Sm 12.1–31 · ONBV",
+        "caption": "O Senhor me mandou de volta ao palácio. Desta vez eu não levava uma promessa, e sim uma história sobre uma ovelha."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_12": [
+      {
+        "id": "post-2sm12-voce-e-o-homem",
+        "type": "image",
+        "characterId": "nata",
+        "time": "Sala do Trono · Jerusalém",
+        "ref": "2 Sm 12.1–31 · ONBV",
+        "badge": "2 Samuel 12 · Confronto do Profeta · Perdão e Consequência",
+        "image": "assets/media/2sm_12/2sm12_voce_e_o_homem_post.jpg",
+        "mediaHint": "O profeta Natã apontando firmemente para Davi sentado no trono, que se inclina para frente com o rosto em choque; ao lado, uma pequena ilustração de um pobre abraçado a uma única ovelhinha.",
+        "featuredCharacters": [
+          "nata",
+          "davi",
+          "bate_seba",
+          "salomao"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Contei ao rei sobre o homem rico que tomou a única "
+          },
+          {
+            "type": "term",
+            "key": "ovelhaDoPobre",
+            "value": "ovelha"
+          },
+          {
+            "type": "text",
+            "value": " para servir ao seu visitante. Ele se enfureceu: esse homem merece morrer! Respondi: você é esse homem! Ele confessou: pequei contra o Senhor. O Senhor o perdoou, mas a espada não se afastará da sua casa. Depois nasceu "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": ", e o Senhor me mandou chamá-lo de Jedidias."
+          }
+        ],
+        "verse": {
+          "id": "2sm-12-1-31",
+          "ref": "2 Samuel 12.1–31",
+          "book": "2sm",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.12.NVI"
+        },
+        "contextNote": "A confissão de Davi (2 Sm 12.13) contrasta com as desculpas de Saul (1 Sm 15.20–21). O Salmo 51 traz o título 'quando o profeta Natã foi falar com ele'.",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Rei arrependido",
+            "text": "Pequei contra o Senhor."
+          },
+          {
+            "characterId": "bate_seba",
+            "role": "Mãe de Salomão",
+            "text": "Perdemos o primeiro filho. O rei me consolou, e o Senhor nos deu Salomão.",
+            "replies": [
+              {
+                "characterId": "nata",
+                "role": "Profeta do Senhor",
+                "text": "O Senhor o ama. Chamem-no Jedidias."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm12-1",
+      "eraId": "2sm_12",
+      "seriesTitle": "2 Samuel · Bate-Seba e Natã",
+      "nextLabel": "Ir para 2 Sm 13",
+      "nextReelId": "reel-2sm13-1",
+      "characterId": "nata",
+      "videoAsset": "assets/media/2sm_12/videos/2sm12_voce_e_o_homem_reel.mp4",
+      "posterAsset": "assets/media/2sm_12/2sm12_voce_e_o_homem_post.jpg",
+      "mediaHint": "O profeta Natã apontando firmemente para Davi sentado no trono, que se inclina para frente com o rosto em choque; ao lado, uma pequena ilustração de um pobre abraçado a uma única ovelhinha.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Contei ao rei a história de uma ovelha e terminei dizendo: você é esse homem!",
+      "subtitle": "“Pequei contra o Senhor” — 2 Sm 12.13",
+      "ref": "2 Sm 12.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

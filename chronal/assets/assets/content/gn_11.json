@@ -1,0 +1,571 @@
+{
+  "characters": {
+    "arfaxade": {
+      "id": "arfaxade",
+      "name": "Arfaxade",
+      "handle": "@arfaxade",
+      "avatar": "assets/characters/arfaxade/avatar.jpg",
+      "sheetAsset": "assets/characters/arfaxade/sheet.jpg",
+      "status": "438 anos · Gn 11.10–13",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_11",
+      "bio": "Filho de Sem, nascido dois anos após o dilúvio. Deu continuidade à linhagem da promessa rumo a Abraão.",
+      "lineage": "Filho de Sem · Pai de Salá (Gn 11.10–13)"
+    },
+    "sala": {
+      "id": "sala",
+      "name": "Salá",
+      "handle": "@sala",
+      "avatar": "assets/characters/sala/avatar.jpg",
+      "sheetAsset": "assets/characters/sala/sheet.jpg",
+      "status": "433 anos · Gn 11.12–15",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_11",
+      "bio": "Filho de Arfaxade e pai de Éber na descendência de Sem após o dilúvio.",
+      "lineage": "Filho de Arfaxade · Pai de Éber (Gn 11.12–15)"
+    },
+    "eber": {
+      "id": "eber",
+      "name": "Éber",
+      "handle": "@eber",
+      "avatar": "assets/characters/eber/avatar.jpg",
+      "sheetAsset": "assets/characters/eber/sheet.jpg",
+      "status": "464 anos · Gn 11.14–17",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_11",
+      "bio": "Filho de Salá e pai de Pelegue. Ancestral que dá origem ao nome dos hebreus na linhagem de Sem.",
+      "lineage": "Filho de Salá · Pai de Pelegue (Gn 10.21; 11.14–17)"
+    },
+    "pelegue": {
+      "id": "pelegue",
+      "name": "Pelegue",
+      "handle": "@pelegue",
+      "avatar": "assets/characters/pelegue/avatar.jpg",
+      "sheetAsset": "assets/characters/pelegue/sheet.jpg",
+      "status": "239 anos · Gn 11.16–19",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_11",
+      "bio": "Filho de Éber e pai de Reú. Recebeu esse nome porque em seus dias os povos da terra foram divididos.",
+      "lineage": "Filho de Éber · Pai de Reú (Gn 10.25; 11.16–19)"
+    },
+    "reu": {
+      "id": "reu",
+      "name": "Reú",
+      "handle": "@reu",
+      "avatar": "assets/characters/reu/avatar.jpg",
+      "sheetAsset": "assets/characters/reu/sheet.jpg",
+      "status": "239 anos · Gn 11.18–21",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_11",
+      "bio": "Filho de Pelegue e pai de Serugue, preservando a descendência de Sem na Mesopotâmia.",
+      "lineage": "Filho de Pelegue · Pai de Serugue (Gn 11.18–21)"
+    },
+    "serugue": {
+      "id": "serugue",
+      "name": "Serugue",
+      "handle": "@serugue",
+      "avatar": "assets/characters/serugue/avatar.jpg",
+      "sheetAsset": "assets/characters/serugue/sheet.jpg",
+      "status": "230 anos · Gn 11.20–23",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_11",
+      "bio": "Filho de Reú e pai de Naor. Bisavô de Abraão na linhagem de Sem.",
+      "lineage": "Filho de Reú · Pai de Naor (Gn 11.20–23)"
+    },
+    "naor": {
+      "id": "naor",
+      "name": "Naor",
+      "handle": "@naor.avo",
+      "avatar": "assets/characters/naor/avatar.jpg",
+      "sheetAsset": "assets/characters/naor/sheet.jpg",
+      "status": "148 anos · Gn 11.22–25",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_11",
+      "bio": "Filho de Serugue, pai de Terá e avô de Abraão na linhagem que saiu de Ur dos Caldeus.",
+      "lineage": "Filho de Serugue · Pai de Terá (Gn 11.22–25)"
+    },
+    "hara": {
+      "id": "hara",
+      "name": "Harã",
+      "handle": "@hara.ur",
+      "avatar": "assets/characters/hara/avatar.jpg",
+      "sheetAsset": "assets/characters/hara/sheet.jpg",
+      "status": "Em memória · Ur (Gn 11.28)",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_11",
+      "bio": "Filho de Terá, irmão de Abraão e pai de Ló. Morreu ainda em Ur dos Caldeus antes da partida da família.",
+      "lineage": "Filho de Terá · Pai de Ló (Gn 11.26–28)"
+    },
+    "terah": {
+      "id": "terah",
+      "name": "Terá",
+      "handle": "@tera.ur",
+      "avatar": "assets/characters/terah/avatar.jpg",
+      "sheetAsset": "assets/characters/terah/sheet.jpg",
+      "status": "Em memória · Harã (Gn 11.32)",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_11",
+      "bio": "Descendente de Sem e pai de Abrão, Naor e Harã. Partiu com a família de Ur dos Caldeus rumo a Canaã, mas estabeleceu-se em Harã, onde encerrou seu ciclo aos 205 anos.",
+      "lineage": "Filho de Naor · Pai de Abrão, Naor e Harã (Gn 11.24–32)"
+    },
+    "abraao": {
+      "id": "abraao",
+      "name": "Abraão",
+      "handle": "@abraao",
+      "avatar": "assets/characters/abraao/avatar.jpg",
+      "avatarsFrom": {
+        "gn_17": "assets/characters/abraao/avatar_99.jpg"
+      },
+      "diedIn": "gn_25",
+      "sheetAsset": "assets/characters/abraao/sheet.jpg",
+      "status": "Patriarca · Em jornada",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_12",
+      "bio": "Chamado inicialmente de Abrão (“pai exaltado”) e renomeado por Deus como Abraão (“pai de muitas nações”). Saiu de Ur e Harã sem saber para onde ia, confiando na promessa do Senhor.",
+      "lineage": "Filho de Terá · Esposo de Sara · Pai de Ismael e da promessa",
+      "buildLog": {
+        "title": "Diário de Jornada & Altares de Abraão",
+        "ref": "Gn 11.31–20.18 · ONBV",
+        "specs": [
+          {
+            "label": "Origem",
+            "value": "Ur dos Caldeus → Harã (~1.000 km)"
+          },
+          {
+            "label": "Destino",
+            "value": "Canaã: Siquém, Betel e Manre"
+          },
+          {
+            "label": "Marcos",
+            "value": "Altares erguidos ao Senhor no caminho"
+          },
+          {
+            "label": "Promessa",
+            "value": "Descendência como as estrelas do céu"
+          }
+        ],
+        "steps": [
+          {
+            "label": "1. Partida de Ur dos Caldeus e parada em Harã (Gn 11.31–32)",
+            "state": "done"
+          },
+          {
+            "label": "2. Chamado divino e altares em Siquém e Betel (Gn 12.1–9)",
+            "state": "done"
+          },
+          {
+            "label": "3. Desvio ao Egito e retorno aos carvalhos de Manre (Gn 12–13)",
+            "state": "done"
+          },
+          {
+            "label": "4. Resgate de Ló, Melquisedeque e aliança das estrelas (Gn 14–15)",
+            "state": "done"
+          },
+          {
+            "label": "5. Novo nome, intercessão por Sodoma e jornada em Gerar (Gn 17–20)",
+            "state": "active"
+          }
+        ]
+      }
+    },
+    "sara": {
+      "id": "sara",
+      "name": "Sara",
+      "handle": "@sara",
+      "avatar": "assets/characters/sara/avatar.jpg",
+      "avatarsFrom": {
+        "gn_17": "assets/characters/sara/avatar_89.jpg"
+      },
+      "diedIn": "gn_23",
+      "sheetAsset": "assets/characters/sara/sheet.jpg",
+      "status": "Em jornada · Princesa",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_12",
+      "bio": "Chamada inicialmente de Sarai e renomeada por Deus como Sara (“princesa”). Atravessou décadas de espera e esterilidade ao lado de Abraão até ouvir a promessa de que o riso encheria sua tenda.",
+      "lineage": "Esposa de Abraão · Mãe de nações (Gn 11.29–20.18)"
+    },
+    "lo": {
+      "id": "lo",
+      "name": "Ló",
+      "handle": "@lo.sobrinho",
+      "avatar": "assets/characters/lo/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/lo/sheet.jpg",
+      "status": "Sobrinho de Abraão",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_12",
+      "bio": "Filho de Harã e sobrinho de Abraão. Acompanhou o tio desde Ur até Canaã, escolheu a campina fértil do Jordão próxima a Sodoma e viveu sob a misericórdia de Deus em meio ao juízo.",
+      "lineage": "Filho de Harã · Sobrinho de Abraão (Gn 11.27–19.38)"
+    },
+    "naor_irmao": {
+      "id": "naor_irmao",
+      "name": "Naor (irmão de Abraão)",
+      "handle": "@naor.hara",
+      "avatar": "assets/characters/naor_irmao/avatar.jpg",
+      "sheetAsset": "assets/characters/naor_irmao/sheet.jpg",
+      "status": "Irmão de Abraão · Gn 11; 22",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_11",
+      "bio": "Filho de Terá e irmão de Abraão. Estabeleceu-se na Mesopotâmia, na região de Harã, e foi pai de Betuel e avô de Rebeca e Labão.",
+      "lineage": "Filho de Terá · Irmão de Abraão · Pai de Betuel (Gn 11.26–29; 22.20–23)"
+    }
+  },
+  "terms": {
+    "tijoloBetume": {
+      "word": "tijolos cozidos e betume",
+      "characterId": "ninrode",
+      "question": "Por que os construtores de Babel usaram tijolos cozidos e betume em vez de pedra?",
+      "characterAnswer": "Na planície fértil de Sinar não há pedreiras — mas há argila em abundância e poços naturais de betume. Queimando tijolos no forno e unindo-os com betume, erguemos torres capazes de desafiar o tempo.",
+      "appNote": "Detalhe arqueológico extremamente preciso da Mesopotâmia: os grandes zigurates da Babilônia eram feitos exatamente de tijolos cozidos em forno ligados com betume natural, diferentemente das construções de pedra de Canaã.",
+      "ref": "Gn 11.3 · ONBV"
+    },
+    "babel": {
+      "word": "Babel",
+      "characterId": "criacao",
+      "question": "Qual é o jogo de palavras no nome “Babel”?",
+      "characterAnswer": "Os construtores chamavam a cidade de “porta dos deuses”, mas o seu nome passou a soar como confusão. O projeto que queria concentrar todos num único lugar acabou espalhando a humanidade inteira pela terra.",
+      "appNote": "A Torre de Babel inverte diretamente a ordem de Gn 9.1 (“encham a terra”). A humanidade disse “para que não sejamos espalhados” — e Deus os dispersou justamente para cumprir Seu propósito original de povoar toda a terra.",
+      "ref": "Gn 11.4, 9 · ONBV"
+    },
+    "urDosCaldeus": {
+      "word": "Ur dos Caldeus",
+      "characterId": "abraao",
+      "question": "Como era Ur dos Caldeus, a cidade de onde nossa família saiu?",
+      "characterAnswer": "Era uma metrópole próspera às margens do Eufrates, com comércio intenso, escolas de escrita e um imenso zigurate dedicado à lua. Deixar tudo aquilo por uma estrada desconhecida exigiu confiança total.",
+      "appNote": "Escavações arqueológicas revelaram que Ur era uma das cidades mais sofisticadas da Mesopotâmia por volta de 2000 a.C., com casas de dois andares, bibliotecas em tábuas de argila e o grande zigurate de Nanna.",
+      "ref": "Gn 11.28, 31 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_11",
+      "title": "A Torre de Babel e Ur",
+      "ref": "Gn 11.1–32",
+      "state": "playable",
+      "description": "A obra da Torre de Babel em Sinar, a confusão das línguas e a saída da família de Terá, Abrão, Sarai e Ló de Ur dos Caldeus.",
+      "avatars": [
+        "criacao",
+        "ninrode",
+        "terah",
+        "abraao",
+        "sara"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_11": [
+      {
+        "id": "st-gn11-1",
+        "characterId": "ninrode",
+        "time": "Planície de Sinar · Diário da Torre",
+        "image": "assets/media/gn_11/gn11_torre_babel_post.jpg",
+        "mediaHint": "Imenso zigurate em construção na planície de Sinar com fornos de tijolos cozidos, andaimes de madeira e centenas de trabalhadores sob céu dourado.",
+        "ref": "Gn 11.3–4 · ONBV",
+        "caption": "Fornos acesos noite e dia em Sinar. Tijolo cozido com betume — vamos erguer uma torre que toque o céu e grave o nosso nome para sempre."
+      },
+      {
+        "id": "st-gn11-2",
+        "characterId": "criacao",
+        "time": "Babel · Confusão das línguas",
+        "image": "assets/media/gn_11/gn11_confusao_linguas_post.jpg",
+        "mediaHint": "Obra da torre paralisada enquanto grupos de construtores gesticulam confusos sem se entenderem e começam a partir em caravanas para direções distintas.",
+        "ref": "Gn 11.7–9 · ONBV",
+        "caption": "Da unidade orgulhosa à dispersão: quando as línguas se confundiram, os tijolos ficaram pelo caminho e as famílias se espalharam pela terra."
+      },
+      {
+        "id": "st-gn11-3",
+        "characterId": "terah",
+        "time": "Estrada de Ur a Harã · Caravana",
+        "image": "assets/media/gn_11/gn11_caravana_ur_hara_post.jpg",
+        "mediaHint": "Caravana familiar de Terá, Abrão, Sarai e Ló deixando os muros e o zigurate de Ur dos Caldeus ao amanhecer seguindo o curso do rio Eufrates rumo a Harã.",
+        "ref": "Gn 11.31 · ONBV",
+        "caption": "Deixamos Ur dos Caldeus seguindo o Eufrates para o norte — eu, Abrão, Sarai e meu neto Ló, rumo à terra de Canaã."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_11": [
+      {
+        "id": "post-gn11-torre-obra",
+        "type": "image",
+        "characterId": "ninrode",
+        "time": "Planície de Sinar · Diário de Obra",
+        "ref": "Gn 11.1–4 · ONBV",
+        "badge": "Diário de Obra · Torre de Babel (1/4)",
+        "image": "assets/media/gn_11/gn11_torre_babel_post.jpg",
+        "mediaHint": "Zigurate monumental em terraços de tijolos queimados crescendo em Sinar, trabalhadores carregando argamassa de betume e fumaça dos fornos ao fundo.",
+        "featuredCharacters": [
+          "ninrode"
+        ],
+        "likes": 564,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A terra inteira ainda falava uma única língua. Ao encontrarmos a ampla planície de Sinar, decidimos não nos espalhar pelo mundo: moldamos "
+          },
+          {
+            "type": "term",
+            "key": "tijoloBetume",
+            "value": "tijolos cozidos e betume"
+          },
+          {
+            "type": "text",
+            "value": " para erguer uma cidade e uma torre cujo topo alcance os céus — para tornar famoso o nosso próprio nome."
+          }
+        ],
+        "verse": {
+          "id": "gn-11-1-4",
+          "ref": "Gênesis 11.1–4",
+          "book": "gn",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 4,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.11.NVI"
+        },
+        "contextNote": "Repare no contraste com o próximo capítulo: em Babel a humanidade diz “façamos um nome para nós mesmos” (Gn 11.4); em Gênesis 12.2 Deus promete gratuitamente a Abrão: “Eu tornarei famoso o seu nome”.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Ficha técnica da obra",
+            "text": "Estrutura em terraços escalonados (zigurate) com tijolos cozidos em forno e vedação de betume natural da planície do Eufrates.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn11-dispersao",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Babel · Obra interrompida",
+        "ref": "Gn 11.5–9 · ONBV",
+        "badge": "Gênesis 11 · Parte 2/4 · Confusão das línguas",
+        "image": "assets/media/gn_11/gn11_confusao_linguas_post.jpg",
+        "mediaHint": "A gigantesca torre inacabada sob céu aberto enquanto famílias e artesãos confusos com idiomas diferentes abandonam os andaimes e partem em caravanas para todos os lados.",
+        "likes": 598,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A torre que pretendia tocar o céu era tão pequena diante de Deus que o Senhor precisou “descer” para vê-la. Ali confundiu a linguagem de toda a terra — por isso o lugar ficou conhecido como "
+          },
+          {
+            "type": "term",
+            "key": "babel",
+            "value": "Babel"
+          },
+          {
+            "type": "text",
+            "value": " — e dispersou os povos pelo mundo."
+          }
+        ],
+        "verse": {
+          "id": "gn-11-5-9",
+          "ref": "Gênesis 11.5–9",
+          "book": "gn",
+          "chapter": 11,
+          "fromVerse": 5,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.11.NVI"
+        },
+        "contextNote": "Babel é a última cena da história primordial (Gn 1–11). No Novo Testamento, o dia de Pentecostes (Atos 2) reverte exatamente Babel: pessoas de todas as línguas voltam a se compreender ao ouvir as maravilhas de Deus.",
+        "comments": []
+      },
+      {
+        "id": "post-gn11-linhagem-sem",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 11 · De Sem a Terá",
+        "ref": "Gn 11.10–26 · ONBV",
+        "badge": "Gênesis 11 · Parte 3/4 · Ponte até Abrão",
+        "image": "assets/media/gn_11/gn11_genealogia_sem_post.jpg",
+        "mediaHint": "Mapa editorial ilustrado conectando o curso do rio Eufrates e tendas de gerações sucessivas de Sem, Héber e Pelegue até Ur dos Caldeus.",
+        "featuredCharacters": [
+          "sem"
+        ],
+        "likes": 348,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois da dispersão das nações, o olhar se concentra em uma única linha familiar a partir de "
+          },
+          {
+            "type": "mention",
+            "characterId": "sem",
+            "value": "@sem.filhodenoe"
+          },
+          {
+            "type": "text",
+            "value": ": Arfaxade, Salá, Héber, Pelegue, Reú, Serugue, Naor e "
+          },
+          {
+            "type": "mention",
+            "characterId": "terah",
+            "value": "@tera.ur"
+          },
+          {
+            "type": "text",
+            "value": " — exatamente dez gerações desde Noé até o nascimento de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-11-10-26",
+          "ref": "Gênesis 11.10–26",
+          "book": "gn",
+          "chapter": 11,
+          "fromVerse": 10,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.11.NVI"
+        },
+        "contextNote": "Repare na simetria perfeita de Gênesis: 10 gerações de Adão até Noé (Gn 5) e 10 gerações de Sem até Abraão (Gn 11), encerrando ambos os capítulos com um pai e três filhos (Sem/Cam/Jafé e Abrão/Naor/Harã).",
+        "comments": []
+      },
+      {
+        "id": "post-gn11-familia-tera",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "De Ur a Harã · Preparando a jornada",
+        "ref": "Gn 11.27–32 · ONBV",
+        "badge": "Gênesis 11 · Parte 4/4 · Entra a família de Abrão",
+        "image": "assets/media/gn_11/gn11_caravana_ur_hara_post.jpg",
+        "mediaHint": "Terá idoso, Abrão, Sarai e o jovem Ló (aparências canônicas) caminhando com rebanhos e caravana deixando Ur dos Caldeus ao nascer do sol rumo a Harã.",
+        "featuredCharacters": [
+          "terah",
+          "abraao",
+          "sara",
+          "lo"
+        ],
+        "likes": 512,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "De "
+          },
+          {
+            "type": "term",
+            "key": "urDosCaldeus",
+            "value": "Ur dos Caldeus"
+          },
+          {
+            "type": "text",
+            "value": " até Harã, meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "terah",
+            "value": "@tera.ur"
+          },
+          {
+            "type": "text",
+            "value": " conduziu a mim, minha esposa "
+          },
+          {
+            "type": "mention",
+            "characterId": "sara",
+            "value": "@sara"
+          },
+          {
+            "type": "text",
+            "value": " e meu sobrinho "
+          },
+          {
+            "type": "mention",
+            "characterId": "lo",
+            "value": "@lo.sobrinho"
+          },
+          {
+            "type": "text",
+            "value": ". Com a partida de meu pai em Harã, sigo pronto para ouvir o chamado que mudará o destino de todas as famílias da terra."
+          }
+        ],
+        "verse": {
+          "id": "gn-11-27-32",
+          "ref": "Gênesis 11.27–32",
+          "book": "gn",
+          "chapter": 11,
+          "fromVerse": 27,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.11.NVI"
+        },
+        "contextNote": "Gênesis 11.30 (“Sarai era estéril; não tinha filhos”) planta dramaticamente a impossibilidade humana que tornará a promessa de Gênesis 12–21 um milagre inteiro da graça de Deus.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Luto e silêncio em Ur (Gn 11.27–30)",
+            "text": "Harã morreu ainda em Ur dos Caldeus, deixando seu filho Ló. Abrão casou-se com Sarai — e uma dor silenciosa já acompanha o casal desde o começo da jornada: Sarai era estéril e não tinha filhos.",
+            "replies": []
+          },
+          {
+            "characterId": "abraao",
+            "role": "A parada em Harã (Gn 11.31–32)",
+            "text": "Meu pai Terá tomou a mim, a Sarai e ao meu sobrinho Ló e saímos de Ur dos Caldeus com o coração voltado para Canaã. Paramos em Harã — onde hoje nos despedimos de meu pai, aos 205 anos.",
+            "replies": []
+          },
+          {
+            "characterId": "sara",
+            "role": "Olhando o horizonte de Harã",
+            "text": "Enterramos Terá nesta terra de passagem. Mas sinto que a nossa viagem não termina aqui.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn11-1",
+      "eraId": "gn_11",
+      "seriesTitle": "Babel · Parte 1/2 — Diário da Torre",
+      "nextLabel": "Parte 2/2 — Dispersão e Saída de Ur",
+      "nextReelId": "reel-gn11-2",
+      "characterId": "ninrode",
+      "videoAsset": "assets/media/gn_11/videos/gn11_torre_babel_timelapse.mp4",
+      "posterAsset": "assets/media/gn_11/gn11_torre_babel_post.jpg",
+      "mediaHint": "Timelapse 2D do zigurate de Babel subindo em camadas de tijolos cozidos em Sinar com som de fornos, pedreiros e vento seco.",
+      "durationLabel": "0:14",
+      "likes": 590,
+      "caption": "Timelapse da Torre de Babel em Sinar: tijolos cozidos no fogo e betume erguendo um monumento à ambição humana.",
+      "subtitle": "“Vamos construir uma cidade com uma torre que alcance os céus.” — Gn 11.4",
+      "ref": "Gn 11.1–9 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn11-2",
+      "eraId": "gn_11",
+      "seriesTitle": "Babel · Parte 2/2 — De Ur a Harã",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn11-1",
+      "characterId": "abraao",
+      "videoAsset": "assets/media/gn_11/videos/gn11_dispersao_ur.mp4",
+      "posterAsset": "assets/media/gn_11/gn11_caravana_ur_hara_post.jpg",
+      "mediaHint": "Mapa e caravana animados saindo de Ur dos Caldeus ao longo do rio Eufrates em direção a Harã sob o amanhecer dourado.",
+      "durationLabel": "0:12",
+      "likes": 510,
+      "caption": "Enquanto as nações se espalham desde Babel, meu pai Terá, minha esposa Sarai e eu iniciamos a travessia deixando Ur dos Caldeus.",
+      "subtitle": "“Partiram de Ur dos Caldeus em direção à terra de Canaã.” — Gn 11.31",
+      "ref": "Gn 11.27–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

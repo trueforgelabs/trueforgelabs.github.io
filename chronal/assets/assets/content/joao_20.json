@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "joao20": {
+      "word": "Meu Senhor e meu Deus!",
+      "characterId": "tome",
+      "question": "Tomé foi repreendido?",
+      "characterAnswer": "Ele me chamou para parar de duvidar e crer. E disse que são felizes os que creem sem ver. Eu precisei ver; ele chamou de felizes os que vão crer sem ver.",
+      "appNote": "Maria Madalena é a primeira a ver Jesus ressuscitado e a anunciar: eu vi o Senhor (20.18).",
+      "ref": "Jo 20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_20",
+      "title": "Meu Senhor e Meu Deus",
+      "ref": "Jo 20.1–31",
+      "state": "playable",
+      "description": "No primeiro dia da semana, ainda escuro, Maria Madalena encontra a pedra removida e corre a avisar Pedro e o discípulo amado, que correm ao sepulcro e veem os panos de linho. Maria chora no jardim, e Jesus a chama pelo nome: Maria! À tarde, ele aparece aos discípulos de portas trancadas: paz seja com vocês. Tomé não estava e diz que só crê vendo as marcas dos cravos. Uma semana depois, Jesus o convida a tocar, e Tomé diz: meu Senhor e meu Deus!",
+      "avatars": [
+        "tome",
+        "jesus",
+        "maria_madalena",
+        "pedro",
+        "joao_apostolo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_20": [
+      {
+        "id": "st-joao20-1",
+        "characterId": "tome",
+        "time": "Uma Semana Depois",
+        "image": "assets/media/joao_20/joao20_joao_20_post.jpg",
+        "mediaHint": "Um discípulo estendendo a mão trêmula em direção às marcas nas mãos de Jesus numa sala de portas trancadas, com os outros em volta.",
+        "ref": "Jo 20.1–31 · ONBV",
+        "caption": "Eu precisei ver as marcas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_20": [
+      {
+        "id": "post-joao20-joao-20",
+        "type": "image",
+        "characterId": "tome",
+        "time": "Uma Semana Depois",
+        "ref": "Jo 20.1–31 · ONBV",
+        "badge": "João 20 · Jerusalém · As Portas Trancadas",
+        "image": "assets/media/joao_20/joao20_joao_20_post.jpg",
+        "mediaHint": "Um discípulo estendendo a mão trêmula em direção às marcas nas mãos de Jesus numa sala de portas trancadas, com os outros em volta.",
+        "featuredCharacters": [
+          "tome"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu disse que só acreditaria se tocasse as marcas. Uma semana depois, ele estava diante de mim e me chamou para tocar. Eu só consegui dizer: "
+          },
+          {
+            "type": "term",
+            "key": "joao20",
+            "value": "Meu Senhor e meu Deus!"
+          }
+        ],
+        "verse": {
+          "id": "joao-20-1-31",
+          "ref": "João 20.1–31",
+          "book": "joao",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.20.NVI"
+        },
+        "contextNote": "20.31 diz por que estes sinais foram registrados: para que vocês creiam que Jesus é o Cristo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao20-1",
+      "eraId": "joao_20",
+      "seriesTitle": "João · A Cruz e o Jardim",
+      "nextLabel": "Ir para Jo 21",
+      "nextReelId": "reel-joao21-1",
+      "characterId": "tome",
+      "videoAsset": "assets/media/joao_20/videos/joao20_joao_20_reel.mp4",
+      "posterAsset": "assets/media/joao_20/joao20_joao_20_post.jpg",
+      "mediaHint": "Um discípulo estendendo a mão trêmula em direção às marcas nas mãos de Jesus numa sala de portas trancadas, com os outros em volta.",
+      "durationLabel": "0:34",
+      "likes": 910,
+      "caption": "Eu disse: Meu Senhor e meu Deus!",
+      "subtitle": "“Felizes são aqueles que não me viram e mesmo assim creram” — Jo 20.29",
+      "ref": "Jo 20.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

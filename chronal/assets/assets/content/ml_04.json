@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "malaquias4": {
+      "word": "nascerá o sol da justiça, trazendo cura em seus raios",
+      "characterId": "malaquias",
+      "question": "Como termina o Antigo Testamento?",
+      "characterAnswer": "Termina esperando. Eu anunciei o sol que traz cura e o profeta Elias que voltaria antes do grande dia. Depois de mim, o povo esperou muito tempo por uma nova voz.",
+      "appNote": "O anjo diz a Zacarias que João vai no espírito e no poder de Elias para unir pais e filhos (Lc 1.17). Jesus diz que Elias já veio, falando de João Batista (Mt 17.12–13). Elias aparece com Moisés na transfiguração (Mt 17.3).",
+      "ref": "Ml 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ml_04",
+      "title": "O Sol da Justiça",
+      "ref": "Ml 4.1–6",
+      "state": "playable",
+      "description": "O dia do julgamento vem queimando como fornalha, e os orgulhosos serão como palha. Mas para os que temem a Deus vai nascer o sol da justiça, com cura nos seus raios, e eles vão saltar como bezerros soltos. Lembrem a lei de Moisés. Antes do grande dia, Deus vai enviar o profeta Elias, que vai unir o coração dos pais e dos filhos. Assim termina a voz dos profetas, à espera.",
+      "avatars": [
+        "malaquias",
+        "elias",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ml_04": [
+      {
+        "id": "st-ml04-1",
+        "characterId": "malaquias",
+        "time": "Ao Amanhecer",
+        "image": "assets/media/ml_04/ml04_malaquias_4_post.jpg",
+        "mediaHint": "O sol nascendo sobre os campos de Judá, com bezerros saltando soltos no pasto e um profeta olhando para o horizonte.",
+        "ref": "Ml 4.1–6 · ONBV",
+        "caption": "Eu anunciei o sol da justiça."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ml_04": [
+      {
+        "id": "post-ml04-malaquias-4",
+        "type": "image",
+        "characterId": "malaquias",
+        "time": "Ao Amanhecer",
+        "ref": "Ml 4.1–6 · ONBV",
+        "badge": "Malaquias 4 · Judá · À Espera de Elias",
+        "image": "assets/media/ml_04/ml04_malaquias_4_post.jpg",
+        "mediaHint": "O sol nascendo sobre os campos de Judá, com bezerros saltando soltos no pasto e um profeta olhando para o horizonte.",
+        "featuredCharacters": [
+          "malaquias"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de tantas perguntas, eu deixei a última promessa: "
+          },
+          {
+            "type": "term",
+            "key": "malaquias4",
+            "value": "nascerá o sol da justiça, trazendo cura em seus raios"
+          },
+          {
+            "type": "text",
+            "value": ". E antes dele viria Elias."
+          }
+        ],
+        "verse": {
+          "id": "ml-04-1-6",
+          "ref": "Malaquias 4.1–6",
+          "book": "ml",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAL.4.NVI"
+        },
+        "contextNote": "Malaquias é o último livro do Antigo Testamento; depois dele, cerca de quatrocentos anos se passam até a vinda de João Batista.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ml04-1",
+      "eraId": "ml_04",
+      "seriesTitle": "Malaquias · O Mensageiro que Prepara o Caminho",
+      "nextLabel": "Voltar a Ml 1",
+      "nextReelId": "reel-ml01-1",
+      "characterId": "malaquias",
+      "videoAsset": "assets/media/ml_04/videos/ml04_malaquias_4_reel.mp4",
+      "posterAsset": "assets/media/ml_04/ml04_malaquias_4_post.jpg",
+      "mediaHint": "O sol nascendo sobre os campos de Judá, com bezerros saltando soltos no pasto e um profeta olhando para o horizonte.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Eu anunciei: vai nascer o sol da justiça, com cura nos seus raios.",
+      "subtitle": "“nascerá o sol da justiça, trazendo cura em seus raios” — Ml 4.2",
+      "ref": "Ml 4.1–6 · ONBV",
+      "comments": []
+    }
+  ]
+}

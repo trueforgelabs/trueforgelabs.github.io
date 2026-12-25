@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "ocasiaoComoEsta": {
+      "word": "Quem sabe se não foi para uma ocasião como esta que você foi escolhida como rainha",
+      "characterId": "mordecai",
+      "question": "Por que você disse que o socorro viria de outro lugar?",
+      "characterAnswer": "Porque eu sabia que o nosso povo não seria abandonado. A questão não era se haveria livramento, mas se Ester faria parte dele. Às vezes a posição em que estamos é exatamente o lugar onde somos necessários.",
+      "appNote": "O livro de Ester nunca menciona o nome de Deus, mas o jejum (Et 4.16) e a certeza de livramento 'de outra parte' (4.14) apontam para a sua ação escondida.",
+      "ref": "Et 4.13–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "et_04",
+      "title": "Para uma Ocasião Como Esta",
+      "ref": "Et 4.1–17",
+      "state": "playable",
+      "description": "Mordecai rasga as roupas e clama pela cidade, e os judeus jejuam em todas as províncias. Ester fica sabendo e manda perguntar o motivo. Mordecai envia uma cópia do decreto e pede que ela interceda junto ao rei. Ester lembra que quem entra sem ser chamado pode morrer. Mordecai responde: quem sabe não foi para uma ocasião como esta? Ester pede três dias de jejum.",
+      "avatars": [
+        "mordecai",
+        "ester"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "et_04": [
+      {
+        "id": "st-et04-1",
+        "characterId": "mordecai",
+        "time": "Porta do Palácio · Pano de Saco",
+        "image": "assets/media/et_04/et04_ocasiao_como_esta_post.jpg",
+        "mediaHint": "Mordecai vestido de pano de saco e com cinzas na cabeça diante da porta do palácio, entregando uma cópia do decreto a um mensageiro da rainha.",
+        "ref": "Et 4.1–17 · ONBV",
+        "caption": "Quando soube do decreto, rasguei as roupas, vesti pano de saco, joguei cinza na cabeça e saí pela cidade chorando alto."
+      }
+    ]
+  },
+  "postsByEra": {
+    "et_04": [
+      {
+        "id": "post-et04-ocasiao-como-esta",
+        "type": "image",
+        "characterId": "mordecai",
+        "time": "Porta do Palácio · Pano de Saco",
+        "ref": "Et 4.1–17 · ONBV",
+        "badge": "Ester 4 · Susã · Quem Sabe?",
+        "image": "assets/media/et_04/et04_ocasiao_como_esta_post.jpg",
+        "mediaHint": "Mordecai vestido de pano de saco e com cinzas na cabeça diante da porta do palácio, entregando uma cópia do decreto a um mensageiro da rainha.",
+        "featuredCharacters": [
+          "mordecai",
+          "ester"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ester mandou dizer que quem entra sem ser chamado diante do rei pode morrer. Respondi: não pense que você vai escapar só por estar no palácio. Se ficar calada, o socorro virá de outro lugar. "
+          },
+          {
+            "type": "term",
+            "key": "ocasiaoComoEsta",
+            "value": "Quem sabe se não foi para uma ocasião como esta que você foi escolhida como rainha"
+          },
+          {
+            "type": "text",
+            "value": "? Ela respondeu: façam jejum por minha causa durante três dias. Depois irei ao rei; se eu tiver de morrer, morrerei."
+          }
+        ],
+        "verse": {
+          "id": "et-04-1-17",
+          "ref": "Ester 4.1–17",
+          "book": "et",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EST.4.NVI"
+        },
+        "contextNote": "Ninguém podia entrar no pátio interno do rei sem ser chamado, a não ser que o rei estendesse o cetro de ouro (Et 4.11).",
+        "comments": [
+          {
+            "characterId": "ester",
+            "role": "Rainha da Pérsia",
+            "text": "Vá e reúna todos os judeus de Susã; façam jejum por minha causa. Se eu tiver de morrer, morrerei!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-et04-1",
+      "eraId": "et_04",
+      "seriesTitle": "Ester · O Decreto",
+      "nextLabel": "Ir para Et 5",
+      "nextReelId": "reel-et05-1",
+      "characterId": "mordecai",
+      "videoAsset": "assets/media/et_04/videos/et04_ocasiao_como_esta_reel.mp4",
+      "posterAsset": "assets/media/et_04/et04_ocasiao_como_esta_post.jpg",
+      "mediaHint": "Mordecai vestido de pano de saco e com cinzas na cabeça diante da porta do palácio, entregando uma cópia do decreto a um mensageiro da rainha.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Quem sabe se não foi para uma ocasião como esta que você chegou ao trono?",
+      "subtitle": "“Quem sabe se não foi para uma ocasião como esta” — Et 4.14",
+      "ref": "Et 4.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

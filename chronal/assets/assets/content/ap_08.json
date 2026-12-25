@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse8": {
+      "word": "houve silêncio no céu inteiro durante cerca de meia hora",
+      "characterId": "joao_apostolo",
+      "question": "O que as orações têm a ver com as trombetas?",
+      "characterAnswer": "Eu vi o anjo misturar o incenso com as orações do povo de Deus diante do altar. Logo depois, o fogo do altar foi lançado à terra. As orações dos santos não ficam sem resposta.",
+      "appNote": "As pragas das trombetas atingem a terça parte da terra, do mar, das águas e da luz, lembrando as pragas do Egito (Êx 7–10).",
+      "ref": "Ap 8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_08",
+      "title": "Silêncio no Céu",
+      "ref": "Ap 8.1–13",
+      "state": "playable",
+      "description": "Quando o Cordeiro quebra o sétimo selo, o céu inteiro fica em silêncio por cerca de meia hora. Sete anjos recebem sete trombetas. Outro anjo oferece incenso com as orações do povo de Deus no altar de ouro e depois lança fogo do altar sobre a terra. As quatro primeiras trombetas atingem a terça parte da terra, do mar, dos rios e da luz. Uma águia anuncia três ais.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_08": [
+      {
+        "id": "st-ap08-1",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Altar de Ouro",
+        "image": "assets/media/ap_08/ap08_apocalipse_8_post.jpg",
+        "mediaHint": "Um anjo segurando um incensário de ouro diante de um altar, com fumaça perfumada subindo, e sete anjos com trombetas ao redor.",
+        "ref": "Ap 8.1–13 · ONBV",
+        "caption": "Eu ouvi o céu inteiro ficar em silêncio."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_08": [
+      {
+        "id": "post-ap08-apocalipse-8",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Altar de Ouro",
+        "ref": "Ap 8.1–13 · ONBV",
+        "badge": "Apocalipse 8 · O Céu · Sete Trombetas",
+        "image": "assets/media/ap_08/ap08_apocalipse_8_post.jpg",
+        "mediaHint": "Um anjo segurando um incensário de ouro diante de um altar, com fumaça perfumada subindo, e sete anjos com trombetas ao redor.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando o Cordeiro quebrou o sétimo selo, "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse8",
+            "value": "houve silêncio no céu inteiro durante cerca de meia hora"
+          },
+          {
+            "type": "text",
+            "value": ". Depois, eu vi as orações do povo de Deus subirem com o incenso."
+          }
+        ],
+        "verse": {
+          "id": "ap-08-1-13",
+          "ref": "Apocalipse 8.1–13",
+          "book": "ap",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.8.NVI"
+        },
+        "contextNote": "A águia anuncia três ais pelas trombetas que ainda faltam (8.13).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap08-1",
+      "eraId": "ap_08",
+      "seriesTitle": "Apocalipse · O Trono e os Selos",
+      "nextLabel": "Ir para Ap 9",
+      "nextReelId": "reel-ap09-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_08/videos/ap08_apocalipse_8_reel.mp4",
+      "posterAsset": "assets/media/ap_08/ap08_apocalipse_8_post.jpg",
+      "mediaHint": "Um anjo segurando um incensário de ouro diante de um altar, com fumaça perfumada subindo, e sete anjos com trombetas ao redor.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Eu ouvi meia hora de silêncio no céu.",
+      "subtitle": "“subia para Deus o perfume do incenso com as orações do povo de Deus” — Ap 8.4",
+      "ref": "Ap 8.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

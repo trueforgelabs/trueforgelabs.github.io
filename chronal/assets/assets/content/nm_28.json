@@ -1,0 +1,106 @@
+{
+  "characters": {},
+  "terms": {
+    "ofertaContinua": {
+      "word": "um cordeiro pela manhã e outro ao entardecer, sem cessar",
+      "characterId": "eleazar",
+      "question": "Por que havia uma oferta toda manhã e outra todo pôr do sol todos os dias do ano?",
+      "characterAnswer": "Para marcar o início e o fim de cada dia do povo na presença do Senhor! Antes de abrir a tenda para o trabalho e quando o sol baixava no horizonte, o altar de Israel permanecia aceso em gratidão contínua — lembrando à nova geração que a comunhão com Deus não é só para dias de crise, mas para a rotina inteira!",
+      "appNote": "Números 28 e 29 formam um calendário completo entregue à geração nascida no deserto, organizando as ofertas públicas de todo o ano litúrgico (diário, semanal, mensal e anual).",
+      "ref": "Nm 28.1–8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_28",
+      "title": "O Ritmo da Adoração: Manhã, Tarde, Sábado e Páscoa",
+      "ref": "Nm 28.1–31",
+      "state": "playable",
+      "description": "Preparando a nova geração para a vida fixa em Canaã, o Senhor recorda o calendário constante de adoração: ofertas toda manhã e todo entardecer, descanso sabático, lua nova, Páscoa e Primícias.",
+      "avatars": [
+        "eleazar",
+        "moises",
+        "fineias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_28": [
+      {
+        "id": "st-nm28-1",
+        "characterId": "eleazar",
+        "time": "Altar de Bronze · Amanhecer e Crepúsculo",
+        "image": "assets/media/nm_28/nm28_ritmo_adoracao_post.jpg",
+        "mediaHint": "Altar do Tabernáculo ao amanhecer e ao pôr do sol com fina fumaça dourada subindo ao céu sereno enquanto a nova geração aprende o ritmo da adoração.",
+        "ref": "Nm 28.3–8 · ONBV",
+        "caption": "Um cordeiro ao nascer do sol e outro ao entardecer — todo dia de Israel começa e termina nas mãos do Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_28": [
+      {
+        "id": "post-nm28-calendario-diario",
+        "type": "image",
+        "characterId": "eleazar",
+        "time": "Campinas de Moabe · Constância no Culto",
+        "ref": "Nm 28.1–31 · ONBV",
+        "badge": "Números 28 · Capítulo completo · Adoração no cotidiano",
+        "image": "assets/media/nm_28/nm28_ritmo_adoracao_post.jpg",
+        "mediaHint": "Cena serena de dois tempos do dia diante da Tenda do Encontro: luz da aurora e luz do crepúsculo sobre as ofertas de farinha, azeite e primícias da colheita.",
+        "featuredCharacters": [
+          "eleazar",
+          "moises",
+          "fineias"
+        ],
+        "likes": 648,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Às vésperas de entrarmos na terra das colheitas, o Senhor renova para a nova geração o ritmo diário do santuário: "
+          },
+          {
+            "type": "term",
+            "key": "ofertaContinua",
+            "value": "um cordeiro pela manhã e outro ao entardecer, sem cessar"
+          },
+          {
+            "type": "text",
+            "value": ", ofertas dobradas no sábado, celebração a cada lua nova, a Páscoa da libertação e a Festa das Semanas trazendo os primeiros frutos do trigo!"
+          }
+        ],
+        "verse": {
+          "id": "nm-28-1-31",
+          "ref": "Números 28.1–31",
+          "book": "nm",
+          "chapter": 28,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.28.NVI"
+        },
+        "contextNote": "Ao ensinar a geração jovem antes da entrada em Canaã, Deus ancora o futuro cotidiano da nação na gratidão e no descanso regular.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm28-1",
+      "eraId": "nm_28",
+      "seriesTitle": "Números 28 · Manhã, Tarde e Gratidão",
+      "nextLabel": "Próximo: As Festas do Sétimo Mês",
+      "nextReelId": "reel-nm29-1",
+      "characterId": "eleazar",
+      "videoAsset": "assets/media/nm_28/videos/nm28_adoracao_reel.mp4",
+      "posterAsset": "assets/media/nm_28/nm28_ritmo_adoracao_post.jpg",
+      "mediaHint": "Passagem suave do nascer do sol ao entardecer dourado sobre o Tabernáculo em paz.",
+      "durationLabel": "0:26",
+      "likes": 604,
+      "caption": "De manhã ao acordar e à tarde ao descansar, o altar lembra o povo inteiro de que cada dia pertence ao Senhor.",
+      "subtitle": "“Um cordeiro pela manhã e o outro ao cair da tarde.” — Nm 28.4",
+      "ref": "Nm 28.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

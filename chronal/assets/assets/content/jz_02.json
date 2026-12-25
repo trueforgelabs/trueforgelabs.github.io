@@ -1,0 +1,127 @@
+{
+  "characters": {},
+  "terms": {
+    "boquim": {
+      "word": "Boquim",
+      "characterId": "anciaos_israel",
+      "question": "O que significa o nome Boquim?",
+      "characterAnswer": "Significa 'os que choram'. Foi ali que todo o povo levantou a voz em lágrimas quando o anjo do Senhor nos mostrou que os deuses dos cananeus seriam uma armadilha para nós. Nós mesmos demos o nome, para que ninguém esquecesse.",
+      "appNote": "Jz 2.11–19 resume o ciclo que estrutura o livro: pecado, entrega aos inimigos, clamor, juiz libertador e nova recaída após a morte do juiz.",
+      "ref": "Jz 2.1–5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_02",
+      "title": "O Choro de Boquim",
+      "ref": "Jz 2.1–23",
+      "state": "playable",
+      "description": "O anjo do Senhor sobe de Gilgal a Boquim e repreende Israel por fazer alianças com os povos da terra. Josué morre aos 110 anos, surge uma geração que não conhecia o Senhor, e começa o ciclo: infidelidade, opressão, clamor e juízes libertadores.",
+      "avatars": [
+        "anciaos_israel",
+        "nova_geracao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_02": [
+      {
+        "id": "st-jz02-1",
+        "characterId": "anciaos_israel",
+        "time": "Boquim · Vindo de Gilgal",
+        "image": "assets/media/jz_02/jz02_boquim_choro_post.jpg",
+        "mediaHint": "Multidão de israelitas chorando ajoelhada em um vale ao entardecer, enquanto uma figura luminosa do anjo do Senhor se afasta pela estrada que vem de Gilgal.",
+        "ref": "Jz 2.1–23 · ONBV",
+        "caption": "Hoje o anjo do Senhor subiu de Gilgal e nos lembrou: Ele nunca quebrou a aliança — nós é que não derrubamos os altares dos povos da terra e ainda fizemos acordos com eles. O povo chorou tanto que demos a este lugar o nome de Boquim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_02": [
+      {
+        "id": "post-jz02-boquim-choro",
+        "type": "image",
+        "characterId": "anciaos_israel",
+        "time": "Boquim · Vindo de Gilgal",
+        "ref": "Jz 2.1–23 · ONBV",
+        "badge": "Juízes 2 · Repreensão em Boquim · Uma Nova Geração",
+        "image": "assets/media/jz_02/jz02_boquim_choro_post.jpg",
+        "mediaHint": "Multidão de israelitas chorando ajoelhada em um vale ao entardecer, enquanto uma figura luminosa do anjo do Senhor se afasta pela estrada que vem de Gilgal.",
+        "featuredCharacters": [
+          "anciaos_israel",
+          "nova_geracao"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nós, os anciãos que vimos as obras do Senhor ao lado de Josué, choramos em "
+          },
+          {
+            "type": "term",
+            "key": "boquim",
+            "value": "Boquim"
+          },
+          {
+            "type": "text",
+            "value": " junto com "
+          },
+          {
+            "type": "mention",
+            "characterId": "nova_geracao",
+            "value": "@filhos.deserto"
+          },
+          {
+            "type": "text",
+            "value": ". Oferecemos sacrifícios — mas temo pelos nossos netos: estão crescendo sem conhecer o Senhor nem o que Ele fez por Israel."
+          }
+        ],
+        "verse": {
+          "id": "jz-02-1-23",
+          "ref": "Juízes 2.1–23",
+          "book": "jz",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.2.NVI"
+        },
+        "contextNote": "Jz 2.6–10 reconta a morte de Josué (cf. Js 24.29–31) para marcar a virada: a geração que viu os milagres passa, e a seguinte não conhece o Senhor.",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Filhos da Promessa",
+            "text": "Nós choramos hoje e prometemos fidelidade. Que nossos filhos não esqueçam o que nós vimos!",
+            "replies": [
+              {
+                "characterId": "anciaos_israel",
+                "role": "Anciãos de Israel",
+                "text": "Contem a eles cada travessia, cada muralha que caiu. Fé que não é contada não chega à próxima geração."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz02-1",
+      "eraId": "jz_02",
+      "seriesTitle": "Tempo dos Juízes · O Ciclo Começa",
+      "nextLabel": "Ir para Jz 3",
+      "nextReelId": "reel-jz03-1",
+      "characterId": "anciaos_israel",
+      "videoAsset": "assets/media/jz_02/videos/jz02_boquim_choro_reel.mp4",
+      "posterAsset": "assets/media/jz_02/jz02_boquim_choro_post.jpg",
+      "mediaHint": "Multidão de israelitas chorando ajoelhada em um vale ao entardecer, enquanto uma figura luminosa do anjo do Senhor se afasta pela estrada que vem de Gilgal.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Uma geração inteira passou. A pergunta agora é se os nossos filhos vão conhecer o Senhor que nos trouxe até aqui.",
+      "subtitle": "“Então o Senhor levantou juízes que livraram Israel dos inimigos que os atacavam.” — Jz 2.16",
+      "ref": "Jz 2.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

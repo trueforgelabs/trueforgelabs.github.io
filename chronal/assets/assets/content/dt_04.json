@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "nenhumaForma": {
+      "word": "vocês ouviram a voz, mas não viram forma alguma",
+      "characterId": "moises",
+      "question": "Por que você insiste tanto que o povo lembre que não viu imagem nenhuma no fogo de Horebe?",
+      "characterAnswer": "Porque qualquer estátua que mãos humanas esculpirem diminui o Deus vivo! Quando o Senhor falou conosco no monte em chamas, Ele escolheu revelar-se pela Palavra, não por uma figura — para que nunca nos curvassemos diante de animais, pedras, do sol ou das estrelas, que Ele mesmo criou.",
+      "appNote": "Dt 4.35–39 traz uma das declarações monoteístas mais claras da Escritura ('O Senhor é Deus, e nenhum outro há senão ele') unida à promessa de graça em Dt 4.29–31.",
+      "ref": "Dt 4.12–19, 35 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_04",
+      "title": "O Fogo de Horebe e o Deus Único",
+      "ref": "Dt 4.1–49",
+      "state": "playable",
+      "description": "Moisés encerra o primeiro discurso conclamando Israel a guardar a Lei com sabedoria diante das nações, rejeitar toda imagem de escultura, crer na misericórdia no retorno e designar três cidades de refúgio.",
+      "avatars": [
+        "moises",
+        "anciaos_israel",
+        "eleazar",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_04": [
+      {
+        "id": "st-dt04-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Clímax do 1º Discurso",
+        "image": "assets/media/dt_04/dt04_fogo_horebe_post.jpg",
+        "mediaHint": "Visão poética ao entardecer combinando a lembrança da chama luminosa subindo aos céus no Monte Horebe sem nenhuma figura visível e o povo atento ouvindo Moisés em Moabe.",
+        "ref": "Dt 4.1–49 · ONBV",
+        "caption": "Em Horebe vocês ouviram a voz no meio do fogo, mas não viram forma alguma — não façam ídolos de pedra, madeira ou astros! O Senhor é Deus em cima nos céus e embaixo na terra!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_04": [
+      {
+        "id": "post-dt04-deus-unico",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Além do Jordão",
+        "ref": "Dt 4.1–49 · ONBV",
+        "badge": "Deuteronômio 4 · Sabedoria & Monoteísmo",
+        "image": "assets/media/dt_04/dt04_fogo_horebe_post.jpg",
+        "mediaHint": "Moisés erguendo as mãos sob o céu estrelado crepuscular em Moabe diante de famílias israelitas, evocando a grandeza do Criador acima do sol, da lua e das estrelas.",
+        "featuredCharacters": [
+          "moises",
+          "anciaos_israel",
+          "eleazar"
+        ],
+        "likes": 962,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ouçam agora os estatutos para viverem com sabedoria diante de todos os povos: não acrescentem nem tirem uma só palavra! Lembrem-se do dia em Horebe: "
+          },
+          {
+            "type": "term",
+            "key": "nenhumaForma",
+            "value": "vocês ouviram a voz, mas não viram forma alguma"
+          },
+          {
+            "type": "text",
+            "value": ". Jamais corrompam o coração com ídolos! E mesmo se no futuro distante seus filhos caírem e forem espalhados entre as nações, saibam: se ali buscarem ao Senhor de todo o coração e de toda a alma, Ele é Deus misericordioso e não os abandonará! Também já separei três cidades de refúgio deste lado do Jordão — Bezer, Ramote e Golã — para proteger o inocente."
+          }
+        ],
+        "verse": {
+          "id": "dt-04-1-49",
+          "ref": "Deuteronômio 4.1–49",
+          "book": "dt",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 49,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.4.NVI"
+        },
+        "contextNote": "Dt 4.29 ('buscarás ao Senhor e o acharás quando o buscares de todo o teu coração') antecipa a esperança de restauração mesmo diante de futuras quedas históricas.",
+        "comments": [
+          {
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
+            "text": "Que grande nação tem um Deus tão próximo quanto o Senhor está de nós cada vez que o invocamos? Essa pergunta merece ecoar em cada tenda de Israel!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt04-1",
+      "eraId": "dt_04",
+      "seriesTitle": "Horebe · Um Deus Tão Próximo",
+      "nextLabel": "Ir para Dt 5",
+      "nextReelId": "reel-dt05-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_04/videos/dt04_horebe_reel.mp4",
+      "posterAsset": "assets/media/dt_04/dt04_fogo_horebe_post.jpg",
+      "mediaHint": "Céu noturno estrelado sobre as campinas de Moabe com a luz das fogueiras das doze tribos abaixo e Moisés olhando para o firmamento.",
+      "durationLabel": "0:33",
+      "likes": 934,
+      "caption": "Que grande nação tem um Deus tão próximo quanto o Senhor, nosso Deus, todas as vezes que o invocamos?",
+      "subtitle": "“Só o Senhor é Deus em cima no céu e embaixo na terra; nenhum outro há.” — Dt 4.39",
+      "ref": "Dt 4.1–49 · ONBV",
+      "comments": []
+    }
+  ]
+}

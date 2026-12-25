@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "bezerrosDeOuroJeu": {
+      "word": "os bezerros de ouro de Betel e Dã",
+      "characterId": "jeu",
+      "question": "Se você destruiu Baal, por que deixou os bezerros de ouro?",
+      "characterAnswer": "Porque eles sustentavam o meu reino separado de Jerusalém, como no tempo de Jeroboão. Fui zeloso contra Baal, mas não segui o Senhor de todo o coração.",
+      "appNote": "O Senhor promete a Jeú quatro gerações no trono (2 Rs 10.30), mas Oseias condena a violência de Jezreel (Os 1.4). O Obelisco Negro de Salmaneser III mostra Jeú ajoelhado pagando tributo à Assíria.",
+      "ref": "2 Rs 10.28–31 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_10",
+      "title": "O Zelo de Jeú",
+      "ref": "2 Rs 10.1–36",
+      "state": "playable",
+      "description": "Jeú manda os líderes de Samaria escolherem um filho de Acabe para lutar; com medo, eles matam os setenta filhos de Acabe. Jeú elimina a casa de Acabe e chama Jonadabe, filho de Recabe, para ver o seu zelo. Convoca um grande sacrifício a Baal, mata todos os seus adoradores e transforma o templo de Baal em sanitários. Mas mantém os bezerros de ouro de Betel e Dã.",
+      "avatars": [
+        "jeu"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_10": [
+      {
+        "id": "st-2rs10-1",
+        "characterId": "jeu",
+        "time": "Templo de Baal · Samaria",
+        "image": "assets/media/2rs_10/2rs10_zelo_de_jeu_post.jpg",
+        "mediaHint": "Soldados de Jeú derrubando a coluna sagrada do templo de Baal em Samaria, enquanto Jeú observa de braços cruzados ao lado de Jonadabe, filho de Recabe.",
+        "ref": "2 Rs 10.1–36 · ONBV",
+        "caption": "Anunciei um grande sacrifício a Baal e reuni todos os seus profetas, sacerdotes e adoradores. Ninguém podia faltar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_10": [
+      {
+        "id": "post-2rs10-zelo-de-jeu",
+        "type": "image",
+        "characterId": "jeu",
+        "time": "Templo de Baal · Samaria",
+        "ref": "2 Rs 10.1–36 · ONBV",
+        "badge": "2 Reis 10 · Samaria · O Fim do Culto a Baal",
+        "image": "assets/media/2rs_10/2rs10_zelo_de_jeu_post.jpg",
+        "mediaHint": "Soldados de Jeú derrubando a coluna sagrada do templo de Baal em Samaria, enquanto Jeú observa de braços cruzados ao lado de Jonadabe, filho de Recabe.",
+        "featuredCharacters": [
+          "jeu"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Chamei Jonadabe para o meu carro: venha ver como tenho sido zeloso para com o Senhor! Acabe serviu pouco a Baal; eu fingi que serviria muito mais. Quando o templo de Baal ficou lotado, meus guardas entraram. Derrubamos o templo, e ele virou sanitário público. Mas "
+          },
+          {
+            "type": "term",
+            "key": "bezerrosDeOuroJeu",
+            "value": "os bezerros de ouro de Betel e Dã"
+          },
+          {
+            "type": "text",
+            "value": " continuaram em pé."
+          }
+        ],
+        "verse": {
+          "id": "2rs-10-1-36",
+          "ref": "2 Reis 10.1–36",
+          "book": "2rs",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.10.NVI"
+        },
+        "contextNote": "Nos dias de Jeú, o Senhor começa a diminuir o território de Israel, e Hazael conquista toda a terra de Gileade (2 Rs 10.32–33).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs10-1",
+      "eraId": "2rs_10",
+      "seriesTitle": "2 Reis · Jeú e a Casa de Acabe",
+      "nextLabel": "Ir para 2 Rs 11",
+      "nextReelId": "reel-2rs11-1",
+      "characterId": "jeu",
+      "videoAsset": "assets/media/2rs_10/videos/2rs10_zelo_de_jeu_reel.mp4",
+      "posterAsset": "assets/media/2rs_10/2rs10_zelo_de_jeu_post.jpg",
+      "mediaHint": "Soldados de Jeú derrubando a coluna sagrada do templo de Baal em Samaria, enquanto Jeú observa de braços cruzados ao lado de Jonadabe, filho de Recabe.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Venha ver o meu zelo pelo Senhor! Não restou vestígio de Baal em Israel.",
+      "subtitle": "“Jeú não deixou nem vestígio de Baal em Israel” — 2 Rs 10.28",
+      "ref": "2 Rs 10.1–36 · ONBV",
+      "comments": []
+    }
+  ]
+}

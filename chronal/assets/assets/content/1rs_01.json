@@ -1,0 +1,210 @@
+{
+  "characters": {
+    "adonias": {
+      "id": "adonias",
+      "name": "Adonias",
+      "handle": "@adonias.principe",
+      "avatar": "assets/characters/adonias/avatar.jpg",
+      "sheetAsset": "assets/characters/adonias/sheet.jpg",
+      "status": "Quis ser rei antes da hora",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "1rs_01",
+      "bio": "Quarto filho de Davi, nascido de Hagite. Meu pai nunca me contrariou. Quando ele envelheceu, preparei carros e cavaleiros e me declarei rei junto à pedra de Zoelete.",
+      "lineage": "Filho de Davi e Hagite"
+    },
+    "benaia": {
+      "id": "benaia",
+      "name": "Benaia",
+      "handle": "@benaia.guarda",
+      "avatar": "assets/characters/benaia/avatar.jpg",
+      "sheetAsset": "assets/characters/benaia/sheet.jpg",
+      "status": "Chefe da guarda real",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_01",
+      "bio": "Filho de Joiada, de Cabzeel. Desci num poço num dia de neve para matar um leão. Comandei os queretitas e os peletitas e cumpri as ordens do rei Salomão até o fim.",
+      "lineage": "Filho de Joiada · Valentes de Davi"
+    },
+    "zadoque": {
+      "id": "zadoque",
+      "name": "Zadoque",
+      "handle": "@zadoque.sacerdote",
+      "avatar": "assets/characters/zadoque/avatar.jpg",
+      "sheetAsset": "assets/characters/zadoque/sheet.jpg",
+      "status": "Sacerdote que ungiu Salomão",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_01",
+      "bio": "Sacerdote da linhagem de Eleazar. Fiquei ao lado de Davi na fuga de Absalão e, junto à fonte de Giom, derramei o óleo sobre a cabeça de Salomão.",
+      "lineage": "Linhagem de Eleazar · Sacerdote"
+    },
+    "joiada_benaia": {
+      "id": "joiada_benaia",
+      "name": "Joiada (pai de Benaia)",
+      "handle": "@joiada.cabzeel",
+      "avatar": "assets/characters/joiada_benaia/avatar.jpg",
+      "sheetAsset": "assets/characters/joiada_benaia/sheet.jpg",
+      "status": "Pai de Benaia · 2 Sm 23; 1 Rs 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_01",
+      "bio": "Sacerdote de Cabzeel e pai de Benaia, o fiel comandante da guarda de Davi e chefe do exército de Salomão.",
+      "lineage": "Pai de Benaia (2 Sm 23.20; 1 Rs 1.8; 1 Cr 27.5)"
+    }
+  },
+  "terms": {
+    "chifresDoAltar": {
+      "word": "aos chifres do altar",
+      "characterId": "zadoque",
+      "question": "Por que Adonias correu para os chifres do altar?",
+      "characterAnswer": "Os chifres eram as pontas nos quatro cantos do altar. Quem se agarrava a eles pedia proteção diante do Senhor. Adonias sabia que tinha tentado tomar o trono e temia pela vida.",
+      "appNote": "O altar como refúgio aparece em Êx 21.13–14. Salomão poupa Adonias com uma condição (1 Rs 1.52), mas a disputa volta em 1 Rs 2.",
+      "ref": "1 Rs 1.50–53 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_01",
+      "title": "Salomão Ungido em Giom",
+      "ref": "1 Rs 1.1–53",
+      "state": "playable",
+      "description": "Davi envelhece, e Adonias se proclama rei com o apoio de Joabe e Abiatar. Natã e Bate-Seba lembram Davi de seu juramento, e Davi ordena que Salomão seja ungido em Giom por Zadoque e Natã. O povo toca trombetas, e Adonias foge para os chifres do altar.",
+      "avatars": [
+        "davi",
+        "salomao",
+        "bate_seba",
+        "nata",
+        "adonias",
+        "zadoque"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_01": [
+      {
+        "id": "st-1rs01-1",
+        "characterId": "zadoque",
+        "time": "Fonte de Giom · Jerusalém",
+        "image": "assets/media/1rs_01/1rs01_uncao_salomao_post.jpg",
+        "mediaHint": "O sacerdote Zadoque derramando óleo de um chifre sobre a cabeça do jovem Salomão montado na mula do rei Davi, junto à fonte de Giom, com o profeta Natã e Benaia ao lado e o povo tocando trombetas.",
+        "ref": "1 Rs 1.1–53 · ONBV",
+        "caption": "Adonias fazia um banquete em En-Rogel e já se chamava de rei. O rei Davi mandou: ponham Salomão na minha mula, levem-no a Giom e ungi-o rei."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_01": [
+      {
+        "id": "post-1rs01-uncao-salomao",
+        "type": "image",
+        "characterId": "zadoque",
+        "time": "Fonte de Giom · Jerusalém",
+        "ref": "1 Rs 1.1–53 · ONBV",
+        "badge": "1 Reis 1 · Giom · Viva o Rei Salomão",
+        "image": "assets/media/1rs_01/1rs01_uncao_salomao_post.jpg",
+        "mediaHint": "O sacerdote Zadoque derramando óleo de um chifre sobre a cabeça do jovem Salomão montado na mula do rei Davi, junto à fonte de Giom, com o profeta Natã e Benaia ao lado e o povo tocando trombetas.",
+        "featuredCharacters": [
+          "zadoque",
+          "salomao",
+          "nata",
+          "adonias"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Tirei o chifre de azeite da Tenda e ungi "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": " em Giom, ao lado de "
+          },
+          {
+            "type": "mention",
+            "characterId": "nata",
+            "value": "@nata.profeta"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "benaia",
+            "value": "@benaia.guarda"
+          },
+          {
+            "type": "text",
+            "value": ". O povo tocou trombetas e gritou tão alto que a terra estremeceu! Lá em En-Rogel, "
+          },
+          {
+            "type": "mention",
+            "characterId": "adonias",
+            "value": "@adonias.principe"
+          },
+          {
+            "type": "text",
+            "value": " ouviu o barulho, largou o banquete e correu para se agarrar "
+          },
+          {
+            "type": "term",
+            "key": "chifresDoAltar",
+            "value": "aos chifres do altar"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1rs-01-1-53",
+          "ref": "1 Reis 1.1–53",
+          "book": "1rs",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 53,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.1.NVI"
+        },
+        "contextNote": "Davi cumpre o juramento feito a Bate-Seba (1 Rs 1.30), e a promessa de 2 Sm 7.12 começa a se realizar em Salomão.",
+        "comments": [
+          {
+            "characterId": "adonias",
+            "role": "Filho de Davi",
+            "text": "Que o rei Salomão me jure hoje que não matará o seu servo à espada!"
+          },
+          {
+            "characterId": "benaia",
+            "role": "Chefe da guarda",
+            "text": "Amém! Que o Senhor esteja com Salomão como esteve com o rei Davi, e torne o seu trono ainda maior!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs01-1",
+      "eraId": "1rs_01",
+      "seriesTitle": "1 Reis · O Reino de Salomão",
+      "nextLabel": "Ir para 1 Rs 2",
+      "nextReelId": "reel-1rs02-1",
+      "characterId": "zadoque",
+      "videoAsset": "assets/media/1rs_01/videos/1rs01_uncao_salomao_reel.mp4",
+      "posterAsset": "assets/media/1rs_01/1rs01_uncao_salomao_post.jpg",
+      "mediaHint": "O sacerdote Zadoque derramando óleo de um chifre sobre a cabeça do jovem Salomão montado na mula do rei Davi, junto à fonte de Giom, com o profeta Natã e Benaia ao lado e o povo tocando trombetas.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Ungimos Salomão em Giom, e a terra estremeceu com o grito: viva o rei!",
+      "subtitle": "“declaro que seu filho Salomão será o próximo rei” — 1 Rs 1.30",
+      "ref": "1 Rs 1.1–53 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "characters": {},
+  "terms": {
+    "porcaoDobrada": {
+      "word": "porção dobrada",
+      "characterId": "eliseu",
+      "question": "Por que você pediu porção dobrada, e não o mesmo espírito de Elias?",
+      "characterAnswer": "Pela Lei, o filho mais velho recebia porção dobrada da herança. Eu não queria ser maior que o meu mestre; queria ser reconhecido como o herdeiro dele, o filho que continua a missão do pai.",
+      "appNote": "A herança dobrada do primogênito está em Dt 21.17. Elias diz que o pedido é difícil e depende de Eliseu vê-lo partir (2 Rs 2.10). Os discípulos dos profetas reconhecem: 'o espírito de Elias repousa sobre Eliseu' (2.15).",
+      "ref": "2 Rs 2.9–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_02",
+      "title": "O Carro de Fogo",
+      "ref": "2 Rs 2.1–25",
+      "state": "playable",
+      "description": "Elias passa por Gilgal, Betel e Jericó, e Eliseu se recusa a deixá-lo. No Jordão, Elias bate nas águas com o manto e os dois atravessam a seco. Eliseu pede porção dobrada do seu espírito. Um carro de fogo os separa, e Elias sobe ao céu num redemoinho. Eliseu pega o manto, divide o Jordão, purifica a fonte de Jericó com sal e é zombado por jovens em Betel.",
+      "avatars": [
+        "eliseu",
+        "elias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_02": [
+      {
+        "id": "st-2rs02-1",
+        "characterId": "eliseu",
+        "time": "Margem do Jordão · Perto de Jericó",
+        "image": "assets/media/2rs_02/2rs02_carro_de_fogo_post.jpg",
+        "mediaHint": "Eliseu de pé na margem do Jordão olhando para o céu, segurando o manto de Elias, enquanto um carro de fogo puxado por cavalos de fogo sobe num redemoinho entre nuvens.",
+        "ref": "2 Rs 2.1–25 · ONBV",
+        "caption": "Três vezes meu senhor me pediu para ficar. Três vezes eu respondi: juro pela vida do Senhor que não o deixarei."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_02": [
+      {
+        "id": "post-2rs02-carro-de-fogo",
+        "type": "image",
+        "characterId": "eliseu",
+        "time": "Margem do Jordão · Perto de Jericó",
+        "ref": "2 Rs 2.1–25 · ONBV",
+        "badge": "2 Reis 2 · Jordão · Porção Dobrada",
+        "image": "assets/media/2rs_02/2rs02_carro_de_fogo_post.jpg",
+        "mediaHint": "Eliseu de pé na margem do Jordão olhando para o céu, segurando o manto de Elias, enquanto um carro de fogo puxado por cavalos de fogo sobe num redemoinho entre nuvens.",
+        "featuredCharacters": [
+          "eliseu",
+          "elias"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Do outro lado do rio, "
+          },
+          {
+            "type": "mention",
+            "characterId": "elias",
+            "value": "@elias.tesbita"
+          },
+          {
+            "type": "text",
+            "value": " perguntou o que podia fazer por mim. Pedi "
+          },
+          {
+            "type": "term",
+            "key": "porcaoDobrada",
+            "value": "porção dobrada"
+          },
+          {
+            "type": "text",
+            "value": " do espírito dele. De repente, um carro de fogo nos separou, e ele subiu num redemoinho. Gritei: meu pai! meu pai! Peguei o manto que caiu, bati nas águas do Jordão, e elas se abriram."
+          }
+        ],
+        "verse": {
+          "id": "2rs-02-1-25",
+          "ref": "2 Reis 2.1–25",
+          "book": "2rs",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.2.NVI"
+        },
+        "contextNote": "Elias não morre: é levado ao céu (2 Rs 2.11). Ele reaparece com Moisés no monte da transfiguração (Mt 17.3).",
+        "comments": [
+          {
+            "characterId": "elias",
+            "role": "Profeta do Senhor",
+            "text": "Você pediu uma coisa difícil. Mas, se me vir quando eu for levado, ela será sua."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs02-1",
+      "eraId": "2rs_02",
+      "seriesTitle": "2 Reis · Elias e Eliseu",
+      "nextLabel": "Ir para 2 Rs 3",
+      "nextReelId": "reel-2rs03-1",
+      "characterId": "eliseu",
+      "videoAsset": "assets/media/2rs_02/videos/2rs02_carro_de_fogo_reel.mp4",
+      "posterAsset": "assets/media/2rs_02/2rs02_carro_de_fogo_post.jpg",
+      "mediaHint": "Eliseu de pé na margem do Jordão olhando para o céu, segurando o manto de Elias, enquanto um carro de fogo puxado por cavalos de fogo sobe num redemoinho entre nuvens.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Um carro de fogo nos separou, e meu mestre subiu ao céu num redemoinho.",
+      "subtitle": "“surgiu um carro de fogo, puxado por cavalos de fogo” — 2 Rs 2.11",
+      "ref": "2 Rs 2.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

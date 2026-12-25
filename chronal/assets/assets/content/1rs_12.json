@@ -1,0 +1,135 @@
+{
+  "characters": {
+    "roboao": {
+      "id": "roboao",
+      "name": "Roboão",
+      "handle": "@roboao.juda",
+      "avatar": "assets/characters/roboao/avatar.jpg",
+      "sheetAsset": "assets/characters/roboao/sheet.jpg",
+      "status": "Rei de Judá depois de Salomão",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_12",
+      "bio": "Filho de Salomão e de Naamá, a amonita. Em Siquém, ouvi os jovens em vez dos anciãos e prometi um jugo mais pesado. Dez tribos me deixaram, e fiquei com Judá e Benjamim.",
+      "lineage": "Filho de Salomão e Naamá"
+    }
+  },
+  "terms": {
+    "bezerrosDeOuro": {
+      "word": "dois bezerros de ouro",
+      "characterId": "jeroboao",
+      "question": "Por que fazer bezerros de ouro, se você recebeu o reino por palavra do Senhor?",
+      "characterAnswer": "Tive medo: se o povo continuasse subindo ao templo em Jerusalém, o coração dele voltaria para Roboão. Então disse que era trabalho demais ir até lá e coloquei bezerros nas pontas do meu reino. Escolhi a segurança do trono em vez da confiança no Senhor.",
+      "appNote": "As palavras de Jeroboão (1 Rs 12.28) repetem as de Arão diante do bezerro no Sinai (Êx 32.4). O 'pecado de Jeroboão' será a medida de todos os reis de Israel depois dele.",
+      "ref": "1 Rs 12.26–30 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_12",
+      "title": "Cada Um para a Sua Tenda, Ó Israel",
+      "ref": "1 Rs 12.1–33",
+      "state": "playable",
+      "description": "Em Siquém, as tribos pedem a Roboão que alivie o jugo de Salomão. Roboão rejeita o conselho dos anciãos e segue o dos jovens: meu dedo mínimo é mais grosso que a cintura do meu pai. Dez tribos se separam e fazem Jeroboão rei. Jeroboão faz dois bezerros de ouro em Betel e em Dã.",
+      "avatars": [
+        "roboao",
+        "jeroboao",
+        "anciaos_israel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_12": [
+      {
+        "id": "st-1rs12-1",
+        "characterId": "jeroboao",
+        "time": "Siquém · Assembleia das Tribos",
+        "image": "assets/media/1rs_12/1rs12_divisao_reino_post.jpg",
+        "mediaHint": "Roboão no trono em Siquém respondendo com arrogância à multidão das tribos, enquanto Jeroboão lidera o povo que se vira para ir embora; ao fundo, um bezerro de ouro reluz sobre um altar em Betel.",
+        "ref": "1 Rs 12.1–33 · ONBV",
+        "caption": "Voltei do Egito e falei por todo Israel em Siquém: alivie o jugo pesado que seu pai colocou sobre nós, e serviremos a você."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_12": [
+      {
+        "id": "post-1rs12-divisao-reino",
+        "type": "image",
+        "characterId": "jeroboao",
+        "time": "Siquém · Assembleia das Tribos",
+        "ref": "1 Rs 12.1–33 · ONBV",
+        "badge": "1 Reis 12 · Siquém · Um Reino Partido em Dois",
+        "image": "assets/media/1rs_12/1rs12_divisao_reino_post.jpg",
+        "mediaHint": "Roboão no trono em Siquém respondendo com arrogância à multidão das tribos, enquanto Jeroboão lidera o povo que se vira para ir embora; ao fundo, um bezerro de ouro reluz sobre um altar em Betel.",
+        "featuredCharacters": [
+          "jeroboao",
+          "roboao"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "roboao",
+            "value": "@roboao.juda"
+          },
+          {
+            "type": "text",
+            "value": " ouviu os jovens e respondeu: meu pai os castigou com chicotes, eu vou castigá-los com escorpiões! O povo gritou: cada um para a sua tenda, ó Israel! Agora sou rei de dez tribos. Para que o povo não suba a Jerusalém, fiz "
+          },
+          {
+            "type": "term",
+            "key": "bezerrosDeOuro",
+            "value": "dois bezerros de ouro"
+          },
+          {
+            "type": "text",
+            "value": " em Betel e em Dã."
+          }
+        ],
+        "verse": {
+          "id": "1rs-12-1-33",
+          "ref": "1 Reis 12.1–33",
+          "book": "1rs",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.12.NVI"
+        },
+        "contextNote": "A divisão de 1 Rs 12 cumpre a palavra de Aías (11.31). O Reino do Norte passa a se chamar Israel; o do Sul, Judá.",
+        "comments": [
+          {
+            "characterId": "roboao",
+            "role": "Rei de Judá",
+            "text": "Os anciãos me aconselharam a servir o povo. Os amigos com quem cresci disseram para mostrar força. Escolhi os amigos."
+          },
+          {
+            "characterId": "anciaos_israel",
+            "role": "Tribos do Norte",
+            "text": "Que parte temos nós com Davi? Cuide da sua casa, ó Davi!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs12-1",
+      "eraId": "1rs_12",
+      "seriesTitle": "1 Reis · A Divisão do Reino",
+      "nextLabel": "Ir para 1 Rs 13",
+      "nextReelId": "reel-1rs13-1",
+      "characterId": "jeroboao",
+      "videoAsset": "assets/media/1rs_12/videos/1rs12_divisao_reino_reel.mp4",
+      "posterAsset": "assets/media/1rs_12/1rs12_divisao_reino_post.jpg",
+      "mediaHint": "Roboão no trono em Siquém respondendo com arrogância à multidão das tribos, enquanto Jeroboão lidera o povo que se vira para ir embora; ao fundo, um bezerro de ouro reluz sobre um altar em Betel.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Em Siquém, o reino de Davi se partiu em dois.",
+      "subtitle": "“Vamos para casa, ó Israel!” — 1 Rs 12.16",
+      "ref": "1 Rs 12.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

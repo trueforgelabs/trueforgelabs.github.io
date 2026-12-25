@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "primeiraPedro5": {
+      "word": "Pastoreiem o rebanho de Deus",
+      "characterId": "pedro",
+      "question": "Quem estava com Pedro?",
+      "characterAnswer": "Eu enviei a carta com a ajuda de Silvano, um irmão muito fiel. Mandei saudações da igreja que está em Babilônia e do meu filho Marcos.",
+      "appNote": "Muitos entendem Babilônia, em 5.13, como um nome simbólico para Roma.",
+      "ref": "1Pe 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1pe_05",
+      "title": "Pastoreiem o Rebanho",
+      "ref": "1Pe 5.1–14",
+      "state": "playable",
+      "description": "Pedro fala aos líderes como líder e testemunha dos sofrimentos de Cristo: pastoreiem o rebanho de boa vontade, dando exemplo, e o Supremo Pastor dará a coroa. Os jovens devem respeitar os mais velhos, e todos devem se humilhar e entregar a Deus as preocupações. O diabo ronda como leão. A carta vai com a ajuda de Silvano, com saudações da igreja em Babilônia e de Marcos.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1pe_05": [
+      {
+        "id": "st-1pe05-1",
+        "characterId": "pedro",
+        "time": "Entre os Líderes",
+        "image": "assets/media/1pe_05/1pe05_primeira_pedro_5_post.jpg",
+        "mediaHint": "Um pastor idoso de cajado conduzindo ovelhas por uma encosta ao entardecer, atento às pedras ao redor.",
+        "ref": "1Pe 5.1–14 · ONBV",
+        "caption": "Eu escrevi como líder que viu Cristo morrer."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1pe_05": [
+      {
+        "id": "post-1pe05-primeira-pedro-5",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Entre os Líderes",
+        "ref": "1Pe 5.1–14 · ONBV",
+        "badge": "1 Pedro 5 · Babilônia · O Leão que Ruge",
+        "image": "assets/media/1pe_05/1pe05_primeira_pedro_5_post.jpg",
+        "mediaHint": "Um pastor idoso de cajado conduzindo ovelhas por uma encosta ao entardecer, atento às pedras ao redor.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Jesus me pediu para cuidar das ovelhas dele. Eu passei a ordem adiante: "
+          },
+          {
+            "type": "term",
+            "key": "primeiraPedro5",
+            "value": "Pastoreiem o rebanho de Deus"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1pe-05-1-14",
+          "ref": "1 Pedro 5.1–14",
+          "book": "1pe",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1PE.5.NVI"
+        },
+        "contextNote": "5.7: deixem com ele todas as preocupações, pois ele está sempre cuidando de vocês.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1pe05-1",
+      "eraId": "1pe_05",
+      "seriesTitle": "1 Pedro · Sofrer Fazendo o Bem",
+      "nextLabel": "Voltar a 1Pe 1",
+      "nextReelId": "reel-1pe01-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/1pe_05/videos/1pe05_primeira_pedro_5_reel.mp4",
+      "posterAsset": "assets/media/1pe_05/1pe05_primeira_pedro_5_post.jpg",
+      "mediaHint": "Um pastor idoso de cajado conduzindo ovelhas por uma encosta ao entardecer, atento às pedras ao redor.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu escrevi: Deixem com ele todas as suas preocupações e ansiedades.",
+      "subtitle": "“o diabo, ronda em volta, como um leão faminto” — 1Pe 5.8",
+      "ref": "1Pe 5.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

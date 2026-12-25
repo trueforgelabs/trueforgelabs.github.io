@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "rei_ninive": {
+      "id": "rei_ninive",
+      "name": "Rei de Nínive",
+      "handle": "@rei.de.ninive",
+      "avatar": "assets/characters/rei_ninive/avatar.jpg",
+      "sheetAsset": "assets/characters/rei_ninive/sheet.jpg",
+      "status": "Quem sabe Deus tenha compaixão",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jn_03",
+      "bio": "Rei da grande cidade de Nínive. Quando um profeta estrangeiro anunciou que em quarenta dias a cidade seria destruída, eu desci do trono, me vesti de pano de saco e mandei a cidade inteira clamar a Deus.",
+      "lineage": "Rei de Nínive · Assíria"
+    }
+  },
+  "terms": {
+    "jonas3": {
+      "word": "Daqui a quarenta dias Nínive será destruída",
+      "characterId": "rei_ninive",
+      "question": "Por que o rei acreditou?",
+      "characterAnswer": "Eu não sabia se Deus ia nos perdoar. Mas pensei: quem sabe ele tenha compaixão. Era melhor clamar e deixar a violência do que esperar a destruição.",
+      "appNote": "Jesus diz que os homens de Nínive se arrependeram com a pregação de Jonas e vão condenar a sua geração (Mt 12.41; Lc 11.32). Nínive foi a capital da Assíria até cair em 612 a.C.",
+      "ref": "Jn 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jn_03",
+      "title": "Nínive se Arrepende",
+      "ref": "Jn 3.1–10",
+      "state": "playable",
+      "description": "Deus fala a Jonas pela segunda vez, e agora ele vai a Nínive, uma cidade tão grande que levava três dias para atravessar. Ele anda um dia e anuncia: daqui a quarenta dias Nínive será destruída. O povo crê em Deus e proclama um jejum. O rei desce do trono, veste pano de saco e manda todos, até os animais, clamarem a Deus. Deus vê que abandonaram o mal e não destrói a cidade.",
+      "avatars": [
+        "rei_ninive",
+        "jonas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jn_03": [
+      {
+        "id": "st-jn03-1",
+        "characterId": "rei_ninive",
+        "time": "Nas Ruas de Nínive",
+        "image": "assets/media/jn_03/jn03_jonas_3_post.jpg",
+        "mediaHint": "Um rei descendo do trono e se sentando na cinza, enquanto por toda a grande cidade pessoas e animais aparecem cobertos de pano de saco.",
+        "ref": "Jn 3.1–10 · ONBV",
+        "caption": "Eu desci do trono e me sentei na cinza."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jn_03": [
+      {
+        "id": "post-jn03-jonas-3",
+        "type": "image",
+        "characterId": "rei_ninive",
+        "time": "Nas Ruas de Nínive",
+        "ref": "Jn 3.1–10 · ONBV",
+        "badge": "Jonas 3 · Nínive · Quarenta Dias",
+        "image": "assets/media/jn_03/jn03_jonas_3_post.jpg",
+        "mediaHint": "Um rei descendo do trono e se sentando na cinza, enquanto por toda a grande cidade pessoas e animais aparecem cobertos de pano de saco.",
+        "featuredCharacters": [
+          "rei_ninive"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um profeta estrangeiro andou pelas ruas gritando: "
+          },
+          {
+            "type": "term",
+            "key": "jonas3",
+            "value": "Daqui a quarenta dias Nínive será destruída"
+          },
+          {
+            "type": "text",
+            "value": ". Eu troquei o manto real por pano de saco e mandei todos clamarem a Deus."
+          }
+        ],
+        "verse": {
+          "id": "jn-03-1-10",
+          "ref": "Jonas 3.1–10",
+          "book": "jn",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JON.3.NVI"
+        },
+        "contextNote": "A mensagem de Jonas tem uma só frase, mas a cidade inteira se arrepende.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jn03-1",
+      "eraId": "jn_03",
+      "seriesTitle": "Jonas · Nínive e a Compaixão",
+      "nextLabel": "Ir para Jn 4",
+      "nextReelId": "reel-jn04-1",
+      "characterId": "rei_ninive",
+      "videoAsset": "assets/media/jn_03/videos/jn03_jonas_3_reel.mp4",
+      "posterAsset": "assets/media/jn_03/jn03_jonas_3_post.jpg",
+      "mediaHint": "Um rei descendo do trono e se sentando na cinza, enquanto por toda a grande cidade pessoas e animais aparecem cobertos de pano de saco.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu desci do trono e pedi a Deus: quem sabe ele tenha compaixão.",
+      "subtitle": "“O povo creu em Deus” — Jn 3.5",
+      "ref": "Jn 3.1–10 · ONBV",
+      "comments": []
+    }
+  ]
+}

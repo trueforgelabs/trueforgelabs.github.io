@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "mateus10": {
+      "word": "Eu estou enviando vocês como ovelhas para o meio de lobos",
+      "characterId": "mateus",
+      "question": "Por que ir sem dinheiro?",
+      "characterAnswer": "Para aprender a depender de Deus. Eu, que vivia contando moedas, saí sem nenhuma. Ele disse: deem tão liberalmente como vocês receberam.",
+      "appNote": "A lista dos doze aparece também em Mc 3.16–19, Lc 6.14–16 e At 1.13. Mateus se apresenta como o cobrador de impostos (10.3).",
+      "ref": "Mt 10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_10",
+      "title": "Ovelhas entre Lobos",
+      "ref": "Mt 10.1–42",
+      "state": "playable",
+      "description": "Jesus chama os doze discípulos e lhes dá autoridade para expulsar espíritos maus e curar doenças. Ele os envia primeiro às ovelhas perdidas de Israel, sem ouro, sem mala, sem sandálias extras. Avisa que serão como ovelhas no meio de lobos, levados a tribunais e odiados. Mas não precisam temer: até os cabelos da cabeça estão contados. Quem dá um copo de água a um pequeno não perde a recompensa.",
+      "avatars": [
+        "mateus",
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_10": [
+      {
+        "id": "st-mt10-1",
+        "characterId": "mateus",
+        "time": "Na Estrada",
+        "image": "assets/media/mt_10/mt10_mateus_10_post.jpg",
+        "mediaHint": "Doze homens partindo em duplas por estradas diferentes da Galileia, só com cajados e capas simples.",
+        "ref": "Mt 10.1–42 · ONBV",
+        "caption": "Eu fui enviado com os outros doze."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_10": [
+      {
+        "id": "post-mt10-mateus-10",
+        "type": "image",
+        "characterId": "mateus",
+        "time": "Na Estrada",
+        "ref": "Mt 10.1–42 · ONBV",
+        "badge": "Mateus 10 · Galileia · Os Doze",
+        "image": "assets/media/mt_10/mt10_mateus_10_post.jpg",
+        "mediaHint": "Doze homens partindo em duplas por estradas diferentes da Galileia, só com cajados e capas simples.",
+        "featuredCharacters": [
+          "mateus"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele disse o nome de cada um de nós, até o meu. E avisou: "
+          },
+          {
+            "type": "term",
+            "key": "mateus10",
+            "value": "Eu estou enviando vocês como ovelhas para o meio de lobos"
+          }
+        ],
+        "verse": {
+          "id": "mt-10-1-42",
+          "ref": "Mateus 10.1–42",
+          "book": "mt",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 42,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.10.NVI"
+        },
+        "contextNote": "O capítulo 10 é o segundo grande discurso de Mateus, sobre a missão.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt10-1",
+      "eraId": "mt_10",
+      "seriesTitle": "Mateus · O Reino na Galileia",
+      "nextLabel": "Ir para Mt 11",
+      "nextReelId": "reel-mt11-1",
+      "characterId": "mateus",
+      "videoAsset": "assets/media/mt_10/videos/mt10_mateus_10_reel.mp4",
+      "posterAsset": "assets/media/mt_10/mt10_mateus_10_post.jpg",
+      "mediaHint": "Doze homens partindo em duplas por estradas diferentes da Galileia, só com cajados e capas simples.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Eu fui enviado como ovelha no meio de lobos.",
+      "subtitle": "“até os próprios cabelos da cabeça de vocês estão todos contados” — Mt 10.30",
+      "ref": "Mt 10.1–42 · ONBV",
+      "comments": []
+    }
+  ]
+}

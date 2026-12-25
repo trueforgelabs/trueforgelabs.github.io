@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "abandonemMausCaminhos": {
+      "word": "abandonem os seus maus caminhos",
+      "characterId": "criacao",
+      "question": "Por que o reino de Israel caiu?",
+      "characterAnswer": "Porque desde Jeroboão seguiu os bezerros de ouro e depois Baal, e não ouviu os profetas que o Senhor mandou repetidamente. O exílio não foi um acidente da política, mas o fim de uma longa história de alianças quebradas.",
+      "appNote": "A queda de Samaria ocorreu em 722 a.C. Os povos trazidos pela Assíria se misturaram ao restante de Israel, origem dos samaritanos (2 Rs 17.24–41; Jo 4.9).",
+      "ref": "2 Rs 17.7–18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_17",
+      "title": "A Queda de Samaria",
+      "ref": "2 Rs 17.1–41",
+      "state": "playable",
+      "description": "Oseias, último rei de Israel, paga tributo a Salmaneser, mas conspira com o Egito e é preso. Samaria é cercada por três anos e cai no nono ano de Oseias; o povo é deportado para a Assíria. O texto explica por quê: Israel adorou outros deuses e rejeitou os profetas. A Assíria traz outros povos para Samaria, que adoram o Senhor e também os seus próprios deuses.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_17": [
+      {
+        "id": "st-2rs17-1",
+        "characterId": "criacao",
+        "time": "Samaria · Nono Ano de Oseias",
+        "image": "assets/media/2rs_17/2rs17_queda_samaria_post.jpg",
+        "mediaHint": "Colunas de cativos israelitas deixando Samaria em chamas, escoltados por soldados assírios, rumo ao norte pelo caminho de Hala e do rio Habor.",
+        "ref": "2 Rs 17.1–41 · ONBV",
+        "caption": "Por três anos o exército assírio cercou Samaria. No nono ano de Oseias, a cidade caiu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_17": [
+      {
+        "id": "post-2rs17-queda-samaria",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Samaria · Nono Ano de Oseias",
+        "ref": "2 Rs 17.1–41 · ONBV",
+        "badge": "2 Reis 17 · Israel · O Fim do Reino do Norte",
+        "image": "assets/media/2rs_17/2rs17_queda_samaria_post.jpg",
+        "mediaHint": "Colunas de cativos israelitas deixando Samaria em chamas, escoltados por soldados assírios, rumo ao norte pelo caminho de Hala e do rio Habor.",
+        "featuredCharacters": [],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Essa desgraça caiu sobre Israel porque adoraram outros deuses e seguiram os costumes das nações. O Senhor tinha mandado profetas e videntes: "
+          },
+          {
+            "type": "term",
+            "key": "abandonemMausCaminhos",
+            "value": "abandonem os seus maus caminhos"
+          },
+          {
+            "type": "text",
+            "value": "! Eles não ouviram. Samaria caiu, e o povo foi levado para Hala, para o rio Habor e para as cidades dos medos."
+          }
+        ],
+        "verse": {
+          "id": "2rs-17-1-41",
+          "ref": "2 Reis 17.1–41",
+          "book": "2rs",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 41,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.17.NVI"
+        },
+        "contextNote": "Judá também não obedeceu aos mandamentos do Senhor (2 Rs 17.19), e o mesmo aviso agora vale para Jerusalém.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs17-1",
+      "eraId": "2rs_17",
+      "seriesTitle": "2 Reis · Reis de Judá e de Israel",
+      "nextLabel": "Ir para 2 Rs 18",
+      "nextReelId": "reel-2rs18-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/2rs_17/videos/2rs17_queda_samaria_reel.mp4",
+      "posterAsset": "assets/media/2rs_17/2rs17_queda_samaria_post.jpg",
+      "mediaHint": "Colunas de cativos israelitas deixando Samaria em chamas, escoltados por soldados assírios, rumo ao norte pelo caminho de Hala e do rio Habor.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "Samaria caiu, e Israel foi levado para a Assíria.",
+      "subtitle": "“a cidade de Samaria caiu em poder dos assírios” — 2 Rs 17.6",
+      "ref": "2 Rs 17.1–41 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "characters": {
+    "hagar": {
+      "id": "hagar",
+      "name": "Hagar",
+      "handle": "@hagar",
+      "avatar": "assets/characters/hagar/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/hagar/sheet.jpg",
+      "status": "Junto à fonte · El Roi",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_16",
+      "bio": "Serva egípcia na tenda de Sara e mãe de Ismael. Encontrada sozinha pelo Anjo do Senhor junto a uma fonte no deserto de Sur, deu a Deus o nome de El Roi (“O Deus que me vê”).",
+      "lineage": "Serva egípcia · Mãe de Ismael (Gn 16.1–16)"
+    },
+    "ismael": {
+      "id": "ismael",
+      "name": "Ismael",
+      "handle": "@ismael",
+      "avatar": "assets/characters/ismael/avatar.jpg",
+      "diedIn": "gn_25",
+      "sheetAsset": "assets/characters/ismael/sheet.jpg",
+      "status": "“Deus ouve” · Gn 16.15",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_16",
+      "bio": "Primogênito de Abraão com Hagar. Seu nome, dado pelo Anjo do Senhor antes mesmo de nascer, significa “Deus ouve” — promessa de que Deus também cuidaria dele e o faria pai de doze príncipes.",
+      "lineage": "Filho de Abraão e Hagar (Gn 16.11–17.26)"
+    }
+  },
+  "terms": {
+    "elRoi": {
+      "word": "Deus que me vê",
+      "characterId": "hagar",
+      "question": "Por que o nome que Hagar deu a Deus emocionou tantos leitores?",
+      "characterAnswer": "Na tenda eu era tratada apenas como serva, sem voz nem lugar — ninguém sequer dizia meu nome. Mas no meio do deserto o Anjo do Senhor me chamou de “Hagar” e ouviu minha aflição. Ele realmente me vê!",
+      "appNote": "Em hebraico, \"El Roi\" (“O Deus que me vê”). Hagar — uma mulher estrangeira, escrava e fugitiva — é a única pessoa em toda a Escritura que nomeia Deus, e o primeiro personagem de Gênesis a encontrar o “Anjo do Senhor”.",
+      "ref": "Gn 16.13 · ONBV"
+    },
+    "nomeIsmael": {
+      "word": "Ismael",
+      "characterId": "hagar",
+      "question": "Qual o significado do nome “Ismael”?",
+      "characterAnswer": "Significa literalmente “Deus ouve”. Toda vez que eu chamar meu filho pelo nome, vou lembrar daquela fonte onde o Senhor ouviu o meu choro no deserto.",
+      "appNote": "Em hebraico, \"Yishma'el\" (\"shama\" = ouvir + \"El\" = Deus). Mesmo quando o plano humano de Sarai e Abrão causou dor, Deus responde com compaixão à mãe e à criança.",
+      "ref": "Gn 16.11, 15 · ONBV"
+    },
+    "beerLaaiRoi": {
+      "word": "Beer-Laai-Roi",
+      "characterId": "criacao",
+      "question": "O que quer dizer o nome do poço “Beer-Laai-Roi”?",
+      "characterAnswer": "Significa “Poço daquele que vive e me vê” — um marco real no deserto entre Cades e Berede que guardou para sempre a lembrança daquele encontro de Deus com Hagar.",
+      "appNote": "O nome preserva a memória do encontro de Hagar com Deus no deserto — um oásis real onde até Isaque viria habitar anos depois (Gn 24.62), testemunho permanente de que Deus enxerga os invisíveis.",
+      "ref": "Gn 16.14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_16",
+      "title": "Hagar, Ismael e El Roi",
+      "ref": "Gn 16.1–16",
+      "state": "playable",
+      "description": "Após dez anos de espera, o atalho humano fere a tenda — mas no deserto de Sur o Senhor encontra Hagar e revela-se como “O Deus que me vê”.",
+      "avatars": [
+        "sara",
+        "abraao",
+        "hagar",
+        "ismael"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_16": [
+      {
+        "id": "st-gn16-1",
+        "characterId": "sara",
+        "time": "Canaã · 10 anos depois",
+        "image": "assets/media/gn_16/gn16_tensao_tenda_post.jpg",
+        "mediaHint": "Interior da tenda em Canaã com atmosfera tensa entre Sara, Abraão e Hagar (aparências canônicas), expressando o cansaço de dez anos de espera.",
+        "ref": "Gn 16.1–4 · ONBV",
+        "caption": "Dez anos em Canaã e nenhum filho. Tentei resolver com minhas próprias mãos o que só Deus podia fazer — e a paz da tenda se partiu."
+      },
+      {
+        "id": "st-gn16-2",
+        "characterId": "hagar",
+        "time": "Deserto de Sur · Junto à fonte",
+        "image": "assets/media/gn_16/gn16_fonte_deserto_post.jpg",
+        "mediaHint": "Hagar (aparência canônica: jovem mulher egípcia de cabelos escuros trançados e túnica simples de viagem) sentada emocionada junto a uma fonte límpida no deserto sob um feixe luminoso de paz.",
+        "ref": "Gn 16.7–13 · ONBV",
+        "caption": "Fugi para o deserto achando que ninguém se importava comigo — mas junto a esta fonte o Senhor me chamou pelo nome. Tu és o Deus que me vê!"
+      },
+      {
+        "id": "st-gn16-3",
+        "characterId": "abraao",
+        "time": "Aos 86 anos · Nasce Ismael",
+        "image": "assets/media/gn_16/gn16_nascimento_ismael_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) segurando com carinho o recém-nascido Ismael ao lado de Hagar diante da tenda sob luz suave da manhã.",
+        "ref": "Gn 16.15–16 · ONBV",
+        "caption": "Hagar voltou em paz e hoje segurei meu primeiro filho nos braços. Dei a ele o nome que o Anjo do Senhor anunciou: Ismael."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_16": [
+      {
+        "id": "post-gn16-atalho-fuga",
+        "type": "image",
+        "characterId": "sara",
+        "time": "Canaã · Dez anos de espera",
+        "ref": "Gn 16.1–6 · ONBV",
+        "badge": "Diálogo · Parte 1/4 · Crise na tenda",
+        "image": "assets/media/gn_16/gn16_tensao_tenda_post.jpg",
+        "mediaHint": "Cena dramática e sensível na tenda de Canaã: Sara e Abraão (aparências canônicas) em conversa tensa enquanto Hagar (aparência canônica) observa ao fundo carregando dor.",
+        "featuredCharacters": [
+          "sara",
+          "abraao",
+          "hagar"
+        ],
+        "likes": 476,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A minha impaciência diante do silêncio de Deus levou a mim e a "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " a um atalho que feriu profundamente "
+          },
+          {
+            "type": "mention",
+            "characterId": "hagar",
+            "value": "@hagar"
+          },
+          {
+            "type": "text",
+            "value": ", fazendo a minha serva grávida fugir sozinha para o deserto."
+          }
+        ],
+        "verse": {
+          "id": "gn-16-1-6",
+          "ref": "Gênesis 16.1–6",
+          "book": "gn",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.16.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare no eco de Gn 3.17: “Abrão atendeu à voz de Sarai” (assim como Adão atendeu sem consultar Deus). O texto não esconde as falhas de nenhum dos três envolvidos.",
+        "comments": [
+          {
+            "characterId": "sara",
+            "role": "O cansaço da espera (Gn 16.1–2)",
+            "text": "Abrão, já se passaram dez anos em Canaã e o Senhor me impediu de ter filhos. Una-se à minha serva egípcia Hagar; quem sabe por meio dela eu consiga construir uma família.",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "Desprezo e mágoa (Gn 16.3–5)",
+            "text": "Abrão ouviu o conselho de Sarai e tomou Hagar por mulher. Quando Hagar percebeu que engravidara, passou a olhar para sua senhora com desprezo — e Sarai responsabilizou Abrão pela dor.",
+            "replies": []
+          },
+          {
+            "characterId": "hagar",
+            "role": "Fuga para o deserto (Gn 16.6)",
+            "text": "Abrão deixou tudo nas mãos de Sarai. Quando ela passou a me tratar com dureza, não suportei mais a humilhação — juntei o pouco que tinha e fugi pelo deserto na estrada de volta ao Egito.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn16-anjo-fonte",
+        "type": "image",
+        "characterId": "hagar",
+        "time": "Caminho de Sur · Encontrada pelo Anjo",
+        "ref": "Gn 16.7–12 · ONBV",
+        "badge": "Gênesis 16 · Parte 2/4 · O Anjo junto à fonte",
+        "image": "assets/media/gn_16/gn16_fonte_deserto_post.jpg",
+        "mediaHint": "Oásis silencioso no deserto de Sur: Hagar (aparência canônica) ajoelhada junto a uma fonte de água clara enquanto um mensageiro luminoso de paz lhe fala suavemente.",
+        "featuredCharacters": [
+          "hagar"
+        ],
+        "likes": 642,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No meio do deserto de Sur, exausta e sozinha junto a uma fonte, o Anjo do Senhor me encontrou e me chamou pelo nome: “Hagar, de onde você vem e para onde vai?” Ele me mandou voltar com coragem, prometeu multiplicar minha descendência e anunciou o nome do meu filho: "
+          },
+          {
+            "type": "term",
+            "key": "nomeIsmael",
+            "value": "Ismael"
+          },
+          {
+            "type": "text",
+            "value": " — porque o Senhor ouviu a minha aflição."
+          }
+        ],
+        "verse": {
+          "id": "gn-16-7-12",
+          "ref": "Gênesis 16.7–12",
+          "book": "gn",
+          "chapter": 16,
+          "fromVerse": 7,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.16.NVI"
+        },
+        "contextNote": "Curiosidade emocionante: na tenda, nem Sarai nem Abrão pronunciaram o nome de Hagar (chamavam-na apenas de “minha serva” / “sua serva”). A primeira voz a dizer o nome “Hagar” na história é a do próprio Anjo do Senhor!",
+        "comments": []
+      },
+      {
+        "id": "post-gn16-el-roi",
+        "type": "image",
+        "characterId": "hagar",
+        "time": "Beer-Laai-Roi · “Tu és o Deus que me vê”",
+        "ref": "Gn 16.13–14 · ONBV",
+        "badge": "Gênesis 16 · Parte 3/4 · El Roi",
+        "image": "assets/media/gn_16/gn16_el_roi_poco_post.jpg",
+        "mediaHint": "Hagar (aparência canônica) erguendo o rosto banhado em lágrimas de alívio e luz dourada diante do poço espelhado no deserto de Sur (Beer-Laai-Roi).",
+        "featuredCharacters": [
+          "hagar"
+        ],
+        "likes": 768,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Diante daquela água límpida no deserto, dei ao Senhor que falou comigo um nome que guardarei para sempre: Tu és o "
+          },
+          {
+            "type": "term",
+            "key": "elRoi",
+            "value": "Deus que me vê"
+          },
+          {
+            "type": "text",
+            "value": ". Por isso aquele lugar entre Cades e Berede ficou conhecido como "
+          },
+          {
+            "type": "term",
+            "key": "beerLaaiRoi",
+            "value": "Beer-Laai-Roi"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-16-13-14",
+          "ref": "Gênesis 16.13–14",
+          "book": "gn",
+          "chapter": 16,
+          "fromVerse": 13,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.16.NVI"
+        },
+        "contextNote": "Em toda a Bíblia, somente Hagar — uma mulher estrangeira e escravizada — recebe a honra de dar um nome a Deus, lembrando que a graça divina enxerga quem a sociedade ignora.",
+        "comments": []
+      },
+      {
+        "id": "post-gn16-nascimento-ismael",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Manre · Aos 86 anos",
+        "ref": "Gn 16.15–16 · ONBV",
+        "badge": "Gênesis 16 · Parte 4/4 · Nasce Ismael",
+        "image": "assets/media/gn_16/gn16_nascimento_ismael_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) sorrindo ternamente ao segurar o pequeno Ismael enquanto Hagar (aparência canônica) observa serena diante da tenda.",
+        "featuredCharacters": [
+          "abraao",
+          "hagar",
+          "ismael"
+        ],
+        "likes": 534,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": ""
+          },
+          {
+            "type": "mention",
+            "characterId": "hagar",
+            "value": "@hagar"
+          },
+          {
+            "type": "text",
+            "value": " retornou ao acampamento e deu à luz um menino. Eu tinha 86 anos quando o tomei nos braços e lhe dei o nome anunciado no deserto: "
+          },
+          {
+            "type": "mention",
+            "characterId": "ismael",
+            "value": "@ismael"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-16-15-16",
+          "ref": "Gênesis 16.15–16",
+          "book": "gn",
+          "chapter": 16,
+          "fromVerse": 15,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.16.NVI"
+        },
+        "contextNote": "Após o nascimento de Ismael, seguirão treze anos de silêncio narrativo até o capítulo 17, quando Abrão completa 99 anos e Deus reaparece para confirmar que a aliança virá também por meio de Sara.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn16-1",
+      "eraId": "gn_16",
+      "seriesTitle": "Hagar · Parte 1/2 — A Fonte no Deserto",
+      "nextLabel": "Parte 2/2 — El Roi e o Nascimento de Ismael",
+      "nextReelId": "reel-gn16-2",
+      "characterId": "hagar",
+      "videoAsset": "assets/media/gn_16/videos/gn16_deserto_fonte.mp4",
+      "posterAsset": "assets/media/gn_16/gn16_fonte_deserto_post.jpg",
+      "mediaHint": "Vídeo animado: areia soprando suavemente pelo deserto de Sur até o brilho sereno da fonte de água onde Hagar encontra consolo e esperança.",
+      "durationLabel": "0:12",
+      "likes": 620,
+      "caption": "Sozinha no deserto de Sur, descobri junto à fonte que eu nunca estive invisível aos olhos do Senhor.",
+      "subtitle": "“Tu és o Deus que me vê.” — Gn 16.13",
+      "ref": "Gn 16.7–14 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn16-2",
+      "eraId": "gn_16",
+      "seriesTitle": "Hagar · Parte 2/2 — “Deus Ouve”",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn16-1",
+      "characterId": "abraao",
+      "videoAsset": "assets/media/gn_16/videos/gn16_el_roi_ismael.mp4",
+      "posterAsset": "assets/media/gn_16/gn16_nascimento_ismael_post.jpg",
+      "mediaHint": "Vídeo animado: o retorno tranquilo de Hagar ao acampamento e o amanhecer do nascimento de Ismael aos 86 anos de Abrão.",
+      "durationLabel": "0:12",
+      "likes": 495,
+      "caption": "De volta ao acampamento, nasce Ismael — o nome que eterniza a misericórdia de Deus no deserto.",
+      "subtitle": "“Abrão deu ao filho que Hagar lhe dera o nome de Ismael.” — Gn 16.15",
+      "ref": "Gn 16.15–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

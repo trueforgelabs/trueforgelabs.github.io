@@ -1,0 +1,129 @@
+{
+  "characters": {
+    "neemias": {
+      "id": "neemias",
+      "name": "Neemias",
+      "handle": "@neemias.governador",
+      "avatar": "assets/characters/neemias/avatar.jpg",
+      "sheetAsset": "assets/characters/neemias/sheet.jpg",
+      "status": "Lembra-te de mim, meu Deus",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ne_01",
+      "bio": "Filho de Hacalias, copeiro do rei Artaxerxes em Susã. Quando soube que os muros de Jerusalém estavam derrubados, chorei, jejuei e orei. O rei me deixou ir reconstruí-los, e fui governador de Judá por doze anos.",
+      "lineage": "Filho de Hacalias · Governador de Judá"
+    },
+    "hacalias": {
+      "id": "hacalias",
+      "name": "Hacalias",
+      "handle": "@hacalias.juda",
+      "avatar": "assets/characters/hacalias/avatar.jpg",
+      "sheetAsset": "assets/characters/hacalias/sheet.jpg",
+      "status": "Pai de Neemias · Ne 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ne_01",
+      "bio": "Judeu no exílio persa, pai de Neemias, o copeiro do rei que reconstruiu os muros de Jerusalém.",
+      "lineage": "Pai de Neemias (Ne 1.1; 10.1)"
+    }
+  },
+  "terms": {
+    "ouvidosAtentos": {
+      "word": "Que os teus ouvidos estejam atentos à oração do teu servo",
+      "characterId": "neemias",
+      "question": "Por que um copeiro do rei se importava tanto com os muros de Jerusalém?",
+      "characterAnswer": "Porque Jerusalém era a cidade onde os meus pais estavam sepultados e onde o Senhor pôs o seu nome. Eu tinha conforto no palácio, mas o povo de Deus vivia em vergonha. Não consegui ficar indiferente.",
+      "appNote": "O copeiro provava o vinho do rei e tinha acesso direto a ele. A oração de Ne 1.5–11 confessa os pecados do povo em primeira pessoa, como Esdras (Ed 9) e Daniel (Dn 9).",
+      "ref": "Ne 1.4–11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ne_01",
+      "title": "Chorei e Orei em Susã",
+      "ref": "Ne 1.1–11",
+      "state": "playable",
+      "description": "Em Susã, no palácio do rei Artaxerxes, Neemias recebe notícias de Jerusalém: os que voltaram estão em aflição, os muros derrubados e as portas queimadas. Ele chora, jejua por dias e ora ao Deus dos céus, confessando os pecados de Israel e lembrando a promessa feita a Moisés. Pede favor diante do rei, de quem era copeiro.",
+      "avatars": [
+        "neemias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ne_01": [
+      {
+        "id": "st-ne01-1",
+        "characterId": "neemias",
+        "time": "Palácio de Susã · Mês de Quisleu",
+        "image": "assets/media/ne_01/ne01_oracao_em_susa_post.jpg",
+        "mediaHint": "Neemias sentado sozinho num salão do palácio persa de Susã, com o rosto entre as mãos, enquanto pela janela se vê o pôr do sol sobre a cidade.",
+        "ref": "Ne 1.1–11 · ONBV",
+        "caption": "Meu irmão Hanani chegou de Judá com alguns homens. Perguntei pelos judeus que escaparam do exílio e por Jerusalém."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ne_01": [
+      {
+        "id": "post-ne01-oracao-em-susa",
+        "type": "image",
+        "characterId": "neemias",
+        "time": "Palácio de Susã · Mês de Quisleu",
+        "ref": "Ne 1.1–11 · ONBV",
+        "badge": "Neemias 1 · Susã · Um Copeiro em Oração",
+        "image": "assets/media/ne_01/ne01_oracao_em_susa_post.jpg",
+        "mediaHint": "Neemias sentado sozinho num salão do palácio persa de Susã, com o rosto entre as mãos, enquanto pela janela se vê o pôr do sol sobre a cidade.",
+        "featuredCharacters": [
+          "neemias"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Disseram que os muros de Jerusalém continuavam derrubados e as portas queimadas. Sentei e chorei. Por dias jejuei e orei: Senhor, lembra da palavra que deste a Moisés, de reunir o teu povo se ele voltar para ti. "
+          },
+          {
+            "type": "term",
+            "key": "ouvidosAtentos",
+            "value": "Que os teus ouvidos estejam atentos à oração do teu servo"
+          },
+          {
+            "type": "text",
+            "value": ", e que o rei seja bondoso comigo. Eu era o copeiro do rei."
+          }
+        ],
+        "verse": {
+          "id": "ne-01-1-11",
+          "ref": "Neemias 1.1–11",
+          "book": "ne",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NEH.1.NVI"
+        },
+        "contextNote": "O livro é escrito em primeira pessoa e começa no vigésimo ano de Artaxerxes, cerca de 445 a.C. (Ne 1.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ne01-1",
+      "eraId": "ne_01",
+      "seriesTitle": "Neemias · Os Muros",
+      "nextLabel": "Ir para Ne 2",
+      "nextReelId": "reel-ne02-1",
+      "characterId": "neemias",
+      "videoAsset": "assets/media/ne_01/videos/ne01_oracao_em_susa_reel.mp4",
+      "posterAsset": "assets/media/ne_01/ne01_oracao_em_susa_post.jpg",
+      "mediaHint": "Neemias sentado sozinho num salão do palácio persa de Susã, com o rosto entre as mãos, enquanto pela janela se vê o pôr do sol sobre a cidade.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Os muros de Jerusalém estavam derrubados. Sentei, chorei e orei.",
+      "subtitle": "“que os seus ouvidos estejam atentos à oração deste seu servo” — Ne 1.11",
+      "ref": "Ne 1.1–11 · ONBV",
+      "comments": []
+    }
+  ]
+}

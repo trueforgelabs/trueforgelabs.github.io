@@ -1,0 +1,117 @@
+{
+  "characters": {},
+  "terms": {
+    "lembremDoSenhor": {
+      "word": "não tenham medo, lembrem-se do Senhor, grande e glorioso",
+      "characterId": "neemias",
+      "question": "Por que orar e também colocar guardas?",
+      "characterAnswer": "Porque confiar em Deus não é cruzar os braços. Oramos ao nosso Deus e vigiamos. O trompetista ficava comigo: onde soasse a trombeta, nos reuniríamos, e o nosso Deus lutaria por nós.",
+      "appNote": "Neemias e seus homens não tiravam a roupa nem para dormir, e cada um mantinha a arma à mão (Ne 4.23). O muro chegou à metade porque 'o povo trabalhou com ânimo' (4.6).",
+      "ref": "Ne 4.9–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ne_04",
+      "title": "Com uma Mão na Obra",
+      "ref": "Ne 4.1–23",
+      "state": "playable",
+      "description": "Sambalate e Tobias zombam: uma raposa derrubaria esse muro. O povo trabalha com ânimo, e o muro chega à metade da altura. Os inimigos planejam um ataque. Neemias coloca guardas, arma as famílias e encoraja o povo: lembrem-se do Senhor. Os construtores trabalham com uma mão e seguram uma arma com a outra.",
+      "avatars": [
+        "neemias",
+        "sambalate",
+        "tobias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ne_04": [
+      {
+        "id": "st-ne04-1",
+        "characterId": "neemias",
+        "time": "Muros de Jerusalém · Dia e Noite",
+        "image": "assets/media/ne_04/ne04_espada_e_colher_post.jpg",
+        "mediaHint": "Pedreiros judeus assentando pedras no muro de Jerusalém com uma mão enquanto seguram espadas e lanças com a outra, e um tocador de trombeta ao lado de Neemias.",
+        "ref": "Ne 4.1–23 · ONBV",
+        "caption": "Sambalate ficou furioso e zombou de nós diante dos oficiais de Samaria: o que esse punhado de judeus fracos pensa que está fazendo?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ne_04": [
+      {
+        "id": "post-ne04-espada-e-colher",
+        "type": "image",
+        "characterId": "neemias",
+        "time": "Muros de Jerusalém · Dia e Noite",
+        "ref": "Ne 4.1–23 · ONBV",
+        "badge": "Neemias 4 · Jerusalém · Trabalho e Vigilância",
+        "image": "assets/media/ne_04/ne04_espada_e_colher_post.jpg",
+        "mediaHint": "Pedreiros judeus assentando pedras no muro de Jerusalém com uma mão enquanto seguram espadas e lanças com a outra, e um tocador de trombeta ao lado de Neemias.",
+        "featuredCharacters": [
+          "neemias",
+          "sambalate",
+          "tobias"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "tobias",
+            "value": "@tobias.amonita"
+          },
+          {
+            "type": "text",
+            "value": " disse que uma raposa derrubaria o nosso muro. Nós oramos e colocamos guardas dia e noite. Reuni o povo: "
+          },
+          {
+            "type": "term",
+            "key": "lembremDoSenhor",
+            "value": "não tenham medo, lembrem-se do Senhor, grande e glorioso"
+          },
+          {
+            "type": "text",
+            "value": "! Lutem por seus irmãos, filhos, filhas, mulheres e casas! Daí em diante, os construtores trabalhavam com uma mão e seguravam uma arma com a outra."
+          }
+        ],
+        "verse": {
+          "id": "ne-04-1-23",
+          "ref": "Neemias 4.1–23",
+          "book": "ne",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NEH.4.NVI"
+        },
+        "contextNote": "O povo trabalhava do raiar do dia até o aparecimento das estrelas (Ne 4.21).",
+        "comments": [
+          {
+            "characterId": "sambalate",
+            "role": "Horonita",
+            "text": "Será que esses judeus vão ressuscitar pedras de montões de entulho e cinzas?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ne04-1",
+      "eraId": "ne_04",
+      "seriesTitle": "Neemias · Os Muros",
+      "nextLabel": "Ir para Ne 5",
+      "nextReelId": "reel-ne05-1",
+      "characterId": "neemias",
+      "videoAsset": "assets/media/ne_04/videos/ne04_espada_e_colher_reel.mp4",
+      "posterAsset": "assets/media/ne_04/ne04_espada_e_colher_post.jpg",
+      "mediaHint": "Pedreiros judeus assentando pedras no muro de Jerusalém com uma mão enquanto seguram espadas e lanças com a outra, e um tocador de trombeta ao lado de Neemias.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Trabalhávamos com uma mão na obra e a outra na espada, e o muro continuou subindo.",
+      "subtitle": "“Lembrem-se que o Senhor é grande e glorioso” — Ne 4.14",
+      "ref": "Ne 4.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

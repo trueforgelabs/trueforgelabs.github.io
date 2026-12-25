@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo20": {
+      "word": "a nossa confiança está no nome do Senhor",
+      "characterId": "davi",
+      "question": "Israel não usava carros e cavalos?",
+      "characterAnswer": "Nos meus dias, quase nunca. Os nossos inimigos tinham carros de ferro, e nós tínhamos o nome do Senhor. Eu aprendi a não pôr a confiança no exército, mas em Deus.",
+      "appNote": "A Lei proibia o rei de multiplicar cavalos (Dt 17.16). Os Sl 20 e 21 formam um par: oração antes da batalha e louvor depois da vitória.",
+      "ref": "Sl 20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_20",
+      "title": "Carros e Cavalos",
+      "ref": "Sl 20.1–9",
+      "state": "playable",
+      "description": "O povo ora pelo rei antes da batalha: que o Senhor o ouça, o proteja e realize os seus planos. Alguns confiam em carros e cavalos, mas Israel confia no nome do Senhor. Os outros caem, e o povo de Deus se levanta.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_20": [
+      {
+        "id": "st-sl20-1",
+        "characterId": "davi",
+        "time": "Antes da Batalha",
+        "image": "assets/media/sl_20/sl20_salmo_20_post.jpg",
+        "mediaHint": "O exército de Israel de pé diante de um altar com o rei à frente, enquanto do outro lado do vale se alinham carros de guerra e cavalos.",
+        "ref": "Sl 20.1–9 · ONBV",
+        "caption": "Antes da batalha, o meu povo orou por mim: que o Senhor responda no dia da aflição."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_20": [
+      {
+        "id": "post-sl20-salmo-20",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Antes da Batalha",
+        "ref": "Sl 20.1–9 · ONBV",
+        "badge": "Salmos 20 · Salmo de Davi · Confiança no Nome",
+        "image": "assets/media/sl_20/sl20_salmo_20_post.jpg",
+        "mediaHint": "O exército de Israel de pé diante de um altar com o rei à frente, enquanto do outro lado do vale se alinham carros de guerra e cavalos.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Que o Senhor lhe responda no dia da aflição e realize todos os seus planos! Outras nações confiam em carros e cavalos, mas "
+          },
+          {
+            "type": "term",
+            "key": "salmo20",
+            "value": "a nossa confiança está no nome do Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". Eles tropeçam e caem; nós nos levantamos e ficamos firmes."
+          }
+        ],
+        "verse": {
+          "id": "sl-20-1-9",
+          "ref": "Salmos 20.1–9",
+          "book": "sl",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.20.NVI"
+        },
+        "contextNote": "O povo ora pelo rei, e o rei responde com confiança (Sl 20.6).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl20-1",
+      "eraId": "sl_20",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 21",
+      "nextReelId": "reel-sl21-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_20/videos/sl20_salmo_20_reel.mp4",
+      "posterAsset": "assets/media/sl_20/sl20_salmo_20_post.jpg",
+      "mediaHint": "O exército de Israel de pé diante de um altar com o rei à frente, enquanto do outro lado do vale se alinham carros de guerra e cavalos.",
+      "durationLabel": "0:34",
+      "likes": 910,
+      "caption": "Outros confiam em carros e cavalos. Eu confio no nome do Senhor.",
+      "subtitle": "“a nossa confiança está no nome do Senhor” — Sl 20.7",
+      "ref": "Sl 20.1–9 · ONBV",
+      "comments": []
+    }
+  ]
+}

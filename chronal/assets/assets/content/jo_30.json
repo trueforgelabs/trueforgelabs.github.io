@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "gritoSemResposta": {
+      "word": "Eu grito, pedindo ajuda, mas o Senhor não me responde",
+      "characterId": "jo",
+      "question": "O silêncio de Deus foi a pior parte?",
+      "characterAnswer": "Foi. Eu suportaria a dor se ao menos ouvisse a voz dele. Mas eu clamava, e só havia silêncio. Mesmo assim, eu continuei clamando a ele.",
+      "appNote": "O contraste entre Jó 29 ('naquele tempo') e Jó 30 ('mas agora', 30.1, 9, 16) mostra a queda completa de Jó: de honrado na porta da cidade a desprezado pelos mais humildes.",
+      "ref": "Jó 30.1–26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_30",
+      "title": "Agora Zombam de Mim",
+      "ref": "Jó 30.1–31",
+      "state": "playable",
+      "description": "Em contraste com o passado, Jó descreve a sua humilhação: até os jovens mais desprezíveis zombam dele e cospem no seu rosto. A dor não o deixa dormir, a pele escurece e os ossos queimam. Ele clama a Deus e não é respondido.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_30": [
+      {
+        "id": "st-jo30-1",
+        "characterId": "jo",
+        "time": "O Presente Amargo",
+        "image": "assets/media/jo_30/jo30_zombam_de_mim_post.jpg",
+        "mediaHint": "Jovens rindo e apontando para Jó sentado nas cinzas, enquanto ele ergue as mãos para o céu sem resposta.",
+        "ref": "Jó 30.1–31 · ONBV",
+        "caption": "Agora os jovens zombam de mim com as suas canções. Tornei-me um provérbio para essa gente."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_30": [
+      {
+        "id": "post-jo30-zombam-de-mim",
+        "type": "image",
+        "characterId": "jo",
+        "time": "O Presente Amargo",
+        "ref": "Jó 30.1–31 · ONBV",
+        "badge": "Jó 30 · Uz · Clamor sem Resposta",
+        "image": "assets/media/jo_30/jo30_zombam_de_mim_post.jpg",
+        "mediaHint": "Jovens rindo e apontando para Jó sentado nas cinzas, enquanto ele ergue as mãos para o céu sem resposta.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 1210,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A minha dignidade foi levada como pelo vento. A dor rói os meus ossos durante a noite e não me deixa descansar. "
+          },
+          {
+            "type": "term",
+            "key": "gritoSemResposta",
+            "value": "Eu grito, pedindo ajuda, mas o Senhor não me responde"
+          },
+          {
+            "type": "text",
+            "value": "; eu me levanto para falar, mas o Senhor apenas olha para mim. Quando eu esperava a luz, veio a escuridão."
+          }
+        ],
+        "verse": {
+          "id": "jo-30-1-31",
+          "ref": "Jó 30.1–31",
+          "book": "jo",
+          "chapter": 30,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.30.NVI"
+        },
+        "contextNote": "As canções alegres de Jó se transformaram em cantos fúnebres (Jó 30.31).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo30-1",
+      "eraId": "jo_30",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 31",
+      "nextReelId": "reel-jo31-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_30/videos/jo30_zombam_de_mim_reel.mp4",
+      "posterAsset": "assets/media/jo_30/jo30_zombam_de_mim_post.jpg",
+      "mediaHint": "Jovens rindo e apontando para Jó sentado nas cinzas, enquanto ele ergue as mãos para o céu sem resposta.",
+      "durationLabel": "0:36",
+      "likes": 720,
+      "caption": "Eu grito pedindo ajuda, e o Senhor não me responde.",
+      "subtitle": "“Eu grito, pedindo ajuda, mas o Senhor não me responde” — Jó 30.20",
+      "ref": "Jó 30.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "characters": {},
+  "terms": {
+    "todoPovoProfeta": {
+      "word": "“Quem dera todo o povo do Senhor fosse profeta!”",
+      "characterId": "moises",
+      "question": "Por que você não proibiu Eldade e Medade de profetizarem lá dentro do acampamento?",
+      "characterAnswer": "Quando o jovem Josué ficou enciumado por mim e pediu que eu os impedisse, respondi do fundo do coração: “Você está com ciúmes por minha causa? Quem dera todo o povo do Senhor fosse profeta e o Senhor pusesse o seu Espírito sobre todos eles!” Liderança verdadeira celebra quando Deus levanta outros!",
+      "appNote": "Números 11 mostra um Moisés profundamente humano e vulnerável (v. 11–15), aliviado por Deus através da partilha espiritual com 70 anciãos — e adverte sobre a cobiça desenfreada em Quibrote-Hataavá (“Sepulturas da Cobiça”).",
+      "ref": "Nm 11.16–30 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_11",
+      "title": "Murmuração, os Setenta Anciãos e as Codornizes",
+      "ref": "Nm 11.1–35",
+      "state": "playable",
+      "description": "Logo nos primeiros dias de marcha o povo reclama do maná saudoso do Egito. Exausto, Moisés desabafa com Deus — que derrama do seu Espírito sobre setenta anciãos e manda um vento cheio de codornizes.",
+      "avatars": [
+        "moises",
+        "josue",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_11": [
+      {
+        "id": "st-nm11-1",
+        "characterId": "moises",
+        "time": "Deserto de Parã · Peso e Graça",
+        "image": "assets/media/nm_11/nm11_setenta_anciaos_post.jpg",
+        "mediaHint": "Setenta anciãos reunidos ao redor da Tenda do Encontro envoltos por brisa luminosa enquanto a Nuvem desce e Moisés ora com humildade.",
+        "ref": "Nm 11.16–29 · ONBV",
+        "caption": "Não consegui mais carregar sozinho o peso das queixas — abri o coração em pranto diante de Deus, e Ele derramou do seu Espírito sobre setenta anciãos para caminharem comigo!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_11": [
+      {
+        "id": "post-nm11-anciaos-codornizes",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Taberá e Quibrote-Hataavá",
+        "ref": "Nm 11.1–35 · ONBV",
+        "badge": "Números 11 · Capítulo completo · Do desabafo ao Espírito",
+        "image": "assets/media/nm_11/nm11_setenta_anciaos_post.jpg",
+        "mediaHint": "Cena dramática no deserto: setenta anciãos cheios do Espírito diante da Tenda enquanto ao fundo nuvens de codornizes chegam trazidas pelo vento do mar.",
+        "featuredCharacters": [
+          "moises",
+          "josue",
+          "arao"
+        ],
+        "likes": 818,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A saudade ilusória dos peixes e melões do Egito fez o povo desprezar o maná do céu. Cheguei ao meu limite e chorei diante do Senhor — que respondeu compartilhando a carga com setenta anciãos cheios do Espírito! Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " pediu para calar Eldade e Medade no acampamento, respondi: "
+          },
+          {
+            "type": "term",
+            "key": "todoPovoProfeta",
+            "value": "“Quem dera todo o povo do Senhor fosse profeta!”"
+          },
+          {
+            "type": "text",
+            "value": " O Senhor enviou codornizes em abundância, mas a cobiça cega trouxe amargo juízo em Quibrote-Hataavá."
+          }
+        ],
+        "verse": {
+          "id": "nm-11-1-35",
+          "ref": "Números 11.1–35",
+          "book": "nm",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.11.NVI"
+        },
+        "contextNote": "A memória seletiva da escravidão (“peixes de graça no Egito”) esqueceu convenientemente o chicote e o barro — lição eterna sobre ingratidão.",
+        "comments": [
+          {
+            "characterId": "moises",
+            "role": "Líder de Israel",
+            "text": "Senhor, por que colocaste o peso de todo este povo sobre mim? Eu sozinho não consigo carregar toda esta multidão; é pesado demais para mim!",
+            "replies": [
+              {
+                "characterId": "josue",
+                "role": "Sucessor de Moisés",
+                "text": "Moisés, meu senhor! Eldade e Medade estão profetizando lá no meio do acampamento — proíba-os!"
+              },
+              {
+                "characterId": "moises",
+                "role": "Líder de Israel",
+                "text": "Você está com ciúmes por minha causa, Josué? Quem dera todo o povo do Senhor fosse profeta e o Senhor derramasse o seu Espírito sobre todos eles!"
+              }
+            ]
+          },
+          {
+            "characterId": "josue",
+            "role": "Sucessor de Moisés",
+            "text": "Aprendi naquele dia uma lição que levarei para toda a vida: quem serve a Deus não teme ver outros cheios do Espírito.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm11-1",
+      "eraId": "nm_11",
+      "seriesTitle": "Números 11 · O Espírito Sobre os Setenta",
+      "nextLabel": "Próximo: A Crise de Miriã e a Oração de Moisés",
+      "nextReelId": "reel-nm12-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/nm_11/videos/nm11_anciaos_reel.mp4",
+      "posterAsset": "assets/media/nm_11/nm11_setenta_anciaos_post.jpg",
+      "mediaHint": "Brisa luminosa descendo da Nuvem sobre os setenta anciãos ao redor da Tenda enquanto Josué observa admirado.",
+      "durationLabel": "0:31",
+      "likes": 754,
+      "caption": "Não tenho ciúmes de ver Deus agir em outros: quem dera todo o povo recebesse o Espírito do Senhor!",
+      "subtitle": "“Quem dera todo o povo do Senhor fosse profeta!” — Nm 11.29",
+      "ref": "Nm 11.1–35 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "characters": {},
+  "terms": {
+    "altarDeTestemunho": {
+      "word": "testemunha entre nós e vocês",
+      "characterId": "fineias",
+      "question": "O que impediu uma guerra trágica entre irmãos das duas margens do Jordão?",
+      "characterAnswer": "Ouvir antes de atacar! Nós chegamos firmes pelo zelo da aliança, mas demos espaço para eles explicarem o coração. Quando ouvimos que aquele altar era apenas um sinal para que as futuras gerações nunca dissessem que eles não tinham parte no Senhor, a tensão virou louvor!",
+      "appNote": "O altar chamado 'Testemunho' (Js 22.34) ilustra como o diálogo honesto e o zelo equilibrado evitam divisões irreversíveis dentro do povo de Deus.",
+      "ref": "Js 22.26–34 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_22",
+      "title": "O Altar de Testemunho junto ao Jordão",
+      "ref": "Js 22.1–34",
+      "state": "playable",
+      "description": "As tribos de Rúben, Gade e meia Manassés voltam para leste do Jordão e erguem um grande altar junto ao rio. Quase estoura uma guerra civil, mas Fineias dialoga e descobre que o altar não é para sacrifícios, mas um memorial de unidade.",
+      "avatars": [
+        "fineias",
+        "nova_geracao",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_22": [
+      {
+        "id": "st-js22-1",
+        "characterId": "fineias",
+        "time": "Margens do Jordão · Gileade",
+        "image": "assets/media/js_22/js22_altar_testemunho_post.jpg",
+        "mediaHint": "Fineias e dez chefes de tribos dialogando com os líderes de Rúben e Gade diante de um imenso altar de pedras erguido junto às margens do rio Jordão.",
+        "ref": "Js 22.1–34 · ONBV",
+        "caption": "Quando soubemos do grande altar junto ao Jordão, quase fomos à guerra achando que era rebelião contra o Senhor! Ainda bem que viemos primeiro conversar: eles não ergueram o altar para oferecer sacrifícios, mas como testemunho de que nós e eles servimos ao mesmo Deus!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_22": [
+      {
+        "id": "post-js22-altar-testemunho",
+        "type": "image",
+        "characterId": "fineias",
+        "time": "Margens do Jordão · Gileade",
+        "ref": "Js 22.1–34 · ONBV",
+        "badge": "Josué 22 · Diálogo Antes da Guerra · Altar de Testemunho",
+        "image": "assets/media/js_22/js22_altar_testemunho_post.jpg",
+        "mediaHint": "Fineias e dez chefes de tribos dialogando com os líderes de Rúben e Gade diante de um imenso altar de pedras erguido junto às margens do rio Jordão.",
+        "featuredCharacters": [
+          "fineias",
+          "nova_geracao",
+          "anciaos_israel"
+        ],
+        "likes": 1194,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fui enviado com dez líderes para confrontar as tribos do leste sobre o altar junto ao Jordão. Antes de qualquer espada ser erguida, escutamos a resposta deles: o altar é apenas uma "
+          },
+          {
+            "type": "term",
+            "key": "altarDeTestemunho",
+            "value": "testemunha entre nós e vocês"
+          },
+          {
+            "type": "text",
+            "value": " de que o Senhor é Deus! Voltei a Siló levando paz para "
+          },
+          {
+            "type": "mention",
+            "characterId": "nova_geracao",
+            "value": "@filhos.deserto"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "js-22-1-34",
+          "ref": "Josué 22.1–34",
+          "book": "js",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.22.NVI"
+        },
+        "contextNote": "Josué havia despedido Rúben, Gade e meia Manassés com bênção e gratidão por terem cumprido sua palavra durante toda a campanha.",
+        "comments": [
+          {
+            "characterId": "anciaos_israel",
+            "role": "Tribos de Israel",
+            "text": "Bendito seja o Senhor que nos livrou de derramar sangue de irmãos! Que este altar lembre para sempre que o Jordão não divide a nossa fé.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js22-1",
+      "eraId": "js_22",
+      "seriesTitle": "Aliança em Siquém · Rio Jordão",
+      "nextLabel": "Ir para Js 23",
+      "nextReelId": "reel-js23-1",
+      "characterId": "fineias",
+      "videoAsset": "assets/media/js_22/videos/js22_altar_testemunho_reel.mp4",
+      "posterAsset": "assets/media/js_22/js22_altar_testemunho_post.jpg",
+      "mediaHint": "Fineias e dez chefes de tribos dialogando com os líderes de Rúben e Gade diante de um imenso altar de pedras erguido junto às margens do rio Jordão.",
+      "durationLabel": "0:32",
+      "likes": 1198,
+      "caption": "Quase houve guerra entre irmãos — mas ouvir antes de julgar revelou a verdade: o altar é sinal de unidade no mesmo Deus!",
+      "subtitle": "“O altar é testemunha entre nós de que o Senhor é Deus.” — Js 22.34",
+      "ref": "Js 22.1–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

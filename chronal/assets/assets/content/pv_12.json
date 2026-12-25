@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "proverbios12": {
+      "word": "Há palavras que ferem como uma espada afiada",
+      "characterId": "salomao",
+      "question": "Por que as palavras importam tanto?",
+      "characterAnswer": "Porque uma frase pode ferir por anos ou curar num instante. Eu, que julgava o povo, vi o estrago e o remédio que as palavras fazem.",
+      "appNote": "Tg 3.5–10 fala da língua como um pequeno fogo que incendeia uma floresta. O cuidado com os animais (12.10) lembra Dt 25.4.",
+      "ref": "Pv 12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_12",
+      "title": "Palavras que Curam",
+      "ref": "Pv 12.1–28",
+      "state": "playable",
+      "description": "Quem ama a correção ama o conhecimento. O justo cuida até dos seus animais. As palavras podem ferir como espada, mas a língua do sábio traz cura. O coração ansioso pesa, mas uma boa palavra alegra.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_12": [
+      {
+        "id": "st-pv12-1",
+        "characterId": "salomao",
+        "time": "O Poder das Palavras",
+        "image": "assets/media/pv_12/pv12_proverbios_12_post.jpg",
+        "mediaHint": "Duas cenas: um homem ferindo outro com palavras afiadas como espadas, e um amigo consolando alguém abatido com a mão no ombro.",
+        "ref": "Pv 12.1–28 · ONBV",
+        "caption": "Eu aprendi: quem ama a disciplina ama o conhecimento."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_12": [
+      {
+        "id": "post-pv12-proverbios-12",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "O Poder das Palavras",
+        "ref": "Pv 12.1–28 · ONBV",
+        "badge": "Provérbios 12 · Provérbios de Salomão · A Língua do Sábio",
+        "image": "assets/media/pv_12/pv12_proverbios_12_post.jpg",
+        "mediaHint": "Duas cenas: um homem ferindo outro com palavras afiadas como espadas, e um amigo consolando alguém abatido com a mão no ombro.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O justo cuida bem dos seus animais. "
+          },
+          {
+            "type": "term",
+            "key": "proverbios12",
+            "value": "Há palavras que ferem como uma espada afiada"
+          },
+          {
+            "type": "text",
+            "value": ", mas as palavras do sábio trazem a cura. Um coração ansioso deixa o homem abatido, mas uma palavra amiga renova as forças. Eu sei disso."
+          }
+        ],
+        "verse": {
+          "id": "pv-12-1-28",
+          "ref": "Provérbios 12.1–28",
+          "book": "pv",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.12.NVI"
+        },
+        "contextNote": "Os lábios mentirosos são detestáveis ao Senhor (Pv 12.22).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv12-1",
+      "eraId": "pv_12",
+      "seriesTitle": "Provérbios · Os Ditados de Salomão",
+      "nextLabel": "Ir para Pv 13",
+      "nextReelId": "reel-pv13-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/pv_12/videos/pv12_proverbios_12_reel.mp4",
+      "posterAsset": "assets/media/pv_12/pv12_proverbios_12_post.jpg",
+      "mediaHint": "Duas cenas: um homem ferindo outro com palavras afiadas como espadas, e um amigo consolando alguém abatido com a mão no ombro.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Eu aprendi: palavras podem ferir como espada. As do sábio curam.",
+      "subtitle": "“Há palavras que ferem como uma espada afiada” — Pv 12.18",
+      "ref": "Pv 12.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

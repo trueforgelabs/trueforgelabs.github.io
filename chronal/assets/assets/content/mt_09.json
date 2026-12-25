@@ -1,0 +1,113 @@
+{
+  "characters": {
+    "mateus": {
+      "id": "mateus",
+      "name": "Mateus, o cobrador de impostos",
+      "handle": "@mateus.cobrador",
+      "avatar": "assets/characters/mateus/avatar.jpg",
+      "sheetAsset": "assets/characters/mateus/sheet.jpg",
+      "status": "Levantei da coletoria",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_09",
+      "bio": "Cobrador de impostos em Cafarnaum. Jesus me chamou sentado na coletoria, e eu levantei e o segui. Fiz um banquete com os meus colegas pecadores, e ele sentou à mesa conosco.",
+      "lineage": "Cobrador de impostos · Discípulo"
+    }
+  },
+  "terms": {
+    "mateus9": {
+      "word": "As pessoas que têm saúde não precisam de médico, mas sim os doentes",
+      "characterId": "mateus",
+      "question": "Por que Jesus comia com pecadores?",
+      "characterAnswer": "Porque ele veio atrás de gente como eu. Eu fiz um banquete com os meus colegas, e ele sentou conosco. Os fariseus viram escândalo; eu vi misericórdia.",
+      "appNote": "Os cobradores de impostos trabalhavam para Roma e muitas vezes cobravam mais do que o devido. Jesus cita Os 6.6 aos fariseus (9.13).",
+      "ref": "Mt 9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_09",
+      "title": "Mesa com Pecadores",
+      "ref": "Mt 9.1–38",
+      "state": "playable",
+      "description": "Jesus perdoa e cura um paralítico. Depois vê Mateus sentado na coletoria e diz: siga-me; Mateus se levanta e o segue. À mesa com cobradores de impostos e pecadores, Jesus diz que os doentes é que precisam de médico. Ele cura uma mulher que toca na sua capa, ressuscita a filha de um chefe, abre os olhos de dois cegos e tem compaixão das multidões, ovelhas sem pastor.",
+      "avatars": [
+        "mateus",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_09": [
+      {
+        "id": "st-mt09-1",
+        "characterId": "mateus",
+        "time": "Na Coletoria de Cafarnaum",
+        "image": "assets/media/mt_09/mt09_mateus_9_post.jpg",
+        "mediaHint": "Um cobrador de impostos se levantando da sua mesa de moedas na beira da estrada, enquanto um grupo de homens passa e um deles olha para ele.",
+        "ref": "Mt 9.1–38 · ONBV",
+        "caption": "Eu levantei da coletoria e segui Jesus."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_09": [
+      {
+        "id": "post-mt09-mateus-9",
+        "type": "image",
+        "characterId": "mateus",
+        "time": "Na Coletoria de Cafarnaum",
+        "ref": "Mt 9.1–38 · ONBV",
+        "badge": "Mateus 9 · Cafarnaum · O Chamado de Mateus",
+        "image": "assets/media/mt_09/mt09_mateus_9_post.jpg",
+        "mediaHint": "Um cobrador de impostos se levantando da sua mesa de moedas na beira da estrada, enquanto um grupo de homens passa e um deles olha para ele.",
+        "featuredCharacters": [
+          "mateus"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu era cobrador de impostos, odiado por todos. Ele passou e me chamou. Na minha mesa, os fariseus reclamaram, e ele disse: "
+          },
+          {
+            "type": "term",
+            "key": "mateus9",
+            "value": "As pessoas que têm saúde não precisam de médico, mas sim os doentes"
+          }
+        ],
+        "verse": {
+          "id": "mt-09-1-38",
+          "ref": "Mateus 9.1–38",
+          "book": "mt",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.9.NVI"
+        },
+        "contextNote": "Mc 2.14 e Lc 5.27 chamam o cobrador de Levi; aqui ele aparece como Mateus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt09-1",
+      "eraId": "mt_09",
+      "seriesTitle": "Mateus · O Reino na Galileia",
+      "nextLabel": "Ir para Mt 10",
+      "nextReelId": "reel-mt10-1",
+      "characterId": "mateus",
+      "videoAsset": "assets/media/mt_09/videos/mt09_mateus_9_reel.mp4",
+      "posterAsset": "assets/media/mt_09/mt09_mateus_9_post.jpg",
+      "mediaHint": "Um cobrador de impostos se levantando da sua mesa de moedas na beira da estrada, enquanto um grupo de homens passa e um deles olha para ele.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Eu levantei da coletoria quando ele me chamou.",
+      "subtitle": "“Venha tornar-se meu discípulo” — Mt 9.9",
+      "ref": "Mt 9.1–38 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "characters": {
+    "debora": {
+      "id": "debora",
+      "name": "Débora",
+      "handle": "@debora.profetisa",
+      "avatar": "assets/characters/debora/avatar.jpg",
+      "sheetAsset": "assets/characters/debora/sheet.jpg",
+      "status": "Profetisa e juíza sob a palmeira",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_04",
+      "bio": "Profetisa, mulher de Lapidote, julgo as causas de Israel debaixo da palmeira entre Ramá e Betel. Quando as aldeias ficaram desertas, levantei-me como mãe em Israel.",
+      "lineage": "Juíza de Israel · Montanhas de Efraim"
+    },
+    "baraque": {
+      "id": "baraque",
+      "name": "Baraque",
+      "handle": "@baraque.naftali",
+      "avatar": "assets/characters/baraque/avatar.jpg",
+      "sheetAsset": "assets/characters/baraque/sheet.jpg",
+      "status": "Comandante de dez mil no monte Tabor",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_04",
+      "bio": "Filho de Abinoão, de Quedes de Naftali. Só aceitei descer do monte Tabor contra os carros de ferro se Débora fosse comigo — e vi o Senhor espalhar o exército inimigo à beira do Quisom.",
+      "lineage": "Tribo de Naftali · Filho de Abinoão"
+    },
+    "jael": {
+      "id": "jael",
+      "name": "Jael",
+      "handle": "@jael.queneia",
+      "avatar": "assets/characters/jael/avatar.jpg",
+      "sheetAsset": "assets/characters/jael/sheet.jpg",
+      "status": "A mais bendita das mulheres que vivem em tendas",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_04",
+      "bio": "Mulher de Héber, o queneu. Minha tenda ficava perto do carvalho de Zaanim, e foi ali, com uma estaca e um martelo, que o comandante que oprimia Israel encontrou o seu fim.",
+      "lineage": "Clã dos queneus · Mulher de Héber"
+    },
+    "sisera": {
+      "id": "sisera",
+      "name": "Sísera",
+      "handle": "@sisera.harosete",
+      "avatar": "assets/characters/sisera/avatar.jpg",
+      "sheetAsset": "assets/characters/sisera/sheet.jpg",
+      "status": "Comandante dos novecentos carros de ferro",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "jz_04",
+      "bio": "Comandante do exército de Jabim, rei de Canaã. De Harosete-Hagoim eu oprimi Israel por vinte anos com novecentos carros de ferro — até que o Quisom arrastou minhas tropas.",
+      "lineage": "Exército de Jabim · Rei de Hazor"
+    },
+    "abinoao": {
+      "id": "abinoao",
+      "name": "Abinoão",
+      "handle": "@abinoao.naftali",
+      "avatar": "assets/characters/abinoao/avatar.jpg",
+      "sheetAsset": "assets/characters/abinoao/sheet.jpg",
+      "status": "Pai de Baraque · Jz 4",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_04",
+      "bio": "Morador de Quedes de Naftali e pai de Baraque, o comandante chamado por Débora para enfrentar Sísera.",
+      "lineage": "Pai de Baraque · Tribo de Naftali (Jz 4.6; 5.1, 12)"
+    }
+  },
+  "terms": {
+    "palmeiraDeDebora": {
+      "word": "palmeira de Débora",
+      "characterId": "debora",
+      "question": "Por que você julgava o povo debaixo de uma palmeira?",
+      "characterAnswer": "Porque o povo precisava de um lugar conhecido para trazer suas causas, e eu me sentava entre Ramá e Betel, nas montanhas de Efraim. Não era trono nem palácio: era a sombra de uma árvore — e a palavra do Senhor bastava.",
+      "appNote": "Débora acumula os papéis de profetisa e juíza (Jz 4.4–5). Seu nome significa 'abelha'; a palmeira que levava seu nome era um ponto de referência no caminho entre Ramá e Betel.",
+      "ref": "Jz 4.4–5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_04",
+      "title": "Débora sob a Palmeira",
+      "ref": "Jz 4.1–24",
+      "state": "playable",
+      "description": "Jabim, rei de Canaã, oprime Israel com os novecentos carros de ferro de Sísera. A profetisa Débora convoca Baraque ao monte Tabor; o Senhor derrota o exército inimigo junto ao Quisom, e Sísera morre na tenda de Jael.",
+      "avatars": [
+        "debora",
+        "baraque",
+        "jael",
+        "sisera",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_04": [
+      {
+        "id": "st-jz04-1",
+        "characterId": "debora",
+        "time": "Palmeira de Débora · Entre Ramá e Betel",
+        "image": "assets/media/jz_04/jz04_debora_tabor_post.jpg",
+        "mediaHint": "Débora sentada sob uma grande palmeira nas montanhas de Efraim, apontando para o norte em direção ao monte Tabor, enquanto Baraque, armado, escuta de pé ao lado de anciãos.",
+        "ref": "Jz 4.1–24 · ONBV",
+        "caption": "Vinte anos de opressão com carros de ferro! Mandei chamar Baraque e transmiti a ordem do Senhor: reúna dez mil de Naftali e Zebulom no monte Tabor. Ele só aceitou se eu fosse junto — então eu fui."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_04": [
+      {
+        "id": "post-jz04-debora-tabor",
+        "type": "image",
+        "characterId": "debora",
+        "time": "Palmeira de Débora · Entre Ramá e Betel",
+        "ref": "Jz 4.1–24 · ONBV",
+        "badge": "Juízes 4 · Profetisa e Juíza · Monte Tabor",
+        "image": "assets/media/jz_04/jz04_debora_tabor_post.jpg",
+        "mediaHint": "Débora sentada sob uma grande palmeira nas montanhas de Efraim, apontando para o norte em direção ao monte Tabor, enquanto Baraque, armado, escuta de pé ao lado de anciãos.",
+        "featuredCharacters": [
+          "debora",
+          "baraque",
+          "jael"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Debaixo da "
+          },
+          {
+            "type": "term",
+            "key": "palmeiraDeDebora",
+            "value": "palmeira de Débora"
+          },
+          {
+            "type": "text",
+            "value": ", o povo sobe para ouvir o juízo do Senhor. Hoje chamei "
+          },
+          {
+            "type": "mention",
+            "characterId": "baraque",
+            "value": "@baraque.naftali"
+          },
+          {
+            "type": "text",
+            "value": " e disse: o Senhor está indo na frente! Os carros de "
+          },
+          {
+            "type": "mention",
+            "characterId": "sisera",
+            "value": "@sisera.harosete"
+          },
+          {
+            "type": "text",
+            "value": " não resistiram ao Quisom. E a honra da vitória, como eu tinha dito, ficou nas mãos de uma mulher: "
+          },
+          {
+            "type": "mention",
+            "characterId": "jael",
+            "value": "@jael.queneia"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jz-04-1-24",
+          "ref": "Juízes 4.1–24",
+          "book": "jz",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.4.NVI"
+        },
+        "contextNote": "Jz 4 narra em prosa a vitória que Jz 5 celebra em poesia. Jabim de Hazor ressurge após a derrota de Js 11, mostrando como a conquista ficou inacabada.",
+        "comments": [
+          {
+            "characterId": "baraque",
+            "role": "Comandante de Israel",
+            "text": "Eu não iria sem você, Débora. Quando você disse 'chegou a hora', descemos do Tabor e vimos o Senhor espalhar os carros!",
+            "replies": [
+              {
+                "characterId": "debora",
+                "role": "Profetisa de Israel",
+                "text": "Não foram os seus dez mil, Baraque. Foi o Senhor indo à sua frente!"
+              }
+            ]
+          },
+          {
+            "characterId": "jael",
+            "role": "Mulher de Héber, o queneu",
+            "text": "Ele chegou à minha tenda pedindo água. Dei leite, cobri-o com um tapete — e quando dormiu, fiz o que precisava ser feito."
+          },
+          {
+            "characterId": "sisera",
+            "role": "Comandante de Jabim",
+            "text": "Pulei do meu carro e fugi a pé... achei que a tenda de um aliado fosse segura."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz04-1",
+      "eraId": "jz_04",
+      "seriesTitle": "Tempo dos Juízes · Débora e Baraque",
+      "nextLabel": "Ir para Jz 5",
+      "nextReelId": "reel-jz05-1",
+      "characterId": "debora",
+      "videoAsset": "assets/media/jz_04/videos/jz04_debora_tabor_reel.mp4",
+      "posterAsset": "assets/media/jz_04/jz04_debora_tabor_post.jpg",
+      "mediaHint": "Débora sentada sob uma grande palmeira nas montanhas de Efraim, apontando para o norte em direção ao monte Tabor, enquanto Baraque, armado, escuta de pé ao lado de anciãos.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Vi dez mil descerem do monte Tabor, o Quisom transbordar e os carros de ferro afundarem na lama. O Senhor foi na nossa frente!",
+      "subtitle": "“Este é o dia em que o Senhor entregou Sísera em suas mãos. O Senhor está indo na frente!” — Jz 4.14",
+      "ref": "Jz 4.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "characters": {
+    "joao_batista": {
+      "id": "joao_batista",
+      "name": "João Batista",
+      "handle": "@joao.batista",
+      "avatar": "assets/characters/joao_batista/avatar.jpg",
+      "sheetAsset": "assets/characters/joao_batista/sheet.jpg",
+      "status": "Preparem o caminho para o Senhor",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_03",
+      "bio": "Pregador no deserto da Judeia, vestido de pelo de camelo. Chamei o povo ao arrependimento e batizei no rio Jordão. Eu não sou digno de carregar as sandálias daquele que vem depois de mim.",
+      "lineage": "Profeta no deserto da Judeia"
+    }
+  },
+  "terms": {
+    "mateus3": {
+      "word": "eu não sou digno de carregar suas sandálias",
+      "characterId": "joao_batista",
+      "question": "Por que João hesitou em batizar Jesus?",
+      "characterAnswer": "Porque eu sabia quem ele era. Eu é que precisava ser batizado por ele. Mas ele insistiu, e eu obedeci. Então ouvi a voz do céu e vi o Espírito descer.",
+      "appNote": "Is 40.3 já falava da voz que clama no deserto (3.3). As roupas de João lembram Elias (2 Rs 1.8), e Jesus diz depois que João é o Elias que havia de vir (Mt 11.14).",
+      "ref": "Mt 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_03",
+      "title": "A Voz no Deserto",
+      "ref": "Mt 3.1–17",
+      "state": "playable",
+      "description": "João Batista prega no deserto da Judeia: arrependam-se, porque o Reino dos céus está próximo. Ele veste pelo de camelo e come gafanhotos e mel silvestre. Muitos vêm ser batizados no Jordão, e ele chama os fariseus de raça de víboras. Então Jesus vem da Galileia para ser batizado. Quando sai da água, os céus se abrem, o Espírito desce como pomba e uma voz diz: este é o meu Filho amado.",
+      "avatars": [
+        "joao_batista",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_03": [
+      {
+        "id": "st-mt03-1",
+        "characterId": "joao_batista",
+        "time": "No Rio Jordão",
+        "image": "assets/media/mt_03/mt03_mateus_3_post.jpg",
+        "mediaHint": "Um pregador vestido de pelo de camelo de pé no rio Jordão, com o céu se abrindo e uma pomba descendo sobre um homem que sai da água.",
+        "ref": "Mt 3.1–17 · ONBV",
+        "caption": "Eu batizei aquele de quem eu não era digno."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_03": [
+      {
+        "id": "post-mt03-mateus-3",
+        "type": "image",
+        "characterId": "joao_batista",
+        "time": "No Rio Jordão",
+        "ref": "Mt 3.1–17 · ONBV",
+        "badge": "Mateus 3 · Jordão · O Céu Aberto",
+        "image": "assets/media/mt_03/mt03_mateus_3_post.jpg",
+        "mediaHint": "Um pregador vestido de pelo de camelo de pé no rio Jordão, com o céu se abrindo e uma pomba descendo sobre um homem que sai da água.",
+        "featuredCharacters": [
+          "joao_batista"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu pregava no deserto e batizava no Jordão. Eu dizia ao povo que vinha alguém maior: "
+          },
+          {
+            "type": "term",
+            "key": "mateus3",
+            "value": "eu não sou digno de carregar suas sandálias"
+          }
+        ],
+        "verse": {
+          "id": "mt-03-1-17",
+          "ref": "Mateus 3.1–17",
+          "book": "mt",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.3.NVI"
+        },
+        "contextNote": "No batismo de Jesus aparecem juntos o Filho, o Espírito e a voz do Pai (3.16–17).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt03-1",
+      "eraId": "mt_03",
+      "seriesTitle": "Mateus · O Rei que Nasceu",
+      "nextLabel": "Ir para Mt 4",
+      "nextReelId": "reel-mt04-1",
+      "characterId": "joao_batista",
+      "videoAsset": "assets/media/mt_03/videos/mt03_mateus_3_reel.mp4",
+      "posterAsset": "assets/media/mt_03/mt03_mateus_3_post.jpg",
+      "mediaHint": "Um pregador vestido de pelo de camelo de pé no rio Jordão, com o céu se abrindo e uma pomba descendo sobre um homem que sai da água.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu disse: vem alguém de quem eu não sou digno de carregar as sandálias.",
+      "subtitle": "“Este é o meu Filho amado, em quem tenho grande alegria” — Mt 3.17",
+      "ref": "Mt 3.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

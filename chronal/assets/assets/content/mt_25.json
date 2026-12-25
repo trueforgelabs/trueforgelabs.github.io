@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "mateus25": {
+      "word": "Quando vocês fizeram isso ao menor destes meus irmãos, estavam fazendo a mim!",
+      "characterId": "mateus",
+      "question": "O que essas histórias pedem?",
+      "characterAnswer": "Estar pronto e ser fiel com o que recebi. Eu ouvi que a prova não seria um discurso bonito, mas um prato de comida dado a quem não podia devolver.",
+      "appNote": "Um talento equivalia a muitos anos de salário de um trabalhador. As damas de honra esperavam o noivo para acompanhá-lo até a festa.",
+      "ref": "Mt 25 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_25",
+      "title": "O Menor dos Meus Irmãos",
+      "ref": "Mt 25.1–46",
+      "state": "playable",
+      "description": "Jesus conta três histórias sobre a sua volta. Dez moças esperam o noivo, e só as prudentes levam azeite de reserva. Um senhor confia talentos aos servos, e o que esconde o dinheiro perde tudo. No fim, o Filho do Homem separa as ovelhas dos bodes: quem deu comida, água, casa, roupa e visita ao menor dos seus irmãos fez isso a ele.",
+      "avatars": [
+        "mateus",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_25": [
+      {
+        "id": "st-mt25-1",
+        "characterId": "mateus",
+        "time": "No Monte das Oliveiras",
+        "image": "assets/media/mt_25/mt25_mateus_25_post.jpg",
+        "mediaHint": "Moças com lamparinas acesas esperando na noite à porta de uma festa de casamento, enquanto outras procuram azeite no escuro.",
+        "ref": "Mt 25.1–46 · ONBV",
+        "caption": "Eu ouvi que servir ao pequeno é servir ao Rei."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_25": [
+      {
+        "id": "post-mt25-mateus-25",
+        "type": "image",
+        "characterId": "mateus",
+        "time": "No Monte das Oliveiras",
+        "ref": "Mt 25.1–46 · ONBV",
+        "badge": "Mateus 25 · Monte das Oliveiras · As Ovelhas e os Bodes",
+        "image": "assets/media/mt_25/mt25_mateus_25_post.jpg",
+        "mediaHint": "Moças com lamparinas acesas esperando na noite à porta de uma festa de casamento, enquanto outras procuram azeite no escuro.",
+        "featuredCharacters": [
+          "mateus"
+        ],
+        "likes": 1025,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "As pessoas perguntavam quando tinham visto o Rei com fome ou na prisão. A resposta foi: "
+          },
+          {
+            "type": "term",
+            "key": "mateus25",
+            "value": "Quando vocês fizeram isso ao menor destes meus irmãos, estavam fazendo a mim!"
+          }
+        ],
+        "verse": {
+          "id": "mt-25-1-46",
+          "ref": "Mateus 25.1–46",
+          "book": "mt",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 46,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.25.NVI"
+        },
+        "contextNote": "O capítulo 25 encerra o último grande discurso de Jesus em Mateus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt25-1",
+      "eraId": "mt_25",
+      "seriesTitle": "Mateus · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Mt 26",
+      "nextReelId": "reel-mt26-1",
+      "characterId": "mateus",
+      "videoAsset": "assets/media/mt_25/videos/mt25_mateus_25_reel.mp4",
+      "posterAsset": "assets/media/mt_25/mt25_mateus_25_post.jpg",
+      "mediaHint": "Moças com lamparinas acesas esperando na noite à porta de uma festa de casamento, enquanto outras procuram azeite no escuro.",
+      "durationLabel": "0:31",
+      "likes": 1115,
+      "caption": "Eu ouvi que servir ao menor dos irmãos dele é servir a ele.",
+      "subtitle": "“Muito bem, servo bom e fiel!” — Mt 25.21",
+      "ref": "Mt 25.1–46 · ONBV",
+      "comments": []
+    }
+  ]
+}

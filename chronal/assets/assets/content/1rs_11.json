@@ -1,0 +1,170 @@
+{
+  "characters": {
+    "jeroboao": {
+      "id": "jeroboao",
+      "name": "Jeroboão",
+      "handle": "@jeroboao.nebate",
+      "avatar": "assets/characters/jeroboao/avatar.jpg",
+      "sheetAsset": "assets/characters/jeroboao/sheet.jpg",
+      "status": "Primeiro rei das dez tribos",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "1rs_11",
+      "bio": "Filho de Nebate, efraimita, supervisor dos trabalhadores de José. O profeta Aías rasgou um manto em doze pedaços e me deu dez. Fiz bezerros de ouro em Betel e em Dã para que o povo não subisse a Jerusalém.",
+      "lineage": "Tribo de Efraim · Filho de Nebate"
+    },
+    "aias": {
+      "id": "aias",
+      "name": "Aías",
+      "handle": "@aias.silo",
+      "avatar": "assets/characters/aias/avatar.jpg",
+      "sheetAsset": "assets/characters/aias/sheet.jpg",
+      "status": "Profeta de Siló",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_11",
+      "bio": "Profeta em Siló. Vesti um manto novo, rasguei-o em doze pedaços diante de Jeroboão e anunciei a divisão do reino. Já cego, reconheci a mulher dele disfarçada à minha porta.",
+      "lineage": "Profeta de Siló"
+    },
+    "nebate": {
+      "id": "nebate",
+      "name": "Nebate",
+      "handle": "@nebate.efraim",
+      "avatar": "assets/characters/nebate/avatar.jpg",
+      "sheetAsset": "assets/characters/nebate/sheet.jpg",
+      "status": "Pai de Jeroboão · 1 Rs 11",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_11",
+      "bio": "Efraimita de Zereda, pai de Jeroboão, o primeiro rei do reino dividido de Israel no norte.",
+      "lineage": "Pai de Jeroboão · Tribo de Efraim (1 Rs 11.26)"
+    }
+  },
+  "terms": {
+    "desviassemOCoracao": {
+      "word": "desviassem o seu coração",
+      "characterId": "aias",
+      "question": "Como o rei mais sábio de Israel se desviou do Senhor?",
+      "characterAnswer": "Não foi de um dia para o outro. Salomão se casou com setecentas princesas e teve trezentas concubinas de povos que o Senhor tinha proibido. Para agradá-las, construiu altares a Astarote, Milcom e Camos. Sabedoria sem fidelidade não protegeu o seu coração.",
+      "appNote": "Dt 17.17 advertia que o rei não tivesse muitas mulheres 'para que o seu coração não se desvie'. 1 Rs 11.4 usa a mesma linguagem. A tribo que fica com Judá é Benjamim.",
+      "ref": "1 Rs 11.1–13, 29–36 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_11",
+      "title": "O Coração Desviado de Salomão",
+      "ref": "1 Rs 11.1–43",
+      "state": "playable",
+      "description": "Salomão ama muitas mulheres estrangeiras, que desviam seu coração para outros deuses na velhice. O Senhor anuncia que tirará o reino de seu filho, exceto uma tribo. Surgem adversários. O profeta Aías rasga um manto em doze pedaços e dá dez a Jeroboão. Salomão morre após 40 anos de reinado.",
+      "avatars": [
+        "salomao",
+        "jeroboao",
+        "aias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_11": [
+      {
+        "id": "st-1rs11-1",
+        "characterId": "aias",
+        "time": "Caminho fora de Jerusalém",
+        "image": "assets/media/1rs_11/1rs11_coracao_desviado_post.jpg",
+        "mediaHint": "O profeta Aías rasgando um manto novo em doze pedaços diante do jovem Jeroboão, sozinhos num campo fora de Jerusalém, com dez pedaços estendidos para Jeroboão.",
+        "ref": "1 Rs 11.1–43 · ONBV",
+        "caption": "Esperei Jeroboão no caminho, vestindo um manto novo. Quando ficamos sozinhos no campo, tirei o manto e o rasguei em doze pedaços."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_11": [
+      {
+        "id": "post-1rs11-coracao-desviado",
+        "type": "image",
+        "characterId": "aias",
+        "time": "Caminho fora de Jerusalém",
+        "ref": "1 Rs 11.1–43 · ONBV",
+        "badge": "1 Reis 11 · Doze Pedaços · O Reino Será Dividido",
+        "image": "assets/media/1rs_11/1rs11_coracao_desviado_post.jpg",
+        "mediaHint": "O profeta Aías rasgando um manto novo em doze pedaços diante do jovem Jeroboão, sozinhos num campo fora de Jerusalém, com dez pedaços estendidos para Jeroboão.",
+        "featuredCharacters": [
+          "aias",
+          "jeroboao",
+          "salomao"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Disse a "
+          },
+          {
+            "type": "mention",
+            "characterId": "jeroboao",
+            "value": "@jeroboao.nebate"
+          },
+          {
+            "type": "text",
+            "value": ": pegue dez pedaços, porque o Senhor vai tirar o reino da mão de Salomão e dar dez tribos a você. Uma tribo ficará com a casa de Davi, por amor a Jerusalém. Na velhice, "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": " deixou que as mulheres estrangeiras "
+          },
+          {
+            "type": "term",
+            "key": "desviassemOCoracao",
+            "value": "desviassem o seu coração"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1rs-11-1-43",
+          "ref": "1 Reis 11.1–43",
+          "book": "1rs",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.11.NVI"
+        },
+        "contextNote": "Jeroboão foge para o Egito, para a corte do faraó Sisaque, até a morte de Salomão (1 Rs 11.40).",
+        "comments": [
+          {
+            "characterId": "jeroboao",
+            "role": "Supervisor de Efraim",
+            "text": "Dez pedaços na minha mão... e se eu andar nos caminhos do Senhor, Ele construirá para mim uma casa firme, como para Davi."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs11-1",
+      "eraId": "1rs_11",
+      "seriesTitle": "1 Reis · A Divisão do Reino",
+      "nextLabel": "Ir para 1 Rs 12",
+      "nextReelId": "reel-1rs12-1",
+      "characterId": "aias",
+      "videoAsset": "assets/media/1rs_11/videos/1rs11_coracao_desviado_reel.mp4",
+      "posterAsset": "assets/media/1rs_11/1rs11_coracao_desviado_post.jpg",
+      "mediaHint": "O profeta Aías rasgando um manto novo em doze pedaços diante do jovem Jeroboão, sozinhos num campo fora de Jerusalém, com dez pedaços estendidos para Jeroboão.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Um manto novo rasgado em doze pedaços: o reino de Salomão será dividido.",
+      "subtitle": "“Pegue dez desses pedaços” — 1 Rs 11.31",
+      "ref": "1 Rs 11.1–43 · ONBV",
+      "comments": []
+    }
+  ]
+}

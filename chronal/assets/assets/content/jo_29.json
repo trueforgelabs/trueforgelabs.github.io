@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "vistaParaOsCegos": {
+      "word": "Eu servi de vista para os cegos",
+      "characterId": "jo",
+      "question": "Por que você lembrou de tudo isso?",
+      "characterAnswer": "Porque os meus amigos me acusaram de oprimir os pobres. Eu precisava contar a verdade. Eu me lembrava de cada pessoa que ajudei, e isso tornava ainda mais difícil entender o que me acontecia.",
+      "appNote": "O retrato de Jó 29 responde diretamente às acusações de Elifaz (Jó 22.6–9). Os capítulos 29–31 formam a defesa final de Jó: passado, presente e juramento de inocência.",
+      "ref": "Jó 29.2–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_29",
+      "title": "Saudade dos Dias Antigos",
+      "ref": "Jó 29.1–25",
+      "state": "playable",
+      "description": "Jó relembra o tempo em que Deus o protegia e os filhos estavam ao seu redor. Na porta da cidade, jovens e anciãos o respeitavam. Ele socorria o pobre, o órfão e a viúva, servia de olhos para os cegos e de pés para os aleijados, e era como um pai para os necessitados.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_29": [
+      {
+        "id": "st-jo29-1",
+        "characterId": "jo",
+        "time": "Lembranças da Porta da Cidade",
+        "image": "assets/media/jo_29/jo29_saudade_dos_dias_post.jpg",
+        "mediaHint": "Jó em tempos de prosperidade, sentado na porta da cidade com roupas finas, ajudando um cego enquanto anciãos o ouvem com respeito.",
+        "ref": "Jó 29.1–25 · ONBV",
+        "caption": "Como tenho saudade do meu passado, do tempo em que Deus me protegia!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_29": [
+      {
+        "id": "post-jo29-saudade-dos-dias",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Lembranças da Porta da Cidade",
+        "ref": "Jó 29.1–25 · ONBV",
+        "badge": "Jó 29 · Uz · O Homem que Ajudava",
+        "image": "assets/media/jo_29/jo29_saudade_dos_dias_post.jpg",
+        "mediaHint": "Jó em tempos de prosperidade, sentado na porta da cidade com roupas finas, ajudando um cego enquanto anciãos o ouvem com respeito.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 1173,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando eu ia à porta da cidade, os jovens se afastavam e os idosos se levantavam. Eu socorria o pobre e o órfão, e o coração da viúva se alegrava. Fiz da justiça a minha roupa. "
+          },
+          {
+            "type": "term",
+            "key": "vistaParaOsCegos",
+            "value": "Eu servi de vista para os cegos"
+          },
+          {
+            "type": "text",
+            "value": " e de pés para os aleijados; fui um pai para os necessitados."
+          }
+        ],
+        "verse": {
+          "id": "jo-29-1-25",
+          "ref": "Jó 29.1–25",
+          "book": "jo",
+          "chapter": 29,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.29.NVI"
+        },
+        "contextNote": "Jó começa a sua defesa final lembrando o respeito que tinha na cidade (Jó 29.7–11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo29-1",
+      "eraId": "jo_29",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 30",
+      "nextReelId": "reel-jo30-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_29/videos/jo29_saudade_dos_dias_reel.mp4",
+      "posterAsset": "assets/media/jo_29/jo29_saudade_dos_dias_post.jpg",
+      "mediaHint": "Jó em tempos de prosperidade, sentado na porta da cidade com roupas finas, ajudando um cego enquanto anciãos o ouvem com respeito.",
+      "durationLabel": "0:35",
+      "likes": 1279,
+      "caption": "Eu era os olhos dos cegos e os pés dos aleijados. Que saudade daqueles dias.",
+      "subtitle": "“Eu servi de vista para os cegos” — Jó 29.15",
+      "ref": "Jó 29.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

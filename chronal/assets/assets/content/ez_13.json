@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel13": {
+      "word": "Esses homens andam enganando o meu povo, prometendo paz, quando não há paz",
+      "characterId": "ezequiel",
+      "question": "Qual o mal de dar esperança?",
+      "characterAnswer": "Esperança falsa é pior que nenhuma. Eu vi o povo dormir tranquilo atrás de um muro que ia cair. A verdade dura salva; a mentira bonita mata.",
+      "appNote": "Jr 6.14 e 23.16–17 trazem a mesma acusação. Jesus fala da casa construída na areia que cai com a tempestade (Mt 7.26–27).",
+      "ref": "Ez 13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_13",
+      "title": "Um Muro Caiado",
+      "ref": "Ez 13.1–23",
+      "state": "playable",
+      "description": "Ezequiel fala contra os profetas que seguem o próprio espírito e não viram nada. Eles são como raposas nas ruínas. Quando o povo constrói um muro frágil, eles o cobrem de cal e dizem paz quando não há paz. Deus vai mandar chuva forte, granizo e vento, e o muro vai cair. Também condena as mulheres que fazem amuletos e enganam.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_13": [
+      {
+        "id": "st-ez13-1",
+        "characterId": "ezequiel",
+        "time": "Contra os Falsos Profetas",
+        "image": "assets/media/ez_13/ez13_ezequiel_13_post.jpg",
+        "mediaHint": "Profetas caiando um muro rachado enquanto nuvens de tempestade com granizo se aproximam.",
+        "ref": "Ez 13.1–23 · ONBV",
+        "caption": "Eu vi profetas pintando de branco um muro rachado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_13": [
+      {
+        "id": "post-ez13-ezequiel-13",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "Contra os Falsos Profetas",
+        "ref": "Ez 13.1–23 · ONBV",
+        "badge": "Ezequiel 13 · Babilônia · Paz Sem Paz",
+        "image": "assets/media/ez_13/ez13_ezequiel_13_post.jpg",
+        "mediaHint": "Profetas caiando um muro rachado enquanto nuvens de tempestade com granizo se aproximam.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "ezequiel13",
+            "value": "Esses homens andam enganando o meu povo, prometendo paz, quando não há paz"
+          },
+          {
+            "type": "text",
+            "value": ". Eles pintam de cal um muro frágil. Eu anunciei que a tempestade de Deus vai derrubá-lo."
+          }
+        ],
+        "verse": {
+          "id": "ez-13-1-23",
+          "ref": "Ezequiel 13.1–23",
+          "book": "ez",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.13.NVI"
+        },
+        "contextNote": "As mulheres que costuravam amuletos (13.17–23) praticavam adivinhação, proibida em Dt 18.10–12.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez13-1",
+      "eraId": "ez_13",
+      "seriesTitle": "Ezequiel · Sinais para Jerusalém",
+      "nextLabel": "Ir para Ez 14",
+      "nextReelId": "reel-ez14-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_13/videos/ez13_ezequiel_13_reel.mp4",
+      "posterAsset": "assets/media/ez_13/ez13_ezequiel_13_post.jpg",
+      "mediaHint": "Profetas caiando um muro rachado enquanto nuvens de tempestade com granizo se aproximam.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Eu digo: eles prometem paz quando não há paz.",
+      "subtitle": "“Esses homens andam enganando o meu povo, prometendo paz, quando não há paz” — Ez 13.10",
+      "ref": "Ez 13.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

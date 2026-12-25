@@ -1,0 +1,144 @@
+{
+  "characters": {},
+  "terms": {
+    "turnoDeAbias": {
+      "word": "O turno de Abias",
+      "characterId": "criacao",
+      "question": "Por que o turno de Abias é lembrado?",
+      "characterAnswer": "Porque esses turnos continuaram por séculos. Mais de mil anos depois, um sacerdote do turno de Abias estava servindo no templo quando um anjo lhe apareceu.",
+      "appNote": "Zacarias, pai de João Batista, pertencia ao turno de Abias (Lc 1.5, 8–9). O sorteio evitava favoritismo entre as famílias (1 Cr 24.5, 31).",
+      "ref": "1 Cr 24.7–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_24",
+      "title": "Vinte e Quatro Turnos por Sorteio",
+      "ref": "1 Cr 24.1–31",
+      "state": "playable",
+      "description": "Os sacerdotes, descendentes de Eleazar e Itamar, são divididos em vinte e quatro turnos de serviço. A ordem é decidida por sorteio, na presença do rei Davi, de Zadoque e de Aimeleque, para que não houvesse preferência. Os outros levitas também tiram sortes.",
+      "avatars": [
+        "davi",
+        "zadoque",
+        "eleazar",
+        "itamar",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_24": [
+      {
+        "id": "st-1cr24-1",
+        "characterId": "criacao",
+        "time": "Diante do Rei · Sorteio dos Turnos",
+        "image": "assets/media/1cr_24/1cr24_turnos_sacerdotais_post.jpg",
+        "mediaHint": "Sacerdotes reunidos diante do rei Davi enquanto um escriba levita tira sortes de uma urna e registra os nomes dos vinte e quatro turnos num rolo.",
+        "ref": "1 Cr 24.1–31 · ONBV",
+        "caption": "Os filhos de Eleazar foram divididos em dezesseis grupos, e os de Itamar em oito, porque havia mais chefes entre os de Eleazar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_24": [
+      {
+        "id": "post-1cr24-turnos-sacerdotais",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Diante do Rei · Sorteio dos Turnos",
+        "ref": "1 Cr 24.1–31 · ONBV",
+        "badge": "1 Crônicas 24 · Sacerdotes · A Ordem do Serviço",
+        "image": "assets/media/1cr_24/1cr24_turnos_sacerdotais_post.jpg",
+        "mediaHint": "Sacerdotes reunidos diante do rei Davi enquanto um escriba levita tira sortes de uma urna e registra os nomes dos vinte e quatro turnos num rolo.",
+        "featuredCharacters": [
+          "zadoque",
+          "eleazar",
+          "itamar"
+        ],
+        "likes": 988,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os descendentes de "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e de "
+          },
+          {
+            "type": "mention",
+            "characterId": "itamar",
+            "value": "@itamar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " tiraram a sorte diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " e de "
+          },
+          {
+            "type": "mention",
+            "characterId": "zadoque",
+            "value": "@zadoque.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ". O primeiro turno saiu para Jeoiaribe, o segundo para Jedaías, e assim até o vigésimo quarto. "
+          },
+          {
+            "type": "term",
+            "key": "turnoDeAbias",
+            "value": "O turno de Abias"
+          },
+          {
+            "type": "text",
+            "value": " saiu em oitavo lugar."
+          }
+        ],
+        "verse": {
+          "id": "1cr-24-1-31",
+          "ref": "1 Crônicas 24.1–31",
+          "book": "1cr",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.24.NVI"
+        },
+        "contextNote": "Nadabe e Abiú morreram antes do pai e não tiveram filhos, por isso Eleazar e Itamar serviram como sacerdotes (1 Cr 24.2).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr24-1",
+      "eraId": "1cr_24",
+      "seriesTitle": "1 Crônicas · O Lugar do Templo",
+      "nextLabel": "Ir para 1 Cr 25",
+      "nextReelId": "reel-1cr25-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1cr_24/videos/1cr24_turnos_sacerdotais_reel.mp4",
+      "posterAsset": "assets/media/1cr_24/1cr24_turnos_sacerdotais_post.jpg",
+      "mediaHint": "Sacerdotes reunidos diante do rei Davi enquanto um escriba levita tira sortes de uma urna e registra os nomes dos vinte e quatro turnos num rolo.",
+      "durationLabel": "0:30",
+      "likes": 1074,
+      "caption": "Vinte e quatro turnos por sorteio. O oitavo foi o de Abias.",
+      "subtitle": "“o oitavo para Abias” — 1 Cr 24.10",
+      "ref": "1 Cr 24.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

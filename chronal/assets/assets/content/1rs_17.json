@@ -1,0 +1,152 @@
+{
+  "characters": {
+    "elias": {
+      "id": "elias",
+      "name": "Elias",
+      "handle": "@elias.tesbita",
+      "avatar": "assets/characters/elias/avatar.jpg",
+      "sheetAsset": "assets/characters/elias/sheet.jpg",
+      "status": "O Senhor é o meu Deus",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_17",
+      "bio": "Tesbita de Gileade. Anunciei a Acabe que não haveria chuva, fui sustentado por corvos no ribeiro de Querite, enfrentei os profetas de Baal no monte Carmelo e ouvi o Senhor numa brisa suave no Horebe.",
+      "lineage": "Tesbe de Gileade · Profeta"
+    },
+    "viuva_sarepta": {
+      "id": "viuva_sarepta",
+      "name": "Viúva de Sarepta",
+      "handle": "@viuva.sarepta",
+      "avatar": "assets/characters/viuva_sarepta/avatar.jpg",
+      "sheetAsset": "assets/characters/viuva_sarepta/sheet.jpg",
+      "status": "A farinha não acabou",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_17",
+      "bio": "Viúva de Sarepta, perto de Sidom. Eu juntava gravetos para fazer o último pão para mim e meu filho quando um profeta estrangeiro me pediu água e um pedaço de pão.",
+      "lineage": "Sarepta de Sidom"
+    }
+  },
+  "terms": {
+    "farinhaNaoAcabara": {
+      "word": "farinha da vasilha não acabará",
+      "characterId": "elias",
+      "question": "Por que o Senhor mandou você justamente para uma viúva estrangeira?",
+      "characterAnswer": "Porque Ele queria mostrar que o pão e a chuva estão nas mãos dEle, não de Baal — e isso bem no território de Sidom, terra de Jezabel. Uma mulher pobre de outro povo confiou na palavra do Deus de Israel quando muitos em Israel não confiavam.",
+      "appNote": "Jesus cita a viúva de Sarepta na sinagoga de Nazaré (Lc 4.25–26) para mostrar a graça de Deus alcançando estrangeiros. É a primeira ressurreição registrada na Bíblia (1 Rs 17.17–24).",
+      "ref": "1 Rs 17.12–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_17",
+      "title": "Corvos, Farinha e Azeite",
+      "ref": "1 Rs 17.1–24",
+      "state": "playable",
+      "description": "Elias anuncia a Acabe que não haverá chuva nem orvalho. Ele se esconde junto ao ribeiro de Querite, onde corvos o alimentam. Depois vai a Sarepta, em Sidom, onde uma viúva prepara o último pão: a farinha e o azeite não acabam. Quando o filho dela morre, Elias ora e o menino volta à vida.",
+      "avatars": [
+        "elias",
+        "viuva_sarepta",
+        "acabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_17": [
+      {
+        "id": "st-1rs17-1",
+        "characterId": "elias",
+        "time": "Sarepta · Casa da Viúva",
+        "image": "assets/media/1rs_17/1rs17_corvos_sarepta_post.jpg",
+        "mediaHint": "Elias segurando no colo o filho da viúva de Sarepta na porta do quarto de cima, enquanto a mãe corre de braços abertos; ao lado, um jarro de farinha e uma botija de azeite.",
+        "ref": "1 Rs 17.1–24 · ONBV",
+        "caption": "No ribeiro de Querite, os corvos me traziam pão e carne de manhã e à tarde. Quando o ribeiro secou, o Senhor me mandou para Sarepta, na terra de Jezabel."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_17": [
+      {
+        "id": "post-1rs17-corvos-sarepta",
+        "type": "image",
+        "characterId": "elias",
+        "time": "Sarepta · Casa da Viúva",
+        "ref": "1 Rs 17.1–24 · ONBV",
+        "badge": "1 Reis 17 · Querite e Sarepta · O Jarro Não Esvaziou",
+        "image": "assets/media/1rs_17/1rs17_corvos_sarepta_post.jpg",
+        "mediaHint": "Elias segurando no colo o filho da viúva de Sarepta na porta do quarto de cima, enquanto a mãe corre de braços abertos; ao lado, um jarro de farinha e uma botija de azeite.",
+        "featuredCharacters": [
+          "elias",
+          "viuva_sarepta"
+        ],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pedi um pedaço de pão à "
+          },
+          {
+            "type": "mention",
+            "characterId": "viuva_sarepta",
+            "value": "@viuva.sarepta"
+          },
+          {
+            "type": "text",
+            "value": ". Ela disse que só tinha um punhado de farinha e um pouco de azeite para o último pão. Falei: não tenha medo, faça primeiro um pãozinho para mim. O Senhor diz que a "
+          },
+          {
+            "type": "term",
+            "key": "farinhaNaoAcabara",
+            "value": "farinha da vasilha não acabará"
+          },
+          {
+            "type": "text",
+            "value": " até o dia em que Ele mandar chuva."
+          }
+        ],
+        "verse": {
+          "id": "1rs-17-1-24",
+          "ref": "1 Reis 17.1–24",
+          "book": "1rs",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.17.NVI"
+        },
+        "contextNote": "A seca desafia Baal no seu próprio domínio: o deus que supostamente controlava a chuva não consegue mandar uma gota (1 Rs 17.1).",
+        "comments": [
+          {
+            "characterId": "viuva_sarepta",
+            "role": "Viúva de Sarepta",
+            "text": "Agora sei que o senhor é um homem de Deus e que a palavra do Senhor na sua boca é verdade!"
+          },
+          {
+            "characterId": "acabe",
+            "role": "Rei de Israel",
+            "text": "Procurei esse profeta em todos os reinos. Ninguém sabe onde ele se esconde."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs17-1",
+      "eraId": "1rs_17",
+      "seriesTitle": "1 Reis · Elias e Acabe",
+      "nextLabel": "Ir para 1 Rs 18",
+      "nextReelId": "reel-1rs18-1",
+      "characterId": "elias",
+      "videoAsset": "assets/media/1rs_17/videos/1rs17_corvos_sarepta_reel.mp4",
+      "posterAsset": "assets/media/1rs_17/1rs17_corvos_sarepta_post.jpg",
+      "mediaHint": "Elias segurando no colo o filho da viúva de Sarepta na porta do quarto de cima, enquanto a mãe corre de braços abertos; ao lado, um jarro de farinha e uma botija de azeite.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "Um punhado de farinha e um pouco de azeite: e o jarro nunca mais esvaziou.",
+      "subtitle": "“sempre havia farinha de sobra no jarro e azeite na botija” — 1 Rs 17.16",
+      "ref": "1 Rs 17.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "asaAgradou": {
+      "word": "Asa agradou ao Senhor",
+      "characterId": "criacao",
+      "question": "Como os reis são avaliados nestes registros?",
+      "characterAnswer": "Cada rei recebe uma sentença: fez o que era certo ou o que era mau aos olhos do Senhor. Os de Judá são comparados a Davi; os de Israel, a Jeroboão, que fez Israel pecar. Asa foi comparado a Davi, seu pai.",
+      "appNote": "A partir de 1 Rs 15 o texto alterna os reis de Judá e de Israel com fórmulas fixas de início e fim de reinado, citando fontes como 'os registros históricos dos reis de Judá'.",
+      "ref": "1 Rs 15.11–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_15",
+      "title": "Abias, Asa e a Queda de Nadabe",
+      "ref": "1 Rs 15.1–34",
+      "state": "playable",
+      "description": "Em Judá, Abias reina mal por três anos; Asa reina 41 anos, remove os ídolos e até depõe a avó Maaca por causa de um poste de Aserá. Em Israel, Nadabe, filho de Jeroboão, é assassinado por Baasa, que extermina a casa de Jeroboão, como Aías anunciara.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_15": [
+      {
+        "id": "st-1rs15-1",
+        "characterId": "criacao",
+        "time": "Jerusalém e Tirza · Reinos em Guerra",
+        "image": "assets/media/1rs_15/1rs15_reis_divididos_post.jpg",
+        "mediaHint": "Linha do tempo ilustrada com coroas de Judá e Israel lado a lado: Asa derrubando um poste de Aserá no vale do Cedrom e, no norte, Baasa tomando o trono em Tirza.",
+        "ref": "1 Rs 15.1–34 · ONBV",
+        "caption": "Em Jerusalém, Asa fez o que era certo aos olhos do Senhor, como Davi. Em Israel, a casa de Jeroboão caiu, exatamente como o profeta de Siló tinha anunciado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_15": [
+      {
+        "id": "post-1rs15-reis-divididos",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Jerusalém e Tirza · Reinos em Guerra",
+        "ref": "1 Rs 15.1–34 · ONBV",
+        "badge": "1 Reis 15 · Dois Reinos · Comparação de Reis",
+        "image": "assets/media/1rs_15/1rs15_reis_divididos_post.jpg",
+        "mediaHint": "Linha do tempo ilustrada com coroas de Judá e Israel lado a lado: Asa derrubando um poste de Aserá no vale do Cedrom e, no norte, Baasa tomando o trono em Tirza.",
+        "featuredCharacters": [],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em Judá, "
+          },
+          {
+            "type": "term",
+            "key": "asaAgradou",
+            "value": "Asa agradou ao Senhor"
+          },
+          {
+            "type": "text",
+            "value": ": expulsou os prostitutos cultuais, removeu os ídolos e tirou da avó o título de rainha-mãe por causa de uma imagem de Aserá. Em Israel, Nadabe andou no pecado do pai, Jeroboão, e Baasa o matou e tomou o trono."
+          }
+        ],
+        "verse": {
+          "id": "1rs-15-1-34",
+          "ref": "1 Reis 15.1–34",
+          "book": "1rs",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.15.NVI"
+        },
+        "contextNote": "Asa compra a aliança de Ben-Hadade, da Síria, com ouro do templo para conter Baasa (1 Rs 15.18–20), uma solução política que 2 Cr 16 critica.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs15-1",
+      "eraId": "1rs_15",
+      "seriesTitle": "1 Reis · Reis de Judá e de Israel",
+      "nextLabel": "Ir para 1 Rs 16",
+      "nextReelId": "reel-1rs16-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1rs_15/videos/1rs15_reis_divididos_reel.mp4",
+      "posterAsset": "assets/media/1rs_15/1rs15_reis_divididos_post.jpg",
+      "mediaHint": "Linha do tempo ilustrada com coroas de Judá e Israel lado a lado: Asa derrubando um poste de Aserá no vale do Cedrom e, no norte, Baasa tomando o trono em Tirza.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Em Judá, um rei agradou ao Senhor; em Israel, uma dinastia caiu.",
+      "subtitle": "“Asa agradou ao Senhor, conforme o rei Davi, seu pai.” — 1 Rs 15.11",
+      "ref": "1 Rs 15.1–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

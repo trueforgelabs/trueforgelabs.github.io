@@ -1,0 +1,207 @@
+{
+  "characters": {},
+  "terms": {
+    "diaDaExpiacao": {
+      "word": "o Grande Dia da Expiação (Yom Kippur)",
+      "characterId": "arao",
+      "question": "Por que Levítico 16 é considerado o centro e o coração de todo o livro de Levítico?",
+      "characterAnswer": "Porque uma vez por ano — no décimo dia do sétimo mês — eu despia as vestes douradas reais, vestia uma simples túnica de linho branco de humildade e entrava além do Véu no Lugar Santíssimo! Ali, sob uma nuvem de incenso diante do Propiciatório, todo o santuário e toda a nação de Israel eram purificados de todos os pecados do ano inteiro!",
+      "appNote": "Repare no primeiro versículo: Deus revela o Dia da Expiação “depois da morte dos dois filhos de Arão” (Lv 10), respondendo à pergunta dramática: como pecadores podem continuar vivendo perto de um Deus tão santo? Pela graça da expiação!",
+      "ref": "Lv 16.1–19, 29–34 · ONBV"
+    },
+    "bodeAzazel": {
+      "word": "bode emissário (Azazel) levando os pecados para o deserto",
+      "characterId": "arao",
+      "question": "Por que eram necessários DOIS bodes no Dia da Expiação?",
+      "characterAnswer": "Um só animal não conseguia mostrar os dois lados do perdão completo de Deus! O primeiro bode era imolado e seu sangue purificava o santuário diante do Propiciatório; sobre a cabeça do segundo bode — o bode emissário (Azazel) — eu punha as duas mãos, confessava em voz alta TODAS as culpas de Israel e o enviava para longe numa terra deserta, mostrando aos olhos de todo o povo que Deus afasta nossos pecados para nunca mais voltarem!",
+      "appNote": "A imagem dupla de Levítico 16 (sangue purificador + pecados levados para longe) fundamenta o Salmo 103.12 (“quanto o oriente dista do ocidente, assim afasta de nós as nossas transgressões”) e a Carta aos Hebreus (Hb 9)!",
+      "ref": "Lv 16.7–10, 20–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_16",
+      "title": "O Dia da Expiação · Além do Véu e o Bode Emissário",
+      "ref": "Lv 16.1–34",
+      "state": "playable",
+      "description": "O coração de Levítico: uma vez ao ano, vestido em linho branco humilde, Arão entra além do Véu diante do Propiciatório e envia ao deserto o bode emissário levando todos os pecados de Israel.",
+      "avatars": [
+        "arao",
+        "moises",
+        "eleazar",
+        "itamar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_16": [
+      {
+        "id": "st-lv16-1",
+        "characterId": "arao",
+        "time": "10º dia do 7º mês · Linho branco além do Véu",
+        "image": "assets/media/lv_16/lv16_alem_do_veu_post.jpg",
+        "mediaHint": "Interior solene e luminoso do Lugar Santíssimo envolto em nuvem perfumada de incenso dourado: Arão (aparência canônica, vestido humildemente em túnica inteira de linho branco) diante da Arca da Aliança e dos querubins sob o resplendor da Glória.",
+        "ref": "Lv 16.1–19 · ONBV",
+        "caption": "Uma vez por ano despe-se o ouro e veste-se o linho branco da humildade: entrei além do Véu sob a nuvem de incenso diante do Propiciatório para a purificação de todo o Israel!"
+      },
+      {
+        "id": "st-lv16-2",
+        "characterId": "arao",
+        "time": "Entrada da Tenda · Confissão e livramento",
+        "image": "assets/media/lv_16/lv16_bode_emissario_post.jpg",
+        "mediaHint": "Pátio silencioso e comovente do Tabernáculo sob luz dourada: Arão colocando as duas mãos sobre a cabeça do bode emissário confessando as culpas de Israel diante da multidão reverente, enquanto ao fundo o caminho do deserto aberto recebe o animal levando a culpa para longe.",
+        "ref": "Lv 16.20–34 · ONBV",
+        "caption": "Pus as duas mãos sobre o bode emissário, confessei todas as transgressões de Israel e o enviamos para uma terra solitária no deserto — diante do Senhor, vocês estão purificados!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_16": [
+      {
+        "id": "post-lv16-entrada-santissimo",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Yom Kippur · Diante do Propiciatório",
+        "ref": "Lv 16.1–19 · ONBV",
+        "badge": "Levítico 16 · Parte 1/3 · Além do Véu",
+        "image": "assets/media/lv_16/lv16_alem_do_veu_post.jpg",
+        "mediaHint": "Arão vestido de linho branco simples adentrando o Lugar Santíssimo onde o incenso perfumado envolve os querubins sobre o Propiciatório banhado em luz serena.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 1290,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois da morte dolorosa de meus dois filhos diante do Senhor, Deus revelou a "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " o caminho solene de purificação anual: "
+          },
+          {
+            "type": "term",
+            "key": "diaDaExpiacao",
+            "value": "o Grande Dia da Expiação (Yom Kippur)"
+          },
+          {
+            "type": "text",
+            "value": "! Banhei-me, vesti linho branco humilde, enchi o Lugar Santíssimo com nuvem de incenso diante do Propiciatório e apresentei o sangue purificador pela minha casa e por todo o Israel."
+          }
+        ],
+        "verse": {
+          "id": "lv-16-1-19",
+          "ref": "Levítico 16.1–19",
+          "book": "lv",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.16.NVI"
+        },
+        "contextNote": "Repare na humildade do traje: nos dias comuns Arão vestia ouro e doze pedras preciosas, mas no Dia da Expiação diante de Deus ele entra em linho branco simples — porque diante da santidade de Deus somos todos servos humildes dependentes de graça!",
+        "comments": []
+      },
+      {
+        "id": "post-lv16-bode-emissario",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Yom Kippur · Culpa levada para longe",
+        "ref": "Lv 16.20–28 · ONBV",
+        "badge": "Levítico 16 · Parte 2/3 · O Bode Emissário",
+        "image": "assets/media/lv_16/lv16_bode_emissario_post.jpg",
+        "mediaHint": "Arão impondo ambas as mãos sobre a cabeça do bode vivo diante de toda a multidão silenciosa em oração enquanto um homem designado se prepara para conduzir o animal para longe no deserto aberto.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 1340,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao sair da Tenda do Encontro, chegou o momento que fazia todo o Israel respirar aliviado: coloquei as duas mãos sobre a cabeça do "
+          },
+          {
+            "type": "term",
+            "key": "bodeAzazel",
+            "value": "bode emissário (Azazel) levando os pecados para o deserto"
+          },
+          {
+            "type": "text",
+            "value": ", confessei todas as iniquidades do povo, e ele partiu levando toda a culpa para longe em terra deserta!"
+          }
+        ],
+        "verse": {
+          "id": "lv-16-20-28",
+          "ref": "Levítico 16.20–28",
+          "book": "lv",
+          "chapter": 16,
+          "fromVerse": 20,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.16.NVI"
+        },
+        "contextNote": "Que imagem inesquecível de libertação psicológica e espiritual: cada israelita podia ver com os próprios olhos a culpa do ano inteiro indo embora para longe no horizonte do deserto!",
+        "comments": []
+      },
+      {
+        "id": "post-lv16-sabado-solene-purificados",
+        "type": "image",
+        "characterId": "moises",
+        "time": "10º dia do 7º mês · “Vocês ficarão puros!”",
+        "ref": "Lv 16.29–34 · ONBV",
+        "badge": "Levítico 16 · Parte 3/3 · Descanso e Purificação",
+        "image": "assets/media/lv_16/lv16_povo_purificado_post.jpg",
+        "mediaHint": "Entardecer sereno e dourado sobre todo o acampamento de Israel em paz: famílias e estrangeiros juntos em humildade, jejum e descanso solene diante do Tabernáculo iluminado.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "eleazar",
+          "itamar"
+        ],
+        "likes": 995,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No décimo dia do sétimo mês, tanto o natural de Israel quanto o estrangeiro que vive entre nós guardam descanso solene e humilham a alma diante de Deus — ouvindo a declaração mais bela sobre o acampamento: “Neste dia se fará expiação por vocês para purificá-los; diante do Senhor vocês ficarão puros de todos os seus pecados!”"
+          }
+        ],
+        "verse": {
+          "id": "lv-16-29-34",
+          "ref": "Levítico 16.29–34",
+          "book": "lv",
+          "chapter": 16,
+          "fromVerse": 29,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.16.NVI"
+        },
+        "contextNote": "Com o Dia da Expiação completado no centro do livro, a segunda metade de Levítico (Lv 17–27) responde: agora que fomos perdoados e purificados, como deve viver no dia a dia um povo santo?",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv16-1",
+      "eraId": "lv_16",
+      "seriesTitle": "Dia da Expiação · Além do Véu e o Bode Emissário",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv16-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/lv_16/videos/lv16_alem_do_veu.mp4",
+      "posterAsset": "assets/media/lv_16/lv16_alem_do_veu_post.jpg",
+      "mediaHint": "Vídeo animado: nuvem dourada de incenso envolvendo o Lugar Santíssimo diante do Propiciatório seguida pelo bode emissário partindo para longe no deserto levando as culpas de Israel.",
+      "durationLabel": "0:12",
+      "likes": 1245,
+      "caption": "No Grande Dia da Expiação, o Senhor purifica o santuário e afasta os pecados de Israel para longe no deserto!",
+      "subtitle": "“Diante do Senhor vocês ficarão puros de todos os seus pecados.” — Lv 16.30",
+      "ref": "Lv 16.1–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

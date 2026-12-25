@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "romanos6": {
+      "word": "também nós vivamos uma vida nova",
+      "characterId": "paulo",
+      "question": "A graça permite pecar mais?",
+      "characterAnswer": "Naturalmente que não. Eu morri para o pecado com Cristo. Quem foi liberto não volta a servir ao antigo senhor.",
+      "appNote": "Paulo usa a imagem da escravidão, comum em Roma: cada um serve a quem se oferece para obedecer (6.16).",
+      "ref": "Rm 6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_06",
+      "title": "Uma Vida Nova",
+      "ref": "Rm 6.1–23",
+      "state": "playable",
+      "description": "Continuar no pecado para a graça aumentar? Naturalmente que não. Pelo batismo fomos sepultados com Cristo para viver uma vida nova. Considerem-se mortos para o pecado e vivos para Deus, porque cada um serve a quem obedece. O salário do pecado é a morte, mas a dádiva gratuita de Deus é a vida eterna.",
+      "avatars": [
+        "paulo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_06": [
+      {
+        "id": "st-rm06-1",
+        "characterId": "paulo",
+        "time": "No Batismo",
+        "image": "assets/media/rm_06/rm06_romanos_6_post.jpg",
+        "mediaHint": "Uma pessoa saindo da água de um rio ao amanhecer, com gotas caindo e outras pessoas na margem.",
+        "ref": "Rm 6.1–23 · ONBV",
+        "caption": "Eu fui sepultado e levantei de novo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_06": [
+      {
+        "id": "post-rm06-romanos-6",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "No Batismo",
+        "ref": "Rm 6.1–23 · ONBV",
+        "badge": "Romanos 6 · Roma · Mortos para o Pecado",
+        "image": "assets/media/rm_06/rm06_romanos_6_post.jpg",
+        "mediaHint": "Uma pessoa saindo da água de um rio ao amanhecer, com gotas caindo e outras pessoas na margem.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu desci às águas do batismo como quem é sepultado. Eu saí para que "
+          },
+          {
+            "type": "term",
+            "key": "romanos6",
+            "value": "também nós vivamos uma vida nova"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-06-1-23",
+          "ref": "Romanos 6.1–23",
+          "book": "rm",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.6.NVI"
+        },
+        "contextNote": "6.23: o salário do pecado é a morte.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm06-1",
+      "eraId": "rm_06",
+      "seriesTitle": "Romanos · Vida no Espírito",
+      "nextLabel": "Ir para Rm 7",
+      "nextReelId": "reel-rm07-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/rm_06/videos/rm06_romanos_6_reel.mp4",
+      "posterAsset": "assets/media/rm_06/rm06_romanos_6_post.jpg",
+      "mediaHint": "Uma pessoa saindo da água de um rio ao amanhecer, com gotas caindo e outras pessoas na margem.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Eu digo: o salário do pecado é a morte, mas a dádiva de Deus é a vida eterna.",
+      "subtitle": "“a dádiva gratuita de Deus é a vida eterna por meio de Jesus Cristo, nosso Senhor” — Rm 6.23",
+      "ref": "Rm 6.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

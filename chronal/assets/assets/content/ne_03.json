@@ -1,0 +1,109 @@
+{
+  "characters": {},
+  "terms": {
+    "emFrenteASuaCasa": {
+      "word": "cada um em frente à sua própria casa",
+      "characterId": "criacao",
+      "question": "Por que tantos trabalharam em frente às próprias casas?",
+      "characterAnswer": "Porque assim cada um cuidava do que conhecia e do que mais o afetava. Ninguém precisava reconstruir a cidade inteira; bastava fazer bem a sua parte. A soma de muitos trechos fechou o muro.",
+      "appNote": "O capítulo percorre o muro inteiro, partindo da porta das Ovelhas (Ne 3.1) e voltando a ela (3.32). A porta das Ovelhas ficava perto do tanque de Betesda (Jo 5.2).",
+      "ref": "Ne 3.1–32 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ne_03",
+      "title": "Cada Um Diante da Sua Casa",
+      "ref": "Ne 3.1–32",
+      "state": "playable",
+      "description": "O sumo sacerdote Eliasibe e os sacerdotes começam pela porta das Ovelhas. Famílias, artesãos, ourives, perfumistas, comerciantes e até as filhas de Salum reconstroem trechos do muro e das portas. Muitos consertam a parte em frente à própria casa. Os nobres de Tecoa se recusam a trabalhar.",
+      "avatars": [
+        "neemias",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ne_03": [
+      {
+        "id": "st-ne03-1",
+        "characterId": "criacao",
+        "time": "Muros de Jerusalém · Porta por Porta",
+        "image": "assets/media/ne_03/ne03_cada_um_sua_parte_post.jpg",
+        "mediaHint": "Vista aérea dos muros de Jerusalém em reconstrução, com dezenas de grupos trabalhando ao mesmo tempo, cada um em frente à sua casa, desde a porta das Ovelhas até a porta das Águas.",
+        "ref": "Ne 3.1–32 · ONBV",
+        "caption": "Eliasibe, o sumo sacerdote, e os sacerdotes começaram pela porta das Ovelhas. Depois, cada grupo pegou o seu trecho."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ne_03": [
+      {
+        "id": "post-ne03-cada-um-sua-parte",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Muros de Jerusalém · Porta por Porta",
+        "ref": "Ne 3.1–32 · ONBV",
+        "badge": "Neemias 3 · Jerusalém · Todos no Muro",
+        "image": "assets/media/ne_03/ne03_cada_um_sua_parte_post.jpg",
+        "mediaHint": "Vista aérea dos muros de Jerusalém em reconstrução, com dezenas de grupos trabalhando ao mesmo tempo, cada um em frente à sua casa, desde a porta das Ovelhas até a porta das Águas.",
+        "featuredCharacters": [
+          "neemias"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Sacerdotes, ourives, perfumistas, comerciantes, governadores de distritos e até as filhas de Salum pegaram as ferramentas. Os sacerdotes consertaram o muro além da porta dos Cavalos, "
+          },
+          {
+            "type": "term",
+            "key": "emFrenteASuaCasa",
+            "value": "cada um em frente à sua própria casa"
+          },
+          {
+            "type": "text",
+            "value": ". Só os nobres de Tecoa não quiseram trabalhar."
+          }
+        ],
+        "verse": {
+          "id": "ne-03-1-32",
+          "ref": "Neemias 3.1–32",
+          "book": "ne",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NEH.3.NVI"
+        },
+        "contextNote": "Os homens de Tecoa trabalharam em dois trechos, mas os seus chefes não quiseram se sujeitar ao serviço (Ne 3.5, 27).",
+        "comments": [
+          {
+            "characterId": "neemias",
+            "role": "Governador de Judá",
+            "text": "Ninguém reconstruiu tudo. Cada um fez a sua parte, e o muro se fechou."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ne03-1",
+      "eraId": "ne_03",
+      "seriesTitle": "Neemias · Os Muros",
+      "nextLabel": "Ir para Ne 4",
+      "nextReelId": "reel-ne04-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/ne_03/videos/ne03_cada_um_sua_parte_reel.mp4",
+      "posterAsset": "assets/media/ne_03/ne03_cada_um_sua_parte_post.jpg",
+      "mediaHint": "Vista aérea dos muros de Jerusalém em reconstrução, com dezenas de grupos trabalhando ao mesmo tempo, cada um em frente à sua casa, desde a porta das Ovelhas até a porta das Águas.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Ourives, perfumistas e sacerdotes: cada um reconstruiu o muro em frente à sua casa.",
+      "subtitle": "“cada um deles consertando a parte que ficava em frente à sua própria casa” — Ne 3.28",
+      "ref": "Ne 3.1–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

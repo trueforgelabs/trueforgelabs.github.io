@@ -1,0 +1,364 @@
+{
+  "terms": {
+    "sangueVida": {
+      "word": "carne com a sua vida, que é o sangue",
+      "characterId": "criacao",
+      "question": "Por que Deus proíbe comer sangue ao liberar o alimento animal após o dilúvio?",
+      "characterAnswer": "O sangue representa a própria vida soprada por Deus em cada criatura — lembrar disso ensina reverência diante de toda vida, especialmente da vida humana feita à imagem de Deus.",
+      "appNote": "Enquanto em Gn 1.29 a dieta original era vegetal, em Gn 9.3–6 Deus amplia o alimento para os animais, mas protege solenemente a sacralidade da vida: o sangue pertence a Deus e a vida humana carrega a imagem divina.",
+      "ref": "Gn 9.4–6 · ONBV"
+    },
+    "arcoNasNuvens": {
+      "word": "meu arco nas nuvens",
+      "characterId": "noe",
+      "question": "Por que o arco-íris é chamado especificamente de “o meu arco”?",
+      "characterAnswer": "Na nossa língua, chamamos esse sinal pelo mesmo nome do arco de guerra de um arqueiro! Ao pendurar o Seu arco nas nuvens voltado para o céu — longe da terra —, o Senhor nos mostra que depôs a arma do juízo das águas.",
+      "appNote": "Palavra hebraica \"qeshet\" (arco de guerra / arco-íris). O sinal visível nas nuvens de chuva lembra tanto a humanidade quanto o próprio Deus da aliança universal firmada com toda criatura viva.",
+      "ref": "Gn 9.13–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_09",
+      "title": "A Aliança do Arco-Íris",
+      "ref": "Gn 9.1–29",
+      "state": "playable",
+      "description": "A bênção renovada sobre a terra, o sinal do arco nas nuvens, a vinha de Noé, a honra de Sem e Jafé e o encerramento da geração de Noé.",
+      "avatars": [
+        "noe",
+        "sem",
+        "cam",
+        "jafe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_09": [
+      {
+        "id": "st-gn09-1",
+        "characterId": "noe",
+        "time": "Após o altar · O arco nas nuvens",
+        "image": "assets/media/gn_09/gn09_arco_iris_post.jpg",
+        "mediaHint": "Noé (aparência canônica exata) e seus filhos olhando encantados para um gigantesco arco-íris luminoso atravessando nuvens suaves sobre o vale verdejante.",
+        "ref": "Gn 9.12–16 · ONBV",
+        "caption": "Toda vez que as nuvens voltarem a escurecer o céu, não precisamos mais temer: o arco do Senhor brilhará como selo de aliança eterna."
+      },
+      {
+        "id": "st-gn09-2",
+        "characterId": "sem",
+        "time": "Tenda da vinha · Honra ao pai",
+        "image": "assets/media/gn_09/gn09_honra_tenda_post.jpg",
+        "mediaHint": "Sem e Jafé (aparências canônicas) caminhando de costas em sinal de respeito, segurando uma capa tecida sobre os ombros em direção à entrada da tenda de Noé.",
+        "ref": "Gn 9.23 · ONBV",
+        "caption": "Jafé e eu cobrimos nosso pai caminhando de costas, sem olhar para sua fragilidade. Honra protege quando a fraqueza aparece."
+      },
+      {
+        "id": "st-gn09-3",
+        "characterId": "jafe",
+        "time": "Anos depois · Legado de Noé",
+        "image": "assets/media/gn_09/gn09_legado_noe_post.jpg",
+        "mediaHint": "Pôr do sol sereno sobre as vinhas e tendas da família de Noé após 350 anos depois do dilúvio, simbolizando a passagem de geração.",
+        "ref": "Gn 9.28–29 · ONBV",
+        "caption": "Nosso pai viveu 350 anos depois do dilúvio — 950 anos ao todo. Agora a história segue pelas mãos de nossos filhos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_09": [
+      {
+        "id": "post-gn09-bencao-vida",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 9 · A imagem de Deus reafirmada",
+        "ref": "Gn 9.1–7 · ONBV",
+        "badge": "Gênesis 9 · Parte 1/4 · Valor da vida",
+        "image": "assets/media/gn_09/gn09_bencao_renovada_post.jpg",
+        "mediaHint": "Noé, Sem, Cam e Jafé (aparências canônicas) em pé em uma colina verdejante sob raios claros de sol enquanto a terra renovada se estende diante deles.",
+        "featuredCharacters": [
+          "noe",
+          "sem",
+          "cam",
+          "jafe"
+        ],
+        "likes": 472,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus renova a bênção da criação sobre "
+          },
+          {
+            "type": "mention",
+            "characterId": "noe",
+            "value": "@noe.construtor"
+          },
+          {
+            "type": "text",
+            "value": " e seus filhos: “Sejam férteis, multipliquem-se e encham a terra.” Agora permite o alimento animal, mas proíbe comer "
+          },
+          {
+            "type": "term",
+            "key": "sangueVida",
+            "value": "carne com a sua vida, que é o sangue"
+          },
+          {
+            "type": "text",
+            "value": " e estabelece proteção absoluta à vida humana, pois o ser humano continua sendo feito à imagem de Deus."
+          }
+        ],
+        "verse": {
+          "id": "gn-9-1-7",
+          "ref": "Gênesis 9.1–7",
+          "book": "gn",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.9.NVI"
+        },
+        "contextNote": "Mesmo depois da queda (Gn 3) e do dilúvio (Gn 7), Deus reafirma em Gn 9.6 que cada ser humano ainda carrega a imagem divina — o fundamento ético da dignidade inviolável da vida humana.",
+        "comments": []
+      },
+      {
+        "id": "post-gn09-arco-iris",
+        "type": "image",
+        "characterId": "noe",
+        "time": "Gênesis 9 · O sinal no céu",
+        "ref": "Gn 9.8–17 · ONBV",
+        "badge": "Gênesis 9 · Parte 2/4 · Aliança perpétua",
+        "image": "assets/media/gn_09/gn09_arco_iris_post.jpg",
+        "mediaHint": "Cena inesquecível: Noé (aparência canônica exata com barba branca e pomba pousada perto) junto a Sem, Cam, Jafé e suas esposas admirando um arco-íris vibrante que corta o céu recém-lavado sobre o vale verde.",
+        "featuredCharacters": [
+          "noe",
+          "sem",
+          "cam",
+          "jafe"
+        ],
+        "likes": 786,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Hoje o Senhor selou uma "
+          },
+          {
+            "type": "term",
+            "key": "alianca",
+            "value": "aliança"
+          },
+          {
+            "type": "text",
+            "value": " não apenas comigo e com meus filhos, mas com cada ave, rebanho e animal selvagem da terra: nunca mais as águas se tornarão um dilúvio para destruir toda a vida. Como sinal perpétuo, Ele colocou "
+          },
+          {
+            "type": "term",
+            "key": "arcoNasNuvens",
+            "value": "meu arco nas nuvens"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-9-8-17",
+          "ref": "Gênesis 9.8–17",
+          "book": "gn",
+          "chapter": 9,
+          "fromVerse": 8,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.9.NVI"
+        },
+        "contextNote": "É a primeira aliança verdadeiramente universal e ecológica da Bíblia: cinco vezes o texto enfatiza que ela inclui “todo ser vivo” (aves, rebanhos e animais selvagens), não apenas seres humanos.",
+        "comments": [
+          {
+            "characterId": "jafe",
+            "role": "Filho",
+            "text": "Depois de um ano de tempestades, ver todas aquelas cores abertas no céu tirou o último resto de medo do nosso peito.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn09-vinha-tenda",
+        "type": "image",
+        "characterId": "sem",
+        "time": "Gênesis 9 · A vinha e a tenda",
+        "ref": "Gn 9.18–23 · ONBV",
+        "badge": "Gênesis 9 · Parte 3/4 · Fragilidade e honra",
+        "image": "assets/media/gn_09/gn09_honra_tenda_post.jpg",
+        "mediaHint": "Vinhedos recém-plantados em colinas ensolaradas; em primeiro plano respeitoso, Sem e Jafé (aparências canônicas) caminhando de costas com uma manta de lã nos ombros rumo à entrada de uma tenda.",
+        "featuredCharacters": [
+          "sem",
+          "cam",
+          "jafe"
+        ],
+        "likes": 468,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nem mesmo um homem justo está livre de tropeços: até nosso pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "noe",
+            "value": "@noe.construtor"
+          },
+          {
+            "type": "text",
+            "value": " falhou em sua vinha. Naquela tenda ficou claro o contraste profundo entre o desrespeito de "
+          },
+          {
+            "type": "mention",
+            "characterId": "cam",
+            "value": "@cam.filhodenoe"
+          },
+          {
+            "type": "text",
+            "value": " e a honra protetora com que eu e "
+          },
+          {
+            "type": "mention",
+            "characterId": "jafe",
+            "value": "@jafe.filhodenoe"
+          },
+          {
+            "type": "text",
+            "value": " o cobrimos."
+          }
+        ],
+        "verse": {
+          "id": "gn-9-18-23",
+          "ref": "Gênesis 9.18–23",
+          "book": "gn",
+          "chapter": 9,
+          "fromVerse": 18,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.9.NVI"
+        },
+        "contextNote": "Repare nos ecos intencionais de Gênesis 2–3: fruto da terra (vinha), nudez, vergonha e a necessidade de cobertura. O episódio prepara o leitor para entender por que a humanidade ainda precisa da promessa de redenção de Gn 3.15.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "O novo começo e a velha fragilidade (Gn 9.18–21)",
+            "text": "Noé tornou-se lavrador e plantou uma vinha. Certo dia, bebeu do vinho, embriagou-se e ficou despido dentro de sua tenda — mostrando que o dilúvio limpou o mundo exterior, mas não arrancou a fraqueza do coração humano.",
+            "replies": []
+          },
+          {
+            "characterId": "cam",
+            "role": "Exposição lá fora (Gn 9.22)",
+            "text": "Entrei na tenda, vi meu pai despido e caído pelo vinho — e saí contando aos meus dois irmãos lá fora o que tinha acabado de ver.",
+            "replies": []
+          },
+          {
+            "characterId": "sem",
+            "role": "A escolha de Sem e Jafé (Gn 9.23)",
+            "text": "Jafé e eu pegamos uma capa, colocamos sobre os ombros e entramos andando de costas para cobrir nosso pai, com o rosto voltado para o outro lado para não vermos sua nudez.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn09-profecia-morte-noe",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 9 · Passagem de geração (950 anos)",
+        "ref": "Gn 9.24–29 · ONBV",
+        "badge": "Gênesis 9 · Parte 4/4 · Ciclo de Noé",
+        "image": "assets/media/gn_09/gn09_legado_noe_post.jpg",
+        "mediaHint": "Entardecer tranquilo sobre as vinhas e o vale onde a família de Noé se multiplicou; a pomba branca voa sobre as tendas iluminadas marcando a passagem de geração.",
+        "featuredCharacters": [
+          "noe",
+          "sem",
+          "jafe"
+        ],
+        "likes": 452,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao despertar e saber do ocorrido, "
+          },
+          {
+            "type": "mention",
+            "characterId": "noe",
+            "value": "@noe.construtor"
+          },
+          {
+            "type": "text",
+            "value": " pronuncia palavras solenes sobre Canaã (filho de Cam) e bênçãos sobre o Deus de "
+          },
+          {
+            "type": "mention",
+            "characterId": "sem",
+            "value": "@sem.filhodenoe"
+          },
+          {
+            "type": "text",
+            "value": " e a expansão de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jafe",
+            "value": "@jafe.filhodenoe"
+          },
+          {
+            "type": "text",
+            "value": ". Após viver 350 anos depois do dilúvio, Noé completa sua jornada terrena aos 950 anos — enquanto seus filhos e netos começam a povoar toda a face da terra."
+          }
+        ],
+        "verse": {
+          "id": "gn-9-24-29",
+          "ref": "Gênesis 9.24–29",
+          "book": "gn",
+          "chapter": 9,
+          "fromVerse": 24,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.9.NVI"
+        },
+        "contextNote": "Atenção histórica crucial: a maldição de Gn 9.25 recai especificamente sobre Canaã (ancestral dos povos cananeus que Israel encontraria mais tarde), jamais sobre todos os filhos de Cam nem sobre continentes ou etnias inteiras. A bênção sobre o “Deus de Sem” aponta para a linhagem de Abraão.",
+        "comments": [
+          {
+            "characterId": "sem",
+            "role": "Em memória de Noé",
+            "text": "Novecentos e cinquenta anos de fidelidade. Meu pai construiu uma arca antes da chuva e nos ensinou a confiar na aliança do arco.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn09-1",
+      "eraId": "gn_09",
+      "seriesTitle": "Aliança · Parte 1/2 — O Arco nas Nuvens",
+      "nextLabel": "Parte 2/2 — Vinha e Passagem de Geração",
+      "nextReelId": "reel-gn09-2",
+      "characterId": "noe",
+      "videoAsset": "assets/media/gn_09/videos/gn09_arco_alianca.mp4",
+      "posterAsset": "assets/media/gn_09/gn09_arco_iris_post.jpg",
+      "mediaHint": "Vídeo animado: nuvens de chuva se abrindo sobre o vale verdejante enquanto um arco-íris brilhante se desenha no céu com som de chuva cessando e harpa suave.",
+      "durationLabel": "0:12",
+      "likes": 645,
+      "caption": "O sinal visível da aliança eterna entre Deus, a humanidade e cada criatura viva sobre a terra.",
+      "subtitle": "“Coloquei o meu arco nas nuvens, e ele será o sinal da aliança entre mim e a terra.” — Gn 9.13",
+      "ref": "Gn 9.8–17 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn09-2",
+      "eraId": "gn_09",
+      "seriesTitle": "Aliança · Parte 2/2 — O Legado de Noé",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn09-1",
+      "characterId": "sem",
+      "videoAsset": "assets/media/gn_09/videos/gn09_vinha_legado.mp4",
+      "posterAsset": "assets/media/gn_09/gn09_legado_noe_post.jpg",
+      "mediaHint": "Vídeo animado: o entardecer dourado sobre as vinhas e tendas da família de Noé, preparando a expansão das nações.",
+      "durationLabel": "0:12",
+      "likes": 480,
+      "caption": "Ao fim de 950 anos de vida, nosso pai Noé deixa um legado de fé — e de nós três nascerão as nações que povoarão a terra.",
+      "subtitle": "“Depois do dilúvio, Noé viveu ainda trezentos e cinquenta anos.” — Gn 9.28",
+      "ref": "Gn 9.18–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

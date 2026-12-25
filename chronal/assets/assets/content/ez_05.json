@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel5": {
+      "word": "Isso mostra o que vai acontecer a Jerusalém",
+      "characterId": "ezequiel",
+      "question": "Por que guardar alguns fios na roupa?",
+      "characterAnswer": "Eu entendi que era o remanescente. Mesmo no juízo mais pesado, Deus guardaria alguns. Nem esses estavam fora de perigo, mas a esperança não morria.",
+      "appNote": "Raspar a cabeça era sinal de luto e humilhação (Is 7.20). Lv 21.5 proibia aos sacerdotes raspar a cabeça, o que torna o ato de Ezequiel ainda mais chocante.",
+      "ref": "Ez 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_05",
+      "title": "Cabelos Cortados à Espada",
+      "ref": "Ez 5.1–17",
+      "state": "playable",
+      "description": "Deus manda Ezequiel raspar a cabeça e a barba com uma espada e dividir os cabelos em três partes: um terço queimado no meio da cidade, um terço golpeado com a espada e um terço espalhado ao vento. Só alguns fios ficam guardados na barra da roupa. Assim será Jerusalém, que se rebelou mais que as nações.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_05": [
+      {
+        "id": "st-ez05-1",
+        "characterId": "ezequiel",
+        "time": "Três Porções de Cabelo",
+        "image": "assets/media/ez_05/ez05_ezequiel_5_post.jpg",
+        "mediaHint": "Ezequiel com a cabeça raspada dividindo os cabelos numa balança em três montes: um no fogo, outro sob a espada e outro levado pelo vento.",
+        "ref": "Ez 5.1–17 · ONBV",
+        "caption": "Eu raspei a cabeça com uma espada."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_05": [
+      {
+        "id": "post-ez05-ezequiel-5",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "Três Porções de Cabelo",
+        "ref": "Ez 5.1–17 · ONBV",
+        "badge": "Ezequiel 5 · Tel-Abibe · O Destino da Cidade",
+        "image": "assets/media/ez_05/ez05_ezequiel_5_post.jpg",
+        "mediaHint": "Ezequiel com a cabeça raspada dividindo os cabelos numa balança em três montes: um no fogo, outro sob a espada e outro levado pelo vento.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu dividi os meus cabelos em três montes. Deus explicou: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel5",
+            "value": "Isso mostra o que vai acontecer a Jerusalém"
+          },
+          {
+            "type": "text",
+            "value": ", posta no meio das nações, mas pior que elas."
+          }
+        ],
+        "verse": {
+          "id": "ez-05-1-17",
+          "ref": "Ezequiel 5.1–17",
+          "book": "ez",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.5.NVI"
+        },
+        "contextNote": "Os três destinos (fogo, espada e dispersão) correspondem à fome do cerco, à guerra e ao exílio.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez05-1",
+      "eraId": "ez_05",
+      "seriesTitle": "Ezequiel · A Glória e o Vigia",
+      "nextLabel": "Ir para Ez 6",
+      "nextReelId": "reel-ez06-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_05/videos/ez05_ezequiel_5_reel.mp4",
+      "posterAsset": "assets/media/ez_05/ez05_ezequiel_5_post.jpg",
+      "mediaHint": "Ezequiel com a cabeça raspada dividindo os cabelos numa balança em três montes: um no fogo, outro sob a espada e outro levado pelo vento.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu mostrei com o meu cabelo o que ia acontecer a Jerusalém.",
+      "subtitle": "“Isso mostra o que vai acontecer a Jerusalém” — Ez 5.5",
+      "ref": "Ez 5.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

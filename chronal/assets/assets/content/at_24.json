@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "felix": {
+      "id": "felix",
+      "name": "Félix, o governador",
+      "handle": "@governador.felix",
+      "avatar": "assets/characters/felix/avatar.jpg",
+      "sheetAsset": "assets/characters/felix/sheet.jpg",
+      "status": "Numa ocasião mais conveniente",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_24",
+      "bio": "Governador romano em Cesareia. Recebi Paulo enviado por Lísias, ouvi as acusações e adiei a decisão. Ouvi o prisioneiro falar de justiça e de juízo e tive medo.",
+      "lineage": "Governador · Esposo de Drusila"
+    }
+  },
+  "terms": {
+    "atos24": {
+      "word": "Por agora basta",
+      "characterId": "felix",
+      "question": "Por que Félix manteve Paulo preso?",
+      "characterAnswer": "Eu esperava que ele me desse dinheiro para ficar livre, e queria ganhar a simpatia dos judeus. Eu mandava buscar Paulo muitas vezes para conversar, mas nunca chegou a ocasião conveniente.",
+      "appNote": "Depois de dois anos, Félix foi substituído por Pórcio Festo (24.27). Drusila, sua esposa, era judia (24.24).",
+      "ref": "At 24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_24",
+      "title": "Por Agora Basta",
+      "ref": "At 24.1–27",
+      "state": "playable",
+      "description": "Cinco dias depois, o sumo sacerdote Ananias e o advogado Tértulo acusam Paulo diante do governador Félix de ser um perturbador e líder da seita dos nazarenos. Paulo responde que serve ao Deus dos antepassados segundo o Caminho, crendo na Lei, nos Profetas e na ressurreição. Félix adia a decisão. Depois, com a esposa Drusila, ouve Paulo falar da fé em Cristo, da justiça, do domínio próprio e do juízo, e fica com medo. Esperando dinheiro, mantém Paulo preso por dois anos.",
+      "avatars": [
+        "felix",
+        "paulo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_24": [
+      {
+        "id": "st-at24-1",
+        "characterId": "felix",
+        "time": "No Palácio de Cesareia",
+        "image": "assets/media/at_24/at24_atos_24_post.jpg",
+        "mediaHint": "Um governador romano reclinado numa cadeira, desviando o olhar, enquanto um prisioneiro acorrentado fala de pé diante dele e de sua esposa.",
+        "ref": "At 24.1–27 · ONBV",
+        "caption": "Eu tive medo das palavras de um prisioneiro."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_24": [
+      {
+        "id": "post-at24-atos-24",
+        "type": "image",
+        "characterId": "felix",
+        "time": "No Palácio de Cesareia",
+        "ref": "At 24.1–27 · ONBV",
+        "badge": "Atos 24 · Cesareia · O Governador",
+        "image": "assets/media/at_24/at24_atos_24_post.jpg",
+        "mediaHint": "Um governador romano reclinado numa cadeira, desviando o olhar, enquanto um prisioneiro acorrentado fala de pé diante dele e de sua esposa.",
+        "featuredCharacters": [
+          "felix"
+        ],
+        "likes": 988,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu e Drusila mandamos chamar o prisioneiro para ouvir sobre a fé em Cristo. Quando ele falou de justiça, domínio próprio e juízo, eu tive medo e respondi: "
+          },
+          {
+            "type": "term",
+            "key": "atos24",
+            "value": "Por agora basta"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "at-24-1-27",
+          "ref": "Atos 24.1–27",
+          "book": "at",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.24.NVI"
+        },
+        "contextNote": "Paulo diz que procura manter sempre uma consciência limpa diante de Deus e dos homens (24.16).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at24-1",
+      "eraId": "at_24",
+      "seriesTitle": "Atos · A Caminho de Roma",
+      "nextLabel": "Ir para At 25",
+      "nextReelId": "reel-at25-1",
+      "characterId": "felix",
+      "videoAsset": "assets/media/at_24/videos/at24_atos_24_reel.mp4",
+      "posterAsset": "assets/media/at_24/at24_atos_24_post.jpg",
+      "mediaHint": "Um governador romano reclinado numa cadeira, desviando o olhar, enquanto um prisioneiro acorrentado fala de pé diante dele e de sua esposa.",
+      "durationLabel": "0:30",
+      "likes": 1074,
+      "caption": "Eu disse: quando eu tiver uma ocasião mais conveniente, chamarei você.",
+      "subtitle": "“manter sempre uma consciência limpa diante de Deus e dos homens” — At 24.16",
+      "ref": "At 24.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

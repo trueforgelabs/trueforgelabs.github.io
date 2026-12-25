@@ -1,0 +1,316 @@
+{
+  "terms": {
+    "ararate": {
+      "word": "montes de Ararate",
+      "characterId": "criacao",
+      "question": "A arca parou em um único pico ou em uma cadeia de montanhas?",
+      "characterAnswer": "Não se trata de um único pico isolado, mas de toda uma cadeia montanhosa ao norte — os montes de Ararate, uma vasta região de montanhas altas onde a arca finalmente encontrou chão firme.",
+      "appNote": "Ararate (em assírio, Urartu) era o nome de toda uma região montanhosa ao norte da Mesopotâmia. O repouso da arca no sétimo mês ecoa simbolicamente o descanso do sétimo dia de Gênesis 2.2!",
+      "ref": "Gn 8.4 · ONBV"
+    },
+    "folhaOliveira": {
+      "word": "folha nova de oliveira",
+      "characterId": "noe",
+      "question": "Por que aquela única folhinha de oliveira trouxe tanta alegria?",
+      "characterAnswer": "Porque a oliveira não cresce nos picos gelados — ela brota nos vales! Uma folha recém-colhida no bico da pomba significava que a vida já estava voltando lá embaixo.",
+      "appNote": "Desde Gênesis 8.11, a pomba com o ramo de oliveira tornou-se o símbolo universal de paz, reconciliação e recomeço após a tempestade.",
+      "ref": "Gn 8.11 · ONBV"
+    },
+    "holocausto": {
+      "word": "altar ao Senhor",
+      "characterId": "noe",
+      "question": "Qual foi a primeira coisa que Noé construiu ao pisar em terra seca?",
+      "characterAnswer": "Não foi uma casa nem um celeiro — juntamos pedras limpas no pé da montanha e levantamos um altar para agradecer a Deus por cada fôlego preservado.",
+      "appNote": "Gênesis 8.20 registra a primeira menção explícita da palavra “altar” na Bíblia. Oferecendo apenas animais puros (dos sete casais de Gn 7.2), Noé inaugura a nova era em adoração.",
+      "ref": "Gn 8.20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_08",
+      "title": "A Pomba e o Recomeço",
+      "ref": "Gn 8.1–22",
+      "state": "playable",
+      "description": "Deus se lembra de Noé, a arca repousa nos montes de Ararate, a pomba retorna com uma folha nova de oliveira e Noé ergue o primeiro altar.",
+      "avatars": [
+        "noe",
+        "sem",
+        "cam",
+        "jafe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_08": [
+      {
+        "id": "st-gn08-1",
+        "characterId": "criacao",
+        "time": "Ararate · O vento sopra",
+        "image": "assets/media/gn_08/gn08_ararate_cumes_post.jpg",
+        "mediaHint": "Céu limpando em azul luminoso após o dilúvio enquanto a Arca repousa nas encostas dos montes de Ararate e cumes secos despontam sobre as águas.",
+        "ref": "Gn 8.1–5 · ONBV",
+        "caption": "Deus se lembrou de Noé: um vento suave soprou sobre a terra, as águas recuaram e a arca pousou nos montes de Ararate."
+      },
+      {
+        "id": "st-gn08-2",
+        "characterId": "noe",
+        "time": "Janela da Arca · Entardecer",
+        "image": "assets/media/gn_08/gn08_pomba_oliveira_post.jpg",
+        "mediaHint": "Noé (aparência canônica exata com barba branca) estendendo a mão pela janela aberta da Arca enquanto a pomba branca pousa trazendo uma folha verde-fresca de oliveira no bico sob luz dourada do entardecer.",
+        "ref": "Gn 8.10–11 · ONBV",
+        "caption": "Ela voltou ao entardecer trazendo no bico uma folha nova de oliveira! As águas finalmente estão baixando dos vales."
+      },
+      {
+        "id": "st-gn08-3",
+        "characterId": "jafe",
+        "time": "Terra seca · Saída da Arca",
+        "image": "assets/media/gn_08/gn08_saida_altar_post.jpg",
+        "mediaHint": "A porta lateral da arca aberta com rebanhos, aves e a família de Noé saindo para a terra renovada enquanto uma coluna serena de fumaça sobe do altar de pedras.",
+        "ref": "Gn 8.18–20 · ONBV",
+        "caption": "Pisar de novo em chão firme depois de mais de um ano dentro da arca... o ar limpo nunca teve cheiro tão bom."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_08": [
+      {
+        "id": "post-gn08-deus-lembrou",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 8 · O vento da nova criação",
+        "ref": "Gn 8.1–5 · ONBV",
+        "badge": "Gênesis 8 · Parte 1/4 · Virada",
+        "image": "assets/media/gn_08/gn08_ararate_cumes_post.jpg",
+        "mediaHint": "Panorama luminoso após a tempestade: nuvens se abrindo ao vento sobre águas calmas que recuam, revelando picos rochosos secos enquanto a Arca repousa serenamente nos montes de Ararate.",
+        "likes": 588,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No auge do dilúvio brilha a promessa mais reconfortante: “Deus se lembrou de "
+          },
+          {
+            "type": "mention",
+            "characterId": "noe",
+            "value": "@noe.construtor"
+          },
+          {
+            "type": "text",
+            "value": ".” Um vento poderoso sopra sobre as águas — como no primeiro dia da criação —, as comportas se fecham e a arca repousa nos "
+          },
+          {
+            "type": "term",
+            "key": "ararate",
+            "value": "montes de Ararate"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-8-1-5",
+          "ref": "Gênesis 8.1–5",
+          "book": "gn",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.8.NVI"
+        },
+        "contextNote": "Na Bíblia, “Deus se lembrou” nunca significa que Ele havia esquecido — é uma fórmula de aliança que significa “chegou o momento de agir com fidelidade”. Note a palavra hebraica \"ruach\" (vento/Espírito), ligando o recomeço pós-dilúvio à Criação original de Gn 1.2.",
+        "comments": []
+      },
+      {
+        "id": "post-gn08-corvo-pomba",
+        "type": "carousel",
+        "characterId": "noe",
+        "time": "Janela da Arca · O corvo e a pomba",
+        "ref": "Gn 8.6–12 · ONBV",
+        "badge": "Gênesis 8 · Parte 2/4 · Mensageira de paz",
+        "slides": [
+          {
+            "image": "assets/media/gn_08/gn08_corvo_janela_post.jpg",
+            "label": "1/2 · A janela aberta e o voo do corvo (Gn 8.6–7)",
+            "mediaHint": "Noé (aparência canônica) abrindo a janela superior da arca enquanto um corvo negro voa sobre águas recuando entre picos nebulosos.",
+            "featuredCharacters": [
+              "noe"
+            ]
+          },
+          {
+            "image": "assets/media/gn_08/gn08_pomba_oliveira_post.jpg",
+            "label": "2/2 · A pomba retorna com uma folha nova de oliveira (Gn 8.8–12)",
+            "mediaHint": "Noé (aparência canônica exata com barba branca) sorrindo emocionado ao receber na mão a pomba branca trazendo uma folha verde-fresca de oliveira no bico sob o pôr do sol dourado.",
+            "featuredCharacters": [
+              "noe"
+            ]
+          }
+        ],
+        "likes": 734,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois do corvo e da primeira tentativa da pomba, ela retornou ao cair da tarde trazendo no bico uma "
+          },
+          {
+            "type": "term",
+            "key": "folhaOliveira",
+            "value": "folha nova de oliveira"
+          },
+          {
+            "type": "text",
+            "value": ". Sete dias depois, solta pela terceira vez, a pomba não voltou mais — a terra estava pronta para receber vida outra vez."
+          }
+        ],
+        "verse": {
+          "id": "gn-8-6-12",
+          "ref": "Gênesis 8.6–12",
+          "book": "gn",
+          "chapter": 8,
+          "fromVerse": 6,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.8.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. A paciência de Noé em ciclos de sete dias (Gn 8.10, 12) ecoa o ritmo semanal da Criação de Gênesis 1.",
+        "comments": [
+          {
+            "characterId": "noe",
+            "role": "A segunda espera de sete dias",
+            "text": "Primeiro soltei um corvo, que ia e voltava sobre as águas. Depois enviei a pomba; na primeira vez ela não achou onde pousar e estendi a mão para recolhê-la. Esperei mais sete dias e a soltei outra vez.",
+            "replies": []
+          },
+          {
+            "characterId": "sem",
+            "role": "O entardecer inesquecível",
+            "text": "Olhe o bico dela, pai! É uma folha verde, recém-arrancada de oliveira! Depois de tantos meses de água, as árvores estão brotando de novo lá embaixo!",
+            "replies": []
+          }
+        ],
+        "featuredCharacters": [
+          "sem"
+        ]
+      },
+      {
+        "id": "post-gn08-saida-arca",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Ano 601 · 27º dia do 2º mês",
+        "ref": "Gn 8.13–19 · ONBV",
+        "badge": "Gênesis 8 · Parte 3/4 · Terra renovada",
+        "image": "assets/media/gn_08/gn08_saida_arca_post.jpg",
+        "mediaHint": "Cena radiante de libertação: a porta lateral da Arca aberta na encosta verdejante, Noé, Sem, Cam, Jafé e suas esposas caminhando para o sol enquanto cervos, leões, elefantes e bandos de aves se espalham livremente pelo vale.",
+        "featuredCharacters": [
+          "noe",
+          "sem",
+          "cam",
+          "jafe"
+        ],
+        "likes": 620,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mesmo vendo o solo seco ao retirar a cobertura no primeiro mês, "
+          },
+          {
+            "type": "mention",
+            "characterId": "noe",
+            "value": "@noe.construtor"
+          },
+          {
+            "type": "text",
+            "value": " esperou o chamado de Deus no vigésimo sétimo dia do segundo mês: “Saia da arca!” Família, rebanhos, aves e animais selvagens descem a rampa para povoar novamente a terra."
+          }
+        ],
+        "verse": {
+          "id": "gn-8-13-19",
+          "ref": "Gênesis 8.13–19",
+          "book": "gn",
+          "chapter": 8,
+          "fromVerse": 13,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.8.NVI"
+        },
+        "contextNote": "A bênção “sejam férteis e multipliquem-se” (Gn 8.17) repete literalmente a palavra criadora de Gênesis 1.22 — o mundo pós-dilúvio é apresentado como uma segunda criação.",
+        "comments": []
+      },
+      {
+        "id": "post-gn08-altar-estacoes",
+        "type": "image",
+        "characterId": "noe",
+        "time": "Base do Ararate · Primeiro altar",
+        "ref": "Gn 8.20–22 · ONBV",
+        "badge": "Gênesis 8 · Parte 4/4 · Promessa das estações",
+        "image": "assets/media/gn_08/gn08_saida_altar_post.jpg",
+        "mediaHint": "Noé (aparência canônica exata) e sua família reunidos em reverência diante de um altar de pedras naturais ao pé das montanhas, com fumaça branca subindo serenamente rumo ao céu azul iluminado.",
+        "featuredCharacters": [
+          "noe",
+          "sem",
+          "cam",
+          "jafe"
+        ],
+        "likes": 664,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes de erguer tendas ou lavouras, construímos um "
+          },
+          {
+            "type": "term",
+            "key": "holocausto",
+            "value": "altar ao Senhor"
+          },
+          {
+            "type": "text",
+            "value": " em gratidão. O Senhor recebeu a oferta e prometeu em Seu coração: enquanto a terra existir, jamais cessarão plantio e colheita, frio e calor, verão e inverno, dia e noite."
+          }
+        ],
+        "verse": {
+          "id": "gn-8-20-22",
+          "ref": "Gênesis 8.20–22",
+          "book": "gn",
+          "chapter": 8,
+          "fromVerse": 20,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.8.NVI"
+        },
+        "contextNote": "Repare na graça surpreendente de Gn 8.21: o coração humano continuava inclinado ao mal após o dilúvio, mas Deus decide sustentar o mundo pela paciência e misericórdia, garantindo a estabilidade das estações.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn08-1",
+      "eraId": "gn_08",
+      "seriesTitle": "Recomeço · Parte 1/2 — A Pomba e a Oliveira",
+      "nextLabel": "Parte 2/2 — Saída da Arca e o Altar",
+      "nextReelId": "reel-gn08-2",
+      "characterId": "noe",
+      "videoAsset": "assets/media/gn_08/videos/gn08_pomba_oliveira.mp4",
+      "posterAsset": "assets/media/gn_08/gn08_pomba_oliveira_post.jpg",
+      "mediaHint": "Vídeo animado: a pomba branca planando sobre águas calmas e pousando suavemente na mão de Noé com uma folha verde de oliveira sob o entardecer dourado.",
+      "durationLabel": "0:12",
+      "likes": 692,
+      "caption": "Após meses de silêncio sobre o abismo, uma única folha verde de oliveira anuncia que a vida despertou de novo nos vales.",
+      "subtitle": "“A pomba voltou ao entardecer trazendo no bico uma folha nova de oliveira.” — Gn 8.11",
+      "ref": "Gn 8.1–12 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn08-2",
+      "eraId": "gn_08",
+      "seriesTitle": "Recomeço · Parte 2/2 — O Primeiro Altar",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn08-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/gn_08/videos/gn08_saida_altar.mp4",
+      "posterAsset": "assets/media/gn_08/gn08_saida_altar_post.jpg",
+      "mediaHint": "Vídeo animado: rebanhos e aves saindo livres da arca para os vales verdes e a fumaça serena do altar de Noé subindo contra o céu límpido do Ararate.",
+      "durationLabel": "0:13",
+      "likes": 618,
+      "caption": "Da rampa aberta à primeira adoração em terra seca: Deus promete a fidelidade das estações enquanto a terra durar.",
+      "subtitle": "“Enquanto durar a terra, não deixarão de existir semeadura e colheita, dia e noite.” — Gn 8.22",
+      "ref": "Gn 8.13–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

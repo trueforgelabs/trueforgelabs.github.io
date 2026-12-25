@@ -1,0 +1,136 @@
+{
+  "characters": {
+    "gideao": {
+      "id": "gideao",
+      "name": "Gideão",
+      "handle": "@gideao.ofra",
+      "avatar": "assets/characters/gideao/avatar.jpg",
+      "sheetAsset": "assets/characters/gideao/sheet.jpg",
+      "status": "O menor da família, chamado de homem valente",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_06",
+      "bio": "Filho de Joás, do clã de Abiezer, em Ofra. Eu malhava trigo escondido no lagar quando ouvi: 'Homem valente, o Senhor está com você!'. Derrubei o altar de Baal, venci Midiã com trezentos e me chamaram de Jerubaal.",
+      "lineage": "Tribo de Manassés · Clã de Abiezer · Filho de Joás"
+    },
+    "joas_abiezer": {
+      "id": "joas_abiezer",
+      "name": "Joás (pai de Gideão)",
+      "handle": "@joas.ofra",
+      "avatar": "assets/characters/joas_abiezer/avatar.jpg",
+      "sheetAsset": "assets/characters/joas_abiezer/sheet.jpg",
+      "status": "Pai de Gideão · Jz 6",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_06",
+      "bio": "Abiezrita de Ofra, na tribo de Manassés, pai de Gideão. Defendeu o filho diante da cidade quando Gideão derrubou o altar de Baal, dizendo que Baal lutasse por si mesmo.",
+      "lineage": "Pai de Gideão · Clã de Abiezer · Tribo de Manassés (Jz 6.11, 29–32)"
+    }
+  },
+  "terms": {
+    "veloDeLa": {
+      "word": "velo de lã",
+      "characterId": "gideao",
+      "question": "Se o Senhor já tinha falado com você, por que pedir o sinal da lã duas vezes?",
+      "characterAnswer": "Porque eu tinha medo — essa é a verdade! Primeiro pedi que só a lã ficasse molhada de orvalho, e espremi uma tigela cheia de água. Depois pedi o contrário, com a lã seca e o chão molhado. O Senhor teve paciência com a minha fraqueza antes de me mandar para a batalha.",
+      "appNote": "O 'velo' é a lã inteira tosquiada de uma ovelha. O texto registra o sinal sem aprová-lo como modelo: o próprio Gideão pede que Deus não se ire com ele (Jz 6.39).",
+      "ref": "Jz 6.36–40 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_06",
+      "title": "Homem Valente no Lagar",
+      "ref": "Jz 6.1–40",
+      "state": "playable",
+      "description": "Midiã devasta Israel por sete anos como nuvens de gafanhotos. O anjo do Senhor encontra Gideão malhando trigo escondido num lagar em Ofra; Gideão derruba o altar de Baal, recebe o nome de Jerubaal e pede o sinal da lã molhada e seca.",
+      "avatars": [
+        "gideao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_06": [
+      {
+        "id": "st-jz06-1",
+        "characterId": "gideao",
+        "time": "Lagar de Joás · Ofra de Abiezer",
+        "image": "assets/media/jz_06/jz06_gideao_lagar_post.jpg",
+        "mediaHint": "Gideão escondido num lagar de pedra malhando trigo, olhando assustado para uma figura luminosa sentada debaixo de um carvalho, com a luz da manhã entrando pelas frestas.",
+        "ref": "Jz 6.1–40 · ONBV",
+        "caption": "Eu estava malhando trigo dentro do lagar, escondido dos midianitas, quando alguém sentado debaixo do carvalho me chamou de 'homem valente'. Eu? O menor da família mais pobre de Manassés?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_06": [
+      {
+        "id": "post-jz06-gideao-lagar",
+        "type": "image",
+        "characterId": "gideao",
+        "time": "Lagar de Joás · Ofra de Abiezer",
+        "ref": "Jz 6.1–40 · ONBV",
+        "badge": "Juízes 6 · O Chamado · Lã e Orvalho",
+        "image": "assets/media/jz_06/jz06_gideao_lagar_post.jpg",
+        "mediaHint": "Gideão escondido num lagar de pedra malhando trigo, olhando assustado para uma figura luminosa sentada debaixo de um carvalho, com a luz da manhã entrando pelas frestas.",
+        "featuredCharacters": [
+          "gideao"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele me chamou de homem valente enquanto eu me escondia! Pedi um sinal e o fogo saiu da rocha e consumiu a oferta. À noite derrubei o altar de Baal do meu pai e agora me chamam Jerubaal. Ainda assim, pedi mais uma prova: o "
+          },
+          {
+            "type": "term",
+            "key": "veloDeLa",
+            "value": "velo de lã"
+          },
+          {
+            "type": "text",
+            "value": " molhado, depois seco. E Deus respondeu as duas vezes."
+          }
+        ],
+        "verse": {
+          "id": "jz-06-1-40",
+          "ref": "Juízes 6.1–40",
+          "book": "jz",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.6.NVI"
+        },
+        "contextNote": "O altar que Gideão ergue em Ofra recebe o nome 'O Senhor é paz' (Yahweh Shalom, Jz 6.24), em contraste com o altar de Baal que ele derruba na mesma noite.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "Gideão tomou dez servos e, de noite, por medo da família e dos homens da cidade, derrubou o altar de Baal e o poste sagrado de Aserá."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz06-1",
+      "eraId": "jz_06",
+      "seriesTitle": "Tempo dos Juízes · A Saga de Gideão",
+      "nextLabel": "Ir para Jz 7",
+      "nextReelId": "reel-jz07-1",
+      "characterId": "gideao",
+      "videoAsset": "assets/media/jz_06/videos/jz06_gideao_lagar_reel.mp4",
+      "posterAsset": "assets/media/jz_06/jz06_gideao_lagar_post.jpg",
+      "mediaHint": "Gideão escondido num lagar de pedra malhando trigo, olhando assustado para uma figura luminosa sentada debaixo de um carvalho, com a luz da manhã entrando pelas frestas.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Escondido no lagar, ouvi: o Senhor está com você, homem valente. Ergui um altar e o chamei de 'O Senhor é paz'.",
+      "subtitle": "“Homem valente, o Senhor está com você!” — Jz 6.12",
+      "ref": "Jz 6.1–40 · ONBV",
+      "comments": []
+    }
+  ]
+}

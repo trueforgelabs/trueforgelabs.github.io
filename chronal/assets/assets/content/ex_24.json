@@ -1,0 +1,234 @@
+{
+  "characters": {},
+  "terms": {
+    "sangueDaAlianca": {
+      "word": "o sangue da aliança",
+      "characterId": "moises",
+      "question": "Por que Moisés aspergiu metade do sangue sobre o altar e metade sobre o povo?",
+      "characterAnswer": "O altar representava Deus e as doze colunas representavam as doze tribos de Israel! Ao ler em voz alta o Livro da Aliança, ouvir o povo responder “Tudo o que o Senhor falou faremos e obedeceremos!” e aspergir o sangue sobre o altar e sobre o povo, Deus e Israel ficaram ligados por um pacto solene de vida!",
+      "appNote": "A expressão “este é o sangue da aliança” em Êxodo 24.8 é exatamente a frase citada por Jesus na Última Ceia ao instituir a Nova Aliança (Mateus 26.28)!",
+      "ref": "Êx 24.3–8 · ONBV"
+    },
+    "pavimentoSafira": {
+      "word": "pavimento de pedra de safira, límpido como o próprio céu",
+      "characterId": "arao",
+      "question": "O que Moisés, Arão, Nadabe, Abiú e os 70 anciãos viram no Monte Sinai?",
+      "characterAnswer": "Subimos o monte e contemplamos algo impossível de descrever plenamente: sob os pés do Deus de Israel havia como que um pavimento de safira pura, transparente e brilhante como o próprio céu! E em vez de sermos consumidos pela glória, Deus não estendeu a mão contra nós — comemos e bebemos juntos em paz diante dele!",
+      "appNote": "A refeição de aliança sobre o Sinai (Êx 24.9–11) mostra o alvo final de toda a redenção bíblica: comunhão alegre, paz e mesa partilhada na presença de Deus!",
+      "ref": "Êx 24.9–11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_24",
+      "title": "A Aliança Selada · O Pavimento de Safira",
+      "ref": "Êx 24.1–18",
+      "state": "playable",
+      "description": "Israel sela solenemente a Aliança ao pé do Sinai; Moisés, Arão e os 70 anciãos contemplam a glória sobre o pavimento de safira e comem diante de Deus, e Moisés sobe à nuvem por 40 dias.",
+      "avatars": [
+        "moises",
+        "arao",
+        "josue",
+        "hur"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_24": [
+      {
+        "id": "st-ex24-1",
+        "characterId": "moises",
+        "time": "Pé do Sinai · 12 colunas e o Livro",
+        "image": "assets/media/ex_24/ex24_alianca_selada_post.jpg",
+        "mediaHint": "Manhã solene ao pé do Monte Sinai: Moisés (aparência canônica) lendo o Livro da Aliança diante de um altar de pedra cercado por doze colunas representando as tribos enquanto todo o povo responde em uníssono.",
+        "ref": "Êx 24.1–8 · ONBV",
+        "caption": "Escrevi todas as palavras do Senhor no Livro da Aliança, ergui doze colunas pelas doze tribos e selei o pacto quando todo Israel respondeu: “Faremos e obedeceremos!”"
+      },
+      {
+        "id": "st-ex24-2",
+        "characterId": "arao",
+        "time": "Encosta do Sinai · Visão da Glória",
+        "image": "assets/media/ex_24/ex24_pavimento_safira_post.jpg",
+        "mediaHint": "Cena celestial e reverente no alto do Monte Sinai: Moisés, Arão, Nadabe, Abiú e os setenta anciãos ajoelhados e partilhando pão diante de um brilho azul-safira límpido como o próprio céu iluminado de glória dourada.",
+        "ref": "Êx 24.9–18 · ONBV",
+        "caption": "Contemplamos a glória sobre um pavimento límpido como safira celeste — e comemos e bebemos em paz na presença do Deus de Israel! Depois Moisés entrou na nuvem por quarenta dias."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_24": [
+      {
+        "id": "post-ex24-ratificacao-alianca",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Pé do Sinai · “Faremos e obedeceremos”",
+        "ref": "Êx 24.1–8 · ONBV",
+        "badge": "Êxodo 24 · Parte 1/3 · Sangue da Aliança",
+        "image": "assets/media/ex_24/ex24_alianca_selada_post.jpg",
+        "mediaHint": "Altar de pedra rodeado por doze colunas erguidas ao pé do Monte Sinai pela manhã: Moisés lendo em voz alta o Livro da Aliança diante de toda a multidão reunida em solene compromisso.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 968,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Escrevi todas as palavras do Senhor no Livro da Aliança, construí um altar ao pé do monte e ergui doze colunas pelas doze tribos. Li o livro em voz alta, todo o povo declarou “Tudo o que o Senhor falou faremos e obedeceremos!” — e então aspergi "
+          },
+          {
+            "type": "term",
+            "key": "sangueDaAlianca",
+            "value": "o sangue da aliança"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "ex-24-1-8",
+          "ref": "Êxodo 24.1–8",
+          "book": "ex",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.24.NVI"
+        },
+        "contextNote": "Repare no caráter voluntário e público da aliança: o povo ouve cada palavra lida em voz alta e consente livremente duas vezes antes que o pacto seja selado!",
+        "comments": []
+      },
+      {
+        "id": "post-ex24-mesa-pavimento-safira",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Alto do Sinai · Banquete diante de Deus",
+        "ref": "Êx 24.9–11 · ONBV",
+        "badge": "Êxodo 24 · Parte 2/3 · Comunhão na Glória",
+        "image": "assets/media/ex_24/ex24_pavimento_safira_post.jpg",
+        "mediaHint": "Visão sublime no alto do Sinai: Moisés, Arão, Nadabe, Abiú e os setenta anciãos em reverência alegre comendo e bebendo diante de um resplendor azul-safira límpido como o céu estrelado.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 1142,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Subi o Sinai com "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": ", meus filhos Nadabe e Abiú e setenta anciãos de Israel — e contemplamos o Deus de Israel sobre um "
+          },
+          {
+            "type": "term",
+            "key": "pavimentoSafira",
+            "value": "pavimento de pedra de safira, límpido como o próprio céu"
+          },
+          {
+            "type": "text",
+            "value": "! Em paz total, vimos a Deus e comemos e bebemos juntos diante dele!"
+          }
+        ],
+        "verse": {
+          "id": "ex-24-9-11",
+          "ref": "Êxodo 24.9–11",
+          "book": "ex",
+          "chapter": 24,
+          "fromVerse": 9,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.24.NVI"
+        },
+        "contextNote": "Uma das cenas mais belas e surpreendentes de toda a Escritura: após o tremor de Êxodo 19–20, a aliança selada abre caminho para uma refeição de paz e alegria na presença do Deus santo!",
+        "comments": []
+      },
+      {
+        "id": "post-ex24-quarenta-dias-nuvem",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Cume do Sinai · 40 dias e 40 noites",
+        "ref": "Êx 24.12–18 · ONBV",
+        "badge": "Êxodo 24 · Parte 3/3 · Entrada na Nuvem",
+        "image": "assets/media/ex_24/ex24_moises_nuvem_post.jpg",
+        "mediaHint": "Topo do Monte Sinai coroado por uma nuvem densa que brilha como fogo consumidor: Moisés (aparência canônica) adentrando a nuvem gloriosa no sétimo dia enquanto o jovem Josué (aparência canônica) permanece fielmente esperando na encosta.",
+        "featuredCharacters": [
+          "josue",
+          "moises",
+          "arao",
+          "hur"
+        ],
+        "likes": 890,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deixando "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "hur",
+            "value": "@hur"
+          },
+          {
+            "type": "text",
+            "value": " responsáveis pelo acampamento, "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " subiu o monte comigo para receber as tábuas de pedra! Durante seis dias a nuvem cobriu o Sinai; no sétimo dia Deus o chamou, e Moisés entrou no meio da nuvem de glória onde permaneceu quarenta dias e quarenta noites!"
+          }
+        ],
+        "verse": {
+          "id": "ex-24-12-18",
+          "ref": "Êxodo 24.12–18",
+          "book": "ex",
+          "chapter": 24,
+          "fromVerse": 12,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.24.NVI"
+        },
+        "contextNote": "Durante estes 40 dias no alto do Sinai (Êx 25–31), Deus entregará a Moisés o projeto completo de sua morada portátil no meio do povo: o Tabernáculo!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex24-1",
+      "eraId": "ex_24",
+      "seriesTitle": "Aliança no Sinai · O Pavimento de Safira",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex24-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_24/videos/ex24_pavimento_safira.mp4",
+      "posterAsset": "assets/media/ex_24/ex24_pavimento_safira_post.jpg",
+      "mediaHint": "Vídeo animado: resplendor límpido de safira celeste no alto do Sinai envolvendo os anciãos em paz seguido pela subida de Moisés à nuvem de glória por quarenta dias.",
+      "durationLabel": "0:12",
+      "likes": 1090,
+      "caption": "Selada a Aliança, comemos em paz diante de Deus sobre o pavimento de safira — e entrei na nuvem sobre o monte por 40 dias.",
+      "subtitle": "“Sob os seus pés havia como que um pavimento de pedra de safira.” — Êx 24.10",
+      "ref": "Êx 24.8–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

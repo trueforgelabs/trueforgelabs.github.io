@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "antesDoPorDoSol": {
+      "word": "no mesmo dia lhe pagarás o seu salário, antes que o sol se ponha",
+      "characterId": "moises",
+      "question": "Por que você insistiu tanto em deixar feixes de trigo, azeitonas e uvas para trás sem voltar para colher tudo?",
+      "characterAnswer": "Porque ninguém precisa estender a mão humilhado quando pode trabalhar e colher com a própria dignidade! Deixar o feixe esquecido, não sacudir os galhos da oliveira duas vezes e pagar o diarista antes do sol se pôr transforma a nossa colheita inteira num memorial vivo de que nós fomos escravos no Egito!",
+      "appNote": "Dt 24.16 ('os pais não serão mortos pelos filhos nem os filhos pelos pais') consagra a responsabilidade penal individual, e Dt 24.19–22 inspirou diretamente a história de Rute nos campos de Boaz!",
+      "ref": "Dt 24.6, 12–15, 19–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_24",
+      "title": "Salário Antes do Pôr do Sol e Respigas",
+      "ref": "Dt 24.1–22",
+      "state": "playable",
+      "description": "Moisés protege o recém-casado no primeiro ano, proíbe penhorar instrumentos de subsistência ou reter o manto do pobre à noite, ordena pagar o trabalhador no mesmo dia e reserva sobras da colheita para estrangeiros, órfãos e viúvas.",
+      "avatars": [
+        "moises",
+        "nova_geracao",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_24": [
+      {
+        "id": "st-dt24-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Dignidade do Trabalhador",
+        "image": "assets/media/dt_24/dt24_salario_pordosol_post.jpg",
+        "mediaHint": "Entardecer alaranjado numa colheita de trigo: o dono do campo paga pontualmente o diarista antes do sol tocar o horizonte, enquanto ao fundo famílias necessitadas recolhem feixes esquecidos em paz.",
+        "ref": "Dt 24.1–22 · ONBV",
+        "caption": "Paguem o salário do trabalhador pobre no mesmo dia, antes que o sol se ponha! Ele conta com esse pão para a família — e jamais tomem em penhor a pedra de moer grão nem o manto com que ele dorme!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_24": [
+      {
+        "id": "post-dt24-dignidade-colheita",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Justiça Social",
+        "ref": "Dt 24.1–22 · ONBV",
+        "badge": "Deuteronômio 24 · Trabalho, Família & Respigas",
+        "image": "assets/media/dt_24/dt24_salario_pordosol_post.jpg",
+        "mediaHint": "Campo dourado ao pôr do sol com o proprietário entregando moedas na mão do diarista e viúvas e crianças colhendo tranquilamente feixes de trigo deixados para trás.",
+        "featuredCharacters": [
+          "moises",
+          "nova_geracao",
+          "anciaos_israel"
+        ],
+        "likes": 982,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quem acabou de se casar ficará livre por um ano inteiro em casa para alegrar a sua esposa! Ninguém tome como garantia a pedra de moinho de uma família — seria penhorar a própria vida! Não entrem na casa do devedor para arrancar o penhor; devolvam o manto do pobre antes da noite; e quanto ao diarista, seja israelita ou estrangeiro, "
+          },
+          {
+            "type": "term",
+            "key": "antesDoPorDoSol",
+            "value": "no mesmo dia lhe pagarás o seu salário, antes que o sol se ponha"
+          },
+          {
+            "type": "text",
+            "value": "! E na colheita do trigo, das oliveiras e das vinhas, deixem sobras para o estrangeiro, o órfão e a viúva — lembrem-se de que fomos escravos no Egito!"
+          }
+        ],
+        "verse": {
+          "id": "dt-24-1-22",
+          "ref": "Deuteronômio 24.1–22",
+          "book": "dt",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.24.NVI"
+        },
+        "contextNote": "Dt 24 concentra algumas das leis trabalhistas e humanitárias mais avançadas do mundo antigo: privacidade domiciliar do devedor, salário diário pontual, descanso nupcial de um ano e dignidade na colheita.",
+        "comments": [
+          {
+            "characterId": "anciaos_israel",
+            "role": "Juízes das tribos",
+            "text": "Se o sol se pôr com o suor do trabalhador já pago e o pobre dormindo aquecido no seu próprio manto, a bênção do Senhor repousará sobre a nossa terra!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt24-1",
+      "eraId": "dt_24",
+      "seriesTitle": "Antes do Pôr do Sol · Dignidade no Campo",
+      "nextLabel": "Ir para Dt 25",
+      "nextReelId": "reel-dt25-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_24/videos/dt24_colheita_reel.mp4",
+      "posterAsset": "assets/media/dt_24/dt24_salario_pordosol_post.jpg",
+      "mediaHint": "Sol poente dourado sobre trigais e oliveiras enquanto trabalhadores recebem seu pagamento justo com sorriso.",
+      "durationLabel": "0:32",
+      "likes": 954,
+      "caption": "Pagar o diarista antes do pôr do sol, devolver o manto antes do frio e deixar respigas no campo: assim se honra o Deus que nos libertou!",
+      "subtitle": "“No mesmo dia lhe pagarás o salário, antes que o sol se ponha.” — Dt 24.15",
+      "ref": "Dt 24.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

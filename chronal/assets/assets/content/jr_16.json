@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias16": {
+      "word": "Você não deve se casar, nem ter filhos e filhas nesta cidade",
+      "characterId": "jeremias",
+      "question": "Por que Deus pediu tanto de Jeremias?",
+      "characterAnswer": "Porque a minha vida inteira virou aviso. Os filhos que nascessem morreriam no cerco. Eu vivi antes de todos a dor que vinha.",
+      "appNote": "Jesus usa a imagem dos pescadores de homens em Mc 1.17. Paulo fala do valor de ficar solteiro em tempos de crise (1 Co 7.26).",
+      "ref": "Jr 16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_16",
+      "title": "Sem Esposa, Sem Festa",
+      "ref": "Jr 16.1–21",
+      "state": "playable",
+      "description": "Deus proíbe Jeremias de se casar e ter filhos naquela terra, de ir a velórios e a festas. A sua vida solitária é um sinal: a alegria vai acabar em Judá. Mas um dia o povo vai dizer que o Senhor os tirou da terra do norte, mais do que do Egito. Deus mandará pescadores e caçadores atrás deles.",
+      "avatars": [
+        "jeremias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_16": [
+      {
+        "id": "st-jr16-1",
+        "characterId": "jeremias",
+        "time": "Uma Vida como Sinal",
+        "image": "assets/media/jr_16/jr16_jeremias_16_post.jpg",
+        "mediaHint": "Jeremias sozinho do lado de fora de uma festa de casamento, enquanto pescadores e caçadores aparecem nos montes ao longe.",
+        "ref": "Jr 16.1–21 · ONBV",
+        "caption": "Eu fiquei sem esposa e sem filhos, como sinal para o povo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_16": [
+      {
+        "id": "post-jr16-jeremias-16",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Uma Vida como Sinal",
+        "ref": "Jr 16.1–21 · ONBV",
+        "badge": "Jeremias 16 · Judá · O Fim da Alegria",
+        "image": "assets/media/jr_16/jr16_jeremias_16_post.jpg",
+        "mediaHint": "Jeremias sozinho do lado de fora de uma festa de casamento, enquanto pescadores e caçadores aparecem nos montes ao longe.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus me disse: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias16",
+            "value": "Você não deve se casar, nem ter filhos e filhas nesta cidade"
+          },
+          {
+            "type": "text",
+            "value": ". Eu não entrei em velórios nem em festas. A minha solidão era a mensagem."
+          }
+        ],
+        "verse": {
+          "id": "jr-16-1-21",
+          "ref": "Jeremias 16.1–21",
+          "book": "jr",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.16.NVI"
+        },
+        "contextNote": "A promessa de um novo êxodo, maior que o do Egito (16.14–15), volta em 23.7–8.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr16-1",
+      "eraId": "jr_16",
+      "seriesTitle": "Jeremias · Sinais e Lamentos",
+      "nextLabel": "Ir para Jr 17",
+      "nextReelId": "reel-jr17-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_16/videos/jr16_jeremias_16_reel.mp4",
+      "posterAsset": "assets/media/jr_16/jr16_jeremias_16_post.jpg",
+      "mediaHint": "Jeremias sozinho do lado de fora de uma festa de casamento, enquanto pescadores e caçadores aparecem nos montes ao longe.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Eu fiquei sozinho, e a minha vida virou um aviso.",
+      "subtitle": "“Você não deve se casar, nem ter filhos e filhas nesta cidade” — Jr 16.2",
+      "ref": "Jr 16.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

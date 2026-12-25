@@ -1,0 +1,101 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse11": {
+      "word": "O reino deste mundo agora pertence ao nosso Senhor e ao seu Cristo",
+      "characterId": "joao_apostolo",
+      "question": "Quem são as duas testemunhas?",
+      "characterAnswer": "Eu as vi como duas oliveiras e dois castiçais diante da terra. Elas profetizaram, foram mortas e ficaram três dias e meio na rua, até o espírito de vida de Deus entrar nelas. Quem testemunha de Deus pode cair, mas não fica derrotado.",
+      "appNote": "O poder delas de fechar o céu para a chuva e de transformar águas em sangue lembra Elias e Moisés (1 Rs 17.1; Êx 7.20).",
+      "ref": "Ap 11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_11",
+      "title": "As Duas Testemunhas",
+      "ref": "Ap 11.1–19",
+      "state": "playable",
+      "description": "João mede o templo de Deus. Duas testemunhas profetizam 1.260 dias vestidas de pano de saco; são as duas oliveiras e os dois castiçais. A besta que sai do abismo as mata, e os corpos ficam três dias e meio na rua da grande cidade, até o espírito de vida de Deus entrar nelas e elas subirem ao céu numa nuvem. Na sétima trombeta, vozes no céu anunciam: o reino deste mundo pertence ao nosso Senhor e ao seu Cristo.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus",
+        "moises",
+        "elias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_11": [
+      {
+        "id": "st-ap11-1",
+        "characterId": "joao_apostolo",
+        "time": "No Templo de Deus",
+        "image": "assets/media/ap_11/ap11_apocalipse_11_post.jpg",
+        "mediaHint": "Um homem medindo um templo com uma vara de cana, enquanto dois profetas vestidos de pano de saco estão de pé ao fundo.",
+        "ref": "Ap 11.1–19 · ONBV",
+        "caption": "Eu vi as duas testemunhas se levantarem."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_11": [
+      {
+        "id": "post-ap11-apocalipse-11",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "No Templo de Deus",
+        "ref": "Ap 11.1–19 · ONBV",
+        "badge": "Apocalipse 11 · A Cidade Santa · A Sétima Trombeta",
+        "image": "assets/media/ap_11/ap11_apocalipse_11_post.jpg",
+        "mediaHint": "Um homem medindo um templo com uma vara de cana, enquanto dois profetas vestidos de pano de saco estão de pé ao fundo.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu ouvi a sétima trombeta. Vozes altas bradaram dos céus: "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse11",
+            "value": "O reino deste mundo agora pertence ao nosso Senhor e ao seu Cristo"
+          }
+        ],
+        "verse": {
+          "id": "ap-11-1-19",
+          "ref": "Apocalipse 11.1–19",
+          "book": "ap",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.11.NVI"
+        },
+        "contextNote": "No fim, o templo de Deus se abre no céu, e a arca da sua aliança pode ser vista (11.19).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap11-1",
+      "eraId": "ap_11",
+      "seriesTitle": "Apocalipse · O Trono e os Selos",
+      "nextLabel": "Ir para Ap 12",
+      "nextReelId": "reel-ap12-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_11/videos/ap11_apocalipse_11_reel.mp4",
+      "posterAsset": "assets/media/ap_11/ap11_apocalipse_11_post.jpg",
+      "mediaHint": "Um homem medindo um templo com uma vara de cana, enquanto dois profetas vestidos de pano de saco estão de pé ao fundo.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Eu ouvi: O reino deste mundo agora pertence ao nosso Senhor e ao seu Cristo.",
+      "subtitle": "“ele reinará para todo o sempre” — Ap 11.15",
+      "ref": "Ap 11.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

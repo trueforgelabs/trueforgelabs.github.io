@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo45": {
+      "word": "O seu trono, ó Deus, é eterno",
+      "characterId": "coraitas",
+      "question": "Por que chamar o rei de 'Deus'?",
+      "characterAnswer": "Eu cantava ao rei de Israel, mas as minhas palavras subiram mais alto do que qualquer rei humano. Um trono eterno só pode pertencer a alguém maior.",
+      "appNote": "Hb 1.8–9 cita 45.6–7 sobre o Filho de Deus. A tradição judaica e a cristã leram o salmo como cântico do Messias e do seu povo.",
+      "ref": "Sl 45 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_45",
+      "title": "Cântico para o Rei",
+      "ref": "Sl 45.1–17",
+      "state": "playable",
+      "description": "Um cântico de casamento real. O poeta louva o rei, o mais belo dos homens, que cavalga pela verdade e pela justiça; o seu trono é eterno. Depois fala à noiva, que deixa a casa do pai para entrar no palácio entre alegria e festa.",
+      "avatars": [
+        "coraitas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_45": [
+      {
+        "id": "st-sl45-1",
+        "characterId": "coraitas",
+        "time": "Casamento no Palácio",
+        "image": "assets/media/sl_45/sl45_salmo_45_post.jpg",
+        "mediaHint": "Um rei montado num cavalo branco com espada à cintura, e uma noiva vestida de ouro entrando no palácio entre damas de honra e música.",
+        "ref": "Sl 45.1–17 · ONBV",
+        "caption": "O meu coração está cheio de bons pensamentos, e eu dedico ao rei a minha canção."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_45": [
+      {
+        "id": "post-sl45-salmo-45",
+        "type": "image",
+        "characterId": "coraitas",
+        "time": "Casamento no Palácio",
+        "ref": "Sl 45.1–17 · ONBV",
+        "badge": "Salmos 45 · Salmo dos Coraítas · O Trono Eterno",
+        "image": "assets/media/sl_45/sl45_salmo_45_post.jpg",
+        "mediaHint": "Um rei montado num cavalo branco com espada à cintura, e uma noiva vestida de ouro entrando no palácio entre damas de honra e música.",
+        "featuredCharacters": [
+          "coraitas"
+        ],
+        "likes": 1165,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Você é o mais notável dos homens; as suas palavras demonstram graça. Cavalgue pela verdade e pela justiça! "
+          },
+          {
+            "type": "term",
+            "key": "salmo45",
+            "value": "O seu trono, ó Deus, é eterno"
+          },
+          {
+            "type": "text",
+            "value": ". Por isso Deus o ungiu com óleo de alegria. E eu canto: a noiva entra vestida de ouro."
+          }
+        ],
+        "verse": {
+          "id": "sl-45-1-17",
+          "ref": "Salmos 45.1–17",
+          "book": "sl",
+          "chapter": 45,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.45.NVI"
+        },
+        "contextNote": "O título chama o salmo de 'cântico de casamento' e menciona a melodia 'Os lírios'.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl45-1",
+      "eraId": "sl_45",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 46",
+      "nextReelId": "reel-sl46-1",
+      "characterId": "coraitas",
+      "videoAsset": "assets/media/sl_45/videos/sl45_salmo_45_reel.mp4",
+      "posterAsset": "assets/media/sl_45/sl45_salmo_45_post.jpg",
+      "mediaHint": "Um rei montado num cavalo branco com espada à cintura, e uma noiva vestida de ouro entrando no palácio entre damas de honra e música.",
+      "durationLabel": "0:35",
+      "likes": 735,
+      "caption": "Eu cantei o casamento do rei, e as minhas palavras falaram de um trono eterno.",
+      "subtitle": "“O seu trono, ó Deus, é eterno” — Sl 45.6",
+      "ref": "Sl 45.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

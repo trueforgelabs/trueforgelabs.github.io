@@ -1,0 +1,204 @@
+{
+  "characters": {},
+  "terms": {
+    "paoDoCeu": {
+      "word": "Maná (“O que é isto?”)",
+      "characterId": "moises",
+      "question": "Como era o Maná e por que Deus só deixava recolher o suficiente para um dia?",
+      "characterAnswer": "Quando o orvalho da manhã evaporava, o deserto ficava coberto de flocos finos brancos como semente de coentro, com gosto de bolo de mel! Deus mandava colher apenas a medida diária (um ômer por pessoa) para que aprendêssemos a confiar nele um dia de cada vez — sem ganância nem ansiedade pelo amanhã!",
+      "appNote": "A única exceção era a sexta-feira: caía porção dobrada que não estragava no sábado, ensinando o ritmo sagrado do descanso semanal antes mesmo do Sinai!",
+      "ref": "Êx 16.14–31 · ONBV"
+    },
+    "descansoSabado": {
+      "word": "sábado de descanso consagrado ao Senhor",
+      "characterId": "moises",
+      "question": "Por que Deus deu porção dobrada de Maná no sexto dia?",
+      "characterAnswer": "No Egito, escravos nunca tinham um único dia de descanso — era tijolo todo santo dia! No deserto, Deus nos ensinou que filhos livres podem parar no sétimo dia sem passar fome, porque o nosso sustento vem da graça de Deus e não da escravidão do trabalho sem fim!",
+      "appNote": "Um vaso contendo um ômer de maná foi guardado diante do Senhor (v. 32–34) como memória física dos 40 anos em que Israel comeu o pão do céu até entrar em Canaã.",
+      "ref": "Êx 16.22–35 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_16",
+      "title": "O Pão do Céu · Codornizes, Maná e o Sábado",
+      "ref": "Êx 16.1–36",
+      "state": "playable",
+      "description": "Quando o povo sente saudades das panelas do Egito no deserto de Sim, Deus responde com graça fazendo chover pão do céu cada manhã e ensinando o presente do descanso no sábado.",
+      "avatars": [
+        "moises",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_16": [
+      {
+        "id": "st-ex16-1",
+        "characterId": "moises",
+        "time": "Deserto de Sim · Manhã de milagre",
+        "image": "assets/media/ex_16/ex16_mana_deserto_post.jpg",
+        "mediaHint": "Amanhecer luminoso e fresco no deserto de Sim: solo coberto de flocos finos e alvos de maná brilhando como geada sob o sol nascente enquanto famílias israelitas recolhem maravilhadas em cestos de vime.",
+        "ref": "Êx 16.1–21 · ONBV",
+        "caption": "À tarde vieram codornizes cobrindo o acampamento; pela manhã, quando o orvalho subiu, o chão estava coberto de flocos brancos com sabor de mel: “É o pão que o Senhor deu para vocês comerem!”"
+      },
+      {
+        "id": "st-ex16-2",
+        "characterId": "arao",
+        "time": "Sexto dia · Porção dobrada e memória",
+        "image": "assets/media/ex_16/ex16_vaso_mana_post.jpg",
+        "mediaHint": "Arão (aparência canônica) guardando solenemente uma medida de maná num vaso dourado diante da tenda enquanto ao fundo famílias descansam felizes no sábado sob o céu tranquilo do deserto.",
+        "ref": "Êx 16.22–36 · ONBV",
+        "caption": "No sexto dia recolhemos o dobro para descansar em paz no sábado — e guardei um vaso de maná para que todas as gerações futuras vejam o pão que nos sustentou no deserto!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_16": [
+      {
+        "id": "post-ex16-murmuracao-codornizes",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Deserto de Sim · Um mês após o Egito",
+        "ref": "Êx 16.1–15 · ONBV",
+        "badge": "Êxodo 16 · Parte 1/3 · Pão do céu",
+        "image": "assets/media/ex_16/ex16_mana_deserto_post.jpg",
+        "mediaHint": "Deserto de Sim iluminado pela aurora rosada: a glória do Senhor brilhando na nuvem ao longe enquanto famílias israelitas olham espantadas os flocos brancos de maná sobre a areia úmida de orvalho.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 918,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No deserto de Sim a fome apertou, e o povo idealizou até a escravidão: “Quem dera tivéssemos morrido junto às panelas de carne do Egito!” Mesmo diante da queixa, Deus apareceu em glória na nuvem, enviou codornizes ao entardecer e pela manhã fez chover o "
+          },
+          {
+            "type": "term",
+            "key": "paoDoCeu",
+            "value": "Maná (“O que é isto?”)"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "ex-16-1-15",
+          "ref": "Êxodo 16.1–15",
+          "book": "ex",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.16.NVI"
+        },
+        "contextNote": "A nostalgia enganosa de Êxodo 16.3 é profundamente humana: sob pressão, a memória seletiva apaga o chicote do Egito e só lembra da panela de carne — e Deus responde não com raio, mas com pão diário!",
+        "comments": []
+      },
+      {
+        "id": "post-ex16-pao-diario-sabado",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Deserto de Sim · Um dia de cada vez",
+        "ref": "Êx 16.16–30 · ONBV",
+        "badge": "Êxodo 16 · Parte 2/3 · A dádiva do Sábado",
+        "image": "assets/media/ex_16/ex16_sabado_descanso_post.jpg",
+        "mediaHint": "Acampamento tranquilo de Israel no sétimo dia sob o sol suave do deserto: famílias partilhando bolos de maná em descanso sereno dentro das tendas, livres do ritmo frenético de trabalho.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 834,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quem colheu muito não teve sobra, e quem colheu pouco não teve falta — todos receberam exatamente um ômer por pessoa! Quem tentou estocar por medo até o dia seguinte viu o maná estragar; mas na sexta-feira caiu porção dobrada e permaneceu fresco para que o povo celebrasse o "
+          },
+          {
+            "type": "term",
+            "key": "descansoSabado",
+            "value": "sábado de descanso consagrado ao Senhor"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ex-16-16-30",
+          "ref": "Êxodo 16.16–30",
+          "book": "ex",
+          "chapter": 16,
+          "fromVerse": 16,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.16.NVI"
+        },
+        "contextNote": "O maná diário ensina a mesma lição que séculos depois Jesus resumiria na oração do Pai Nosso: “O pão nosso de cada dia dá-nos hoje.”",
+        "comments": []
+      },
+      {
+        "id": "post-ex16-vaso-memoria",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Deserto · Quarenta anos de fidelidade",
+        "ref": "Êx 16.31–36 · ONBV",
+        "badge": "Êxodo 16 · Parte 3/3 · O vaso de maná",
+        "image": "assets/media/ex_16/ex16_vaso_mana_post.jpg",
+        "mediaHint": "Arão (aparência canônica) selando um vaso precioso cheio de maná branco sob orientação de Moisés como memorial perpétuo para as futuras gerações de Israel.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 642,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A pedido de "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": ", guardei um ômer completo de maná num vaso diante do Senhor para que todas as gerações futuras vejam o pão que alimentou Israel fielmente por quarenta anos, até o dia em que pisaram na fronteira de Canaã!"
+          }
+        ],
+        "verse": {
+          "id": "ex-16-31-36",
+          "ref": "Êxodo 16.31–36",
+          "book": "ex",
+          "chapter": 16,
+          "fromVerse": 31,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.16.NVI"
+        },
+        "contextNote": "Esse vaso de maná seria depois colocado junto à Arca da Aliança — lembrando eternamente que não só de pão humano vive o povo de Deus, mas de toda palavra que sai da boca do Senhor.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex16-1",
+      "eraId": "ex_16",
+      "seriesTitle": "Pão do Céu · O Maná no Deserto de Sim",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex16-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_16/videos/ex16_mana_deserto.mp4",
+      "posterAsset": "assets/media/ex_16/ex16_mana_deserto_post.jpg",
+      "mediaHint": "Vídeo animado: névoa de orvalho evaporando ao nascer do sol no deserto de Sim e revelando flocos luminosos de maná sobre a areia enquanto famílias agradecem.",
+      "durationLabel": "0:12",
+      "likes": 880,
+      "caption": "Cada manhã durante quarenta anos, o pão do céu caiu com o orvalho — ensinando confiança diária e descanso no sábado.",
+      "subtitle": "“Este é o pão que o Senhor deu a vocês para comer.” — Êx 16.15",
+      "ref": "Êx 16.14–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

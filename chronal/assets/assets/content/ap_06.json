@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse6": {
+      "word": "quanto tempo ainda vai passar",
+      "characterId": "joao_apostolo",
+      "question": "O que os mártires receberam?",
+      "characterAnswer": "Cada um recebeu um manto branco e a orientação de descansar mais um pouco. Eu entendi que Deus não esquece o sangue dos seus servos, mas tem o seu tempo.",
+      "appNote": "Os cavaleiros trazem conquista, guerra, fome e morte (6.2–8). Cavalos de cores diferentes também aparecem numa visão de Zacarias (Zc 6.2–3).",
+      "ref": "Ap 6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_06",
+      "title": "Os Selos",
+      "ref": "Ap 6.1–17",
+      "state": "playable",
+      "description": "O Cordeiro quebra os selos, um por um. Saem quatro cavaleiros: um num cavalo branco, para conquistar; outro num vermelho, que tira a paz da terra; outro num negro, com uma balança; e o último num cavalo amarelo, chamado Morte. No quinto selo, as almas dos mártires debaixo do altar perguntam até quando, e recebem mantos brancos. No sexto, a terra treme, e os poderosos se escondem nas cavernas.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_06": [
+      {
+        "id": "st-ap06-1",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Altar",
+        "image": "assets/media/ap_06/ap06_apocalipse_6_post.jpg",
+        "mediaHint": "Quatro cavalos, branco, vermelho, negro e amarelo, galopando sob um céu escuro, vistos ao longe sobre colinas desertas.",
+        "ref": "Ap 6.1–17 · ONBV",
+        "caption": "Eu vi quatro cavaleiros saírem."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_06": [
+      {
+        "id": "post-ap06-apocalipse-6",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Altar",
+        "ref": "Ap 6.1–17 · ONBV",
+        "badge": "Apocalipse 6 · O Céu · Seis Selos",
+        "image": "assets/media/ap_06/ap06_apocalipse_6_post.jpg",
+        "mediaHint": "Quatro cavalos, branco, vermelho, negro e amarelo, galopando sob um céu escuro, vistos ao longe sobre colinas desertas.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi o Cordeiro quebrar os selos, um por um. Debaixo do altar, as almas dos mártires clamavam: "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse6",
+            "value": "quanto tempo ainda vai passar"
+          },
+          {
+            "type": "text",
+            "value": " antes que o Senhor julgue os povos da terra?"
+          }
+        ],
+        "verse": {
+          "id": "ap-06-1-17",
+          "ref": "Apocalipse 6.1–17",
+          "book": "ap",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.6.NVI"
+        },
+        "contextNote": "No sexto selo, os poderosos se escondem e perguntam quem pode sobreviver ao grande dia da ira do Cordeiro (6.17).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap06-1",
+      "eraId": "ap_06",
+      "seriesTitle": "Apocalipse · O Trono e os Selos",
+      "nextLabel": "Ir para Ap 7",
+      "nextReelId": "reel-ap07-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_06/videos/ap06_apocalipse_6_reel.mp4",
+      "posterAsset": "assets/media/ap_06/ap06_apocalipse_6_post.jpg",
+      "mediaHint": "Quatro cavalos, branco, vermelho, negro e amarelo, galopando sob um céu escuro, vistos ao longe sobre colinas desertas.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Eu vi o Cordeiro quebrar o primeiro dos sete selos.",
+      "subtitle": "“quem pode sobreviver a ele?” — Ap 6.17",
+      "ref": "Ap 6.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

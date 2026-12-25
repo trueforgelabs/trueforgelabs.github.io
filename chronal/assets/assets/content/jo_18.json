@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "luzDoPerverso": {
+      "word": "A luz do perverso se apagará",
+      "characterId": "bildade",
+      "question": "Você estava falando de Jó?",
+      "characterAnswer": "Eu descrevi o fim do perverso: a casa destruída, os filhos perdidos, a doença no corpo. Qualquer um ali sabia que eu estava pintando o retrato de Jó. Eu achei que estava defendendo Deus.",
+      "appNote": "Os detalhes de Bildade (doença que consome o corpo, filhos mortos, casa destruída, Jó 18.13–19) correspondem ao que aconteceu a Jó: uma acusação indireta.",
+      "ref": "Jó 18.5–21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_18",
+      "title": "A Luz do Perverso Se Apaga",
+      "ref": "Jó 18.1–21",
+      "state": "playable",
+      "description": "Bildade se irrita por Jó tratar os amigos como animais. Descreve em detalhes o fim do perverso: a sua luz se apaga, os seus passos tropeçam, armadilhas o prendem e a sua memória desaparece da terra. É assim, diz ele, a casa de quem não conhece a Deus.",
+      "avatars": [
+        "bildade",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_18": [
+      {
+        "id": "st-jo18-1",
+        "characterId": "bildade",
+        "time": "Segunda Rodada · Bildade Fala",
+        "image": "assets/media/jo_18/jo18_luz_do_perverso_post.jpg",
+        "mediaHint": "Uma casa abandonada em ruínas com uma lamparina apagada na porta, e Bildade apontando para ela diante de Jó.",
+        "ref": "Jó 18.1–21 · ONBV",
+        "caption": "Até quando você vai falar assim? Por que nos trata como animais, Jó?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_18": [
+      {
+        "id": "post-jo18-luz-do-perverso",
+        "type": "image",
+        "characterId": "bildade",
+        "time": "Segunda Rodada · Bildade Fala",
+        "ref": "Jó 18.1–21 · ONBV",
+        "badge": "Jó 18 · Suá · O Segundo Discurso",
+        "image": "assets/media/jo_18/jo18_luz_do_perverso_post.jpg",
+        "mediaHint": "Uma casa abandonada em ruínas com uma lamparina apagada na porta, e Bildade apontando para ela diante de Jó.",
+        "featuredCharacters": [
+          "bildade"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "luzDoPerverso",
+            "value": "A luz do perverso se apagará"
+          },
+          {
+            "type": "text",
+            "value": ", e a chama do seu fogo se extinguirá. Os seus passos firmes enfraquecem. Uma armadilha o prende pelo calcanhar. A sua lembrança some da terra; ele não deixa filhos nem descendentes. Eu digo: assim é a casa de quem não conhece a Deus."
+          }
+        ],
+        "verse": {
+          "id": "jo-18-1-21",
+          "ref": "Jó 18.1–21",
+          "book": "jo",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.18.NVI"
+        },
+        "contextNote": "Na segunda rodada, nenhum dos amigos convida Jó ao arrependimento; apenas descrevem o destino dos maus (Jó 15; 18; 20).",
+        "comments": [
+          {
+            "characterId": "jo",
+            "role": "Morador de Uz",
+            "text": "Até quando vocês vão me castigar com essas acusações falsas?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo18-1",
+      "eraId": "jo_18",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 19",
+      "nextReelId": "reel-jo19-1",
+      "characterId": "bildade",
+      "videoAsset": "assets/media/jo_18/videos/jo18_luz_do_perverso_reel.mp4",
+      "posterAsset": "assets/media/jo_18/jo18_luz_do_perverso_post.jpg",
+      "mediaHint": "Uma casa abandonada em ruínas com uma lamparina apagada na porta, e Bildade apontando para ela diante de Jó.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "Eu disse a Jó: a luz do perverso se apaga. Todos entenderam de quem eu falava.",
+      "subtitle": "“A luz do perverso se apagará” — Jó 18.5",
+      "ref": "Jó 18.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

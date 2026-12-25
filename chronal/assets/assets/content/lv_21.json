@@ -1,0 +1,126 @@
+{
+  "characters": {},
+  "terms": {
+    "responsabilidadeSacerdote": {
+      "word": "padrão elevado de integridade sacerdotal",
+      "characterId": "arao",
+      "question": "Por que os sacerdotes tinham regras mais rigorosas do que o restante do povo?",
+      "characterAnswer": "Porque servimos diariamente junto à presença santa de Deus representando as doze tribos! Quanto maior a honra do ofício, maior a exigência de exemplo no lar e no altar — mas olhe a bondade do Senhor: um sacerdote com alguma limitação física não serve no altar, porém mantém intacto seu direito igual ao pão sagrado e à honra no meio do povo!",
+      "appNote": "A proteção de Levítico 21.22 garantia sustento digno e igualdade de provisão para sacerdotes com deficiências ou limitações físicas — sem nunca os abandonar ou diminuir seu valor humano!",
+      "ref": "Lv 21.1–24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_21",
+      "title": "Integridade dos Sacerdotes · Exemplo no Santuário",
+      "ref": "Lv 21.1–24",
+      "state": "playable",
+      "description": "Padrões elevados de conduta e reverência para Arão e seus filhos que servem junto ao santuário — garantindo ao mesmo tempo dignidade e provisão igual para todos da família sacerdotal.",
+      "avatars": [
+        "arao",
+        "eleazar",
+        "itamar",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_21": [
+      {
+        "id": "st-lv21-1",
+        "characterId": "arao",
+        "time": "Tenda do Encontro · Serviço consagrado",
+        "image": "assets/media/lv_21/lv21_sacerdotes_integridade_post.jpg",
+        "mediaHint": "Arão (aparência canônica) caminhando com Eleazar e Itamar (aparências canônicas) diante do Tabernáculo iluminado pelo sol da manhã, conversando solenemente sobre a responsabilidade exemplar do sacerdócio.",
+        "ref": "Lv 21.1–24 · ONBV",
+        "caption": "Quem carrega o óleo da unção sobre a cabeça e representa todo o Israel diante de Deus precisa viver em integridade exemplar — sem jamais perder a compaixão pelos irmãos!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_21": [
+      {
+        "id": "post-lv21-vocacao-sacerdotes",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Tabernáculo · Honra e exemplo",
+        "ref": "Lv 21.1–24 · ONBV",
+        "badge": "Levítico 21 · Capítulo completo · Liderança Santa",
+        "image": "assets/media/lv_21/lv21_sacerdotes_integridade_post.jpg",
+        "mediaHint": "Arão, Eleazar e Itamar (aparências canônicas) reunidos junto à entrada da Tenda do Encontro ouvindo Moisés transmitir as normas de integridade sacerdotal.",
+        "featuredCharacters": [
+          "arao",
+          "eleazar",
+          "itamar",
+          "moises"
+        ],
+        "likes": 628,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus estabeleceu um "
+          },
+          {
+            "type": "term",
+            "key": "responsabilidadeSacerdote",
+            "value": "padrão elevado de integridade sacerdotal"
+          },
+          {
+            "type": "text",
+            "value": " para mim, "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "itamar",
+            "value": "@itamar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " — nas práticas de luto (proibindo automutilações pagãs), na integridade familiar e na perfeição simbólica do serviço do altar, sempre preservando o sustento digno de cada membro da família sacerdotal!"
+          }
+        ],
+        "verse": {
+          "id": "lv-21-1-24",
+          "ref": "Levítico 21.1–24",
+          "book": "lv",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.21.NVI"
+        },
+        "contextNote": "Repare no último versículo (v. 24): Moisés não leu essas normas apenas em segredo para os sacerdotes, mas diante de TODOS os israelitas — garantindo transparência e prestação de contas da liderança diante da comunidade!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv21-1",
+      "eraId": "lv_21",
+      "seriesTitle": "Levítico 21 · Integridade no Santuário",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv21-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/lv_21/videos/lv21_sacerdotes_integridade.mp4",
+      "posterAsset": "assets/media/lv_21/lv21_sacerdotes_integridade_post.jpg",
+      "mediaHint": "Vídeo animado: Arão, Eleazar e Itamar em serviço reverente diante da Tenda do Encontro refletindo responsabilidade, exemplo e cuidado mútuo.",
+      "durationLabel": "0:12",
+      "likes": 585,
+      "caption": "Liderança espiritual exige padrão elevado de integridade — vivida com transparência diante de todo o povo.",
+      "subtitle": "“Eles serão santos para o seu Deus e não profanarão o nome dele.” — Lv 21.6",
+      "ref": "Lv 21.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

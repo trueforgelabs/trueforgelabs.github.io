@@ -1,0 +1,165 @@
+{
+  "characters": {},
+  "terms": {
+    "decimaPragaAviso": {
+      "word": "por volta da meia-noite atravessarei o Egito",
+      "characterId": "moises",
+      "question": "Por que a décima praga é o ponto final de toda a resistência do Faraó?",
+      "characterAnswer": "Desde o primeiro recado que o Senhor me mandou levar ao Egito, o aviso já era claro: “Israel é o meu filho primogênito; deixa ir o meu filho! Se recusares, eu matarei o teu filho primogênito.” Depois de nove sinais rejeitados, o juízo alcançaria desde o trono do Faraó até a casa mais simples — mas em Israel nem um cão rosnaria!",
+      "appNote": "Repare que Êxodo 11.4–8 ainda acontece antes de Moisés sair da última audiência de Êxodo 10.29: ele entrega o anúncio final com firmeza solene e sai da presença do rei.",
+      "ref": "Êx 11.4–8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_11",
+      "title": "O Anúncio da Décima Praga · À Meia-Noite",
+      "ref": "Êx 11.1–10",
+      "state": "playable",
+      "description": "Antes de deixar definitivamente a presença do Faraó, Moisés anuncia a décima e última praga — a morte dos primogênitos — que enfim abrirá as portas da liberdade.",
+      "avatars": [
+        "moises",
+        "arao",
+        "farao_exodo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_11": [
+      {
+        "id": "st-ex11-1",
+        "characterId": "moises",
+        "time": "Palácio do Egito · O último aviso",
+        "image": "assets/media/ex_11/ex11_anuncio_meia_noite_post.jpg",
+        "mediaHint": "Salão tenso e silencioso do palácio egípcio sob luz de tochas: Moisés (aparência canônica, solene e firme) entregando o aviso final da décima praga diante do Faraó impassível e de oficiais egípcios tomados de temor respeitoso.",
+        "ref": "Êx 11.1–10 · ONBV",
+        "caption": "“Só mais uma praga trarei sobre o faraó e o Egito — e depois ele não apenas deixará vocês irem, mas os expulsará daqui!” Entreguei o último aviso e saí do palácio."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_11": [
+      {
+        "id": "post-ex11-anuncio-primogenitos",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Corte Real · O último sinal anunciado",
+        "ref": "Êx 11.1–10 · ONBV",
+        "badge": "Êxodo 11 · Parte 1/2 · “Só mais uma praga”",
+        "image": "assets/media/ex_11/ex11_anuncio_meia_noite_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) virando-se para deixar a sala do trono do Faraó do Êxodo pela última vez, enquanto oficiais egípcios o observam com profundo temor e respeito.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "farao_exodo"
+        ],
+        "likes": 784,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus me revelou que traria apenas mais uma praga sobre o Egito — e ordenou que o povo pedisse aos vizinhos egípcios objetos de prata e ouro, pois o Senhor nos concedeu grande favor diante deles. Então anunciei diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_exodo",
+            "value": "@farao.exodo"
+          },
+          {
+            "type": "text",
+            "value": ": “"
+          },
+          {
+            "type": "term",
+            "key": "decimaPragaAviso",
+            "value": "por volta da meia-noite atravessarei o Egito"
+          },
+          {
+            "type": "text",
+            "value": "!” Saí da presença do rei com santa indignação: o tempo da escravidão estava contado."
+          }
+        ],
+        "verse": {
+          "id": "ex-11-1-10",
+          "ref": "Êxodo 11.1–10",
+          "book": "ex",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.11.NVI"
+        },
+        "contextNote": "Repare no detalhe de Êxodo 11.3: os egípcios comuns já não odiavam Moisés nem Israel — pelo contrário, respeitavam Moisés profundamente e logo entregariam suas joias de boa vontade para ver o pesadelo acabar!",
+        "comments": []
+      },
+      {
+        "id": "post-ex11-preparacao-gosen",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gósen · Véspera da libertação",
+        "ref": "Êx 11.7 · ONBV",
+        "badge": "Êxodo 11 · Parte 2/2 · Paz antes da Páscoa",
+        "image": "assets/media/ex_11/ex11_paz_gosen_post.jpg",
+        "mediaHint": "Entardecer silencioso e solene sobre as casas humildes de Gósen: famílias israelitas reunidas sob o céu âmbar em expectativa profunda pela noite histórica da Páscoa.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 690,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes que a meia-noite chegue, Deus instruirá "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " a celebrarem um memorial que transformará o calendário de Israel para sempre: a primeira Páscoa!"
+          }
+        ],
+        "verse": {
+          "id": "ex-11-7-eco",
+          "ref": "Êxodo 11.7",
+          "book": "ex",
+          "chapter": 11,
+          "fromVerse": 7,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.11.NVI"
+        },
+        "contextNote": "O silêncio de tensão no fim de Êxodo 11 prepara o grande capítulo litúrgico e libertador de Êxodo 12: o sangue do cordeiro pascal.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex11-1",
+      "eraId": "ex_11",
+      "seriesTitle": "Êxodo 11 · O Último Aviso ao Faraó",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex11-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_11/videos/ex11_anuncio_meia_noite.mp4",
+      "posterAsset": "assets/media/ex_11/ex11_anuncio_meia_noite_post.jpg",
+      "mediaHint": "Vídeo animado: Moisés saindo solenemente do palácio do Faraó ao cair da noite enquanto o vento anuncia a véspera da primeira Páscoa.",
+      "durationLabel": "0:12",
+      "likes": 740,
+      "caption": "“Só mais uma praga” — entrego o último aviso ao trono egípcio às portas da noite da Páscoa.",
+      "subtitle": "“Por volta da meia-noite atravessarei o Egito.” — Êx 11.4",
+      "ref": "Êx 11.1–10 · ONBV",
+      "comments": []
+    }
+  ]
+}

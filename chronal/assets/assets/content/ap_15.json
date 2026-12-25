@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse15": {
+      "word": "Grandes e maravilhosos São os seus feitos",
+      "characterId": "joao_apostolo",
+      "question": "Por que o cântico de Moisés?",
+      "characterAnswer": "Porque Moisés cantou depois que Israel atravessou o mar e escapou do Egito. Eu vi os que venceram a besta cantando a mesma libertação, agora junto com o Cordeiro.",
+      "appNote": "O cântico de Moisés foi cantado depois da travessia do mar Vermelho (Êx 15).",
+      "ref": "Ap 15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_15",
+      "title": "O Cântico de Moisés e do Cordeiro",
+      "ref": "Ap 15.1–8",
+      "state": "playable",
+      "description": "João vê outro sinal no céu: sete anjos com as sete últimas pragas. Sobre um mar de vidro e fogo estão de pé os que venceram a besta, com harpas, cantando o cântico de Moisés e do Cordeiro: grandes e maravilhosos são os seus feitos. O templo se abre no céu, os sete anjos recebem taças de ouro cheias da ira de Deus, e o templo se enche da fumaça da glória de Deus.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_15": [
+      {
+        "id": "st-ap15-1",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Templo",
+        "image": "assets/media/ap_15/ap15_apocalipse_15_post.jpg",
+        "mediaHint": "Uma multidão com harpas de pé sobre um mar transparente misturado com fogo, diante de um templo cheio de fumaça luminosa.",
+        "ref": "Ap 15.1–8 · ONBV",
+        "caption": "Eu ouvi o cântico de Moisés e do Cordeiro."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_15": [
+      {
+        "id": "post-ap15-apocalipse-15",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Templo",
+        "ref": "Ap 15.1–8 · ONBV",
+        "badge": "Apocalipse 15 · O Céu · O Mar de Vidro",
+        "image": "assets/media/ap_15/ap15_apocalipse_15_post.jpg",
+        "mediaHint": "Uma multidão com harpas de pé sobre um mar transparente misturado com fogo, diante de um templo cheio de fumaça luminosa.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi os vencedores de pé sobre um mar de vidro e fogo, com harpas, cantando: "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse15",
+            "value": "Grandes e maravilhosos São os seus feitos"
+          }
+        ],
+        "verse": {
+          "id": "ap-15-1-8",
+          "ref": "Apocalipse 15.1–8",
+          "book": "ap",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.15.NVI"
+        },
+        "contextNote": "Os sete anjos recebem taças de ouro, e ninguém pode entrar no templo até terminarem as sete pragas (15.7–8).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap15-1",
+      "eraId": "ap_15",
+      "seriesTitle": "Apocalipse · O Dragão e o Cordeiro",
+      "nextLabel": "Ir para Ap 16",
+      "nextReelId": "reel-ap16-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_15/videos/ap15_apocalipse_15_reel.mp4",
+      "posterAsset": "assets/media/ap_15/ap15_apocalipse_15_post.jpg",
+      "mediaHint": "Uma multidão com harpas de pé sobre um mar transparente misturado com fogo, diante de um templo cheio de fumaça luminosa.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Eu ouvi: Justos e verdadeiros são os seus caminhos, Rei das nações.",
+      "subtitle": "“Pois só o Senhor é santo” — Ap 15.4",
+      "ref": "Ap 15.1–8 · ONBV",
+      "comments": []
+    }
+  ]
+}

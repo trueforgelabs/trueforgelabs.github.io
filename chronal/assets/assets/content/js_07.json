@@ -1,0 +1,172 @@
+{
+  "characters": {
+    "aca": {
+      "id": "aca",
+      "name": "Acã",
+      "handle": "@aca.zera",
+      "avatar": "assets/characters/aca/avatar.jpg",
+      "sheetAsset": "assets/characters/aca/sheet.jpg",
+      "status": "Cobiça escondida sob a tenda",
+      "statusType": "crisis",
+      "lifecycle": "past",
+      "era": "js_07",
+      "bio": "Filho de Carmi, da família de Zera na tribo de Judá, cuja cobiça secreta pelos despojos consagrados de Jericó trouxe derrota em Ai e juízo no vale de Acor.",
+      "lineage": "Filho de Carmi · Clã de Zera · Tribo de Judá"
+    },
+    "zabdi": {
+      "id": "zabdi",
+      "name": "Zabdi",
+      "handle": "@zabdi.juda",
+      "avatar": "assets/characters/zabdi/avatar.jpg",
+      "sheetAsset": "assets/characters/zabdi/sheet.jpg",
+      "status": "Filho de Zerá · Js 7",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "js_07",
+      "bio": "Filho de Zerá, neto de Judá e Tamar, e pai de Carmi na linhagem que chegou a Acã.",
+      "lineage": "Filho de Zerá · Neto de Judá · Pai de Carmi (Js 7.1, 17–18)"
+    },
+    "carmi": {
+      "id": "carmi",
+      "name": "Carmi",
+      "handle": "@carmi.juda",
+      "avatar": "assets/characters/carmi/avatar.jpg",
+      "sheetAsset": "assets/characters/carmi/sheet.jpg",
+      "status": "Pai de Acã · Js 7",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "js_07",
+      "bio": "Filho de Zabdi, da família de Zerá na tribo de Judá, e pai de Acã.",
+      "lineage": "Filho de Zabdi · Pai de Acã · Tribo de Judá (Js 7.1, 18; 1 Cr 2.7)"
+    }
+  },
+  "terms": {
+    "valeDeAcor": {
+      "word": "trouxe desgraça sobre nós",
+      "characterId": "aca",
+      "question": "Você realmente pensou que esconder um manto e um pouco de prata sob a tenda não afetaria o restante do povo?",
+      "characterAnswer": "Eu me enganei por completo! Achei que era uma escolha só minha, escondida debaixo da terra. Mas trinta e seis homens caíram em Ai por causa da minha infidelidade — não existe pecado secreto diante dos olhos do Senhor.",
+      "appNote": "O nome 'Acor' significa 'perturbação/desgraça' (Js 7.25–26). Séculos depois, Oséias 2.15 promete transformar o Vale de Acor em 'porta de esperança'.",
+      "ref": "Js 7.20–26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_07",
+      "title": "O Pecado de Acã e o Vale de Acor",
+      "ref": "Js 7.1–26",
+      "state": "playable",
+      "description": "Israel sofre uma derrota inesperada diante da pequena cidade de Ai. Josué clama ao Senhor e descobre que Acã escondeu despojos consagrados de Jericó sob sua tenda.",
+      "avatars": [
+        "aca",
+        "josue",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_07": [
+      {
+        "id": "st-js07-1",
+        "characterId": "aca",
+        "time": "Acampamento de Gilgal · Vale de Acor",
+        "image": "assets/media/js_07/js07_aca_vale_acor_post.jpg",
+        "mediaHint": "Josué prostrado com vestes rasgadas diante da Arca da Aliança em Gilgal enquanto o acampamento de Israel entristece após a derrota em Ai.",
+        "ref": "Js 7.1–26 · ONBV",
+        "caption": "Eu vi um belo manto da Babilônia, prata e uma barra de ouro no meio das ruínas de Jericó — cobicei, peguei e enterrei no chão da minha tenda achando que ninguém veria. Hoje toda a minha culpa veio à luz diante de Israel!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_07": [
+      {
+        "id": "post-js07-aca-vale-acor",
+        "type": "image",
+        "characterId": "aca",
+        "time": "Acampamento de Gilgal · Vale de Acor",
+        "ref": "Js 7.1–26 · ONBV",
+        "badge": "Josué 7 · Derrota em Ai · Cobiça Descoberta",
+        "image": "assets/media/js_07/js07_aca_vale_acor_post.jpg",
+        "mediaHint": "Josué prostrado com vestes rasgadas diante da Arca da Aliança em Gilgal enquanto o acampamento de Israel entristece após a derrota em Ai.",
+        "featuredCharacters": [
+          "aca",
+          "josue",
+          "anciaos_israel"
+        ],
+        "likes": 939,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Não posso mais esconder o que fiz diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " e dos "
+          },
+          {
+            "type": "mention",
+            "characterId": "anciaos_israel",
+            "value": "@anciaos.israel"
+          },
+          {
+            "type": "text",
+            "value": ": eu cobicei o que era consagrado ao Senhor em Jericó e enterrei tudo na minha tenda. Minha desobediência "
+          },
+          {
+            "type": "term",
+            "key": "valeDeAcor",
+            "value": "trouxe desgraça sobre nós"
+          },
+          {
+            "type": "text",
+            "value": " diante de Ai."
+          }
+        ],
+        "verse": {
+          "id": "js-07-1-26",
+          "ref": "Josué 7.1–26",
+          "book": "js",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.7.NVI"
+        },
+        "contextNote": "A derrota diante da pequena Ai contrasta com a vitória milagrosa em Jericó, ensinando que a força de Israel depende da santidade e obediência, não do número de soldados.",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "Líder de Israel",
+            "text": "Quando vi nossos homens fugindo de Ai, rasguei minhas vestes diante da Arca. Que todo Israel guarde esta lição para sempre: não podemos vencer batalha nenhuma com infidelidade escondida no acampamento.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js07-1",
+      "eraId": "js_07",
+      "seriesTitle": "Conquista da Promessa · Vale de Acor",
+      "nextLabel": "Ir para Js 8",
+      "nextReelId": "reel-js08-1",
+      "characterId": "aca",
+      "videoAsset": "assets/media/js_07/videos/js07_aca_vale_acor_reel.mp4",
+      "posterAsset": "assets/media/js_07/js07_aca_vale_acor_post.jpg",
+      "mediaHint": "Josué prostrado com vestes rasgadas diante da Arca da Aliança em Gilgal enquanto o acampamento de Israel entristece após a derrota em Ai.",
+      "durationLabel": "0:32",
+      "likes": 913,
+      "caption": "Eu vi, cobicei e escondi sob a minha tenda — e o que parecia segredo trouxe derrota para todo o acampamento!",
+      "subtitle": "“Verdadeiramente pequei contra o Senhor, o Deus de Israel.” — Js 7.20",
+      "ref": "Js 7.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

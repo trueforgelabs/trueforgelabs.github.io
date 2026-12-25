@@ -1,0 +1,128 @@
+{
+  "characters": {
+    "pilatos": {
+      "id": "pilatos",
+      "name": "Pôncio Pilatos",
+      "handle": "@governador.pilatos",
+      "avatar": "assets/characters/pilatos/avatar.jpg",
+      "sheetAsset": "assets/characters/pilatos/sheet.jpg",
+      "status": "Lavei as minhas mãos",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_27",
+      "bio": "Governador romano da Judeia. Perguntei a Jesus se ele era o rei dos judeus. Diante da multidão, lavei as mãos e entreguei-o para ser crucificado.",
+      "lineage": "Governador romano da Judeia"
+    },
+    "centuriao": {
+      "id": "centuriao",
+      "name": "Centurião",
+      "handle": "@centuriao.da.cruz",
+      "avatar": "assets/characters/centuriao/avatar.jpg",
+      "sheetAsset": "assets/characters/centuriao/sheet.jpg",
+      "status": "Era mesmo o Filho de Deus",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_27",
+      "bio": "Oficial romano encarregado da crucificação. Vi o céu escurecer, a terra tremer e as rochas se partirem no momento em que ele morreu.",
+      "lineage": "Oficial do exército romano"
+    }
+  },
+  "terms": {
+    "mateus27": {
+      "word": "Verdadeiramente, este era o Filho de Deus",
+      "characterId": "centuriao",
+      "question": "O que o centurião viu?",
+      "characterAnswer": "Eu vi a escuridão em pleno dia e ouvi o grito dele. Eu era romano e não conhecia os profetas dos judeus. Mas ninguém morre daquele jeito.",
+      "appNote": "27.46 cita o Sl 22.1. Pilatos governou a Judeia de 26 a 36 d.C. O véu do templo separava o Lugar Santíssimo (Êx 26.33), e Hb 10.19–20 fala do caminho aberto pela morte de Jesus.",
+      "ref": "Mt 27 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_27",
+      "title": "Era Mesmo o Filho de Deus",
+      "ref": "Mt 27.1–66",
+      "state": "playable",
+      "description": "Jesus é levado a Pilatos. Judas devolve as moedas e se enforca. Pilatos pergunta se ele é o rei dos judeus, oferece soltar Barrabás, e a multidão grita: crucifique! Ele lava as mãos e entrega Jesus. Os soldados zombam, Simão de Cirene carrega a cruz, e no Gólgota o crucificam com a placa: Rei dos Judeus. Ao meio-dia a terra escurece. Jesus clama e morre. O véu do templo se rasga.",
+      "avatars": [
+        "centuriao",
+        "jesus",
+        "pilatos",
+        "maria_madalena"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_27": [
+      {
+        "id": "st-mt27-1",
+        "characterId": "centuriao",
+        "time": "No Gólgota",
+        "image": "assets/media/mt_27/mt27_mateus_27_post.jpg",
+        "mediaHint": "O céu escuro ao meio-dia sobre um monte com três cruzes, com soldados romanos recuando assustados enquanto a terra treme.",
+        "ref": "Mt 27.1–66 · ONBV",
+        "caption": "Eu vi como ele morreu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_27": [
+      {
+        "id": "post-mt27-mateus-27",
+        "type": "image",
+        "characterId": "centuriao",
+        "time": "No Gólgota",
+        "ref": "Mt 27.1–66 · ONBV",
+        "badge": "Mateus 27 · Gólgota · O Véu Rasgado",
+        "image": "assets/media/mt_27/mt27_mateus_27_post.jpg",
+        "mediaHint": "O céu escuro ao meio-dia sobre um monte com três cruzes, com soldados romanos recuando assustados enquanto a terra treme.",
+        "featuredCharacters": [
+          "centuriao"
+        ],
+        "likes": 1099,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu já tinha visto muita gente morrer na cruz. Mas a terra tremeu, as rochas se partiram, e eu disse com os meus soldados: "
+          },
+          {
+            "type": "term",
+            "key": "mateus27",
+            "value": "Verdadeiramente, este era o Filho de Deus"
+          }
+        ],
+        "verse": {
+          "id": "mt-27-1-66",
+          "ref": "Mateus 27.1–66",
+          "book": "mt",
+          "chapter": 27,
+          "fromVerse": 1,
+          "toVerse": 66,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.27.NVI"
+        },
+        "contextNote": "Mulheres da Galileia, entre elas Maria Madalena, acompanham tudo de longe (27.55–56).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt27-1",
+      "eraId": "mt_27",
+      "seriesTitle": "Mateus · A Cruz e a Ressurreição",
+      "nextLabel": "Ir para Mt 28",
+      "nextReelId": "reel-mt28-1",
+      "characterId": "centuriao",
+      "videoAsset": "assets/media/mt_27/videos/mt27_mateus_27_reel.mp4",
+      "posterAsset": "assets/media/mt_27/mt27_mateus_27_post.jpg",
+      "mediaHint": "O céu escuro ao meio-dia sobre um monte com três cruzes, com soldados romanos recuando assustados enquanto a terra treme.",
+      "durationLabel": "0:33",
+      "likes": 1197,
+      "caption": "Eu disse: verdadeiramente, este era o Filho de Deus.",
+      "subtitle": "“Meu Deus, meu Deus, por que o Senhor me abandonou?” — Mt 27.46",
+      "ref": "Mt 27.1–66 · ONBV",
+      "comments": []
+    }
+  ]
+}

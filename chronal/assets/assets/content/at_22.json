@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "atos22": {
+      "word": "Eu sou Jesus de Nazaré, a quem você está perseguindo",
+      "characterId": "paulo",
+      "question": "Por que a multidão se enfureceu?",
+      "characterAnswer": "Eles ouviram em silêncio até eu dizer que o Senhor me enviaria para longe, aos gentios. Para eles, aquilo era traição. Começaram a gritar que eu não merecia viver.",
+      "appNote": "Paulo era cidadão romano por nascimento; o comandante tinha pago muito dinheiro pela sua cidadania (22.28).",
+      "ref": "At 22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_22",
+      "title": "Saulo, Saulo",
+      "ref": "At 22.1–30",
+      "state": "playable",
+      "description": "Das escadarias da fortaleza, Paulo fala em hebraico à multidão: foi educado aos pés de Gamaliel, perseguiu o Caminho e, perto de Damasco, ao meio-dia, viu uma luz e ouviu Jesus de Nazaré. Ananias lhe devolveu a vista e o mandou ser batizado. Quando conta que o Senhor o enviou aos gentios, a multidão grita que ele não merece viver. Antes de ser açoitado, Paulo pergunta se a lei permite açoitar um cidadão romano sem julgamento.",
+      "avatars": [
+        "paulo",
+        "jesus",
+        "ananias_damasco",
+        "gamaliel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_22": [
+      {
+        "id": "st-at22-1",
+        "characterId": "paulo",
+        "time": "Nas Escadarias da Fortaleza",
+        "image": "assets/media/at_22/at22_atos_22_post.jpg",
+        "mediaHint": "Um homem acorrentado de pé no alto de uma escadaria de pedra, levantando a mão para uma multidão silenciosa.",
+        "ref": "At 22.1–30 · ONBV",
+        "caption": "Eu contei de novo a minha história."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_22": [
+      {
+        "id": "post-at22-atos-22",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Nas Escadarias da Fortaleza",
+        "ref": "At 22.1–30 · ONBV",
+        "badge": "Atos 22 · Jerusalém · A Defesa em Hebraico",
+        "image": "assets/media/at_22/at22_atos_22_post.jpg",
+        "mediaHint": "Um homem acorrentado de pé no alto de uma escadaria de pedra, levantando a mão para uma multidão silenciosa.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu falei ao povo na língua deles e contei como caí na estrada de Damasco. Eu perguntei quem falava comigo, e ele respondeu: "
+          },
+          {
+            "type": "term",
+            "key": "atos22",
+            "value": "Eu sou Jesus de Nazaré, a quem você está perseguindo"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "at-22-1-30",
+          "ref": "Atos 22.1–30",
+          "book": "at",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.22.NVI"
+        },
+        "contextNote": "Paulo lembra que estava presente quando derramaram o sangue de Estêvão (22.20).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at22-1",
+      "eraId": "at_22",
+      "seriesTitle": "Atos · A Caminho de Roma",
+      "nextLabel": "Ir para At 23",
+      "nextReelId": "reel-at23-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/at_22/videos/at22_atos_22_reel.mp4",
+      "posterAsset": "assets/media/at_22/at22_atos_22_post.jpg",
+      "mediaHint": "Um homem acorrentado de pé no alto de uma escadaria de pedra, levantando a mão para uma multidão silenciosa.",
+      "durationLabel": "0:36",
+      "likes": 992,
+      "caption": "Eu perguntei: Que devo fazer, Senhor?",
+      "subtitle": "“Levante-se e seja batizado, e fique limpo dos seus pecados” — At 22.16",
+      "ref": "At 22.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

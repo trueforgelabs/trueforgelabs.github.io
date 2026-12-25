@@ -1,0 +1,120 @@
+{
+  "characters": {},
+  "terms": {
+    "sejaCorajoso": {
+      "word": "Seja corajoso e vamos lutar como homens pelo nosso povo",
+      "characterId": "joabe",
+      "question": "O que você quis dizer com 'que o Senhor faça o que achar melhor'?",
+      "characterAnswer": "Que nós faríamos a nossa parte com toda a coragem, mas o resultado estava nas mãos do Senhor. Lutar bem não é o mesmo que controlar a vitória.",
+      "appNote": "Os mensageiros humilhados ficam em Jericó até a barba crescer (1 Cr 19.5). Relato paralelo em 2 Sm 10.",
+      "ref": "1 Cr 19.10–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_19",
+      "title": "Seja Corajoso",
+      "ref": "1 Cr 19.1–19",
+      "state": "playable",
+      "description": "Davi envia mensageiros para consolar Hanum, rei de Amom, pela morte do pai. Hanum desconfia, rapa a barba dos mensageiros e corta suas roupas. Os amonitas contratam carros e cavaleiros da Síria. Joabe divide o exército com seu irmão Abisai, e os sírios e amonitas fogem.",
+      "avatars": [
+        "joabe",
+        "abisai",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_19": [
+      {
+        "id": "st-1cr19-1",
+        "characterId": "joabe",
+        "time": "Portas de Rabá · Duas Frentes",
+        "image": "assets/media/1cr_19/1cr19_barbas_rapadas_post.jpg",
+        "mediaHint": "Joabe a cavalo dando ordens ao irmão Abisai, com o exército de Israel dividido em duas linhas, uma diante dos sírios no campo e outra diante dos amonitas à porta da cidade.",
+        "ref": "1 Cr 19.1–19 · ONBV",
+        "caption": "Quando vi que havia inimigos na frente e atrás, escolhi os melhores soldados de Israel para enfrentar os sírios."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_19": [
+      {
+        "id": "post-1cr19-barbas-rapadas",
+        "type": "image",
+        "characterId": "joabe",
+        "time": "Portas de Rabá · Duas Frentes",
+        "ref": "1 Cr 19.1–19 · ONBV",
+        "badge": "1 Crônicas 19 · Amom e Síria · Duas Frentes de Batalha",
+        "image": "assets/media/1cr_19/1cr19_barbas_rapadas_post.jpg",
+        "mediaHint": "Joabe a cavalo dando ordens ao irmão Abisai, com o exército de Israel dividido em duas linhas, uma diante dos sírios no campo e outra diante dos amonitas à porta da cidade.",
+        "featuredCharacters": [
+          "joabe",
+          "abisai"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Entreguei o resto do exército ao meu irmão "
+          },
+          {
+            "type": "mention",
+            "characterId": "abisai",
+            "value": "@abisai.valente"
+          },
+          {
+            "type": "text",
+            "value": ". Se os sírios forem fortes demais para mim, você vem me ajudar; se os amonitas forem fortes demais para você, eu vou ajudá-lo. "
+          },
+          {
+            "type": "term",
+            "key": "sejaCorajoso",
+            "value": "Seja corajoso e vamos lutar como homens pelo nosso povo"
+          },
+          {
+            "type": "text",
+            "value": "! E que o Senhor faça o que achar melhor."
+          }
+        ],
+        "verse": {
+          "id": "1cr-19-1-19",
+          "ref": "1 Crônicas 19.1–19",
+          "book": "1cr",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.19.NVI"
+        },
+        "contextNote": "Os sírios fogem diante de Joabe, e os amonitas, vendo isso, fogem de Abisai e se refugiam na cidade (1 Cr 19.14–15).",
+        "comments": [
+          {
+            "characterId": "abisai",
+            "role": "Irmão de Joabe",
+            "text": "Os amonitas fugiram para dentro da cidade assim que viram os sírios correrem."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr19-1",
+      "eraId": "1cr_19",
+      "seriesTitle": "1 Crônicas · O Reino de Davi",
+      "nextLabel": "Ir para 1 Cr 20",
+      "nextReelId": "reel-1cr20-1",
+      "characterId": "joabe",
+      "videoAsset": "assets/media/1cr_19/videos/1cr19_barbas_rapadas_reel.mp4",
+      "posterAsset": "assets/media/1cr_19/1cr19_barbas_rapadas_post.jpg",
+      "mediaHint": "Joabe a cavalo dando ordens ao irmão Abisai, com o exército de Israel dividido em duas linhas, uma diante dos sírios no campo e outra diante dos amonitas à porta da cidade.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "Seja corajoso! E que o Senhor faça o que achar melhor.",
+      "subtitle": "“Seja corajoso e vamos lutar como homens” — 1 Cr 19.13",
+      "ref": "1 Cr 19.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

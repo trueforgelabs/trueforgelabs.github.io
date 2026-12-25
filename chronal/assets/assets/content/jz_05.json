@@ -1,0 +1,142 @@
+{
+  "characters": {},
+  "terms": {
+    "estrelasLutaram": {
+      "word": "as estrelas lutaram contra Sísera",
+      "characterId": "debora",
+      "question": "O que você quis dizer ao cantar que as estrelas lutaram contra Sísera?",
+      "characterAnswer": "Que aquela batalha não foi só nossa! O céu desabou em chuva, o Quisom virou torrente e arrastou os carros de ferro. Os cananeus confiavam nos seus deuses do céu e da tempestade, mas foi o Senhor quem comandou as nuvens e as estrelas naquele dia.",
+      "appNote": "O Cântico de Débora (Jz 5) é considerado um dos poemas mais antigos da Bíblia hebraica e sugere que uma tempestade repentina inutilizou os carros de Sísera (vv. 4, 20–21).",
+      "ref": "Jz 5.20–21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_05",
+      "title": "O Cântico de Débora",
+      "ref": "Jz 5.1–32",
+      "state": "playable",
+      "description": "Débora e Baraque cantam a vitória: as tribos que vieram e as que ficaram, o Senhor marchando desde Seir, as estrelas lutando contra Sísera, a torrente do Quisom e a mãe de Sísera esperando à janela. A terra descansa quarenta anos.",
+      "avatars": [
+        "debora",
+        "baraque",
+        "jael"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_05": [
+      {
+        "id": "st-jz05-1",
+        "characterId": "debora",
+        "time": "Montanhas de Efraim · Dia da Vitória",
+        "image": "assets/media/jz_05/jz05_cantico_debora_post.jpg",
+        "mediaHint": "Débora e Baraque cantando de braços erguidos diante do povo reunido, com o rio Quisom brilhando no vale e um céu estrelado rasgado pela aurora.",
+        "ref": "Jz 5.1–32 · ONBV",
+        "caption": "As aldeias de Israel estavam desertas até que eu, Débora, me levantei como mãe em Israel! Hoje canto com Baraque: louvem o Senhor, porque os líderes assumiram a frente e o povo se ofereceu de boa vontade!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_05": [
+      {
+        "id": "post-jz05-cantico-debora",
+        "type": "image",
+        "characterId": "debora",
+        "time": "Montanhas de Efraim · Dia da Vitória",
+        "ref": "Jz 5.1–32 · ONBV",
+        "badge": "Juízes 5 · Cântico de Vitória · Mãe em Israel",
+        "image": "assets/media/jz_05/jz05_cantico_debora_post.jpg",
+        "mediaHint": "Débora e Baraque cantando de braços erguidos diante do povo reunido, com o rio Quisom brilhando no vale e um céu estrelado rasgado pela aurora.",
+        "featuredCharacters": [
+          "debora",
+          "baraque",
+          "jael"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Cantei com "
+          },
+          {
+            "type": "mention",
+            "characterId": "baraque",
+            "value": "@baraque.naftali"
+          },
+          {
+            "type": "text",
+            "value": " diante de todo o povo! Zebulom e Naftali arriscaram a vida, Rúben ficou discutindo junto aos rebanhos. Até "
+          },
+          {
+            "type": "term",
+            "key": "estrelasLutaram",
+            "value": "as estrelas lutaram contra Sísera"
+          },
+          {
+            "type": "text",
+            "value": " — e bendita seja "
+          },
+          {
+            "type": "mention",
+            "characterId": "jael",
+            "value": "@jael.queneia"
+          },
+          {
+            "type": "text",
+            "value": " entre as mulheres que vivem em tendas!"
+          }
+        ],
+        "verse": {
+          "id": "jz-05-1-32",
+          "ref": "Juízes 5.1–32",
+          "book": "jz",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.5.NVI"
+        },
+        "contextNote": "Jz 5 elogia as tribos que lutaram (Efraim, Benjamim, Maquir, Zebulom, Issacar, Naftali) e repreende as que se omitiram (Rúben, Gileade, Dã, Aser).",
+        "comments": [
+          {
+            "characterId": "baraque",
+            "role": "Comandante de Israel",
+            "text": "Que este cântico ecoe nos poços onde as moças tiram água! Que todos contem os atos justos do Senhor!"
+          },
+          {
+            "characterId": "jael",
+            "role": "Mulher de Héber, o queneu",
+            "text": "Nunca imaginei que meu nome seria cantado diante de todo Israel. Eu só tinha uma tenda, uma estaca e coragem.",
+            "replies": [
+              {
+                "characterId": "debora",
+                "role": "Mãe em Israel",
+                "text": "E isso bastou nas mãos do Senhor, Jael!"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz05-1",
+      "eraId": "jz_05",
+      "seriesTitle": "Tempo dos Juízes · Débora e Baraque",
+      "nextLabel": "Ir para Jz 6",
+      "nextReelId": "reel-jz06-1",
+      "characterId": "debora",
+      "videoAsset": "assets/media/jz_05/videos/jz05_cantico_debora_reel.mp4",
+      "posterAsset": "assets/media/jz_05/jz05_cantico_debora_post.jpg",
+      "mediaHint": "Débora e Baraque cantando de braços erguidos diante do povo reunido, com o rio Quisom brilhando no vale e um céu estrelado rasgado pela aurora.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu canto: os que amam o Senhor brilhem como o sol nascente! Nossa terra vai descansar quarenta anos.",
+      "subtitle": "“Mas os que amam o Senhor brilhem como brilha a força do sol nascente!” — Jz 5.31",
+      "ref": "Jz 5.1–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "lucas4": {
+      "word": "a febre a deixou",
+      "characterId": "pedro",
+      "question": "Por que Nazaré rejeitou Jesus?",
+      "characterAnswer": "Eles o conheciam como o filho de José, que cresceu ali. Eu ouvi contar que admiraram as palavras dele e logo quiseram empurrá-lo do monte. Ele passou por entre a multidão e seguiu adiante.",
+      "appNote": "Na sinagoga de Nazaré, Jesus leu o rolo do profeta Isaías (Is 61.1–2) e disse que aquelas palavras se cumpriam ali (4.17–21).",
+      "ref": "Lc 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_04",
+      "title": "Hoje Estas Escrituras se Cumpriram",
+      "ref": "Lc 4.1–44",
+      "state": "playable",
+      "description": "Depois de quarenta dias de tentação, Jesus lê o profeta Isaías na sinagoga de Nazaré e diz: hoje estas Escrituras se cumpriram! A admiração vira fúria, e querem empurrá-lo do monte, mas ele passa por entre a multidão. Em Cafarnaum, liberta um homem na sinagoga, cura a sogra de Simão e, ao pôr do sol, muitos doentes. Depois segue para anunciar o Reino em outras cidades.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_04": [
+      {
+        "id": "st-lc04-1",
+        "characterId": "pedro",
+        "time": "Em Cafarnaum",
+        "image": "assets/media/lc_04/lc04_lucas_4_post.jpg",
+        "mediaHint": "Uma mulher se levantando de uma esteira numa casa de pescadores em Cafarnaum e servindo a mesa, enquanto Jesus está de pé ao lado.",
+        "ref": "Lc 4.1–44 · ONBV",
+        "caption": "Eu vi a febre ir embora da minha casa."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_04": [
+      {
+        "id": "post-lc04-lucas-4",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Em Cafarnaum",
+        "ref": "Lc 4.1–44 · ONBV",
+        "badge": "Lucas 4 · Cafarnaum · A Sogra de Simão",
+        "image": "assets/media/lc_04/lc04_lucas_4_post.jpg",
+        "mediaHint": "Uma mulher se levantando de uma esteira numa casa de pescadores em Cafarnaum e servindo a mesa, enquanto Jesus está de pé ao lado.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A mãe da minha esposa ardia em febre. Ele se inclinou, repreendeu a febre, e "
+          },
+          {
+            "type": "term",
+            "key": "lucas4",
+            "value": "a febre a deixou"
+          },
+          {
+            "type": "text",
+            "value": ". Ela levantou e foi nos servir."
+          }
+        ],
+        "verse": {
+          "id": "lc-04-1-44",
+          "ref": "Lucas 4.1–44",
+          "book": "lc",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 44,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.4.NVI"
+        },
+        "contextNote": "Jesus lembra Elias, enviado a uma viúva na região de Sidom, e Eliseu, que curou o sírio Naamã (4.25–27), e isso enfurece a sinagoga.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc04-1",
+      "eraId": "lc_04",
+      "seriesTitle": "Lucas · Na Galileia",
+      "nextLabel": "Ir para Lc 5",
+      "nextReelId": "reel-lc05-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/lc_04/videos/lc04_lucas_4_reel.mp4",
+      "posterAsset": "assets/media/lc_04/lc04_lucas_4_post.jpg",
+      "mediaHint": "Uma mulher se levantando de uma esteira numa casa de pescadores em Cafarnaum e servindo a mesa, enquanto Jesus está de pé ao lado.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Eu vi ele repreender a febre, e ela saiu.",
+      "subtitle": "“O Espírito do Soberano, o Senhor, está sobre mim” — Lc 4.18",
+      "ref": "Lc 4.1–44 · ONBV",
+      "comments": []
+    }
+  ]
+}

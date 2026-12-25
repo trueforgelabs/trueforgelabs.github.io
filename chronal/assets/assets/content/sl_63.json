@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo63": {
+      "word": "sentir o seu amor fiel e constante vale mais que a própria vida",
+      "characterId": "davi",
+      "question": "O que pode ser melhor que a vida?",
+      "characterAnswer": "O amor de Deus. Eu estava fugindo e podia perder a vida a qualquer momento. Mas descobri que, sem o amor dele, a vida não vale nada; com ele, nada me falta.",
+      "appNote": "Davi esteve no deserto de Judá fugindo de Saul (1 Sm 23.14) e de Absalão (2 Sm 15.23–28). O salmo fala do rei (63.11), o que sugere o tempo de Absalão.",
+      "ref": "Sl 63 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_63",
+      "title": "Sede no Deserto",
+      "ref": "Sl 63.1–11",
+      "state": "playable",
+      "description": "No deserto de Judá, Davi busca a Deus desde a madrugada. A sua alma tem sede como terra seca. Ele já viu a glória de Deus no santuário e sabe que o amor de Deus é melhor que a vida. De noite, na cama, ele se lembra de Deus.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_63": [
+      {
+        "id": "st-sl63-1",
+        "characterId": "davi",
+        "time": "Deserto de Judá · Madrugada",
+        "image": "assets/media/sl_63/sl63_salmo_63_post.jpg",
+        "mediaHint": "Davi de pé sobre colinas áridas do deserto de Judá ao amanhecer, com as mãos erguidas para o céu rosado.",
+        "ref": "Sl 63.1–11 · ONBV",
+        "caption": "Eu estava no deserto de Judá, numa terra seca, sem água."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_63": [
+      {
+        "id": "post-sl63-salmo-63",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Deserto de Judá · Madrugada",
+        "ref": "Sl 63.1–11 · ONBV",
+        "badge": "Salmos 63 · Salmo de Davi · Melhor que a Vida",
+        "image": "assets/media/sl_63/sl63_salmo_63_post.jpg",
+        "mediaHint": "Davi de pé sobre colinas áridas do deserto de Judá ao amanhecer, com as mãos erguidas para o céu rosado.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1231,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ó Deus, meu Deus, toda manhã eu o busco! A minha alma tem sede do Senhor nesta terra seca. "
+          },
+          {
+            "type": "term",
+            "key": "salmo63",
+            "value": "sentir o seu amor fiel e constante vale mais que a própria vida"
+          },
+          {
+            "type": "text",
+            "value": ". Na minha cama eu me lembro do Senhor; nas vigílias da noite penso em você."
+          }
+        ],
+        "verse": {
+          "id": "sl-63-1-11",
+          "ref": "Salmos 63.1–11",
+          "book": "sl",
+          "chapter": 63,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.63.NVI"
+        },
+        "contextNote": "O título diz que Davi escreveu o salmo quando estava no deserto de Judá.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl63-1",
+      "eraId": "sl_63",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 64",
+      "nextReelId": "reel-sl64-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_63/videos/sl63_salmo_63_reel.mp4",
+      "posterAsset": "assets/media/sl_63/sl63_salmo_63_post.jpg",
+      "mediaHint": "Davi de pé sobre colinas áridas do deserto de Judá ao amanhecer, com as mãos erguidas para o céu rosado.",
+      "durationLabel": "0:37",
+      "likes": 873,
+      "caption": "No deserto eu descobri: o amor de Deus vale mais que a própria vida.",
+      "subtitle": "“sentir o seu amor fiel e constante vale mais que a própria vida” — Sl 63.3",
+      "ref": "Sl 63.1–11 · ONBV",
+      "comments": []
+    }
+  ]
+}

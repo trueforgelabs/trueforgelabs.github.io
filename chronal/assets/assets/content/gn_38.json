@@ -1,0 +1,400 @@
+{
+  "characters": {
+    "tamar": {
+      "id": "tamar",
+      "name": "Tamar",
+      "handle": "@tamar",
+      "avatar": "assets/characters/tamar/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/tamar/sheet.jpg",
+      "status": "Coragem e justiça · Gn 38",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_38",
+      "bio": "Nora cananeia de Judá, deixada sem justiça nem futuro após ficar viúva duas vezes. Sua coragem expôs a hipocrisia de Judá, levou-o ao arrependimento e preservou a linhagem da promessa.",
+      "lineage": "Mãe de Perez e Zerá · Ancestral da linhagem real de Judá (Gn 38; Rt 4.12; Mt 1.3)"
+    },
+    "er": {
+      "id": "er",
+      "name": "Er",
+      "handle": "@er.juda",
+      "avatar": "assets/characters/er/avatar.jpg",
+      "sheetAsset": "assets/characters/er/sheet.jpg",
+      "status": "Primogênito de Judá · Gn 38",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "diedIn": "gn_38",
+      "era": "gn_38",
+      "bio": "Filho mais velho de Judá com a filha do cananeu Sua, casado com Tamar. Levou uma vida perversa aos olhos do Senhor e morreu jovem na terra de Canaã, sem deixar descendentes.",
+      "lineage": "Primogênito de Judá · Primeiro marido de Tamar (Gn 38.3–7; 46.12; 1 Cr 2.3)"
+    },
+    "ona": {
+      "id": "ona",
+      "name": "Onã",
+      "handle": "@ona.juda",
+      "avatar": "assets/characters/ona/avatar.jpg",
+      "sheetAsset": "assets/characters/ona/sheet.jpg",
+      "status": "Segundo filho de Judá · Gn 38",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "diedIn": "gn_38",
+      "era": "gn_38",
+      "bio": "Segundo filho de Judá com a filha de Sua. Depois da morte do irmão Er, recusou-se a dar descendência ao irmão por meio de Tamar, desagradou ao Senhor e morreu também em Canaã.",
+      "lineage": "Segundo filho de Judá · Cunhado de Tamar (Gn 38.4–10; 46.12; 1 Cr 2.3)"
+    },
+    "sela": {
+      "id": "sela",
+      "name": "Selá",
+      "handle": "@sela.juda",
+      "avatar": "assets/characters/sela/avatar.jpg",
+      "sheetAsset": "assets/characters/sela/sheet.jpg",
+      "status": "Terceiro filho de Judá · Gn 38",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_38",
+      "bio": "Terceiro filho de Judá com a filha de Sua, nascido em Quezibe. Prometido a Tamar quando ainda era menino, foi retido pelo pai por medo de perdê-lo como os irmãos; desceu ao Egito e originou o clã dos selanitas.",
+      "lineage": "Terceiro filho de Judá · Patriarca dos selanitas (Gn 38.5–26; 46.12; Nm 26.20)"
+    },
+    "perez": {
+      "id": "perez",
+      "name": "Perez",
+      "handle": "@perez.juda",
+      "avatar": "assets/characters/perez/avatar.jpg",
+      "sheetAsset": "assets/characters/perez/sheet.jpg",
+      "status": "Filho de Judá e Tamar · Gn 38",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_38",
+      "bio": "Filho gêmeo de Judá e Tamar. Ao nascer, passou à frente do irmão Zerá e recebeu um nome que significa “brecha”. Tornou-se pai de Hezrom e Hamul e ancestral da linhagem real de Davi.",
+      "lineage": "Filho de Judá e Tamar · Ancestral de Boaz, Davi e Jesus (Gn 38.29; Rt 4.18–22; Mt 1.3)"
+    },
+    "zera": {
+      "id": "zera",
+      "name": "Zerá",
+      "handle": "@zera.juda",
+      "avatar": "assets/characters/zera/avatar.jpg",
+      "sheetAsset": "assets/characters/zera/sheet.jpg",
+      "status": "Filho de Judá e Tamar · Gn 38",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_38",
+      "bio": "Irmão gêmeo de Perez, filho de Judá e Tamar. No parto, estendeu primeiro a mão e recebeu um fio vermelho no pulso antes de o irmão nascer à sua frente; originou o clã dos zeraítas em Judá.",
+      "lineage": "Filho de Judá e Tamar · Patriarca dos zeraítas (Gn 38.30; Nm 26.20; Js 7.1; Mt 1.3)"
+    },
+    "bate_sua": {
+      "id": "bate_sua",
+      "name": "Bate-Suá (filha de Sua)",
+      "handle": "@batesua.canaa",
+      "avatar": "assets/characters/bate_sua/avatar.jpg",
+      "sheetAsset": "assets/characters/bate_sua/sheet.jpg",
+      "status": "Esposa de Judá · Gn 38; 1 Cr 2",
+      "statusType": "active",
+      "lifecycle": "present",
+      "diedIn": "gn_38",
+      "era": "gn_38",
+      "bio": "Mulher cananeia, filha de Sua, com quem Judá se casou em Adulão. Mãe de Er, Onã e Selá; morreu em Canaã antes de Judá viajar para Timna.",
+      "lineage": "Filha de Sua · Esposa de Judá · Mãe de Er, Onã e Selá (Gn 38.2–12; 1 Cr 2.3)"
+    }
+  },
+  "terms": {
+    "leiLevirato": {
+      "word": "dever de cunhado",
+      "characterId": "tamar",
+      "question": "Por que Tamar insistiu tanto em ter um filho pela família de Judá?",
+      "characterAnswer": "No mundo antigo, uma viúva sem filhos ficava sem proteção, sem herança e sem futuro. O dever do cunhado (levirato) existia para preservar o nome do falecido e amparar a viúva — mas Judá me mandou esperar na casa do meu pai sem nunca cumprir a promessa.",
+      "appNote": "A lei do levirato (mais tarde codificada em Deuteronômio 25.5–10) protegia viúvas vulneráveis. O erro de Judá foi culpar Tamar pela morte dos filhos perversos e retê-la no limbo social.",
+      "ref": "Gn 38.8–14 · ONBV"
+    },
+    "maisJustaQueEu": {
+      "word": "“Ela é mais justa do que eu”",
+      "characterId": "juda",
+      "question": "Por que essa confissão de Judá é o ponto de virada da vida dele?",
+      "characterAnswer": "Quando Tamar enviou de volta o meu selo, o meu cordão e o meu cajado dizendo “Examine de quem são”, minha hipocrisia caiu por terra diante de todos! Pela primeira vez na vida não escondi minha culpa — e esse quebrantamento começou a transformar o homem que havia vendido José no homem que depois se ofereceria como escravo para salvar Benjamim!",
+      "appNote": "A expressão “examine de quem são” em Gn 38.25 usa o exato mesmo verbo hebraico (*haker-na*) que os irmãos usaram com Jacó em Gn 37.32 (“examine se é a túnica do seu filho”)! Judá colhe sua própria mentira — e enfim se arrepende de verdade.",
+      "ref": "Gn 38.24–26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_38",
+      "title": "Judá e Tamar · Quebrantamento e Redenção",
+      "ref": "Gn 38.1–30",
+      "state": "playable",
+      "description": "Enquanto José segue para o Egito, Judá afasta-se dos irmãos e afunda em hipocrisia — até que a coragem de Tamar o leva a confessar sua culpa e inicia sua transformação.",
+      "avatars": [
+        "juda",
+        "tamar",
+        "er",
+        "ona",
+        "sela",
+        "perez",
+        "zera",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_38": [
+      {
+        "id": "st-gn38-1",
+        "characterId": "tamar",
+        "time": "Adulão · Anos de espera injusta",
+        "image": "assets/media/gn_38/gn38_tamar_penhor_post.jpg",
+        "mediaHint": "Interior sereno e digno à meia-luz: Tamar (aparência canônica) guardando com firmeza o selo cilíndrico, o cordão e o cajado entalhado de Judá — as provas irrefutáveis que revelarão a verdade.",
+        "ref": "Gn 38.11–18 · ONBV",
+        "caption": "Judá me mandou esperar como viúva na casa do meu pai enquanto Selá crescia — mas Selá virou homem e ele nunca cumpriu a palavra. Guardei seu selo, seu cordão e seu cajado."
+      },
+      {
+        "id": "st-gn38-2",
+        "characterId": "juda",
+        "time": "Adulão · “Ela é mais justa do que eu”",
+        "image": "assets/media/gn_38/gn38_confissao_juda_post.jpg",
+        "mediaHint": "Pátio público de Adulão sob luz dramática: Judá (aparência canônica) paralisado de choque e arrependimento ao reconhecer seu próprio selo, cordão e cajado trazidos diante de Tamar (aparência canônica, serena e íntegra).",
+        "ref": "Gn 38.24–26 · ONBV",
+        "caption": "Ia condenar minha nora com severidade hipócrita, até reconhecer meu próprio selo e cajado. Diante de todos confessei a verdade: “Ela é mais justa do que eu.”"
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_38": [
+      {
+        "id": "post-gn38-afastamento-juda",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Adulão · Longe da família",
+        "ref": "Gn 38.1–19 · ONBV",
+        "badge": "Gênesis 38 · Parte 1/3 · Promessa quebrada",
+        "image": "assets/media/gn_38/gn38_tamar_penhor_post.jpg",
+        "mediaHint": "Mesa de madeira simples iluminada por luz lateral suave mostrando o selo pessoal, o cordão e o cajado de Judá diante de Tamar (aparência canônica) com expressão decidida e digna.",
+        "featuredCharacters": [
+          "juda",
+          "tamar",
+          "er",
+          "ona",
+          "sela"
+        ],
+        "likes": 474,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de vender José, "
+          },
+          {
+            "type": "mention",
+            "characterId": "juda",
+            "value": "@juda"
+          },
+          {
+            "type": "text",
+            "value": " afastou-se dos irmãos e foi morar perto de Adulão. Quando seus dois filhos mais velhos, "
+          },
+          {
+            "type": "mention",
+            "characterId": "er",
+            "value": "@er.juda"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "ona",
+            "value": "@ona.juda"
+          },
+          {
+            "type": "text",
+            "value": ", morreram por sua maldade, ele recusou a "
+          },
+          {
+            "type": "mention",
+            "characterId": "tamar",
+            "value": "@tamar"
+          },
+          {
+            "type": "text",
+            "value": " o "
+          },
+          {
+            "type": "term",
+            "key": "leiLevirato",
+            "value": "dever de cunhado"
+          },
+          {
+            "type": "text",
+            "value": " prometido com "
+          },
+          {
+            "type": "mention",
+            "characterId": "sela",
+            "value": "@sela.juda"
+          },
+          {
+            "type": "text",
+            "value": ". Desamparada, Tamar recorreu a uma medida extrema no caminho de Timna — e guardou como garantia o selo, o cordão e o cajado de Judá."
+          }
+        ],
+        "verse": {
+          "id": "gn-38-1-19",
+          "ref": "Gênesis 38.1–19",
+          "book": "gn",
+          "chapter": 38,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.38.NVI"
+        },
+        "contextNote": "Por que Gênesis 38 aparece bem no meio da história de José? Porque contrasta a degradação moral de Judá em Canaã com a integridade de José no Egito (Gn 39) — e prepara o arrependimento que fará de Judá o verdadeiro líder dos irmãos em Gn 44!",
+        "comments": []
+      },
+      {
+        "id": "post-gn38-confissao-juda",
+        "type": "image",
+        "characterId": "juda",
+        "time": "Adulão · A verdade revelada",
+        "ref": "Gn 38.20–26 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · “Examine de quem são”",
+        "image": "assets/media/gn_38/gn38_confissao_juda_post.jpg",
+        "mediaHint": "Pátio público de Adulão: Tamar (aparência canônica) erguida com serenidade enquanto um mensageiro estende o selo, o cordão e o cajado a Judá (aparência canônica), cujo rosto se transforma da ira severa para profundo quebrantamento.",
+        "featuredCharacters": [
+          "juda",
+          "tamar"
+        ],
+        "likes": 635,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Por anos escondi a culpa do que fiz com José. Hoje, diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "tamar",
+            "value": "@tamar"
+          },
+          {
+            "type": "text",
+            "value": ", minha hipocrisia desmoronou diante de todos e só pude dizer a verdade: "
+          },
+          {
+            "type": "term",
+            "key": "maisJustaQueEu",
+            "value": "“Ela é mais justa do que eu”"
+          },
+          {
+            "type": "text",
+            "value": ". Nunca mais fui o mesmo homem."
+          }
+        ],
+        "verse": {
+          "id": "gn-38-20-26",
+          "ref": "Gênesis 38.20–26",
+          "book": "gn",
+          "chapter": 38,
+          "fromVerse": 20,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.38.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare no poder redentor desse instante: Judá para de culpar os outros, assume publicamente seu erro e inicia o processo de mudança que salvará sua família no Egito!",
+        "comments": [
+          {
+            "characterId": "juda",
+            "role": "Julgamento implacável (Gn 38.24)",
+            "text": "Minha nora Tamar está grávida?! Tragam-na para fora agora mesmo para ser julgada pelo fogo!",
+            "replies": [
+              {
+                "characterId": "tamar",
+                "role": "O espelho da verdade (Gn 38.25)",
+                "text": "Estou grávida do homem a quem pertencem estes objetos. Examine, por favor, de quem são este selo, este cordão e este cajado."
+              },
+              {
+                "characterId": "juda",
+                "role": "Arrependimento público (Gn 38.26)",
+                "text": "São meus... Parem tudo! Ela é mais justa do que eu, porque falhei com ela e não lhe dei o meu filho Selá!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn38-nascimento-perez",
+        "type": "image",
+        "characterId": "tamar",
+        "time": "Adulão · Gêmeos da graça",
+        "ref": "Gn 38.27–30 · ONBV",
+        "badge": "Gênesis 38 · Parte 3/3 · Perez e Zerá",
+        "image": "assets/media/gn_38/gn38_perez_zera_post.jpg",
+        "mediaHint": "Interior calmo e iluminado por luz dourada matinal: Tamar (aparência canônica) segurando serenamente os recém-nascidos gêmeos Perez e Zerá, com um fino fio escarlate amarrado no pulso de Zerá.",
+        "featuredCharacters": [
+          "tamar",
+          "juda",
+          "perez",
+          "zera"
+        ],
+        "likes": 548,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Desta história marcada por dor e imperfeição nasceram hoje os meus gêmeos — "
+          },
+          {
+            "type": "mention",
+            "characterId": "perez",
+            "value": "@perez.juda"
+          },
+          {
+            "type": "text",
+            "value": " (“o que rompe”) e "
+          },
+          {
+            "type": "mention",
+            "characterId": "zera",
+            "value": "@zera.juda"
+          },
+          {
+            "type": "text",
+            "value": ". A graça de Deus não apaga as feridas, mas escreve esperança sobre a linhagem que hoje carrego com "
+          },
+          {
+            "type": "mention",
+            "characterId": "juda",
+            "value": "@juda"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "gn-38-27-30",
+          "ref": "Gênesis 38.27–30",
+          "book": "gn",
+          "chapter": 38,
+          "fromVerse": 27,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.38.NVI"
+        },
+        "contextNote": "O Evangelho de Mateus (Mt 1.3) faz questão de incluir o nome de Tamar na genealogia de Jesus — lembrando que a graça de Deus redime estrangeiros, injustiçados e pecadores arrependidos. Séculos depois, é exatamente pela linhagem de Judá e Tamar através de Perez que virão Boaz, o rei Davi e o Messias (Rt 4.18–22; Mt 1.3).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn38-1",
+      "eraId": "gn_38",
+      "seriesTitle": "Judá e Tamar · O Espelho da Verdade",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn38-1",
+      "characterId": "juda",
+      "videoAsset": "assets/media/gn_38/videos/gn38_confissao_juda.mp4",
+      "posterAsset": "assets/media/gn_38/gn38_confissao_juda_post.jpg",
+      "mediaHint": "Vídeo animado: foco no selo, cordão e cajado revelados diante de Judá, marcando o momento em que a hipocrisia dá lugar ao arrependimento verdadeiro.",
+      "durationLabel": "0:12",
+      "likes": 510,
+      "caption": "Quando Tamar expôs o meu selo e o meu cajado diante de todos, eu me quebrantei — e naquele dia comecei a me tornar outro homem.",
+      "subtitle": "“Ela é mais justa do que eu.” — Gn 38.26",
+      "ref": "Gn 38.24–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

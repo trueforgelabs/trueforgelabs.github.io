@@ -1,0 +1,385 @@
+{
+  "characters": {
+    "jose": {
+      "id": "jose",
+      "name": "José",
+      "handle": "@jose.sonhador",
+      "avatar": "assets/characters/jose/avatar.jpg",
+      "avatarsFrom": {
+        "gn_39": "assets/characters/jose/avatar_28.jpg",
+        "gn_41": "assets/characters/jose/avatar_30.jpg"
+      },
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/jose/sheet.jpg",
+      "status": "Filho de Raquel · Gn 30; 37–50",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_30",
+      "bio": "Primogênito de Raquel e filho amado de Jacó. Seu nome significa “que Ele acrescente”. De jovem sonhador vendido como escravo pelos irmãos, tornará a sabedoria de Deus visível no Egito.",
+      "lineage": "Filho de Jacó e Raquel · Pai de Manassés e Efraim (Gn 30.22–50.26)"
+    },
+    "bila": {
+      "id": "bila",
+      "name": "Bila",
+      "handle": "@bila.jaco",
+      "avatar": "assets/characters/bila/avatar.jpg",
+      "sheetAsset": "assets/characters/bila/sheet.jpg",
+      "status": "Serva de Raquel · Gn 30",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_30",
+      "bio": "Serva de Raquel dada por esposa a Jacó em Padã-Arã. Mãe de Dã e Naftali, dois dos doze patriarcas das tribos de Israel.",
+      "lineage": "Serva de Raquel · Concubina de Jacó · Mãe de Dã e Naftali (Gn 29.29; 30.3–8)"
+    },
+    "zilpa": {
+      "id": "zilpa",
+      "name": "Zilpa",
+      "handle": "@zilpa.jaco",
+      "avatar": "assets/characters/zilpa/avatar.jpg",
+      "sheetAsset": "assets/characters/zilpa/sheet.jpg",
+      "status": "Serva de Lia · Gn 30",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_30",
+      "bio": "Serva de Lia dada por esposa a Jacó em Padã-Arã. Mãe de Gade e Aser, dois dos doze patriarcas das tribos de Israel.",
+      "lineage": "Serva de Lia · Concubina de Jacó · Mãe de Gade e Aser (Gn 29.24; 30.9–13)"
+    },
+    "da": {
+      "id": "da",
+      "name": "Dã",
+      "handle": "@da.israel",
+      "avatar": "assets/characters/da/avatar.jpg",
+      "sheetAsset": "assets/characters/da/sheet.jpg",
+      "status": "Quinto filho de Jacó · Gn 30; 49",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_30",
+      "bio": "Filho de Jacó e Bila. Seu nome lembra que Deus fez justiça à sua mãe; tornou-se patriarca da tribo de Dã, de onde vieram Aoliabe e Sansão.",
+      "lineage": "Filho de Jacó e Bila · Patriarca da tribo de Dã (Gn 30.6; 49.16–17)"
+    },
+    "naftali": {
+      "id": "naftali",
+      "name": "Naftali",
+      "handle": "@naftali.israel",
+      "avatar": "assets/characters/naftali/avatar.jpg",
+      "sheetAsset": "assets/characters/naftali/sheet.jpg",
+      "status": "Sexto filho de Jacó · Gn 30; 49",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_30",
+      "bio": "Segundo filho de Jacó e Bila. Patriarca da tribo de Naftali, estabelecida nas terras férteis ao norte da Galileia.",
+      "lineage": "Filho de Jacó e Bila · Patriarca da tribo de Naftali (Gn 30.8; 49.21)"
+    },
+    "gade": {
+      "id": "gade",
+      "name": "Gade",
+      "handle": "@gade.israel",
+      "avatar": "assets/characters/gade/avatar.jpg",
+      "sheetAsset": "assets/characters/gade/sheet.jpg",
+      "status": "Sétimo filho de Jacó · Gn 30; 49",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_30",
+      "bio": "Filho de Jacó e Zilpa. Seu nome expressa boa fortuna; tornou-se patriarca da tribo guerreira de Gade, a leste do Jordão.",
+      "lineage": "Filho de Jacó e Zilpa · Patriarca da tribo de Gade (Gn 30.11; 49.19)"
+    },
+    "aser": {
+      "id": "aser",
+      "name": "Aser",
+      "handle": "@aser.israel",
+      "avatar": "assets/characters/aser/avatar.jpg",
+      "sheetAsset": "assets/characters/aser/sheet.jpg",
+      "status": "Oitavo filho de Jacó · Gn 30; 49",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_30",
+      "bio": "Segundo filho de Jacó e Zilpa. Seu nome significa feliz; tornou-se patriarca da tribo de Aser, abençoada com terras ricas no litoral norte.",
+      "lineage": "Filho de Jacó e Zilpa · Patriarca da tribo de Aser (Gn 30.13; 49.20)"
+    },
+    "issacar": {
+      "id": "issacar",
+      "name": "Issacar",
+      "handle": "@issacar.israel",
+      "avatar": "assets/characters/issacar/avatar.jpg",
+      "sheetAsset": "assets/characters/issacar/sheet.jpg",
+      "status": "Nono filho de Jacó · Gn 30; 49",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_30",
+      "bio": "Quinto filho de Jacó com Lia. Patriarca da tribo de Issacar, conhecida mais tarde por homens que discerniam os tempos.",
+      "lineage": "Filho de Jacó e Lia · Patriarca da tribo de Issacar (Gn 30.18; 49.14–15)"
+    },
+    "zebulom": {
+      "id": "zebulom",
+      "name": "Zebulom",
+      "handle": "@zebulom.israel",
+      "avatar": "assets/characters/zebulom/avatar.jpg",
+      "sheetAsset": "assets/characters/zebulom/sheet.jpg",
+      "status": "Décimo filho de Jacó · Gn 30; 49",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_30",
+      "bio": "Sexto filho de Jacó com Lia. Patriarca da tribo de Zebulom, estabelecida na região da Galileia.",
+      "lineage": "Filho de Jacó e Lia · Patriarca da tribo de Zebulom (Gn 30.20; 49.13)"
+    }
+  },
+  "terms": {
+    "nomeJose": {
+      "word": "José",
+      "characterId": "raquel",
+      "question": "O que significa o nome José que Raquel escolheu?",
+      "characterAnswer": "Significa ao mesmo tempo “Deus tirou a minha humilhação” e “que o Senhor me acrescente ainda outro filho”! Depois de tantos anos de lágrimas, segurar esse menino nos braços foi a resposta mais doce de Deus.",
+      "appNote": "Em hebraico, o nome “Yosef” faz um jogo de sons entre “asaf” (remover a vergonha) e “yasaf” (acrescentar) — antecipando profeticamente o nascimento de Benjamim em Gn 35.",
+      "ref": "Gn 30.22–24 · ONBV"
+    },
+    "rebanhosMalhados": {
+      "word": "rebanhos salpicados e malhados",
+      "characterId": "jaco",
+      "question": "As varas descascadas de Jacó tinham algum poder mágico sobre as ovelhas?",
+      "characterAnswer": "Entre os pastores havia esse costume antigo, mas eu sei muito bem a verdade no fundo do meu coração: não foram varas descascadas, e sim o próprio Deus quem tirou a riqueza de Labão — que tentou me trapacear escondendo os animais — e multiplicou meu rebanho para me fazer justiça!",
+      "appNote": "Em Gn 31.9–12 Jacó explica explicitamente que não foram as varas, mas a intervenção direta de Deus (mostrada em sonho) que multiplicou o rebanho salpicado e listrado apesar das trapaças de Labão.",
+      "ref": "Gn 30.31–43 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_30",
+      "title": "Os Filhos de Jacó e o Nascimento de José",
+      "ref": "Gn 30.1–43",
+      "state": "playable",
+      "description": "Em meio à dolorosa disputa entre Raquel e Lia nascem os pais das tribos de Israel; Deus se lembra de Raquel e nasce José, enquanto os rebanhos de Jacó prosperam.",
+      "avatars": [
+        "raquel",
+        "lia",
+        "jaco",
+        "jose",
+        "labao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_30": [
+      {
+        "id": "st-gn30-1",
+        "characterId": "raquel",
+        "time": "Harã · Enfim, José!",
+        "image": "assets/media/gn_30/gn30_nascimento_jose_post.jpg",
+        "mediaHint": "Tenda luminosa em Harã: Raquel (aparência canônica) chorando de pura alegria com o bebê José nos braços enquanto Jacó (aparência canônica) sorri profundamente emocionado ao lado.",
+        "ref": "Gn 30.22–24 · ONBV",
+        "caption": "Deus se lembrou de mim, ouviu a minha oração e abriu o meu ventre! Nasceu José — o Senhor tirou a minha tristeza!"
+      },
+      {
+        "id": "st-gn30-2",
+        "characterId": "jaco",
+        "time": "Pastagens de Harã · Rebanho multiplicado",
+        "image": "assets/media/gn_30/gn30_rebanhos_malhados_post.jpg",
+        "mediaHint": "Pastagens verdes de Padã-Arã junto a um bebedouro de pedra: Jacó (aparência canônica) cuidando de um grande rebanho de cabras malhadas e ovelhas escuras fortes sob o sol da tarde.",
+        "ref": "Gn 30.25–43 · ONBV",
+        "caption": "Labão tentou me deixar de mãos vazias escondendo os animais malhados a três dias de distância — mas Deus multiplicou o meu rebanho de modo extraordinário."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_30": [
+      {
+        "id": "post-gn30-rivalidade-tribos",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Harã · Uma casa grande e ferida",
+        "ref": "Gn 30.1–21 · ONBV",
+        "badge": "Gênesis 30 · Parte 1/3 · Rivalidade entre irmãs",
+        "image": "assets/media/gn_30/gn30_familia_hara_post.jpg",
+        "mediaHint": "Acampamento movimentado de tendas em Harã ao entardecer: Lia e Raquel (aparências canônicas) em extremos opostos olhando com tensão enquanto várias crianças brincam entre os rebanhos ao redor de Jacó.",
+        "featuredCharacters": [
+          "raquel",
+          "lia",
+          "jaco"
+        ],
+        "likes": 532,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A poligamia imposta por "
+          },
+          {
+            "type": "mention",
+            "characterId": "labao",
+            "value": "@labao.hara"
+          },
+          {
+            "type": "text",
+            "value": " transformou a tenda de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " em campo de competição dolorosa entre "
+          },
+          {
+            "type": "mention",
+            "characterId": "raquel",
+            "value": "@raquel"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "lia",
+            "value": "@lia"
+          },
+          {
+            "type": "text",
+            "value": ". Por meio de Bila, Zilpa e da própria Lia, nasceram Dã, Naftali, Gade, Aser, Issacar, Zebulom e a menina Diná."
+          }
+        ],
+        "verse": {
+          "id": "gn-30-1-21",
+          "ref": "Gênesis 30.1–21",
+          "book": "gn",
+          "chapter": 30,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.30.NVI"
+        },
+        "contextNote": "Gênesis nunca idealiza a família dos patriarcas: expõe com realismo as feridas do ciúme e da poligamia — e mostra que, mesmo em meio à bagunça humana, Deus tece a história das doze tribos de Israel.",
+        "comments": []
+      },
+      {
+        "id": "post-gn30-nascimento-jose",
+        "type": "image",
+        "characterId": "raquel",
+        "time": "Harã · Oração enfim ouvida",
+        "ref": "Gn 30.22–24 · ONBV",
+        "badge": "Gênesis 30 · Parte 2/3 · Nasce José",
+        "image": "assets/media/gn_30/gn30_nascimento_jose_post.jpg",
+        "mediaHint": "Cena radiante de ternura: Raquel (aparência canônica) sorrindo entre lágrimas de gratidão segurando o recém-nascido José nos braços sob a luz dourada que entra na tenda, com Jacó ajoelhado ao lado.",
+        "featuredCharacters": [
+          "raquel",
+          "jaco",
+          "jose"
+        ],
+        "likes": 948,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de anos de lágrimas e espera, Deus se lembrou de mim, ouviu minha oração e me deu um filho! Dei a ele o nome de "
+          },
+          {
+            "type": "term",
+            "key": "nomeJose",
+            "value": "José"
+          },
+          {
+            "type": "text",
+            "value": " — pois Deus tirou a minha humilhação, e ainda peço em fé que o Senhor me acrescente outro filho."
+          }
+        ],
+        "verse": {
+          "id": "gn-30-22-24",
+          "ref": "Gênesis 30.22–24",
+          "book": "gn",
+          "chapter": 30,
+          "fromVerse": 22,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.30.NVI"
+        },
+        "contextNote": "A frase “Deus se lembrou de Raquel” ecoa “Deus se lembrou de Noé” (Gn 8.1) e “Deus se lembrou de Abraão” (Gn 19.29): na Bíblia, “lembrar” significa entrar em ação fiel para cumprir promessas.",
+        "comments": []
+      },
+      {
+        "id": "post-gn30-acordo-rebanhos",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Pastagens de Harã · Salário e astúcia",
+        "ref": "Gn 30.25–43 · ONBV",
+        "badge": "Diálogo · Parte 3/3 · O salário de Jacó",
+        "image": "assets/media/gn_30/gn30_rebanhos_malhados_post.jpg",
+        "mediaHint": "Pastagem ampla em Padã-Arã: Jacó (aparência canônica) negociando com Labão (aparência canônica) diante de centenas de ovelhas e cabras malhadas e listradas bebendo nos tanques de pedra.",
+        "featuredCharacters": [
+          "jaco",
+          "labao"
+        ],
+        "likes": 624,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No mesmo dia do acordo, "
+          },
+          {
+            "type": "mention",
+            "characterId": "labao",
+            "value": "@labao.hara"
+          },
+          {
+            "type": "text",
+            "value": " tirou sorrateiramente todos os animais malhados para três dias de viagem. Mesmo assim, com os "
+          },
+          {
+            "type": "term",
+            "key": "rebanhosMalhados",
+            "value": "rebanhos salpicados e malhados"
+          },
+          {
+            "type": "text",
+            "value": ", Deus me fez prosperar enormemente em ovelhas, camelos e servos."
+          }
+        ],
+        "verse": {
+          "id": "gn-30-25-43",
+          "ref": "Gênesis 30.25–43",
+          "book": "gn",
+          "chapter": 30,
+          "fromVerse": 25,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.30.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Depois de catorze anos explorado por Labão, Jacó enfim conquista independência econômica — mas o sucesso acenderá a inveja dos filhos de Labão em Gn 31.",
+        "comments": [
+          {
+            "characterId": "jaco",
+            "role": "Pedido de partida (Gn 30.25–26)",
+            "text": "Agora que José nasceu, deixe-me partir de volta para a minha terra com minhas esposas e meus filhos! Você sabe bem como o servi com fidelidade.",
+            "replies": [
+              {
+                "characterId": "labao",
+                "role": "Tentativa de retenção (Gn 30.27–28)",
+                "text": "Fique comigo, Jacó! Percebi que o Senhor me abençoou por sua causa. Diga qual salário você quer, e eu lhe pagarei."
+              },
+              {
+                "characterId": "jaco",
+                "role": "A proposta dos malhados (Gn 30.31–33)",
+                "text": "Não precisa me dar nada agora: separe todos os animais salpicados, malhados e escuros. De hoje em diante, apenas os que nascerem assim serão o meu salário — assim minha honestidade ficará clara diante de todos!"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn30-1",
+      "eraId": "gn_30",
+      "seriesTitle": "Nascimento de José · Deus se Lembrou de Raquel",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn30-1",
+      "characterId": "raquel",
+      "videoAsset": "assets/media/gn_30/videos/gn30_nascimento_jose.mp4",
+      "posterAsset": "assets/media/gn_30/gn30_nascimento_jose_post.jpg",
+      "mediaHint": "Vídeo animado: luz serena entrando na tenda de Raquel enquanto ela embala o pequeno José — o menino que um dia salvará toda a família da fome.",
+      "durationLabel": "0:12",
+      "likes": 875,
+      "caption": "Após tantos anos de lágrimas, Deus finalmente me ouviu e colocou nos meus braços o meu filho José!",
+      "subtitle": "“Deus se lembrou de Raquel, ouviu a sua oração e abriu o seu ventre.” — Gn 30.22",
+      "ref": "Gn 30.22–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

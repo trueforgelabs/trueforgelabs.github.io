@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo5": {
+      "word": "De manhã faço a minha oração e fico esperando a sua resposta",
+      "characterId": "davi",
+      "question": "Por que orar de manhã?",
+      "characterAnswer": "Porque é o primeiro passo do dia. Eu entrego a Deus o que vou viver antes de começar. Depois, fico atento esperando a resposta dele.",
+      "appNote": "O título indica acompanhamento de flautas. O salmo opõe a casa de Deus (5.7) às palavras dos maus (5.9), citadas por Paulo em Rm 3.13.",
+      "ref": "Sl 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_05",
+      "title": "Uma Oração da Manhã",
+      "ref": "Sl 5.1–12",
+      "state": "playable",
+      "description": "De manhã Davi apresenta a sua oração e espera a resposta. Deus não tem prazer no mal, e os arrogantes não ficam na sua presença. Pela grande bondade de Deus, Davi entra na sua casa e pede que ele o guie.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_05": [
+      {
+        "id": "st-sl05-1",
+        "characterId": "davi",
+        "time": "Bem Cedo pela Manhã",
+        "image": "assets/media/sl_05/sl05_salmo_5_post.jpg",
+        "mediaHint": "Davi ajoelhado ao amanhecer num terraço de pedra, com as mãos erguidas para o céu que começa a clarear.",
+        "ref": "Sl 5.1–12 · ONBV",
+        "caption": "Senhor, escute a oração que eu faço em silêncio, gemendo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_05": [
+      {
+        "id": "post-sl05-salmo-5",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Bem Cedo pela Manhã",
+        "ref": "Sl 5.1–12 · ONBV",
+        "badge": "Salmos 5 · Salmo de Davi · A Oração da Manhã",
+        "image": "assets/media/sl_05/sl05_salmo_5_post.jpg",
+        "mediaHint": "Davi ajoelhado ao amanhecer num terraço de pedra, com as mãos erguidas para o céu que começa a clarear.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Bem cedinho eu clamo ao Senhor. "
+          },
+          {
+            "type": "term",
+            "key": "salmo5",
+            "value": "De manhã faço a minha oração e fico esperando a sua resposta"
+          },
+          {
+            "type": "text",
+            "value": ". O Senhor não tem prazer no mal. Mas eu, pela sua grande bondade, entrarei na sua casa. Guie-me, Senhor, na sua justiça."
+          }
+        ],
+        "verse": {
+          "id": "sl-05-1-12",
+          "ref": "Salmos 5.1–12",
+          "book": "sl",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.5.NVI"
+        },
+        "contextNote": "Davi chama Deus de 'meu Rei e meu Deus' (Sl 5.2).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl05-1",
+      "eraId": "sl_05",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 6",
+      "nextReelId": "reel-sl06-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_05/videos/sl05_salmo_5_reel.mp4",
+      "posterAsset": "assets/media/sl_05/sl05_salmo_5_post.jpg",
+      "mediaHint": "Davi ajoelhado ao amanhecer num terraço de pedra, com as mãos erguidas para o céu que começa a clarear.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "De manhã eu faço a minha oração e fico esperando a resposta.",
+      "subtitle": "“De manhã faço a minha oração e fico esperando a sua resposta” — Sl 5.3",
+      "ref": "Sl 5.1–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

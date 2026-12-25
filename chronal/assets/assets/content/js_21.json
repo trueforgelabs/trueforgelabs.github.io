@@ -1,0 +1,132 @@
+{
+  "characters": {},
+  "terms": {
+    "nenhumaPromessaFalhou": {
+      "word": "nenhuma das boas promessas falhou",
+      "characterId": "levitas_arca",
+      "question": "Por que espalhar os levitas em 48 cidades por todo o país em vez de colocá-los todos num só lugar?",
+      "characterAnswer": "Porque a nossa missão é manter a chama da aliança acesa em cada canto de Israel! Estando presentes no meio de cada tribo, podemos ensinar a Lei, orientar as famílias e lembrar a todos que o Senhor cumpriu absolutamente tudo o que prometeu!",
+      "appNote": "Josué 21.43–45 é o clímax teológico da partilha da terra: o descanso concedido por Deus prova Sua fidelidade absoluta à promessa feita aos patriarcas.",
+      "ref": "Js 21.43–45 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_21",
+      "title": "As 48 Cidades dos Levitas e a Promessa Cumprida",
+      "ref": "Js 21.1–45",
+      "state": "playable",
+      "description": "Os líderes de Levi recebem 48 cidades com pastagens espalhadas por todas as tribos de Israel. O relato declara solenemente que nenhuma das boas promessas do Senhor falhou: todas se cumpriram.",
+      "avatars": [
+        "levitas_arca",
+        "eleazar",
+        "josue",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_21": [
+      {
+        "id": "st-js21-1",
+        "characterId": "levitas_arca",
+        "time": "Siló · 48 Cidades em Todo Israel",
+        "image": "assets/media/js_21/js21_promessa_cumprida_post.jpg",
+        "mediaHint": "Famílias levitas partindo de Siló com rolos da Lei para habitar nas 48 cidades espalhadas pelas colinas e vales de todo Israel sob um entardecer dourado.",
+        "ref": "Js 21.1–45 · ONBV",
+        "caption": "Recebemos quarenta e oito cidades espalhadas por todas as tribos de Israel, para que nenhuma família fique longe da Lei e da adoração! E hoje podemos declarar com toda verdade: nenhuma só das boas promessas do Senhor falhou — todas se cumpriram!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_21": [
+      {
+        "id": "post-js21-promessa-cumprida",
+        "type": "image",
+        "characterId": "levitas_arca",
+        "time": "Siló · 48 Cidades em Todo Israel",
+        "ref": "Js 21.1–45 · ONBV",
+        "badge": "Josué 21 · Cidades Levíticas · Nenhuma Promessa Falhou",
+        "image": "assets/media/js_21/js21_promessa_cumprida_post.jpg",
+        "mediaHint": "Famílias levitas partindo de Siló com rolos da Lei para habitar nas 48 cidades espalhadas pelas colinas e vales de todo Israel sob um entardecer dourado.",
+        "featuredCharacters": [
+          "levitas_arca",
+          "eleazar",
+          "josue"
+        ],
+        "likes": 1177,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Recebemos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " quarenta e oito cidades com pastagens no meio de todas as tribos! Olhando para tudo o que o Senhor fez por Israel, testemunhamos hoje: "
+          },
+          {
+            "type": "term",
+            "key": "nenhumaPromessaFalhou",
+            "value": "nenhuma das boas promessas falhou"
+          },
+          {
+            "type": "text",
+            "value": " — todas se cumpriram!"
+          }
+        ],
+        "verse": {
+          "id": "js-21-1-45",
+          "ref": "Josué 21.1–45",
+          "book": "js",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 45,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.21.NVI"
+        },
+        "contextNote": "As 48 cidades levíticas incluem as seis Cidades de Refúgio e distribuem o ensino da Torá por todo o território nacional.",
+        "comments": [
+          {
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
+            "text": "Cada cidade onde um levita habitar será um farol da Palavra do Senhor no meio das tribos!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js21-1",
+      "eraId": "js_21",
+      "seriesTitle": "Herança em Canaã · Todo Israel",
+      "nextLabel": "Ir para Js 22",
+      "nextReelId": "reel-js22-1",
+      "characterId": "levitas_arca",
+      "videoAsset": "assets/media/js_21/videos/js21_promessa_cumprida_reel.mp4",
+      "posterAsset": "assets/media/js_21/js21_promessa_cumprida_post.jpg",
+      "mediaHint": "Famílias levitas partindo de Siló com rolos da Lei para habitar nas 48 cidades espalhadas pelas colinas e vales de todo Israel sob um entardecer dourado.",
+      "durationLabel": "0:32",
+      "likes": 1179,
+      "caption": "Quarenta e oito cidades espalhadas por todo Israel — e um testemunho eterno: nem uma só das boas promessas do Senhor falhou!",
+      "subtitle": "“Nenhuma de todas as boas promessas que o Senhor tinha feito à casa de Israel falhou; todas se cumpriram.” — Js 21.45",
+      "ref": "Js 21.1–45 · ONBV",
+      "comments": []
+    }
+  ]
+}

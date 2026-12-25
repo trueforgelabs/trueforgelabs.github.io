@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "perversosVivos": {
+      "word": "Por que os perversos continuam vivos?",
+      "characterId": "jo",
+      "question": "Você estava dizendo que Deus é injusto?",
+      "characterAnswer": "Eu estava dizendo que a explicação dos meus amigos não batia com a vida. Eu também ficava perturbado com isso. Mas não podia fingir que todo sofredor é culpado e todo próspero é justo.",
+      "appNote": "A mesma pergunta aparece no Sl 73, em Jr 12.1 e em Hc 1.13. Jó 21 encerra a segunda rodada com uma refutação direta da tese dos amigos.",
+      "ref": "Jó 21.7–34 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_21",
+      "title": "Por que os Perversos Prosperam?",
+      "ref": "Jó 21.1–34",
+      "state": "playable",
+      "description": "Jó pede que os amigos o ouçam com atenção, isso já seria um consolo. Ele contesta a regra deles com fatos: muitos perversos vivem longamente, enriquecem, veem os filhos crescer e morrem em paz, mesmo dizendo a Deus que não querem conhecê-lo. Os consolos dos amigos são vazios.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_21": [
+      {
+        "id": "st-jo21-1",
+        "characterId": "jo",
+        "time": "Segunda Rodada · Jó Responde",
+        "image": "assets/media/jo_21/jo21_perversos_prosperam_post.jpg",
+        "mediaHint": "Um homem rico rindo num banquete com filhos dançando ao som de harpas, e Jó do lado de fora observando com perplexidade.",
+        "ref": "Jó 21.1–34 · ONBV",
+        "caption": "Ouçam bem o que eu digo. Isso é tudo o que eu peço como consolo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_21": [
+      {
+        "id": "post-jo21-perversos-prosperam",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Segunda Rodada · Jó Responde",
+        "ref": "Jó 21.1–34 · ONBV",
+        "badge": "Jó 21 · Uz · A Regra Não Funciona",
+        "image": "assets/media/jo_21/jo21_perversos_prosperam_post.jpg",
+        "mediaHint": "Um homem rico rindo num banquete com filhos dançando ao som de harpas, e Jó do lado de fora observando com perplexidade.",
+        "featuredCharacters": [
+          "jo",
+          "zofar"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "perversosVivos",
+            "value": "Por que os perversos continuam vivos?"
+          },
+          {
+            "type": "text",
+            "value": " Por que têm uma velhice cheia de riquezas? Os seus filhos dançam, eles se divertem com harpa e flauta. Eles dizem a Deus: quem é o Todo-poderoso, para que o adoremos? E morrem em paz. Como vocês podem me consolar com palavras vazias?"
+          }
+        ],
+        "verse": {
+          "id": "jo-21-1-34",
+          "ref": "Jó 21.1–34",
+          "book": "jo",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.21.NVI"
+        },
+        "contextNote": "Jó lembra que os viajantes também sabem que o perverso costuma escapar no dia da desgraça (Jó 21.29–30).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo21-1",
+      "eraId": "jo_21",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 22",
+      "nextReelId": "reel-jo22-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_21/videos/jo21_perversos_prosperam_reel.mp4",
+      "posterAsset": "assets/media/jo_21/jo21_perversos_prosperam_post.jpg",
+      "mediaHint": "Um homem rico rindo num banquete com filhos dançando ao som de harpas, e Jó do lado de fora observando com perplexidade.",
+      "durationLabel": "0:35",
+      "likes": 951,
+      "caption": "Eu pergunto: se só os culpados sofrem, por que os perversos continuam vivos e ricos?",
+      "subtitle": "“Por que os perversos continuam vivos?” — Jó 21.7",
+      "ref": "Jó 21.1–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

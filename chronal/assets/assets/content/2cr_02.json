@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "ceusDosCeus": {
+      "word": "nem os céus dos céus podem contê-lo",
+      "characterId": "salomao",
+      "question": "Se Deus não cabe no templo, por que construí-lo?",
+      "characterAnswer": "Não para prender Deus numa casa, mas para que o povo tivesse um lugar para encontrá-lo, orar e oferecer sacrifícios. O templo não diminui Deus; mostra que ele quis se aproximar de nós.",
+      "appNote": "Salomão repete a ideia na oração de dedicação (2 Cr 6.18). Estêvão cita o mesmo princípio em At 7.48–50.",
+      "ref": "2 Cr 2.5–6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_02",
+      "title": "Os Céus Não Podem Contê-lo",
+      "ref": "2 Cr 2.1–18",
+      "state": "playable",
+      "description": "Salomão decide construir um templo para o nome do Senhor e um palácio para si. Ele escreve a Hirão, rei de Tiro, pedindo madeira de cedro, cipreste e sândalo e um artesão habilidoso. Hirão envia Hirão-Abi, mestre em ouro, prata, bronze e tecidos. Salomão recruta os estrangeiros da terra para a obra.",
+      "avatars": [
+        "salomao",
+        "hirao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_02": [
+      {
+        "id": "st-2cr02-1",
+        "characterId": "salomao",
+        "time": "Palácio de Jerusalém · Carta a Tiro",
+        "image": "assets/media/2cr_02/2cr02_carta_a_hirao_post.jpg",
+        "mediaHint": "O rei Salomão ditando uma carta a um escriba, com a planta do templo aberta sobre a mesa e, pela janela, as montanhas do Líbano ao longe.",
+        "ref": "2 Cr 2.1–18 · ONBV",
+        "caption": "Escrevi a Hirão, rei de Tiro: mande-me madeira de cedro, como você mandou ao meu pai Davi."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_02": [
+      {
+        "id": "post-2cr02-carta-a-hirao",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Palácio de Jerusalém · Carta a Tiro",
+        "ref": "2 Cr 2.1–18 · ONBV",
+        "badge": "2 Crônicas 2 · Jerusalém · Uma Casa para o Nome do Senhor",
+        "image": "assets/media/2cr_02/2cr02_carta_a_hirao_post.jpg",
+        "mediaHint": "O rei Salomão ditando uma carta a um escriba, com a planta do templo aberta sobre a mesa e, pela janela, as montanhas do Líbano ao longe.",
+        "featuredCharacters": [
+          "salomao",
+          "hirao"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O templo que vou construir será grande, porque o nosso Deus é maior que todos os deuses. Mas quem pode construir uma casa para ele, se "
+          },
+          {
+            "type": "term",
+            "key": "ceusDosCeus",
+            "value": "nem os céus dos céus podem contê-lo"
+          },
+          {
+            "type": "text",
+            "value": "? Quem sou eu? Só posso fazer um lugar para queimar sacrifícios diante dele."
+          }
+        ],
+        "verse": {
+          "id": "2cr-02-1-18",
+          "ref": "2 Crônicas 2.1–18",
+          "book": "2cr",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.2.NVI"
+        },
+        "contextNote": "Hirão responde: porque o Senhor ama o seu povo, fez de você rei sobre ele (2 Cr 2.11).",
+        "comments": [
+          {
+            "characterId": "hirao",
+            "role": "Rei de Tiro",
+            "text": "Bendito seja o Senhor, o Deus de Israel, que deu ao rei Davi um filho sábio!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr02-1",
+      "eraId": "2cr_02",
+      "seriesTitle": "2 Crônicas · O Templo de Salomão",
+      "nextLabel": "Ir para 2 Cr 3",
+      "nextReelId": "reel-2cr03-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/2cr_02/videos/2cr02_carta_a_hirao_reel.mp4",
+      "posterAsset": "assets/media/2cr_02/2cr02_carta_a_hirao_post.jpg",
+      "mediaHint": "O rei Salomão ditando uma carta a um escriba, com a planta do templo aberta sobre a mesa e, pela janela, as montanhas do Líbano ao longe.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Quem pode construir uma casa para Deus, se nem os céus dos céus podem contê-lo?",
+      "subtitle": "“nem os céus, nem os céus dos céus seriam capazes de contê-lo” — 2 Cr 2.6",
+      "ref": "2 Cr 2.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

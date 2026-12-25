@@ -1,0 +1,131 @@
+{
+  "characters": {
+    "festo": {
+      "id": "festo",
+      "name": "Pórcio Festo",
+      "handle": "@porcio.festo",
+      "avatar": "assets/characters/festo/avatar.jpg",
+      "sheetAsset": "assets/characters/festo/sheet.jpg",
+      "status": "Para César irá",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_25",
+      "bio": "Assumi o governo no lugar de Félix e encontrei Paulo preso havia dois anos. Ele apelou para César. Para mim, aquele homem delirava de tanto estudar.",
+      "lineage": "Governador em Cesareia"
+    },
+    "agripa": {
+      "id": "agripa",
+      "name": "Rei Agripa",
+      "handle": "@rei.agripa",
+      "avatar": "assets/characters/agripa/avatar.jpg",
+      "sheetAsset": "assets/characters/agripa/sheet.jpg",
+      "status": "Em tão pouco tempo?",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_25",
+      "bio": "Rei que visitou Festo em Cesareia com Berenice. Ouvi a defesa de Paulo, que me perguntou se eu cria nos profetas. Saí dizendo que ele poderia estar livre.",
+      "lineage": "Rei"
+    }
+  },
+  "terms": {
+    "atos25": {
+      "word": "Eu apelo para César",
+      "characterId": "festo",
+      "question": "Qual era a acusação contra Paulo?",
+      "characterAnswer": "Eu esperava crimes graves e só encontrei uma divergência sobre a religião deles e sobre um certo Jesus, que morreu e que Paulo insiste que está vivo. Eu não sabia o que escrever ao imperador.",
+      "appNote": "Festo admitiu a Agripa que Paulo não tinha feito nada que merecesse a morte (25.25).",
+      "ref": "At 25 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_25",
+      "title": "Eu Apelo para César",
+      "ref": "At 25.1–27",
+      "state": "playable",
+      "description": "O novo governador Festo vai a Jerusalém, e os líderes pedem que Paulo seja levado para lá, planejando matá-lo no caminho. Em Cesareia, Paulo se defende: não fez nada contra a lei, o templo ou César. Quando Festo propõe julgá-lo em Jerusalém, Paulo apela para César. O rei Agripa e Berenice visitam Festo, que conta o caso: uma divergência sobre um certo Jesus, que morreu, e que Paulo insiste que está vivo. No dia seguinte, com grande pompa, Paulo é trazido diante deles.",
+      "avatars": [
+        "festo",
+        "paulo",
+        "agripa"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_25": [
+      {
+        "id": "st-at25-1",
+        "characterId": "festo",
+        "time": "No Tribunal de Cesareia",
+        "image": "assets/media/at_25/at25_atos_25_post.jpg",
+        "mediaHint": "Um governador romano sentado no tribunal, ouvindo um prisioneiro de pé que ergue a mão e declara o seu direito.",
+        "ref": "At 25.1–27 · ONBV",
+        "caption": "Eu herdei um prisioneiro sem acusação."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_25": [
+      {
+        "id": "post-at25-atos-25",
+        "type": "image",
+        "characterId": "festo",
+        "time": "No Tribunal de Cesareia",
+        "ref": "At 25.1–27 · ONBV",
+        "badge": "Atos 25 · Cesareia · O Apelo",
+        "image": "assets/media/at_25/at25_atos_25_post.jpg",
+        "mediaHint": "Um governador romano sentado no tribunal, ouvindo um prisioneiro de pé que ergue a mão e declara o seu direito.",
+        "featuredCharacters": [
+          "festo"
+        ],
+        "likes": 1025,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu queria agradar os judeus e propus julgar o caso em Jerusalém. O prisioneiro disse que era inocente e terminou: "
+          },
+          {
+            "type": "term",
+            "key": "atos25",
+            "value": "Eu apelo para César"
+          },
+          {
+            "type": "text",
+            "value": ". Eu decidi: para César irá."
+          }
+        ],
+        "verse": {
+          "id": "at-25-1-27",
+          "ref": "Atos 25.1–27",
+          "book": "at",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.25.NVI"
+        },
+        "contextNote": "Agripa e Berenice chegaram ao tribunal com grande pompa, acompanhados de oficiais e homens importantes da cidade (25.23).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at25-1",
+      "eraId": "at_25",
+      "seriesTitle": "Atos · A Caminho de Roma",
+      "nextLabel": "Ir para At 26",
+      "nextReelId": "reel-at26-1",
+      "characterId": "festo",
+      "videoAsset": "assets/media/at_25/videos/at25_atos_25_reel.mp4",
+      "posterAsset": "assets/media/at_25/at25_atos_25_post.jpg",
+      "mediaHint": "Um governador romano sentado no tribunal, ouvindo um prisioneiro de pé que ergue a mão e declara o seu direito.",
+      "durationLabel": "0:31",
+      "likes": 1115,
+      "caption": "Eu disse: Você apelou para César, e para César irá!",
+      "subtitle": "“um certo Jesus, que morreu, que Paulo insiste que está vivo” — At 25.19",
+      "ref": "At 25.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

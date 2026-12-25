@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo130": {
+      "word": "Do fundo da minha tristeza eu clamo ao Senhor",
+      "characterId": "criacao",
+      "question": "Como esperar como uma sentinela?",
+      "characterAnswer": "A sentinela sabe que a manhã vai chegar, só não sabe a hora exata. Ela espera acordada, olhando o horizonte. Assim o salmista espera a ação de Deus: com certeza e atenção.",
+      "appNote": "O Sl 130 é um dos sete salmos penitenciais. Martinho Lutero o transformou em hino, e ele inspirou o título De Profundis, usado por muitos autores.",
+      "ref": "Sl 130 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_130",
+      "title": "Das Profundezas",
+      "ref": "Sl 130.1–8",
+      "state": "playable",
+      "description": "Do fundo da angústia o salmista clama. Se Deus guardasse os pecados, ninguém escaparia, mas com ele há perdão. A alma espera pelo Senhor mais do que as sentinelas esperam pela manhã. Ele chama Israel a esperar no Senhor, que tem amor e grande redenção.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_130": [
+      {
+        "id": "st-sl130-1",
+        "characterId": "criacao",
+        "time": "Das Profundezas",
+        "image": "assets/media/sl_130/sl130_salmo_130_post.jpg",
+        "mediaHint": "Uma sentinela no alto da muralha de madrugada, olhando para o horizonte onde surge a primeira luz da manhã.",
+        "ref": "Sl 130.1–8 · ONBV",
+        "caption": "O salmista clama do fundo da sua tristeza."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_130": [
+      {
+        "id": "post-sl130-salmo-130",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Das Profundezas",
+        "ref": "Sl 130.1–8 · ONBV",
+        "badge": "Salmos 130 · Cântico de Peregrinação · Mais que as Sentinelas",
+        "image": "assets/media/sl_130/sl130_salmo_130_post.jpg",
+        "mediaHint": "Uma sentinela no alto da muralha de madrugada, olhando para o horizonte onde surge a primeira luz da manhã.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 710,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo130",
+            "value": "Do fundo da minha tristeza eu clamo ao Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". Se o Senhor guardasse cada pecado, quem escaparia? Mas com o Senhor há perdão. A alma espera pelo Senhor mais do que as sentinelas pela manhã. Israel, espere no Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "sl-130-1-8",
+          "ref": "Salmos 130.1–8",
+          "book": "sl",
+          "chapter": 130,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.130.NVI"
+        },
+        "contextNote": "O versículo 6 repete a imagem das sentinelas duas vezes (Sl 130.6).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl130-1",
+      "eraId": "sl_130",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 131",
+      "nextReelId": "reel-sl131-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_130/videos/sl130_salmo_130_reel.mp4",
+      "posterAsset": "assets/media/sl_130/sl130_salmo_130_post.jpg",
+      "mediaHint": "Uma sentinela no alto da muralha de madrugada, olhando para o horizonte onde surge a primeira luz da manhã.",
+      "durationLabel": "0:32",
+      "likes": 1220,
+      "caption": "Das profundezas o salmista espera o Senhor, mais que as sentinelas pela manhã.",
+      "subtitle": "“Do fundo da minha tristeza eu clamo ao Senhor” — Sl 130.1",
+      "ref": "Sl 130.1–8 · ONBV",
+      "comments": []
+    }
+  ]
+}

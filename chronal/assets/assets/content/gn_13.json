@@ -1,0 +1,314 @@
+{
+  "terms": {
+    "campinaJordao": {
+      "word": "campina do Jordão",
+      "characterId": "lo",
+      "question": "Por que Ló escolheu justamente a direção de Sodoma?",
+      "characterAnswer": "Antes da destruição, aquele vale era verdejante e regado como o jardim do Éden ou as margens do Nilo! Olhei primeiro para a riqueza dos pastos — e ignorei o caráter das cidades ali perto.",
+      "appNote": "A narrativa contrasta “olhar pela vista” (Ló levanta os olhos para a campina fértil, v. 10) com “olhar pela promessa” (Deus manda Abrão levantar os olhos para todas as direções, v. 14).",
+      "ref": "Gn 13.10–14 · ONBV"
+    },
+    "carvalhosManre": {
+      "word": "carvalhos de Manre",
+      "characterId": "abraao",
+      "question": "Por que os carvalhos de Manre, em Hebrom, viraram a casa de Abraão por tantos anos?",
+      "characterAnswer": "Sob a sombra daquelas grandes árvores em Hebrom armamos nossas tendas, levantamos um altar ao Senhor e fizemos amizade com vizinhos leais. Ali receberemos visitas que jamais esquecerei.",
+      "appNote": "Hebrom (a cerca de 30 km ao sul de Jerusalém) torna-se o centro de gravidade da história patriarcal em Gn 13, 14, 18 e 23 (onde Abraão comprará a caverna de Macpela).",
+      "ref": "Gn 13.18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_13",
+      "title": "Abrão, Ló e Manre",
+      "ref": "Gn 13.1–18",
+      "state": "playable",
+      "description": "Rebanhos grandes demais para a mesma terra, a generosidade de Abrão, a escolha perigosa de Ló perto de Sodoma e a promessa em Manre.",
+      "avatars": [
+        "abraao",
+        "lo",
+        "sara"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_13": [
+      {
+        "id": "st-gn13-1",
+        "characterId": "abraao",
+        "time": "Betel · De volta ao altar",
+        "image": "assets/media/gn_13/gn13_separacao_vale_post.jpg",
+        "mediaHint": "Abraão e Ló (aparências canônicas) no alto de uma colina em Betel observando o vale verdejante do Jordão a leste e as montanhas de Canaã a oeste.",
+        "ref": "Gn 13.4, 8–9 · ONBV",
+        "caption": "Voltei ao altar de Betel e abri mão do direito de escolher primeiro: se Ló for para a esquerda, eu vou para a direita."
+      },
+      {
+        "id": "st-gn13-2",
+        "characterId": "lo",
+        "time": "Vale do Jordão · Tendas rumo a Sodoma",
+        "image": "assets/media/gn_13/gn13_lo_sodoma_post.jpg",
+        "mediaHint": "Ló (aparência canônica) conduzindo seus rebanhos pela campina fértil do Jordão com as muralhas brilhantes e agitadas de Sodoma ao fundo.",
+        "ref": "Gn 13.10–12 · ONBV",
+        "caption": "Nunca vi pasto tão verde e bem irrigado quanto esta campina. Vou armando minhas tendas cada vez mais perto das cidades do vale."
+      },
+      {
+        "id": "st-gn13-3",
+        "characterId": "criacao",
+        "time": "Hebrom · Carvalhos de Manre",
+        "image": "assets/media/gn_13/gn13_promessa_manre_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) olhando o horizonte vasto de Canaã sob luz dourada enquanto ergue seu altar junto aos carvalhos de Manre em Hebrom.",
+        "ref": "Gn 13.14–18 · ONBV",
+        "caption": "Depois que Ló partiu, Deus renovou Sua promessa: norte, sul, leste e oeste — toda a terra que Abrão alcança com os olhos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_13": [
+      {
+        "id": "post-gn13-retorno-contenda",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Neguebe → Betel · Pastos disputados",
+        "ref": "Gn 13.1–7 · ONBV",
+        "badge": "Gênesis 13 · Parte 1/4 · Retorno ao altar",
+        "image": "assets/media/gn_13/gn13_rebanhos_betel_post.jpg",
+        "mediaHint": "Grandes rebanhos de ovelhas e gado dividindo os mesmos poços nas colinas de Betel enquanto pastores de Abraão e de Ló discutem com gestos tensos.",
+        "featuredCharacters": [
+          "abraao",
+          "lo"
+        ],
+        "likes": 412,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Saindo do Egito com grande riqueza em rebanhos, prata e ouro, "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " retorna ao primeiro altar em Betel para invocar o Senhor. Mas os bens dele e de "
+          },
+          {
+            "type": "mention",
+            "characterId": "lo",
+            "value": "@lo.sobrinho"
+          },
+          {
+            "type": "text",
+            "value": " cresceram tanto que a terra já não suporta ambos juntos — e irrompe contenda entre seus pastores."
+          }
+        ],
+        "verse": {
+          "id": "gn-13-1-7",
+          "ref": "Gênesis 13.1–7",
+          "book": "gn",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.13.NVI"
+        },
+        "contextNote": "O narrador faz questão de lembrar que “cananeus e ferezeus habitavam na terra” (v. 7) — os vizinhos estavam observando como a família que invocava o nome do Senhor resolvia seus conflitos.",
+        "comments": []
+      },
+      {
+        "id": "post-gn13-generosidade-escolha",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Colinas de Betel · A escolha de Ló",
+        "ref": "Gn 13.8–11 · ONBV",
+        "badge": "Diálogo · Parte 2/4 · Generosidade vs. ambição",
+        "image": "assets/media/gn_13/gn13_separacao_vale_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) abrindo os braços em gesto sereno e generoso no alto da colina enquanto Ló (aparência canônica) aponta encantado para o vale verde do Jordão a leste.",
+        "featuredCharacters": [
+          "abraao",
+          "lo"
+        ],
+        "likes": 546,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mesmo sendo o mais velho e o herdeiro da promessa, cedi a primeira escolha pela paz da nossa família. "
+          },
+          {
+            "type": "mention",
+            "characterId": "lo",
+            "value": "@lo.sobrinho"
+          },
+          {
+            "type": "text",
+            "value": " olhou para a "
+          },
+          {
+            "type": "term",
+            "key": "campinaJordao",
+            "value": "campina do Jordão"
+          },
+          {
+            "type": "text",
+            "value": " e partiu para o leste."
+          }
+        ],
+        "verse": {
+          "id": "gn-13-8-11",
+          "ref": "Gênesis 13.8–11",
+          "book": "gn",
+          "chapter": 13,
+          "fromVerse": 8,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.13.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare no alerta sutil: o texto diz que Ló partiu “para o leste” — em Gênesis (Caim em 4.16, Babel em 11.2), mover-se para o leste frequentemente prenuncia afastamento espiritual.",
+        "comments": [
+          {
+            "characterId": "abraao",
+            "role": "Paz acima do direito (Gn 13.8–9)",
+            "text": "Ló, não haja contenda entre mim e você, nem entre os nossos pastores, porque somos família. Toda a terra está diante de nós: escolha primeiro o caminho que quiser. Se você for para a esquerda, irei para a direita; se escolher a direita, seguirei para a esquerda.",
+            "replies": [
+              {
+                "characterId": "lo",
+                "role": "Os olhos no vale fértil (Gn 13.10–11)",
+                "text": "Olhe para o leste, tio! Toda a campina do Jordão é bem irrigada, verde como o próprio jardim do Senhor até Zoar. Eu escolho o vale do Jordão!"
+              }
+            ]
+          },
+          {
+            "characterId": "criacao",
+            "role": "Caminhos que se separam",
+            "text": "Sem hesitar ou oferecer o melhor ao tio mais velho, Ló tomou toda a campina do Jordão e partiu para o leste — separando-se de Abrão.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn13-tendas-sodoma",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Campina do Jordão · Perto de Sodoma",
+        "ref": "Gn 13.12–13 · ONBV",
+        "badge": "Gênesis 13 · Parte 3/4 · Aproximação perigosa",
+        "image": "assets/media/gn_13/gn13_lo_sodoma_post.jpg",
+        "mediaHint": "Tendas de Ló montadas cada vez mais próximas das torres e luzes agitadas de Sodoma ao crepúsculo, com nuvens densas anunciando tensão futura.",
+        "featuredCharacters": [
+          "lo"
+        ],
+        "likes": 432,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Enquanto "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " permanece nas colinas de Canaã, "
+          },
+          {
+            "type": "mention",
+            "characterId": "lo",
+            "value": "@lo.sobrinho"
+          },
+          {
+            "type": "text",
+            "value": " vai armando suas tendas cada vez mais perto de Sodoma — uma cidade cujos habitantes já eram profundamente perversos e pecadores diante do Senhor."
+          }
+        ],
+        "verse": {
+          "id": "gn-13-12-13",
+          "ref": "Gênesis 13.12–13",
+          "book": "gn",
+          "chapter": 13,
+          "fromVerse": 12,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.13.NVI"
+        },
+        "contextNote": "Observe a progressão lenta de Ló ao longo dos capítulos: em Gn 13.12 ele arma tendas *perto* de Sodoma; em Gn 14.12 já *mora dentro* de Sodoma; em Gn 19.1 já está sentado *à porta* (como autoridade/juiz da cidade).",
+        "comments": []
+      },
+      {
+        "id": "post-gn13-promessa-manre",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Hebrom · Carvalhos de Manre",
+        "ref": "Gn 13.14–18 · ONBV",
+        "badge": "Gênesis 13 · Parte 4/4 · Promessa renovada",
+        "image": "assets/media/gn_13/gn13_promessa_manre_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) contemplando o vasto horizonte de Canaã em todas as direções sob céu dourado, ao lado do altar recém-erguido sob os grandes carvalhos de Manre em Hebrom.",
+        "featuredCharacters": [
+          "abraao"
+        ],
+        "likes": 584,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Logo depois que Ló partiu com a parte aparentemente mais rica, o Senhor me disse: “Olhe para o norte, sul, leste e oeste — toda essa terra eu dou a você e a uma descendência incontável como o pó da terra!” Mudei minhas tendas para os "
+          },
+          {
+            "type": "term",
+            "key": "carvalhosManre",
+            "value": "carvalhos de Manre"
+          },
+          {
+            "type": "text",
+            "value": ", em Hebrom, e ergui ali mais um altar ao Senhor."
+          }
+        ],
+        "verse": {
+          "id": "gn-13-14-18",
+          "ref": "Gênesis 13.14–18",
+          "book": "gn",
+          "chapter": 13,
+          "fromVerse": 14,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.13.NVI"
+        },
+        "contextNote": "Abrão abriu mão de brigar por um pedaço de pasto — e Deus imediatamente confirmou para ele a terra inteira em todas as direções.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn13-1",
+      "eraId": "gn_13",
+      "seriesTitle": "Abrão e Ló · Parte 1/2 — Duas Escolhas",
+      "nextLabel": "Parte 2/2 — Promessa sob os Carvalhos de Manre",
+      "nextReelId": "reel-gn13-2",
+      "characterId": "lo",
+      "videoAsset": "assets/media/gn_13/videos/gn13_separacao_vale.mp4",
+      "posterAsset": "assets/media/gn_13/gn13_separacao_vale_post.jpg",
+      "mediaHint": "Vídeo animado: caravana de Ló descendo rumo à campina brilhante de Sodoma enquanto Abraão permanece sereno nas colinas de Canaã.",
+      "durationLabel": "0:12",
+      "likes": 470,
+      "caption": "Abrão escolhe a paz e a fé nas colinas; Ló escolhe o brilho do vale cada vez mais próximo de Sodoma.",
+      "subtitle": "“Não haja contenda entre mim e você... porque somos parentes.” — Gn 13.8",
+      "ref": "Gn 13.1–13 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn13-2",
+      "eraId": "gn_13",
+      "seriesTitle": "Abrão e Ló · Parte 2/2 — Horizonte de Manre",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn13-1",
+      "characterId": "abraao",
+      "videoAsset": "assets/media/gn_13/videos/gn13_promessa_manre.mp4",
+      "posterAsset": "assets/media/gn_13/gn13_promessa_manre_post.jpg",
+      "mediaHint": "Vídeo animado: câmera panorâmica girando sobre os vales verdes de Hebrom e os grandes carvalhos de Manre banhados pelo sol da tarde.",
+      "durationLabel": "0:12",
+      "likes": 530,
+      "caption": "Norte, sul, leste e oeste: sob os carvalhos de Manre, Deus amplia a promessa a quem confiou Nele.",
+      "subtitle": "“Toda a terra que você está vendo darei a você e à sua descendência.” — Gn 13.15",
+      "ref": "Gn 13.14–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

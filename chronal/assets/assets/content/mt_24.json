@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "mateus24": {
+      "word": "estejam vigiando, porque vocês não sabem em que dia o seu Senhor virá",
+      "characterId": "pedro",
+      "question": "Quando será o fim?",
+      "characterAnswer": "Eu queria uma data. Ele não deu. Disse que nem os anjos sabem, só o Pai. O que ele pediu foi que eu vivesse vigiando, pronto a qualquer hora.",
+      "appNote": "O templo foi destruído pelos romanos em 70 d.C. A abominação vem de Dn 9.27 e 11.31. O capítulo 24 abre o quinto grande discurso de Mateus.",
+      "ref": "Mt 24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_24",
+      "title": "Vigiem",
+      "ref": "Mt 24.1–51",
+      "state": "playable",
+      "description": "Saindo do templo, Jesus diz que não ficará pedra sobre pedra. No monte das Oliveiras, os discípulos perguntam quando isso acontecerá e qual o sinal da sua volta. Ele fala de falsos cristos, guerras, fome e perseguição, da abominação no lugar santo e da vinda do Filho do Homem sobre as nuvens. O céu e a terra passarão, mas as suas palavras não. Ninguém sabe o dia: vigiem.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_24": [
+      {
+        "id": "st-mt24-1",
+        "characterId": "pedro",
+        "time": "No Monte das Oliveiras",
+        "image": "assets/media/mt_24/mt24_mateus_24_post.jpg",
+        "mediaHint": "Discípulos sentados na encosta do monte das Oliveiras ao entardecer, olhando para o templo de Jerusalém brilhando do outro lado do vale.",
+        "ref": "Mt 24.1–51 · ONBV",
+        "caption": "Eu perguntei quando seria o fim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_24": [
+      {
+        "id": "post-mt24-mateus-24",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Monte das Oliveiras",
+        "ref": "Mt 24.1–51 · ONBV",
+        "badge": "Mateus 24 · Monte das Oliveiras · Sem Pedra sobre Pedra",
+        "image": "assets/media/mt_24/mt24_mateus_24_post.jpg",
+        "mediaHint": "Discípulos sentados na encosta do monte das Oliveiras ao entardecer, olhando para o templo de Jerusalém brilhando do outro lado do vale.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 988,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nós mostramos a ele as pedras enormes do templo. Ele disse que tudo cairia. Mais tarde, no monte, ele avisou: "
+          },
+          {
+            "type": "term",
+            "key": "mateus24",
+            "value": "estejam vigiando, porque vocês não sabem em que dia o seu Senhor virá"
+          }
+        ],
+        "verse": {
+          "id": "mt-24-1-51",
+          "ref": "Mateus 24.1–51",
+          "book": "mt",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 51,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.24.NVI"
+        },
+        "contextNote": "24.35 promete que as palavras de Jesus vão permanecer para sempre.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt24-1",
+      "eraId": "mt_24",
+      "seriesTitle": "Mateus · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Mt 25",
+      "nextReelId": "reel-mt25-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mt_24/videos/mt24_mateus_24_reel.mp4",
+      "posterAsset": "assets/media/mt_24/mt24_mateus_24_post.jpg",
+      "mediaHint": "Discípulos sentados na encosta do monte das Oliveiras ao entardecer, olhando para o templo de Jerusalém brilhando do outro lado do vale.",
+      "durationLabel": "0:30",
+      "likes": 1074,
+      "caption": "Eu ouvi: estejam vigiando, porque vocês não sabem em que dia o seu Senhor virá.",
+      "subtitle": "“Os céus e a terra passarão, porém as minhas palavras permanecerão para sempre” — Mt 24.35",
+      "ref": "Mt 24.1–51 · ONBV",
+      "comments": []
+    }
+  ]
+}

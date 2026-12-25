@@ -1,0 +1,117 @@
+{
+  "characters": {},
+  "terms": {
+    "seteLampadas": {
+      "word": "sete lâmpadas iluminando a frente do candelabro",
+      "characterId": "arao",
+      "question": "Por que o Senhor especificou a direção exata da luz das sete lâmpadas da Menorá?",
+      "characterAnswer": "Para que a luz do candelabro de ouro batido iluminasse diretamente o espaço à frente onde estava a mesa com os doze pães das tribos! A luz de Deus brilha continuamente sobre o seu povo dentro do santuário.",
+      "appNote": "Na consagração dos levitas (v. 5–26), os israelitas impuseram as mãos sobre eles (v. 10), reconhecendo que os levitas eram uma oferta viva de toda a nação a Deus — com serviço ativo dos 25 aos 50 anos e transição honrosa para mentoria após os 50 (v. 25–26)!",
+      "ref": "Nm 8.1–26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_08",
+      "title": "As Sete Lâmpadas e a Consagração dos Levitas",
+      "ref": "Nm 8.1–26",
+      "state": "playable",
+      "description": "Arão acende as sete lâmpadas do candelabro de ouro puro iluminando a frente do santuário, e toda a congregação impõe as mãos sobre os levitas dedicando-os ao serviço do Senhor.",
+      "avatars": [
+        "arao",
+        "moises",
+        "eleazar",
+        "itamar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_08": [
+      {
+        "id": "st-nm08-1",
+        "characterId": "arao",
+        "time": "Lugar Santo · Luz Contínua",
+        "image": "assets/media/nm_08/nm08_candelabro_levitas_post.jpg",
+        "mediaHint": "Arão acendendo as sete chamas douradas do candelabro de ouro batido dentro do Lugar Santo enquanto luz quente se espalha diante do véu.",
+        "ref": "Nm 8.1–4 · ONBV",
+        "caption": "As sete chamas da Menorá brilham diante do santuário — e os levitas foram consagrados hoje com a bênção de toda a congregação!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_08": [
+      {
+        "id": "post-nm08-menora-levitas",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Tabernáculo · Luz e Consagração",
+        "ref": "Nm 8.1–26 · ONBV",
+        "badge": "Números 8 · Capítulo completo · Serviço e aposentadoria digna",
+        "image": "assets/media/nm_08/nm08_candelabro_levitas_post.jpg",
+        "mediaHint": "Cena luminosa: no primeiro plano, o candelabro de ouro com sete chamas vivas; no pátio, os israelitas impondo as mãos em gratidão sobre os levitas purificados.",
+        "featuredCharacters": [
+          "arao",
+          "moises",
+          "eleazar",
+          "itamar"
+        ],
+        "likes": 662,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Acendi as "
+          },
+          {
+            "type": "term",
+            "key": "seteLampadas",
+            "value": "sete lâmpadas iluminando a frente do candelabro"
+          },
+          {
+            "type": "text",
+            "value": " de ouro puro batido, exatamente conforme o modelo que o Senhor mostrou a "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": ". Depois purificamos os levitas diante de toda a nação — e o Senhor cuidou até da velhice deles: aos cinquenta anos deixam o trabalho pesado para auxiliar os mais jovens como conselheiros!"
+          }
+        ],
+        "verse": {
+          "id": "nm-8-1-26",
+          "ref": "Números 8.1–26",
+          "book": "nm",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.8.NVI"
+        },
+        "contextNote": "A transição aos 50 anos (v. 25–26) é um dos primeiros exemplos de descanso honroso do trabalho físico pesado sem perder utilidade nem respeito na comunidade.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm08-1",
+      "eraId": "nm_08",
+      "seriesTitle": "Números 8 · As Sete Chamas de Ouro",
+      "nextLabel": "Próximo: A Segunda Páscoa e a Nuvem Guia",
+      "nextReelId": "reel-nm09-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/nm_08/videos/nm08_menora_reel.mp4",
+      "posterAsset": "assets/media/nm_08/nm08_candelabro_levitas_post.jpg",
+      "mediaHint": "Sete chamas acendendo uma a uma sobre o candelabro de ouro puro batido refletindo luz quente nas cortinas bordadas.",
+      "durationLabel": "0:27",
+      "likes": 615,
+      "caption": "Sete lâmpadas acesas diante do Senhor e uma tribo inteira separada para servir com alegria — da juventude à sabedoria dos anos.",
+      "subtitle": "“As sete lâmpadas iluminarão o espaço à frente do candelabro.” — Nm 8.2",
+      "ref": "Nm 8.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

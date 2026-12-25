@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "galatas6": {
+      "word": "Vejam as letras grandes que estou escrevendo!",
+      "characterId": "paulo",
+      "question": "O que são as cicatrizes de Jesus?",
+      "characterAnswer": "São as marcas que eu carrego no corpo por anunciar Cristo. Eu não preciso de outra marca, como a circuncisão. Elas mostram a quem eu pertenço.",
+      "appNote": "6.11 indica que Paulo escrevia o final das cartas com a própria mão.",
+      "ref": "Gl 6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gl_06",
+      "title": "As Cicatrizes de Jesus",
+      "ref": "Gl 6.1–18",
+      "state": "playable",
+      "description": "Restaurem com mansidão quem caiu e partilhem as dificuldades uns dos outros. Cada um colhe o que semeia: não se cansem de fazer o bem. Paulo escreve o final com letras grandes, de próprio punho: os que exigem a circuncisão querem se gloriar na carne, mas ele só se gloria na cruz de Cristo. O que vale é ser mudado numa pessoa nova. Ele carrega no corpo as cicatrizes de Jesus.",
+      "avatars": [
+        "paulo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gl_06": [
+      {
+        "id": "st-gl06-1",
+        "characterId": "paulo",
+        "time": "De Próprio Punho",
+        "image": "assets/media/gl_06/gl06_galatas_6_post.jpg",
+        "mediaHint": "Uma mão marcada de cicatrizes escrevendo letras grandes e tortas no fim de um rolo de papiro.",
+        "ref": "Gl 6.1–18 · ONBV",
+        "caption": "Eu escrevo com letras grandes."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gl_06": [
+      {
+        "id": "post-gl06-galatas-6",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "De Próprio Punho",
+        "ref": "Gl 6.1–18 · ONBV",
+        "badge": "Gálatas 6 · Galácia · A Cruz",
+        "image": "assets/media/gl_06/gl06_galatas_6_post.jpg",
+        "mediaHint": "Uma mão marcada de cicatrizes escrevendo letras grandes e tortas no fim de um rolo de papiro.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No fim, eu mesmo peguei a pena. "
+          },
+          {
+            "type": "term",
+            "key": "galatas6",
+            "value": "Vejam as letras grandes que estou escrevendo!"
+          }
+        ],
+        "verse": {
+          "id": "gl-06-1-18",
+          "ref": "Gálatas 6.1–18",
+          "book": "gl",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GAL.6.NVI"
+        },
+        "contextNote": "6.2: partilhem as dificuldades uns dos outros.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gl06-1",
+      "eraId": "gl_06",
+      "seriesTitle": "Gálatas · Para a Liberdade",
+      "nextLabel": "Voltar a Gl 1",
+      "nextReelId": "reel-gl01-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/gl_06/videos/gl06_galatas_6_reel.mp4",
+      "posterAsset": "assets/media/gl_06/gl06_galatas_6_post.jpg",
+      "mediaHint": "Uma mão marcada de cicatrizes escrevendo letras grandes e tortas no fim de um rolo de papiro.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Eu digo: não nos cansemos de fazer o bem.",
+      "subtitle": "“a não ser da cruz de nosso Senhor Jesus Cristo” — Gl 6.14",
+      "ref": "Gl 6.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

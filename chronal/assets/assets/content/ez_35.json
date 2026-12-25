@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel35": {
+      "word": "Você vibrou de alegria com a destruição de Israel",
+      "characterId": "ezequiel",
+      "question": "De onde vinha o ódio de Edom?",
+      "characterAnswer": "Vinha de longe, desde Jacó e Esaú. Eu vi um ódio passado de geração em geração. Deus mostrou que esse ódio volta sobre quem o guarda.",
+      "appNote": "Edom descendia de Esaú, irmão de Jacó (Gn 36). Ob 10–14 e Sl 137.7 também acusam Edom por causa da queda de Jerusalém.",
+      "ref": "Ez 35 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_35",
+      "title": "Contra o Monte Seir",
+      "ref": "Ez 35.1–15",
+      "state": "playable",
+      "description": "Deus fala contra o monte Seir, Edom, que guardou ódio antigo contra Israel e o entregou à espada no dia da desgraça. Edom disse: as duas nações serão nossas. Deus ouviu cada palavra de desprezo. Como Edom se alegrou com a desolação de Israel, assim ele será desolado.",
+      "avatars": [
+        "ezequiel",
+        "esau"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_35": [
+      {
+        "id": "st-ez35-1",
+        "characterId": "ezequiel",
+        "time": "O Ódio Antigo",
+        "image": "assets/media/ez_35/ez35_ezequiel_35_post.jpg",
+        "mediaHint": "O monte Seir avermelhado ao pôr do sol, com fortalezas edomitas e soldados olhando com desprezo para Judá em ruínas.",
+        "ref": "Ez 35.1–15 · ONBV",
+        "caption": "Eu anunciei o juízo contra o monte Seir."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_35": [
+      {
+        "id": "post-ez35-ezequiel-35",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "O Ódio Antigo",
+        "ref": "Ez 35.1–15 · ONBV",
+        "badge": "Ezequiel 35 · Edom · O Ódio que Volta",
+        "image": "assets/media/ez_35/ez35_ezequiel_35_post.jpg",
+        "mediaHint": "O monte Seir avermelhado ao pôr do sol, com fortalezas edomitas e soldados olhando com desprezo para Judá em ruínas.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 795,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Edom guardou ódio antigo e se alegrou com a nossa queda. Eu anunciei: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel35",
+            "value": "Você vibrou de alegria com a destruição de Israel"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ez-35-1-15",
+          "ref": "Ezequiel 35.1–15",
+          "book": "ez",
+          "chapter": 35,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.35.NVI"
+        },
+        "contextNote": "O capítulo 35 prepara o 36: o monte Seir fica desolado, e os montes de Israel voltam a florescer.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez35-1",
+      "eraId": "ez_35",
+      "seriesTitle": "Ezequiel · Ossos que Vivem",
+      "nextLabel": "Ir para Ez 36",
+      "nextReelId": "reel-ez36-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_35/videos/ez35_ezequiel_35_reel.mp4",
+      "posterAsset": "assets/media/ez_35/ez35_ezequiel_35_post.jpg",
+      "mediaHint": "O monte Seir avermelhado ao pôr do sol, com fortalezas edomitas e soldados olhando com desprezo para Judá em ruínas.",
+      "durationLabel": "0:33",
+      "likes": 925,
+      "caption": "Eu anunciei a Edom: você vibrou com a destruição de Israel.",
+      "subtitle": "“Você vibrou de alegria com a destruição de Israel” — Ez 35.15",
+      "ref": "Ez 35.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "characters": {},
+  "terms": {
+    "romanos4": {
+      "word": "Abraão nunca duvidou",
+      "characterId": "paulo",
+      "question": "Abraão foi justo por ser circuncidado?",
+      "characterAnswer": "Não. Eu mostro aos meus irmãos que ele foi declarado justo antes da circuncisão. Por isso ele é pai de todos os que creem, circuncidados ou não.",
+      "appNote": "Paulo cita Gn 15.6 e o Sl 32.1–2, em que Davi fala da felicidade de quem tem os pecados perdoados (4.3–8).",
+      "ref": "Rm 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_04",
+      "title": "Abraão Creu",
+      "ref": "Rm 4.1–25",
+      "state": "playable",
+      "description": "Abraão foi declarado justo porque creu em Deus, antes de ser circuncidado. Davi também fala da felicidade de quem tem os pecados perdoados. Com cerca de cem anos, e com Sara idosa demais para ter filhos, Abraão creu na promessa de muitos descendentes e não duvidou. Ele é pai de todos os que creem.",
+      "avatars": [
+        "paulo",
+        "jesus",
+        "abraao",
+        "sara",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_04": [
+      {
+        "id": "st-rm04-1",
+        "characterId": "paulo",
+        "time": "Diante da Promessa",
+        "image": "assets/media/rm_04/rm04_romanos_4_post.jpg",
+        "mediaHint": "Um homem muito idoso sob um céu cheio de estrelas no deserto, olhando para cima com as mãos abertas.",
+        "ref": "Rm 4.1–25 · ONBV",
+        "caption": "Eu também sou filho de Abraão pela fé."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_04": [
+      {
+        "id": "post-rm04-romanos-4",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Diante da Promessa",
+        "ref": "Rm 4.1–25 · ONBV",
+        "badge": "Romanos 4 · Roma · O Pai da Fé",
+        "image": "assets/media/rm_04/rm04_romanos_4_post.jpg",
+        "mediaHint": "Um homem muito idoso sob um céu cheio de estrelas no deserto, olhando para cima com as mãos abertas.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu aprendi a fé com o meu antepassado. Ele tinha cerca de cem anos, e Sara já era idosa. Mesmo assim, "
+          },
+          {
+            "type": "term",
+            "key": "romanos4",
+            "value": "Abraão nunca duvidou"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-04-1-25",
+          "ref": "Romanos 4.1–25",
+          "book": "rm",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.4.NVI"
+        },
+        "contextNote": "Abraão creu no Deus que dá vida aos mortos (4.17).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm04-1",
+      "eraId": "rm_04",
+      "seriesTitle": "Romanos · A Justiça pela Fé",
+      "nextLabel": "Ir para Rm 5",
+      "nextReelId": "reel-rm05-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/rm_04/videos/rm04_romanos_4_reel.mp4",
+      "posterAsset": "assets/media/rm_04/rm04_romanos_4_post.jpg",
+      "mediaHint": "Um homem muito idoso sob um céu cheio de estrelas no deserto, olhando para cima com as mãos abertas.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Eu digo: Abraão creu em Deus, e foi declarado sem culpa.",
+      "subtitle": "“Ele morreu pelos nossos pecados” — Rm 4.25",
+      "ref": "Rm 4.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

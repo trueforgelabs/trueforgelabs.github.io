@@ -1,0 +1,146 @@
+{
+  "characters": {
+    "saul": {
+      "id": "saul",
+      "name": "Saul",
+      "handle": "@saul.rei",
+      "avatar": "assets/characters/saul/avatar.jpg",
+      "sheetAsset": "assets/characters/saul/sheet.jpg",
+      "status": "O primeiro rei de Israel",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1sm_09",
+      "bio": "Filho de Quis, benjamita de Gibeá, mais alto do que todo o povo. Saí procurando as jumentas do meu pai e voltei ungido rei por Samuel. Venci Amom e os filisteus, mas não aprendi a obedecer.",
+      "lineage": "Tribo de Benjamim · Filho de Quis"
+    },
+    "quis": {
+      "id": "quis",
+      "name": "Quis",
+      "handle": "@quis.benjamim",
+      "avatar": "assets/characters/quis/avatar.jpg",
+      "sheetAsset": "assets/characters/quis/sheet.jpg",
+      "status": "Pai do rei Saul · 1 Sm 9",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1sm_09",
+      "bio": "Homem rico e influente de Gibeá, na tribo de Benjamim, pai de Saul. Ao enviar o filho atrás de jumentas perdidas, encaminhou sem saber o encontro de Saul com o profeta Samuel.",
+      "lineage": "Pai do rei Saul · Tribo de Benjamim (1 Sm 9.1–3; At 13.21)"
+    }
+  },
+  "terms": {
+    "vidente": {
+      "word": "vidente",
+      "characterId": "saul",
+      "question": "Por que vocês chamavam Samuel de vidente, e não de profeta?",
+      "characterAnswer": "Naquele tempo, quando alguém em Israel queria consultar a Deus, dizia: vamos ao vidente. O homem que hoje chamamos de profeta era conhecido assim. Eu nem sabia quem ele era quando o encontrei na porta da cidade!",
+      "appNote": "1 Sm 9.9 explica a mudança de vocabulário entre a época dos eventos e a da redação: o antigo 'vidente' (ro'eh) passou a ser chamado 'profeta' (navi').",
+      "ref": "1 Sm 9.9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_09",
+      "title": "As Jumentas de Quis",
+      "ref": "1 Sm 9.1–27",
+      "state": "playable",
+      "description": "Saul, filho de Quis, sai procurando as jumentas perdidas do pai. Sem encontrá-las, vai consultar o vidente em Ramá. O Senhor já havia revelado a Samuel que naquele dia chegaria o homem que governaria Israel.",
+      "avatars": [
+        "saul",
+        "samuel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_09": [
+      {
+        "id": "st-1sm09-1",
+        "characterId": "saul",
+        "time": "Terra de Zufe · Perto de Ramá",
+        "image": "assets/media/1sm_09/1sm09_jumentas_quis_post.jpg",
+        "mediaHint": "Saul, jovem muito alto e de boa aparência, caminhando com um servo pelas colinas de Benjamim, enquanto Samuel o espera à porta da cidade com o olhar fixo nele.",
+        "ref": "1 Sm 9.1–27 · ONBV",
+        "caption": "Três dias procurando as jumentas do meu pai, e nada! Meu servo sugeriu consultar o homem de Deus da cidade. Eu nem tinha um presente para levar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_09": [
+      {
+        "id": "post-1sm09-jumentas-quis",
+        "type": "image",
+        "characterId": "saul",
+        "time": "Terra de Zufe · Perto de Ramá",
+        "ref": "1 Sm 9.1–27 · ONBV",
+        "badge": "1 Samuel 9 · Ramá · O Encontro com o Vidente",
+        "image": "assets/media/1sm_09/1sm09_jumentas_quis_post.jpg",
+        "mediaHint": "Saul, jovem muito alto e de boa aparência, caminhando com um servo pelas colinas de Benjamim, enquanto Samuel o espera à porta da cidade com o olhar fixo nele.",
+        "featuredCharacters": [
+          "saul",
+          "samuel"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fui procurar jumentas e encontrei um banquete esperando por mim! "
+          },
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": " me deu o lugar de honra, guardou para mim a melhor porção e disse que as jumentas já tinham sido achadas. Todos o chamam de "
+          },
+          {
+            "type": "term",
+            "key": "vidente",
+            "value": "vidente"
+          },
+          {
+            "type": "text",
+            "value": ", e ele já sabia quem eu era antes de eu abrir a boca. Mas por que eu, da menor tribo e da família mais humilde de Benjamim?"
+          }
+        ],
+        "verse": {
+          "id": "1sm-09-1-27",
+          "ref": "1 Samuel 9.1–27",
+          "book": "1sm",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.9.NVI"
+        },
+        "contextNote": "Saul é descrito como o jovem mais bonito e alto de Israel (1 Sm 9.2), exatamente o tipo de rei que o povo desejava 'como as nações'.",
+        "comments": [
+          {
+            "characterId": "samuel",
+            "role": "Vidente de Ramá",
+            "text": "O Senhor me falou ontem: amanhã a esta hora enviarei a você um homem de Benjamim. Ele governará o meu povo."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm09-1",
+      "eraId": "1sm_09",
+      "seriesTitle": "1 Samuel · Saul, o Primeiro Rei",
+      "nextLabel": "Ir para 1 Sm 10",
+      "nextReelId": "reel-1sm10-1",
+      "characterId": "saul",
+      "videoAsset": "assets/media/1sm_09/videos/1sm09_jumentas_quis_reel.mp4",
+      "posterAsset": "assets/media/1sm_09/1sm09_jumentas_quis_post.jpg",
+      "mediaHint": "Saul, jovem muito alto e de boa aparência, caminhando com um servo pelas colinas de Benjamim, enquanto Samuel o espera à porta da cidade com o olhar fixo nele.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Saí atrás das jumentas do meu pai e acabei diante do vidente de Ramá.",
+      "subtitle": "“Esse é o homem de quem lhe falei! Ele governará o meu povo” — 1 Sm 9.17",
+      "ref": "1 Sm 9.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

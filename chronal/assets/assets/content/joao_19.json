@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "joao19": {
+      "word": "Aí está a sua mãe!",
+      "characterId": "joao_apostolo",
+      "question": "O que o discípulo viu na cruz?",
+      "characterAnswer": "Eu vi a lança abrir o lado dele e sair sangue com água. Eu vi com os meus olhos e dou testemunho, para que vocês também creiam. Naquele mesmo dia, eu levei Maria para a minha casa.",
+      "appNote": "A tabuleta estava escrita em hebraico, latim e grego (19.20). Nicodemos trouxe cerca de trinta e quatro quilos de mirra e aloés (19.39).",
+      "ref": "Jo 19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_19",
+      "title": "Está Tudo Consumado",
+      "ref": "Jo 19.1–42",
+      "state": "playable",
+      "description": "Pilatos manda açoitar Jesus. Com coroa de espinhos e manto de púrpura, ele é mostrado ao povo: aqui está o homem! A multidão grita: crucifique! Jesus carrega a cruz até a Caveira, o Gólgota. A tabuleta diz: Jesus de Nazaré, Rei dos Judeus. Perto da cruz estão a mãe dele e outras mulheres. Ele entrega a mãe ao discípulo que amava, diz: está tudo consumado, e morre. José de Arimateia e Nicodemos o sepultam num jardim.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus",
+        "maria_mae",
+        "pilatos",
+        "jose_arimateia",
+        "nicodemos",
+        "maria_madalena"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_19": [
+      {
+        "id": "st-joao19-1",
+        "characterId": "joao_apostolo",
+        "time": "Ao Pé da Cruz",
+        "image": "assets/media/joao_19/joao19_joao_19_post.jpg",
+        "mediaHint": "Uma mulher idosa e um jovem discípulo de pé, abraçados, ao pé de uma cruz sob o céu da tarde.",
+        "ref": "Jo 19.1–42 · ONBV",
+        "caption": "Eu recebi a mãe dele em minha casa."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_19": [
+      {
+        "id": "post-joao19-joao-19",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Ao Pé da Cruz",
+        "ref": "Jo 19.1–42 · ONBV",
+        "badge": "João 19 · Gólgota · A Caveira",
+        "image": "assets/media/joao_19/joao19_joao_19_post.jpg",
+        "mediaHint": "Uma mulher idosa e um jovem discípulo de pé, abraçados, ao pé de uma cruz sob o céu da tarde.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu estava ao pé da cruz com a mãe dele. Ele olhou para nós e disse a ela: Aí está o seu filho. A mim, disse: "
+          },
+          {
+            "type": "term",
+            "key": "joao19",
+            "value": "Aí está a sua mãe!"
+          }
+        ],
+        "verse": {
+          "id": "joao-19-1-42",
+          "ref": "João 19.1–42",
+          "book": "joao",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 42,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.19.NVI"
+        },
+        "contextNote": "José de Arimateia era discípulo em segredo, por medo dos líderes judaicos (19.38).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao19-1",
+      "eraId": "joao_19",
+      "seriesTitle": "João · A Cruz e o Jardim",
+      "nextLabel": "Ir para Jo 20",
+      "nextReelId": "reel-joao20-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/joao_19/videos/joao19_joao_19_reel.mp4",
+      "posterAsset": "assets/media/joao_19/joao19_joao_19_post.jpg",
+      "mediaHint": "Uma mulher idosa e um jovem discípulo de pé, abraçados, ao pé de uma cruz sob o céu da tarde.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "Eu ouvi a última palavra: Está tudo consumado.",
+      "subtitle": "“Está tudo consumado” — Jo 19.30",
+      "ref": "Jo 19.1–42 · ONBV",
+      "comments": []
+    }
+  ]
+}

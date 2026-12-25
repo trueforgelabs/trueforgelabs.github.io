@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel45": {
+      "word": "Parem com a exploração e a violência!",
+      "characterId": "ezequiel",
+      "question": "Por que falar de balanças numa visão do templo?",
+      "characterAnswer": "Porque eu vi que adoração e justiça andam juntas. Não adianta um templo bonito com balanças roubadas. Deus quer as duas coisas.",
+      "appNote": "Lv 19.35–36 e Pv 11.1 condenam pesos e medidas falsos. Am 8.5 acusa os comerciantes de diminuir a medida e aumentar o preço.",
+      "ref": "Ez 45 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_45",
+      "title": "Medidas Justas",
+      "ref": "Ez 45.1–25",
+      "state": "playable",
+      "description": "Deus separa uma porção santa da terra para o templo, os sacerdotes e os levitas, e outra para o príncipe. Ele ordena aos governantes: parem com a violência e a opressão, façam justiça, não tomem a terra do povo. Usem balanças e medidas justas. O príncipe deve oferecer os sacrifícios das festas pelo povo.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_45": [
+      {
+        "id": "st-ez45-1",
+        "characterId": "ezequiel",
+        "time": "A Porção Santa",
+        "image": "assets/media/ez_45/ez45_ezequiel_45_post.jpg",
+        "mediaHint": "Um mapa da terra com uma faixa santa no meio e um governante entregando balanças honestas a comerciantes.",
+        "ref": "Ez 45.1–25 · ONBV",
+        "caption": "Eu ouvi Deus mandar os governantes usarem balanças justas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_45": [
+      {
+        "id": "post-ez45-ezequiel-45",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "A Porção Santa",
+        "ref": "Ez 45.1–25 · ONBV",
+        "badge": "Ezequiel 45 · O Novo Templo · Justiça na Terra",
+        "image": "assets/media/ez_45/ez45_ezequiel_45_post.jpg",
+        "mediaHint": "Um mapa da terra com uma faixa santa no meio e um governante entregando balanças honestas a comerciantes.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 1165,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu ouvi Deus falar aos governantes: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel45",
+            "value": "Parem com a exploração e a violência!"
+          },
+          {
+            "type": "text",
+            "value": " Usem medidas e balanças honestas."
+          }
+        ],
+        "verse": {
+          "id": "ez-45-1-25",
+          "ref": "Ezequiel 45.1–25",
+          "book": "ez",
+          "chapter": 45,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.45.NVI"
+        },
+        "contextNote": "A divisão da terra continua nos capítulos 47–48.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez45-1",
+      "eraId": "ez_45",
+      "seriesTitle": "Ezequiel · O Novo Templo",
+      "nextLabel": "Ir para Ez 46",
+      "nextReelId": "reel-ez46-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_45/videos/ez45_ezequiel_45_reel.mp4",
+      "posterAsset": "assets/media/ez_45/ez45_ezequiel_45_post.jpg",
+      "mediaHint": "Um mapa da terra com uma faixa santa no meio e um governante entregando balanças honestas a comerciantes.",
+      "durationLabel": "0:35",
+      "likes": 735,
+      "caption": "Eu ouvi Deus: parem com a exploração e a violência!",
+      "subtitle": "“Parem com a exploração e a violência!” — Ez 45.9",
+      "ref": "Ez 45.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

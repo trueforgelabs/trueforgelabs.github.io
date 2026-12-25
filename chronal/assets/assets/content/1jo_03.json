@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "primeiraJoao3": {
+      "word": "vamos amá-las realmente e mostrar isso pelas nossas ações",
+      "characterId": "joao_apostolo",
+      "question": "Como sabemos o que é o amor?",
+      "characterAnswer": "Pelo exemplo de Jesus Cristo, que deu a sua vida por nós. Por isso eu escrevi que nós também devemos dar a vida pelos irmãos e ajudar quem está em necessidade.",
+      "appNote": "3.12 lembra Caim, que matou o irmão porque praticava o mal.",
+      "ref": "1Jo 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1jo_03",
+      "title": "Vejam Como É Grande o Amor",
+      "ref": "1Jo 3.1–24",
+      "state": "playable",
+      "description": "O Pai nos ama tanto que somos chamados filhos de Deus, e quando Cristo vier seremos semelhantes a ele. Quem é de Deus não vive no pecado. A mensagem desde o princípio é amar uns aos outros, e não ser como Caim, que matou o irmão. Jesus deu a vida por nós; por isso devemos amar com ações, ajudando o irmão necessitado, e não só com palavras.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus",
+        "caim"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1jo_03": [
+      {
+        "id": "st-1jo03-1",
+        "characterId": "joao_apostolo",
+        "time": "Entre Irmãos",
+        "image": "assets/media/1jo_03/1jo03_primeira_joao_3_post.jpg",
+        "mediaHint": "Um homem tirando o próprio manto para cobrir um irmão que treme de frio na rua.",
+        "ref": "1Jo 3.1–24 · ONBV",
+        "caption": "Eu aprendi o amor vendo Jesus dar a vida."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1jo_03": [
+      {
+        "id": "post-1jo03-primeira-joao-3",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Entre Irmãos",
+        "ref": "1Jo 3.1–24 · ONBV",
+        "badge": "1 João 3 · A Comunidade · Não Como Caim",
+        "image": "assets/media/1jo_03/1jo03_primeira_joao_3_post.jpg",
+        "mediaHint": "Um homem tirando o próprio manto para cobrir um irmão que treme de frio na rua.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Não basta dizer que amamos. Eu escrevi: "
+          },
+          {
+            "type": "term",
+            "key": "primeiraJoao3",
+            "value": "vamos amá-las realmente e mostrar isso pelas nossas ações"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1jo-03-1-24",
+          "ref": "1 João 3.1–24",
+          "book": "1jo",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1JN.3.NVI"
+        },
+        "contextNote": "3.2: quando ele vier, seremos semelhantes a ele.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1jo03-1",
+      "eraId": "1jo_03",
+      "seriesTitle": "1 João · Deus É Amor",
+      "nextLabel": "Ir para 1Jo 4",
+      "nextReelId": "reel-1jo04-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/1jo_03/videos/1jo03_primeira_joao_3_reel.mp4",
+      "posterAsset": "assets/media/1jo_03/1jo03_primeira_joao_3_post.jpg",
+      "mediaHint": "Um homem tirando o próprio manto para cobrir um irmão que treme de frio na rua.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu escrevi: Vejam como é grande o amor do nosso Pai.",
+      "subtitle": "“Nós sabemos o que é o amor verdadeiro pelo exemplo de Jesus Cristo” — 1Jo 3.16",
+      "ref": "1Jo 3.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

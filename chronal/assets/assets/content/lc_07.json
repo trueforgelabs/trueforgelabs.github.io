@@ -1,0 +1,114 @@
+{
+  "characters": {
+    "viuva_naim": {
+      "id": "viuva_naim",
+      "name": "Viúva de Naim",
+      "handle": "@viuva.de.naim",
+      "avatar": "assets/characters/viuva_naim/avatar.jpg",
+      "sheetAsset": "assets/characters/viuva_naim/sheet.jpg",
+      "status": "Ele me devolveu o meu filho",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lc_07",
+      "bio": "Viúva da cidade de Naim. Eu levava para o túmulo o meu único filho quando Jesus parou o enterro, tocou no caixão e o mandou se levantar.",
+      "lineage": "Naim"
+    }
+  },
+  "terms": {
+    "lucas7": {
+      "word": "Não chore!",
+      "characterId": "viuva_naim",
+      "question": "Quem pediu o milagre em Naim?",
+      "characterAnswer": "Ninguém. Eu não pedi nada, só chorava atrás do caixão. Ele se encheu de compaixão, parou o enterro e me devolveu o meu filho vivo.",
+      "appNote": "Tocar num morto deixava a pessoa cerimonialmente impura (Nm 19.11). Jesus toca no caixão.",
+      "ref": "Lc 7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_07",
+      "title": "Não Chore",
+      "ref": "Lc 7.1–50",
+      "state": "playable",
+      "description": "Em Cafarnaum, um centurião pede apenas uma palavra, e o seu servo é curado. Na porta de Naim, sai o enterro do único filho de uma viúva. Jesus se enche de compaixão, diz a ela: não chore, toca no caixão e manda o jovem se levantar. Os discípulos de João perguntam se ele é aquele que havia de vir. Na casa de Simão, o fariseu, uma mulher de má fama lava os pés de Jesus com lágrimas.",
+      "avatars": [
+        "viuva_naim",
+        "jesus",
+        "joao_batista"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_07": [
+      {
+        "id": "st-lc07-1",
+        "characterId": "viuva_naim",
+        "time": "No Portão de Naim",
+        "image": "assets/media/lc_07/lc07_lucas_7_post.jpg",
+        "mediaHint": "Um cortejo fúnebre parado no portão de uma cidade pequena, com uma viúva chorando e um rapaz se sentando no caixão.",
+        "ref": "Lc 7.1–50 · ONBV",
+        "caption": "Eu recebi o meu filho de volta."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_07": [
+      {
+        "id": "post-lc07-lucas-7",
+        "type": "image",
+        "characterId": "viuva_naim",
+        "time": "No Portão de Naim",
+        "ref": "Lc 7.1–50 · ONBV",
+        "badge": "Lucas 7 · Naim · O Filho Único",
+        "image": "assets/media/lc_07/lc07_lucas_7_post.jpg",
+        "mediaHint": "Um cortejo fúnebre parado no portão de uma cidade pequena, com uma viúva chorando e um rapaz se sentando no caixão.",
+        "featuredCharacters": [
+          "viuva_naim"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu levava o meu único filho para ser enterrado. Ele me viu chorando e disse: "
+          },
+          {
+            "type": "term",
+            "key": "lucas7",
+            "value": "Não chore!"
+          }
+        ],
+        "verse": {
+          "id": "lc-07-1-50",
+          "ref": "Lucas 7.1–50",
+          "book": "lc",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 50,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.7.NVI"
+        },
+        "contextNote": "Diante do milagre, o povo diz: um poderoso profeta levantou-se entre nós (7.16).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc07-1",
+      "eraId": "lc_07",
+      "seriesTitle": "Lucas · Na Galileia",
+      "nextLabel": "Ir para Lc 8",
+      "nextReelId": "reel-lc08-1",
+      "characterId": "viuva_naim",
+      "videoAsset": "assets/media/lc_07/videos/lc07_lucas_7_reel.mp4",
+      "posterAsset": "assets/media/lc_07/lc07_lucas_7_post.jpg",
+      "mediaHint": "Um cortejo fúnebre parado no portão de uma cidade pequena, com uma viúva chorando e um rapaz se sentando no caixão.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Eu vi o meu filho sentar e começar a falar.",
+      "subtitle": "“A sua fé salvou você; vá em paz” — Lc 7.50",
+      "ref": "Lc 7.1–50 · ONBV",
+      "comments": []
+    }
+  ]
+}

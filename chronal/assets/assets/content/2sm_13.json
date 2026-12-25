@@ -1,0 +1,175 @@
+{
+  "characters": {
+    "amnom": {
+      "id": "amnom",
+      "name": "Amnom",
+      "handle": "@amnom.principe",
+      "avatar": "assets/characters/amnom/avatar.jpg",
+      "sheetAsset": "assets/characters/amnom/sheet.jpg",
+      "status": "Primogênito de Davi",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2sm_13",
+      "bio": "Filho mais velho de Davi, nascido em Hebrom. Deixei uma paixão doentia virar violência contra minha meia-irmã — e o ódio que se seguiu destruiu a minha casa.",
+      "lineage": "Filho de Davi e Ainoã"
+    },
+    "tamar_davi": {
+      "id": "tamar_davi",
+      "name": "Tamar",
+      "handle": "@tamar.princesa",
+      "avatar": "assets/characters/tamar_davi/avatar.jpg",
+      "sheetAsset": "assets/characters/tamar_davi/sheet.jpg",
+      "status": "Princesa desolada na casa do irmão",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2sm_13",
+      "bio": "Filha de Davi e irmã de Absalão. Usei a túnica de mangas compridas das princesas virgens até o dia em que a rasguei, joguei cinza na cabeça e saí chorando da casa de Amnom.",
+      "lineage": "Filha de Davi e Maaca · Irmã de Absalão"
+    },
+    "absalao": {
+      "id": "absalao",
+      "name": "Absalão",
+      "handle": "@absalao.principe",
+      "avatar": "assets/characters/absalao/avatar.jpg",
+      "sheetAsset": "assets/characters/absalao/sheet.jpg",
+      "status": "O filho que roubou o coração de Israel",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2sm_13",
+      "bio": "Filho de Davi com Maaca, a mais bela figura de Israel, de cabelos tão pesados que eu os cortava uma vez por ano. Vinguei minha irmã, voltei do exílio e me fiz rei em Hebrom contra meu próprio pai.",
+      "lineage": "Filho de Davi e Maaca"
+    }
+  },
+  "terms": {
+    "desolada": {
+      "word": "desolada",
+      "characterId": "tamar_davi",
+      "question": "Por que você chama a sua vida de 'desolada' depois daquele dia?",
+      "characterAnswer": "Porque me tiraram tudo o que uma filha do rei esperava: a honra, um casamento, um lar. Eu tinha pedido a Amnom que falasse com o rei e pedisse a minha mão, e ele preferiu a violência. Ninguém da casa do meu pai me fez justiça.",
+      "appNote": "O texto registra a violência sem suavizá-la e dá voz a Tamar (2 Sm 13.12–16). A omissão de Davi em punir Amnom (v. 21) alimenta a vingança de Absalão e a crise que se segue.",
+      "ref": "2 Sm 13.12–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_13",
+      "title": "A Espada na Casa de Davi",
+      "ref": "2 Sm 13.1–39",
+      "state": "playable",
+      "description": "Amnom, filho mais velho de Davi, fica obcecado por sua meia-irmã Tamar, a violenta e depois a expulsa com ódio. Davi se irrita, mas não pune Amnom. Dois anos depois, Absalão, irmão de Tamar, manda matar Amnom numa festa de tosquia e foge para Gesur.",
+      "avatars": [
+        "tamar_davi",
+        "absalao",
+        "amnom",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_13": [
+      {
+        "id": "st-2sm13-1",
+        "characterId": "tamar_davi",
+        "time": "Casa de Absalão · Jerusalém",
+        "image": "assets/media/2sm_13/2sm13_tamar_absalao_post.jpg",
+        "mediaHint": "Ilustração contida: Tamar caminhando com a túnica real de mangas compridas rasgada e cinza na cabeça, com as mãos sobre o rosto, enquanto Absalão a recebe à porta de sua casa.",
+        "ref": "2 Sm 13.1–39 · ONBV",
+        "caption": "Rasguei a túnica que as filhas virgens do rei usam e pus cinza na cabeça. Saí gritando pelo caminho. Meu irmão Absalão me recolheu em sua casa."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_13": [
+      {
+        "id": "post-2sm13-tamar-absalao",
+        "type": "image",
+        "characterId": "tamar_davi",
+        "time": "Casa de Absalão · Jerusalém",
+        "ref": "2 Sm 13.1–39 · ONBV",
+        "badge": "2 Samuel 13 · Tamar · Desolada na Casa do Irmão",
+        "image": "assets/media/2sm_13/2sm13_tamar_absalao_post.jpg",
+        "mediaHint": "Ilustração contida: Tamar caminhando com a túnica real de mangas compridas rasgada e cinza na cabeça, com as mãos sobre o rosto, enquanto Absalão a recebe à porta de sua casa.",
+        "featuredCharacters": [
+          "tamar_davi",
+          "absalao"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu supliquei a "
+          },
+          {
+            "type": "mention",
+            "characterId": "amnom",
+            "value": "@amnom.principe"
+          },
+          {
+            "type": "text",
+            "value": ": não faça essa loucura em Israel! Ele não me ouviu, e depois me odiou mais do que tinha me desejado. Meu pai ficou furioso, mas não fez nada. Hoje vivo "
+          },
+          {
+            "type": "term",
+            "key": "desolada",
+            "value": "desolada"
+          },
+          {
+            "type": "text",
+            "value": " na casa de "
+          },
+          {
+            "type": "mention",
+            "characterId": "absalao",
+            "value": "@absalao.principe"
+          },
+          {
+            "type": "text",
+            "value": ", que não diz uma palavra a Amnom — nem boa, nem má."
+          }
+        ],
+        "verse": {
+          "id": "2sm-13-1-39",
+          "ref": "2 Samuel 13.1–39",
+          "book": "2sm",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 39,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.13.NVI"
+        },
+        "contextNote": "A 'espada' anunciada por Natã (2 Sm 12.10) começa a se cumprir na própria família de Davi: violência, assassinato e rebelião entre seus filhos.",
+        "comments": [
+          {
+            "characterId": "absalao",
+            "role": "Irmão de Tamar",
+            "text": "Fique calada por enquanto, minha irmã; ele é seu irmão. Não se aflija. Eu não esqueço."
+          },
+          {
+            "characterId": "davi",
+            "role": "Rei e pai",
+            "text": "Fiquei muito irado quando soube. Mas Amnom era o meu primogênito."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm13-1",
+      "eraId": "2sm_13",
+      "seriesTitle": "2 Samuel · A Espada na Casa de Davi",
+      "nextLabel": "Ir para 2 Sm 14",
+      "nextReelId": "reel-2sm14-1",
+      "characterId": "tamar_davi",
+      "videoAsset": "assets/media/2sm_13/videos/2sm13_tamar_absalao_reel.mp4",
+      "posterAsset": "assets/media/2sm_13/2sm13_tamar_absalao_post.jpg",
+      "mediaHint": "Ilustração contida: Tamar caminhando com a túnica real de mangas compridas rasgada e cinza na cabeça, com as mãos sobre o rosto, enquanto Absalão a recebe à porta de sua casa.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Rasguei a túnica de princesa. Ninguém na casa do meu pai me fez justiça.",
+      "subtitle": "“quando o meu irmão Amnom estiver embriagado do vinho” — 2 Sm 13.28",
+      "ref": "2 Sm 13.1–39 · ONBV",
+      "comments": []
+    }
+  ]
+}

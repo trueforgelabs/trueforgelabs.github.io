@@ -1,0 +1,356 @@
+{
+  "terms": {
+    "bencaoTodasFamilias": {
+      "word": "abençoadas todas as famílias da terra",
+      "characterId": "abraao",
+      "question": "A bênção dada a Abrão era só para a família dele?",
+      "characterAnswer": "Nunca! O Senhor me chamou para ser abençoado com um propósito muito maior: tornar-me canal de bênção para todas as nações que acabaram de se dispersar em Babel.",
+      "appNote": "Gênesis 12.1–3 é o grande divisor de águas de toda a Bíblia: depois das cinco maldições de Gn 3–11, Deus pronuncia cinco vezes a palavra “abençoar” — revertendo a fragmentação de Babel por meio de uma família.",
+      "ref": "Gn 12.2–3 · ONBV"
+    },
+    "altarSiquem": {
+      "word": "altar ao Senhor em Siquém",
+      "characterId": "abraao",
+      "question": "Por que Abrão erguia altares em vez de construir palácios em Canaã?",
+      "characterAnswer": "Eu ainda era peregrino em tendas, sem possuir um palmo de chão — mas cada altar que ergui em Siquém e Betel marcava a terra dizendo: o Senhor esteve aqui e cumprirá Sua palavra.",
+      "appNote": "Em Gênesis 12–13, a vida de Abraão é resumida por dois objetos simples: a tenda (sinal de peregrinação) e o altar (sinal de adoração ao Senhor em meio aos povos cananeus).",
+      "ref": "Gn 12.7–8 · ONBV"
+    },
+    "neguebe": {
+      "word": "Neguebe",
+      "characterId": "criacao",
+      "question": "Que região é o “Neguebe” citado tantas vezes na jornada de Abraão?",
+      "characterAnswer": "É a vasta região semiárida ao sul de Canaã — terra de pastagens sazonais, poços preciosos e fronteira natural no caminho que desce até o Egito.",
+      "appNote": "Em hebraico, \"Negev\" significa “seco/sul”. Ao descer de Siquém e Betel para o Neguebe, Abrão percorre toda a extensão norte-sul da terra que Deus acabara de prometer à sua descendência.",
+      "ref": "Gn 12.9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_12",
+      "title": "O Chamado de Abrão",
+      "ref": "Gn 12.1–20",
+      "state": "playable",
+      "description": "Aos 75 anos Abrão deixa Harã rumo a Canaã, ergue altares ao Senhor, enfrenta a fome e tropeça no medo ao descer ao Egito.",
+      "avatars": [
+        "abraao",
+        "sara",
+        "lo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_12": [
+      {
+        "id": "st-gn12-1",
+        "characterId": "abraao",
+        "time": "Harã · Aos 75 anos",
+        "image": "assets/media/gn_12/gn12_chamado_hara_post.jpg",
+        "mediaHint": "Abraão (aparência canônica: homem maduro digno de barba castanho-grisalha e manto de peregrino) levantando acampamento em Harã sob o amanhecer com Sara e Ló.",
+        "ref": "Gn 12.1–4 · ONBV",
+        "caption": "Deixar parentela, casa e segurança aos 75 anos sem mapa na mão — só uma promessa: “Para a terra que eu lhe mostrarei.”"
+      },
+      {
+        "id": "st-gn12-2",
+        "characterId": "sara",
+        "time": "Caminho do Egito · Fome em Canaã",
+        "image": "assets/media/gn_12/gn12_egito_palacio_post.jpg",
+        "mediaHint": "Caravana de Abraão e Sara chegando às margens do Nilo com templos egípcios ao fundo sob luz quente do deserto.",
+        "ref": "Gn 12.10–15 · ONBV",
+        "caption": "A fome apertou em Canaã e descemos até o Egito. O medo de Abrão colocou nosso casamento diante do trono de Faraó."
+      },
+      {
+        "id": "st-gn12-3",
+        "characterId": "lo",
+        "time": "Canaã · Siquém e Betel",
+        "image": "assets/media/gn_12/gn12_altar_siquem_post.jpg",
+        "mediaHint": "Primeiro altar de pedras erguido por Abraão junto ao carvalho de Moré em Siquém sob colinas verdes de Canaã.",
+        "ref": "Gn 12.6–8 · ONBV",
+        "caption": "Onde quer que armamos nossas tendas nesta terra nova, meu tio ergue primeiro um altar para invocar o nome do Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_12": [
+      {
+        "id": "post-gn12-chamado",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Harã → Canaã · Aos 75 anos",
+        "ref": "Gn 12.1–5 · ONBV",
+        "badge": "Gênesis 12 · Parte 1/4 · O Chamado",
+        "image": "assets/media/gn_12/gn12_chamado_hara_post.jpg",
+        "mediaHint": "Abraão, Sara e Ló (aparências canônicas) iniciando a jornada desde Harã com tendas dobradas, rebanhos e horizontes abertos iluminados pelo sol nascente.",
+        "featuredCharacters": [
+          "abraao",
+          "sara",
+          "lo"
+        ],
+        "likes": 712,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor me chamou para deixar minha terra, minha parentela e a casa de meu pai rumo a um lugar que Ele me mostraria — prometendo fazer de mim uma grande nação e que por meu intermédio serão "
+          },
+          {
+            "type": "term",
+            "key": "bencaoTodasFamilias",
+            "value": "abençoadas todas as famílias da terra"
+          },
+          {
+            "type": "text",
+            "value": ". Aos 75 anos parti com "
+          },
+          {
+            "type": "mention",
+            "characterId": "sara",
+            "value": "@sara"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "lo",
+            "value": "@lo.sobrinho"
+          },
+          {
+            "type": "text",
+            "value": " rumo a Canaã."
+          }
+        ],
+        "verse": {
+          "id": "gn-12-1-5",
+          "ref": "Gênesis 12.1–5",
+          "book": "gn",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.12.NVI"
+        },
+        "contextNote": "Abrão parte de Harã sem saber ainda o destino exato (Hb 11.8). Note a promessa tripla que estruturará o restante de Gênesis: terra, descendência numerosa e bênção universal para todas as nações.",
+        "comments": [
+          {
+            "characterId": "sara",
+            "role": "Na estrada",
+            "text": "Dobramos todas as tendas sem saber onde dormiríamos no mês seguinte — mas a promessa parecia mais firme que os muros de Ur.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn12-siquem-betel",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Siquém, Betel e Neguebe · Primeiros altares",
+        "ref": "Gn 12.6–9 · ONBV",
+        "badge": "Gênesis 12 · Parte 2/4 · Tendas e altares",
+        "image": "assets/media/gn_12/gn12_altar_siquem_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) erguendo um altar de pedras junto ao grande carvalho de Moré em Siquém, com suas tendas ao fundo nas colinas de Canaã.",
+        "featuredCharacters": [
+          "abraao"
+        ],
+        "likes": 478,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Atravessando a terra já habitada pelos cananeus, "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " vê o Senhor aparecer em Siquém prometendo aquela terra à sua descendência. Ele constrói um "
+          },
+          {
+            "type": "term",
+            "key": "altarSiquem",
+            "value": "altar ao Senhor em Siquém"
+          },
+          {
+            "type": "text",
+            "value": ", outro entre Betel e Ai, e prossegue em direção ao "
+          },
+          {
+            "type": "term",
+            "key": "neguebe",
+            "value": "Neguebe"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-12-6-9",
+          "ref": "Gênesis 12.6–9",
+          "book": "gn",
+          "chapter": 12,
+          "fromVerse": 6,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.12.NVI"
+        },
+        "contextNote": "O detalhe “os cananeus viviam ali” (v. 6) ressalta o tamanho da fé exigida: a terra prometida já estava ocupada por povos fortes, e Abrão ainda não tinha um único filho.",
+        "comments": []
+      },
+      {
+        "id": "post-gn12-fome-egito",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Fronteira do Egito · O teste da fome",
+        "ref": "Gn 12.10–16 · ONBV",
+        "badge": "Diálogo · Parte 3/4 · Medo no Egito",
+        "image": "assets/media/gn_12/gn12_egito_palacio_post.jpg",
+        "mediaHint": "Caravana de Abraão e Sara (aparências canônicas) chegando diante dos monumentos e palmeiras do Egito sob sol intenso, com expressão apreensiva no rosto de Abraão.",
+        "featuredCharacters": [
+          "abraao",
+          "sara"
+        ],
+        "likes": 456,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu, que acabei de deixar tudo por fé, tropecei diante da fome e do medo. No Egito, o meu silêncio e a minha meia-verdade colocaram "
+          },
+          {
+            "type": "mention",
+            "characterId": "sara",
+            "value": "@sara"
+          },
+          {
+            "type": "text",
+            "value": " — e toda a promessa — em risco dentro do palácio do Faraó."
+          }
+        ],
+        "verse": {
+          "id": "gn-12-10-16",
+          "ref": "Gênesis 12.10–16",
+          "book": "gn",
+          "chapter": 12,
+          "fromVerse": 10,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.12.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare como no Egito não há menção de nenhum altar construído por Abrão — e como a promessa só sobrevive porque Deus intervém pessoalmente.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Fome severa em Canaã (Gn 12.10)",
+            "text": "Mal havia chegado à terra prometida, uma seca rigorosa atingiu Canaã. Sem consultar o Senhor, Abrão decidiu descer ao Egito para sobreviver à fome.",
+            "replies": []
+          },
+          {
+            "characterId": "abraao",
+            "role": "O plano nascido do medo (Gn 12.11–13)",
+            "text": "Sarai, sei que você é uma mulher muito bonita. Quando os egípcios a virem, vão dizer que é minha esposa e podem me matar para ficar com você. Por favor, diga que é minha irmã, para que me tratem bem e minha vida seja poupada.",
+            "replies": []
+          },
+          {
+            "characterId": "sara",
+            "role": "Levada ao palácio (Gn 12.14–16)",
+            "text": "Os oficiais de Faraó repararam em mim assim que entramos no Egito e me elogiaram diante do rei. Fui levada para o palácio — enquanto Abrão recebia ovelhas, bois, jumentos, camelos e servos por minha causa.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn12-farao-repreensao",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Palácio do Egito · Intervenção divina",
+        "ref": "Gn 12.17–20 · ONBV",
+        "badge": "Gênesis 12 · Parte 4/4 · Devolução e retorno",
+        "image": "assets/media/gn_12/gn12_saida_egito_post.jpg",
+        "mediaHint": "Cena solene na saída do palácio egípcio: Faraó repreendendo Abraão (aparência canônica) de cabeça baixa enquanto Sara é devolvida intacta e escoltada de volta à estrada para Canaã.",
+        "featuredCharacters": [
+          "abraao",
+          "sara"
+        ],
+        "likes": 484,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor protege "
+          },
+          {
+            "type": "mention",
+            "characterId": "sara",
+            "value": "@sara"
+          },
+          {
+            "type": "text",
+            "value": " ferindo a casa de Faraó com graves pragas. Chamado para prestar contas, "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " ouve em silêncio a repreensão do rei pagão — e recebe a esposa de volta para retornar à terra prometida."
+          }
+        ],
+        "verse": {
+          "id": "gn-12-17-20",
+          "ref": "Gênesis 12.17–20",
+          "book": "gn",
+          "chapter": 12,
+          "fromVerse": 17,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.12.NVI"
+        },
+        "contextNote": "A narrativa prenuncia o futuro Êxodo: fome em Canaã → descida ao Egito → pragas do Senhor sobre Faraó → saída com grandes riquezas. Mesmo quando Abrão falha em ser bênção, Deus permanece fiel à Sua promessa.",
+        "comments": [
+          {
+            "characterId": "abraao",
+            "role": "No caminho de volta",
+            "text": "Não tive resposta para dar a Faraó. Preciso voltar ao primeiro altar em Betel.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn12-1",
+      "eraId": "gn_12",
+      "seriesTitle": "Patriarcas · Parte 1/2 — A Jornada de Abrão",
+      "nextLabel": "Parte 2/2 — Fome e Crise no Egito",
+      "nextReelId": "reel-gn12-2",
+      "characterId": "abraao",
+      "videoAsset": "assets/media/gn_12/videos/gn12_mapa_jornada_abrao.mp4",
+      "posterAsset": "assets/media/gn_12/gn12_chamado_hara_post.jpg",
+      "mediaHint": "Mapa animado 2D da rota de Ur dos Caldeus → Harã → Siquém → Betel → Neguebe, alternando com cenas da caravana atravessando vales e erguendo altares.",
+      "durationLabel": "0:14",
+      "likes": 620,
+      "caption": "Mapa animado da fé: mais de mil quilômetros percorridos de Harã até os altares de Siquém e Betel.",
+      "subtitle": "“Por meio de você todas as famílias da terra serão abençoadas.” — Gn 12.3",
+      "ref": "Gn 12.1–9 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn12-2",
+      "eraId": "gn_12",
+      "seriesTitle": "Patriarcas · Parte 2/2 — Provação no Egito",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn12-1",
+      "characterId": "sara",
+      "videoAsset": "assets/media/gn_12/videos/gn12_egito_farao.mp4",
+      "posterAsset": "assets/media/gn_12/gn12_egito_palacio_post.jpg",
+      "mediaHint": "Vídeo animado: caravana descendo às margens do Nilo, nuvens sombrias sobre o palácio de Faraó e retorno aliviado de Abraão e Sara rumo a Canaã.",
+      "durationLabel": "0:12",
+      "likes": 485,
+      "caption": "Quando o medo falou mais alto que a fé no Egito, a fidelidade de Deus me protegeu dentro do palácio e nos reconduziu a Canaã.",
+      "subtitle": "“O Senhor, porém, atingiu Faraó e sua casa com graves pragas por causa de Sarai.” — Gn 12.17",
+      "ref": "Gn 12.10–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

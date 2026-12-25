@@ -1,0 +1,116 @@
+{
+  "characters": {
+    "uzias": {
+      "id": "uzias",
+      "name": "Uzias",
+      "handle": "@uzias.juda",
+      "avatar": "assets/characters/uzias/avatar.jpg",
+      "sheetAsset": "assets/characters/uzias/sheet.jpg",
+      "status": "Rei de Judá",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2cr_26",
+      "bio": "Filho de Amazias, rei de Judá desde os dezesseis anos. Construí torres, cavei reservatórios e amei a terra. Enquanto busquei o Senhor, prosperei. Quando fiquei poderoso, entrei no templo para queimar incenso.",
+      "lineage": "Filho de Amazias · Rei de Judá"
+    }
+  },
+  "terms": {
+    "orgulhoDeUzias": {
+      "word": "o meu orgulho provocou a minha desgraça",
+      "characterId": "uzias",
+      "question": "Por que queimar incenso foi um pecado tão grave?",
+      "characterAnswer": "Porque só os sacerdotes, descendentes de Arão, foram consagrados para isso. Eu achei que, sendo rei e poderoso, podia tudo. O Senhor me mostrou que o templo não pertencia ao rei.",
+      "appNote": "Isaías recebeu sua visão 'no ano em que morreu o rei Uzias' (Is 6.1). O terremoto do tempo de Uzias é mencionado em Am 1.1 e Zc 14.5.",
+      "ref": "2 Cr 26.16–21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_26",
+      "title": "O Orgulho de Uzias",
+      "ref": "2 Cr 26.1–23",
+      "state": "playable",
+      "description": "Uzias reina 52 anos. Enquanto busca o Senhor, instruído por Zacarias, prospera: vence filisteus e árabes, constrói torres, cava reservatórios e cria máquinas de guerra. Mas, poderoso, fica orgulhoso e entra no templo para queimar incenso. O sumo sacerdote Azarias o enfrenta, e a lepra aparece em sua testa.",
+      "avatars": [
+        "uzias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_26": [
+      {
+        "id": "st-2cr26-1",
+        "characterId": "uzias",
+        "time": "Templo de Jerusalém · Altar do Incenso",
+        "image": "assets/media/2cr_26/2cr26_orgulho_de_uzias_post.jpg",
+        "mediaHint": "O rei Uzias segurando um incensário diante do altar de ouro do templo, com uma mancha de lepra surgindo na testa, enquanto o sumo sacerdote Azarias e oitenta sacerdotes o confrontam.",
+        "ref": "2 Cr 26.1–23 · ONBV",
+        "caption": "Construí torres no deserto e cavei reservatórios. Eu amava a terra, os campos e as vinhas nos montes."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_26": [
+      {
+        "id": "post-2cr26-orgulho-de-uzias",
+        "type": "image",
+        "characterId": "uzias",
+        "time": "Templo de Jerusalém · Altar do Incenso",
+        "ref": "2 Cr 26.1–23 · ONBV",
+        "badge": "2 Crônicas 26 · Jerusalém · O Rei Leproso",
+        "image": "assets/media/2cr_26/2cr26_orgulho_de_uzias_post.jpg",
+        "mediaHint": "O rei Uzias segurando um incensário diante do altar de ouro do templo, com uma mancha de lepra surgindo na testa, enquanto o sumo sacerdote Azarias e oitenta sacerdotes o confrontam.",
+        "featuredCharacters": [
+          "uzias"
+        ],
+        "likes": 1062,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor me ajudou de modo maravilhoso, e minha fama chegou longe. Então "
+          },
+          {
+            "type": "term",
+            "key": "orgulhoDeUzias",
+            "value": "o meu orgulho provocou a minha desgraça"
+          },
+          {
+            "type": "text",
+            "value": ": entrei no templo para queimar incenso. O sacerdote Azarias e oitenta sacerdotes me enfrentaram: isso não cabe ao rei! Fiquei furioso, com o incensário na mão, e a lepra apareceu na minha testa."
+          }
+        ],
+        "verse": {
+          "id": "2cr-26-1-23",
+          "ref": "2 Crônicas 26.1–23",
+          "book": "2cr",
+          "chapter": 26,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.26.NVI"
+        },
+        "contextNote": "Uzias viveu isolado até morrer, e seu filho Jotão governou em seu lugar (2 Cr 26.21).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr26-1",
+      "eraId": "2cr_26",
+      "seriesTitle": "2 Crônicas · Reis de Judá",
+      "nextLabel": "Ir para 2 Cr 27",
+      "nextReelId": "reel-2cr27-1",
+      "characterId": "uzias",
+      "videoAsset": "assets/media/2cr_26/videos/2cr26_orgulho_de_uzias_reel.mp4",
+      "posterAsset": "assets/media/2cr_26/2cr26_orgulho_de_uzias_post.jpg",
+      "mediaHint": "O rei Uzias segurando um incensário diante do altar de ouro do templo, com uma mancha de lepra surgindo na testa, enquanto o sumo sacerdote Azarias e oitenta sacerdotes o confrontam.",
+      "durationLabel": "0:32",
+      "likes": 1156,
+      "caption": "Fiquei poderoso, entrei onde só os sacerdotes entravam, e saí leproso.",
+      "subtitle": "“o seu orgulho provocou a sua desgraça” — 2 Cr 26.16",
+      "ref": "2 Cr 26.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

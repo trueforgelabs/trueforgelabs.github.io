@@ -1,0 +1,174 @@
+{
+  "characters": {},
+  "terms": {
+    "paremDeTrazer": {
+      "word": "“O povo está trazendo muito mais do que o necessário!”",
+      "characterId": "bezalel",
+      "question": "Moisés realmente precisou mandar o povo PARAR de ofertar em Êxodo 36?",
+      "characterAnswer": "Sim! Manhã após manhã chegavam tantas ofertas voluntárias de ouro, prata, tecidos e madeira que eu, Aoliabe e todos os artesãos tivemos de parar o trabalho e pedir a Moisés que anunciasse pelo acampamento: “Ninguém traga mais nada — já temos mais do que o suficiente!”",
+      "appNote": "Êxodo 36.5–7 é uma das cenas mais alegres da Bíblia: quando um povo experimenta o perdão genuíno de Deus (Êx 34), a generosidade transborda a ponto de precisar ser contida!",
+      "ref": "Êx 36.2–7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_36",
+      "title": "Generosidade Transbordante · A Tenda Ganha Forma",
+      "ref": "Êx 36.1–38",
+      "state": "playable",
+      "description": "O povo oferta tão abundantemente que Moisés precisa pedir que parem de trazer materiais; Bezalel, Aoliabe e os artesãos confeccionam as cortinas, tábuas, travessas e o Véu.",
+      "avatars": [
+        "bezalel",
+        "aoliabe",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_36": [
+      {
+        "id": "st-ex36-1",
+        "characterId": "bezalel",
+        "time": "Manhã no acampamento · Ofertas demais!",
+        "image": "assets/media/ex_36/ex36_generosidade_sobra_post.jpg",
+        "mediaHint": "Grande pátio da oficina do Tabernáculo transbordando de tecidos azul, púrpura e carmesim, toras de acácia e cestos de ouro: Bezalel e Aoliabe sorrindo surpresos enquanto Moisés anuncia ao povo que já há material mais do que suficiente!",
+        "ref": "Êx 36.1–7 · ONBV",
+        "caption": "Manhã após manhã o povo continuava trazendo ofertas voluntárias — tivemos de pedir a Moisés que mandasse parar porque já sobrava material para toda a obra!"
+      },
+      {
+        "id": "st-ex36-2",
+        "characterId": "aoliabe",
+        "time": "Oficina de tecelagem · Cortinas e Véu prontos",
+        "image": "assets/media/ex_36/ex36_cortinas_tabuas_post.jpg",
+        "mediaHint": "Artesãos e tecelãs trabalhando em sintonia perfeita sob liderança de Aoliabe (aparência canônica): grandes cortinas bordadas com querubins estendidas ao lado de tábuas de acácia revestidas de ouro e bases de prata brilhantes.",
+        "ref": "Êx 36.8–38 · ONBV",
+        "caption": "Concluímos as dez cortinas com querubins, as cobertas protetoras, as tábuas douradas com bases de prata e o majestoso Véu interno!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_36": [
+      {
+        "id": "post-ex36-parem-ofertas",
+        "type": "image",
+        "characterId": "bezalel",
+        "time": "Acampamento do Sinai · Um problema maravilhoso",
+        "ref": "Êx 36.1–7 · ONBV",
+        "badge": "Diálogo · Parte 1/2 · Mais do que o suficiente",
+        "image": "assets/media/ex_36/ex36_generosidade_sobra_post.jpg",
+        "mediaHint": "Oficina repleta de rolos de linho, ouro e madeira de acácia: Bezalel e Aoliabe conversando alegres com Moisés sobre a generosidade transbordante do povo.",
+        "featuredCharacters": [
+          "bezalel",
+          "aoliabe",
+          "moises"
+        ],
+        "likes": 948,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Aconteceu o episódio mais surpreendente da obra: tivemos de avisar "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " — "
+          },
+          {
+            "type": "term",
+            "key": "paremDeTrazer",
+            "value": "“O povo está trazendo muito mais do que o necessário!”"
+          },
+          {
+            "type": "text",
+            "value": " E Moisés precisou ordenar que parassem de trazer ofertas!"
+          }
+        ],
+        "verse": {
+          "id": "ex-36-1-7",
+          "ref": "Êxodo 36.1–7",
+          "book": "ex",
+          "chapter": 36,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.36.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. O contraste com o Egito é emocionante: no Egito o Faraó tirava a palha exigindo mais trabalho; no Sinai o povo livre de Deus doa com tanta alegria que precisa ser pedido para parar!",
+        "comments": [
+          {
+            "characterId": "bezalel",
+            "role": "Relatório alegre dos artesãos (Êx 36.4–5)",
+            "text": "Moisés! Todos os artesãos pararam o trabalho por um instante para avisar uma coisa extraordinária: o povo está trazendo muito mais do que o necessário para fazer toda a obra que o Senhor ordenou!",
+            "replies": [
+              {
+                "characterId": "moises",
+                "role": "O decreto mais raro da história (Êx 36.6)",
+                "text": "Proclamem por todo o acampamento de Israel: nenhum homem nem mulher faça mais oferta alguma para o santuário! O povo precisa ser contido de trazer tanto!"
+              },
+              {
+                "characterId": "aoliabe",
+                "role": "Abundância de sobra (Êx 36.7)",
+                "text": "O que já havia sido trazido não era apenas suficiente para toda a construção — ainda sobrava! Agora mãos à obra com excelência!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-ex36-execucao-tenda",
+        "type": "image",
+        "characterId": "aoliabe",
+        "time": "Oficinas do Sinai · Estrutura do Tabernáculo",
+        "ref": "Êx 36.8–38 · ONBV",
+        "badge": "Êxodo 36 · Parte 2/2 · Cortinas, tábuas e Véu",
+        "image": "assets/media/ex_36/ex36_cortinas_tabuas_post.jpg",
+        "mediaHint": "Grande oficina ao ar livre no deserto do Sinai mostrando a montagem de prova das tábuas de acácia douradas, bases de prata, cortinas tecidas com querubins e o Véu do Lugar Santíssimo.",
+        "featuredCharacters": [
+          "aoliabe",
+          "bezalel"
+        ],
+        "likes": 642,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Seguindo cada medida dada no monte sem improvisar um único côvado, confeccionamos as dez cortinas bordadas com querubins, os cinquenta colchetes de ouro, as cobertas protetoras, as quarenta e oito tábuas de acácia revestidas de ouro com bases de prata, o Véu interior e a cortina de entrada!"
+          }
+        ],
+        "verse": {
+          "id": "ex-36-8-38",
+          "ref": "Êxodo 36.8–38",
+          "book": "ex",
+          "chapter": 36,
+          "fromVerse": 8,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.36.NVI"
+        },
+        "contextNote": "Por que Êxodo 36–39 repete detalhadamente a execução de cada item planejado em Êxodo 25–30? No mundo bíblico, a repetição detalhada é o maior elogio à obediência fiel: após o caos do Bezerro de Ouro, Israel agora cumpre cada palavra exatamente como Deus ordenou!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex36-1",
+      "eraId": "ex_36",
+      "seriesTitle": "Oficina do Sinai · “Já Há Mais do Que o Suficiente!”",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex36-1",
+      "characterId": "bezalel",
+      "videoAsset": "assets/media/ex_36/videos/ex36_generosidade_sobra.mp4",
+      "posterAsset": "assets/media/ex_36/ex36_generosidade_sobra_post.jpg",
+      "mediaHint": "Vídeo animado: generosidade alegre do acampamento do Sinai seguida pelo trabalho meticuloso dos tecelões e carpinteiros erguendo a estrutura dourada do Tabernáculo.",
+      "durationLabel": "0:12",
+      "likes": 830,
+      "caption": "O decreto mais surpreendente do acampamento: Moisés precisa pedir ao povo que PARE de ofertar, porque já há muito mais do que o suficiente para erguer a Tenda Sagrada!",
+      "subtitle": "“O que tinham era mais do que suficiente para toda a obra.” — Êx 36.7",
+      "ref": "Êx 36.2–38 · ONBV",
+      "comments": []
+    }
+  ]
+}

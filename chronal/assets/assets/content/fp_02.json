@@ -1,0 +1,119 @@
+{
+  "characters": {
+    "epafrodito": {
+      "id": "epafrodito",
+      "name": "Epafrodito",
+      "handle": "@epafrodito.de.filipos",
+      "avatar": "assets/characters/epafrodito/avatar.jpg",
+      "sheetAsset": "assets/characters/epafrodito/sheet.jpg",
+      "status": "Quase morri pela obra de Cristo",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "fp_02",
+      "bio": "Irmão da igreja de Filipos. Os irmãos me enviaram com donativos para ajudar Paulo na prisão. Adoeci e quase morri, mas Deus teve misericórdia de mim, e voltei para casa levando a carta de Paulo.",
+      "lineage": "Enviado da igreja de Filipos"
+    }
+  },
+  "terms": {
+    "filipenses2": {
+      "word": "esvaziou-se a si mesmo",
+      "characterId": "epafrodito",
+      "question": "Por que Epafrodito estava aflito?",
+      "characterAnswer": "Porque os irmãos souberam que eu estava doente. Eu tinha saudade de todos e não queria que se preocupassem. Deus teve misericórdia de mim, e Paulo me mandou de volta para casa.",
+      "appNote": "Os filipenses enviaram Epafrodito com donativos para Paulo (2.25; 4.18).",
+      "ref": "Fp 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "fp_02",
+      "title": "Esvaziou-se a Si Mesmo",
+      "ref": "Fp 2.1–30",
+      "state": "playable",
+      "description": "Paulo pede que tenham a mesma atitude de Cristo Jesus, que, sendo Deus, esvaziou-se, tornou-se servo e foi obediente até a morte de cruz; por isso Deus lhe deu o nome acima de todo nome. Eles devem brilhar como estrelas num mundo em trevas. Paulo promete enviar Timóteo e manda de volta Epafrodito, que adoeceu e quase morreu servindo-o.",
+      "avatars": [
+        "epafrodito",
+        "paulo",
+        "jesus",
+        "timoteo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "fp_02": [
+      {
+        "id": "st-fp02-1",
+        "characterId": "epafrodito",
+        "time": "De Volta a Filipos",
+        "image": "assets/media/fp_02/fp02_filipenses_2_post.jpg",
+        "mediaHint": "Um viajante magro, recém-recuperado, entregando uma carta enrolada a um grupo de irmãos numa casa de Filipos.",
+        "ref": "Fp 2.1–30 · ONBV",
+        "caption": "Eu quase morri servindo Paulo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "fp_02": [
+      {
+        "id": "post-fp02-filipenses-2",
+        "type": "image",
+        "characterId": "epafrodito",
+        "time": "De Volta a Filipos",
+        "ref": "Fp 2.1–30 · ONBV",
+        "badge": "Filipenses 2 · Filipos · Todo Joelho",
+        "image": "assets/media/fp_02/fp02_filipenses_2_post.jpg",
+        "mediaHint": "Um viajante magro, recém-recuperado, entregando uma carta enrolada a um grupo de irmãos numa casa de Filipos.",
+        "featuredCharacters": [
+          "epafrodito"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu levei a ajuda de Filipos até Paulo, adoeci e quase morri. Voltei trazendo uma carta que falava de Cristo, que "
+          },
+          {
+            "type": "term",
+            "key": "filipenses2",
+            "value": "esvaziou-se a si mesmo"
+          },
+          {
+            "type": "text",
+            "value": " e se tornou servo."
+          }
+        ],
+        "verse": {
+          "id": "fp-02-1-30",
+          "ref": "Filipenses 2.1–30",
+          "book": "fp",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PHP.2.NVI"
+        },
+        "contextNote": "2.10–11: ao nome de Jesus todo joelho se dobrará, e toda língua confessará que Jesus Cristo é o Senhor.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-fp02-1",
+      "eraId": "fp_02",
+      "seriesTitle": "Filipenses · A Alegria na Prisão",
+      "nextLabel": "Ir para Fp 3",
+      "nextReelId": "reel-fp03-1",
+      "characterId": "epafrodito",
+      "videoAsset": "assets/media/fp_02/videos/fp02_filipenses_2_reel.mp4",
+      "posterAsset": "assets/media/fp_02/fp02_filipenses_2_post.jpg",
+      "mediaHint": "Um viajante magro, recém-recuperado, entregando uma carta enrolada a um grupo de irmãos numa casa de Filipos.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu ouvi Paulo dizer que lutamos lado a lado.",
+      "subtitle": "“foi obediente até a morte, e morte de cruz” — Fp 2.8",
+      "ref": "Fp 2.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

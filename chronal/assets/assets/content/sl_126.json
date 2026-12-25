@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo126": {
+      "word": "nossa vida parecia como um sonho",
+      "characterId": "criacao",
+      "question": "Por que semear chorando?",
+      "characterAnswer": "Porque, depois do exílio, a terra estava arrasada e a semente era pouca. Semear era um ato de fé no meio da tristeza. O salmo promete que a colheita viria com cânticos.",
+      "appNote": "O salmo celebra a volta do exílio (Ed 1–2). Os leitos secos do Neguebe se enchem de repente com as chuvas (126.4).",
+      "ref": "Sl 126 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_126",
+      "title": "Parecia um Sonho",
+      "ref": "Sl 126.1–6",
+      "state": "playable",
+      "description": "Quando o Senhor trouxe os cativos de volta a Sião, parecia um sonho: a boca se encheu de riso e as nações disseram que Deus fez grandes coisas. Agora o povo pede outra restauração, como as torrentes no deserto do Neguebe. Quem semeia com lágrimas colherá com alegria.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_126": [
+      {
+        "id": "st-sl126-1",
+        "characterId": "criacao",
+        "time": "A Volta do Exílio",
+        "image": "assets/media/sl_126/sl126_salmo_126_post.jpg",
+        "mediaHint": "Pessoas voltando a Jerusalém rindo e chorando de alegria, e num campo próximo um homem semeando com lágrimas enquanto outro colhe feixes cantando.",
+        "ref": "Sl 126.1–6 · ONBV",
+        "caption": "Os que voltaram dizem: quando o Senhor nos trouxe de volta, parecia um sonho."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_126": [
+      {
+        "id": "post-sl126-salmo-126",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "A Volta do Exílio",
+        "ref": "Sl 126.1–6 · ONBV",
+        "badge": "Salmos 126 · Cântico de Peregrinação · Semear com Lágrimas",
+        "image": "assets/media/sl_126/sl126_salmo_126_post.jpg",
+        "mediaHint": "Pessoas voltando a Jerusalém rindo e chorando de alegria, e num campo próximo um homem semeando com lágrimas enquanto outro colhe feixes cantando.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 1162,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo126",
+            "value": "nossa vida parecia como um sonho"
+          },
+          {
+            "type": "text",
+            "value": "! A nossa boca se encheu de riso. Até as nações diziam: o Senhor fez grandes coisas por eles. Traga-nos de volta outra vez, Senhor, como os rios no deserto. Quem planta chorando colherá com alegria."
+          }
+        ],
+        "verse": {
+          "id": "sl-126-1-6",
+          "ref": "Salmos 126.1–6",
+          "book": "sl",
+          "chapter": 126,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.126.NVI"
+        },
+        "contextNote": "Quem planta as sementes chorando colherá as espigas com cantos de alegria (Sl 126.5).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl126-1",
+      "eraId": "sl_126",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 127",
+      "nextReelId": "reel-sl127-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_126/videos/sl126_salmo_126_reel.mp4",
+      "posterAsset": "assets/media/sl_126/sl126_salmo_126_post.jpg",
+      "mediaHint": "Pessoas voltando a Jerusalém rindo e chorando de alegria, e num campo próximo um homem semeando com lágrimas enquanto outro colhe feixes cantando.",
+      "durationLabel": "0:36",
+      "likes": 1056,
+      "caption": "Voltar a Sião parecia um sonho. Quem semeia com lágrimas colhe cantando.",
+      "subtitle": "“nossa vida parecia como um sonho” — Sl 126.1",
+      "ref": "Sl 126.1–6 · ONBV",
+      "comments": []
+    }
+  ]
+}

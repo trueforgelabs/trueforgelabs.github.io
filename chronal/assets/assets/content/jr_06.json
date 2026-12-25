@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias6": {
+      "word": "Perguntem qual é o bom caminho",
+      "characterId": "jeremias",
+      "question": "O que são os caminhos antigos?",
+      "characterAnswer": "Não é saudade do passado. Eu falo do caminho da aliança que os nossos pais conheciam: obedecer a Deus, fazer justiça. Nele está o descanso.",
+      "appNote": "Jesus promete descanso para a alma em Mt 11.29, ecoando 6.16. A falsa paz de 6.14 volta em 8.11 e Ez 13.10.",
+      "ref": "Jr 6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_06",
+      "title": "Paz, Paz, Quando Não Há Paz",
+      "ref": "Jr 6.1–30",
+      "state": "playable",
+      "description": "Os filhos de Benjamim devem fugir de Jerusalém, porque o mal vem do norte. Os ouvidos do povo estão fechados. Profetas e sacerdotes tratam a ferida do povo superficialmente, dizendo paz, paz, quando não há paz. Deus convida a perguntar pelos caminhos antigos, mas eles dizem: não queremos andar neles.",
+      "avatars": [
+        "jeremias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_06": [
+      {
+        "id": "st-jr06-1",
+        "characterId": "jeremias",
+        "time": "Nas Encruzilhadas",
+        "image": "assets/media/jr_06/jr06_jeremias_6_post.jpg",
+        "mediaHint": "Jeremias numa encruzilhada de estradas antigas, apontando para uma trilha de pedra, enquanto o povo segue outro caminho.",
+        "ref": "Jr 6.1–30 · ONBV",
+        "caption": "Eu fiquei nas encruzilhadas mostrando os caminhos antigos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_06": [
+      {
+        "id": "post-jr06-jeremias-6",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Nas Encruzilhadas",
+        "ref": "Jr 6.1–30 · ONBV",
+        "badge": "Jeremias 6 · Jerusalém · O Bom Caminho",
+        "image": "assets/media/jr_06/jr06_jeremias_6_post.jpg",
+        "mediaHint": "Jeremias numa encruzilhada de estradas antigas, apontando para uma trilha de pedra, enquanto o povo segue outro caminho.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os falsos profetas dizem: paz, paz! Mas não há paz. Eu repito o que Deus diz: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias6",
+            "value": "Perguntem qual é o bom caminho"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jr-06-1-30",
+          "ref": "Jeremias 6.1–30",
+          "book": "jr",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.6.NVI"
+        },
+        "contextNote": "Tecoa e Bete-Haquerém (6.1) eram cidades ao sul de Jerusalém, usadas para dar sinais de alarme.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr06-1",
+      "eraId": "jr_06",
+      "seriesTitle": "Jeremias · O Chamado e os Avisos",
+      "nextLabel": "Ir para Jr 7",
+      "nextReelId": "reel-jr07-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_06/videos/jr06_jeremias_6_reel.mp4",
+      "posterAsset": "assets/media/jr_06/jr06_jeremias_6_post.jpg",
+      "mediaHint": "Jeremias numa encruzilhada de estradas antigas, apontando para uma trilha de pedra, enquanto o povo segue outro caminho.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Eu digo: perguntem qual é o bom caminho e andem nele.",
+      "subtitle": "“Perguntem qual é o bom caminho” — Jr 6.16",
+      "ref": "Jr 6.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

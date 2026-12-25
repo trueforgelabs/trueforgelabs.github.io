@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel17": {
+      "word": "eu, o Senhor, derrubo as grandes árvores e faço crescer as pequenas",
+      "characterId": "ezequiel",
+      "question": "Quem é o broto plantado por Deus?",
+      "characterAnswer": "Eu vi um rei da linhagem de Davi que Deus mesmo planta. Ele cresce e dá abrigo a todas as aves. É uma promessa do Messias.",
+      "appNote": "A primeira águia é Nabucodonosor, que levou Joaquim (17.12); a segunda é o faraó do Egito (17.15). Jesus usa a imagem da árvore que abriga as aves em Mt 13.31–32.",
+      "ref": "Ez 17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_17",
+      "title": "Duas Águias e um Cedro",
+      "ref": "Ez 17.1–24",
+      "state": "playable",
+      "description": "Uma parábola: uma grande águia arranca o topo de um cedro do Líbano e o leva a uma terra de comerciantes, e planta uma videira que cresce baixa. A videira se volta para outra águia. É Zedequias, que quebrou o juramento à Babilônia e buscou o Egito. Mas Deus mesmo vai plantar um broto de cedro num monte alto, e ele se tornará um cedro magnífico.",
+      "avatars": [
+        "ezequiel",
+        "zedequias",
+        "nabucodonosor"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_17": [
+      {
+        "id": "st-ez17-1",
+        "characterId": "ezequiel",
+        "time": "Uma Parábola de Águias",
+        "image": "assets/media/ez_17/ez17_ezequiel_17_post.jpg",
+        "mediaHint": "Uma águia gigante arrancando o topo de um cedro do Líbano, enquanto uma videira se estica em direção a outra águia.",
+        "ref": "Ez 17.1–24 · ONBV",
+        "caption": "Eu contei a parábola das duas águias."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_17": [
+      {
+        "id": "post-ez17-ezequiel-17",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "Uma Parábola de Águias",
+        "ref": "Ez 17.1–24 · ONBV",
+        "badge": "Ezequiel 17 · Judá · O Broto do Cedro",
+        "image": "assets/media/ez_17/ez17_ezequiel_17_post.jpg",
+        "mediaHint": "Uma águia gigante arrancando o topo de um cedro do Líbano, enquanto uma videira se estica em direção a outra águia.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Zedequias quebrou o juramento e buscou o Egito. Mas Deus prometeu plantar um broto novo. "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel17",
+            "value": "eu, o Senhor, derrubo as grandes árvores e faço crescer as pequenas"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ez-17-1-24",
+          "ref": "Ezequiel 17.1–24",
+          "book": "ez",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.17.NVI"
+        },
+        "contextNote": "2 Cr 36.13 diz que Zedequias se rebelou contra Nabucodonosor, que o tinha feito jurar em nome de Deus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez17-1",
+      "eraId": "ez_17",
+      "seriesTitle": "Ezequiel · Sinais para Jerusalém",
+      "nextLabel": "Ir para Ez 18",
+      "nextReelId": "reel-ez18-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_17/videos/ez17_ezequiel_17_reel.mp4",
+      "posterAsset": "assets/media/ez_17/ez17_ezequiel_17_post.jpg",
+      "mediaHint": "Uma águia gigante arrancando o topo de um cedro do Líbano, enquanto uma videira se estica em direção a outra águia.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "Eu ouvi Deus: eu derrubo as árvores grandes e faço crescer as pequenas.",
+      "subtitle": "“eu, o Senhor, derrubo as grandes árvores e faço crescer as pequenas” — Ez 17.24",
+      "ref": "Ez 17.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

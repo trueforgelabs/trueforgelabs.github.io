@@ -1,0 +1,142 @@
+{
+  "characters": {
+    "simei": {
+      "id": "simei",
+      "name": "Simei",
+      "handle": "@simei.benjamita",
+      "avatar": "assets/characters/simei/avatar.jpg",
+      "sheetAsset": "assets/characters/simei/sheet.jpg",
+      "status": "Atirou pedras no rei em fuga",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2sm_16",
+      "bio": "Benjamita da família de Saul, de Baurim. Quando o rei fugia de Absalão, desci a encosta atirando pedras e poeira e gritando que ele era um assassino.",
+      "lineage": "Tribo de Benjamim · Família de Saul"
+    }
+  },
+  "terms": {
+    "deixeQueAmaldicoe": {
+      "word": "deixem que ele amaldiçoe",
+      "characterId": "simei",
+      "question": "Por que você acha que o rei não mandou matá-lo?",
+      "characterAnswer": "Ele disse que talvez o Senhor tivesse me mandado. Se o próprio filho dele queria matá-lo, por que se ofender com um benjamita? Até hoje não sei se foi fraqueza ou fé. Mas sei que fiquei vivo.",
+      "appNote": "Davi aceita a humilhação como disciplina divina (2 Sm 16.10–12). Simei pedirá perdão na volta do rei (2 Sm 19.18–23), mas o assunto voltará em 1 Rs 2.8–9.",
+      "ref": "2 Sm 16.5–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_16",
+      "title": "As Pedras de Simei",
+      "ref": "2 Sm 16.1–23",
+      "state": "playable",
+      "description": "Ziba engana Davi acusando Mefibosete. Em Baurim, Simei, da família de Saul, amaldiçoa o rei e atira pedras. Davi impede Abisai de matá-lo: talvez o Senhor o tenha mandado amaldiçoar. Em Jerusalém, Aitofel aconselha Absalão a tomar as concubinas do pai.",
+      "avatars": [
+        "simei",
+        "davi",
+        "abisai",
+        "absalao",
+        "aitofel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_16": [
+      {
+        "id": "st-2sm16-1",
+        "characterId": "simei",
+        "time": "Encosta de Baurim · Caminho da Fuga",
+        "image": "assets/media/2sm_16/2sm16_pedras_simei_post.jpg",
+        "mediaHint": "Simei na encosta de um monte atirando pedras e poeira contra Davi e seus homens que passam pela estrada abaixo, enquanto Abisai ergue a espada e Davi o segura pelo braço.",
+        "ref": "2 Sm 16.1–23 · ONBV",
+        "caption": "O rei passou fugindo bem diante da minha casa em Baurim. Desci a encosta e despejei sobre ele tudo o que a casa de Saul guardava contra ele."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_16": [
+      {
+        "id": "post-2sm16-pedras-simei",
+        "type": "image",
+        "characterId": "simei",
+        "time": "Encosta de Baurim · Caminho da Fuga",
+        "ref": "2 Sm 16.1–23 · ONBV",
+        "badge": "2 Samuel 16 · Baurim · O Rei Aceita a Maldição",
+        "image": "assets/media/2sm_16/2sm16_pedras_simei_post.jpg",
+        "mediaHint": "Simei na encosta de um monte atirando pedras e poeira contra Davi e seus homens que passam pela estrada abaixo, enquanto Abisai ergue a espada e Davi o segura pelo braço.",
+        "featuredCharacters": [
+          "simei",
+          "davi",
+          "abisai"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Gritei: fora daqui, assassino, homem perverso! O Senhor está devolvendo a você o sangue da casa de Saul! "
+          },
+          {
+            "type": "mention",
+            "characterId": "abisai",
+            "value": "@abisai.valente"
+          },
+          {
+            "type": "text",
+            "value": " quis cortar a minha cabeça, mas o rei não deixou. Ele disse: "
+          },
+          {
+            "type": "term",
+            "key": "deixeQueAmaldicoe",
+            "value": "deixem que ele amaldiçoe"
+          },
+          {
+            "type": "text",
+            "value": " E continuei atirando pedras até eles sumirem na estrada."
+          }
+        ],
+        "verse": {
+          "id": "2sm-16-1-23",
+          "ref": "2 Samuel 16.1–23",
+          "book": "2sm",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.16.NVI"
+        },
+        "contextNote": "Aitofel aconselha Absalão a tomar publicamente as concubinas de Davi no terraço do palácio (2 Sm 16.21–22), cumprindo literalmente o anúncio de Natã em 2 Sm 12.11–12.",
+        "comments": [
+          {
+            "characterId": "abisai",
+            "role": "Sobrinho do rei",
+            "text": "Por que esse cachorro morto amaldiçoa o rei, meu senhor? Deixe-me ir até lá e cortar a cabeça dele!"
+          },
+          {
+            "characterId": "davi",
+            "role": "Rei em fuga",
+            "text": "Se ele amaldiçoa porque o Senhor mandou, quem pode perguntar por quê? Talvez o Senhor veja a minha aflição."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm16-1",
+      "eraId": "2sm_16",
+      "seriesTitle": "2 Samuel · A Revolta de Absalão",
+      "nextLabel": "Ir para 2 Sm 17",
+      "nextReelId": "reel-2sm17-1",
+      "characterId": "simei",
+      "videoAsset": "assets/media/2sm_16/videos/2sm16_pedras_simei_reel.mp4",
+      "posterAsset": "assets/media/2sm_16/2sm16_pedras_simei_post.jpg",
+      "mediaHint": "Simei na encosta de um monte atirando pedras e poeira contra Davi e seus homens que passam pela estrada abaixo, enquanto Abisai ergue a espada e Davi o segura pelo braço.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Atirei pedras no rei que fugia. E ele não deixou que me tocassem.",
+      "subtitle": "“assassino, criminoso!” — 2 Sm 16.7",
+      "ref": "2 Sm 16.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

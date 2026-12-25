@@ -1,0 +1,112 @@
+{
+  "characters": {},
+  "terms": {
+    "nemSoDePao": {
+      "word": "não só de pão viverá o homem, mas de tudo o que procede da boca do Senhor",
+      "characterId": "moises",
+      "question": "Por que você diz que a fartura de Canaã pode ser até mais perigosa para a fé do que a fome do deserto?",
+      "characterAnswer": "Porque no deserto a gente acorda sabendo que depende de Deus para o pão de cada manhã! Mas quando a mesa está farta, as casas são belas e o ouro se multiplica, o coração humano tem uma tentação traiçoeira: olhar no espelho e murmurar 'foi a minha força que conquistou tudo isso'. Nunca esqueçam que até a força para trabalhar vem do Senhor!",
+      "appNote": "Dt 8.3 foi a primeira Escritura citada por Jesus no deserto ao resistir à tentação (Mt 4.4) — mostrando que a verdadeira sustentação da vida está na confiança na Palavra de Deus.",
+      "ref": "Dt 8.2–4, 17–18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_08",
+      "title": "Nem Só de Pão Viverá o Homem",
+      "ref": "Dt 8.1–20",
+      "state": "playable",
+      "description": "Moisés recorda o significado espiritual do maná, das roupas que não envelheceram e dos pés que não incharam durante quarenta anos — alertando contra o perigo sutil da autossuficiência na prosperidade.",
+      "avatars": [
+        "moises",
+        "nova_geracao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_08": [
+      {
+        "id": "st-dt08-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · A Lição do Maná",
+        "image": "assets/media/dt_08/dt08_mana_pao_post.jpg",
+        "mediaHint": "Mãos segurando grãos brancos luminosos de maná ao amanhecer no deserto, com transição visual para campos férteis de trigo, fontes cristalinas, oliveiras e romãs em Canaã.",
+        "ref": "Dt 8.1–20 · ONBV",
+        "caption": "Quarenta anos sem as roupas gastarem nem os pés incharem! O maná não era só comida: era o Senhor ensinando que não só de pão vive o ser humano, mas de toda palavra que sai da boca de Deus!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_08": [
+      {
+        "id": "post-dt08-nem-so-de-pao",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Gratidão na Fartura",
+        "ref": "Dt 8.1–20 · ONBV",
+        "badge": "Deuteronômio 8 · Maná & Humildade",
+        "image": "assets/media/dt_08/dt08_mana_pao_post.jpg",
+        "mediaHint": "Moisés mostrando o horizonte fértil além do Jordão — ribeiros, colinas de oliveiras e campos de trigo — enquanto fala à nova geração com ternura e alerta.",
+        "featuredCharacters": [
+          "moises",
+          "nova_geracao"
+        ],
+        "likes": 1038,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Lembrem-se de todo o caminho destes quarenta anos! Por que Deus nos sustentou com um maná que nossos pais nunca tinham visto? Para ensinar ao nosso coração que "
+          },
+          {
+            "type": "term",
+            "key": "nemSoDePao",
+            "value": "não só de pão viverá o homem, mas de tudo o que procede da boca do Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". Durante quarenta anos suas roupas não se gastaram nem seus pés incharam! Agora vocês entram numa terra boa de ribeiros, trigo, azeite e mel. Quando comerem e se fartarem, bendigam ao Senhor e jamais digam no coração 'a minha própria força conquistou estas riquezas' — porque é Ele quem lhes dá força!"
+          }
+        ],
+        "verse": {
+          "id": "dt-08-1-20",
+          "ref": "Deuteronômio 8.1–20",
+          "book": "dt",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.8.NVI"
+        },
+        "contextNote": "Dt 8 articula uma teologia profunda da memória: lembrar das privações do deserto é o antídoto contra a arrogância espiritual nos tempos de abundância.",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Herdeiros da Promessa",
+            "text": "É verdade: nossas sandálias e túnicas atravessaram anos de pedras e sol sem se desfazerem! Quando colhermos o primeiro trigo em Canaã, a primeira gratidão será dEle.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt08-1",
+      "eraId": "dt_08",
+      "seriesTitle": "Nem Só de Pão · A Lição do Deserto",
+      "nextLabel": "Ir para Dt 9",
+      "nextReelId": "reel-dt09-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_08/videos/dt08_mana_reel.mp4",
+      "posterAsset": "assets/media/dt_08/dt08_mana_pao_post.jpg",
+      "mediaHint": "Transição poética do orvalho e maná no deserto para fontes de água pura e campos dourados de trigo em Canaã.",
+      "durationLabel": "0:32",
+      "likes": 1005,
+      "caption": "Roupas que não gastaram, pés que não incharam, maná a cada manhã — para aprendermos a viver da Palavra de Deus!",
+      "subtitle": "“Não só de pão viverá o homem, mas de toda palavra do Senhor.” — Dt 8.3",
+      "ref": "Dt 8.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

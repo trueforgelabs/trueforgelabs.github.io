@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "isaias44": {
+      "word": "Eu sou o Primeiro e o Último, além de mim não há outro Deus",
+      "characterId": "isaias",
+      "question": "Por que zombar dos ídolos?",
+      "characterAnswer": "Porque eu queria que o povo visse o absurdo. Um pedaço de madeira não ouve nem salva. Só o Deus que criou a árvore é digno de adoração.",
+      "appNote": "Ap 1.8 e 22.13 usam o título primeiro e último para Jesus. Ciro é nomeado em 44.28 mais de um século antes de conquistar a Babilônia em 539 a.C. (Ed 1.1–4).",
+      "ref": "Is 44 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "is_44",
+      "title": "O Carpinteiro e o Ídolo",
+      "ref": "Is 44.1–28",
+      "state": "playable",
+      "description": "Deus vai derramar o seu Espírito sobre os descendentes de Jacó. Ele é o primeiro e o último; não há outro Deus. Isaías zomba dos ídolos: o carpinteiro corta uma árvore, usa metade para cozinhar e com a outra metade faz um deus e se ajoelha. Deus apaga os pecados como nuvem e chama Ciro de seu pastor.",
+      "avatars": [
+        "isaias",
+        "ciro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "is_44": [
+      {
+        "id": "st-is44-1",
+        "characterId": "isaias",
+        "time": "Na Oficina do Ídolo",
+        "image": "assets/media/is_44/is44_isaias_44_post.jpg",
+        "mediaHint": "Um carpinteiro esculpindo um ídolo de madeira ao lado de uma fogueira feita com a outra metade da mesma árvore.",
+        "ref": "Is 44.1–28 · ONBV",
+        "caption": "Eu vi um homem cozinhar com metade da árvore e adorar a outra metade."
+      }
+    ]
+  },
+  "postsByEra": {
+    "is_44": [
+      {
+        "id": "post-is44-isaias-44",
+        "type": "image",
+        "characterId": "isaias",
+        "time": "Na Oficina do Ídolo",
+        "ref": "Is 44.1–28 · ONBV",
+        "badge": "Isaías 44 · Babilônia · Só Há um Deus",
+        "image": "assets/media/is_44/is44_isaias_44_post.jpg",
+        "mediaHint": "Um carpinteiro esculpindo um ídolo de madeira ao lado de uma fogueira feita com a outra metade da mesma árvore.",
+        "featuredCharacters": [
+          "isaias"
+        ],
+        "likes": 1128,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele assa a carne no fogo e, com o que sobra da madeira, faz um deus. Eu ri dessa loucura. O Senhor diz: "
+          },
+          {
+            "type": "term",
+            "key": "isaias44",
+            "value": "Eu sou o Primeiro e o Último, além de mim não há outro Deus"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "is-44-1-28",
+          "ref": "Isaías 44.1–28",
+          "book": "is",
+          "chapter": 44,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ISA.44.NVI"
+        },
+        "contextNote": "O Espírito derramado como água na terra seca (44.3) ecoa em Jl 2.28 e Jo 7.38–39.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-is44-1",
+      "eraId": "is_44",
+      "seriesTitle": "Isaías · Consolem o Meu Povo",
+      "nextLabel": "Ir para Is 45",
+      "nextReelId": "reel-is45-1",
+      "characterId": "isaias",
+      "videoAsset": "assets/media/is_44/videos/is44_isaias_44_reel.mp4",
+      "posterAsset": "assets/media/is_44/is44_isaias_44_post.jpg",
+      "mediaHint": "Um carpinteiro esculpindo um ídolo de madeira ao lado de uma fogueira feita com a outra metade da mesma árvore.",
+      "durationLabel": "0:34",
+      "likes": 694,
+      "caption": "Eu ouvi Deus: eu sou o primeiro e o último.",
+      "subtitle": "“Eu sou o Primeiro e o Último, além de mim não há outro Deus” — Is 44.6",
+      "ref": "Is 44.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

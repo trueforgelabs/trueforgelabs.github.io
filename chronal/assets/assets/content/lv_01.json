@@ -1,0 +1,163 @@
+{
+  "characters": {},
+  "terms": {
+    "chamadoDaTenda": {
+      "word": "O Senhor chamou Moisés de dentro da Tenda do Encontro",
+      "characterId": "moises",
+      "question": "Qual é a ligação direta entre o último versículo de Êxodo 40 e Levítico 1.1?",
+      "characterAnswer": "Quando a glória do Senhor encheu o Tabernáculo, o esplendor era tão intenso que eu não conseguia sequer entrar na Tenda! Então Deus tomou a iniciativa de graça e me CHAMOU de dentro da Tenda para nos ensinar o caminho seguro de aproximação, perdão e comunhão!",
+      "appNote": "Na tradição hebraica, o livro chama-se “Vayikrá” (“E Ele chamou”) — destacando que a adoração começa sempre com o convite gracioso de Deus, nunca com esforço humano!",
+      "ref": "Lv 1.1–2 · ONBV"
+    },
+    "holocaustoVoluntario": {
+      "word": "holocausto voluntário (do novilho às duas rolinhas)",
+      "characterId": "arao",
+      "question": "Por que o holocausto previa três opções diferentes: gado, ovelha/cabra ou aves?",
+      "characterAnswer": "Para que a pobreza nunca excluísse ninguém da adoração! Quem tinha posses trazia um novilho; quem tinha recursos médios trazia um cordeiro ou cabrito; e o mais pobre trazia apenas uma rolinha ou um pombinho — e diante de Deus TODAS as três ofertas subiam igualmente como “aroma agradável ao Senhor”!",
+      "appNote": "A palavra “holocausto” (*olah*, “o que sobe”) indica que a oferta inteira subia no altar em entrega total e consagração voluntária, com a imposição das mãos sobre a cabeça do animal (v. 4) expressando identificação pessoal.",
+      "ref": "Lv 1.3–17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_01",
+      "title": "O Chamado da Tenda · O Holocausto de Entrega",
+      "ref": "Lv 1.1–17",
+      "state": "playable",
+      "description": "Da Tenda do Encontro cheia de glória, o Senhor chama Moisés e inaugura o caminho da comunhão com o Holocausto — oferta voluntária acessível tanto ao rico quanto ao pobre.",
+      "avatars": [
+        "moises",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_01": [
+      {
+        "id": "st-lv01-1",
+        "characterId": "moises",
+        "time": "Entrada da Tenda do Encontro · “Vayikrá”",
+        "image": "assets/media/lv_01/lv01_chamado_tenda_post.jpg",
+        "mediaHint": "Entrada luminosa do Tabernáculo no centro do acampamento sob a Nuvem de Glória: Moisés (aparência canônica) em escuta reverente diante da porta da Tenda enquanto a luz dourada emana do santuário.",
+        "ref": "Lv 1.1–9 · ONBV",
+        "caption": "Eu não conseguia entrar na Tenda cheia de glória — mas o próprio Senhor me chamou de dentro dela para ensinar Israel a caminhar em comunhão com Ele!"
+      },
+      {
+        "id": "st-lv01-2",
+        "characterId": "arao",
+        "time": "Altar de Bronze · Do novilho à pombinha",
+        "image": "assets/media/lv_01/lv01_holocausto_altar_post.jpg",
+        "mediaHint": "Pátio ensolarado do Tabernáculo: Arão (aparência canônica) acolhendo com igual respeito um israelita humilde trazendo duas rolinhas ao Altar de Bronze onde sobe a fumaça serena da oferta.",
+        "ref": "Lv 1.10–17 · ONBV",
+        "caption": "Seja um novilho, um cordeiro ou uma simples pombinha trazida por um pobre: quando entregue de coração voluntário, sobe igualmente como aroma agradável ao Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_01": [
+      {
+        "id": "post-lv01-chamado-holocausto",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Tenda do Encontro · Abertura de Levítico",
+        "ref": "Lv 1.1–9 · ONBV",
+        "badge": "Levítico 1 · Parte 1/2 · Entrega total",
+        "image": "assets/media/lv_01/lv01_chamado_tenda_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) à entrada da Tenda do Encontro envolta pela Nuvem dourada de glória recebendo as instruções das cinco ofertas da aliança.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 812,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": ""
+          },
+          {
+            "type": "term",
+            "key": "chamadoDaTenda",
+            "value": "O Senhor me chamou de dentro da Tenda do Encontro"
+          },
+          {
+            "type": "text",
+            "value": " e ensinou o primeiro caminho de aproximação: o "
+          },
+          {
+            "type": "term",
+            "key": "holocaustoVoluntario",
+            "value": "holocausto voluntário (do novilho às duas rolinhas)"
+          },
+          {
+            "type": "text",
+            "value": ". O adorador impõe a mão sobre a cabeça da oferta sem defeito, apresentando sua própria vida em entrega inteira e reconciliação diante de Deus!"
+          }
+        ],
+        "verse": {
+          "id": "lv-1-1-9",
+          "ref": "Levítico 1.1–9",
+          "book": "lv",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.1.NVI"
+        },
+        "contextNote": "Repare que Levítico não começa com proibições, mas com um convite voluntário (“quando algum de vocês trouxer uma oferta…”, v. 2): o sistema sacrificial era o presente de graça de Deus para restaurar o acesso humano à sua presença!",
+        "comments": []
+      },
+      {
+        "id": "post-lv01-oferta-pobre",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Altar de Bronze · Ninguém excluído",
+        "ref": "Lv 1.10–17 · ONBV",
+        "badge": "Levítico 1 · Parte 2/2 · Acesso para todos",
+        "image": "assets/media/lv_01/lv01_holocausto_altar_post.jpg",
+        "mediaHint": "Cena afetuosa no pátio do Tabernáculo: Arão recebendo a pequena oferta de aves de um adorador simples junto ao Altar de Bronze sob céu claro do Sinai.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 745,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No culto ao Senhor não existe adorador de segunda classe: tanto o rebanho grande quanto as pequenas rolinhas ou pombinhos do trabalhador simples recebem diante do altar exatamente a mesma aprovação — “holocausto, oferta preparada no fogo, de aroma agradável ao Senhor”!"
+          }
+        ],
+        "verse": {
+          "id": "lv-1-10-17",
+          "ref": "Levítico 1.10–17",
+          "book": "lv",
+          "chapter": 1,
+          "fromVerse": 10,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.1.NVI"
+        },
+        "contextNote": "A frase idêntica “aroma agradável ao Senhor” aplicada ao boi (v. 9), ao cordeiro (v. 13) e à pombinha (v. 17) ensina que Deus mede a oferta pelo coração disposto, jamais pelo valor monetário!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv01-1",
+      "eraId": "lv_01",
+      "seriesTitle": "Levítico 1 · O Chamado da Tenda do Encontro",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv01-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/lv_01/videos/lv01_chamado_tenda.mp4",
+      "posterAsset": "assets/media/lv_01/lv01_chamado_tenda_post.jpg",
+      "mediaHint": "Vídeo animado: luz dourada da Glória emanando da entrada do Tabernáculo enquanto Moisés escuta o chamado divino que inaugura o livro de Levítico.",
+      "durationLabel": "0:12",
+      "likes": 780,
+      "caption": "De dentro da Tenda cheia de glória, o Senhor tomou a iniciativa e me chamou para revelar ao povo o caminho da comunhão.",
+      "subtitle": "“O Senhor chamou Moisés de dentro da Tenda do Encontro.” — Lv 1.1",
+      "ref": "Lv 1.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

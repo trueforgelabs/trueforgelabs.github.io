@@ -1,0 +1,130 @@
+{
+  "characters": {},
+  "terms": {
+    "oQueMeuDeusDisser": {
+      "word": "o que o meu Deus disser, isso falarei",
+      "characterId": "micaias",
+      "question": "Por que Josafá pediu um profeta do Senhor, se já havia quatrocentos?",
+      "characterAnswer": "Porque ele percebeu que aqueles profetas falavam o que o rei de Israel queria ouvir. Josafá sabia que só uma palavra do Senhor valia. Mas, mesmo assim, foi à batalha.",
+      "appNote": "Relato paralelo em 1 Rs 22. Crônicas acrescenta que o Senhor afastou os carros de Josafá quando ele clamou (2 Cr 18.31).",
+      "ref": "2 Cr 18.12–27 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_18",
+      "title": "Josafá e Micaías",
+      "ref": "2 Cr 18.1–34",
+      "state": "playable",
+      "description": "Josafá se alia a Acabe por casamento e vai com ele a Ramote-Gileade. Josafá pede que consultem o Senhor. Quatrocentos profetas prometem vitória, mas Micaías anuncia Israel disperso como ovelhas sem pastor. Na batalha, os carros sírios perseguem Josafá; ele clama, e o Senhor o salva. Acabe morre por uma flecha ao acaso.",
+      "avatars": [
+        "micaias",
+        "josafa",
+        "acabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_18": [
+      {
+        "id": "st-2cr18-1",
+        "characterId": "micaias",
+        "time": "Samaria · Conselho de Guerra",
+        "image": "assets/media/2cr_18/2cr18_micaias_josafa_post.jpg",
+        "mediaHint": "O profeta Micaías de pé diante dos reis Acabe e Josafá sentados em tronos na porta de Samaria, com quatrocentos profetas gesticulando ao redor.",
+        "ref": "2 Cr 18.1–34 · ONBV",
+        "caption": "Josafá perguntou: não há aqui nenhum profeta do Senhor a quem possamos consultar? Então me chamaram."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_18": [
+      {
+        "id": "post-2cr18-micaias-josafa",
+        "type": "image",
+        "characterId": "micaias",
+        "time": "Samaria · Conselho de Guerra",
+        "ref": "2 Cr 18.1–34 · ONBV",
+        "badge": "2 Crônicas 18 · Ramote-Gileade · Uma Voz Contra Quatrocentas",
+        "image": "assets/media/2cr_18/2cr18_micaias_josafa_post.jpg",
+        "mediaHint": "O profeta Micaías de pé diante dos reis Acabe e Josafá sentados em tronos na porta de Samaria, com quatrocentos profetas gesticulando ao redor.",
+        "featuredCharacters": [
+          "micaias",
+          "josafa",
+          "acabe"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O mensageiro me pediu para concordar com os outros profetas. Respondi: "
+          },
+          {
+            "type": "term",
+            "key": "oQueMeuDeusDisser",
+            "value": "o que o meu Deus disser, isso falarei"
+          },
+          {
+            "type": "text",
+            "value": ". Diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
+            "type": "text",
+            "value": " e de "
+          },
+          {
+            "type": "mention",
+            "characterId": "josafa",
+            "value": "@josafa.juda"
+          },
+          {
+            "type": "text",
+            "value": ", contei que vi Israel espalhado pelos montes como ovelhas sem pastor. Na batalha, Josafá clamou ao Senhor, e os carros sírios o deixaram."
+          }
+        ],
+        "verse": {
+          "id": "2cr-18-1-34",
+          "ref": "2 Crônicas 18.1–34",
+          "book": "2cr",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.18.NVI"
+        },
+        "contextNote": "A aliança com Acabe por casamento (2 Cr 18.1) trará consequências: o filho de Josafá se casará com Atalia, filha de Acabe (2 Cr 21.6).",
+        "comments": [
+          {
+            "characterId": "josafa",
+            "role": "Rei de Judá",
+            "text": "Clamei ao Senhor no meio da batalha, e os carros que me perseguiam se afastaram."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr18-1",
+      "eraId": "2cr_18",
+      "seriesTitle": "2 Crônicas · Josafá",
+      "nextLabel": "Ir para 2 Cr 19",
+      "nextReelId": "reel-2cr19-1",
+      "characterId": "micaias",
+      "videoAsset": "assets/media/2cr_18/videos/2cr18_micaias_josafa_reel.mp4",
+      "posterAsset": "assets/media/2cr_18/2cr18_micaias_josafa_post.jpg",
+      "mediaHint": "O profeta Micaías de pé diante dos reis Acabe e Josafá sentados em tronos na porta de Samaria, com quatrocentos profetas gesticulando ao redor.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "Quatrocentos prometiam vitória. Eu disse só o que o meu Deus falou.",
+      "subtitle": "“o que o meu Deus disser, isso falarei” — 2 Cr 18.13",
+      "ref": "2 Cr 18.1–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

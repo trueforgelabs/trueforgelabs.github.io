@@ -1,0 +1,121 @@
+{
+  "characters": {},
+  "terms": {
+    "ecoDoAmem": {
+      "word": "todo o povo responderá e dirá: Amém!",
+      "characterId": "levitas_arca",
+      "question": "Por que tantas das advertências proclamadas no vale entre Gerizim e Ebal falam de pecados cometidos em segredo, como desviar um cego ou mover um marco?",
+      "characterAnswer": "Porque nenhum juiz humano consegue vigiar o que alguém faz no escuro — mas o Senhor vê! Quando todo Israel responde 'Amém!' diante das duas montanhas contra quem faz ídolo escondido, desonra os pais, engana um cego na estrada ou perverte o direito do órfão e da viúva, a própria consciência da nação inteira se compromete com a justiça!",
+      "appNote": "A acústica natural do anfiteatro entre o Monte Gerizim e o Monte Ebal (junto a Siquém) permite que uma voz erguida no vale seja ouvida nitidamente em ambas as encostas — cerimônia cumprida em Js 8.30–35.",
+      "ref": "Dt 27.1–8, 14–26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_27",
+      "title": "Pedras no Monte Ebal e o Eco de “Amém”",
+      "ref": "Dt 27.1–26",
+      "state": "playable",
+      "description": "Moisés e os anciãos ordenam erguer grandes pedras caiadas com a Lei gravada com clareza ao atravessarem o Jordão, construir um altar de pedras não lavradas no Monte Ebal e proclamar bênçãos e alertas entre Gerizim e Ebal respondidos com 'Amém!'",
+      "avatars": [
+        "moises",
+        "anciaos_israel",
+        "levitas_arca",
+        "nova_geracao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_27": [
+      {
+        "id": "st-dt27-1",
+        "characterId": "levitas_arca",
+        "time": "Montes Gerizim e Ebal · O Eco do Vale",
+        "image": "assets/media/dt_27/dt27_gerizim_ebal_post.jpg",
+        "mediaHint": "Grandes pedras caiadas de branco com as palavras da Lei gravadas nitidamente no cume do Monte Ebal junto a um altar de pedras naturais, enquanto seis tribos se posicionam no Monte Gerizim e seis no Ebal no vale natural de Siquém.",
+        "ref": "Dt 27.1–26 · ONBV",
+        "caption": "Seis tribos sobre o Monte Gerizim para abençoar, seis tribos sobre o Monte Ebal — e no meio do vale nós levitas ergueremos a voz, ouvindo todo Israel responder em coro: 'Amém!'"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_27": [
+      {
+        "id": "post-dt27-pedras-ebal",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Cerimônia da Entrada",
+        "ref": "Dt 27.1–26 · ONBV",
+        "badge": "Deuteronômio 27 · Gerizim, Ebal & Doze Améns",
+        "image": "assets/media/dt_27/dt27_gerizim_ebal_post.jpg",
+        "mediaHint": "Moisés com os anciãos e os levitas detalhando a futura cerimônia monumental no vale entre os montes Gerizim e Ebal com pedras brancas inscritas.",
+        "featuredCharacters": [
+          "moises",
+          "anciaos_israel",
+          "levitas_arca",
+          "nova_geracao"
+        ],
+        "likes": 862,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No dia em que atravessarem o Jordão, ergam grandes pedras caiadas e escrevam nelas todas as palavras desta Lei com total clareza — junto a um altar de pedras naturais onde oferecerão sacrifícios pacíficos e se alegrarão! Então Simeão, Levi, Judá, Issacar, José e Benjamim ficarão no Monte Gerizim para abençoar; Rúben, Gade, Aser, Zebulom, Dã e Naftali ficarão no Monte Ebal; e quando os "
+          },
+          {
+            "type": "mention",
+            "characterId": "levitas_arca",
+            "value": "@levitas.arca"
+          },
+          {
+            "type": "text",
+            "value": " proclamarem cada alerta ético — inclusive contra quem desvia o cego ou fere o órfão e a viúva —, "
+          },
+          {
+            "type": "term",
+            "key": "ecoDoAmem",
+            "value": "todo o povo responderá e dirá: Amém!"
+          }
+        ],
+        "verse": {
+          "id": "dt-27-1-26",
+          "ref": "Deuteronômio 27.1–26",
+          "book": "dt",
+          "chapter": 27,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.27.NVI"
+        },
+        "contextNote": "Escrever a Lei em pedras públicas 'mui claramente' (Dt 27.8) garantia acesso aberto ao direito por todo cidadão — e não apenas por uma elite fechada.",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Herdeiros da Promessa",
+            "text": "Nosso 'Amém!' vai ecoar entre as duas montanhas como promessa solene de proteger até o cego que caminha pela estrada!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt27-1",
+      "eraId": "dt_27",
+      "seriesTitle": "Gerizim e Ebal · O Eco de Todo Israel",
+      "nextLabel": "Ir para Dt 28",
+      "nextReelId": "reel-dt28-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_27/videos/dt27_gerizim_ebal_reel.mp4",
+      "posterAsset": "assets/media/dt_27/dt27_gerizim_ebal_post.jpg",
+      "mediaHint": "Vista aérea cinematográfica do vale entre o Monte Gerizim e o Monte Ebal com pedras brancas gravadas ao sol da manhã.",
+      "durationLabel": "0:31",
+      "likes": 836,
+      "caption": "A Lei escrita com clareza à vista de todos, seis tribos em cada monte e o coro inteiro de Israel respondendo: Amém!",
+      "subtitle": "“Hoje te tornaste povo do Senhor, teu Deus.” — Dt 27.9",
+      "ref": "Dt 27.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

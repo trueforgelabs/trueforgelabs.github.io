@@ -1,0 +1,163 @@
+{
+  "characters": {},
+  "terms": {
+    "acaoDeGracas": {
+      "word": "oferta de ação de graças, voto ou oferta voluntária",
+      "characterId": "arao",
+      "question": "Por que a carne da oferta de ação de graças precisava ser comida no MESMO dia?",
+      "characterAnswer": "Imagine assar um cordeiro ou um boi inteiro e ter de consumir tudo antes do amanhecer! Uma família sozinha nunca daria conta — o que obriga o ofertante a convidar vizinhos, parentes, estrangeiros, levitas e pobres para festejar juntos a bondade de Deus! A verdadeira gratidão é sempre compartilhada!",
+      "appNote": "A oferta de ação de graças também permitia pães fermentados (v. 13) para o banquete alegre — não queimados no altar, mas partidos à mesa com todos!",
+      "ref": "Lv 7.11–18 · ONBV"
+    },
+    "porcaoSacerdotes": {
+      "word": "o peito e a coxa direita para sustento dos sacerdotes",
+      "characterId": "arao",
+      "question": "Como viviam os sacerdotes e suas famílias, já que não tinham terras nem fazendas próprias?",
+      "characterAnswer": "Deus mesmo garantiu o sustento honesto dos sacerdotes e de suas famílias através das ofertas trazidas pelo povo — especialmente o peito movido e a coxa direita dos sacrifícios de comunhão! Assim podíamos dedicar nossa vida inteira ao santuário e ao ensino do povo.",
+      "appNote": "Levítico 7.37–38 encerra oficialmente o grande bloco das cinco ofertas (Lv 1–7), preparando o evento histórico de Levítico 8–9: a ordenação pública de Arão e seus filhos!",
+      "ref": "Lv 7.28–38 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_07",
+      "title": "Ação de Graças e Sustento Sacerdotal · Fim das Ofertas",
+      "ref": "Lv 7.1–38",
+      "state": "playable",
+      "description": "Encerram-se as instruções das cinco ofertas: os banquetes generosos de ação de graças, a pureza à mesa diante de Deus e o sustento justo dos sacerdotes no Tabernáculo.",
+      "avatars": [
+        "arao",
+        "moises",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_07": [
+      {
+        "id": "st-lv07-1",
+        "characterId": "arao",
+        "time": "Tabernáculo · Gratidão partilhada",
+        "image": "assets/media/lv_07/lv07_acao_gracas_post.jpg",
+        "mediaHint": "Grande mesa festiva sob o céu estrelado perto do Tabernáculo: uma família celebrando oferta de ação de graças repartindo pão e carne com vizinhos, sacerdotes e viajantes antes do amanhecer.",
+        "ref": "Lv 7.11–38 · ONBV",
+        "caption": "Na oferta de ação de graças, toda a refeição deve ser consumida no mesmo dia — transformando cada motivo de gratidão em festa partilhada com vizinhos e pobres!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_07": [
+      {
+        "id": "post-lv07-acao-gracas-pureza",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Pátio e Tendas · Festa de gratidão",
+        "ref": "Lv 7.1–21 · ONBV",
+        "badge": "Levítico 7 · Parte 1/2 · Ação de Graças",
+        "image": "assets/media/lv_07/lv07_acao_gracas_post.jpg",
+        "mediaHint": "Famílias israelitas e sacerdotes celebrando com alegria uma oferta de ação de graças sob luz de lamparinas, partilhando pães frescos e alimento em comunidade.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 712,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de concluir as normas sacerdotais da oferta pela culpa, Deus detalhou os três motivos do sacrifício de comunhão: "
+          },
+          {
+            "type": "term",
+            "key": "acaoDeGracas",
+            "value": "oferta de ação de graças, voto ou oferta voluntária"
+          },
+          {
+            "type": "text",
+            "value": "! Comer no mesmo dia incentiva a generosidade imediata — e aproximar-se da mesa em pureza lembra que celebramos na própria presença do Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "lv-7-1-21",
+          "ref": "Levítico 7.1–21",
+          "book": "lv",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.7.NVI"
+        },
+        "contextNote": "Repare como a lei impede o egoísmo: ninguém podia estocar ou congelar a carne da ação de graças — a alegria de ser abençoado por Deus precisava transbordar em hospitalidade imediata!",
+        "comments": []
+      },
+      {
+        "id": "post-lv07-sustento-sacerdotes",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Manual completo das cinco ofertas",
+        "ref": "Lv 7.22–38 · ONBV",
+        "badge": "Levítico 7 · Parte 2/2 · Porção Sacerdotal",
+        "image": "assets/media/lv_07/lv07_porcao_sacerdotal_post.jpg",
+        "mediaHint": "Moisés e Arão (aparências canônicas) diante do Tabernáculo concluindo o ensino das cinco ofertas da aliança enquanto se preparam para a cerimônia pública de consagração em Levítico 8.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 620,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Reafirmada a reverência absoluta pela vida (nada de comer gordura ou sangue), o Senhor destinou "
+          },
+          {
+            "type": "term",
+            "key": "porcaoSacerdotes",
+            "value": "o peito e a coxa direita para sustento dos sacerdotes"
+          },
+          {
+            "type": "text",
+            "value": ". Com todas as instruções das cinco ofertas entregues ao povo, agora toda a congregação se reúne à entrada da Tenda para a ordenação solene de "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e seus filhos!"
+          }
+        ],
+        "verse": {
+          "id": "lv-7-22-38",
+          "ref": "Levítico 7.22–38",
+          "book": "lv",
+          "chapter": 7,
+          "fromVerse": 22,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.7.NVI"
+        },
+        "contextNote": "Fechado o Arco 1 (Lv 1–7), a narrativa volta à ação vívida em Levítico 8–10: consagração pública, fogo descendo do céu e o episódio solene de Nadabe e Abiú!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv07-1",
+      "eraId": "lv_07",
+      "seriesTitle": "Ação de Graças · Alegria Partilhada no Mesmo Dia",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv07-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/lv_07/videos/lv07_acao_gracas.mp4",
+      "posterAsset": "assets/media/lv_07/lv07_acao_gracas_post.jpg",
+      "mediaHint": "Vídeo animado: luz quente sobre mesas comunitárias em festa de ação de graças diante do Tabernáculo encerrando as cinco grandes ofertas de Levítico.",
+      "durationLabel": "0:12",
+      "likes": 655,
+      "caption": "A gratidão a Deus nunca é egoísta: na oferta de ação de graças, a mesa se abre para vizinhos, pobres e sacerdotes!",
+      "subtitle": "“A carne da oferta de ação de graças será comida no mesmo dia.” — Lv 7.15",
+      "ref": "Lv 7.11–38 · ONBV",
+      "comments": []
+    }
+  ]
+}

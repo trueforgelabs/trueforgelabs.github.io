@@ -1,0 +1,118 @@
+{
+  "characters": {
+    "dionisio": {
+      "id": "dionisio",
+      "name": "Dionísio, membro do Areópago",
+      "handle": "@dionisio.areopago",
+      "avatar": "assets/characters/dionisio/avatar.jpg",
+      "sheetAsset": "assets/characters/dionisio/sheet.jpg",
+      "status": "Quero conhecer o Deus desconhecido",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_17",
+      "bio": "Membro do Areópago, em Atenas. Ouvi um estrangeiro falar do altar ao Deus Desconhecido e da ressurreição de um homem. Muitos zombaram; eu cri.",
+      "lineage": "Areópago · Atenas"
+    }
+  },
+  "terms": {
+    "atos17": {
+      "word": "nele nós vivemos, e nos movemos, e existimos",
+      "characterId": "dionisio",
+      "question": "Por que tantos zombaram?",
+      "characterAnswer": "Para os gregos, a ressurreição dos mortos parecia tolice. Eu também estranhei. Mas Paulo começou pelo que nós mesmos adorávamos sem conhecer, e eu quis conhecer esse Deus.",
+      "appNote": "O Areópago era o conselho de Atenas, que se reunia no monte de Marte. Paulo cita um poeta grego em 17.28.",
+      "ref": "At 17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_17",
+      "title": "Ao Deus Desconhecido",
+      "ref": "At 17.1–34",
+      "state": "playable",
+      "description": "Em Tessalônica, Paulo mostra nas Escrituras que o Cristo devia sofrer e ressuscitar; há tumulto, e Jasom é arrastado aos oficiais. Em Bereia, o povo examina as Escrituras todos os dias. Em Atenas, Paulo se perturba com os ídolos e discute com filósofos, que o levam ao monte de Marte. Ele fala do altar ao Deus Desconhecido: o Deus que fez o mundo não mora em templos, e nele vivemos, nos movemos e existimos. Ao ouvirem da ressurreição, uns zombam, outros querem ouvir mais, e alguns creem, entre eles Dionísio.",
+      "avatars": [
+        "dionisio",
+        "paulo",
+        "silas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_17": [
+      {
+        "id": "st-at17-1",
+        "characterId": "dionisio",
+        "time": "No Areópago",
+        "image": "assets/media/at_17/at17_atos_17_post.jpg",
+        "mediaHint": "Um viajante judeu discursando no alto de uma colina de pedra em Atenas, diante de filósofos de túnica, com templos de mármore ao fundo.",
+        "ref": "At 17.1–34 · ONBV",
+        "caption": "Eu fui um dos poucos que creram."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_17": [
+      {
+        "id": "post-at17-atos-17",
+        "type": "image",
+        "characterId": "dionisio",
+        "time": "No Areópago",
+        "ref": "At 17.1–34 · ONBV",
+        "badge": "Atos 17 · Atenas · O Areópago",
+        "image": "assets/media/at_17/at17_atos_17_post.jpg",
+        "mediaHint": "Um viajante judeu discursando no alto de uma colina de pedra em Atenas, diante de filósofos de túnica, com templos de mármore ao fundo.",
+        "featuredCharacters": [
+          "dionisio"
+        ],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu era membro do Areópago. O estrangeiro falou do altar ao Deus Desconhecido e de um homem ressuscitado. Alguns riram. Eu guardei a frase: "
+          },
+          {
+            "type": "term",
+            "key": "atos17",
+            "value": "nele nós vivemos, e nos movemos, e existimos"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "at-17-1-34",
+          "ref": "Atos 17.1–34",
+          "book": "at",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.17.NVI"
+        },
+        "contextNote": "Os de Bereia examinavam as Escrituras dia a dia para conferir o que Paulo e Silas diziam (17.11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at17-1",
+      "eraId": "at_17",
+      "seriesTitle": "Atos · As Viagens de Paulo",
+      "nextLabel": "Ir para At 18",
+      "nextReelId": "reel-at18-1",
+      "characterId": "dionisio",
+      "videoAsset": "assets/media/at_17/videos/at17_atos_17_reel.mp4",
+      "posterAsset": "assets/media/at_17/at17_atos_17_post.jpg",
+      "mediaHint": "Um viajante judeu discursando no alto de uma colina de pedra em Atenas, diante de filósofos de túnica, com templos de mármore ao fundo.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "Eu ouvi: ele não está longe de nenhum de nós.",
+      "subtitle": "“O Deus que fez o mundo e tudo que nele há” — At 17.24",
+      "ref": "At 17.1–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

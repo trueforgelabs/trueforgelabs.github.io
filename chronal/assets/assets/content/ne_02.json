@@ -1,0 +1,172 @@
+{
+  "characters": {
+    "sambalate": {
+      "id": "sambalate",
+      "name": "Sambalate",
+      "handle": "@sambalate.horonita",
+      "avatar": "assets/characters/sambalate/avatar.jpg",
+      "sheetAsset": "assets/characters/sambalate/sheet.jpg",
+      "status": "Contra os muros de Jerusalém",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "ne_02",
+      "bio": "Horonita, autoridade em Samaria. Fiquei furioso quando os judeus começaram a reconstruir o muro de Jerusalém. Zombei, ameacei e tentei atrair o governador deles para uma armadilha.",
+      "lineage": "Bete-Horom · Samaria"
+    },
+    "tobias": {
+      "id": "tobias",
+      "name": "Tobias",
+      "handle": "@tobias.amonita",
+      "avatar": "assets/characters/tobias/avatar.jpg",
+      "sheetAsset": "assets/characters/tobias/sheet.jpg",
+      "status": "Oficial amonita",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "ne_02",
+      "bio": "Oficial amonita, aliado de Sambalate. Disse que uma raposa derrubaria o muro dos judeus. Tinha parentes e amigos influentes em Jerusalém, e até uma sala nos pátios do templo.",
+      "lineage": "Amom"
+    }
+  },
+  "terms": {
+    "deusDosCeusAjudara": {
+      "word": "o Deus dos céus nos ajudará",
+      "characterId": "neemias",
+      "question": "Que oração foi essa entre a pergunta do rei e a sua resposta?",
+      "characterAnswer": "Uma oração de poucos segundos. Eu tinha orado por meses, e naquele instante só pedi a Deus que guiasse a minha boca. Diante do rei, ninguém tem tempo para um longo discurso, mas sempre há tempo para olhar para o céu.",
+      "appNote": "Entre Ne 1.1 (quisleu) e 2.1 (nisã) passam quatro meses de oração. O rei também envia oficiais e cavaleiros com Neemias (2.9), diferente de Esdras, que preferiu não pedir escolta (Ed 8.22).",
+      "ref": "Ne 2.4–5, 17–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ne_02",
+      "title": "Uma Oração Rápida diante do Rei",
+      "ref": "Ne 2.1–20",
+      "state": "playable",
+      "description": "Meses depois, o rei percebe a tristeza de Neemias. Ele faz uma oração silenciosa e pede para reconstruir Jerusalém. O rei concede cartas e madeira. Em Jerusalém, Neemias inspeciona os muros à noite e convoca o povo: vamos reconstruir! Sambalate, Tobias e Gesém zombam, mas Neemias responde que o Deus dos céus os ajudará.",
+      "avatars": [
+        "neemias",
+        "artaxerxes",
+        "sambalate",
+        "tobias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ne_02": [
+      {
+        "id": "st-ne02-1",
+        "characterId": "neemias",
+        "time": "Mesa do Rei e Muros de Jerusalém à Noite",
+        "image": "assets/media/ne_02/ne02_pedido_ao_rei_post.jpg",
+        "mediaHint": "Neemias montado num animal percorrendo à noite, com uma tocha, as ruínas dos muros de Jerusalém e as portas queimadas, acompanhado de poucos homens.",
+        "ref": "Ne 2.1–20 · ONBV",
+        "caption": "No mês de nisã, servi o vinho ao rei. Ele nunca tinha me visto triste. Perguntou: por que esse rosto?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ne_02": [
+      {
+        "id": "post-ne02-pedido-ao-rei",
+        "type": "image",
+        "characterId": "neemias",
+        "time": "Mesa do Rei e Muros de Jerusalém à Noite",
+        "ref": "Ne 2.1–20 · ONBV",
+        "badge": "Neemias 2 · Jerusalém · Vamos Reconstruir!",
+        "image": "assets/media/ne_02/ne02_pedido_ao_rei_post.jpg",
+        "mediaHint": "Neemias montado num animal percorrendo à noite, com uma tocha, as ruínas dos muros de Jerusalém e as portas queimadas, acompanhado de poucos homens.",
+        "featuredCharacters": [
+          "neemias",
+          "artaxerxes",
+          "sambalate"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei "
+          },
+          {
+            "type": "mention",
+            "characterId": "artaxerxes",
+            "value": "@artaxerxes.persia"
+          },
+          {
+            "type": "text",
+            "value": " perguntou o que eu queria. Fiz uma oração ao Deus dos céus e respondi: deixe-me ir reconstruir a cidade dos meus pais. Ele concordou. Em Jerusalém, saí de noite para examinar os muros e depois disse ao povo: vamos reconstruir! "
+          },
+          {
+            "type": "mention",
+            "characterId": "sambalate",
+            "value": "@sambalate.horonita"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "tobias",
+            "value": "@tobias.amonita"
+          },
+          {
+            "type": "text",
+            "value": " riram. Respondi: "
+          },
+          {
+            "type": "term",
+            "key": "deusDosCeusAjudara",
+            "value": "o Deus dos céus nos ajudará"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ne-02-1-20",
+          "ref": "Neemias 2.1–20",
+          "book": "ne",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NEH.2.NVI"
+        },
+        "contextNote": "Neemias inspeciona os muros em segredo, da porta do Vale à fonte do Dragão e à porta do Monturo (Ne 2.12–15).",
+        "comments": [
+          {
+            "characterId": "sambalate",
+            "role": "Horonita",
+            "text": "O que vocês estão fazendo? Vão se rebelar contra o rei?"
+          },
+          {
+            "characterId": "artaxerxes",
+            "role": "Rei da Pérsia",
+            "text": "Quanto tempo vai durar a viagem, e quando você vai voltar?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ne02-1",
+      "eraId": "ne_02",
+      "seriesTitle": "Neemias · Os Muros",
+      "nextLabel": "Ir para Ne 3",
+      "nextReelId": "reel-ne03-1",
+      "characterId": "neemias",
+      "videoAsset": "assets/media/ne_02/videos/ne02_pedido_ao_rei_reel.mp4",
+      "posterAsset": "assets/media/ne_02/ne02_pedido_ao_rei_post.jpg",
+      "mediaHint": "Neemias montado num animal percorrendo à noite, com uma tocha, as ruínas dos muros de Jerusalém e as portas queimadas, acompanhado de poucos homens.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Fiz uma oração rápida diante do rei, e ele me deixou reconstruir Jerusalém.",
+      "subtitle": "“O Deus dos céus nos ajudará” — Ne 2.20",
+      "ref": "Ne 2.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

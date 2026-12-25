@@ -1,0 +1,111 @@
+{
+  "characters": {},
+  "terms": {
+    "seuAmorNuncaAcaba": {
+      "word": "Deem graças ao Senhor, porque ele é bom; o seu amor nunca acaba",
+      "characterId": "asafe",
+      "question": "De onde vêm as palavras do cântico?",
+      "characterAnswer": "Elas juntam louvores que o povo cantaria por gerações. Falam do que Deus fez por Abraão, Isaque e Jacó e chamam todas as nações a adorá-lo. O refrão é simples: ele é bom, e o seu amor nunca acaba.",
+      "appNote": "O cântico de 1 Cr 16.8–36 reúne trechos dos Sl 105.1–15, 96 e 106.1, 47–48. O refrão 'o seu amor nunca acaba' é repetido em todo o Sl 136.",
+      "ref": "1 Cr 16.7–36 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_16",
+      "title": "Deem Graças ao Senhor",
+      "ref": "1 Cr 16.1–43",
+      "state": "playable",
+      "description": "A arca é colocada na tenda que Davi preparou, e são oferecidos sacrifícios. Davi abençoa o povo e distribui pão, tâmaras e passas. Ele encarrega Asafe e seus parentes de louvar ao Senhor, e um salmo de ações de graças é cantado. Asafe fica diante da arca em Jerusalém, e Zadoque diante do Tabernáculo em Gibeom.",
+      "avatars": [
+        "asafe",
+        "davi",
+        "zadoque"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_16": [
+      {
+        "id": "st-1cr16-1",
+        "characterId": "asafe",
+        "time": "Tenda da Arca · Jerusalém",
+        "image": "assets/media/1cr_16/1cr16_salmo_de_gratidao_post.jpg",
+        "mediaHint": "Asafe tocando címbalos à frente de um coro de levitas diante da tenda da arca, enquanto Davi distribui pães e passas ao povo reunido em Jerusalém.",
+        "ref": "1 Cr 16.1–43 · ONBV",
+        "caption": "Naquele dia, o rei me encarregou pela primeira vez de cantar ações de graças ao Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_16": [
+      {
+        "id": "post-1cr16-salmo-de-gratidao",
+        "type": "image",
+        "characterId": "asafe",
+        "time": "Tenda da Arca · Jerusalém",
+        "ref": "1 Cr 16.1–43 · ONBV",
+        "badge": "1 Crônicas 16 · Jerusalém · Um Cântico de Gratidão",
+        "image": "assets/media/1cr_16/1cr16_salmo_de_gratidao_post.jpg",
+        "mediaHint": "Asafe tocando címbalos à frente de um coro de levitas diante da tenda da arca, enquanto Davi distribui pães e passas ao povo reunido em Jerusalém.",
+        "featuredCharacters": [
+          "asafe",
+          "davi"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deem graças ao Senhor e anunciem aos povos os seus feitos! Cantem a ele, contem as suas maravilhas. Lembrem-se da aliança feita com Abraão. "
+          },
+          {
+            "type": "term",
+            "key": "seuAmorNuncaAcaba",
+            "value": "Deem graças ao Senhor, porque ele é bom; o seu amor nunca acaba"
+          },
+          {
+            "type": "text",
+            "value": "! E todo o povo respondeu: amém! Louvado seja o Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "1cr-16-1-43",
+          "ref": "1 Crônicas 16.1–43",
+          "book": "1cr",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.16.NVI"
+        },
+        "contextNote": "Davi deixa Asafe diante da arca em Jerusalém e Zadoque diante do Tabernáculo em Gibeom, para que o culto continuasse nos dois lugares (1 Cr 16.37–42).",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Rei de Israel",
+            "text": "Bendito seja o Senhor, o Deus de Israel, desde sempre e para sempre!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr16-1",
+      "eraId": "1cr_16",
+      "seriesTitle": "1 Crônicas · A Arca",
+      "nextLabel": "Ir para 1 Cr 17",
+      "nextReelId": "reel-1cr17-1",
+      "characterId": "asafe",
+      "videoAsset": "assets/media/1cr_16/videos/1cr16_salmo_de_gratidao_reel.mp4",
+      "posterAsset": "assets/media/1cr_16/1cr16_salmo_de_gratidao_post.jpg",
+      "mediaHint": "Asafe tocando címbalos à frente de um coro de levitas diante da tenda da arca, enquanto Davi distribui pães e passas ao povo reunido em Jerusalém.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Deem graças ao Senhor, porque ele é bom; o seu amor nunca acaba!",
+      "subtitle": "“Deem graças ao Senhor, porque ele é bom; o seu amor nunca acaba.” — 1 Cr 16.34",
+      "ref": "1 Cr 16.1–43 · ONBV",
+      "comments": []
+    }
+  ]
+}

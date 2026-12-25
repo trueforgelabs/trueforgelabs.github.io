@@ -1,0 +1,121 @@
+{
+  "characters": {},
+  "terms": {
+    "cetroEstendido": {
+      "word": "estendeu o cetro de ouro para mim",
+      "characterId": "ester",
+      "question": "Por que você não fez o pedido logo no primeiro encontro?",
+      "characterAnswer": "Porque eu precisava do momento certo. Convidei o rei e Hamã para um banquete e depois para outro. Cada dia de espera era arriscado, mas eu queria que o rei estivesse pronto para ouvir.",
+      "appNote": "A 'metade do reino' era uma expressão de generosidade real, não uma oferta literal (Et 5.3; Mc 6.23). Zeres e os amigos de Hamã sugerem a forca de cerca de vinte metros (Et 5.14).",
+      "ref": "Et 5.1–8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "et_05",
+      "title": "O Cetro de Ouro",
+      "ref": "Et 5.1–14",
+      "state": "playable",
+      "description": "No terceiro dia, Ester veste as roupas reais e entra no pátio interno. O rei estende o cetro de ouro e oferece até metade do reino. Ester convida o rei e Hamã para um banquete e depois para um segundo. Hamã sai feliz, mas se enfurece ao ver Mordecai, e, a conselho de Zeres, manda erguer uma forca de vinte metros.",
+      "avatars": [
+        "ester",
+        "xerxes",
+        "hama"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "et_05": [
+      {
+        "id": "st-et05-1",
+        "characterId": "ester",
+        "time": "Pátio Interno do Palácio · Terceiro Dia",
+        "image": "assets/media/et_05/et05_cetro_de_ouro_post.jpg",
+        "mediaHint": "A rainha Ester de vestes reais no pátio interno do palácio de Susã, estendendo a mão para tocar a ponta do cetro de ouro que o rei Xerxes lhe oferece do trono.",
+        "ref": "Et 5.1–14 · ONBV",
+        "caption": "Depois de três dias de jejum, vesti as minhas roupas reais e fiquei de pé no pátio interno, de frente para o salão do rei."
+      }
+    ]
+  },
+  "postsByEra": {
+    "et_05": [
+      {
+        "id": "post-et05-cetro-de-ouro",
+        "type": "image",
+        "characterId": "ester",
+        "time": "Pátio Interno do Palácio · Terceiro Dia",
+        "ref": "Et 5.1–14 · ONBV",
+        "badge": "Ester 5 · Susã · Entrar sem Ser Chamada",
+        "image": "assets/media/et_05/et05_cetro_de_ouro_post.jpg",
+        "mediaHint": "A rainha Ester de vestes reais no pátio interno do palácio de Susã, estendendo a mão para tocar a ponta do cetro de ouro que o rei Xerxes lhe oferece do trono.",
+        "featuredCharacters": [
+          "ester",
+          "xerxes",
+          "hama"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei me viu e "
+          },
+          {
+            "type": "term",
+            "key": "cetroEstendido",
+            "value": "estendeu o cetro de ouro para mim"
+          },
+          {
+            "type": "text",
+            "value": ". Toquei a ponta do cetro. Ele perguntou: o que você deseja, rainha Ester? Mesmo que seja metade do reino, será seu. Respondi apenas: venha hoje com "
+          },
+          {
+            "type": "mention",
+            "characterId": "hama",
+            "value": "@hama.agagita"
+          },
+          {
+            "type": "text",
+            "value": " a um banquete que preparei."
+          }
+        ],
+        "verse": {
+          "id": "et-05-1-14",
+          "ref": "Ester 5.1–14",
+          "book": "et",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EST.5.NVI"
+        },
+        "contextNote": "Hamã se gaba à família da sua riqueza e do convite da rainha, mas diz que nada disso o satisfaz enquanto Mordecai estiver à porta do palácio (Et 5.11–13).",
+        "comments": [
+          {
+            "characterId": "hama",
+            "role": "Primeiro-ministro",
+            "text": "A rainha Ester convidou somente o rei e a mim para o banquete!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-et05-1",
+      "eraId": "et_05",
+      "seriesTitle": "Ester · Os Banquetes",
+      "nextLabel": "Ir para Et 6",
+      "nextReelId": "reel-et06-1",
+      "characterId": "ester",
+      "videoAsset": "assets/media/et_05/videos/et05_cetro_de_ouro_reel.mp4",
+      "posterAsset": "assets/media/et_05/et05_cetro_de_ouro_post.jpg",
+      "mediaHint": "A rainha Ester de vestes reais no pátio interno do palácio de Susã, estendendo a mão para tocar a ponta do cetro de ouro que o rei Xerxes lhe oferece do trono.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Entrei sem ser chamada, e o rei estendeu o cetro de ouro.",
+      "subtitle": "“estendeu o cetro de ouro” — Et 5.2",
+      "ref": "Et 5.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

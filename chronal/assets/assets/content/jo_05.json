@@ -1,0 +1,109 @@
+{
+  "characters": {},
+  "terms": {
+    "felizOCorrigido": {
+      "word": "Feliz é o homem a quem Deus corrige",
+      "characterId": "elifaz",
+      "question": "Isso não é verdade?",
+      "characterAnswer": "Eu disse coisas verdadeiras sobre Deus, mas apliquei-as no lugar errado. Eu tinha certeza de que Jó estava sendo corrigido por algum pecado, e não estava.",
+      "appNote": "Paulo cita Jó 5.13 em 1 Co 3.19, e Pv 3.11–12 ecoa 5.17. Palavras verdadeiras podem ser mal aplicadas a um sofredor.",
+      "ref": "Jó 5.17–18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_05",
+      "title": "Feliz o Homem a Quem Deus Corrige",
+      "ref": "Jó 5.1–27",
+      "state": "playable",
+      "description": "Elifaz continua: a tristeza faz parte da vida humana, e no lugar de Jó ele buscaria a Deus. Deus faz maravilhas, levanta os humildes e frustra os astutos. Feliz o homem a quem Deus corrige: ele fere, mas também cura.",
+      "avatars": [
+        "elifaz",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_05": [
+      {
+        "id": "st-jo05-1",
+        "characterId": "elifaz",
+        "time": "Primeira Rodada · Elifaz Fala",
+        "image": "assets/media/jo_05/jo05_feliz_quem_deus_corrige_post.jpg",
+        "mediaHint": "Elifaz sentado ao lado de Jó, apontando para o horizonte onde o sol nasce sobre campos verdes, tentando animá-lo.",
+        "ref": "Jó 5.1–27 · ONBV",
+        "caption": "Se eu estivesse no seu lugar, Jó, buscaria a Deus e lhe entregaria a minha causa."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_05": [
+      {
+        "id": "post-jo05-feliz-quem-deus-corrige",
+        "type": "image",
+        "characterId": "elifaz",
+        "time": "Primeira Rodada · Elifaz Fala",
+        "ref": "Jó 5.1–27 · ONBV",
+        "badge": "Jó 5 · Temã · A Correção de Deus",
+        "image": "assets/media/jo_05/jo05_feliz_quem_deus_corrige_post.jpg",
+        "mediaHint": "Elifaz sentado ao lado de Jó, apontando para o horizonte onde o sol nasce sobre campos verdes, tentando animá-lo.",
+        "featuredCharacters": [
+          "elifaz"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu sei: Deus faz coisas maravilhosas que ninguém consegue contar. Ele dá chuva à terra, levanta os humildes e frustra os planos dos astutos. "
+          },
+          {
+            "type": "term",
+            "key": "felizOCorrigido",
+            "value": "Feliz é o homem a quem Deus corrige"
+          },
+          {
+            "type": "text",
+            "value": "! Portanto não despreze o castigo do Todo-poderoso. Ele machuca, mas suas mãos curam."
+          }
+        ],
+        "verse": {
+          "id": "jo-05-1-27",
+          "ref": "Jó 5.1–27",
+          "book": "jo",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.5.NVI"
+        },
+        "contextNote": "Elifaz promete a Jó paz, filhos e velhice tranquila se ele aceitar a correção (Jó 5.19–26).",
+        "comments": [
+          {
+            "characterId": "jo",
+            "role": "Morador de Uz",
+            "text": "Quem dera a minha aflição pudesse ser pesada numa balança!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo05-1",
+      "eraId": "jo_05",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 6",
+      "nextReelId": "reel-jo06-1",
+      "characterId": "elifaz",
+      "videoAsset": "assets/media/jo_05/videos/jo05_feliz_quem_deus_corrige_reel.mp4",
+      "posterAsset": "assets/media/jo_05/jo05_feliz_quem_deus_corrige_post.jpg",
+      "mediaHint": "Elifaz sentado ao lado de Jó, apontando para o horizonte onde o sol nasce sobre campos verdes, tentando animá-lo.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Feliz o homem a quem Deus corrige. Foi o que eu disse ao meu amigo.",
+      "subtitle": "“Feliz é o homem a quem Deus corrige!” — Jó 5.17",
+      "ref": "Jó 5.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

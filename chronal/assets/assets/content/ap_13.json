@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse13": {
+      "word": "esta é a oportunidade de vocês serem perseverantes e fiéis",
+      "characterId": "joao_apostolo",
+      "question": "O que é o sinal da besta?",
+      "characterAnswer": "Eu vi que ninguém podia comprar ou vender sem aquele sinal na mão direita ou na testa. Era a pressão para adorar outro senhor. O povo de Deus foi chamado a perseverar e a continuar fiel.",
+      "appNote": "O número da besta é 666, chamado de número de homem (13.18).",
+      "ref": "Ap 13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_13",
+      "title": "As Duas Bestas",
+      "ref": "Ap 13.1–18",
+      "state": "playable",
+      "description": "Uma besta de sete cabeças e dez chifres sobe do mar, recebe o poder do dragão e é adorada pelo mundo inteiro, enquanto fala blasfêmias e luta contra o povo de Deus. Outra besta sobe da terra, com chifres como de cordeiro e voz de dragão; faz sinais, manda fazer uma estátua da primeira e exige um sinal na mão direita ou na testa para comprar e vender. O número da besta é 666.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_13": [
+      {
+        "id": "st-ap13-1",
+        "characterId": "joao_apostolo",
+        "time": "Na Praia",
+        "image": "assets/media/ap_13/ap13_apocalipse_13_post.jpg",
+        "mediaHint": "Uma criatura de sete cabeças surgindo das ondas de um mar escuro, vista de longe de uma praia deserta.",
+        "ref": "Ap 13.1–18 · ONBV",
+        "caption": "Eu vi o mundo inteiro seguir a besta."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_13": [
+      {
+        "id": "post-ap13-apocalipse-13",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Na Praia",
+        "ref": "Ap 13.1–18 · ONBV",
+        "badge": "Apocalipse 13 · O Mar e a Terra · O Sinal",
+        "image": "assets/media/ap_13/ap13_apocalipse_13_post.jpg",
+        "mediaHint": "Uma criatura de sete cabeças surgindo das ondas de um mar escuro, vista de longe de uma praia deserta.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi uma besta sair do mar, e o mundo inteiro a seguiu. Para o povo de Deus veio o aviso: "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse13",
+            "value": "esta é a oportunidade de vocês serem perseverantes e fiéis"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ap-13-1-18",
+          "ref": "Apocalipse 13.1–18",
+          "book": "ap",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.13.NVI"
+        },
+        "contextNote": "A segunda besta tem chifres como os de um cordeiro, mas voz de dragão (13.11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap13-1",
+      "eraId": "ap_13",
+      "seriesTitle": "Apocalipse · O Dragão e o Cordeiro",
+      "nextLabel": "Ir para Ap 14",
+      "nextReelId": "reel-ap14-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_13/videos/ap13_apocalipse_13_reel.mp4",
+      "posterAsset": "assets/media/ap_13/ap13_apocalipse_13_post.jpg",
+      "mediaHint": "Uma criatura de sete cabeças surgindo das ondas de um mar escuro, vista de longe de uma praia deserta.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Eu vi a besta subir do mar.",
+      "subtitle": "“Todo aquele que pode ouvir, ouça com cuidado” — Ap 13.9",
+      "ref": "Ap 13.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

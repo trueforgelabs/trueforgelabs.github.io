@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "amos6": {
+      "word": "Ai de vocês que vivem confortavelmente",
+      "characterId": "amos",
+      "question": "O problema era ser rico?",
+      "characterAnswer": "O problema era viver bem sem se importar com ninguém. Eu vi eles usarem os melhores perfumes enquanto o povo afundava. O luxo tinha fechado os olhos deles.",
+      "appNote": "Escavações em Samaria encontraram muitas placas de marfim entalhado do século 8 a.C. 1 Rs 22.39 fala do palácio de marfim de Acabe.",
+      "ref": "Am 6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "am_06",
+      "title": "Camas de Marfim",
+      "ref": "Am 6.1–14",
+      "state": "playable",
+      "description": "Ai dos que vivem tranquilos em Sião e seguros no monte de Samaria. Eles se deitam em camas de marfim, comem os melhores cordeiros, cantam ao som da lira, bebem vinho em taças e usam os perfumes mais caros, mas não se importam com a ruína do povo. Por isso, serão os primeiros a ir para o exílio, e a festa vai acabar.",
+      "avatars": [
+        "amos"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "am_06": [
+      {
+        "id": "st-am06-1",
+        "characterId": "amos",
+        "time": "Num Banquete",
+        "image": "assets/media/am_06/am06_amos_6_post.jpg",
+        "mediaHint": "Nobres de Samaria deitados em camas de marfim num banquete, com taças de vinho, enquanto pela janela se vê uma cidade em ruínas.",
+        "ref": "Am 6.1–14 · ONBV",
+        "caption": "Eu entrei no banquete e falei de ruína."
+      }
+    ]
+  },
+  "postsByEra": {
+    "am_06": [
+      {
+        "id": "post-am06-amos-6",
+        "type": "image",
+        "characterId": "amos",
+        "time": "Num Banquete",
+        "ref": "Am 6.1–14 · ONBV",
+        "badge": "Amós 6 · Samaria · A Festa que Vai Acabar",
+        "image": "assets/media/am_06/am06_amos_6_post.jpg",
+        "mediaHint": "Nobres de Samaria deitados em camas de marfim num banquete, com taças de vinho, enquanto pela janela se vê uma cidade em ruínas.",
+        "featuredCharacters": [
+          "amos"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi os ricos comendo cordeiro em camas de marfim. Eu disse: "
+          },
+          {
+            "type": "term",
+            "key": "amos6",
+            "value": "Ai de vocês que vivem confortavelmente"
+          },
+          {
+            "type": "text",
+            "value": ", porque não choram pela ruína do povo."
+          }
+        ],
+        "verse": {
+          "id": "am-06-1-14",
+          "ref": "Amós 6.1–14",
+          "book": "am",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/AMO.6.NVI"
+        },
+        "contextNote": "6.8 mostra Deus odiando o orgulho de Jacó e as suas mansões.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-am06-1",
+      "eraId": "am_06",
+      "seriesTitle": "Amós · Que a Justiça Corra",
+      "nextLabel": "Ir para Am 7",
+      "nextReelId": "reel-am07-1",
+      "characterId": "amos",
+      "videoAsset": "assets/media/am_06/videos/am06_amos_6_reel.mp4",
+      "posterAsset": "assets/media/am_06/am06_amos_6_post.jpg",
+      "mediaHint": "Nobres de Samaria deitados em camas de marfim num banquete, com taças de vinho, enquanto pela janela se vê uma cidade em ruínas.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Eu disse: ai de quem vive confortável e não se importa.",
+      "subtitle": "“Ai de vocês que vivem confortavelmente” — Am 6.1",
+      "ref": "Am 6.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

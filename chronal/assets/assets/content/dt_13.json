@@ -1,0 +1,123 @@
+{
+  "characters": {},
+  "terms": {
+    "provaDeAmor": {
+      "word": "o Senhor os põe à prova para saber se o amam de todo o coração",
+      "characterId": "moises",
+      "question": "Como discernir quando alguém fala bonito e até acerta previsões, mas tenta nos levar para outro caminho?",
+      "characterAnswer": "O critério nunca é o espetáculo, e sim a fidelidade ao caráter e à Palavra do Deus vivo! E notem também a justiça: se ouvirem rumor contra uma cidade inteira, jamais ajam por boato — investiguem, inquiram e verifiquem cuidadosamente se o fato é realmente verdadeiro!",
+      "appNote": "Dt 13.14 estabelece um princípio jurídico essencial mesmo em casos gravíssimos: 'inquirirás, investigarás e perguntarás com diligência' — proibindo linchamentos baseados em boatos.",
+      "ref": "Dt 13.1–4, 14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_13",
+      "title": "Fidelidade Acima de Sinais e Pressões",
+      "ref": "Dt 13.1–18",
+      "state": "playable",
+      "description": "Moisés ensina discernimento espiritual: mesmo que um profeta realize sinais impressionantes ou que alguém muito querido proponha seguir outros deuses, a lealdade ao Deus que libertou Israel vem primeiro.",
+      "avatars": [
+        "moises",
+        "anciaos_israel",
+        "levitas_arca",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_13": [
+      {
+        "id": "st-dt13-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Discernimento",
+        "image": "assets/media/dt_13/dt13_discernimento_post.jpg",
+        "mediaHint": "Moisés instruindo os anciãos das tribos à luz de tochas ao crepúsculo, enfatizando sabedoria, investigação cuidadosa e fidelidade inabalável.",
+        "ref": "Dt 13.1–18 · ONBV",
+        "caption": "Não se impressionem só porque alguém faz um prodígio! Se a mensagem afasta vocês do Senhor que os tirou do Egito, não deem ouvidos — o Senhor está provando se o amam de verdade!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_13": [
+      {
+        "id": "post-dt13-discernimento",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Lealdade à Aliança",
+        "ref": "Dt 13.1–18 · ONBV",
+        "badge": "Deuteronômio 13 · Discernimento & Fidelidade",
+        "image": "assets/media/dt_13/dt13_discernimento_post.jpg",
+        "mediaHint": "Assembleia solene de Moisés e anciãos das tribos examinando com seriedade os princípios de discernimento espiritual e investigação justa.",
+        "featuredCharacters": [
+          "moises",
+          "anciaos_israel",
+          "levitas_arca"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A tentação de abandonar o Senhor pode vir vestida de milagre, de carinho familiar ou de pressão coletiva. Mesmo que se levante alguém anunciando prodígios e o sinal aconteça, se disser 'vamos seguir outros deuses', não ouçam: "
+          },
+          {
+            "type": "term",
+            "key": "provaDeAmor",
+            "value": "o Senhor os põe à prova para saber se o amam de todo o coração"
+          },
+          {
+            "type": "text",
+            "value": "! E diante de qualquer denúncia contra uma cidade, "
+          },
+          {
+            "type": "mention",
+            "characterId": "anciaos_israel",
+            "value": "@anciaos.israel"
+          },
+          {
+            "type": "text",
+            "value": ", nunca julguem por rumor: investiguem com rigor e apeguem-se somente ao Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "dt-13-1-18",
+          "ref": "Deuteronômio 13.1–18",
+          "book": "dt",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.13.NVI"
+        },
+        "contextNote": "Dt 13 alerta contra três frentes de sedução espiritual — carismática (falso profeta), afetiva (pessoa íntima) e social (cidade inteira) — ancorando a fé na verdade revelada.",
+        "comments": [
+          {
+            "characterId": "anciaos_israel",
+            "role": "Juízes das tribos",
+            "text": "Investigar com diligência antes de qualquer sentença e medir toda profecia pela fidelidade ao Deus vivo: assim protegeremos nossas cidades!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt13-1",
+      "eraId": "dt_13",
+      "seriesTitle": "Apegai-vos ao Senhor · Discernimento",
+      "nextLabel": "Ir para Dt 14",
+      "nextReelId": "reel-dt14-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_13/videos/dt13_fidelidade_reel.mp4",
+      "posterAsset": "assets/media/dt_13/dt13_discernimento_post.jpg",
+      "mediaHint": "Tocha firme acesa em meio ao vento noturno nas tendas de Moabe, simbolizando fidelidade inabalável.",
+      "durationLabel": "0:27",
+      "likes": 748,
+      "caption": "Sinais não substituem a verdade: ao Senhor, vosso Deus, seguireis, a Ele temereis e a Ele vos apegareis!",
+      "subtitle": "“O Senhor vos põe à prova para saber se o amais de todo o coração.” — Dt 13.3",
+      "ref": "Dt 13.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

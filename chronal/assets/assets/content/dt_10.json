@@ -1,0 +1,145 @@
+{
+  "characters": {
+    "levitas_arca": {
+      "id": "levitas_arca",
+      "name": "Levitas da Arca",
+      "handle": "@levitas.arca",
+      "avatar": "assets/characters/levitas_arca/avatar.jpg",
+      "sheetAsset": "assets/characters/levitas_arca/sheet.jpg",
+      "status": "O Senhor é nossa herança",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "dt_10",
+      "bio": "Separados da tribo de Levi para carregar a Arca da Aliança, ministrar diante do Senhor, guardar o rolo da Lei e ensinar os caminhos de Deus a todo o povo.",
+      "lineage": "Tribo de Levi · Guardiões do Santuário"
+    }
+  },
+  "terms": {
+    "quePedeOSenhor": {
+      "word": "temer o Senhor, andar nos seus caminhos, amá-lo e amar o estrangeiro",
+      "characterId": "moises",
+      "question": "No meio de tantos estatutos e cerimônias, como você resume o que Deus realmente espera de nós?",
+      "characterAnswer": "Não é complicado: o Senhor não quer corações duros cumprindo rituais por fora! Ele pede que o temamos, andemos nos seus caminhos, o amemos de todo o coração e imitemos o caráter dEle — fazendo justiça ao órfão e à viúva e amando o estrangeiro dando-lhe pão e roupa, porque nós mesmos fomos estrangeiros no Egito!",
+      "appNote": "Dt 10.12–19 é um dos grandes resumos éticos do Antigo Testamento: conecta a majestade cósmica ('os céus e os céus dos céus são do Senhor') diretamente ao cuidado concreto pelos vulneráveis.",
+      "ref": "Dt 10.12–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_10",
+      "title": "As Segundas Tábuas e o Coração Circuncidado",
+      "ref": "Dt 10.1–22",
+      "state": "playable",
+      "description": "Deus restaura a aliança com duas novas tábuas guardadas na Arca, separa a tribo de Levi e resume tudo o que pede de Israel: temê-lo, amá-lo, circuncidar o coração e amar o órfão, a viúva e o estrangeiro.",
+      "avatars": [
+        "moises",
+        "levitas_arca",
+        "eleazar",
+        "nova_geracao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_10": [
+      {
+        "id": "st-dt10-1",
+        "characterId": "levitas_arca",
+        "time": "Campinas de Moabe · Guardiões da Arca",
+        "image": "assets/media/dt_10/dt10_arca_coracao_post.jpg",
+        "mediaHint": "Levitas vestidos de linho branco carregando reverentemente a Arca da Aliança revestida de ouro sobre varais de madeira de acácia, sob luz suave e poeira dourada.",
+        "ref": "Dt 10.1–22 · ONBV",
+        "caption": "Não recebemos lote de terra como as outras tribos — e não trocaríamos nossa porção por nada! O próprio Senhor é a nossa herança enquanto carregamos a Arca e servimos ao povo!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_10": [
+      {
+        "id": "post-dt10-que-pede-senhor",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Coração Renovado",
+        "ref": "Dt 10.1–22 · ONBV",
+        "badge": "Deuteronômio 10 · Segundas Tábuas & Compaixão",
+        "image": "assets/media/dt_10/dt10_arca_coracao_post.jpg",
+        "mediaHint": "As duas tábuas de pedra restauradas repousando diante da Arca da Aliança, enquanto Moisés e os levitas falam sobre justiça ao órfão, à viúva e ao estrangeiro.",
+        "featuredCharacters": [
+          "moises",
+          "levitas_arca",
+          "eleazar",
+          "nova_geracao"
+        ],
+        "likes": 1012,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Deus que julgou o pecado também reescreveu as Dez Palavras em duas novas tábuas e as guardou dentro da Arca — entregue aos cuidados dos "
+          },
+          {
+            "type": "mention",
+            "characterId": "levitas_arca",
+            "value": "@levitas.arca"
+          },
+          {
+            "type": "text",
+            "value": "! Agora, Israel, que é que o Senhor pede de ti? Apenas isto: "
+          },
+          {
+            "type": "term",
+            "key": "quePedeOSenhor",
+            "value": "temer o Senhor, andar nos seus caminhos, amá-lo e amar o estrangeiro"
+          },
+          {
+            "type": "text",
+            "value": ". Os céus e os céus dos céus pertencem a Ele — e ainda assim Ele defende a causa do órfão e da viúva e dá pão e veste ao imigrante! Circuncidem, pois, o coração e não endureçam mais a cerviz!"
+          }
+        ],
+        "verse": {
+          "id": "dt-10-1-22",
+          "ref": "Deuteronômio 10.1–22",
+          "book": "dt",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.10.NVI"
+        },
+        "contextNote": "A 'circuncisão do coração' (Dt 10.16) mostra desde a Torá que o sinal externo da aliança sempre apontou para uma transformação interior de sensibilidade e obediência.",
+        "comments": [
+          {
+            "characterId": "levitas_arca",
+            "role": "Guardiões do Santuário",
+            "text": "Carregar a Arca com as tábuas restauradas nos lembra todo dia que o Deus que habita no meio de nós é o Deus da segunda chance!",
+            "replies": []
+          },
+          {
+            "characterId": "nova_geracao",
+            "role": "Herdeiros da Promessa",
+            "text": "Amaremos o estrangeiro que chegar às nossas cidades, porque o sangue da nossa memória sabe exatamente o que é ser imigrante numa terra estranha.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt10-1",
+      "eraId": "dt_10",
+      "seriesTitle": "Que Pede o Senhor? · Amor e Justiça",
+      "nextLabel": "Ir para Dt 11",
+      "nextReelId": "reel-dt11-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_10/videos/dt10_coracao_reel.mp4",
+      "posterAsset": "assets/media/dt_10/dt10_arca_coracao_post.jpg",
+      "mediaHint": "Arca da Aliança sob luz dourada seguida de cenas calorosas de hospitalidade israelita partilhando pão com estrangeiros, órfãos e viúvas.",
+      "durationLabel": "0:34",
+      "likes": 978,
+      "caption": "O Senhor dos céus e da terra defende o órfão, a viúva e o estrangeiro — e pede que o nosso coração bata no mesmo compasso!",
+      "subtitle": "“Amai, pois, o estrangeiro, porque fostes estrangeiros no Egito.” — Dt 10.19",
+      "ref": "Dt 10.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

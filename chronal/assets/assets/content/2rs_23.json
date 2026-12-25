@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "pascoaDeJosias": {
+      "word": "uma Páscoa como não houve desde os dias dos juízes",
+      "characterId": "josias",
+      "question": "Por que essa Páscoa foi tão especial?",
+      "characterAnswer": "Porque fazia gerações que o povo não celebrava a Páscoa como estava escrito no Livro da Aliança. Lembrar a saída do Egito era lembrar quem nos libertou e a quem pertencemos.",
+      "appNote": "O homem de Deus de Judá tinha anunciado Josias pelo nome cerca de três séculos antes (1 Rs 13.2; 2 Rs 23.15–18). Josias poupa o túmulo desse profeta.",
+      "ref": "2 Rs 23.21–23 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_23",
+      "title": "De Todo o Coração",
+      "ref": "2 Rs 23.1–37",
+      "state": "playable",
+      "description": "Josias reúne o povo e lê o Livro da Aliança; todos se comprometem com o Senhor. Ele queima os objetos de Baal e de Aserá, profana Tofete, derruba o altar de Betel e queima ossos sobre ele, cumprindo a profecia do homem de Deus de Judá. Celebra uma Páscoa como não houve desde os juízes. Mesmo assim, o juízo permanece. Josias morre em Megido diante do faraó Neco.",
+      "avatars": [
+        "josias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_23": [
+      {
+        "id": "st-2rs23-1",
+        "characterId": "josias",
+        "time": "Coluna Real · Templo de Jerusalém",
+        "image": "assets/media/2rs_23/2rs23_reforma_de_josias_post.jpg",
+        "mediaHint": "O rei Josias de pé junto à coluna do templo lendo um rolo diante de uma multidão, enquanto ao fundo, no vale do Cedrom, objetos de culto a Baal queimam numa grande fogueira.",
+        "ref": "2 Rs 23.1–37 · ONBV",
+        "caption": "Mandei chamar todas as autoridades de Judá e de Jerusalém. Subi ao templo e li para todo o povo, do menor ao maior, o Livro da Aliança."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_23": [
+      {
+        "id": "post-2rs23-reforma-de-josias",
+        "type": "image",
+        "characterId": "josias",
+        "time": "Coluna Real · Templo de Jerusalém",
+        "ref": "2 Rs 23.1–37 · ONBV",
+        "badge": "2 Reis 23 · Judá · A Grande Reforma",
+        "image": "assets/media/2rs_23/2rs23_reforma_de_josias_post.jpg",
+        "mediaHint": "O rei Josias de pé junto à coluna do templo lendo um rolo diante de uma multidão, enquanto ao fundo, no vale do Cedrom, objetos de culto a Baal queimam numa grande fogueira.",
+        "featuredCharacters": [
+          "josias"
+        ],
+        "likes": 951,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fiquei de pé junto à coluna e fiz uma aliança diante do Senhor: obedecer de todo o coração e de toda a alma. Queimei no Cedrom os objetos de Baal e derrubei o altar de Betel, como o homem de Deus tinha anunciado. Depois, celebramos "
+          },
+          {
+            "type": "term",
+            "key": "pascoaDeJosias",
+            "value": "uma Páscoa como não houve desde os dias dos juízes"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2rs-23-1-37",
+          "ref": "2 Reis 23.1–37",
+          "book": "2rs",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.23.NVI"
+        },
+        "contextNote": "Mesmo assim, o Senhor não desiste do juízo por causa de Manassés (2 Rs 23.26). Josias morre em Megido diante do faraó Neco, e o Egito escolhe Jeoaquim como rei (23.29–34).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs23-1",
+      "eraId": "2rs_23",
+      "seriesTitle": "2 Reis · Os Últimos Reis de Judá",
+      "nextLabel": "Ir para 2 Rs 24",
+      "nextReelId": "reel-2rs24-1",
+      "characterId": "josias",
+      "videoAsset": "assets/media/2rs_23/videos/2rs23_reforma_de_josias_reel.mp4",
+      "posterAsset": "assets/media/2rs_23/2rs23_reforma_de_josias_post.jpg",
+      "mediaHint": "O rei Josias de pé junto à coluna do templo lendo um rolo diante de uma multidão, enquanto ao fundo, no vale do Cedrom, objetos de culto a Baal queimam numa grande fogueira.",
+      "durationLabel": "0:37",
+      "likes": 1033,
+      "caption": "Li a aliança ao povo e me voltei para o Senhor de todo o coração.",
+      "subtitle": "“Não houve nenhum outro rei que se voltasse para o Senhor de todo o coração” — 2 Rs 23.25",
+      "ref": "2 Rs 23.1–37 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "atos19": {
+      "word": "Grande é a Ártemis dos efésios!",
+      "characterId": "paulo",
+      "question": "Por que os ourives se revoltaram?",
+      "characterAnswer": "Porque a mensagem mexeu no bolso deles. Demétrio disse que eu convencia o povo de que deuses feitos por mãos humanas não são deuses, e as vendas estavam caindo.",
+      "appNote": "O templo de Ártemis em Éfeso era um dos maiores do mundo antigo, e a cidade se orgulhava de ser o centro do seu culto (19.35).",
+      "ref": "At 19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_19",
+      "title": "O Tumulto de Éfeso",
+      "ref": "At 19.1–41",
+      "state": "playable",
+      "description": "Em Éfeso, Paulo encontra discípulos que nem sabiam do Espírito Santo; ele impõe as mãos, e eles recebem o Espírito. Por dois anos ensina na escola de Tirano, e toda a província da Ásia ouve a palavra. Exorcistas que usam o nome de Jesus são espancados por um homem possesso, e muitos queimam em público os seus escritos de magia. O ourives Demétrio, que fabrica modelos de prata do templo de Ártemis, provoca um tumulto, e a multidão grita por duas horas no anfiteatro até o escrivão da cidade dispersá-la.",
+      "avatars": [
+        "paulo",
+        "timoteo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_19": [
+      {
+        "id": "st-at19-1",
+        "characterId": "paulo",
+        "time": "No Anfiteatro de Éfeso",
+        "image": "assets/media/at_19/at19_atos_19_post.jpg",
+        "mediaHint": "Uma multidão enorme gritando num anfiteatro de pedra, com ourives erguendo miniaturas de prata de um templo.",
+        "ref": "At 19.1–41 · ONBV",
+        "caption": "Eu ouvi a cidade gritar por duas horas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_19": [
+      {
+        "id": "post-at19-atos-19",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "No Anfiteatro de Éfeso",
+        "ref": "At 19.1–41 · ONBV",
+        "badge": "Atos 19 · Éfeso · O Tumulto dos Ourives",
+        "image": "assets/media/at_19/at19_atos_19_post.jpg",
+        "mediaHint": "Uma multidão enorme gritando num anfiteatro de pedra, com ourives erguendo miniaturas de prata de um templo.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu quis falar ao povo, mas os discípulos não deixaram. No anfiteatro, por cerca de duas horas, a multidão gritava: "
+          },
+          {
+            "type": "term",
+            "key": "atos19",
+            "value": "Grande é a Ártemis dos efésios!"
+          }
+        ],
+        "verse": {
+          "id": "at-19-1-41",
+          "ref": "Atos 19.1–41",
+          "book": "at",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 41,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.19.NVI"
+        },
+        "contextNote": "Durante dois anos, judeus e gregos de toda a província da Ásia ouviram a palavra do Senhor (19.10).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at19-1",
+      "eraId": "at_19",
+      "seriesTitle": "Atos · As Viagens de Paulo",
+      "nextLabel": "Ir para At 20",
+      "nextReelId": "reel-at20-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/at_19/videos/at19_atos_19_reel.mp4",
+      "posterAsset": "assets/media/at_19/at19_atos_19_post.jpg",
+      "mediaHint": "Uma multidão enorme gritando num anfiteatro de pedra, com ourives erguendo miniaturas de prata de um templo.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "Eu vi a palavra do Senhor abalar a região toda.",
+      "subtitle": "“a região toda foi muito abalada pela palavra do Senhor” — At 19.20",
+      "ref": "At 19.1–41 · ONBV",
+      "comments": []
+    }
+  ]
+}

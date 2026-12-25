@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "zacarias13": {
+      "word": "haverá uma fonte que jorrará",
+      "characterId": "zacarias_profeta",
+      "question": "Por que ferir o pastor?",
+      "characterAnswer": "Eu ouvi a própria espada ser chamada contra o companheiro de Deus. As ovelhas iam se espalhar, mas Deus prometeu cuidar das pequeninas e purificar o seu povo.",
+      "appNote": "Jesus cita 13.7 na noite em que foi preso: ferirei o pastor, e as ovelhas serão espalhadas (Mt 26.31). A fonte de 13.1 lembra o rio do templo de Ez 47.1–12.",
+      "ref": "Zc 13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "zc_13",
+      "title": "Fira o Pastor",
+      "ref": "Zc 13.1–9",
+      "state": "playable",
+      "description": "Naquele dia vai se abrir uma fonte para lavar o pecado e a impureza de Jerusalém. Deus vai tirar os ídolos e os falsos profetas, que vão ter vergonha das suas visões. Então a espada se levanta contra o pastor, o companheiro de Deus: fira o pastor, e as ovelhas se espalharão. Uma terça parte passará pelo fogo e será purificada como prata e ouro: eles vão dizer, o Senhor é o meu Deus.",
+      "avatars": [
+        "zacarias_profeta"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "zc_13": [
+      {
+        "id": "st-zc13-1",
+        "characterId": "zacarias_profeta",
+        "time": "Diante da Fonte",
+        "image": "assets/media/zc_13/zc13_zacarias_13_post.jpg",
+        "mediaHint": "Uma fonte de água limpa brotando em Jerusalém, enquanto ao longe um pastor ferido cai e as ovelhas se espalham pelas colinas.",
+        "ref": "Zc 13.1–9 · ONBV",
+        "caption": "Eu anunciei uma fonte para lavar o pecado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "zc_13": [
+      {
+        "id": "post-zc13-zacarias-13",
+        "type": "image",
+        "characterId": "zacarias_profeta",
+        "time": "Diante da Fonte",
+        "ref": "Zc 13.1–9 · ONBV",
+        "badge": "Zacarias 13 · Jerusalém · O Pastor Ferido",
+        "image": "assets/media/zc_13/zc13_zacarias_13_post.jpg",
+        "mediaHint": "Uma fonte de água limpa brotando em Jerusalém, enquanto ao longe um pastor ferido cai e as ovelhas se espalham pelas colinas.",
+        "featuredCharacters": [
+          "zacarias_profeta"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi que naquele dia "
+          },
+          {
+            "type": "term",
+            "key": "zacarias13",
+            "value": "haverá uma fonte que jorrará"
+          },
+          {
+            "type": "text",
+            "value": " para limpar Jerusalém. Mas antes o pastor seria ferido."
+          }
+        ],
+        "verse": {
+          "id": "zc-13-1-9",
+          "ref": "Zacarias 13.1–9",
+          "book": "zc",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ZEC.13.NVI"
+        },
+        "contextNote": "13.9 termina com a aliança renovada: vocês são o meu povo, e eles respondem que o Senhor é o seu Deus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-zc13-1",
+      "eraId": "zc_13",
+      "seriesTitle": "Zacarias · O Rei que Vem",
+      "nextLabel": "Ir para Zc 14",
+      "nextReelId": "reel-zc14-1",
+      "characterId": "zacarias_profeta",
+      "videoAsset": "assets/media/zc_13/videos/zc13_zacarias_13_reel.mp4",
+      "posterAsset": "assets/media/zc_13/zc13_zacarias_13_post.jpg",
+      "mediaHint": "Uma fonte de água limpa brotando em Jerusalém, enquanto ao longe um pastor ferido cai e as ovelhas se espalham pelas colinas.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Eu anunciei: firam o pastor, e as ovelhas vão se espalhar.",
+      "subtitle": "“Fira o pastor, e as ovelhas se espalharão” — Zc 13.7",
+      "ref": "Zc 13.1–9 · ONBV",
+      "comments": []
+    }
+  ]
+}

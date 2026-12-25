@@ -1,0 +1,424 @@
+{
+  "characters": {
+    "eliezer": {
+      "id": "eliezer",
+      "name": "Servo de Abraão",
+      "handle": "@servo.abraao",
+      "avatar": "assets/characters/eliezer/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/eliezer/sheet.jpg",
+      "status": "Mordomo fiel · Gn 24",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_24",
+      "bio": "O servo mais antigo e confiável da casa de Abraão (tradicionalmente associado a Eliézer de Damasco). Homem de oração e lealdade que conduziu a caravana até a Mesopotâmia para buscar Rebeca para Isaque.",
+      "lineage": "Mordomo-chefe da casa de Abraão (Gn 15.2; 24.1–67)"
+    },
+    "rebeca": {
+      "id": "rebeca",
+      "name": "Rebeca",
+      "handle": "@rebeca",
+      "avatar": "assets/characters/rebeca/avatar.jpg",
+      "avatarsFrom": {
+        "gn_26": "assets/characters/rebeca/avatar_55.jpg"
+      },
+      "diedIn": "gn_35",
+      "sheetAsset": "assets/characters/rebeca/sheet.jpg",
+      "status": "Matriarca decidida · Gn 24–27",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_24",
+      "bio": "Filha de Betuel e irmã de Labão. Generosa ao poço e corajosa ao responder “Eu irei”, deixou Harã para se casar com Isaque e se tornar mãe dos gêmeos Esaú e Jacó.",
+      "lineage": "Filha de Betuel · Esposa de Isaque · Mãe de Esaú e Jacó (Gn 24–27)"
+    },
+    "labao": {
+      "id": "labao",
+      "name": "Labão",
+      "handle": "@labao.hara",
+      "avatar": "assets/characters/labao/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/labao/sheet.jpg",
+      "status": "Chefe em Harã · Gn 24; 29–31",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_24",
+      "bio": "Irmão de Rebeca e futuro sogro de Jacó em Padã-Arã. Anfitrião hospitaleiro com olhar atento ao ouro e aos lucros, cuja astúcia marcará os vinte anos de Jacó em Harã.",
+      "lineage": "Filho de Betuel · Irmão de Rebeca · Pai de Lia e Raquel (Gn 24; 29–31)"
+    },
+    "betuel": {
+      "id": "betuel",
+      "name": "Betuel",
+      "handle": "@betuel.hara",
+      "avatar": "assets/characters/betuel/avatar.jpg",
+      "sheetAsset": "assets/characters/betuel/sheet.jpg",
+      "status": "Pai de Rebeca e Labão · Gn 24",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_24",
+      "bio": "Filho de Naor e Milca, sobrinho de Abraão, morador de Padã-Arã. Pai de Rebeca e Labão; reconheceu a direção do Senhor quando o servo de Abraão veio pedir Rebeca para Isaque.",
+      "lineage": "Filho de Naor · Pai de Rebeca e Labão (Gn 22.23; 24.15, 50)"
+    }
+  },
+  "terms": {
+    "aguaCamelos": {
+      "word": "darei água também aos teus camelos",
+      "characterId": "rebeca",
+      "question": "Quanto trabalho dava dar água para dez camelos?",
+      "characterAnswer": "Um camelo sedento após semanas de deserto bebe facilmente mais de cem litros de água! Encher o bebedouro para dez camelos significou correr dezenas de vezes com o cântaro até o fundo da fonte — um gesto de pura hospitalidade generosa.",
+      "appNote": "A oração do servo não pedia um sinal mágico aleatório, mas um teste de caráter: generosidade extraordinária, iniciativa e cuidado até com os animais de um viajante desconhecido.",
+      "ref": "Gn 24.14, 19–20 · ONBV"
+    },
+    "euIrei": {
+      "word": "“Eu irei”",
+      "characterId": "rebeca",
+      "question": "Por que a resposta “Eu irei” de Rebeca é comparada à fé de Abraão?",
+      "characterAnswer": "Assim como Abraão deixou Harã rumo a uma terra desconhecida confiando na direção de Deus, eu também escolhi partir imediatamente para Canaã sem nunca ter visto Isaque, crendo que essa história vinha do Senhor.",
+      "appNote": "A família respeitou a vontade livre da jovem e perguntou diretamente a ela (v. 57–58). A coragem de Rebeca em deixar sua casa e parentela ecoa diretamente Gn 12.1!",
+      "ref": "Gn 24.57–60 · ONBV"
+    },
+    "tendaDeSara": {
+      "word": "tenda de sua mãe Sara",
+      "characterId": "isaque",
+      "question": "Qual o significado de Isaque levar Rebeca para a tenda de Sara?",
+      "characterAnswer": "Desde a morte da minha mãe eu ainda carregava o vazio do luto. Ao receber Rebeca naquela tenda, ela assumiu o lugar de honra como nova matriarca da família, e o amor dela consolou o meu coração.",
+      "appNote": "Gênesis 24.67 é uma das notas românticas mais ternas do Antigo Testamento: em uma época de casamentos arranjados, o texto enfatiza que “Isaque amou Rebeca e foi consolado”.",
+      "ref": "Gn 24.67 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_24",
+      "title": "Rebeca no Poço · Esposa para Isaque",
+      "ref": "Gn 24.1–67",
+      "state": "playable",
+      "description": "O capítulo mais longo de Gênesis: a oração do servo fiel em Harã, a generosidade de Rebeca junto aos camelos e o encontro inesquecível com Isaque ao entardecer.",
+      "avatars": [
+        "eliezer",
+        "rebeca",
+        "isaque",
+        "labao",
+        "abraao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_24": [
+      {
+        "id": "st-gn24-1",
+        "characterId": "eliezer",
+        "time": "Poço de Naor · Oração respondida",
+        "image": "assets/media/gn_24/gn24_rebeca_poco_post.jpg",
+        "mediaHint": "Pôr do sol dourado num poço de pedra na Mesopotâmia: Rebeca (aparência canônica, com cântaro no ombro e sorriso hospitaleiro) oferecendo água ao servo de Abraão (aparência canônica) diante de dez camelos ajoelhados.",
+        "ref": "Gn 24.10–27 · ONBV",
+        "caption": "Antes mesmo que eu terminasse de orar em silêncio no coração, Rebeca apareceu com o cântaro no ombro e deu água a mim e a todos os dez camelos!"
+      },
+      {
+        "id": "st-gn24-2",
+        "characterId": "rebeca",
+        "time": "Casa de Betuel · Decisão firme",
+        "image": "assets/media/gn_24/gn24_rebeca_decisao_post.jpg",
+        "mediaHint": "Interior acolhedor da casa de pedra em Harã: Rebeca (aparência canônica) erguendo o olhar determinado enquanto responde “Eu irei” diante de Labão (aparência canônica), sua mãe e o servo de Abraão.",
+        "ref": "Gn 24.50–61 · ONBV",
+        "caption": "Minha família pediu que eu ficasse mais dez dias, mas quando perguntaram o que eu queria, respondi sem hesitar: “Eu irei.”"
+      },
+      {
+        "id": "st-gn24-3",
+        "characterId": "isaque",
+        "time": "Neguebe · Encontro ao cair da tarde",
+        "image": "assets/media/gn_24/gn24_encontro_isaque_post.jpg",
+        "mediaHint": "Planície dourada do Neguebe ao cair da tarde: Isaque (aparência canônica) erguendo os olhos da sua meditação no campo ao avistar a caravana de camelos e Rebeca descendo com o véu suave ao vento.",
+        "ref": "Gn 24.62–67 · ONBV",
+        "caption": "Saí ao campo ao entardecer para meditar — e ergui os olhos justo quando a caravana chegava trazendo Rebeca."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_24": [
+      {
+        "id": "post-gn24-missao-poco",
+        "type": "image",
+        "characterId": "eliezer",
+        "time": "Arã-Naaraim · Junto à fonte",
+        "ref": "Gn 24.1–27 · ONBV",
+        "badge": "Gênesis 24 · Parte 1/4 · Oração ao poço",
+        "image": "assets/media/gn_24/gn24_rebeca_poco_post.jpg",
+        "mediaHint": "Fonte antiga fora da cidade de Naor ao pôr do sol: o servo idoso de Abraão (aparência canônica) maravilhado em silêncio enquanto a jovem Rebeca (aparência canônica) verte água cristalina do cântaro para o bebedouro dos camelos.",
+        "featuredCharacters": [
+          "eliezer",
+          "rebeca"
+        ],
+        "likes": 782,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": ""
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " me enviou à sua parentela para buscar uma esposa para "
+          },
+          {
+            "type": "mention",
+            "characterId": "isaque",
+            "value": "@isaque"
+          },
+          {
+            "type": "text",
+            "value": ". À beira da fonte, orei em silêncio por um sinal de bondade — e no instante seguinte "
+          },
+          {
+            "type": "mention",
+            "characterId": "rebeca",
+            "value": "@rebeca"
+          },
+          {
+            "type": "text",
+            "value": " me serviu e disse: “Beba, meu senhor, e "
+          },
+          {
+            "type": "term",
+            "key": "aguaCamelos",
+            "value": "darei água também aos teus camelos"
+          },
+          {
+            "type": "text",
+            "value": "!” Inclinei a cabeça e adorei ao Senhor."
+          }
+        ],
+        "verse": {
+          "id": "gn-24-1-27",
+          "ref": "Gênesis 24.1–27",
+          "book": "gn",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.24.NVI"
+        },
+        "contextNote": "Repare na espiritualidade prática de Gênesis 24: não há milagres espetaculares ou vozes audíveis, mas providência silenciosa operando através de oração, generosidade e passos fiéis no cotidiano.",
+        "comments": []
+      },
+      {
+        "id": "post-gn24-mesa-labao",
+        "type": "image",
+        "characterId": "labao",
+        "time": "Harã · Proposta na casa de Betuel",
+        "ref": "Gn 24.28–53 · ONBV",
+        "badge": "Diálogo · Parte 2/4 · “Isso vem do Senhor”",
+        "image": "assets/media/gn_24/gn24_rebeca_decisao_post.jpg",
+        "mediaHint": "Sala iluminada por lamparinas na casa de Betuel em Harã: o servo de Abraão narrando com entusiasmo a oração respondida enquanto Labão (aparência canônica), Betuel e Rebeca escutam atentos.",
+        "featuredCharacters": [
+          "eliezer",
+          "labao",
+          "rebeca"
+        ],
+        "likes": 546,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes mesmo de tocar no alimento posto à mesa, o "
+          },
+          {
+            "type": "mention",
+            "characterId": "eliezer",
+            "value": "@servo.abraao"
+          },
+          {
+            "type": "text",
+            "value": " contou toda a história da promessa de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " — e eu e nosso pai Betuel reconhecemos que tudo vinha diretamente do Senhor."
+          }
+        ],
+        "verse": {
+          "id": "gn-24-28-53",
+          "ref": "Gênesis 24.28–53",
+          "book": "gn",
+          "chapter": 24,
+          "fromVerse": 28,
+          "toVerse": 53,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.24.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare no detalhe sutil do narrador no v. 30: Labão corre hospitaleiramente logo depois de reparar nos braceletes de ouro — um traço de caráter que reaparecerá com força nos capítulos 29–31!",
+        "comments": [
+          {
+            "characterId": "labao",
+            "role": "Boas-vindas em Harã (Gn 24.29–31)",
+            "text": "Quando vi os braceletes de ouro nos braços da minha irmã Rebeca e ouvi o relato, corri ao poço! Entre, bendito do Senhor! Já preparei a casa e um lugar para os seus camelos.",
+            "replies": [
+              {
+                "characterId": "eliezer",
+                "role": "Missão antes da refeição (Gn 24.33–49)",
+                "text": "Não comerei nada antes de expor minha missão. O Senhor abençoou grandemente meu senhor Abraão, e hoje mesmo respondeu minha oração ao pé da letra junto ao poço por meio de Rebeca. Digam-me agora se agirão com lealdade para com o meu senhor."
+              },
+              {
+                "characterId": "labao",
+                "role": "Reconhecimento unânime (Gn 24.50–51)",
+                "text": "Isso procede claramente do Senhor; não podemos dizer nem sim nem não contra a vontade dele. Eis aí Rebeca diante de você: leve-a para ser a esposa do filho do seu senhor."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn24-coragem-rebeca",
+        "type": "image",
+        "characterId": "rebeca",
+        "time": "Manhã em Harã · Partida imediata",
+        "ref": "Gn 24.54–61 · ONBV",
+        "badge": "Gênesis 24 · Parte 3/4 · “Eu irei”",
+        "image": "assets/media/gn_24/gn24_partida_caravana_post.jpg",
+        "mediaHint": "Manhã luminosa em Harã: Rebeca (aparência canônica) montada no camelo ao lado da sua ama Débora e servas, despedindo-se emocionada de Labão e sua mãe que a abençoam enquanto a caravana parte rumo ao sul.",
+        "featuredCharacters": [
+          "rebeca",
+          "labao",
+          "eliezer"
+        ],
+        "likes": 690,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na manhã seguinte minha família quis adiar minha partida por dez dias, mas me chamaram para decidir. Olhei para o horizonte onde Deus estava me chamando e respondi: "
+          },
+          {
+            "type": "term",
+            "key": "euIrei",
+            "value": "“Eu irei”"
+          },
+          {
+            "type": "text",
+            "value": ". Recebi a bênção da minha família e parti com o "
+          },
+          {
+            "type": "mention",
+            "characterId": "eliezer",
+            "value": "@servo.abraao"
+          },
+          {
+            "type": "text",
+            "value": " rumo a Canaã."
+          }
+        ],
+        "verse": {
+          "id": "gn-24-54-61",
+          "ref": "Gênesis 24.54–61",
+          "book": "gn",
+          "chapter": 24,
+          "fromVerse": 54,
+          "toVerse": 61,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.24.NVI"
+        },
+        "contextNote": "A bênção de despedida sobre Rebeca (“seja mãe de milhares de miríades”) ecoa sem que sua família soubesse o juramento divino feito a Abraão no Monte Moriá (Gn 22.17).",
+        "comments": []
+      },
+      {
+        "id": "post-gn24-encontro-neguebe",
+        "type": "image",
+        "characterId": "isaque",
+        "time": "Beer-Laai-Roi · Ao cair da tarde",
+        "ref": "Gn 24.62–67 · ONBV",
+        "badge": "Gênesis 24 · Parte 4/4 · Amor e consolo",
+        "image": "assets/media/gn_24/gn24_encontro_isaque_post.jpg",
+        "mediaHint": "Entardecer âmbar no campo sereno do Neguebe: Isaque (aparência canônica) caminhando ao encontro de Rebeca (aparência canônica, coberta por véu fino translúcido) que acabou de descer do camelo junto ao servo sorridente.",
+        "featuredCharacters": [
+          "isaque",
+          "rebeca",
+          "eliezer"
+        ],
+        "likes": 945,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Saí ao campo ao cair da tarde para meditar perto de Beer-Laai-Roi. Ao erguer os olhos, vi os camelos se aproximando! O "
+          },
+          {
+            "type": "mention",
+            "characterId": "eliezer",
+            "value": "@servo.abraao"
+          },
+          {
+            "type": "text",
+            "value": " me contou toda a condução de Deus. Levei "
+          },
+          {
+            "type": "mention",
+            "characterId": "rebeca",
+            "value": "@rebeca"
+          },
+          {
+            "type": "text",
+            "value": " à "
+          },
+          {
+            "type": "term",
+            "key": "tendaDeSara",
+            "value": "tenda de sua mãe Sara"
+          },
+          {
+            "type": "text",
+            "value": ", ela se tornou minha esposa, eu a amei profundamente e meu coração enfim foi consolado."
+          }
+        ],
+        "verse": {
+          "id": "gn-24-62-67",
+          "ref": "Gênesis 24.62–67",
+          "book": "gn",
+          "chapter": 24,
+          "fromVerse": 62,
+          "toVerse": 67,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.24.NVI"
+        },
+        "contextNote": "Isaque morava justamente perto de Beer-Laai-Roi — o poço do “Deus que me vê” onde Hagar havia sido consolada anos antes (Gn 16.14). Agora Deus consola também o coração de Isaque.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn24-1",
+      "eraId": "gn_24",
+      "seriesTitle": "Rebeca · Parte 1/2 — A Oração no Poço",
+      "nextLabel": "Parte 2/2 — O Encontro ao Entardecer",
+      "nextReelId": "reel-gn24-2",
+      "characterId": "rebeca",
+      "videoAsset": "assets/media/gn_24/videos/gn24_rebeca_poco.mp4",
+      "posterAsset": "assets/media/gn_24/gn24_rebeca_poco_post.jpg",
+      "mediaHint": "Vídeo animado: água cintilando do cântaro de Rebeca no poço de Naor sob o sol dourado enquanto os camelos bebem e o servo de Abraão sorri maravilhado.",
+      "durationLabel": "0:12",
+      "likes": 770,
+      "caption": "Ao oferecer água ao viajante e aos seus dez camelos junto ao poço, eu nem imaginava que estava respondendo a uma oração silenciosa.",
+      "subtitle": "“Beba, meu senhor, e darei água também aos seus camelos.” — Gn 24.18–19",
+      "ref": "Gn 24.10–27 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn24-2",
+      "eraId": "gn_24",
+      "seriesTitle": "Rebeca · Parte 2/2 — Ao Cair da Tarde",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn24-1",
+      "characterId": "isaque",
+      "videoAsset": "assets/media/gn_24/videos/gn24_encontro_isaque.mp4",
+      "posterAsset": "assets/media/gn_24/gn24_encontro_isaque_post.jpg",
+      "mediaHint": "Vídeo animado: brisa dourada no campo do Neguebe ao entardecer enquanto Isaque e Rebeca se encontram pela primeira vez.",
+      "durationLabel": "0:12",
+      "likes": 865,
+      "caption": "No silêncio dourado do entardecer no Neguebe, levantei os olhos, recebi Rebeca e encontrei amor e consolo.",
+      "subtitle": "“Isaque a amou e foi consolado depois da morte de sua mãe.” — Gn 24.67",
+      "ref": "Gn 24.62–67 · ONBV",
+      "comments": []
+    }
+  ]
+}

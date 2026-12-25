@@ -1,0 +1,124 @@
+{
+  "characters": {},
+  "terms": {
+    "descendentesDeJonatas": {
+      "word": "os descendentes de Jônatas",
+      "characterId": "criacao",
+      "question": "Por que listar os descendentes de Jônatas?",
+      "characterAnswer": "Porque Davi tinha prometido bondade à família do amigo. A casa de Saul perdeu o trono, mas os filhos de Jônatas não desapareceram.",
+      "appNote": "Esbaal é chamado Is-Bosete em 2 Sm 2.8. Mefibosete, filho de Jônatas, foi acolhido à mesa de Davi (2 Sm 9). A promessa de Davi a Jônatas está em 1 Sm 20.14–17.",
+      "ref": "1 Cr 8.33–40 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_08",
+      "title": "A Família de Saul",
+      "ref": "1 Cr 8.1–40",
+      "state": "playable",
+      "description": "Os descendentes de Benjamim e as famílias que moraram em Jerusalém e em Gibeom. A lista chega a Quis e a seu filho Saul, o primeiro rei, e aos filhos de Saul: Jônatas, Malquisua, Abinadabe e Esbaal, e aos descendentes de Jônatas por meio de Mefibosete.",
+      "avatars": [
+        "benjamim",
+        "saul",
+        "jonatas",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_08": [
+      {
+        "id": "st-1cr08-1",
+        "characterId": "criacao",
+        "time": "Registros das Famílias · Tribo de Benjamim",
+        "image": "assets/media/1cr_08/1cr08_tribo_de_benjamim_post.jpg",
+        "mediaHint": "Um rolo de genealogia aberto sobre uma mesa em Gibeom, mostrando o nome de Saul com uma coroa e o ramo de Jônatas continuando por várias gerações.",
+        "ref": "1 Cr 8.1–40 · ONBV",
+        "caption": "Benjamim foi pai de Belá, o mais velho. Gerações depois, da mesma tribo, nasceu o primeiro rei de Israel."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_08": [
+      {
+        "id": "post-1cr08-tribo-de-benjamim",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Registros das Famílias · Tribo de Benjamim",
+        "ref": "1 Cr 8.1–40 · ONBV",
+        "badge": "1 Crônicas 8 · Benjamim · A Casa de Saul",
+        "image": "assets/media/1cr_08/1cr08_tribo_de_benjamim_post.jpg",
+        "mediaHint": "Um rolo de genealogia aberto sobre uma mesa em Gibeom, mostrando o nome de Saul com uma coroa e o ramo de Jônatas continuando por várias gerações.",
+        "featuredCharacters": [
+          "saul",
+          "jonatas"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ner foi pai de Quis, e Quis foi pai de "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": ". Os filhos de Saul foram "
+          },
+          {
+            "type": "mention",
+            "characterId": "jonatas",
+            "value": "@jonatas.principe"
+          },
+          {
+            "type": "text",
+            "value": ", Malquisua, Abinadabe e Esbaal. Jônatas teve um filho, Mefibosete, e "
+          },
+          {
+            "type": "term",
+            "key": "descendentesDeJonatas",
+            "value": "os descendentes de Jônatas"
+          },
+          {
+            "type": "text",
+            "value": " continuaram até muitas gerações."
+          }
+        ],
+        "verse": {
+          "id": "1cr-08-1-40",
+          "ref": "1 Crônicas 8.1–40",
+          "book": "1cr",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.8.NVI"
+        },
+        "contextNote": "A família de Saul é listada de novo em 1 Cr 9.35–44, logo antes do relato da sua morte (1 Cr 10).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr08-1",
+      "eraId": "1cr_08",
+      "seriesTitle": "1 Crônicas · As Genealogias",
+      "nextLabel": "Ir para 1 Cr 9",
+      "nextReelId": "reel-1cr09-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1cr_08/videos/1cr08_tribo_de_benjamim_reel.mp4",
+      "posterAsset": "assets/media/1cr_08/1cr08_tribo_de_benjamim_post.jpg",
+      "mediaHint": "Um rolo de genealogia aberto sobre uma mesa em Gibeom, mostrando o nome de Saul com uma coroa e o ramo de Jônatas continuando por várias gerações.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "De Benjamim a Saul, e de Jônatas a muitas gerações.",
+      "subtitle": "“Quis foi pai de Saul” — 1 Cr 8.33",
+      "ref": "1 Cr 8.1–40 · ONBV",
+      "comments": []
+    }
+  ]
+}

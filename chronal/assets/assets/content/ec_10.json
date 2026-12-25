@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "eclesiastes10": {
+      "word": "Se alguém colocar moscas mortas num vidro de perfume, estraga o perfume",
+      "characterId": "salomao",
+      "question": "Uma tolice pequena pode mesmo destruir tanta coisa?",
+      "characterAnswer": "Pode. Eu sei disso por experiência: anos de sabedoria podem ser manchados por uma escolha errada. O perfume caro fica marcado pelo cheiro das moscas.",
+      "appNote": "Da imagem de 10.20 vem a expressão popular 'um passarinho me contou'. 10.8 lembra Pv 26.27: quem prepara armadilhas para os outros acaba caindo nelas.",
+      "ref": "Ec 10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ec_10",
+      "title": "Moscas no Perfume",
+      "ref": "Ec 10.1–20",
+      "state": "playable",
+      "description": "Um pouco de tolice estraga muita sabedoria, como moscas mortas no perfume. O Pregador vê tolos no alto e príncipes andando a pé. Quem cava o poço pode cair nele. O machado sem fio exige mais força, mas a sabedoria ajuda a acertar. Por preguiça o telhado cai. Não fale mal do rei nem em pensamento.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ec_10": [
+      {
+        "id": "st-ec10-1",
+        "characterId": "salomao",
+        "time": "Na Oficina do Perfumista",
+        "image": "assets/media/ec_10/ec10_eclesiastes_10_post.jpg",
+        "mediaHint": "Um vidro de perfume caro com moscas mortas boiando, ao lado de um lenhador afiando um machado.",
+        "ref": "Ec 10.1–20 · ONBV",
+        "caption": "Eu vi servos em belos cavalos e príncipes andando a pé."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ec_10": [
+      {
+        "id": "post-ec10-eclesiastes-10",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Na Oficina do Perfumista",
+        "ref": "Ec 10.1–20 · ONBV",
+        "badge": "Eclesiastes 10 · Jerusalém · Um Pouco de Tolice",
+        "image": "assets/media/ec_10/ec10_eclesiastes_10_post.jpg",
+        "mediaHint": "Um vidro de perfume caro com moscas mortas boiando, ao lado de um lenhador afiando um machado.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "eclesiastes10",
+            "value": "Se alguém colocar moscas mortas num vidro de perfume, estraga o perfume"
+          },
+          {
+            "type": "text",
+            "value": "; assim, um pouco de tolice pode destruir muita sabedoria e honra. Eu digo: afie o machado antes de cortar. E nunca fale mal do rei, nem no seu quarto, porque uma ave do céu pode levar a notícia."
+          }
+        ],
+        "verse": {
+          "id": "ec-10-1-20",
+          "ref": "Eclesiastes 10.1–20",
+          "book": "ec",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ECC.10.NVI"
+        },
+        "contextNote": "A advertência sobre o rei jovem e os príncipes que festejam cedo (10.16–17) lembra o reinado de Roboão.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ec10-1",
+      "eraId": "ec_10",
+      "seriesTitle": "Eclesiastes · Conselhos do Pregador",
+      "nextLabel": "Ir para Ec 11",
+      "nextReelId": "reel-ec11-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/ec_10/videos/ec10_eclesiastes_10_reel.mp4",
+      "posterAsset": "assets/media/ec_10/ec10_eclesiastes_10_post.jpg",
+      "mediaHint": "Um vidro de perfume caro com moscas mortas boiando, ao lado de um lenhador afiando um machado.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Eu aprendi: um pouco de tolice pode destruir muita sabedoria.",
+      "subtitle": "“um pouco de tolice pode destruir muita sabedoria e honra” — Ec 10.1",
+      "ref": "Ec 10.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

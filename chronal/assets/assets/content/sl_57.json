@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo57": {
+      "word": "Misericórdia, ó Deus, misericórdia",
+      "characterId": "davi",
+      "question": "Como cantar dentro de uma caverna?",
+      "characterAnswer": "A caverna era o meu esconderijo, mas a minha verdadeira proteção eram as asas de Deus. Quando entendi isso, o medo deu lugar ao louvor, e eu quis acordar o dia cantando.",
+      "appNote": "Davi se escondeu na caverna de Adulão (1 Sm 22.1) e numa caverna em En-Gedi, onde poupou a vida de Saul (1 Sm 24.3–7). Os versículos 7–11 reaparecem no Sl 108.",
+      "ref": "Sl 57 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_57",
+      "title": "Na Caverna",
+      "ref": "Sl 57.1–11",
+      "state": "playable",
+      "description": "Fugindo de Saul, Davi se esconde numa caverna. Ele se abriga à sombra das asas de Deus até a tempestade passar. Cercado por inimigos como leões, o seu coração está firme, e ele quer acordar a aurora com cânticos.",
+      "avatars": [
+        "davi",
+        "saul"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_57": [
+      {
+        "id": "st-sl57-1",
+        "characterId": "davi",
+        "time": "Escondido na Caverna",
+        "image": "assets/media/sl_57/sl57_salmo_57_post.jpg",
+        "mediaHint": "Davi dentro de uma caverna escura tocando a harpa ao amanhecer, com a luz da aurora entrando pela abertura da rocha.",
+        "ref": "Sl 57.1–11 · ONBV",
+        "caption": "Eu fugi de Saul e me escondi numa caverna. Lá dentro, comecei a cantar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_57": [
+      {
+        "id": "post-sl57-salmo-57",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Escondido na Caverna",
+        "ref": "Sl 57.1–11 · ONBV",
+        "badge": "Salmos 57 · Salmo de Davi · Despertarei a Aurora",
+        "image": "assets/media/sl_57/sl57_salmo_57_post.jpg",
+        "mediaHint": "Davi dentro de uma caverna escura tocando a harpa ao amanhecer, com a luz da aurora entrando pela abertura da rocha.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1009,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo57",
+            "value": "Misericórdia, ó Deus, misericórdia"
+          },
+          {
+            "type": "text",
+            "value": "! O Senhor é o abrigo da minha alma; eu me escondo debaixo das suas asas até que passe o perigo. O meu coração está firme. Acorde, minha alma! Acordem, harpa e lira! Vou acordar a aurora."
+          }
+        ],
+        "verse": {
+          "id": "sl-57-1-11",
+          "ref": "Salmos 57.1–11",
+          "book": "sl",
+          "chapter": 57,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.57.NVI"
+        },
+        "contextNote": "O título diz que Davi escreveu o salmo quando fugiu de Saul para a caverna.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl57-1",
+      "eraId": "sl_57",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 58",
+      "nextReelId": "reel-sl58-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_57/videos/sl57_salmo_57_reel.mp4",
+      "posterAsset": "assets/media/sl_57/sl57_salmo_57_post.jpg",
+      "mediaHint": "Davi dentro de uma caverna escura tocando a harpa ao amanhecer, com a luz da aurora entrando pela abertura da rocha.",
+      "durationLabel": "0:31",
+      "likes": 1227,
+      "caption": "Numa caverna eu me escondi debaixo das asas de Deus e acordei a aurora cantando.",
+      "subtitle": "“Misericórdia, ó Deus, misericórdia” — Sl 57.1",
+      "ref": "Sl 57.1–11 · ONBV",
+      "comments": []
+    }
+  ]
+}

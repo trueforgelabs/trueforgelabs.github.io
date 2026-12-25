@@ -1,0 +1,132 @@
+{
+  "characters": {
+    "levita_efraim": {
+      "id": "levita_efraim",
+      "name": "Levita de Efraim",
+      "handle": "@levita.efraim",
+      "avatar": "assets/characters/levita_efraim/avatar.jpg",
+      "sheetAsset": "assets/characters/levita_efraim/sheet.jpg",
+      "status": "Testemunha de uma noite que abalou Israel",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_19",
+      "bio": "Levita das regiões remotas da montanha de Efraim. Fui buscar minha concubina na casa do pai dela em Belém e, na volta, passamos a noite em Gibeá de Benjamim — uma noite que levou todas as tribos à guerra.",
+      "lineage": "Tribo de Levi · Montanhas de Efraim"
+    }
+  },
+  "terms": {
+    "naoHaviaRei": {
+      "word": "não havia rei em Israel",
+      "characterId": "criacao",
+      "question": "Por que este relato insiste em lembrar que não havia rei em Israel?",
+      "characterAnswer": "Porque, sem liderança que guardasse a aliança, Israel passou a agir como as cidades de Canaã. A hospitalidade foi negada, a violência tomou a praça, e o povo que devia ser luz repetiu o pecado de Sodoma.",
+      "appNote": "Jz 19 ecoa deliberadamente Gn 19 (Sodoma): o abrigo na casa, o cerco noturno e a exigência dos homens da cidade. O texto denuncia, sem aprovar, cada passo de crueldade.",
+      "ref": "Jz 19.1, 22–30 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_19",
+      "title": "A Noite em Gibeá",
+      "ref": "Jz 19.1–30",
+      "state": "playable",
+      "description": "Um levita de Efraim busca sua concubina em Belém. Na volta, só um velho de Efraim os acolhe em Gibeá de Benjamim. Homens da cidade cercam a casa, a concubina é violentada até a morte, e o levita envia os pedaços de seu corpo às doze tribos.",
+      "avatars": [
+        "levita_efraim",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_19": [
+      {
+        "id": "st-jz19-1",
+        "characterId": "levita_efraim",
+        "time": "Praça de Gibeá · Território de Benjamim",
+        "image": "assets/media/jz_19/jz19_noite_gibea_post.jpg",
+        "mediaHint": "Ilustração sombria e contida: um levita com um jumento parado ao anoitecer numa praça vazia de Gibeá, com portas fechadas ao redor e um único ancião se aproximando com uma lanterna.",
+        "ref": "Jz 19.1–30 · ONBV",
+        "caption": "Fiquei na praça de Gibeá com minha concubina e meu servo, e ninguém nos abriu a porta. Preferi não passar a noite em Jebus, cidade de estrangeiros. Só um velho de Efraim, que voltava do campo, nos convidou para dentro."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_19": [
+      {
+        "id": "post-jz19-noite-gibea",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Praça de Gibeá · Território de Benjamim",
+        "ref": "Jz 19.1–30 · ONBV",
+        "badge": "Juízes 19 · Gibeá · O Crime que Abalou Israel",
+        "image": "assets/media/jz_19/jz19_noite_gibea_post.jpg",
+        "mediaHint": "Ilustração sombria e contida: um levita com um jumento parado ao anoitecer numa praça vazia de Gibeá, com portas fechadas ao redor e um único ancião se aproximando com uma lanterna.",
+        "featuredCharacters": [
+          "levita_efraim"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Naquele tempo "
+          },
+          {
+            "type": "term",
+            "key": "naoHaviaRei",
+            "value": "não havia rei em Israel"
+          },
+          {
+            "type": "text",
+            "value": ". Em Gibeá de Benjamim, homens perversos cercaram a casa que acolheu "
+          },
+          {
+            "type": "mention",
+            "characterId": "levita_efraim",
+            "value": "@levita.efraim"
+          },
+          {
+            "type": "text",
+            "value": " e sua concubina. Ela foi violentada a noite inteira e caiu morta à porta, com as mãos na soleira. Todo Israel exclamou: nunca se viu nada assim desde que saímos do Egito!"
+          }
+        ],
+        "verse": {
+          "id": "jz-19-1-30",
+          "ref": "Juízes 19.1–30",
+          "book": "jz",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.19.NVI"
+        },
+        "contextNote": "O levita oferece a concubina para se proteger, e o texto mostra sua frieza ao encontrá-la ('Levante-se, vamos embora', v. 28). Jz 19 é um dos 'textos de terror' que expõem a degradação de Israel.",
+        "comments": [
+          {
+            "characterId": "levita_efraim",
+            "role": "Levita das montanhas de Efraim",
+            "text": "Cortei o corpo dela em doze partes e enviei a todo o território de Israel. Que cada tribo veja o que Benjamim permitiu e decida o que fazer."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz19-1",
+      "eraId": "jz_19",
+      "seriesTitle": "Tempo dos Juízes · Quando Não Havia Rei",
+      "nextLabel": "Ir para Jz 20",
+      "nextReelId": "reel-jz20-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/jz_19/videos/jz19_noite_gibea_reel.mp4",
+      "posterAsset": "assets/media/jz_19/jz19_noite_gibea_post.jpg",
+      "mediaHint": "Ilustração sombria e contida: um levita com um jumento parado ao anoitecer numa praça vazia de Gibeá, com portas fechadas ao redor e um único ancião se aproximando com uma lanterna.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "Uma noite de horror em Gibeá revelou até onde Israel tinha caído.",
+      "subtitle": "“Nunca se viu coisa tão horrível, desde que Israel saiu do Egito!” — Jz 19.30",
+      "ref": "Jz 19.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

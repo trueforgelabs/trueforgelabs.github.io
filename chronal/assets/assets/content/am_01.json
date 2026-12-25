@@ -1,0 +1,116 @@
+{
+  "characters": {
+    "amos": {
+      "id": "amos",
+      "name": "Amós",
+      "handle": "@amos.de.tecoa",
+      "avatar": "assets/characters/amos/avatar.jpg",
+      "sheetAsset": "assets/characters/amos/sheet.jpg",
+      "status": "Que a justiça corra como um rio",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "am_01",
+      "bio": "Pastor e cultivador de sicômoros em Tecoa, no sul de Judá. Eu não era profeta nem filho de profeta, mas o Senhor me tirou de junto dos rebanhos e me mandou falar a Israel nos dias de Jeroboão.",
+      "lineage": "Boiadeiro de Tecoa · Profeta em Israel"
+    }
+  },
+  "terms": {
+    "amos1": {
+      "word": "O Senhor ruge de Sião",
+      "characterId": "amos",
+      "question": "Por que começar pelos outros povos?",
+      "characterAnswer": "Porque Israel ia concordar comigo e aplaudir. Eu fui fechando o círculo, nação por nação, até chegar neles. Deus julga todos, e quem tem mais luz responde por mais.",
+      "appNote": "O terremoto de 1.1 ficou na memória do povo; Zc 14.5 ainda fala da fuga no tempo de Uzias. Tecoa ficava a uns dezesseis quilômetros ao sul de Jerusalém (2 Sm 14.2).",
+      "ref": "Am 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "am_01",
+      "title": "O Senhor Ruge de Sião",
+      "ref": "Am 1.1–15",
+      "state": "playable",
+      "description": "Amós, um pastor de Tecoa, recebe visões nos dias de Uzias e de Jeroboão, dois anos antes do terremoto. O Senhor ruge de Sião e anuncia castigo para os vizinhos de Israel: Damasco, que feriu Gileade com trilhos de ferro; Gaza e Tiro, que venderam o povo como escravo a Edom; Edom, que perseguiu o irmão com a espada; e Amom, por suas crueldades.",
+      "avatars": [
+        "amos"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "am_01": [
+      {
+        "id": "st-am01-1",
+        "characterId": "amos",
+        "time": "Nos Campos de Tecoa",
+        "image": "assets/media/am_01/am01_amos_1_post.jpg",
+        "mediaHint": "Um pastor no alto de um monte em Tecoa, com o rebanho ao redor, ouvindo um trovão que vem de Jerusalém.",
+        "ref": "Am 1.1–15 · ONBV",
+        "caption": "Eu ouvi o Senhor rugir como um leão."
+      }
+    ]
+  },
+  "postsByEra": {
+    "am_01": [
+      {
+        "id": "post-am01-amos-1",
+        "type": "image",
+        "characterId": "amos",
+        "time": "Nos Campos de Tecoa",
+        "ref": "Am 1.1–15 · ONBV",
+        "badge": "Amós 1 · Tecoa · Um Pastor com Recado",
+        "image": "assets/media/am_01/am01_amos_1_post.jpg",
+        "mediaHint": "Um pastor no alto de um monte em Tecoa, com o rebanho ao redor, ouvindo um trovão que vem de Jerusalém.",
+        "featuredCharacters": [
+          "amos"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu cuidava de ovelhas quando ouvi: "
+          },
+          {
+            "type": "term",
+            "key": "amos1",
+            "value": "O Senhor ruge de Sião"
+          },
+          {
+            "type": "text",
+            "value": ". E a lista começou pelos vizinhos de Israel."
+          }
+        ],
+        "verse": {
+          "id": "am-01-1-15",
+          "ref": "Amós 1.1–15",
+          "book": "am",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/AMO.1.NVI"
+        },
+        "contextNote": "Cada oráculo repete a fórmula: peca sem parar, não deixarei sem castigo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-am01-1",
+      "eraId": "am_01",
+      "seriesTitle": "Amós · Que a Justiça Corra",
+      "nextLabel": "Ir para Am 2",
+      "nextReelId": "reel-am02-1",
+      "characterId": "amos",
+      "videoAsset": "assets/media/am_01/videos/am01_amos_1_reel.mp4",
+      "posterAsset": "assets/media/am_01/am01_amos_1_post.jpg",
+      "mediaHint": "Um pastor no alto de um monte em Tecoa, com o rebanho ao redor, ouvindo um trovão que vem de Jerusalém.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu ouvi: o Senhor ruge de Sião.",
+      "subtitle": "“O Senhor ruge de Sião” — Am 1.2",
+      "ref": "Am 1.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

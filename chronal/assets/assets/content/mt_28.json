@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "maria_madalena": {
+      "id": "maria_madalena",
+      "name": "Maria Madalena",
+      "handle": "@maria.madalena",
+      "avatar": "assets/characters/maria_madalena/avatar.jpg",
+      "sheetAsset": "assets/characters/maria_madalena/sheet.jpg",
+      "status": "Ele não está aqui",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_28",
+      "bio": "Seguidora de Jesus vinda da Galileia. Fiquei perto da cruz, vi onde o sepultaram e fui ao túmulo no domingo bem cedo. Fui das primeiras a vê-lo ressuscitado.",
+      "lineage": "Seguidora de Jesus · Galileia"
+    }
+  },
+  "terms": {
+    "mateus28": {
+      "word": "Ressuscitou, tal como havia dito",
+      "characterId": "maria_madalena",
+      "question": "O que Maria Madalena viu?",
+      "characterAnswer": "Eu vi a pedra removida e o lugar vazio. No caminho, ele mesmo apareceu e eu abracei os seus pés. O mesmo que eu tinha visto morrer estava vivo.",
+      "appNote": "As mulheres foram as primeiras testemunhas da ressurreição em todos os Evangelhos. 28.19–20 é conhecido como a Grande Comissão.",
+      "ref": "Mt 28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_28",
+      "title": "Ele Ressuscitou",
+      "ref": "Mt 28.1–20",
+      "state": "playable",
+      "description": "No domingo bem cedo, Maria Madalena e a outra Maria vão ao túmulo. A terra treme, um anjo remove a pedra e diz: ele não está aqui, ressuscitou. No caminho, Jesus aparece a elas: que a paz esteja com vocês. Os guardas são subornados para dizer que o corpo foi roubado. Na Galileia, Jesus envia os onze: vão e façam discípulos de todas as nações; eu estarei sempre com vocês.",
+      "avatars": [
+        "maria_madalena",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_28": [
+      {
+        "id": "st-mt28-1",
+        "characterId": "maria_madalena",
+        "time": "No Túmulo Vazio",
+        "image": "assets/media/mt_28/mt28_mateus_28_post.jpg",
+        "mediaHint": "Duas mulheres diante de um túmulo aberto ao nascer do sol, com a pedra removida e um anjo de roupas brancas sentado sobre ela.",
+        "ref": "Mt 28.1–20 · ONBV",
+        "caption": "Eu fui ao túmulo e o encontrei vazio."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_28": [
+      {
+        "id": "post-mt28-mateus-28",
+        "type": "image",
+        "characterId": "maria_madalena",
+        "time": "No Túmulo Vazio",
+        "ref": "Mt 28.1–20 · ONBV",
+        "badge": "Mateus 28 · Jerusalém · O Primeiro Dia",
+        "image": "assets/media/mt_28/mt28_mateus_28_post.jpg",
+        "mediaHint": "Duas mulheres diante de um túmulo aberto ao nascer do sol, com a pedra removida e um anjo de roupas brancas sentado sobre ela.",
+        "featuredCharacters": [
+          "maria_madalena"
+        ],
+        "likes": 1136,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu fui ao túmulo bem cedo com a outra Maria. O anjo nos disse: "
+          },
+          {
+            "type": "term",
+            "key": "mateus28",
+            "value": "Ressuscitou, tal como havia dito"
+          },
+          {
+            "type": "text",
+            "value": " Corremos para contar aos discípulos."
+          }
+        ],
+        "verse": {
+          "id": "mt-28-1-20",
+          "ref": "Mateus 28.1–20",
+          "book": "mt",
+          "chapter": 28,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.28.NVI"
+        },
+        "contextNote": "Mateus termina com a promessa de presença que ecoa o começo: Emanuel, Deus conosco (1.23; 28.20).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt28-1",
+      "eraId": "mt_28",
+      "seriesTitle": "Mateus · A Cruz e a Ressurreição",
+      "nextLabel": "Voltar a Mt 1",
+      "nextReelId": "reel-mt01-1",
+      "characterId": "maria_madalena",
+      "videoAsset": "assets/media/mt_28/videos/mt28_mateus_28_reel.mp4",
+      "posterAsset": "assets/media/mt_28/mt28_mateus_28_post.jpg",
+      "mediaHint": "Duas mulheres diante de um túmulo aberto ao nascer do sol, com a pedra removida e um anjo de roupas brancas sentado sobre ela.",
+      "durationLabel": "0:34",
+      "likes": 1238,
+      "caption": "Eu fui ao túmulo e ouvi do anjo: ressuscitou, tal como havia dito.",
+      "subtitle": "“Eu estarei sempre com vocês, até o fim dos tempos” — Mt 28.20",
+      "ref": "Mt 28.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

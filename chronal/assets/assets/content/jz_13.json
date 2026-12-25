@@ -1,0 +1,147 @@
+{
+  "characters": {
+    "manoa": {
+      "id": "manoa",
+      "name": "Manoá",
+      "handle": "@manoa.zora",
+      "avatar": "assets/characters/manoa/avatar.jpg",
+      "sheetAsset": "assets/characters/manoa/sheet.jpg",
+      "status": "Pai que pediu instruções para criar o menino",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_13",
+      "bio": "Homem de Zorá, da tribo de Dã. Minha mulher era estéril até que o anjo do Senhor nos anunciou um filho consagrado; eu orei para que ele voltasse e nos ensinasse como criar o menino.",
+      "lineage": "Tribo de Dã · Zorá"
+    },
+    "sansao": {
+      "id": "sansao",
+      "name": "Sansão",
+      "handle": "@sansao.nazireu",
+      "avatar": "assets/characters/sansao/avatar.jpg",
+      "sheetAsset": "assets/characters/sansao/sheet.jpg",
+      "status": "Nazireu desde o ventre, força de Deus",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_13",
+      "bio": "Filho de Manoá, consagrado a Deus desde o ventre, com sete tranças que nenhuma navalha tocou. Rasguei um leão com as mãos, carreguei os portões de Gaza — e só aprendi a depender do Senhor quando perdi os olhos.",
+      "lineage": "Tribo de Dã · Filho de Manoá"
+    }
+  },
+  "terms": {
+    "nazireu": {
+      "word": "nazireu",
+      "characterId": "manoa",
+      "question": "O que significa criar um filho nazireu?",
+      "characterAnswer": "Significa que ele pertence ao Senhor de um jeito especial: não toca em vinho nem em nada que venha da videira, não come nada impuro e o cabelo nunca é cortado. Os cabelos compridos vão lembrar a todos que ele foi separado para libertar Israel.",
+      "appNote": "O voto de nazireu era normalmente temporário e voluntário (Nm 6.1–21). Sansão, Samuel e João Batista são os casos de consagração vitalícia desde o nascimento.",
+      "ref": "Jz 13.4–5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_13",
+      "title": "O Anjo Visita Zorá",
+      "ref": "Jz 13.1–25",
+      "state": "playable",
+      "description": "Depois de quarenta anos sob os filisteus, o anjo do Senhor anuncia à mulher estéril de Manoá o nascimento de um filho nazireu. Manoá pede que o anjo volte, oferece um sacrifício e vê o anjo subir na chama do altar. Nasce Sansão.",
+      "avatars": [
+        "manoa",
+        "sansao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_13": [
+      {
+        "id": "st-jz13-1",
+        "characterId": "manoa",
+        "time": "Campos de Zorá · Território de Dã",
+        "image": "assets/media/jz_13/jz13_anuncio_manoa_post.jpg",
+        "mediaHint": "Manoá e sua mulher prostrados com o rosto em terra diante de um altar de pedra no campo, enquanto uma figura de luz sobe dentro da chama em direção ao céu.",
+        "ref": "Jz 13.1–25 · ONBV",
+        "caption": "Minha mulher correu para me contar: um homem de Deus, com aparência de anjo, disse que vamos ter um filho! Orei para que ele voltasse e nos ensinasse como criar o menino."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_13": [
+      {
+        "id": "post-jz13-anuncio-manoa",
+        "type": "image",
+        "characterId": "manoa",
+        "time": "Campos de Zorá · Território de Dã",
+        "ref": "Jz 13.1–25 · ONBV",
+        "badge": "Juízes 13 · Promessa de um Filho · Nazireu",
+        "image": "assets/media/jz_13/jz13_anuncio_manoa_post.jpg",
+        "mediaHint": "Manoá e sua mulher prostrados com o rosto em terra diante de um altar de pedra no campo, enquanto uma figura de luz sobe dentro da chama em direção ao céu.",
+        "featuredCharacters": [
+          "manoa",
+          "sansao"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O anjo voltou e repetiu as instruções: nada de vinho, nada impuro, e nenhuma navalha na cabeça do menino, porque ele será "
+          },
+          {
+            "type": "term",
+            "key": "nazireu",
+            "value": "nazireu"
+          },
+          {
+            "type": "text",
+            "value": " desde o ventre. Quando ofereci o cabrito, ele subiu na chama do altar! Hoje seguro nos braços o nosso "
+          },
+          {
+            "type": "mention",
+            "characterId": "sansao",
+            "value": "@sansao.nazireu"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jz-13-1-25",
+          "ref": "Juízes 13.1–25",
+          "book": "jz",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.13.NVI"
+        },
+        "contextNote": "Perguntado sobre seu nome, o anjo responde que ele é 'maravilhoso' (Jz 13.18), e Manoá conclui que viram a Deus — eco das teofanias a Abraão, Jacó e Gideão.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "O menino cresceu e foi abençoado pelo Senhor, e o Espírito do Senhor começou a agir nele no acampamento de Dã, entre Zorá e Estaol."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz13-1",
+      "eraId": "jz_13",
+      "seriesTitle": "Tempo dos Juízes · A Saga de Sansão",
+      "nextLabel": "Ir para Jz 14",
+      "nextReelId": "reel-jz14-1",
+      "characterId": "manoa",
+      "videoAsset": "assets/media/jz_13/videos/jz13_anuncio_manoa_reel.mp4",
+      "posterAsset": "assets/media/jz_13/jz13_anuncio_manoa_post.jpg",
+      "mediaHint": "Manoá e sua mulher prostrados com o rosto em terra diante de um altar de pedra no campo, enquanto uma figura de luz sobe dentro da chama em direção ao céu.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Um anjo, uma chama subindo do altar e uma promessa: ele começará a libertar Israel dos filisteus.",
+      "subtitle": "“porque ele será nazireu, servo de Deus, especialmente consagrado desde o nascimento” — Jz 13.5",
+      "ref": "Jz 13.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

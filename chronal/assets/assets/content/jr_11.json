@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias11": {
+      "word": "era inocente como um cordeiro que caminha para o matadouro",
+      "characterId": "jeremias",
+      "question": "Como é ser traído pelos da própria cidade?",
+      "characterAnswer": "Dói mais do que qualquer inimigo de fora. Eu era sacerdote de Anatote, e foram os meus vizinhos que planejaram a minha morte. Só Deus me avisou.",
+      "appNote": "Jesus também foi rejeitado na sua cidade, Nazaré (Lc 4.28–30). A imagem do cordeiro levado ao matadouro aparece em Is 53.7.",
+      "ref": "Jr 11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_11",
+      "title": "A Conspiração de Anatote",
+      "ref": "Jr 11.1–23",
+      "state": "playable",
+      "description": "Deus lembra a aliança feita na saída do Egito, que o povo quebrou. Ele proíbe Jeremias de orar por eles. Então o Senhor revela a Jeremias que os homens da sua própria cidade, Anatote, estão tramando matá-lo. Ele era como um cordeiro manso levado ao matadouro, sem saber.",
+      "avatars": [
+        "jeremias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_11": [
+      {
+        "id": "st-jr11-1",
+        "characterId": "jeremias",
+        "time": "Anatote · Uma Trama em Casa",
+        "image": "assets/media/jr_11/jr11_jeremias_11_post.jpg",
+        "mediaHint": "Homens de Anatote cochichando numa sombra, enquanto Jeremias, sem saber, caminha distraído como um cordeiro.",
+        "ref": "Jr 11.1–23 · ONBV",
+        "caption": "Eu descobri que os da minha própria cidade queriam me matar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_11": [
+      {
+        "id": "post-jr11-jeremias-11",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Anatote · Uma Trama em Casa",
+        "ref": "Jr 11.1–23 · ONBV",
+        "badge": "Jeremias 11 · Anatote · Traído pelos Seus",
+        "image": "assets/media/jr_11/jr11_jeremias_11_post.jpg",
+        "mediaHint": "Homens de Anatote cochichando numa sombra, enquanto Jeremias, sem saber, caminha distraído como um cordeiro.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu não desconfiava de nada. "
+          },
+          {
+            "type": "term",
+            "key": "jeremias11",
+            "value": "era inocente como um cordeiro que caminha para o matadouro"
+          },
+          {
+            "type": "text",
+            "value": ". Os homens de Anatote diziam: vamos destruir a árvore com o seu fruto."
+          }
+        ],
+        "verse": {
+          "id": "jr-11-1-23",
+          "ref": "Jeremias 11.1–23",
+          "book": "jr",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.11.NVI"
+        },
+        "contextNote": "Anatote ficava a cerca de 5 km de Jerusalém, uma cidade de sacerdotes (Js 21.18).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr11-1",
+      "eraId": "jr_11",
+      "seriesTitle": "Jeremias · Sinais e Lamentos",
+      "nextLabel": "Ir para Jr 12",
+      "nextReelId": "reel-jr12-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_11/videos/jr11_jeremias_11_reel.mp4",
+      "posterAsset": "assets/media/jr_11/jr11_jeremias_11_post.jpg",
+      "mediaHint": "Homens de Anatote cochichando numa sombra, enquanto Jeremias, sem saber, caminha distraído como um cordeiro.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Eu era inocente como um cordeiro levado ao matadouro.",
+      "subtitle": "“era inocente como um cordeiro que caminha para o matadouro” — Jr 11.19",
+      "ref": "Jr 11.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

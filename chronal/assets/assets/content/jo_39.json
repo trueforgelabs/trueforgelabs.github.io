@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "falcaoAlcaVoo": {
+      "word": "ensinou o falcão a alçar voo",
+      "characterId": "criacao",
+      "question": "Por que tantos animais selvagens?",
+      "characterAnswer": "Porque nenhum deles serve ao homem, e todos são cuidados por Deus. O mundo é muito maior do que a vida de uma pessoa, e Deus cuida dele inteiro, até dos lugares onde ninguém vive.",
+      "appNote": "Os animais de Jó 39 são todos selvagens e independentes do homem: Deus mostra que o seu governo vai muito além da lógica de recompensa e castigo usada pelos amigos.",
+      "ref": "Jó 39.1–30 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_39",
+      "title": "Quem Ensinou o Falcão?",
+      "ref": "Jó 39.1–30",
+      "state": "playable",
+      "description": "O Senhor continua mostrando a Jó o mundo selvagem: as cabras monteses que dão à luz, o jumento livre do deserto, o boi selvagem, a avestruz, o cavalo de guerra, o falcão e a águia. Tudo isso existe e vive sob o cuidado de Deus, longe do controle humano.",
+      "avatars": [
+        "criacao",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_39": [
+      {
+        "id": "st-jo39-1",
+        "characterId": "criacao",
+        "time": "A Voz na Tempestade",
+        "image": "assets/media/jo_39/jo39_quem_ensinou_o_falcao_post.jpg",
+        "mediaHint": "Um falcão voando para o sul sobre montanhas, cabras selvagens nas rochas e um cavalo de guerra galopando, com Jó observando tudo pequeno lá embaixo.",
+        "ref": "Jó 39.1–30 · ONBV",
+        "caption": "O Senhor levou Jó a olhar para os animais selvagens que nenhum homem governa."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_39": [
+      {
+        "id": "post-jo39-quem-ensinou-o-falcao",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "A Voz na Tempestade",
+        "ref": "Jó 39.1–30 · ONBV",
+        "badge": "Jó 39 · Uz · O Mundo Selvagem",
+        "image": "assets/media/jo_39/jo39_quem_ensinou_o_falcao_post.jpg",
+        "mediaHint": "Um falcão voando para o sul sobre montanhas, cabras selvagens nas rochas e um cavalo de guerra galopando, com Jó observando tudo pequeno lá embaixo.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 943,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "É você que cuida das cabras selvagens quando dão à luz? Quem deixou o jumento selvagem livre? A avestruz bate as asas contente e ri do cavalo e do cavaleiro. Foi você quem deu força ao cavalo? Foi a sua inteligência que "
+          },
+          {
+            "type": "term",
+            "key": "falcaoAlcaVoo",
+            "value": "ensinou o falcão a alçar voo"
+          },
+          {
+            "type": "text",
+            "value": " rumo ao sul?"
+          }
+        ],
+        "verse": {
+          "id": "jo-39-1-30",
+          "ref": "Jó 39.1–30",
+          "book": "jo",
+          "chapter": 39,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.39.NVI"
+        },
+        "contextNote": "A avestruz parece descuidada com os seus ovos, e ainda assim Deus a fez e a sustenta (Jó 39.13–18).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo39-1",
+      "eraId": "jo_39",
+      "seriesTitle": "Jó · A Voz na Tempestade",
+      "nextLabel": "Ir para Jó 40",
+      "nextReelId": "reel-jo40-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/jo_39/videos/jo39_quem_ensinou_o_falcao_reel.mp4",
+      "posterAsset": "assets/media/jo_39/jo39_quem_ensinou_o_falcao_post.jpg",
+      "mediaHint": "Um falcão voando para o sul sobre montanhas, cabras selvagens nas rochas e um cavalo de guerra galopando, com Jó observando tudo pequeno lá embaixo.",
+      "durationLabel": "0:37",
+      "likes": 1089,
+      "caption": "Foi a sua inteligência que ensinou o falcão a voar?",
+      "subtitle": "“ensinou o falcão a alçar voo” — Jó 39.26",
+      "ref": "Jó 39.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

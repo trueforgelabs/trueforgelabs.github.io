@@ -1,0 +1,215 @@
+{
+  "characters": {
+    "cora": {
+      "id": "cora",
+      "name": "Corá",
+      "handle": "@cora.levita",
+      "avatar": "assets/characters/cora/avatar.jpg",
+      "sheetAsset": "assets/characters/cora/sheet.jpg",
+      "status": "Advertência contra a ambição",
+      "statusType": "crisis",
+      "lifecycle": "past",
+      "era": "nm_16",
+      "bio": "Primo de Moisés e Arão no clã levítico de Coate. Já honrado com o serviço no santuário, cobiçou o sacerdócio e arrastou duzentos e cinquenta líderes numa revolta que abalou o acampamento.",
+      "lineage": "Filho de Isar · Clã de Coate · Tribo de Levi"
+    },
+    "isar": {
+      "id": "isar",
+      "name": "Isar",
+      "handle": "@isar.levi",
+      "avatar": "assets/characters/isar/avatar.jpg",
+      "sheetAsset": "assets/characters/isar/sheet.jpg",
+      "status": "Filho de Coate · Êx 6; Nm 16",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "nm_16",
+      "bio": "Segundo filho de Coate, neto de Levi e irmão de Anrão; pai de Corá e ancestral dos isaritas.",
+      "lineage": "Filho de Coate · Neto de Levi · Pai de Corá (Êx 6.18, 21; Nm 16.1)"
+    }
+  },
+  "terms": {
+    "entreVivosEMortos": {
+      "word": "colocou-se entre os mortos e os vivos",
+      "characterId": "arao",
+      "question": "Por que você correu para o meio da praga contra o mesmo povo que estava te acusando?",
+      "characterAnswer": "Porque um sacerdote não serve apenas quando é aplaudido! Quando vi a mortandade avançando sobre as famílias que minutos antes gritavam contra nós, peguei fogo do altar, pus incenso no incensário e corri para o meio da multidão — ficando exatamente entre os mortos e os vivos até a praga parar!",
+      "appNote": "Os filhos de Corá não morreram com o pai (Nm 26.11): escolheram não acompanhar a rebelião e, séculos mais tarde, seus descendentes compuseram alguns dos salmos mais belos da Bíblia (Sl 42, 46, 84)!",
+      "ref": "Nm 16.41–50 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_16",
+      "title": "A Rebelião de Corá e Arão Entre Vivos e Mortos",
+      "ref": "Nm 16.1–50",
+      "state": "playable",
+      "description": "O levita Corá, Datã, Abirão e 250 líderes desafiam Moisés e Arão. A terra se fende sob os rebeldes, mas quando a praga irrompe no acampamento, Arão corre com o incensário aceso e coloca-se entre os mortos e os vivos para salvar o povo.",
+      "avatars": [
+        "moises",
+        "arao",
+        "cora",
+        "eleazar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_16": [
+      {
+        "id": "st-nm16-1",
+        "characterId": "arao",
+        "time": "Meio do Acampamento · Intercessão",
+        "image": "assets/media/nm_16/nm16_arao_incensario_post.jpg",
+        "mediaHint": "Arão correndo com o incensário dourado soltando fumaça aromática branca, posicionando-se corajosamente entre a nuvem escura da praga e as famílias assustadas.",
+        "ref": "Nm 16.46–48 · ONBV",
+        "caption": "Corri com o fogo do altar para o meio do povo — entre os mortos e os vivos — até que a misericórdia do Senhor deteve a praga!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_16": [
+      {
+        "id": "post-nm16-rebeliao-cora",
+        "type": "image",
+        "characterId": "cora",
+        "time": "Acampamento no Deserto · Conflito Aberto",
+        "ref": "Nm 16.1–35 · ONBV",
+        "badge": "Números 16 · Parte 1/2 · A rebelião dos 250",
+        "image": "assets/media/nm_16/nm16_rebeliao_cora_post.jpg",
+        "mediaHint": "Corá, Datã, Abirão e duzentos e cinquenta líderes segurando incensários de bronze diante da Tenda do Encontro enquanto Moisés adverte o povo para se afastar das tendas rebeldes.",
+        "featuredCharacters": [
+          "cora",
+          "moises",
+          "arao",
+          "eleazar"
+        ],
+        "likes": 790,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Reuni Datã, Abirão e duzentos e cinquenta líderes respeitados diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ": toda a comunidade é santa, e o Senhor está no meio de todos! Por que somente vocês se exaltam acima da assembleia do Senhor?"
+          }
+        ],
+        "verse": {
+          "id": "nm-16-1-35",
+          "ref": "Números 16.1–35",
+          "book": "nm",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.16.NVI"
+        },
+        "contextNote": "Note o contraste com os filhos de Corá: eles obedeceram ao aviso de afastar-se das tendas rebeldes e sobreviveram (Nm 26.11), tornando-se grandes músicos do Templo.",
+        "comments": [
+          {
+            "characterId": "cora",
+            "role": "Clã de Coate",
+            "text": "Já basta! Toda a congregação é santa! Por que vocês dois se colocam acima do povo do Senhor?",
+            "replies": [
+              {
+                "characterId": "moises",
+                "role": "Líder de Israel",
+                "text": "Ouçam, filhos de Levi: é pouco que o Deus de Israel já os separou para servir no Tabernáculo? Ainda querem disputar o sacerdócio? Não é contra Arão que vocês se levantam, mas contra o próprio Senhor!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-nm16-arao-intercessao",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Acampamento · Compaixão no Juízo",
+        "ref": "Nm 16.36–50 · ONBV",
+        "badge": "Números 16 · Parte 2/2 · Entre mortos e vivos",
+        "image": "assets/media/nm_16/nm16_arao_incensario_post.jpg",
+        "mediaHint": "Cena emocionante de Arão no centro do acampamento erguendo o incensário aceso cuja fumaça luminosa detém a praga diante das famílias ajoelhadas.",
+        "featuredCharacters": [
+          "arao",
+          "moises",
+          "eleazar"
+        ],
+        "likes": 886,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No dia seguinte, mesmo depois do juízo, a multidão voltou a murmurar contra nós e a praga começou a ceifar vidas! A pedido de "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": ", tomei brasas do altar com incenso, corri para o meio da congregação e "
+          },
+          {
+            "type": "term",
+            "key": "entreVivosEMortos",
+            "value": "me coloquei entre os mortos e os vivos"
+          },
+          {
+            "type": "text",
+            "value": " — até que a expiação fez a praga cessar!"
+          }
+        ],
+        "verse": {
+          "id": "nm-16-36-50",
+          "ref": "Números 16.36–50",
+          "book": "nm",
+          "chapter": 16,
+          "fromVerse": 36,
+          "toVerse": 50,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.16.NVI"
+        },
+        "contextNote": "O gesto de Arão correndo para o meio da praga para salvar os mesmos que o acusavam antecipa o papel do sumo sacerdote mediador.",
+        "comments": [
+          {
+            "characterId": "eleazar",
+            "role": "Sacerdote · Filho de Arão",
+            "text": "Ver meu pai idoso correr no meio da multidão com o incensário nas mãos para salvar quem nos atacava nunca sairá da minha memória.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm16-1",
+      "eraId": "nm_16",
+      "seriesTitle": "Números 16 · Entre os Mortos e os Vivos",
+      "nextLabel": "Próximo: A Vara de Arão que Floresceu",
+      "nextReelId": "reel-nm17-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/nm_16/videos/nm16_incensario_reel.mp4",
+      "posterAsset": "assets/media/nm_16/nm16_arao_incensario_post.jpg",
+      "mediaHint": "Fumaça branca de incenso erguendo-se em muralha de paz enquanto Arão permanece firme no meio do acampamento.",
+      "durationLabel": "0:33",
+      "likes": 824,
+      "caption": "Peguei brasas do altar e corri para o meio do povo que me acusava — fiquei entre os mortos e os vivos até a praga cessar.",
+      "subtitle": "“Pôs-se de pé entre os mortos e os vivos, e a praga cessou.” — Nm 16.48",
+      "ref": "Nm 16.36–50 · ONBV",
+      "comments": []
+    }
+  ]
+}

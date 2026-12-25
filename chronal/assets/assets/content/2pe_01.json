@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "segundaPedro1": {
+      "word": "nós não temos contado fábulas a vocês",
+      "characterId": "pedro",
+      "question": "Por que lembrar o que já sabiam?",
+      "characterAnswer": "Porque o Senhor me mostrou que os meus dias estavam contados. Eu queria gravar essas coisas neles para que lembrassem delas depois da minha partida.",
+      "appNote": "1.17–18 lembra a transfiguração, quando Pedro ouviu a voz: Este é o meu Filho muito amado.",
+      "ref": "2Pe 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2pe_01",
+      "title": "Não Contamos Fábulas",
+      "ref": "2Pe 1.1–21",
+      "state": "playable",
+      "description": "Simão Pedro escreve aos que receberam a mesma fé preciosa. À fé devem acrescentar virtude, conhecimento, domínio próprio, perseverança, piedade, amizade cristã e amor. O Senhor lhe mostrou que a partida estava perto, e ele quer que se lembrem. Ele não contou fábulas: viu a majestade de Jesus e ouviu a voz do céu no monte santo. A profecia vem do Espírito Santo.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2pe_01": [
+      {
+        "id": "st-2pe01-1",
+        "characterId": "pedro",
+        "time": "Perto da Partida",
+        "image": "assets/media/2pe_01/2pe01_segunda_pedro_1_post.jpg",
+        "mediaHint": "Um homem idoso escrevendo à luz de uma lamparina, com uma tenda de lona dobrada num canto.",
+        "ref": "2Pe 1.1–21 · ONBV",
+        "caption": "Eu escrevi sabendo que a partida estava perto."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2pe_01": [
+      {
+        "id": "post-2pe01-segunda-pedro-1",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Perto da Partida",
+        "ref": "2Pe 1.1–21 · ONBV",
+        "badge": "2 Pedro 1 · O Monte Santo · A Voz",
+        "image": "assets/media/2pe_01/2pe01_segunda_pedro_1_post.jpg",
+        "mediaHint": "Um homem idoso escrevendo à luz de uma lamparina, com uma tenda de lona dobrada num canto.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu estive no monte com ele e ouvi a voz que veio do céu. Por isso escrevi: "
+          },
+          {
+            "type": "term",
+            "key": "segundaPedro1",
+            "value": "nós não temos contado fábulas a vocês"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2pe-01-1-21",
+          "ref": "2 Pedro 1.1–21",
+          "book": "2pe",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2PE.1.NVI"
+        },
+        "contextNote": "1.5–7 lista o que se acrescenta à fé: virtude, conhecimento, domínio próprio, perseverança, piedade, amizade cristã e amor.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2pe01-1",
+      "eraId": "2pe_01",
+      "seriesTitle": "2 Pedro · Lembrem-se",
+      "nextLabel": "Ir para 2Pe 2",
+      "nextReelId": "reel-2pe02-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/2pe_01/videos/2pe01_segunda_pedro_1_reel.mp4",
+      "posterAsset": "assets/media/2pe_01/2pe01_segunda_pedro_1_post.jpg",
+      "mediaHint": "Um homem idoso escrevendo à luz de uma lamparina, com uma tenda de lona dobrada num canto.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu escrevi: Nossos próprios olhos viram o esplendor da sua majestade.",
+      "subtitle": "“Foi o Espírito Santo quem lhes concedeu mensagens verdadeiras da parte de Deus” — 2Pe 1.21",
+      "ref": "2Pe 1.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

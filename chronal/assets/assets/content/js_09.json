@@ -1,0 +1,146 @@
+{
+  "characters": {
+    "gibeonitas": {
+      "id": "gibeonitas",
+      "name": "Embaixadores de Gibeom",
+      "handle": "@gibeonitas",
+      "avatar": "assets/characters/gibeonitas/avatar.jpg",
+      "sheetAsset": "assets/characters/gibeonitas/sheet.jpg",
+      "status": "Aliança de paz em Gibeom",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "js_09",
+      "bio": "Moradores de Gibeom que temeram o Deus de Israel e vieram disfarçados de viajantes distantes, alcançando juramento de paz e servindo junto ao altar do Senhor.",
+      "lineage": "Heveus de Gibeom, Quefira, Beerote e Quiriate-Jearim"
+    }
+  },
+  "terms": {
+    "naoConsultaramOSenhor": {
+      "word": "não pediram conselho ao Senhor",
+      "characterId": "gibeonitas",
+      "question": "Quando descobriram que vocês moravam logo ali perto, por que Josué e os líderes não quebraram o tratado?",
+      "characterAnswer": "Porque eles tinham jurado pelo nome do Senhor, o Deus de Israel! Mesmo descobrindo nosso disfarce três dias depois, os líderes honraram o juramento diante de Deus. Hoje servimos cortando lenha e tirando água para o altar — mas nossas famílias estão vivas!",
+      "appNote": "O episódio destaca dois princípios: o perigo de decidir apenas pelas aparências sem consultar a Deus (Js 9.14) e a seriedade inviolável de um juramento feito em nome do Senhor.",
+      "ref": "Js 9.14–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_09",
+      "title": "A Astúcia dos Gibeonitas",
+      "ref": "Js 9.1–27",
+      "state": "playable",
+      "description": "Temendo o avanço de Israel, os moradores de Gibeom se disfarçam com roupas gastas, odres remendados e pão bolorento para firmar um tratado de paz. Os líderes de Israel não consultam o Senhor e juram poupá-los.",
+      "avatars": [
+        "gibeonitas",
+        "josue",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_09": [
+      {
+        "id": "st-js09-1",
+        "characterId": "gibeonitas",
+        "time": "Acampamento de Gilgal",
+        "image": "assets/media/js_09/js09_gibeonitas_post.jpg",
+        "mediaHint": "Embaixadores de Gibeom com sandálias remendadas, sacos rasgados e pães secos diante de Josué e dos líderes de Israel no acampamento de Gilgal.",
+        "ref": "Js 9.1–27 · ONBV",
+        "caption": "Sabíamos que não havia chance contra o Deus que derrubou Jericó e Ai! Pegamos sandálias remendadas, odres velhos e pão seco para parecer que vínhamos de muito longe — e conseguimos um juramento de paz em nome do Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_09": [
+      {
+        "id": "post-js09-gibeonitas",
+        "type": "image",
+        "characterId": "gibeonitas",
+        "time": "Acampamento de Gilgal",
+        "ref": "Js 9.1–27 · ONBV",
+        "badge": "Josué 9 · Odres Remendados · Juramento de Paz",
+        "image": "assets/media/js_09/js09_gibeonitas_post.jpg",
+        "mediaHint": "Embaixadores de Gibeom com sandálias remendadas, sacos rasgados e pães secos diante de Josué e dos líderes de Israel no acampamento de Gilgal.",
+        "featuredCharacters": [
+          "gibeonitas",
+          "josue",
+          "anciaos_israel"
+        ],
+        "likes": 973,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mostramos nossos pães esfarelados e sandálias gastas diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " e dos "
+          },
+          {
+            "type": "mention",
+            "characterId": "anciaos_israel",
+            "value": "@anciaos.israel"
+          },
+          {
+            "type": "text",
+            "value": ". Eles examinaram nossas provisões, mas "
+          },
+          {
+            "type": "term",
+            "key": "naoConsultaramOSenhor",
+            "value": "não pediram conselho ao Senhor"
+          },
+          {
+            "type": "text",
+            "value": " e selaram paz conosco. Três dias depois a verdade apareceu — e mesmo assim mantiveram a palavra dada!"
+          }
+        ],
+        "verse": {
+          "id": "js-09-1-27",
+          "ref": "Josué 9.1–27",
+          "book": "js",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.9.NVI"
+        },
+        "contextNote": "A astúcia dos gibeonitas rendeu-lhes preservação de vida e serviço perpétuo junto ao santuário, além de desencadear a coalizão dos cinco reis amorreus no episódio seguinte.",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "Líder de Israel",
+            "text": "Nosso erro foi confiar nos próprios olhos sem consultar o Senhor. Mas juramento feito em nome do Deus de Israel não se quebra: vocês viverão servindo à congregação e ao altar.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js09-1",
+      "eraId": "js_09",
+      "seriesTitle": "Conquista da Promessa · Gilgal",
+      "nextLabel": "Ir para Js 10",
+      "nextReelId": "reel-js10-1",
+      "characterId": "gibeonitas",
+      "videoAsset": "assets/media/js_09/videos/js09_gibeonitas_reel.mp4",
+      "posterAsset": "assets/media/js_09/js09_gibeonitas_post.jpg",
+      "mediaHint": "Embaixadores de Gibeom com sandálias remendadas, sacos rasgados e pães secos diante de Josué e dos líderes de Israel no acampamento de Gilgal.",
+      "durationLabel": "0:32",
+      "likes": 951,
+      "caption": "Sandálias remendadas e pão seco nos salvaram — mas foi a fidelidade de Israel ao juramento feito a Deus que garantiu nossa vida!",
+      "subtitle": "“Os israelitas examinaram as provisões deles, mas não consultaram o Senhor.” — Js 9.14",
+      "ref": "Js 9.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

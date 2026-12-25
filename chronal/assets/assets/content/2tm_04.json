@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "segundaTimoteo4": {
+      "word": "eu me conservei fiel a ele",
+      "characterId": "paulo",
+      "question": "Paulo estava sozinho no fim?",
+      "characterAnswer": "Quase. Demas me abandonou, outros foram para longe, e na primeira defesa ninguém ficou ao meu lado. Mas o Senhor permaneceu comigo e me deu forças. Só Lucas estava ali.",
+      "appNote": "Paulo pede a capa que deixou em Trôade, com Carpo, e os pergaminhos (4.13).",
+      "ref": "2Tm 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2tm_04",
+      "title": "Eu Me Conservei Fiel",
+      "ref": "2Tm 4.1–22",
+      "state": "playable",
+      "description": "Paulo pede que Timóteo pregue a palavra a tempo e fora de tempo, porque virão dias em que as pessoas procurarão mestres que digam o que querem ouvir. O tempo de Paulo está terminando: ele lutou, se conservou fiel e espera a coroa de justiça. Demas o abandonou, e só Lucas está com ele. Ele pede que Timóteo venha antes do inverno e traga Marcos, a capa deixada em Trôade e os pergaminhos.",
+      "avatars": [
+        "paulo",
+        "timoteo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2tm_04": [
+      {
+        "id": "st-2tm04-1",
+        "characterId": "paulo",
+        "time": "Antes do Inverno",
+        "image": "assets/media/2tm_04/2tm04_segunda_timoteo_4_post.jpg",
+        "mediaHint": "Uma capa de viagem velha e alguns pergaminhos sobre o banco de uma cela fria e vazia.",
+        "ref": "2Tm 4.1–22 · ONBV",
+        "caption": "Eu pedi a minha capa antes do inverno."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2tm_04": [
+      {
+        "id": "post-2tm04-segunda-timoteo-4",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Antes do Inverno",
+        "ref": "2Tm 4.1–22 · ONBV",
+        "badge": "2 Timóteo 4 · Roma · A Coroa de Justiça",
+        "image": "assets/media/2tm_04/2tm04_segunda_timoteo_4_post.jpg",
+        "mediaHint": "Uma capa de viagem velha e alguns pergaminhos sobre o banco de uma cela fria e vazia.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu sabia que o meu tempo estava terminando. Escrevi ao meu filho que lutei muito tempo e "
+          },
+          {
+            "type": "term",
+            "key": "segundaTimoteo4",
+            "value": "eu me conservei fiel a ele"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2tm-04-1-22",
+          "ref": "2 Timóteo 4.1–22",
+          "book": "2tm",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2TI.4.NVI"
+        },
+        "contextNote": "4.11: Paulo pede que Timóteo traga Marcos, porque precisa dele no ministério.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2tm04-1",
+      "eraId": "2tm_04",
+      "seriesTitle": "2 Timóteo · Antes do Inverno",
+      "nextLabel": "Voltar a 2Tm 1",
+      "nextReelId": "reel-2tm01-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/2tm_04/videos/2tm04_segunda_timoteo_4_reel.mp4",
+      "posterAsset": "assets/media/2tm_04/2tm04_segunda_timoteo_4_post.jpg",
+      "mediaHint": "Uma capa de viagem velha e alguns pergaminhos sobre o banco de uma cela fria e vazia.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Eu escrevi: Procure estar aqui antes do inverno.",
+      "subtitle": "“Lá no céu me espera uma coroa de justiça” — 2Tm 4.8",
+      "ref": "2Tm 4.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

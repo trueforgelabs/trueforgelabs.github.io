@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "atos8": {
+      "word": "Como posso entender, se não há ninguém para me explicar?",
+      "characterId": "filipe_evangelista",
+      "question": "Que passagem o eunuco lia?",
+      "characterAnswer": "Ele lia Isaías: foi levado como uma ovelha para o matadouro. Ele queria saber de quem o profeta falava. Eu comecei ali mesmo e anunciei Jesus.",
+      "appNote": "O tesoureiro voltava de Jerusalém, onde tinha ido adorar a Deus (8.27). Depois, Filipe aparece em Azoto e vai pregando até Cesareia (8.40).",
+      "ref": "At 8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_08",
+      "title": "Aqui Tem Água",
+      "ref": "At 8.1–40",
+      "state": "playable",
+      "description": "Saulo devasta a igreja, e os crentes dispersos anunciam a boa-nova por onde passam. Filipe prega o Cristo em Samaria, há curas e grande alegria; Simão, o mágico, tenta comprar o poder do Espírito e é repreendido por Pedro. Um anjo manda Filipe para a estrada de Gaza, onde ele encontra um eunuco, tesoureiro da Etiópia, lendo o profeta Isaías. Filipe lhe explica a boa-nova de Jesus, e ele é batizado no caminho.",
+      "avatars": [
+        "filipe_evangelista",
+        "pedro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_08": [
+      {
+        "id": "st-at08-1",
+        "characterId": "filipe_evangelista",
+        "time": "Na Estrada de Gaza",
+        "image": "assets/media/at_08/at08_atos_8_post.jpg",
+        "mediaHint": "Uma carruagem parada na estrada do deserto, com um oficial africano de roupas finas e um homem simples entrando juntos na água.",
+        "ref": "At 8.1–40 · ONBV",
+        "caption": "Eu corri ao lado de uma carruagem."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_08": [
+      {
+        "id": "post-at08-atos-8",
+        "type": "image",
+        "characterId": "filipe_evangelista",
+        "time": "Na Estrada de Gaza",
+        "ref": "At 8.1–40 · ONBV",
+        "badge": "Atos 8 · Deserto de Gaza · O Tesoureiro da Etiópia",
+        "image": "assets/media/at_08/at08_atos_8_post.jpg",
+        "mediaHint": "Uma carruagem parada na estrada do deserto, com um oficial africano de roupas finas e um homem simples entrando juntos na água.",
+        "featuredCharacters": [
+          "filipe_evangelista"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O anjo me mandou para uma estrada no deserto. Um oficial lia o profeta Isaías. Eu perguntei se ele entendia, e ele respondeu: "
+          },
+          {
+            "type": "term",
+            "key": "atos8",
+            "value": "Como posso entender, se não há ninguém para me explicar?"
+          }
+        ],
+        "verse": {
+          "id": "at-08-1-40",
+          "ref": "Atos 8.1–40",
+          "book": "at",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.8.NVI"
+        },
+        "contextNote": "A perseguição que se seguiu à morte de Estêvão espalhou a boa-nova pela Judeia e Samaria (8.1–4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at08-1",
+      "eraId": "at_08",
+      "seriesTitle": "Atos · Judeia, Samaria e os Gentios",
+      "nextLabel": "Ir para At 9",
+      "nextReelId": "reel-at09-1",
+      "characterId": "filipe_evangelista",
+      "videoAsset": "assets/media/at_08/videos/at08_atos_8_reel.mp4",
+      "posterAsset": "assets/media/at_08/at08_atos_8_post.jpg",
+      "mediaHint": "Uma carruagem parada na estrada do deserto, com um oficial africano de roupas finas e um homem simples entrando juntos na água.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Eu ouvi: Veja, aqui tem água! Por que eu não posso ser batizado?",
+      "subtitle": "“explicou a ele a boa-nova da salvação em Jesus” — At 8.35",
+      "ref": "At 8.1–40 · ONBV",
+      "comments": []
+    }
+  ]
+}

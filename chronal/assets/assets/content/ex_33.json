@@ -1,0 +1,204 @@
+{
+  "characters": {
+    "num": {
+      "id": "num",
+      "name": "Num",
+      "handle": "@num.efraim",
+      "avatar": "assets/characters/num/avatar.jpg",
+      "sheetAsset": "assets/characters/num/sheet.jpg",
+      "status": "Pai de Josué · Êx 33; Nm 13",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_33",
+      "bio": "Descendente de Efraim, pai de Josué. Por meio de seu filho, sua casa liderou Israel na entrada da Terra Prometida.",
+      "lineage": "Pai de Josué · Tribo de Efraim (Êx 33.11; Nm 13.8; 1 Cr 7.27)"
+    }
+  },
+  "terms": {
+    "faceAFaceAmigo": {
+      "word": "falava face a face com Moisés, como quem fala com o seu amigo",
+      "characterId": "josue",
+      "question": "O que acontecia naquela Tenda do Encontro armada fora do acampamento?",
+      "characterAnswer": "Enquanto o Tabernáculo ainda não fora construído e o povo vivia o luto pelo bezerro de ouro, Moisés armava uma tenda de oração fora do acampamento! Sempre que ele entrava lá, a Coluna de Nuvem descia à porta, o povo inteiro se levantava em reverência adorando de suas tendas — e Deus conversava com Moisés como com um amigo! E eu ficava lá dentro mesmo depois de ele sair!",
+      "appNote": "A frase de Êxodo 33.11 (“Josué, seu jovem auxiliar, não se apartava da tenda”) explica o segredo espiritual que preparou Josué para liderar Israel décadas depois!",
+      "ref": "Êx 33.7–11 · ONBV"
+    },
+    "presencaConosco": {
+      "word": "“Se a tua presença não for conosco, não nos faças subir daqui!”",
+      "characterId": "moises",
+      "question": "Por que Moisés recusou ir para a Terra Prometida sem a presença direta de Deus?",
+      "characterAnswer": "Deus disse que mandaria um anjo para nos dar a terra de leite e mel, mas que Ele mesmo não iria no meio de nós por causa da nossa rebeldia. Eu respondi na hora: de que adianta leite, mel e terra sem o próprio Deus?! É a Tua presença conosco que nos distingue de todos os povos da terra!",
+      "appNote": "E Deus cedeu imediatamente ao amor de Moisés: “Farei também isto que pediste — a minha presença irá contigo e eu te darei descanso!” Então Moisés ousa o pedido mais alto da Bíblia: “Mostra-me a tua glória!”",
+      "ref": "Êx 33.12–23 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_33",
+      "title": "A Tenda do Encontro · “Mostra-me a Tua Glória!”",
+      "ref": "Êx 33.1–23",
+      "state": "playable",
+      "description": "Em luto e arrependimento, Israel retira seus enfeites; Deus fala com Moisés como a um amigo na Tenda do Encontro, promete ir com o povo e prepara a revelação de sua glória.",
+      "avatars": [
+        "moises",
+        "josue",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_33": [
+      {
+        "id": "st-ex33-1",
+        "characterId": "josue",
+        "time": "Fora do acampamento · A Tenda do Encontro",
+        "image": "assets/media/ex_33/ex33_tenda_encontro_post.jpg",
+        "mediaHint": "Tenda simples armada fora do acampamento de Israel no deserto: a luminosa Coluna de Nuvem pousada à entrada enquanto o povo inteiro adora de pé diante de suas tendas e o jovem Josué (aparência canônica) permanece reverente junto à entrada.",
+        "ref": "Êx 33.7–11 · ONBV",
+        "caption": "Sempre que Moisés entrava na Tenda do Encontro, a Coluna de Nuvem descia à porta e Deus falava com ele como um amigo fala com outro! Eu nunca queria sair daquela tenda."
+      },
+      {
+        "id": "st-ex33-2",
+        "characterId": "moises",
+        "time": "Tenda do Encontro · O maior pedido",
+        "image": "assets/media/ex_33/ex33_mostra_gloria_post.jpg",
+        "mediaHint": "Interior luminoso da tenda banhado pelo brilho suave da nuvem à porta: Moisés (aparência canônica) com o rosto erguido em profunda intimidade espiritual suplicando: “Mostra-me a tua glória!”",
+        "ref": "Êx 33.12–23 · ONBV",
+        "caption": "“Se a tua presença não for conosco, não quero nem a Terra Prometida!” O Senhor prometeu ir conosco — e então ousei pedir: “Mostra-me a tua glória!”"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_33": [
+      {
+        "id": "post-ex33-luto-tenda-encontro",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Deserto do Sinai · Arrependimento e intimidade",
+        "ref": "Êx 33.1–11 · ONBV",
+        "badge": "Êxodo 33 · Parte 1/2 · Como um amigo",
+        "image": "assets/media/ex_33/ex33_tenda_encontro_post.jpg",
+        "mediaHint": "A Coluna de Nuvem dourada repousando solenemente na entrada da Tenda do Encontro fora do acampamento enquanto famílias israelitas despojadas de enfeites adoram com profunda humildade à distância.",
+        "featuredCharacters": [
+          "josue",
+          "moises"
+        ],
+        "likes": 1068,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao ouvir que Deus poderia não caminhar mais no meio de nós, o povo entrou em luto sincero e tirou todos os seus enfeites. "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " armou a Tenda do Encontro fora do acampamento — e ali o Senhor "
+          },
+          {
+            "type": "term",
+            "key": "faceAFaceAmigo",
+            "value": "falava face a face com Moisés, como quem fala com o seu amigo"
+          },
+          {
+            "type": "text",
+            "value": "! Mesmo quando ele voltava ao acampamento, eu permanecia naquela tenda."
+          }
+        ],
+        "verse": {
+          "id": "ex-33-1-11",
+          "ref": "Êxodo 33.1–11",
+          "book": "ex",
+          "chapter": 33,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.33.NVI"
+        },
+        "contextNote": "O arrependimento genuíno de Israel (v. 4–6) abre espaço para a cura do relacionamento — e o silêncio reverente da Tenda do Encontro mostra o nível extraordinário de intimidade que Moisés construiu com Deus.",
+        "comments": []
+      },
+      {
+        "id": "post-ex33-presenca-gloria",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Tenda do Encontro · Presença acima de tudo",
+        "ref": "Êx 33.12–23 · ONBV",
+        "badge": "Diálogo · Parte 2/2 · “Mostra-me a tua glória!”",
+        "image": "assets/media/ex_33/ex33_mostra_gloria_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) em profunda reverência sob o resplendor suave da nuvem na Tenda do Encontro, ouvindo a promessa de que a bondade e a glória de Deus passarão diante dele na fenda da rocha.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 1345,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Recusei qualquer terra prometida sem o próprio Deus: "
+          },
+          {
+            "type": "term",
+            "key": "presencaConosco",
+            "value": "“Se a tua presença não for conosco, não nos faças subir daqui!”"
+          },
+          {
+            "type": "text",
+            "value": " E quando pedi “Mostra-me a tua glória!”, descobri algo maravilhoso: para Deus, a sua maior GLÓRIA é a sua BONDADE e MISERICÓRDIA!"
+          }
+        ],
+        "verse": {
+          "id": "ex-33-12-23",
+          "ref": "Êxodo 33.12–23",
+          "book": "ex",
+          "chapter": 33,
+          "fromVerse": 12,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.33.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare na definição divina de glória em Êxodo 33.18–19: Moisés pede “mostra-me a tua glória” — e Deus responde “farei passar diante de ti toda a minha BONDADE”!",
+        "comments": [
+          {
+            "characterId": "moises",
+            "role": "Não sem a Tua presença (Êx 33.12–16)",
+            "text": "Senhor, se encontrei favor aos teus olhos, ensina-me os teus caminhos para que eu te conheça! Se a tua presença não for conosco, não nos faças subir daqui! Pois o que nos distingue de todos os povos da terra senão o fato de Tu andares conosco?!",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "Promessa de presença e descanso (Êx 33.14, 17)",
+            "text": "O Senhor respondeu com graça: “A minha presença irá contigo, e eu te darei descanso! Farei também isto que pediste, porque encontraste graça aos meus olhos e eu te conheço pelo nome!”",
+            "replies": []
+          },
+          {
+            "characterId": "moises",
+            "role": "O pedido supremo e a fenda da rocha (Êx 33.18–23)",
+            "text": "Então peço-te, Senhor: mostra-me a tua glória! — E Deus respondeu que faria toda a sua BONDADE passar diante de mim e proclamaria o seu Nome; esconder-me-ia com sua mão na fenda da rocha enquanto sua glória passasse, permitindo-me contemplar o rastro do seu esplendor!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex33-1",
+      "eraId": "ex_33",
+      "seriesTitle": "Tenda do Encontro · “Mostra-me a Tua Glória!”",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex33-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_33/videos/ex33_mostra_gloria.mp4",
+      "posterAsset": "assets/media/ex_33/ex33_mostra_gloria_post.jpg",
+      "mediaHint": "Vídeo animado: a coluna de nuvem descendo sobre a Tenda do Encontro enquanto Moisés ora por intimidade e ouve a promessa da presença e descanso de Deus.",
+      "durationLabel": "0:12",
+      "likes": 1270,
+      "caption": "Mais importante que a Terra Prometida é a presença do próprio Deus caminhando conosco.",
+      "subtitle": "“A minha presença irá com você, e eu lhe darei descanso.” — Êx 33.14",
+      "ref": "Êx 33.7–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

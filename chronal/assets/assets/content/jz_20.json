@@ -1,0 +1,126 @@
+{
+  "characters": {},
+  "terms": {
+    "comoUmSoHomem": {
+      "word": "como um só homem",
+      "characterId": "anciaos_israel",
+      "question": "Se o Senhor mandou subir contra Benjamim, por que vocês perderam as duas primeiras batalhas?",
+      "characterAnswer": "Porque subimos confiantes na nossa força e no nosso número! Só na terceira vez jejuamos, choramos e oferecemos holocaustos diante do Senhor em Betel. A unidade que tínhamos era contra Benjamim — mas ainda precisávamos de humildade diante de Deus.",
+      "appNote": "A expressão 'como um só homem' (Jz 20.1, 8, 11) mostra uma unidade nacional que Israel não teve contra os inimigos externos ao longo do livro — só contra um irmão.",
+      "ref": "Jz 20.8–11, 26–28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_20",
+      "title": "Guerra contra Benjamim",
+      "ref": "Jz 20.1–48",
+      "state": "playable",
+      "description": "Todo Israel, de Dã a Berseba, se reúne em Mispá. Benjamim se recusa a entregar os culpados de Gibeá. Israel perde duas batalhas, chora em Betel, consulta o Senhor por meio de Fineias e, na terceira, vence por emboscada; restam apenas seiscentos benjamitas na rocha de Rimom.",
+      "avatars": [
+        "anciaos_israel",
+        "fineias",
+        "levita_efraim"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_20": [
+      {
+        "id": "st-jz20-1",
+        "characterId": "anciaos_israel",
+        "time": "Assembleia de Mispá · Diante de Gibeá",
+        "image": "assets/media/jz_20/jz20_guerra_benjamim_post.jpg",
+        "mediaHint": "Exército das tribos de Israel reunido diante das colinas de Gibeá, enquanto uma coluna de fumaça sobe da cidade e Fineias, idoso, ergue as mãos junto à arca em Betel.",
+        "ref": "Jz 20.1–48 · ONBV",
+        "caption": "Quatrocentos mil homens de espada se reuniram em Mispá, como um só homem. Pedimos a Benjamim que entregasse os culpados de Gibeá, e eles preferiram a guerra contra os próprios irmãos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_20": [
+      {
+        "id": "post-jz20-guerra-benjamim",
+        "type": "image",
+        "characterId": "anciaos_israel",
+        "time": "Assembleia de Mispá · Diante de Gibeá",
+        "ref": "Jz 20.1–48 · ONBV",
+        "badge": "Juízes 20 · Mispá · Israel contra Benjamim",
+        "image": "assets/media/jz_20/jz20_guerra_benjamim_post.jpg",
+        "mediaHint": "Exército das tribos de Israel reunido diante das colinas de Gibeá, enquanto uma coluna de fumaça sobe da cidade e Fineias, idoso, ergue as mãos junto à arca em Betel.",
+        "featuredCharacters": [
+          "anciaos_israel",
+          "fineias",
+          "levita_efraim"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Toda a nação ficou unida "
+          },
+          {
+            "type": "term",
+            "key": "comoUmSoHomem",
+            "value": "como um só homem"
+          },
+          {
+            "type": "text",
+            "value": ", mas perdemos duas batalhas e choramos em Betel diante da arca. "
+          },
+          {
+            "type": "mention",
+            "characterId": "fineias",
+            "value": "@fineias.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " consultou o Senhor, e Ele respondeu: vão, amanhã eu os entregarei. Vencemos — e agora uma tribo inteira de Israel está quase extinta."
+          }
+        ],
+        "verse": {
+          "id": "jz-20-1-48",
+          "ref": "Juízes 20.1–48",
+          "book": "jz",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 48,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.20.NVI"
+        },
+        "contextNote": "A menção a Fineias, neto de Arão (Jz 20.28), situa esta guerra civil no início do período dos juízes, embora o relato esteja no final do livro.",
+        "comments": [
+          {
+            "characterId": "fineias",
+            "role": "Sacerdote diante da arca",
+            "text": "Perguntei ao Senhor se devíamos sair de novo contra o nosso irmão Benjamim. E Ele respondeu: vão, porque amanhã eu farei com que vocês vençam."
+          },
+          {
+            "characterId": "levita_efraim",
+            "role": "Levita das montanhas de Efraim",
+            "text": "Contei diante de todos o que fizeram em Gibeá. Nunca imaginei ver Israel inteiro em guerra por causa daquela noite."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz20-1",
+      "eraId": "jz_20",
+      "seriesTitle": "Tempo dos Juízes · Quando Não Havia Rei",
+      "nextLabel": "Ir para Jz 21",
+      "nextReelId": "reel-jz21-1",
+      "characterId": "anciaos_israel",
+      "videoAsset": "assets/media/jz_20/videos/jz20_guerra_benjamim_reel.mp4",
+      "posterAsset": "assets/media/jz_20/jz20_guerra_benjamim_post.jpg",
+      "mediaHint": "Exército das tribos de Israel reunido diante das colinas de Gibeá, enquanto uma coluna de fumaça sobe da cidade e Fineias, idoso, ergue as mãos junto à arca em Betel.",
+      "durationLabel": "0:34",
+      "likes": 910,
+      "caption": "Nós nos unimos como um só homem — contra o nosso próprio irmão.",
+      "subtitle": "“Assim toda a nação ficou unida como um só homem” — Jz 20.11",
+      "ref": "Jz 20.1–48 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "semCusto": {
+      "word": "o que não me custou nada",
+      "characterId": "davi",
+      "question": "Por que você não aceitou a eira de graça?",
+      "characterAnswer": "Porque uma oferta que não custa nada não é oferta. Araúna queria me dar o terreno, os bois e a lenha. Mas o arrependimento verdadeiro tem preço, e eu queria pagar.",
+      "appNote": "2 Sm 24.1 diz que a ira do Senhor incitou Davi; 1 Cr 21.1 nomeia Satanás. A eira fica no monte Moriá, onde Salomão construiu o templo (2 Cr 3.1), o mesmo monte do sacrifício de Isaque (Gn 22.2).",
+      "ref": "1 Cr 21.22–26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_21",
+      "title": "A Eira de Araúna",
+      "ref": "1 Cr 21.1–30",
+      "state": "playable",
+      "description": "Satanás incita Davi a contar o povo, e Joabe obedece contrariado. Davi reconhece o pecado, e o profeta Gade lhe dá três opções de castigo. Davi escolhe cair nas mãos do Senhor, e uma praga atinge Israel. O anjo para junto à eira de Araúna, o jebuseu; Davi compra o terreno, constrói um altar, e o Senhor responde com fogo do céu.",
+      "avatars": [
+        "davi",
+        "joabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_21": [
+      {
+        "id": "st-1cr21-1",
+        "characterId": "davi",
+        "time": "Eira de Araúna · Anjo sobre Jerusalém",
+        "image": "assets/media/1cr_21/1cr21_eira_de_arauna_post.jpg",
+        "mediaHint": "Davi e os anciãos vestidos de pano de saco prostrados diante de um anjo com a espada estendida sobre Jerusalém, ao lado de uma eira de trigo no alto do monte.",
+        "ref": "1 Cr 21.1–30 · ONBV",
+        "caption": "Eu quis saber o tamanho do meu exército. Joabe me avisou: por que o meu senhor quer fazer isso? Mas eu insisti."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_21": [
+      {
+        "id": "post-1cr21-eira-de-arauna",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Eira de Araúna · Anjo sobre Jerusalém",
+        "ref": "1 Cr 21.1–30 · ONBV",
+        "badge": "1 Crônicas 21 · Jerusalém · O Lugar do Altar",
+        "image": "assets/media/1cr_21/1cr21_eira_de_arauna_post.jpg",
+        "mediaHint": "Davi e os anciãos vestidos de pano de saco prostrados diante de um anjo com a espada estendida sobre Jerusalém, ao lado de uma eira de trigo no alto do monte.",
+        "featuredCharacters": [
+          "davi",
+          "joabe"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pequei gravemente ao mandar contar o povo. Escolhi cair nas mãos do Senhor, porque a misericórdia dele é grande. Vi o anjo com a espada sobre Jerusalém. Comprei a eira de Araúna pelo preço inteiro: não vou oferecer ao Senhor "
+          },
+          {
+            "type": "term",
+            "key": "semCusto",
+            "value": "o que não me custou nada"
+          },
+          {
+            "type": "text",
+            "value": ". Construí um altar, e o Senhor respondeu com fogo do céu."
+          }
+        ],
+        "verse": {
+          "id": "1cr-21-1-30",
+          "ref": "1 Crônicas 21.1–30",
+          "book": "1cr",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.21.NVI"
+        },
+        "contextNote": "Depois do fogo do céu, Davi decide que ali será a casa do Senhor e o altar de Israel (1 Cr 21.26–22.1).",
+        "comments": [
+          {
+            "characterId": "joabe",
+            "role": "Comandante do exército",
+            "text": "Por que o meu senhor quer fazer isso? Por que trazer culpa sobre Israel?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr21-1",
+      "eraId": "1cr_21",
+      "seriesTitle": "1 Crônicas · O Lugar do Templo",
+      "nextLabel": "Ir para 1 Cr 22",
+      "nextReelId": "reel-1cr22-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1cr_21/videos/1cr21_eira_de_arauna_reel.mp4",
+      "posterAsset": "assets/media/1cr_21/1cr21_eira_de_arauna_post.jpg",
+      "mediaHint": "Davi e os anciãos vestidos de pano de saco prostrados diante de um anjo com a espada estendida sobre Jerusalém, ao lado de uma eira de trigo no alto do monte.",
+      "durationLabel": "0:35",
+      "likes": 951,
+      "caption": "Não ofereço ao Senhor o que não me custou nada.",
+      "subtitle": "“a misericórdia do Senhor é grande” — 1 Cr 21.13",
+      "ref": "1 Cr 21.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

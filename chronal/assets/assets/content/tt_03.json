@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "tito3": {
+      "word": "então ele nos salvou",
+      "characterId": "paulo",
+      "question": "Por que lembrar o passado?",
+      "characterAnswer": "Porque antigamente nós também éramos insensatos, cheios de rancor e inveja. Quem lembra disso trata os de fora com bondade. Eu fui salvo pela compaixão de Deus, não pelos meus méritos.",
+      "appNote": "Paulo planeja passar o inverno em Nicópolis e chama Tito para lá (3.12).",
+      "ref": "Tt 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "tt_03",
+      "title": "Salvos pela Bondade",
+      "ref": "Tt 3.1–15",
+      "state": "playable",
+      "description": "Paulo pede que os irmãos obedeçam às autoridades e sejam bondosos com todos. Antes eles também eram insensatos e escravos de prazeres, mas Deus os salvou pela sua bondade, não por méritos, pelo lavar regenerador e renovador do Espírito Santo. Tito deve evitar discussões inúteis e advertir quem provoca divisões. Paulo pretende passar o inverno em Nicópolis e pede ajuda para Zenas e Apolo.",
+      "avatars": [
+        "paulo",
+        "tito"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "tt_03": [
+      {
+        "id": "st-tt03-1",
+        "characterId": "paulo",
+        "time": "Os Últimos Pedidos",
+        "image": "assets/media/tt_03/tt03_tito_3_post.jpg",
+        "mediaHint": "Um apóstolo selando uma carta, com um mapa de ilhas e cidades do mar sobre a mesa.",
+        "ref": "Tt 3.1–15 · ONBV",
+        "caption": "Eu lembrei como nós também éramos antes."
+      }
+    ]
+  },
+  "postsByEra": {
+    "tt_03": [
+      {
+        "id": "post-tt03-tito-3",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Os Últimos Pedidos",
+        "ref": "Tt 3.1–15 · ONBV",
+        "badge": "Tito 3 · Nicópolis · Salvos pela Bondade",
+        "image": "assets/media/tt_03/tt03_tito_3_post.jpg",
+        "mediaHint": "Um apóstolo selando uma carta, com um mapa de ilhas e cidades do mar sobre a mesa.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu não quis que Tito se esquecesse de onde viemos. Escrevi: "
+          },
+          {
+            "type": "term",
+            "key": "tito3",
+            "value": "então ele nos salvou"
+          },
+          {
+            "type": "text",
+            "value": ", não porque fôssemos bons."
+          }
+        ],
+        "verse": {
+          "id": "tt-03-1-15",
+          "ref": "Tito 3.1–15",
+          "book": "tt",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/TIT.3.NVI"
+        },
+        "contextNote": "3.13 cita Apolo, que também aparece em Atos e em 1 Coríntios.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-tt03-1",
+      "eraId": "tt_03",
+      "seriesTitle": "Tito · Ordem em Creta",
+      "nextLabel": "Voltar a Tt 1",
+      "nextReelId": "reel-tt01-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/tt_03/videos/tt03_tito_3_reel.mp4",
+      "posterAsset": "assets/media/tt_03/tt03_tito_3_post.jpg",
+      "mediaHint": "Um apóstolo selando uma carta, com um mapa de ilhas e cidades do mar sobre a mesa.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu escrevi: Que a graça seja com todos vocês.",
+      "subtitle": "“por causa da sua bondade e compaixão” — Tt 3.5",
+      "ref": "Tt 3.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

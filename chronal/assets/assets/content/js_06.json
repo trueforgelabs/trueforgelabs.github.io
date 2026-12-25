@@ -1,0 +1,132 @@
+{
+  "characters": {},
+  "terms": {
+    "trombetasDeChifre": {
+      "word": "trombetas de chifre de carneiro",
+      "characterId": "josue",
+      "question": "Que estratégia de guerra manda um exército marchar em silêncio por seis dias sem disparar uma única flecha?",
+      "characterAnswer": "Nenhuma estratégia humana faria isso — e esse era exatamente o ponto! O Senhor quis que cada israelita e cada nação vizinha soubesse que não foram aríetes nem escadas que derrubaram Jericó, mas o poder dEle respondendo à nossa obediência!",
+      "appNote": "O uso das trombetas de chifre de carneiro (shofar) e do número sete enfatiza o caráter litúrgico e divino da queda de Jericó (Js 6.4–20).",
+      "ref": "Js 6.15–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_06",
+      "title": "A Queda das Muralhas de Jericó",
+      "ref": "Js 6.1–27",
+      "state": "playable",
+      "description": "Israel marcha em silêncio ao redor de Jericó por seis dias; no sétimo dia dá sete voltas, toca as trombetas de chifre de carneiro, solta o grito de guerra e as muralhas desabam. Raabe e sua família são salvas.",
+      "avatars": [
+        "josue",
+        "levitas_arca",
+        "raabe",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_06": [
+      {
+        "id": "st-js06-1",
+        "characterId": "josue",
+        "time": "Jericó · Sétimo Dia",
+        "image": "assets/media/js_06/js06_muralhas_jerico_post.jpg",
+        "mediaHint": "Sacerdotes soprando trombetas de chifre de carneiro à frente da Arca da Aliança enquanto as muralhas maciças de Jericó desabam em nuvens de poeira, deixando de pé a seção da janela com o cordão escarlate.",
+        "ref": "Js 6.1–27 · ONBV",
+        "caption": "Seis dias de marcha em silêncio absoluto ao redor daquelas muralhas! Hoje, na sétima volta, soaram as trombetas de chifre, o povo ergueu o grito — e as muralhas de Jericó vieram abaixo diante de nós!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_06": [
+      {
+        "id": "post-js06-muralhas-jerico",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Jericó · Sétimo Dia",
+        "ref": "Js 6.1–27 · ONBV",
+        "badge": "Josué 6 · Sete Voltas · Muralhas Caídas",
+        "image": "assets/media/js_06/js06_muralhas_jerico_post.jpg",
+        "mediaHint": "Sacerdotes soprando trombetas de chifre de carneiro à frente da Arca da Aliança enquanto as muralhas maciças de Jericó desabam em nuvens de poeira, deixando de pé a seção da janela com o cordão escarlate.",
+        "featuredCharacters": [
+          "josue",
+          "levitas_arca",
+          "raabe"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nenhuma arma derrubou Jericó — foi o Senhor! Marchamos seis dias em silêncio com os "
+          },
+          {
+            "type": "mention",
+            "characterId": "levitas_arca",
+            "value": "@levitas.arca"
+          },
+          {
+            "type": "text",
+            "value": " e hoje, na sétima volta, ao toque longo das "
+          },
+          {
+            "type": "term",
+            "key": "trombetasDeChifre",
+            "value": "trombetas de chifre de carneiro"
+          },
+          {
+            "type": "text",
+            "value": ", o grito ecoou e as muralhas ruíram! Cumprimos nosso juramento e trouxemos "
+          },
+          {
+            "type": "mention",
+            "characterId": "raabe",
+            "value": "@raabe.jerico"
+          },
+          {
+            "type": "text",
+            "value": " e toda a sua família em segurança!"
+          }
+        ],
+        "verse": {
+          "id": "js-06-1-27",
+          "ref": "Josué 6.1–27",
+          "book": "js",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.6.NVI"
+        },
+        "contextNote": "Jericó foi consagrada integralmente ao Senhor como primícias da terra (herem): nada devia ser tomado para uso pessoal, preparando o contraste dramático do episódio seguinte.",
+        "comments": [
+          {
+            "characterId": "raabe",
+            "role": "Salva pelo cordão escarlate",
+            "text": "O chão tremeu inteiro ao nosso redor, mas os mensageiros vieram direto à nossa casa pelo sinal do cordão vermelho! Hoje toda a minha família está viva no meio de Israel!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js06-1",
+      "eraId": "js_06",
+      "seriesTitle": "Conquista da Promessa · Jericó",
+      "nextLabel": "Ir para Js 7",
+      "nextReelId": "reel-js07-1",
+      "characterId": "josue",
+      "videoAsset": "assets/media/js_06/videos/js06_muralhas_jerico_reel.mp4",
+      "posterAsset": "assets/media/js_06/js06_muralhas_jerico_post.jpg",
+      "mediaHint": "Sacerdotes soprando trombetas de chifre de carneiro à frente da Arca da Aliança enquanto as muralhas maciças de Jericó desabam em nuvens de poeira, deixando de pé a seção da janela com o cordão escarlate.",
+      "durationLabel": "0:32",
+      "likes": 894,
+      "caption": "Seis dias em silêncio, sete voltas no sétimo dia, o som das trombetas — e as muralhas de Jericó desabaram!",
+      "subtitle": "“Quando ouviram o som das trombetas, deram um grande grito, e o muro desabou.” — Js 6.20",
+      "ref": "Js 6.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

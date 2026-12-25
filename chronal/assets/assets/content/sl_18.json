@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo18": {
+      "word": "O Senhor é a minha rocha, o meu rochedo e o meu libertador",
+      "characterId": "davi",
+      "question": "Por que tantas imagens: rocha, fortaleza, escudo?",
+      "characterAnswer": "Porque eu passei anos fugindo pelas rochas e cavernas do deserto. Cada esconderijo me ensinou algo sobre Deus. Ele foi o meu verdadeiro abrigo em todos eles.",
+      "appNote": "O Sl 18 aparece também em 2 Sm 22, com pequenas diferenças. É o salmo mais longo de Davi, com 50 versículos.",
+      "ref": "Sl 18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_18",
+      "title": "Minha Rocha e Meu Libertador",
+      "ref": "Sl 18.1–50",
+      "state": "playable",
+      "description": "Davi celebra o dia em que o Senhor o livrou de todos os inimigos e de Saul. Cercado pela morte, ele clamou, e Deus desceu numa tempestade e o tirou das águas profundas. O Senhor treinou as suas mãos para a guerra e lhe deu vitória.",
+      "avatars": [
+        "davi",
+        "saul"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_18": [
+      {
+        "id": "st-sl18-1",
+        "characterId": "davi",
+        "time": "Livre de Saul",
+        "image": "assets/media/sl_18/sl18_salmo_18_post.jpg",
+        "mediaHint": "Davi de pé no alto de uma grande rocha sob um céu de tempestade, com relâmpagos ao redor e os braços erguidos em vitória.",
+        "ref": "Sl 18.1–50 · ONBV",
+        "caption": "Ó Senhor, como eu o amo, minha fonte de poder!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_18": [
+      {
+        "id": "post-sl18-salmo-18",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Livre de Saul",
+        "ref": "Sl 18.1–50 · ONBV",
+        "badge": "Salmos 18 · Salmo de Davi · O Grande Livramento",
+        "image": "assets/media/sl_18/sl18_salmo_18_post.jpg",
+        "mediaHint": "Davi de pé no alto de uma grande rocha sob um céu de tempestade, com relâmpagos ao redor e os braços erguidos em vitória.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo18",
+            "value": "O Senhor é a minha rocha, o meu rochedo e o meu libertador"
+          },
+          {
+            "type": "text",
+            "value": "; o meu Deus é a minha fortaleza. Na minha angústia eu clamei, e ele me ouviu do seu templo. Ele estendeu a mão do alto e me tirou das águas profundas. Com o meu Deus eu salto muralhas!"
+          }
+        ],
+        "verse": {
+          "id": "sl-18-1-50",
+          "ref": "Salmos 18.1–50",
+          "book": "sl",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 50,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.18.NVI"
+        },
+        "contextNote": "O título diz que Davi o cantou quando o Senhor o livrou de todos os inimigos e das mãos de Saul.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl18-1",
+      "eraId": "sl_18",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 19",
+      "nextReelId": "reel-sl19-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_18/videos/sl18_salmo_18_reel.mp4",
+      "posterAsset": "assets/media/sl_18/sl18_salmo_18_post.jpg",
+      "mediaHint": "Davi de pé no alto de uma grande rocha sob um céu de tempestade, com relâmpagos ao redor e os braços erguidos em vitória.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "O Senhor é a minha rocha. Com ele eu salto muralhas.",
+      "subtitle": "“O Senhor é a minha rocha, o meu rochedo e o meu libertador” — Sl 18.2",
+      "ref": "Sl 18.1–50 · ONBV",
+      "comments": []
+    }
+  ]
+}

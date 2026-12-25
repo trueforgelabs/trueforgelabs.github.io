@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "maosQueMeFormaram": {
+      "word": "Com as suas próprias mãos o Senhor me formou",
+      "characterId": "jo",
+      "question": "Por que você lembrou a Deus que ele o formou?",
+      "characterAnswer": "Porque eu não conseguia entender como o mesmo Deus que me fez com tanto cuidado agora parecia contra mim. Eu apelava ao Criador para não abandonar a sua própria obra.",
+      "appNote": "A imagem do oleiro e do barro (Jó 10.9) aparece também em Is 64.8 e Jr 18.6. O Sl 139.13–16 descreve com palavras parecidas Deus tecendo o ser humano no ventre.",
+      "ref": "Jó 10.8–12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_10",
+      "title": "As Mãos que me Formaram",
+      "ref": "Jó 10.1–22",
+      "state": "playable",
+      "description": "Cansado de viver, Jó fala com Deus sem rodeios. Lembra que as mãos de Deus o formaram com cuidado, como o oleiro forma o barro, e que Deus lhe deu vida e bondade. Pergunta por que agora o destrói e por que o deixou nascer.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_10": [
+      {
+        "id": "st-jo10-1",
+        "characterId": "jo",
+        "time": "Uma Oração Amarga",
+        "image": "assets/media/jo_10/jo10_maos_que_me_formaram_post.jpg",
+        "mediaHint": "As mãos de um oleiro moldando um vaso de barro numa roda, e ao lado Jó ferido olhando as próprias mãos.",
+        "ref": "Jó 10.1–22 · ONBV",
+        "caption": "Estou cansado de viver. Vou abrir o meu coração e falar da tristeza que enche a minha alma."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_10": [
+      {
+        "id": "post-jo10-maos-que-me-formaram",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Uma Oração Amarga",
+        "ref": "Jó 10.1–22 · ONBV",
+        "badge": "Jó 10 · Uz · Feito pelas Mãos de Deus",
+        "image": "assets/media/jo_10/jo10_maos_que_me_formaram_post.jpg",
+        "mediaHint": "As mãos de um oleiro moldando um vaso de barro numa roda, e ao lado Jó ferido olhando as próprias mãos.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "maosQueMeFormaram",
+            "value": "Com as suas próprias mãos o Senhor me formou"
+          },
+          {
+            "type": "text",
+            "value": ", com todo o cuidado. Me fez como o barro, me vestiu de pele e carne, me teceu com ossos e nervos. Na sua bondade me deu vida. E agora vai me destruir? Por que me deixou nascer?"
+          }
+        ],
+        "verse": {
+          "id": "jo-10-1-22",
+          "ref": "Jó 10.1–22",
+          "book": "jo",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.10.NVI"
+        },
+        "contextNote": "Jó pede a Deus que lhe mostre por que o acusa (Jó 10.2).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo10-1",
+      "eraId": "jo_10",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 11",
+      "nextReelId": "reel-jo11-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_10/videos/jo10_maos_que_me_formaram_reel.mp4",
+      "posterAsset": "assets/media/jo_10/jo10_maos_que_me_formaram_post.jpg",
+      "mediaHint": "As mãos de um oleiro moldando um vaso de barro numa roda, e ao lado Jó ferido olhando as próprias mãos.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "As mãos que me formaram com tanto cuidado agora parecem contra mim.",
+      "subtitle": "“Com as suas próprias mãos o Senhor me formou” — Jó 10.8",
+      "ref": "Jó 10.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

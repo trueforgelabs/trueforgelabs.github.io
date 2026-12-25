@@ -1,0 +1,118 @@
+{
+  "characters": {
+    "barnabe": {
+      "id": "barnabe",
+      "name": "Barnabé, o levita de Chipre",
+      "handle": "@barnabe.encorajador",
+      "avatar": "assets/characters/barnabe/avatar.jpg",
+      "sheetAsset": "assets/characters/barnabe/sheet.jpg",
+      "status": "Encorajando os irmãos",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_04",
+      "bio": "Meu nome é José, levita de Chipre; os apóstolos me chamaram de Barnabé, que significa encorajador. Vendi um campo para ajudar os irmãos, apresentei Saulo aos apóstolos e viajei com ele levando a boa-nova.",
+      "lineage": "Levita · Chipre"
+    }
+  },
+  "terms": {
+    "atos4": {
+      "word": "Nós não podemos deixar de falar das coisas maravilhosas que vimos e ouvimos",
+      "characterId": "barnabe",
+      "question": "Por que Barnabé vendeu o campo?",
+      "characterAnswer": "Porque ninguém entre nós achava que o que tinha era só seu, e havia irmãos passando necessidade. Eu era levita de Chipre e tinha uma terra; levei o dinheiro aos apóstolos para que fosse repartido.",
+      "appNote": "Barnabé quer dizer encorajador (4.36). O Sinédrio ficou admirado com a coragem de homens simples e sem cultura (4.13).",
+      "ref": "At 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_04",
+      "title": "Não Podemos Deixar de Falar",
+      "ref": "At 4.1–37",
+      "state": "playable",
+      "description": "Pedro e João são presos e levados ao Sinédrio. Pedro declara que não há salvação em nenhum outro nome. Os líderes se admiram da coragem de homens simples e proíbem que falem em nome de Jesus. Eles respondem que não podem deixar de falar do que viram e ouviram. Soltos, oram com a igreja, o lugar treme, e todos anunciam a palavra com coragem. Os crentes repartem tudo; José, a quem chamam Barnabé, vende um campo e entrega o dinheiro aos apóstolos.",
+      "avatars": [
+        "barnabe",
+        "pedro",
+        "joao_apostolo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_04": [
+      {
+        "id": "st-at04-1",
+        "characterId": "barnabe",
+        "time": "Entre os Crentes",
+        "image": "assets/media/at_04/at04_atos_4_post.jpg",
+        "mediaHint": "Um levita de Chipre depositando uma bolsa de moedas aos pés dos apóstolos, numa casa cheia de gente simples.",
+        "ref": "At 4.1–37 · ONBV",
+        "caption": "Eu vendi o meu campo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_04": [
+      {
+        "id": "post-at04-atos-4",
+        "type": "image",
+        "characterId": "barnabe",
+        "time": "Entre os Crentes",
+        "ref": "At 4.1–37 · ONBV",
+        "badge": "Atos 4 · Jerusalém · Um Só Coração",
+        "image": "assets/media/at_04/at04_atos_4_post.jpg",
+        "mediaHint": "Um levita de Chipre depositando uma bolsa de moedas aos pés dos apóstolos, numa casa cheia de gente simples.",
+        "featuredCharacters": [
+          "barnabe"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os apóstolos voltaram do Sinédrio e contaram tudo. Pedro e João tinham respondido: "
+          },
+          {
+            "type": "term",
+            "key": "atos4",
+            "value": "Nós não podemos deixar de falar das coisas maravilhosas que vimos e ouvimos"
+          },
+          {
+            "type": "text",
+            "value": " Naquele tempo, eu vendi o meu campo e levei o dinheiro aos pés deles."
+          }
+        ],
+        "verse": {
+          "id": "at-04-1-37",
+          "ref": "Atos 4.1–37",
+          "book": "at",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.4.NVI"
+        },
+        "contextNote": "4.12 resume a mensagem dos apóstolos diante do Sinédrio.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at04-1",
+      "eraId": "at_04",
+      "seriesTitle": "Atos · Testemunhas em Jerusalém",
+      "nextLabel": "Ir para At 5",
+      "nextReelId": "reel-at05-1",
+      "characterId": "barnabe",
+      "videoAsset": "assets/media/at_04/videos/at04_atos_4_reel.mp4",
+      "posterAsset": "assets/media/at_04/at04_atos_4_post.jpg",
+      "mediaHint": "Um levita de Chipre depositando uma bolsa de moedas aos pés dos apóstolos, numa casa cheia de gente simples.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Eu ouvi: não podemos deixar de falar do que vimos e ouvimos.",
+      "subtitle": "“Não há salvação em nenhum outro” — At 4.12",
+      "ref": "At 4.1–37 · ONBV",
+      "comments": []
+    }
+  ]
+}

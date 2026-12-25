@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "atos2": {
+      "word": "Irmãos, que devemos fazer?",
+      "characterId": "pedro",
+      "question": "O que Pedro respondeu?",
+      "characterAnswer": "Eu disse que cada um devia abandonar o pecado, voltar-se para Deus e ser batizado no nome de Jesus Cristo, e que receberiam o dom do Espírito Santo. Naquele dia, cerca de três mil pessoas foram batizadas.",
+      "appNote": "Pentecoste era a festa da colheita, cinquenta dias depois da Páscoa. Pedro cita Jl 2.28–32 (2.17–21).",
+      "ref": "At 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_02",
+      "title": "Línguas de Fogo",
+      "ref": "At 2.1–47",
+      "state": "playable",
+      "description": "No Dia de Pentecoste, um som como de vendaval enche a casa, línguas de fogo pousam sobre cada um, e todos ficam cheios do Espírito Santo. Judeus de muitas nações ouvem as maravilhas de Deus nos próprios idiomas. Pedro se levanta e explica com o profeta Joel: Deus fez Senhor e Cristo este Jesus que vocês crucificaram. Comovidos, eles perguntam o que fazer, e cerca de três mil são batizados. A igreja persevera no ensino, na comunhão, no partir do pão e nas orações.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_02": [
+      {
+        "id": "st-at02-1",
+        "characterId": "pedro",
+        "time": "No Dia de Pentecoste",
+        "image": "assets/media/at_02/at02_atos_2_post.jpg",
+        "mediaHint": "Pessoas de muitas nações reunidas numa rua de Jerusalém, olhando espantadas para um grupo de galileus que fala com entusiasmo.",
+        "ref": "At 2.1–47 · ONBV",
+        "caption": "Eu, que neguei Jesus, falei dele a milhares."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_02": [
+      {
+        "id": "post-at02-atos-2",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Dia de Pentecoste",
+        "ref": "At 2.1–47 · ONBV",
+        "badge": "Atos 2 · Jerusalém · Pentecoste",
+        "image": "assets/media/at_02/at02_atos_2_post.jpg",
+        "mediaHint": "Pessoas de muitas nações reunidas numa rua de Jerusalém, olhando espantadas para um grupo de galileus que fala com entusiasmo.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Poucas semanas antes, eu tinha negado Jesus perto de uma fogueira. Naquele dia, cheio do Espírito, eu falei à multidão, e eles perguntaram: "
+          },
+          {
+            "type": "term",
+            "key": "atos2",
+            "value": "Irmãos, que devemos fazer?"
+          }
+        ],
+        "verse": {
+          "id": "at-02-1-47",
+          "ref": "Atos 2.1–47",
+          "book": "at",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 47,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.2.NVI"
+        },
+        "contextNote": "2.42 descreve a primeira igreja: o ensino dos apóstolos, a comunhão, o partir do pão e as orações.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at02-1",
+      "eraId": "at_02",
+      "seriesTitle": "Atos · Testemunhas em Jerusalém",
+      "nextLabel": "Ir para At 3",
+      "nextReelId": "reel-at03-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/at_02/videos/at02_atos_2_reel.mp4",
+      "posterAsset": "assets/media/at_02/at02_atos_2_post.jpg",
+      "mediaHint": "Pessoas de muitas nações reunidas numa rua de Jerusalém, olhando espantadas para um grupo de galileus que fala com entusiasmo.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu vi línguas de fogo pousarem sobre cada um de nós.",
+      "subtitle": "“Todo aquele que invocar o nome do Senhor será salvo” — At 2.21",
+      "ref": "At 2.1–47 · ONBV",
+      "comments": []
+    }
+  ]
+}

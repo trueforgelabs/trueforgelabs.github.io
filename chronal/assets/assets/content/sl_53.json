@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo53": {
+      "word": "Lá do céu Deus olha para a humanidade",
+      "characterId": "davi",
+      "question": "Por que repetir quase o mesmo salmo?",
+      "characterAnswer": "Porque essa verdade precisa ser cantada mais de uma vez. Essa versão foi adaptada para outra melodia e para outro momento, mas eu ainda vejo a mesma loucura no coração humano.",
+      "appNote": "O Sl 53 repete o Sl 14 usando o nome 'Deus' (Elohim) no lugar de 'Senhor', como é comum no Segundo Livro dos Salmos. O versículo 5 foi adaptado a uma vitória sobre inimigos.",
+      "ref": "Sl 53 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_53",
+      "title": "Ninguém Busca a Deus",
+      "ref": "Sl 53.1–6",
+      "state": "playable",
+      "description": "Quase igual ao Sl 14: o tolo diz que Deus não existe, e Deus olha do céu procurando alguém que o busque. Todos se desviaram. Mas os que atacam o povo de Deus ficarão apavorados onde não havia motivo para medo.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_53": [
+      {
+        "id": "st-sl53-1",
+        "characterId": "davi",
+        "time": "Olhando do Céu",
+        "image": "assets/media/sl_53/sl53_salmo_53_post.jpg",
+        "mediaHint": "Um feixe de luz descendo do céu sobre uma cidade escura, procurando entre as pessoas que andam em caminhos tortos.",
+        "ref": "Sl 53.1–6 · ONBV",
+        "caption": "Eu canto outra vez o que vejo: muitos vivem como se Deus não existisse."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_53": [
+      {
+        "id": "post-sl53-salmo-53",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Olhando do Céu",
+        "ref": "Sl 53.1–6 · ONBV",
+        "badge": "Salmos 53 · Salmo de Davi · Todos se Desviaram",
+        "image": "assets/media/sl_53/sl53_salmo_53_post.jpg",
+        "mediaHint": "Um feixe de luz descendo do céu sobre uma cidade escura, procurando entre as pessoas que andam em caminhos tortos.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 861,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O homem tolo diz no seu coração: Deus não existe! "
+          },
+          {
+            "type": "term",
+            "key": "salmo53",
+            "value": "Lá do céu Deus olha para a humanidade"
+          },
+          {
+            "type": "text",
+            "value": ", procurando alguém que o busque. Todos se desviaram. Ah, como eu espero que de Sião venha a salvação!"
+          }
+        ],
+        "verse": {
+          "id": "sl-53-1-6",
+          "ref": "Salmos 53.1–6",
+          "book": "sl",
+          "chapter": 53,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.53.NVI"
+        },
+        "contextNote": "O título menciona a melodia mahalath, talvez 'doença' ou 'flauta'.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl53-1",
+      "eraId": "sl_53",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 54",
+      "nextReelId": "reel-sl54-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_53/videos/sl53_salmo_53_reel.mp4",
+      "posterAsset": "assets/media/sl_53/sl53_salmo_53_post.jpg",
+      "mediaHint": "Um feixe de luz descendo do céu sobre uma cidade escura, procurando entre as pessoas que andam em caminhos tortos.",
+      "durationLabel": "0:35",
+      "likes": 1063,
+      "caption": "Deus olha do céu procurando quem o busque. Eu quero ser encontrado.",
+      "subtitle": "“Lá do céu Deus olha para a humanidade” — Sl 53.2",
+      "ref": "Sl 53.1–6 · ONBV",
+      "comments": []
+    }
+  ]
+}

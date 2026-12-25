@@ -1,0 +1,142 @@
+{
+  "characters": {},
+  "terms": {
+    "novaGeracaoMoabe": {
+      "word": "601.730 homens da nova geração prontos para a herança",
+      "characterId": "calebe",
+      "question": "O que passa pela sua cabeça ao ver que só você e Josué sobreviveram da geração contada no Sinai?",
+      "characterAnswer": "Uma mistura de reverência e gratidão sem fim! Passaram-se quase quarenta anos e vimos toda uma geração tombar no deserto, mas o povo não diminuiu — uma geração nova e forte cresceu nas mãos do Senhor, pronta para repartir a terra de forma justa conforme o tamanho de cada tribo! E olha o detalhe bonito: até os filhos de Corá sobreviveram porque não seguiram o erro do pai!",
+      "appNote": "Números 26.52–56 já define o princípio de justiça agrária para Canaã: tribos maiores receberão territórios maiores e tribos menores receberão proporcionalmente, garantindo terra a toda família.",
+      "ref": "Nm 26.1–65 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_26",
+      "title": "O Segundo Censo: A Nova Geração às Portas de Canaã",
+      "ref": "Nm 26.1–65",
+      "state": "playable",
+      "description": "Após a praga de Sitim, Moisés e Eleazar contam a nova geração nascida e criada no deserto: 601.730 homens prontos para herdar a Terra Prometida — e da geração do Sinai restam somente Josué e Calebe.",
+      "avatars": [
+        "moises",
+        "eleazar",
+        "calebe",
+        "josue"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_26": [
+      {
+        "id": "st-nm26-1",
+        "characterId": "calebe",
+        "time": "Campinas de Moabe · Nova Geração",
+        "image": "assets/media/nm_26/nm26_segundo_censo_post.jpg",
+        "mediaHint": "Moisés e Eleazar às margens do rio Jordão contando a nova geração jovem de Israel enquanto Calebe e Josué olham juntos para Jericó do outro lado do rio.",
+        "ref": "Nm 26.1–65 · ONBV",
+        "caption": "Quarenta anos depois do primeiro censo, só eu e Josué restamos daquela geração — e hoje uma nova geração inteira está de pé às margens do Jordão!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_26": [
+      {
+        "id": "post-nm26-segundo-censo",
+        "type": "image",
+        "characterId": "eleazar",
+        "time": "Campinas de Moabe · Diante de Jericó",
+        "ref": "Nm 26.1–65 · ONBV",
+        "badge": "Números 26 · Capítulo completo · Recomeço nas margens do Jordão",
+        "image": "assets/media/nm_26/nm26_segundo_censo_post.jpg",
+        "mediaHint": "Vista luminosa das campinas de Moabe junto ao rio Jordão: Moisés, Eleazar, Josué e Calebe organizando as doze tribos da nova geração sob céu claro.",
+        "featuredCharacters": [
+          "eleazar",
+          "moises",
+          "calebe",
+          "josue"
+        ],
+        "likes": 762,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao lado de "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " nas campinas de Moabe, diante do Jordão, concluímos hoje o novo recenseamento: "
+          },
+          {
+            "type": "term",
+            "key": "novaGeracaoMoabe",
+            "value": "601.730 homens da nova geração prontos para a herança"
+          },
+          {
+            "type": "text",
+            "value": ", além de 23.000 levitas! Da multidão contada no Sinai, cumprindo exatamente a palavra do Senhor, restam somente "
+          },
+          {
+            "type": "mention",
+            "characterId": "calebe",
+            "value": "@calebe.juda"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " — e Deus já ordenou repartir Canaã de modo proporcional e justo a cada família!"
+          }
+        ],
+        "verse": {
+          "id": "nm-26-1-65",
+          "ref": "Números 26.1–65",
+          "book": "nm",
+          "chapter": 26,
+          "fromVerse": 1,
+          "toVerse": 65,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.26.NVI"
+        },
+        "contextNote": "A menção expressa às cinco filhas de Zelofeade (v. 33) já prepara o marco jurídico histórico do capítulo seguinte.",
+        "comments": [
+          {
+            "characterId": "calebe",
+            "role": "Tribo de Judá",
+            "text": "Olho para esses jovens prontos para cruzar o rio e meu coração renova as forças — a fidelidade de Deus nunca envelhece!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm26-1",
+      "eraId": "nm_26",
+      "seriesTitle": "Números 26 · A Nova Geração no Jordão",
+      "nextLabel": "Próximo: As Filhas de Zelofeade e a Sucessão de Josué",
+      "nextReelId": "reel-nm27-1",
+      "characterId": "calebe",
+      "videoAsset": "assets/media/nm_26/videos/nm26_nova_geracao_reel.mp4",
+      "posterAsset": "assets/media/nm_26/nm26_segundo_censo_post.jpg",
+      "mediaHint": "Calebe e Josué lado a lado contemplando a nova geração acampada diante do rio Jordão e das palmeiras de Jericó ao longe.",
+      "durationLabel": "0:30",
+      "likes": 724,
+      "caption": "Quarenta anos depois, a promessa continua de pé: uma nova geração inteira pronta para herdar a terra que o Senhor jurou!",
+      "subtitle": "“Exceto Calebe, filho de Jefoné, e Josué, filho de Num.” — Nm 26.65",
+      "ref": "Nm 26.52–65 · ONBV",
+      "comments": []
+    }
+  ]
+}

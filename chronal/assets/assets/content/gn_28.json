@@ -1,0 +1,240 @@
+{
+  "characters": {},
+  "terms": {
+    "escadaBetel": {
+      "word": "escada apoiada na terra cujo topo tocava o céu",
+      "characterId": "jaco",
+      "question": "O que representava aquela escada com anjos subindo e descendo no sonho de Jacó?",
+      "characterAnswer": "Eu fugia sozinho, culpado e sem nada além de uma pedra sob a cabeça — achando que havia deixado Deus lá atrás na tenda do meu pai. Mas aquela escada ligando o céu à terra mostrou que o céu estava aberto justamente onde eu estava!",
+      "appNote": "A palavra hebraica “sullam” evoca uma grande escadaria ou rampa monumental (o inverso de Babel em Gn 11: em Babel os humanos tentaram subir até o céu; em Betel é Deus quem desce ao encontro de um fugitivo!).",
+      "ref": "Gn 28.12–13 · ONBV"
+    },
+    "betel": {
+      "word": "Betel",
+      "characterId": "jaco",
+      "question": "Por que Jacó mudou o nome daquela cidade de Luz para Betel?",
+      "characterAnswer": "“Betel” significa “Casa de Deus”. Acordei assombrado dizendo: “Com certeza o Senhor está neste lugar, e eu não sabia!” — ergui a pedra do meu travesseiro como coluna, derramei azeite sobre ela e consagrei aquele lugar.",
+      "appNote": "Em hebraico, “Beit-El” (Casa de Deus). Também aqui Jacó faz seu voto condicional (v. 20–22) — um retrato honesto de uma fé ainda imatura e negociadora que Deus amadurecerá nos próximos vinte anos.",
+      "ref": "Gn 28.16–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_28",
+      "title": "A Escada de Jacó · Sonho em Betel",
+      "ref": "Gn 28.1–22",
+      "state": "playable",
+      "description": "Fugitivo e sozinho no caminho para Harã, Jacó deita a cabeça sobre uma pedra — e sonha com a escada que liga a terra ao céu, rebatizando o lugar de Betel.",
+      "avatars": [
+        "jaco",
+        "isaque",
+        "rebeca",
+        "esau"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_28": [
+      {
+        "id": "st-gn28-1",
+        "characterId": "isaque",
+        "time": "Berseba · Bênção voluntária",
+        "image": "assets/media/gn_28/gn28_envio_isaque_post.jpg",
+        "mediaHint": "Entrada da tenda em Berseba ao amanhecer: Isaque (aparência canônica) impondo as mãos sobre a cabeça de Jacó (aparência canônica) com Rebeca observando emocionada antes da partida para Padã-Arã.",
+        "ref": "Gn 28.1–5 · ONBV",
+        "caption": "Desta vez sem disfarce nem engano: abençoei Jacó de coração inteiro com a bênção de Abraão e o enviei a Padã-Arã."
+      },
+      {
+        "id": "st-gn28-2",
+        "characterId": "jaco",
+        "time": "Betel · A porta dos céus",
+        "image": "assets/media/gn_28/gn28_escada_betel_post.jpg",
+        "mediaHint": "Noite estrelada monumental nas colinas de Luz: Jacó (aparência canônica) dormindo sobre uma pedra enquanto uma escadaria luminosa dourada liga a terra ao céu aberto, com anjos de luz subindo e descendo em majestade.",
+        "ref": "Gn 28.10–17 · ONBV",
+        "caption": "Fugi sem nada além de um cajado e uma pedra por travesseiro — e Deus abriu o céu bem acima da minha cabeça."
+      },
+      {
+        "id": "st-gn28-3",
+        "characterId": "jaco",
+        "time": "Alvorada em Betel · Coluna ungida",
+        "image": "assets/media/gn_28/gn28_coluna_betel_post.jpg",
+        "mediaHint": "Amanhecer róseo e dourado nas colinas de Betel: Jacó (aparência canônica) derramando azeite brilhante sobre o topo da pedra erguida em pé como memorial solene.",
+        "ref": "Gn 28.18–22 · ONBV",
+        "caption": "Ergui minha pedra como coluna, derramei azeite e chamei este lugar de Betel — Casa de Deus."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_28": [
+      {
+        "id": "post-gn28-bencao-envio",
+        "type": "image",
+        "characterId": "isaque",
+        "time": "Berseba · Despedida a Padã-Arã",
+        "ref": "Gn 28.1–9 · ONBV",
+        "badge": "Gênesis 28 · Parte 1/3 · A bênção confirmada",
+        "image": "assets/media/gn_28/gn28_envio_isaque_post.jpg",
+        "mediaHint": "Isaque idoso (aparência canônica) abençoando Jacó (aparência canônica) à luz da manhã em Berseba, enviando-o para a casa de Betuel e Labão em Padã-Arã.",
+        "featuredCharacters": [
+          "isaque",
+          "jaco",
+          "esau"
+        ],
+        "likes": 584,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Chamei "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " e o abençoei conscientemente com a bênção de Abraão — pedindo ao "
+          },
+          {
+            "type": "term",
+            "key": "elShaddai",
+            "value": "Deus Todo-Poderoso"
+          },
+          {
+            "type": "text",
+            "value": " que o multiplicasse e lhe desse esta terra — e o enviei a Padã-Arã para escolher esposa na família de Labão. Ao saber disso, "
+          },
+          {
+            "type": "mention",
+            "characterId": "esau",
+            "value": "@esau.cacador"
+          },
+          {
+            "type": "text",
+            "value": " ainda tentou nos agradar casando-se também com uma filha de Ismael."
+          }
+        ],
+        "verse": {
+          "id": "gn-28-1-9",
+          "ref": "Gênesis 28.1–9",
+          "book": "gn",
+          "chapter": 28,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.28.NVI"
+        },
+        "contextNote": "Repare na mudança de postura de Isaque: ele agora entrega voluntariamente a “bênção de Abraão” a Jacó, rendendo-se à direção de Deus que antes tentara resistir.",
+        "comments": []
+      },
+      {
+        "id": "post-gn28-sonho-escada",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Luz (Betel) · Noite estrelada",
+        "ref": "Gn 28.10–15 · ONBV",
+        "badge": "Gênesis 28 · Parte 2/3 · A escada até o céu",
+        "image": "assets/media/gn_28/gn28_escada_betel_post.jpg",
+        "mediaHint": "Cena épica e luminosa sob o céu noturno estrelado: Jacó (aparência canônica) dormindo sobre uma pedra no campo aberto enquanto uma escadaria radiante de luz liga a terra às alturas, repleta de anjos subindo e descendo.",
+        "featuredCharacters": [
+          "jaco"
+        ],
+        "likes": 1148,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No meio do caminho para Harã, o sol se pôs e usei uma pedra como travesseiro. Em sonho, vi uma "
+          },
+          {
+            "type": "term",
+            "key": "escadaBetel",
+            "value": "escada apoiada na terra cujo topo tocava o céu"
+          },
+          {
+            "type": "text",
+            "value": ", com anjos de Deus subindo e descendo! Do alto, o próprio Senhor falou comigo — não com castigo pelo meu engano, mas com graça pura: “Eu estou com você, o guardarei por onde quer que vá e o trarei de volta a esta terra.”"
+          }
+        ],
+        "verse": {
+          "id": "gn-28-10-15",
+          "ref": "Gênesis 28.10–15",
+          "book": "gn",
+          "chapter": 28,
+          "fromVerse": 10,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.28.NVI"
+        },
+        "contextNote": "Gênesis 28.15 é um dos maiores retratos da graça imerecida na Bíblia: Jacó está fugindo por causa da própria fraude, mas Deus se revela a ele com promessa de presença fiel (“não o deixarei até cumprir o que prometi”).",
+        "comments": []
+      },
+      {
+        "id": "post-gn28-voto-betel",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Betel · Manhã de reverência",
+        "ref": "Gn 28.16–22 · ONBV",
+        "badge": "Gênesis 28 · Parte 3/3 · Casa de Deus",
+        "image": "assets/media/gn_28/gn28_coluna_betel_post.jpg",
+        "mediaHint": "Amanhecer claro sobre as pedras de Betel: Jacó (aparência canônica) de joelhos com reverência profunda derramando azeite de um pequeno frasco sobre a pedra vertical recém-erguida.",
+        "featuredCharacters": [
+          "jaco"
+        ],
+        "likes": 782,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Acordei estremecido: “Com certeza o Senhor está neste lugar, e eu não sabia! Esta é a casa de Deus, esta é a porta dos céus!” Ergui a pedra como coluna, derramei azeite sobre ela, chamei o lugar de "
+          },
+          {
+            "type": "term",
+            "key": "betel",
+            "value": "Betel"
+          },
+          {
+            "type": "text",
+            "value": " e fiz meu voto: se Deus estiver comigo e me trouxer em paz de volta, Ele será o meu Deus e lhe darei o "
+          },
+          {
+            "type": "term",
+            "key": "dizimo",
+            "value": "dízimo"
+          },
+          {
+            "type": "text",
+            "value": " de tudo o que me der."
+          }
+        ],
+        "verse": {
+          "id": "gn-28-16-22",
+          "ref": "Gênesis 28.16–22",
+          "book": "gn",
+          "chapter": 28,
+          "fromVerse": 16,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.28.NVI"
+        },
+        "contextNote": "Até aqui Deus era “o Deus de Abraão e de Isaque” para Jacó; a partir de Betel começa a longa jornada em que o Senhor se tornará pessoalmente “o Deus de Jacó”.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn28-1",
+      "eraId": "gn_28",
+      "seriesTitle": "Betel · A Escada que Liga a Terra ao Céu",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn28-1",
+      "characterId": "jaco",
+      "videoAsset": "assets/media/gn_28/videos/gn28_escada_betel.mp4",
+      "posterAsset": "assets/media/gn_28/gn28_escada_betel_post.jpg",
+      "mediaHint": "Vídeo animado: estrelas cintilando na noite de Betel enquanto uma escada de luz dourada se estende da pedra de Jacó até o céu aberto, com anjos em movimento suave.",
+      "durationLabel": "0:12",
+      "likes": 1085,
+      "caption": "Um fugitivo dormindo sobre uma pedra — e o céu inteiro se abre em graça acima dele em Betel.",
+      "subtitle": "“Com certeza o Senhor está neste lugar, e eu não sabia!” — Gn 28.16",
+      "ref": "Gn 28.10–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "characters": {
+    "cuxe": {
+      "id": "cuxe",
+      "name": "Cuxe",
+      "handle": "@cuxe",
+      "avatar": "assets/characters/cuxe/avatar.jpg",
+      "sheetAsset": "assets/characters/cuxe/sheet.jpg",
+      "status": "Patriarca das nações · Gn 10.6–8",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_10",
+      "bio": "Filho primogênito de Cam e neto de Noé. Pai de Ninrode e patriarca de povos que se espalharam após o dilúvio.",
+      "lineage": "Filho de Cam · Pai de Ninrode (Gn 10.6–8)"
+    },
+    "ninrode": {
+      "id": "ninrode",
+      "name": "Ninrode",
+      "handle": "@ninrode.cacador",
+      "avatar": "assets/characters/ninrode/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/ninrode/sheet.jpg",
+      "status": "Em Sinar · Babel e Nínive",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "gn_10",
+      "bio": "Filho de Cuxe, neto de Cam. Primeiro homem poderoso na terra e caçador valente. Fundador dos primeiros grandes reinos na planície de Sinar — Babel, Ereque, Acade — e na Assíria, incluindo Nínive.",
+      "lineage": "Neto de Cam · Bisneto de Noé (Gn 10.8–12)",
+      "buildLog": {
+        "title": "Reinos & Cidades de Gênesis 10",
+        "ref": "Gn 10.1–32 · ONBV",
+        "specs": [
+          {
+            "label": "Total Simbólico",
+            "value": "70 nações a partir de Noé"
+          },
+          {
+            "label": "Jafé",
+            "value": "Povos costeiros e do norte (14)"
+          },
+          {
+            "label": "Cam",
+            "value": "África, Canaã e Sinar/Assíria (30)"
+          },
+          {
+            "label": "Sem",
+            "value": "Mesopotâmia, Héber e Arábia (26)"
+          }
+        ],
+        "steps": [
+          {
+            "label": "1. Descendentes de Jafé — ilhas e terras costeiras (Gn 10.2–5)",
+            "state": "done"
+          },
+          {
+            "label": "2. Descendentes de Cam e o reino de Ninrode em Babel/Nínive (Gn 10.6–14)",
+            "state": "done"
+          },
+          {
+            "label": "3. Fronteiras de Canaã — de Sidom até Gaza, Sodoma e Gomorra (Gn 10.15–20)",
+            "state": "done"
+          },
+          {
+            "label": "4. Descendentes de Sem — Héber e Pelegue (Gn 10.21–32)",
+            "state": "active"
+          }
+        ]
+      }
+    }
+  },
+  "terms": {
+    "tabelaNacoes": {
+      "word": "setenta nações",
+      "characterId": "criacao",
+      "question": "Por que Gênesis 10 lista exatamente setenta povos?",
+      "characterAnswer": "Setenta representa a plenitude de toda a humanidade espalhada pela terra — lembrando que todos os povos, línguas e culturas brotaram de uma mesma família diante do Criador.",
+      "appNote": "A “Tabela das Nações” soma 14 povos de Jafé + 30 de Cam + 26 de Sem = 70 nações. É um documento único no Antigo Oriente Próximo ao afirmar a unidade radical de toda a família humana sob um único Criador.",
+      "ref": "Gn 10.1–32 · ONBV"
+    },
+    "ninrode": {
+      "word": "primeiro poderoso na terra",
+      "characterId": "ninrode",
+      "question": "Por que Ninrode virou até ditado popular na antiguidade?",
+      "characterAnswer": "Onde antes havia apenas tendas espalhadas, ergui muralhas, cidades e impérios — de Babel em Sinar até a grande Nínive na Assíria.",
+      "appNote": "Em hebraico, \"gibbor\" (poderoso/guerreiro). Ninrode inaugura o modelo dos grandes impérios mesopotâmicos — Babilônia (Babel) e Assíria (Nínive) — que desempenharão papéis centrais ao longo de todo o Antigo Testamento.",
+      "ref": "Gn 10.8–12 · ONBV"
+    },
+    "heber": {
+      "word": "Héber",
+      "characterId": "sem",
+      "question": "O nome “hebreu” vem desse Héber citado em Gênesis 10.21?",
+      "characterAnswer": "Sim! Entre tantos povos que saíram de nossa casa, a linhagem de Héber preserva o fio que mais adiante levará até Abraão.",
+      "appNote": "Em Gn 10.21 Sem é apresentado destacadamente como “ancestral de todos os filhos de Héber” (raiz ligada a \"ivri\" — hebreu, e também a “atravessar para o outro lado”).",
+      "ref": "Gn 10.21, 24–25 · ONBV"
+    },
+    "pelegue": {
+      "word": "Pelegue",
+      "characterId": "criacao",
+      "question": "O que quer dizer “em seus dias a terra foi dividida”?",
+      "characterAnswer": "O nome Pelegue significa “divisão” — lembrando o tempo marcante em que os povos da terra foram repartidos e espalhados por diferentes línguas e regiões.",
+      "appNote": "Em hebraico, \"peleg\" significa divisão/repartição (e também canal de água). Gênesis 10 mostra o RESULTADO (70 nações e línguas espalhadas); Gênesis 11.1–9 volta um passo no tempo para explicar COMO isso aconteceu em Babel!",
+      "ref": "Gn 10.25 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_10",
+      "title": "A Tabela das Nações",
+      "ref": "Gn 10.1–32",
+      "state": "playable",
+      "description": "Setenta nações florescem a partir de Jafé, Cam e Sem; Ninrode ergue Babel e Nínive — abrindo a porta para a Torre de Babel em Gn 11.",
+      "avatars": [
+        "criacao",
+        "jafe",
+        "cam",
+        "sem",
+        "ninrode"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_10": [
+      {
+        "id": "st-gn10-1",
+        "characterId": "criacao",
+        "time": "Gênesis 10 · 70 Nações",
+        "image": "assets/media/gn_10/gn10_mapa_jafe_post.jpg",
+        "mediaHint": "Mapa editorial ilustrado em estilo aquarela mostrando rotas marítimas e terrestres espalhando os descendentes de Noé pelo Mediterrâneo, África e Mesopotâmia.",
+        "ref": "Gn 10.1–5 · ONBV",
+        "caption": "De uma única família saída da arca nascem setenta nações, cada qual com sua terra, sua língua e sua cultura."
+      },
+      {
+        "id": "st-gn10-2",
+        "characterId": "ninrode",
+        "time": "Planície de Sinar · Babel e Nínive",
+        "image": "assets/media/gn_10/gn10_ninrode_babel_post.jpg",
+        "mediaHint": "Ninrode (aparência canônica: guerreiro/caçador imponente com arco e manto escuro-dourado) diante das muralhas crescentes de Babel na planície de Sinar sob o sol quente.",
+        "ref": "Gn 10.8–12 · ONBV",
+        "caption": "Babel, Ereque, Acade, Nínive... estamos erguendo cidades que o mundo inteiro vai lembrar por milênios."
+      },
+      {
+        "id": "st-gn10-3",
+        "characterId": "sem",
+        "time": "Oriente · Linhagem de Héber",
+        "image": "assets/media/gn_10/gn10_sem_heber_post.jpg",
+        "mediaHint": "Sem ancião (aparência canônica envelhecida com serenidade) abençoando as gerações futuras em um acampamento pacífico nas montanhas do oriente.",
+        "ref": "Gn 10.21–32 · ONBV",
+        "caption": "Os povos se espalham por todas as direções — mas na casa de Héber guardamos viva a memória do Deus de Noé."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_10": [
+      {
+        "id": "post-gn10-jafe",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 10 · Povos costeiros e do norte",
+        "ref": "Gn 10.1–5 · ONBV",
+        "badge": "Gênesis 10 · Parte 1/4 · Jafé",
+        "image": "assets/media/gn_10/gn10_mapa_jafe_post.jpg",
+        "mediaHint": "Ilustração editorial em estilo mapa vivo: embarcações antigas e rotas de Jafé alcançando ilhas e costas ensolaradas do Mediterrâneo e terras do norte.",
+        "featuredCharacters": [
+          "jafe"
+        ],
+        "likes": 420,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Abre-se a célebre tabela das "
+          },
+          {
+            "type": "term",
+            "key": "tabelaNacoes",
+            "value": "setenta nações"
+          },
+          {
+            "type": "text",
+            "value": ". Os filhos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jafe",
+            "value": "@jafe.filhodenoe"
+          },
+          {
+            "type": "text",
+            "value": " — Gômer, Magogue, Madai, Javã (Grécia), Tubal, Meseque e Tiras — estendem-se pelas ilhas e territórios marítimos do norte e do Mediterrâneo, cada clã em sua própria terra e língua."
+          }
+        ],
+        "verse": {
+          "id": "gn-10-1-5",
+          "ref": "Gênesis 10.1–5",
+          "book": "gn",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.10.NVI"
+        },
+        "contextNote": "Gênesis 10 começa por Jafé (os povos mais distantes de Israel, no norte e no Mediterrâneo) e vai aproximando o foco até terminar em Sem — a linhagem de onde virá Abraão.",
+        "comments": [
+          {
+            "characterId": "jafe",
+            "role": "Patriarca",
+            "text": "Nosso pai disse que Deus ampliaria nossas fronteiras — hoje nossos descendentes já navegam até as ilhas mais distantes.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn10-cam-ninrode",
+        "type": "image",
+        "characterId": "ninrode",
+        "time": "Planície de Sinar · Nascem os impérios",
+        "ref": "Gn 10.6–14 · ONBV",
+        "badge": "Gênesis 10 · Parte 2/4 · Ninrode",
+        "image": "assets/media/gn_10/gn10_ninrode_babel_post.jpg",
+        "mediaHint": "Ninrode (aparência canônica: figura imponente de caçador-construtor com arco ornamentado) olhando de um terraço de tijolos para as primeiras grandes muralhas de Babel na planície de Sinar.",
+        "featuredCharacters": [
+          "ninrode",
+          "cam"
+        ],
+        "likes": 532,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Da casa de "
+          },
+          {
+            "type": "mention",
+            "characterId": "cam",
+            "value": "@cam.filhodenoe"
+          },
+          {
+            "type": "text",
+            "value": " ergui meu nome como o "
+          },
+          {
+            "type": "term",
+            "key": "ninrode",
+            "value": "primeiro poderoso na terra"
+          },
+          {
+            "type": "text",
+            "value": " — fundei Babel na planície de Sinar e estendi meus domínios até a grande cidade de Nínive."
+          }
+        ],
+        "verse": {
+          "id": "gn-10-6-14",
+          "ref": "Gênesis 10.6–14",
+          "book": "gn",
+          "chapter": 10,
+          "fromVerse": 6,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.10.NVI"
+        },
+        "contextNote": "Ninrode é o único indivíduo destacado com biografia em toda a Tabela das Nações de Gênesis 10 — conectando diretamente este capítulo ao projeto ambicioso de Babel em Gênesis 11.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Os filhos de Cam (Gn 10.6–7, 13–14)",
+            "text": "De Cam vêm Cuxe, Mizraim (Egito, de onde também surgem os filisteus), Pute e Canaã — grandes civilizações do sul e do Crescente Fértil.",
+            "replies": []
+          },
+          {
+            "characterId": "ninrode",
+            "role": "O primeiro império em Sinar (Gn 10.8–12)",
+            "text": "Chamam-me de caçador valente diante do Senhor. Não nos contentamos com aldeias pequenas: o princípio do meu reino é Babel, Ereque, Acade e Calné em Sinar — e de lá avançamos para a Assíria, construindo Nínive, Reobote-Ir, Calá e Resém.",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "Sombra dos impérios futuros",
+            "text": "Babel e Nínive erguem-se nesta mesma geração — cidades poderosas cujo peso e ambição marcarão o destino de muitos povos nos séculos futuros.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn10-canaa",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 10 · Fronteiras de Canaã",
+        "ref": "Gn 10.15–20 · ONBV",
+        "badge": "Gênesis 10 · Parte 3/4 · Terra de Canaã",
+        "image": "assets/media/gn_10/gn10_fronteiras_canaa_post.jpg",
+        "mediaHint": "Paisagem mediterrânea ilustrada mostrando colinas de Canaã, portos costeiros de Sidom até Gaza e o vale do Jordão ao longe sob céu claro.",
+        "likes": 364,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os descendentes de Canaã — sidônios, heteus, jebuseus (futuros habitantes de Jerusalém), amorreus e tantos outros — estabelecem suas fronteiras de Sidom até Gaza, estendendo-se para Sodoma, Gomorra, Admá e Zeboim. São os cenários exatos que Abraão encontrará em breve."
+          }
+        ],
+        "verse": {
+          "id": "gn-10-15-20",
+          "ref": "Gênesis 10.15–20",
+          "book": "gn",
+          "chapter": 10,
+          "fromVerse": 15,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.10.NVI"
+        },
+        "contextNote": "Repare nos nomes já plantados aqui como preparação narrativa: os jebuseus (cuja fortaleza Davi conquistará como Jerusalém em 2 Sm 5), os heteus (povo de Urias em 2 Sm 11) e Sodoma e Gomorra (Gn 18–19).",
+        "comments": []
+      },
+      {
+        "id": "post-gn10-sem-heber",
+        "type": "image",
+        "characterId": "sem",
+        "time": "Gênesis 10 · Casa de Héber e Pelegue",
+        "ref": "Gn 10.21–32 · ONBV",
+        "badge": "Gênesis 10 · Parte 4/4 · Conclusão das 70 Nações",
+        "image": "assets/media/gn_10/gn10_sem_heber_post.jpg",
+        "mediaHint": "Sem ancião (aparência canônica serena) sob o céu dourado nas colinas orientais cercado por tendas familiares e rotas que se abrem rumo à Mesopotâmia.",
+        "featuredCharacters": [
+          "sem"
+        ],
+        "likes": 496,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Por fim, o registro volta-se para a minha casa — ancestral de todos os filhos de "
+          },
+          {
+            "type": "term",
+            "key": "heber",
+            "value": "Héber"
+          },
+          {
+            "type": "text",
+            "value": ". De Héber nascem Joctã e "
+          },
+          {
+            "type": "term",
+            "key": "pelegue",
+            "value": "Pelegue"
+          },
+          {
+            "type": "text",
+            "value": ", em cujos dias a terra foi dividida. Assim se espalharam todas as "
+          },
+          {
+            "type": "term",
+            "key": "tabelaNacoes",
+            "value": "setenta nações"
+          },
+          {
+            "type": "text",
+            "value": " pela terra depois do dilúvio — mas, nas planícies de Sinar, uma torre ambiciosa já começa a desafiar os céus."
+          }
+        ],
+        "verse": {
+          "id": "gn-10-21-32",
+          "ref": "Gênesis 10.21–32",
+          "book": "gn",
+          "chapter": 10,
+          "fromVerse": 21,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.10.NVI"
+        },
+        "contextNote": "Gênesis 10 termina apresentando todas as nações já divididas em suas línguas — e Gênesis 11.1 imediatamente abre dizendo “Ora, toda a terra tinha uma só língua”, voltando a câmera para explicar como a dispersão de Babel aconteceu!",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Fim do Arco · Gn 1–10",
+            "text": "De uma única família salva na arca brotaram línguas, clãs e nações pelos quatro cantos da terra — todos carregando a mesma origem diante do Criador.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn10-1",
+      "eraId": "gn_10",
+      "seriesTitle": "Nações · Parte 1/2 — Mapa das 70 Nações",
+      "nextLabel": "Parte 2/2 — O Reino de Ninrode",
+      "nextReelId": "reel-gn10-2",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/gn_10/videos/gn10_mapa_nacoes.mp4",
+      "posterAsset": "assets/media/gn_10/gn10_mapa_jafe_post.jpg",
+      "mediaHint": "Mapa animado ilustrado em 2D mostrando as linhas de rotas saindo do Ararate em direção ao Mediterrâneo (Jafé), África/Canaã (Cam) e Mesopotâmia/Oriente (Sem).",
+      "durationLabel": "0:14",
+      "likes": 518,
+      "caption": "Mapa animado da dispersão das setenta nações a partir de Jafé, Cam e Sem após o dilúvio.",
+      "subtitle": "“A partir deles os povos se espalharam pela terra depois do dilúvio.” — Gn 10.32",
+      "ref": "Gn 10.1–32 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn10-2",
+      "eraId": "gn_10",
+      "seriesTitle": "Nações · Parte 2/2 — Babel e Nínive",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn10-1",
+      "characterId": "ninrode",
+      "videoAsset": "assets/media/gn_10/videos/gn10_reino_ninrode.mp4",
+      "posterAsset": "assets/media/gn_10/gn10_ninrode_babel_post.jpg",
+      "mediaHint": "Vídeo animado: muralhas de tijolos crescendo na planície de Sinar enquanto Ninrode observa o horizonte de Babel preparando a transição para Gênesis 11.",
+      "durationLabel": "0:12",
+      "likes": 476,
+      "caption": "Na planície de Sinar erguem-se as muralhas de Babel e Nínive — anunciando o grande episódio da Torre de Babel.",
+      "subtitle": "“O início do seu reino foi Babel, Ereque, Acade e Calné, na terra de Sinar.” — Gn 10.10",
+      "ref": "Gn 10.8–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

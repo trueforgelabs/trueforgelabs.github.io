@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "puroComoOuro": {
+      "word": "puro como o ouro",
+      "characterId": "jo",
+      "question": "Você entendia o sofrimento como uma prova?",
+      "characterAnswer": "Eu não sabia o porquê, mas comecei a ver que Deus conhecia o meu caminho. O ouro passa pelo fogo e sai puro. Eu me agarrei à certeza de que ele via o meu coração.",
+      "appNote": "A imagem do metal provado no fogo aparece em Zc 13.9, Ml 3.3 e 1 Pe 1.7. Jó 23.10 mostra uma confiança que convive com a sensação de ausência de Deus (23.8–9).",
+      "ref": "Jó 23.3–12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_23",
+      "title": "Puro como o Ouro",
+      "ref": "Jó 23.1–17",
+      "state": "playable",
+      "description": "Jó deseja encontrar Deus para apresentar a sua causa. Procura no oriente e no ocidente, mas não o encontra. Ainda assim, confia: Deus conhece o seu caminho e, quando o examinar, verá que ele é puro como o ouro, pois guardou as suas palavras mais do que o alimento.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_23": [
+      {
+        "id": "st-jo23-1",
+        "characterId": "jo",
+        "time": "Terceira Rodada · Jó Responde",
+        "image": "assets/media/jo_23/jo23_puro_como_ouro_post.jpg",
+        "mediaHint": "Ouro sendo purificado no fogo de uma fornalha, e Jó com os olhos fechados em oração ao lado.",
+        "ref": "Jó 23.1–17 · ONBV",
+        "caption": "Se tão somente eu soubesse onde encontrá-lo! Eu iria até a sua habitação e apresentaria a minha causa."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_23": [
+      {
+        "id": "post-jo23-puro-como-ouro",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Terceira Rodada · Jó Responde",
+        "ref": "Jó 23.1–17 · ONBV",
+        "badge": "Jó 23 · Uz · Provado pelo Fogo",
+        "image": "assets/media/jo_23/jo23_puro_como_ouro_post.jpg",
+        "mediaHint": "Ouro sendo purificado no fogo de uma fornalha, e Jó com os olhos fechados em oração ao lado.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 951,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Se vou para o oriente, ele não está; se vou para o ocidente, também não. Mas ele sabe de tudo o que me acontece, e quando me examinar verá que sou inocente, "
+          },
+          {
+            "type": "term",
+            "key": "puroComoOuro",
+            "value": "puro como o ouro"
+          },
+          {
+            "type": "text",
+            "value": "! Nunca me afastei dos seus mandamentos; dei mais valor às palavras dele do que ao meu alimento."
+          }
+        ],
+        "verse": {
+          "id": "jo-23-1-17",
+          "ref": "Jó 23.1–17",
+          "book": "jo",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.23.NVI"
+        },
+        "contextNote": "Jó não encontra Deus, mas confia que Deus o encontra (Jó 23.8–10).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo23-1",
+      "eraId": "jo_23",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 24",
+      "nextReelId": "reel-jo24-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_23/videos/jo23_puro_como_ouro_reel.mp4",
+      "posterAsset": "assets/media/jo_23/jo23_puro_como_ouro_post.jpg",
+      "mediaHint": "Ouro sendo purificado no fogo de uma fornalha, e Jó com os olhos fechados em oração ao lado.",
+      "durationLabel": "0:37",
+      "likes": 1033,
+      "caption": "Não consigo encontrar Deus, mas ele conhece o meu caminho. Sairei puro como o ouro.",
+      "subtitle": "“puro como o ouro!” — Jó 23.10",
+      "ref": "Jó 23.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

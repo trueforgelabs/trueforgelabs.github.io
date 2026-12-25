@@ -1,0 +1,106 @@
+{
+  "characters": {},
+  "terms": {
+    "franjasAzuis": {
+      "word": "franjas com um cordão azul nas bordas das vestes",
+      "characterId": "moises",
+      "question": "Para que serviam essas franjas com um fio azul presas nas pontas das roupas?",
+      "characterAnswer": "Para que, a cada passo no deserto e depois nas lavouras de Canaã, ao olhar para o fio azul na barra da nossa túnica, lembrássemos imediatamente dos mandamentos do Senhor e não nos deixássemos arrastar pelos desejos cegos dos olhos e do coração!",
+      "appNote": "As franjas (*tzitzit*, Nm 15.38–40) com o cordão azul (*tekhelet*, mesma cor do Tabernáculo e do céu!) tornaram-se um lembrete visual diário da vocação de Israel — usado séculos depois até na orla do manto de Jesus.",
+      "ref": "Nm 15.37–41 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_15",
+      "title": "Esperança da Terra, Igualdade e as Franjas Azuis",
+      "ref": "Nm 15.1–41",
+      "state": "playable",
+      "description": "Logo após a sentença dos quarenta anos, Deus surpreende Israel falando “Quando vocês entrarem na terra” — reafirma uma só lei para nativo e estrangeiro e ordena um fio azul nas bordas das vestes para lembrar seus mandamentos.",
+      "avatars": [
+        "moises",
+        "arao",
+        "eleazar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_15": [
+      {
+        "id": "st-nm15-1",
+        "characterId": "moises",
+        "time": "Deserto · Sinal de Esperança",
+        "image": "assets/media/nm_15/nm15_franjas_azuis_post.jpg",
+        "mediaHint": "Close editorial em mãos israelitas trançando um delicado cordão azul celeste nas franjas da barra de uma túnica de linho claro à luz do deserto.",
+        "ref": "Nm 15.37–41 · ONBV",
+        "caption": "Mesmo depois da dor de Cades, Deus começa dizendo “Quando vocês entrarem na terra”! A promessa para os nossos filhos continua de pé!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_15": [
+      {
+        "id": "post-nm15-esperanca-tzitzit",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Deserto · Memória Diária",
+        "ref": "Nm 15.1–41 · ONBV",
+        "badge": "Números 15 · Capítulo completo · Graça após a crise",
+        "image": "assets/media/nm_15/nm15_franjas_azuis_post.jpg",
+        "mediaHint": "Família israelita no acampamento costurando franjas com cordão azul nas vestes dos filhos enquanto contemplam o horizonte luminoso.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "eleazar"
+        ],
+        "likes": 726,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando todos achavam que a promessa tinha morrido em Cades, o Senhor recomeçou dizendo: “Quando vocês entrarem na terra que eu lhes dou!” Deu uma só lei para o israelita e o estrangeiro, diferenciou erro sem intenção de desafio deliberado e ordenou "
+          },
+          {
+            "type": "term",
+            "key": "franjasAzuis",
+            "value": "franjas com um cordão azul nas bordas das vestes"
+          },
+          {
+            "type": "text",
+            "value": " para que nossos olhos lembrem sempre da sua fidelidade!"
+          }
+        ],
+        "verse": {
+          "id": "nm-15-1-41",
+          "ref": "Números 15.1–41",
+          "book": "nm",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 41,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.15.NVI"
+        },
+        "contextNote": "A abertura “Quando vocês entrarem na terra” logo depois do juízo de Cades é um bálsamo de esperança: o fracasso de uma geração não cancela o plano de Deus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm15-1",
+      "eraId": "nm_15",
+      "seriesTitle": "Números 15 · O Cordão Azul da Memória",
+      "nextLabel": "Próximo: A Rebelião de Corá e o Incensário de Arão",
+      "nextReelId": "reel-nm16-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/nm_15/videos/nm15_franjas_reel.mp4",
+      "posterAsset": "assets/media/nm_15/nm15_franjas_azuis_post.jpg",
+      "mediaHint": "Fio azul celeste sendo entrelaçado na barra da túnica ao vento suave do deserto.",
+      "durationLabel": "0:28",
+      "likes": 670,
+      "caption": "Um simples fio azul na ponta da veste para lembrar todos os dias quem nos tirou do Egito e para onde o Senhor nos conduz.",
+      "subtitle": "“Ao olharem para elas, vocês se lembrarão de todos os mandamentos do Senhor.” — Nm 15.39",
+      "ref": "Nm 15.37–41 · ONBV",
+      "comments": []
+    }
+  ]
+}

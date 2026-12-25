@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "ouviAOracao": {
+      "word": "Ouvi a oração e as súplicas que você fez a mim.",
+      "characterId": "salomao",
+      "question": "Por que a segunda aparição de Deus trouxe uma advertência tão dura?",
+      "characterAnswer": "Porque a casa não garantia nada por si mesma. O Senhor me lembrou que a aliança depende de fidelidade. Eu estava no auge da glória — e precisava ouvir que até o templo podia cair.",
+      "appNote": "A advertência de 1 Rs 9.6–9 se cumpre em 2 Rs 25, quando os babilônios destroem o templo. Hirão chama as cidades recebidas de 'Cabul', 'terra que não vale nada' (9.13).",
+      "ref": "1 Rs 9.3–9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_09",
+      "title": "O Senhor Aparece Outra Vez",
+      "ref": "1 Rs 9.1–28",
+      "state": "playable",
+      "description": "O Senhor aparece a Salomão pela segunda vez: consagrou o templo, mas, se Israel se desviar, a casa virará ruínas. Salomão dá vinte cidades da Galileia a Hirão, que não gosta delas. O texto registra os trabalhos forçados, as cidades fortificadas e a frota de Salomão em Eziom-Geber.",
+      "avatars": [
+        "salomao",
+        "hirao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_09": [
+      {
+        "id": "st-1rs09-1",
+        "characterId": "salomao",
+        "time": "Jerusalém · Vinte Anos de Obras",
+        "image": "assets/media/1rs_09/1rs09_segunda_aparicao_post.jpg",
+        "mediaHint": "Salomão em sonho, à noite, no pátio do templo recém-terminado, com uma luz descendo do céu, enquanto ao fundo navios de Tiro e de Israel partem do porto de Eziom-Geber.",
+        "ref": "1 Rs 9.1–28 · ONBV",
+        "caption": "Depois de vinte anos de obras, o Senhor me apareceu de novo, como em Gibeom. Ele ouviu a minha oração — e me deixou uma advertência."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_09": [
+      {
+        "id": "post-1rs09-segunda-aparicao",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Jerusalém · Vinte Anos de Obras",
+        "ref": "1 Rs 9.1–28 · ONBV",
+        "badge": "1 Reis 9 · Promessa e Advertência",
+        "image": "assets/media/1rs_09/1rs09_segunda_aparicao_post.jpg",
+        "mediaHint": "Salomão em sonho, à noite, no pátio do templo recém-terminado, com uma luz descendo do céu, enquanto ao fundo navios de Tiro e de Israel partem do porto de Eziom-Geber.",
+        "featuredCharacters": [
+          "salomao",
+          "hirao"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor me disse: "
+          },
+          {
+            "type": "term",
+            "key": "ouviAOracao",
+            "value": "Ouvi a oração e as súplicas que você fez a mim."
+          },
+          {
+            "type": "text",
+            "value": " Meus olhos e meu coração estarão nesta casa para sempre. Mas, se vocês me abandonarem para servir outros deuses, este templo será um monte de ruínas, e quem passar perguntará por quê."
+          }
+        ],
+        "verse": {
+          "id": "1rs-09-1-28",
+          "ref": "1 Reis 9.1–28",
+          "book": "1rs",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.9.NVI"
+        },
+        "contextNote": "Os israelitas não foram feitos escravos; os trabalhos forçados recaíram sobre os descendentes dos cananeus (1 Rs 9.20–22), embora 1 Rs 5.13 e 12.4 mostrem o peso também sobre Israel.",
+        "comments": [
+          {
+            "characterId": "hirao",
+            "role": "Rei de Tiro",
+            "text": "Que cidades são essas que você me deu, meu irmão? Cabul! Não valem nada."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs09-1",
+      "eraId": "1rs_09",
+      "seriesTitle": "1 Reis · O Templo",
+      "nextLabel": "Ir para 1 Rs 10",
+      "nextReelId": "reel-1rs10-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/1rs_09/videos/1rs09_segunda_aparicao_reel.mp4",
+      "posterAsset": "assets/media/1rs_09/1rs09_segunda_aparicao_post.jpg",
+      "mediaHint": "Salomão em sonho, à noite, no pátio do templo recém-terminado, com uma luz descendo do céu, enquanto ao fundo navios de Tiro e de Israel partem do porto de Eziom-Geber.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "O Senhor ouviu a minha oração — e me advertiu sobre o futuro da sua casa.",
+      "subtitle": "“Ouvi a oração e as súplicas que você fez a mim.” — 1 Rs 9.3",
+      "ref": "1 Rs 9.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

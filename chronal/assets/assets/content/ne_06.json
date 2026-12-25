@@ -1,0 +1,129 @@
+{
+  "characters": {},
+  "terms": {
+    "grandeObra": {
+      "word": "estou fazendo um trabalho muito importante",
+      "characterId": "neemias",
+      "question": "Como você soube que Semaías era um falso profeta?",
+      "characterAnswer": "Porque Deus não mandaria o governador se esconder no templo, onde só os sacerdotes podiam entrar. Se eu fugisse, pecaria e perderia a confiança do povo. Percebi que ele tinha sido contratado.",
+      "appNote": "Quando os inimigos souberam que o muro estava pronto, perceberam que a obra tinha sido feita com o auxílio de Deus (Ne 6.16). A profetisa Noadia também tentou amedrontar Neemias (6.14).",
+      "ref": "Ne 6.1–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ne_06",
+      "title": "Cinquenta e Dois Dias",
+      "ref": "Ne 6.1–19",
+      "state": "playable",
+      "description": "Sambalate e Gesém convidam Neemias quatro vezes para um encontro em Ono, para lhe fazer mal. Ele responde que está fazendo uma grande obra. Uma carta aberta o acusa de querer ser rei. Semaías, pago pelos inimigos, sugere que ele se esconda no templo. Neemias se recusa. O muro é concluído no dia 25 de elul, em 52 dias.",
+      "avatars": [
+        "neemias",
+        "sambalate",
+        "tobias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ne_06": [
+      {
+        "id": "st-ne06-1",
+        "characterId": "neemias",
+        "time": "Jerusalém · Vigésimo Quinto Dia de Elul",
+        "image": "assets/media/ne_06/ne06_cinquenta_e_dois_dias_post.jpg",
+        "mediaHint": "Neemias no alto do muro concluído de Jerusalém olhando as portas novas no lugar, enquanto ao longe mensageiros de Sambalate se afastam com cartas na mão.",
+        "ref": "Ne 6.1–19 · ONBV",
+        "caption": "Sambalate e Gesém mandaram me chamar para um encontro numa vila da planície de Ono. Eu sabia que planejavam me fazer mal."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ne_06": [
+      {
+        "id": "post-ne06-cinquenta-e-dois-dias",
+        "type": "image",
+        "characterId": "neemias",
+        "time": "Jerusalém · Vigésimo Quinto Dia de Elul",
+        "ref": "Ne 6.1–19 · ONBV",
+        "badge": "Neemias 6 · Jerusalém · O Muro Concluído",
+        "image": "assets/media/ne_06/ne06_cinquenta_e_dois_dias_post.jpg",
+        "mediaHint": "Neemias no alto do muro concluído de Jerusalém olhando as portas novas no lugar, enquanto ao longe mensageiros de Sambalate se afastam com cartas na mão.",
+        "featuredCharacters": [
+          "neemias",
+          "sambalate"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quatro vezes me chamaram, e quatro vezes respondi: "
+          },
+          {
+            "type": "term",
+            "key": "grandeObra",
+            "value": "estou fazendo um trabalho muito importante"
+          },
+          {
+            "type": "text",
+            "value": "; por que pararia para ir até vocês? Depois Semaías, pago por "
+          },
+          {
+            "type": "mention",
+            "characterId": "tobias",
+            "value": "@tobias.amonita"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "sambalate",
+            "value": "@sambalate.horonita"
+          },
+          {
+            "type": "text",
+            "value": ", me disse para fugir para dentro do templo. Respondi: um homem como eu fugiria? O muro ficou pronto em cinquenta e dois dias."
+          }
+        ],
+        "verse": {
+          "id": "ne-06-1-19",
+          "ref": "Neemias 6.1–19",
+          "book": "ne",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NEH.6.NVI"
+        },
+        "contextNote": "O muro foi terminado em 52 dias, no mês de elul (agosto–setembro) de 445 a.C. (Ne 6.15).",
+        "comments": [
+          {
+            "characterId": "sambalate",
+            "role": "Horonita",
+            "text": "Corre o boato de que você quer ser rei dos judeus. Venha conversar comigo."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ne06-1",
+      "eraId": "ne_06",
+      "seriesTitle": "Neemias · Os Muros",
+      "nextLabel": "Ir para Ne 7",
+      "nextReelId": "reel-ne07-1",
+      "characterId": "neemias",
+      "videoAsset": "assets/media/ne_06/videos/ne06_cinquenta_e_dois_dias_reel.mp4",
+      "posterAsset": "assets/media/ne_06/ne06_cinquenta_e_dois_dias_post.jpg",
+      "mediaHint": "Neemias no alto do muro concluído de Jerusalém olhando as portas novas no lugar, enquanto ao longe mensageiros de Sambalate se afastam com cartas na mão.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Estou fazendo uma grande obra. Em 52 dias, o muro ficou pronto.",
+      "subtitle": "“cinquenta e dois dias depois que começamos!” — Ne 6.15",
+      "ref": "Ne 6.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

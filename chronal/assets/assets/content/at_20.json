@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "atos20": {
+      "word": "Mas eu não dou valor à minha própria vida, a menos que eu possa terminar a carreira",
+      "characterId": "timoteo",
+      "question": "O que aconteceu em Trôade?",
+      "characterAnswer": "Paulo falou até a meia-noite. Um jovem chamado Êutico dormiu na janela e caiu de três andares. Eu vi Paulo descer, apanhá-lo nos braços e dizer que ele estava bem. Levaram o rapaz vivo para casa.",
+      "appNote": "Paulo cita uma frase de Jesus que não aparece nos Evangelhos: há maior bênção em dar do que em receber (20.35).",
+      "ref": "At 20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_20",
+      "title": "Maior Bênção em Dar",
+      "ref": "At 20.1–38",
+      "state": "playable",
+      "description": "Paulo visita a Macedônia e a Grécia. Em Trôade, no primeiro dia da semana, ele fala até a meia-noite; o jovem Êutico dorme na janela, cai de três andares e é levantado morto, mas Paulo o abraça e diz que ele está bem. Em Mileto, Paulo chama os presbíteros de Éfeso: vai para Jerusalém sem saber o que o espera e não dá valor à própria vida, contanto que termine a carreira. Ele lembra as palavras do Senhor Jesus: há maior bênção em dar do que em receber. Todos choram e o acompanham ao navio.",
+      "avatars": [
+        "timoteo",
+        "paulo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_20": [
+      {
+        "id": "st-at20-1",
+        "characterId": "timoteo",
+        "time": "Na Praia de Mileto",
+        "image": "assets/media/at_20/at20_atos_20_post.jpg",
+        "mediaHint": "Homens mais velhos ajoelhados na areia de uma praia, abraçando um viajante antes de ele subir num navio.",
+        "ref": "At 20.1–38 · ONBV",
+        "caption": "Eu vi os presbíteros chorarem abraçados a Paulo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_20": [
+      {
+        "id": "post-at20-atos-20",
+        "type": "image",
+        "characterId": "timoteo",
+        "time": "Na Praia de Mileto",
+        "ref": "At 20.1–38 · ONBV",
+        "badge": "Atos 20 · Mileto · A Despedida",
+        "image": "assets/media/at_20/at20_atos_20_post.jpg",
+        "mediaHint": "Homens mais velhos ajoelhados na areia de uma praia, abraçando um viajante antes de ele subir num navio.",
+        "featuredCharacters": [
+          "timoteo"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu viajava com Paulo. Em Mileto, ele se despediu dos presbíteros de Éfeso e disse: "
+          },
+          {
+            "type": "term",
+            "key": "atos20",
+            "value": "Mas eu não dou valor à minha própria vida, a menos que eu possa terminar a carreira"
+          }
+        ],
+        "verse": {
+          "id": "at-20-1-38",
+          "ref": "Atos 20.1–38",
+          "book": "at",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.20.NVI"
+        },
+        "contextNote": "Paulo pede aos presbíteros que pastoreiem a igreja de Deus, comprada com o seu próprio sangue (20.28).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at20-1",
+      "eraId": "at_20",
+      "seriesTitle": "Atos · As Viagens de Paulo",
+      "nextLabel": "Ir para At 21",
+      "nextReelId": "reel-at21-1",
+      "characterId": "timoteo",
+      "videoAsset": "assets/media/at_20/videos/at20_atos_20_reel.mp4",
+      "posterAsset": "assets/media/at_20/at20_atos_20_post.jpg",
+      "mediaHint": "Homens mais velhos ajoelhados na areia de uma praia, abraçando um viajante antes de ele subir num navio.",
+      "durationLabel": "0:34",
+      "likes": 910,
+      "caption": "Eu ouvi: Há maior bênção em dar do que em receber.",
+      "subtitle": "“Há maior bênção em dar do que em receber” — At 20.35",
+      "ref": "At 20.1–38 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "characters": {
+    "jefte": {
+      "id": "jefte",
+      "name": "Jefté",
+      "handle": "@jefte.gileade",
+      "avatar": "assets/characters/jefte/avatar.jpg",
+      "sheetAsset": "assets/characters/jefte/sheet.jpg",
+      "status": "Guerreiro valente expulso e chamado de volta",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_11",
+      "bio": "Guerreiro de Gileade, expulso pelos meus irmãos por ser filho de outra mulher. Vivi em Tobe com homens sem rumo até que os anciãos me buscaram para enfrentar Amom — e um voto apressado partiu o meu coração.",
+      "lineage": "Gileade · Filho de Gileade"
+    },
+    "filha_jefte": {
+      "id": "filha_jefte",
+      "name": "Filha de Jefté",
+      "handle": "@filha.jefte",
+      "avatar": "assets/characters/filha_jefte/avatar.jpg",
+      "sheetAsset": "assets/characters/filha_jefte/sheet.jpg",
+      "status": "Lembrada quatro dias por ano em Gileade",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_11",
+      "bio": "Filha única de Jefté. Saí dançando com tamborins para receber meu pai vitorioso em Mispá e pedi apenas dois meses nas montanhas com minhas amigas antes de cumprir o voto que ele fez ao Senhor.",
+      "lineage": "Filha única de Jefté · Mispá de Gileade"
+    },
+    "gileade_jefte": {
+      "id": "gileade_jefte",
+      "name": "Gileade",
+      "handle": "@gileade.manasses",
+      "avatar": "assets/characters/gileade_jefte/avatar.jpg",
+      "sheetAsset": "assets/characters/gileade_jefte/sheet.jpg",
+      "status": "Pai de Jefté · Jz 11",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_11",
+      "bio": "Homem da região de Gileade, na tribo de Manassés, pai de Jefté e de outros filhos que mais tarde expulsaram Jefté da casa paterna.",
+      "lineage": "Pai de Jefté · Tribo de Manassés (Jz 11.1–2)"
+    }
+  },
+  "terms": {
+    "votoDeJefte": {
+      "word": "voto ao Senhor",
+      "characterId": "jefte",
+      "question": "Por que você fez um voto antes da batalha, se o Espírito do Senhor já estava sobre você?",
+      "characterAnswer": "Porque eu ainda pensava como quem negocia com os deuses dos vizinhos — como se precisasse comprar a vitória. O Espírito já tinha vindo sobre mim, e mesmo assim prometi o que não sabia. A dor que eu carrego nasceu da minha própria boca.",
+      "appNote": "A Lei mandava cumprir votos (Nm 30.2), mas proibia sacrifícios humanos (Dt 12.31) e previa resgate (Lv 27). O texto não elogia o voto; a filha passa a ser lembrada anualmente pelas moças de Israel (Jz 11.39–40).",
+      "ref": "Jz 11.30–31, 35 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_11",
+      "title": "O Voto de Jefté",
+      "ref": "Jz 11.1–40",
+      "state": "playable",
+      "description": "Expulso pelos irmãos, Jefté é chamado de volta pelos anciãos de Gileade. Ele argumenta com o rei de Amom com a história de Israel, faz um voto precipitado e vence. Ao voltar a Mispá, quem sai a recebê-lo dançando é sua filha única.",
+      "avatars": [
+        "jefte",
+        "filha_jefte",
+        "anciaos_israel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_11": [
+      {
+        "id": "st-jz11-1",
+        "characterId": "jefte",
+        "time": "Mispá de Gileade · Retorno da Batalha",
+        "image": "assets/media/jz_11/jz11_voto_jefte_post.jpg",
+        "mediaHint": "Jefté rasgando as roupas diante da porta de casa em Mispá, enquanto sua filha jovem, com tamborim na mão, para de dançar ao ver o rosto angustiado do pai.",
+        "ref": "Jz 11.1–40 · ONBV",
+        "caption": "Meus irmãos me expulsaram, e agora os anciãos de Gileade vieram me buscar em Tobe. Antes da batalha, fiz um voto ao Senhor que nunca deveria ter saído da minha boca."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_11": [
+      {
+        "id": "post-jz11-voto-jefte",
+        "type": "image",
+        "characterId": "jefte",
+        "time": "Mispá de Gileade · Retorno da Batalha",
+        "ref": "Jz 11.1–40 · ONBV",
+        "badge": "Juízes 11 · Guerreiro Valente · Um Voto Precipitado",
+        "image": "assets/media/jz_11/jz11_voto_jefte_post.jpg",
+        "mediaHint": "Jefté rasgando as roupas diante da porta de casa em Mispá, enquanto sua filha jovem, com tamborim na mão, para de dançar ao ver o rosto angustiado do pai.",
+        "featuredCharacters": [
+          "jefte",
+          "filha_jefte"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor entregou os amonitas nas minhas mãos. Mas quando voltei para casa, quem saiu primeiro pela porta dançando com tamborins foi "
+          },
+          {
+            "type": "mention",
+            "characterId": "filha_jefte",
+            "value": "@filha.jefte"
+          },
+          {
+            "type": "text",
+            "value": ", minha única filha. Rasguei as roupas. Fiz um "
+          },
+          {
+            "type": "term",
+            "key": "votoDeJefte",
+            "value": "voto ao Senhor"
+          },
+          {
+            "type": "text",
+            "value": " e não posso voltar atrás."
+          }
+        ],
+        "verse": {
+          "id": "jz-11-1-40",
+          "ref": "Juízes 11.1–40",
+          "book": "jz",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.11.NVI"
+        },
+        "contextNote": "Na carta ao rei de Amom (Jz 11.14–27), Jefté recapitula com precisão a rota do Êxodo de Números 20–21, mostrando que Israel não tomou terras de Amom nem de Moabe.",
+        "comments": [
+          {
+            "characterId": "filha_jefte",
+            "role": "Filha única de Jefté",
+            "text": "Meu pai, faça tudo o que prometeu ao Senhor. Só peço dois meses para andar pelas montanhas com minhas amigas e chorar a minha juventude.",
+            "replies": [
+              {
+                "characterId": "jefte",
+                "role": "Juiz de Gileade",
+                "text": "Vá, minha filha. Nenhuma vitória vale o que eu perco ao olhar para você."
+              }
+            ]
+          },
+          {
+            "characterId": "anciaos_israel",
+            "role": "Anciãos de Gileade",
+            "text": "Nós o chamamos para ser nosso chefe, e o Senhor deu a vitória. Choramos com você, Jefté."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz11-1",
+      "eraId": "jz_11",
+      "seriesTitle": "Tempo dos Juízes · Jefté de Gileade",
+      "nextLabel": "Ir para Jz 12",
+      "nextReelId": "reel-jz12-1",
+      "characterId": "jefte",
+      "videoAsset": "assets/media/jz_11/videos/jz11_voto_jefte_reel.mp4",
+      "posterAsset": "assets/media/jz_11/jz11_voto_jefte_post.jpg",
+      "mediaHint": "Jefté rasgando as roupas diante da porta de casa em Mispá, enquanto sua filha jovem, com tamborim na mão, para de dançar ao ver o rosto angustiado do pai.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Vitória sobre Amom, e uma porta que se abriu para a maior dor da minha vida.",
+      "subtitle": "“Meu pai, faça tudo que prometeu ao Senhor” — Jz 11.36",
+      "ref": "Jz 11.1–40 · ONBV",
+      "comments": []
+    }
+  ]
+}

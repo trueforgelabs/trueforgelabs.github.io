@@ -1,0 +1,373 @@
+{
+  "characters": {
+    "esau": {
+      "id": "esau",
+      "name": "Esaú",
+      "handle": "@esau.cacador",
+      "avatar": "assets/characters/esau/avatar.jpg",
+      "avatarsFrom": {
+        "gn_30": "assets/characters/esau/avatar_55.jpg"
+      },
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/esau/sheet.jpg",
+      "status": "Caçador de Edom · Gn 25–36",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_25",
+      "bio": "Primogênito ruivo e vigoroso de Isaque e Rebeca, amante do campo aberto e da caça. Impulsivo ao desprezar a primogenitura por um prato de lentilhas, mas capaz de um perdão surpreendente anos depois.",
+      "lineage": "Filho primogênito de Isaque e Rebeca · Pai dos edomitas (Gn 25–36)"
+    },
+    "jaco": {
+      "id": "jaco",
+      "name": "Jacó",
+      "handle": "@jaco",
+      "avatar": "assets/characters/jaco/avatar.jpg",
+      "avatarsFrom": {
+        "gn_30": "assets/characters/jaco/avatar_55.jpg",
+        "gn_37": "assets/characters/jaco/avatar_108.jpg",
+        "gn_42": "assets/characters/jaco/avatar_130.jpg"
+      },
+      "diedIn": "gn_49",
+      "sheetAsset": "assets/characters/jaco/sheet.jpg",
+      "status": "O que segura o calcanhar · Gn 25–50",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_25",
+      "bio": "Irmão gêmeo de Esaú, homem tranquilo das tendas mas de ambição inquieta. Ao longo de exílios, lutas e encontros com Deus, o “enganador” será transformado em Israel — pai das doze tribos.",
+      "lineage": "Filho de Isaque e Rebeca · Pai das doze tribos de Israel (Gn 25–50)"
+    },
+    "quetura": {
+      "id": "quetura",
+      "name": "Quetura",
+      "handle": "@quetura",
+      "avatar": "assets/characters/quetura/avatar.jpg",
+      "sheetAsset": "assets/characters/quetura/sheet.jpg",
+      "status": "Esposa de Abraão · Gn 25",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_25",
+      "bio": "Mulher com quem Abraão se casou após a morte de Sara. Com ele teve seis filhos, entre eles Midiã, que originaram povos do oriente.",
+      "lineage": "Concubina/esposa de Abraão · Mãe de Zinrã, Jocsã, Medã, Midiã, Isbaque e Suá (Gn 25.1–4; 1 Cr 1.32)"
+    }
+  },
+  "terms": {
+    "reunidoAoPovo": {
+      "word": "reunido ao seu povo",
+      "characterId": "isaque",
+      "question": "O que significa a expressão “foi reunido ao seu povo” na morte de Abraão?",
+      "characterAnswer": "É uma forma reverente e esperançosa de dizer que a morte não é o fim definitivo: meu pai partiu em paz aos 175 anos, em ditosa velhice, e até eu e meu irmão Ismael nos reencontramos em Macpela para honrá-lo juntos.",
+      "appNote": "A frase aparece antes mesmo do sepultamento (v. 8–9), sugerindo comunhão além da sepultura. O reencontro silencioso de Isaque e Ismael em Macpela é um momento raro de reconciliação familiar.",
+      "ref": "Gn 25.8–10 · ONBV"
+    },
+    "duasNacoes": {
+      "word": "duas nações há no teu ventre",
+      "characterId": "rebeca",
+      "question": "O que Deus revelou a Rebeca durante a gravidez dos gêmeos?",
+      "characterAnswer": "Quando os meninos lutavam tanto dentro de mim que eu já não entendia o porquê, consultei o Senhor — e Ele me anunciou que eu carregava dois povos distintos e que o mais velho serviria ao mais novo.",
+      "appNote": "Oráculo poético em Gn 25.23: Edom (descendentes de Esaú) e Israel (descendentes de Jacó). Como tantas vezes em Gênesis, Deus inverte a regra cultural da primogenitura.",
+      "ref": "Gn 25.22–23 · ONBV"
+    },
+    "primogenitura": {
+      "word": "direito de primogenitura",
+      "characterId": "jaco",
+      "question": "O que estava em jogo no direito de primogenitura?",
+      "characterAnswer": "Não era apenas uma porção dobrada da herança material: na nossa família significava assumir a liderança espiritual do clã e carregar adiante a bênção da aliança de Abraão.",
+      "appNote": "O nome “Edom” (vermelho) vem do pedido impulsivo de Esaú: “dá-me desse guisado vermelho!”. O narrador resume com dureza no v. 34: “Assim Esaú desprezou o seu direito de primogenitura.”",
+      "ref": "Gn 25.29–34 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_25",
+      "title": "Abraão Descansa · Esaú e Jacó",
+      "ref": "Gn 25.1–34",
+      "state": "playable",
+      "description": "Abraão parte em paz aos 175 anos sepultado por Isaque e Ismael juntos; nascem os gêmeos Esaú e Jacó, e a primogenitura é trocada por um prato de lentilhas.",
+      "avatars": [
+        "abraao",
+        "isaque",
+        "ismael",
+        "rebeca",
+        "esau",
+        "jaco"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_25": [
+      {
+        "id": "st-gn25-1",
+        "characterId": "isaque",
+        "time": "Macpela · Reencontro no adeus",
+        "image": "assets/media/gn_25/gn25_adeus_abraao_post.jpg",
+        "mediaHint": "Entrada da caverna de Macpela ao pôr do sol: Isaque e Ismael (aparências canônicas), já adultos maduros, lado a lado em respeito silencioso sepultando seu pai Abraão ao lado de Sara.",
+        "ref": "Gn 25.7–11 · ONBV",
+        "caption": "Nosso pai Abraão partiu em paz aos 175 anos. Eu e meu irmão Ismael nos reencontramos em Macpela para honrá-lo juntos."
+      },
+      {
+        "id": "st-gn25-2",
+        "characterId": "rebeca",
+        "time": "Tenda no Neguebe · Dois povos",
+        "image": "assets/media/gn_25/gn25_gemeos_nascimento_post.jpg",
+        "mediaHint": "Tenda acolhedora iluminada por luz suave: Rebeca (aparência canônica) segurando os gêmeos recém-nascidos Esaú (ruivo) e Jacó enquanto Isaque sorri emocionado após vinte anos de oração.",
+        "ref": "Gn 25.20–26 · ONBV",
+        "caption": "Depois de vinte anos de oração, nasceram nossos gêmeos: Esaú veio primeiro, e Jacó já saiu segurando o calcanhar do irmão!"
+      },
+      {
+        "id": "st-gn25-3",
+        "characterId": "esau",
+        "time": "Acampamento · Fome impulsiva",
+        "image": "assets/media/gn_25/gn25_lentilhas_post.jpg",
+        "mediaHint": "Fogueira ao ar livre junto às tendas: Esaú (aparência canônica, ruivo com arco e poeira da caça, exausto) estendendo a mão para a tigela fumegante de guisado vermelho de lentilhas que Jacó (aparência canônica, olhar calculista) segura.",
+        "ref": "Gn 25.29–34 · ONBV",
+        "caption": "Cheguei exausto da caça e o cheiro daquele guisado vermelho me venceu. Que me importa a primogenitura quando estou morrendo de fome?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_25": [
+      {
+        "id": "post-gn25-morte-abraao",
+        "type": "image",
+        "characterId": "isaque",
+        "time": "Hebrom · 175 anos de fé",
+        "ref": "Gn 25.1–18 · ONBV",
+        "badge": "Gênesis 25 · Parte 1/3 · Legado de Abraão",
+        "image": "assets/media/gn_25/gn25_adeus_abraao_post.jpg",
+        "mediaHint": "Cena solene em Macpela sob o céu dourado de Hebrom: Isaque e Ismael (aparências canônicas) de pé lado a lado prestando tributo silencioso no sepultamento de Abraão.",
+        "featuredCharacters": [
+          "abraao",
+          "isaque",
+          "ismael"
+        ],
+        "likes": 836,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de casar-se com Quetura e enviar presentes aos seus outros filhos para o oriente, nosso pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " morreu em ditosa velhice, aos 175 anos, e foi "
+          },
+          {
+            "type": "term",
+            "key": "reunidoAoPovo",
+            "value": "reunido ao seu povo"
+          },
+          {
+            "type": "text",
+            "value": ". Eu e "
+          },
+          {
+            "type": "mention",
+            "characterId": "ismael",
+            "value": "@ismael"
+          },
+          {
+            "type": "text",
+            "value": " — cujos doze príncipes também cumpriram a promessa de Deus — sepultamos juntos nosso pai em Macpela."
+          }
+        ],
+        "verse": {
+          "id": "gn-25-1-18",
+          "ref": "Gênesis 25.1–18",
+          "book": "gn",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.25.NVI"
+        },
+        "contextNote": "O ciclo de Abraão (Gn 11.27–25.11) se encerra em paz e fidelidade cumprida: tanto Isaque (o herdeiro da aliança) quanto Ismael (pai de doze príncipes) caminham sob a palavra que Deus prometeu.",
+        "comments": [
+          {
+            "characterId": "ismael",
+            "role": "Filho mais velho",
+            "text": "Mesmo seguindo caminhos distantes no deserto, jamais esqueci o pai que me colocou diante de Deus. Descanse em paz, meu pai.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn25-nascimento-gemeos",
+        "type": "image",
+        "characterId": "rebeca",
+        "time": "Neguebe · Oração de vinte anos",
+        "ref": "Gn 25.19–28 · ONBV",
+        "badge": "Gênesis 25 · Parte 2/3 · Esaú e Jacó",
+        "image": "assets/media/gn_25/gn25_gemeos_nascimento_post.jpg",
+        "mediaHint": "Interior luminoso da tenda: Rebeca (aparência canônica) embalando os bebês gêmeos Esaú e Jacó ao lado de Isaque (aparência canônica), enquanto a luz entra suave pela abertura da tenda.",
+        "featuredCharacters": [
+          "rebeca",
+          "isaque",
+          "esau",
+          "jaco"
+        ],
+        "likes": 698,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Durante vinte anos "
+          },
+          {
+            "type": "mention",
+            "characterId": "isaque",
+            "value": "@isaque"
+          },
+          {
+            "type": "text",
+            "value": " orou por mim, e o Senhor ouviu! Quando senti os meninos se empurrando no meu ventre, consultei o Senhor e ouvi: “"
+          },
+          {
+            "type": "term",
+            "key": "duasNacoes",
+            "value": "duas nações há no teu ventre"
+          },
+          {
+            "type": "text",
+            "value": ", e o mais velho servirá ao mais novo.” Nasceram "
+          },
+          {
+            "type": "mention",
+            "characterId": "esau",
+            "value": "@esau.cacador"
+          },
+          {
+            "type": "text",
+            "value": ", ruivo e homem do campo, e "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": ", tranquilo e apegado às tendas — mas já percebo que o favoritismo dentro de casa começa a dividir os dois."
+          }
+        ],
+        "verse": {
+          "id": "gn-25-19-28",
+          "ref": "Gênesis 25.19–28",
+          "book": "gn",
+          "chapter": 25,
+          "fromVerse": 19,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.25.NVI"
+        },
+        "contextNote": "O versículo 28 planta a semente de todo o drama familiar dos capítulos 27–33: Isaque preferia Esaú, Rebeca preferia Jacó. Em Gênesis, favoritismo parental sempre cobra um preço alto.",
+        "comments": []
+      },
+      {
+        "id": "post-gn25-prato-lentilhas",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Tendas de Isaque · O guisado vermelho",
+        "ref": "Gn 25.29–34 · ONBV",
+        "badge": "Diálogo · Parte 3/3 · A troca da primogenitura",
+        "image": "assets/media/gn_25/gn25_lentilhas_post.jpg",
+        "mediaHint": "Fogueira junto às tendas no fim da tarde: Jacó (aparência canônica) mexendo um caldeirão de guisado vermelho de lentilhas enquanto Esaú (aparência canônica, com arco nas costas e expressão faminta) negocia impaciente.",
+        "featuredCharacters": [
+          "jaco",
+          "esau"
+        ],
+        "likes": 764,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Enquanto cozinhava lentilhas, "
+          },
+          {
+            "type": "mention",
+            "characterId": "esau",
+            "value": "@esau.cacador"
+          },
+          {
+            "type": "text",
+            "value": " voltou faminto do campo e jurou passar para mim o seu "
+          },
+          {
+            "type": "term",
+            "key": "primogenitura",
+            "value": "direito de primogenitura"
+          },
+          {
+            "type": "text",
+            "value": " em troca de pão e guisado vermelho. Comeu, bebeu, levantou-se e foi embora sem olhar para trás."
+          }
+        ],
+        "verse": {
+          "id": "gn-25-29-34",
+          "ref": "Gênesis 25.29–34",
+          "book": "gn",
+          "chapter": 25,
+          "fromVerse": 29,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.25.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Nenhum dos dois irmãos sai inocente aqui: Jacó age com oportunismo frio sobre a fraqueza do irmão, e Esaú vive apenas pelo impulso imediato, desprezando o que era sagrado.",
+        "comments": [
+          {
+            "characterId": "esau",
+            "role": "Fome acima de tudo (Gn 25.29–30)",
+            "text": "Depressa, Jacó! Deixe-me comer um pouco desse guisado vermelho aí, porque voltei do campo exausto e estou morrendo de fome!",
+            "replies": [
+              {
+                "characterId": "jaco",
+                "role": "A condição oportunista (Gn 25.31, 33)",
+                "text": "Primeiro venda-me hoje o seu direito de primogenitura. E não só de boca: jure agora mesmo diante de mim!"
+              },
+              {
+                "characterId": "esau",
+                "role": "Juramento apressado (Gn 25.32–34)",
+                "text": "Estou quase morrendo de fome! De que me serve esse direito de primogenitura agora? Eu juro — passe logo esse pão e esse guisado!"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn25-1",
+      "eraId": "gn_25",
+      "seriesTitle": "Esaú e Jacó · Parte 1/2 — O Adeus a Abraão",
+      "nextLabel": "Parte 2/2 — O Prato de Lentilhas",
+      "nextReelId": "reel-gn25-2",
+      "characterId": "isaque",
+      "videoAsset": "assets/media/gn_25/videos/gn25_adeus_abraao.mp4",
+      "posterAsset": "assets/media/gn_25/gn25_adeus_abraao_post.jpg",
+      "mediaHint": "Vídeo animado: pôr do sol silencioso em Macpela enquanto Isaque e Ismael prestam a última homenagem a Abraão, fechando uma era.",
+      "durationLabel": "0:12",
+      "likes": 740,
+      "caption": "Aos 175 anos, meu pai Abraão partiu em paz — e meu irmão Ismael e eu nos reunimos em Macpela para honrá-lo.",
+      "subtitle": "“Abraão morreu em ditosa velhice e foi reunido ao seu povo.” — Gn 25.8",
+      "ref": "Gn 25.7–11 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn25-2",
+      "eraId": "gn_25",
+      "seriesTitle": "Esaú e Jacó · Parte 2/2 — Primogenitura em Jogo",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn25-1",
+      "characterId": "jaco",
+      "videoAsset": "assets/media/gn_25/videos/gn25_lentilhas.mp4",
+      "posterAsset": "assets/media/gn_25/gn25_lentilhas_post.jpg",
+      "mediaHint": "Vídeo animado: vapor subindo do caldeirão vermelho de lentilhas enquanto Esaú e Jacó selam a troca que mudará o destino de duas nações.",
+      "durationLabel": "0:12",
+      "likes": 690,
+      "caption": "Por um prato fumegante de lentilhas, meu irmão Esaú desprezou a primogenitura diante dos meus olhos.",
+      "subtitle": "“Assim Esaú desprezou o seu direito de primogenitura.” — Gn 25.34",
+      "ref": "Gn 25.29–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

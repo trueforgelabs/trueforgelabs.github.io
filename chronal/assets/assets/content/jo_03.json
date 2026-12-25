@@ -1,0 +1,107 @@
+{
+  "characters": {},
+  "terms": {
+    "malditoODia": {
+      "word": "Maldito seja o dia em que eu nasci",
+      "characterId": "jo",
+      "question": "Você amaldiçoou a Deus?",
+      "characterAnswer": "Não. Eu amaldiçoei o dia em que nasci, não o meu Criador. Eu derramei a minha dor diante dele, sem fingir que estava tudo bem.",
+      "appNote": "Jeremias usa palavras parecidas em Jr 20.14–18. O lamento de Jó abre os diálogos poéticos (Jó 3–42.6), entre o prólogo (1–2) e o epílogo (42.7–17) em prosa.",
+      "ref": "Jó 3.1–26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_03",
+      "title": "Maldito Seja o Dia",
+      "ref": "Jó 3.1–26",
+      "state": "playable",
+      "description": "Depois de sete dias de silêncio, Jó abre a boca e amaldiçoa o dia em que nasceu. Deseja nunca ter visto a luz e pergunta por que é dada vida a quem sofre. O que ele mais temia lhe aconteceu, e ele não tem paz nem descanso.",
+      "avatars": [
+        "jo",
+        "elifaz",
+        "bildade",
+        "zofar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_03": [
+      {
+        "id": "st-jo03-1",
+        "characterId": "jo",
+        "time": "Monte de Cinzas · O Fim do Silêncio",
+        "image": "assets/media/jo_03/jo03_maldito_o_dia_post.jpg",
+        "mediaHint": "Jó erguendo o rosto ferido para o céu escuro, com as mãos abertas, enquanto os três amigos o olham assustados.",
+        "ref": "Jó 3.1–26 · ONBV",
+        "caption": "Depois de sete dias calado, eu não aguentei mais e abri a boca."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_03": [
+      {
+        "id": "post-jo03-maldito-o-dia",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Monte de Cinzas · O Fim do Silêncio",
+        "ref": "Jó 3.1–26 · ONBV",
+        "badge": "Jó 3 · Uz · O Lamento de Jó",
+        "image": "assets/media/jo_03/jo03_maldito_o_dia_post.jpg",
+        "mediaHint": "Jó erguendo o rosto ferido para o céu escuro, com as mãos abertas, enquanto os três amigos o olham assustados.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "malditoODia",
+            "value": "Maldito seja o dia em que eu nasci"
+          },
+          {
+            "type": "text",
+            "value": "! Por que não morri ao nascer? Por que a luz é dada a quem sofre e a vida a quem tem a alma amargurada? O que eu tanto temia veio sobre mim. Não tenho paz, nem alívio, nem sossego."
+          }
+        ],
+        "verse": {
+          "id": "jo-03-1-26",
+          "ref": "Jó 3.1–26",
+          "book": "jo",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.3.NVI"
+        },
+        "contextNote": "Jó amaldiçoa o dia do seu nascimento, mas não amaldiçoa a Deus, como Satanás havia previsto (Jó 1.11; 2.5; 3.1).",
+        "comments": [
+          {
+            "characterId": "elifaz",
+            "role": "Amigo de Jó",
+            "text": "Será muito difícil para você ouvir algumas palavras? Mas há coisas que eu não posso deixar de lhe dizer."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo03-1",
+      "eraId": "jo_03",
+      "seriesTitle": "Jó · A Prova",
+      "nextLabel": "Ir para Jó 4",
+      "nextReelId": "reel-jo04-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_03/videos/jo03_maldito_o_dia_reel.mp4",
+      "posterAsset": "assets/media/jo_03/jo03_maldito_o_dia_post.jpg",
+      "mediaHint": "Jó erguendo o rosto ferido para o céu escuro, com as mãos abertas, enquanto os três amigos o olham assustados.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Depois de sete dias de silêncio, amaldiçoei o dia em que eu nasci.",
+      "subtitle": "“Maldito seja o dia em que eu nasci” — Jó 3.3",
+      "ref": "Jó 3.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

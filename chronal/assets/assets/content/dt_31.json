@@ -1,0 +1,149 @@
+{
+  "characters": {},
+  "terms": {
+    "forteECorajoso": {
+      "word": "sê forte e corajoso; o Senhor vai adiante de ti e não te desamparará",
+      "characterId": "josue",
+      "question": "Qual foi a sensação de ficar ao lado de Moisés aos 120 anos e receber oficialmente a missão de guiar Israel além do Jordão?",
+      "characterAnswer": "O peso nos ombros é imenso — ninguém substitui Moisés! Mas quando ele olhou para mim diante de todas as tribos e garantiu que quem atravessa primeiro não sou eu, e sim o próprio Senhor, e quando entramos na Tenda e a nuvem da glória desceu confirmando 'Eu estarei contigo', a coragem tomou conta do meu coração!",
+      "appNote": "Dt 31.9–13 registra um marco histórico de educação pública: a cada sete anos, na Festa dos Tabernáculos, a Lei inteira devia ser lida em voz alta a homens, mulheres, crianças e estrangeiros.",
+      "ref": "Dt 31.6–13, 23 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_31",
+      "title": "Sê Forte e Corajoso — A Posse de Josué",
+      "ref": "Dt 31.1–30",
+      "state": "playable",
+      "description": "Aos 120 anos, Moisés comissiona publicamente Josué ('Sê forte e corajoso!'), entrega o Livro da Lei aos levitas para leitura pública a cada sete anos, e entra com Josué na Tenda onde o Senhor aparece na coluna de nuvem e ordena ensinar o Cântico.",
+      "avatars": [
+        "moises",
+        "josue",
+        "levitas_arca",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_31": [
+      {
+        "id": "st-dt31-1",
+        "characterId": "josue",
+        "time": "Tenda do Encontro · Comissão de Liderança",
+        "image": "assets/media/dt_31/dt31_posse_josue_post.jpg",
+        "mediaHint": "Moisés de 120 anos entregando o cajado e segurando os ombros de Josué diante de todo Israel enquanto a coluna luminosa de nuvem paira sobre a entrada da Tenda do Encontro.",
+        "ref": "Dt 31.1–30 · ONBV",
+        "caption": "Ouvir Moisés — e depois o próprio Senhor na coluna de nuvem! — dizer para mim diante de todo o povo 'Sê forte e corajoso, porque Eu estarei contigo!' transformou o meu temor em firmeza!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_31": [
+      {
+        "id": "post-dt31-josue-livro-lei",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Transição & Rolo da Lei",
+        "ref": "Dt 31.1–30 · ONBV",
+        "badge": "Deuteronômio 31 · Posse de Josué & O Livro da Lei",
+        "image": "assets/media/dt_31/dt31_posse_josue_post.jpg",
+        "mediaHint": "Moisés entregando o rolo completo da Lei aos sacerdotes levitas ao lado da Arca e abençoando Josué diante da coluna de nuvem na porta da Tenda.",
+        "featuredCharacters": [
+          "moises",
+          "josue",
+          "levitas_arca",
+          "anciaos_israel"
+        ],
+        "likes": 1076,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Hoje completo cento e vinte anos e já não atravessarei este Jordão. Mas o Senhor mesmo atravessa adiante de vocês! Diante de todo Israel eu digo a você, "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": ": "
+          },
+          {
+            "type": "term",
+            "key": "forteECorajoso",
+            "value": "sê forte e corajoso; o Senhor vai adiante de ti e não te desamparará"
+          },
+          {
+            "type": "text",
+            "value": "! Escrevi esta Lei por inteiro e a entreguei aos "
+          },
+          {
+            "type": "mention",
+            "characterId": "levitas_arca",
+            "value": "@levitas.arca"
+          },
+          {
+            "type": "text",
+            "value": " e aos "
+          },
+          {
+            "type": "mention",
+            "characterId": "anciaos_israel",
+            "value": "@anciaos.israel"
+          },
+          {
+            "type": "text",
+            "value": ", para guardá-la ao lado da Arca e lê-la em voz alta a cada sete anos diante de homens, mulheres, crianças e estrangeiros! E na Tenda, da coluna de nuvem, o Senhor nos deu uma última missão: ensinar a todos um Cântico que jamais será esquecido!"
+          }
+        ],
+        "verse": {
+          "id": "dt-31-1-30",
+          "ref": "Deuteronômio 31.1–30",
+          "book": "dt",
+          "chapter": 31,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.31.NVI"
+        },
+        "contextNote": "O encorajamento tríplice de Dt 31.6, 7 e 23 ('Sê forte e corajoso') ecoa imediatamente na abertura de Josué 1.6–9.",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "Sucessor de Moisés",
+            "text": "Eu recebo esta missão em temor e obediência. Com o Senhor caminhando na frente, nenhum medo vai parar este povo!",
+            "replies": []
+          },
+          {
+            "characterId": "levitas_arca",
+            "role": "Guardiões do Santuário",
+            "text": "Guardaremos o rolo da Lei ao lado da Arca com zelo absoluto — e a cada sete anos, cada criança e estrangeiro ouvirá cada palavra em voz alta!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt31-1",
+      "eraId": "dt_31",
+      "seriesTitle": "Sê Forte e Corajoso · O Bastão Passa a Josué",
+      "nextLabel": "Ir para Dt 32",
+      "nextReelId": "reel-dt32-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_31/videos/dt31_posse_josue_reel.mp4",
+      "posterAsset": "assets/media/dt_31/dt31_posse_josue_post.jpg",
+      "mediaHint": "Coluna luminosa de nuvem pairando sobre a Tenda do Encontro enquanto Moisés passa a liderança a Josué e entrega o rolo da Lei aos levitas.",
+      "durationLabel": "0:36",
+      "likes": 1046,
+      "caption": "Cento e vinte anos de caminhada: agora o rolo da Lei repousa junto à Arca, e Josué avança com a promessa 'O Senhor vai adiante de ti!'",
+      "subtitle": "“Sê forte e corajoso; o Senhor vai adiante de ti e não te desamparará.” — Dt 31.7–8",
+      "ref": "Dt 31.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

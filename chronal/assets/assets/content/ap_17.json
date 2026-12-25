@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse17": {
+      "word": "o Cordeiro os vencerá",
+      "characterId": "joao_apostolo",
+      "question": "Quem é a mulher?",
+      "characterAnswer": "O anjo me explicou que ela representa a grande cidade que governa sobre os reis da terra. Ela parecia poderosa e rica, mas eu ouvi que o Cordeiro vence, porque ele é o Senhor dos senhores e Rei dos reis.",
+      "appNote": "As sete cabeças representam uma cidade construída sobre sete montes (17.9); muitos leitores ligaram a imagem a Roma, a cidade das sete colinas.",
+      "ref": "Ap 17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_17",
+      "title": "Rei dos Reis",
+      "ref": "Ap 17.1–18",
+      "state": "playable",
+      "description": "Um dos sete anjos leva João ao deserto e mostra uma mulher vestida de púrpura e escarlata, coberta de joias, sentada sobre uma besta vermelha de sete cabeças: a grande Babilônia, embriagada com o sangue dos mártires. O anjo explica que as sete cabeças são sete montes e sete reis, e que os dez reis guerrearão contra o Cordeiro. Mas o Cordeiro vencerá, porque ele é o Senhor dos senhores e Rei dos reis.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_17": [
+      {
+        "id": "st-ap17-1",
+        "characterId": "joao_apostolo",
+        "time": "No Deserto",
+        "image": "assets/media/ap_17/ap17_apocalipse_17_post.jpg",
+        "mediaHint": "Uma mulher em roupas de púrpura e escarlata coberta de joias, sentada sobre uma besta vermelha de sete cabeças, vista de longe num deserto.",
+        "ref": "Ap 17.1–18 · ONBV",
+        "caption": "Eu fiquei espantado com a mulher sobre a besta."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_17": [
+      {
+        "id": "post-ap17-apocalipse-17",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "No Deserto",
+        "ref": "Ap 17.1–18 · ONBV",
+        "badge": "Apocalipse 17 · O Deserto · O Cordeiro Vence",
+        "image": "assets/media/ap_17/ap17_apocalipse_17_post.jpg",
+        "mediaHint": "Uma mulher em roupas de púrpura e escarlata coberta de joias, sentada sobre uma besta vermelha de sete cabeças, vista de longe num deserto.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O anjo me mostrou a mulher sentada sobre a besta vermelha. Eu fiquei espantado, mas ele disse que os reis guerreariam contra o Cordeiro, e "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse17",
+            "value": "o Cordeiro os vencerá"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ap-17-1-18",
+          "ref": "Apocalipse 17.1–18",
+          "book": "ap",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.17.NVI"
+        },
+        "contextNote": "Os que vencem com o Cordeiro são os chamados, os escolhidos e os fiéis (17.14).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap17-1",
+      "eraId": "ap_17",
+      "seriesTitle": "Apocalipse · A Nova Jerusalém",
+      "nextLabel": "Ir para Ap 18",
+      "nextReelId": "reel-ap18-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_17/videos/ap17_apocalipse_17_reel.mp4",
+      "posterAsset": "assets/media/ap_17/ap17_apocalipse_17_post.jpg",
+      "mediaHint": "Uma mulher em roupas de púrpura e escarlata coberta de joias, sentada sobre uma besta vermelha de sete cabeças, vista de longe num deserto.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "Eu ouvi: o Cordeiro os vencerá.",
+      "subtitle": "“ele é o Senhor dos senhores, e Rei dos reis” — Ap 17.14",
+      "ref": "Ap 17.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

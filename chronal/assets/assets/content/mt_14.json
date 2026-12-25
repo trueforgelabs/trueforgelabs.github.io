@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "mateus14": {
+      "word": "Salve-me, Senhor!",
+      "characterId": "pedro",
+      "question": "Por que Pedro afundou?",
+      "characterAnswer": "Porque tirei os olhos dele e olhei o vento. Eu tive coragem de sair do barco, mas o medo foi mais rápido. A mão dele foi mais rápida ainda.",
+      "appNote": "A multiplicação dos pães é o único milagre, além da ressurreição, contado nos quatro Evangelhos (Mc 6; Lc 9; Jo 6). Herodes aqui é Herodes Antipas, filho do Herodes do nascimento de Jesus.",
+      "ref": "Mt 14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_14",
+      "title": "Andando sobre a Água",
+      "ref": "Mt 14.1–36",
+      "state": "playable",
+      "description": "Herodes manda decapitar João Batista na prisão, a pedido da filha de Herodias. Jesus se retira, mas a multidão o segue, e com cinco pães e dois peixes ele alimenta cinco mil homens. De madrugada, os discípulos veem Jesus andando sobre o mar. Pedro pede para ir até ele, anda sobre a água, olha o vento, afunda e grita: Senhor, salve-me! Jesus o segura, e eles o adoram.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "joao_batista"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_14": [
+      {
+        "id": "st-mt14-1",
+        "characterId": "pedro",
+        "time": "De Madrugada no Mar",
+        "image": "assets/media/mt_14/mt14_mateus_14_post.jpg",
+        "mediaHint": "Um pescador afundando nas ondas escuras do mar com a mão estendida, segurada pela mão firme de outro homem de pé sobre a água.",
+        "ref": "Mt 14.1–36 · ONBV",
+        "caption": "Eu andei sobre a água e afundei."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_14": [
+      {
+        "id": "post-mt14-mateus-14",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "De Madrugada no Mar",
+        "ref": "Mt 14.1–36 · ONBV",
+        "badge": "Mateus 14 · Mar da Galileia · Sou Eu",
+        "image": "assets/media/mt_14/mt14_mateus_14_post.jpg",
+        "mediaHint": "Um pescador afundando nas ondas escuras do mar com a mão estendida, segurada pela mão firme de outro homem de pé sobre a água.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu saí do barco e andei sobre a água. Mas olhei o vento, comecei a afundar e gritei: "
+          },
+          {
+            "type": "term",
+            "key": "mateus14",
+            "value": "Salve-me, Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "mt-14-1-36",
+          "ref": "Mateus 14.1–36",
+          "book": "mt",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.14.NVI"
+        },
+        "contextNote": "O capítulo termina com a primeira vez que os discípulos o chamam de Filho de Deus (14.33).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt14-1",
+      "eraId": "mt_14",
+      "seriesTitle": "Mateus · O Reino na Galileia",
+      "nextLabel": "Ir para Mt 15",
+      "nextReelId": "reel-mt15-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mt_14/videos/mt14_mateus_14_reel.mp4",
+      "posterAsset": "assets/media/mt_14/mt14_mateus_14_post.jpg",
+      "mediaHint": "Um pescador afundando nas ondas escuras do mar com a mão estendida, segurada pela mão firme de outro homem de pé sobre a água.",
+      "durationLabel": "0:36",
+      "likes": 1264,
+      "caption": "Eu gritei: Senhor, salve-me! E ele me segurou.",
+      "subtitle": "“Não tenham medo. Coragem! Sou eu!” — Mt 14.27",
+      "ref": "Mt 14.1–36 · ONBV",
+      "comments": []
+    }
+  ]
+}

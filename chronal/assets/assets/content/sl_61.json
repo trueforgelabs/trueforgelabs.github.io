@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo61": {
+      "word": "Mesmo estando tão longe, nos confins da terra, pedirei a sua ajuda",
+      "characterId": "davi",
+      "question": "O que é a rocha alta demais para você?",
+      "characterAnswer": "É o lugar seguro que eu não alcanço sozinho. Eu não tinha força para subir; por isso pedi que Deus me levasse até lá.",
+      "appNote": "O pedido pela vida do rei (61.6–7) pode refletir o tempo em que Davi estava longe de Jerusalém, talvez na revolta de Absalão.",
+      "ref": "Sl 61 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_61",
+      "title": "Desde os Confins da Terra",
+      "ref": "Sl 61.1–8",
+      "state": "playable",
+      "description": "Longe de casa, com o coração abatido, Davi clama a Deus. Pede que Deus o leve à rocha alta demais para ele. Quer morar na tenda de Deus e se abrigar sob as suas asas. Ele ora pela vida do rei e promete cantar para sempre.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_61": [
+      {
+        "id": "st-sl61-1",
+        "characterId": "davi",
+        "time": "Longe de Casa",
+        "image": "assets/media/sl_61/sl61_salmo_61_post.jpg",
+        "mediaHint": "Um homem solitário no alto de um penhasco ao entardecer, com uma grande rocha mais alta à frente, iluminada pelo sol.",
+        "ref": "Sl 61.1–8 · ONBV",
+        "caption": "Mesmo estando longe, nos confins da terra, eu clamo ao Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_61": [
+      {
+        "id": "post-sl61-salmo-61",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Longe de Casa",
+        "ref": "Sl 61.1–8 · ONBV",
+        "badge": "Salmos 61 · Salmo de Davi · A Rocha Mais Alta",
+        "image": "assets/media/sl_61/sl61_salmo_61_post.jpg",
+        "mediaHint": "Um homem solitário no alto de um penhasco ao entardecer, com uma grande rocha mais alta à frente, iluminada pelo sol.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1157,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo61",
+            "value": "Mesmo estando tão longe, nos confins da terra, pedirei a sua ajuda"
+          },
+          {
+            "type": "text",
+            "value": ", com o coração abatido. Leve-me à rocha que é alta demais para mim. O Senhor é o meu refúgio, uma torre forte contra o inimigo. Quero viver para sempre na sua tenda."
+          }
+        ],
+        "verse": {
+          "id": "sl-61-1-8",
+          "ref": "Salmos 61.1–8",
+          "book": "sl",
+          "chapter": 61,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.61.NVI"
+        },
+        "contextNote": "O salmo termina com a promessa de cumprir votos todos os dias (Sl 61.8).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl61-1",
+      "eraId": "sl_61",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 62",
+      "nextReelId": "reel-sl62-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_61/videos/sl61_salmo_61_reel.mp4",
+      "posterAsset": "assets/media/sl_61/sl61_salmo_61_post.jpg",
+      "mediaHint": "Um homem solitário no alto de um penhasco ao entardecer, com uma grande rocha mais alta à frente, iluminada pelo sol.",
+      "durationLabel": "0:35",
+      "likes": 791,
+      "caption": "Dos confins da terra eu clamo: leve-me à rocha que eu não alcanço.",
+      "subtitle": "“Mesmo estando tão longe, nos confins da terra, pedirei a sua ajuda” — Sl 61.2",
+      "ref": "Sl 61.1–8 · ONBV",
+      "comments": []
+    }
+  ]
+}

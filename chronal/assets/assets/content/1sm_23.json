@@ -1,0 +1,120 @@
+{
+  "characters": {},
+  "terms": {
+    "aliancaHoresa": {
+      "word": "aliança",
+      "characterId": "jonatas",
+      "question": "O que você ganhava ao fortalecer quem tomaria o seu lugar no trono?",
+      "characterAnswer": "Nada que meu pai entenderia! Eu não queria um trono que Deus não me deu. Queria ver meu amigo firme no Senhor. Fui até ele no deserto para lembrá-lo de que a mão de Deus estava sobre ele.",
+      "appNote": "1 Sm 23.16 resume o ministério de Jônatas: ele 'fortaleceu a confiança que Davi tinha em Deus'. É o último encontro registrado dos dois.",
+      "ref": "1 Sm 23.16–18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_23",
+      "title": "Queila e o Encontro em Horesa",
+      "ref": "1 Sm 23.1–29",
+      "state": "playable",
+      "description": "Davi consulta o Senhor e livra Queila dos filisteus, mas os moradores o entregariam a Saul. Ele foge para o deserto de Zife. Jônatas vai encontrá-lo em Horesa e fortalece sua confiança em Deus. Quando Saul está prestes a cercá-lo, chega a notícia de uma invasão filisteia.",
+      "avatars": [
+        "davi",
+        "jonatas",
+        "saul"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_23": [
+      {
+        "id": "st-1sm23-1",
+        "characterId": "jonatas",
+        "time": "Horesa · Deserto de Zife",
+        "image": "assets/media/1sm_23/1sm23_queila_horesa_post.jpg",
+        "mediaHint": "Jônatas e Davi sentados lado a lado numa floresta seca do deserto de Zife, com Jônatas segurando o ombro do amigo e apontando para o céu.",
+        "ref": "1 Sm 23.1–29 · ONBV",
+        "caption": "Saí escondido do acampamento do meu pai e encontrei Davi em Horesa. Ele estava cansado de fugir."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_23": [
+      {
+        "id": "post-1sm23-queila-horesa",
+        "type": "image",
+        "characterId": "jonatas",
+        "time": "Horesa · Deserto de Zife",
+        "ref": "1 Sm 23.1–29 · ONBV",
+        "badge": "1 Samuel 23 · Horesa · Força em Deus",
+        "image": "assets/media/1sm_23/1sm23_queila_horesa_post.jpg",
+        "mediaHint": "Jônatas e Davi sentados lado a lado numa floresta seca do deserto de Zife, com Jônatas segurando o ombro do amigo e apontando para o céu.",
+        "featuredCharacters": [
+          "jonatas",
+          "davi"
+        ],
+        "likes": 951,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Disse a "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": ": não tenha medo! Meu pai não vai encontrar você. Você será rei sobre Israel, e eu serei o seu segundo — e meu pai sabe disso. Renovamos a nossa "
+          },
+          {
+            "type": "term",
+            "key": "aliancaHoresa",
+            "value": "aliança"
+          },
+          {
+            "type": "text",
+            "value": " diante do Senhor. Foi a última vez que nos abraçamos."
+          }
+        ],
+        "verse": {
+          "id": "1sm-23-1-29",
+          "ref": "1 Samuel 23.1–29",
+          "book": "1sm",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.23.NVI"
+        },
+        "contextNote": "Os zifeus traem Davi duas vezes (1 Sm 23.19; 26.1). O lugar onde Saul desiste da perseguição recebe o nome de 'Rocha da Separação' (23.28).",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Fugitivo em Zife",
+            "text": "Eu consultei o Senhor antes de salvar Queila, e Ele respondeu. Mas em Horesa foi você quem Ele enviou para me sustentar."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm23-1",
+      "eraId": "1sm_23",
+      "seriesTitle": "1 Samuel · Davi Fugitivo",
+      "nextLabel": "Ir para 1 Sm 24",
+      "nextReelId": "reel-1sm24-1",
+      "characterId": "jonatas",
+      "videoAsset": "assets/media/1sm_23/videos/1sm23_queila_horesa_reel.mp4",
+      "posterAsset": "assets/media/1sm_23/1sm23_queila_horesa_post.jpg",
+      "mediaHint": "Jônatas e Davi sentados lado a lado numa floresta seca do deserto de Zife, com Jônatas segurando o ombro do amigo e apontando para o céu.",
+      "durationLabel": "0:37",
+      "likes": 1033,
+      "caption": "Fui até o deserto lembrar ao meu amigo: você será rei, e o Senhor está com você.",
+      "subtitle": "“fortaleceu a confiança que Davi tinha em Deus” — 1 Sm 23.16",
+      "ref": "1 Sm 23.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

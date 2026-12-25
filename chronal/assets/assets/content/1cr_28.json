@@ -1,0 +1,119 @@
+{
+  "characters": {},
+  "terms": {
+    "plantaDoTemplo": {
+      "word": "cada parte me foi dada por escrito da mão do Senhor",
+      "characterId": "davi",
+      "question": "De onde veio a planta do templo?",
+      "characterAnswer": "Não foi invenção minha. Tudo o que o Espírito pôs no meu coração eu escrevi: os pátios, as salas, os depósitos e o peso do ouro de cada utensílio. Assim como Moisés recebeu o modelo do Tabernáculo, eu recebi o do templo.",
+      "appNote": "Moisés recebeu o modelo do Tabernáculo no monte (Êx 25.9, 40). A promessa 'ele não o deixará nem o abandonará' (1 Cr 28.20) retoma Dt 31.6 e Js 1.5.",
+      "ref": "1 Cr 28.11–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_28",
+      "title": "A Planta do Templo",
+      "ref": "1 Cr 28.1–21",
+      "state": "playable",
+      "description": "Davi reúne em Jerusalém todos os líderes de Israel e anuncia que Deus escolheu Salomão para construir o templo. Ele aconselha Salomão a conhecer o Deus de seu pai e servi-lo de coração. Davi entrega a Salomão a planta do templo, dos pátios e dos utensílios, tudo o que o Espírito tinha posto em seu coração.",
+      "avatars": [
+        "davi",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_28": [
+      {
+        "id": "st-1cr28-1",
+        "characterId": "davi",
+        "time": "Assembleia em Jerusalém · A Planta Entregue",
+        "image": "assets/media/1cr_28/1cr28_planta_do_templo_post.jpg",
+        "mediaHint": "O rei Davi idoso de pé entregando a Salomão rolos com a planta do templo diante de uma assembleia de líderes, com desenhos de pátios, salas e do santuário.",
+        "ref": "1 Cr 28.1–21 · ONBV",
+        "caption": "Reuni os líderes de Israel e me levantei: meus irmãos e meu povo, ouçam-me!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_28": [
+      {
+        "id": "post-1cr28-planta-do-templo",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Assembleia em Jerusalém · A Planta Entregue",
+        "ref": "1 Cr 28.1–21 · ONBV",
+        "badge": "1 Crônicas 28 · Jerusalém · Seja Forte e Faça o Trabalho",
+        "image": "assets/media/1cr_28/1cr28_planta_do_templo_post.jpg",
+        "mediaHint": "O rei Davi idoso de pé entregando a Salomão rolos com a planta do templo diante de uma assembleia de líderes, com desenhos de pátios, salas e do santuário.",
+        "featuredCharacters": [
+          "davi",
+          "salomao"
+        ],
+        "likes": 1136,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "E você, "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": ", meu filho: conheça o Deus de seu pai e sirva-o de todo o coração, porque o Senhor vê todos os corações. Entreguei a ele a planta do templo: "
+          },
+          {
+            "type": "term",
+            "key": "plantaDoTemplo",
+            "value": "cada parte me foi dada por escrito da mão do Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". Seja forte e corajoso, e faça o trabalho! O Senhor não o deixará."
+          }
+        ],
+        "verse": {
+          "id": "1cr-28-1-21",
+          "ref": "1 Crônicas 28.1–21",
+          "book": "1cr",
+          "chapter": 28,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.28.NVI"
+        },
+        "contextNote": "Davi lembra que Deus escolheu Judá, a família de Jessé e, dentre os filhos dele, Salomão (1 Cr 28.4–5).",
+        "comments": [
+          {
+            "characterId": "salomao",
+            "role": "Filho de Davi",
+            "text": "Recebi do meu pai a planta e o encargo. O Senhor, o Deus dele, está comigo."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr28-1",
+      "eraId": "1cr_28",
+      "seriesTitle": "1 Crônicas · O Lugar do Templo",
+      "nextLabel": "Ir para 1 Cr 29",
+      "nextReelId": "reel-1cr29-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1cr_28/videos/1cr28_planta_do_templo_reel.mp4",
+      "posterAsset": "assets/media/1cr_28/1cr28_planta_do_templo_post.jpg",
+      "mediaHint": "O rei Davi idoso de pé entregando a Salomão rolos com a planta do templo diante de uma assembleia de líderes, com desenhos de pátios, salas e do santuário.",
+      "durationLabel": "0:34",
+      "likes": 1238,
+      "caption": "Recebi a planta da mão do Senhor e a entreguei ao meu filho.",
+      "subtitle": "“Seja forte e corajoso e faça o trabalho!” — 1 Cr 28.20",
+      "ref": "1 Cr 28.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

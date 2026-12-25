@@ -1,0 +1,133 @@
+{
+  "characters": {},
+  "terms": {
+    "levitasPrimogenitos": {
+      "word": "levitas em lugar dos primogênitos",
+      "characterId": "eleazar",
+      "question": "Por que Deus trocou os primogênitos de todas as tribos pela tribo de Levi?",
+      "characterAnswer": "Na noite da Páscoa no Egito, o Senhor poupou cada primogênito das nossas casas e declarou que eles lhe pertenciam. Em vez de tirar o filho mais velho de cada família de Israel, Ele tomou a nossa tribo de Levi inteira para servir dia e noite no Tabernáculo em nome de todo o povo!",
+      "appNote": "Os 22.000 levitas (contados a partir de um mês de idade) substituíram 22.273 primogênitos israelitas; os 273 excedentes foram resgatados por cinco siclos de prata cada, entregues a Arão e seus filhos.",
+      "ref": "Nm 3.11–51 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_03",
+      "title": "Os Levitas e o Resgate dos Primogênitos",
+      "ref": "Nm 3.1–51",
+      "state": "playable",
+      "description": "Eleazar e Itamar lideram o sacerdócio ao lado de Arão, e os clãs de Gérson, Coate e Merari assumem o lugar de todos os primogênitos poupados na Páscoa do Egito.",
+      "avatars": [
+        "arao",
+        "eleazar",
+        "itamar",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_03": [
+      {
+        "id": "st-nm03-1",
+        "characterId": "eleazar",
+        "time": "Pátio do Tabernáculo · Clãs Levíticos",
+        "image": "assets/media/nm_03/nm03_levitas_guardioes_post.jpg",
+        "mediaHint": "Eleazar e Itamar organizando os clãs levitas de Gérson, Coate e Merari ao redor das cortinas, tábuas e utensílios do Tabernáculo.",
+        "ref": "Nm 3.14–39 · ONBV",
+        "caption": "Gérson zela pelas cortinas, Coate pelos objetos santos e Merari pelas colunas e bases — cada família tem um papel precioso na casa do Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_03": [
+      {
+        "id": "post-nm03-levitas-resgate",
+        "type": "image",
+        "characterId": "eleazar",
+        "time": "Tenda do Encontro · Serviço Sagrado",
+        "ref": "Nm 3.1–51 · ONBV",
+        "badge": "Números 3 · Capítulo completo · Vocação de Levi",
+        "image": "assets/media/nm_03/nm03_levitas_guardioes_post.jpg",
+        "mediaHint": "Cena luminosa dos levitas acampados nos quatro lados imediatos do Tabernáculo enquanto Arão, Eleazar e Itamar abençoam os chefes de Gérson, Coate e Merari.",
+        "featuredCharacters": [
+          "eleazar",
+          "itamar",
+          "arao",
+          "moises"
+        ],
+        "likes": 672,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Com o peso ainda vivo da perda dos meus irmãos mais velhos, eu e "
+          },
+          {
+            "type": "mention",
+            "characterId": "itamar",
+            "value": "@itamar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " servimos ao lado do nosso pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ". Hoje o Senhor recebeu os "
+          },
+          {
+            "type": "term",
+            "key": "levitasPrimogenitos",
+            "value": "levitas em lugar dos primogênitos"
+          },
+          {
+            "type": "text",
+            "value": " de todo Israel: 22.000 homens e meninos de Gérson, Coate e Merari dedicados a guardar o santuário!"
+          }
+        ],
+        "verse": {
+          "id": "nm-3-1-51",
+          "ref": "Números 3.1–51",
+          "book": "nm",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 51,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.3.NVI"
+        },
+        "contextNote": "Os clãs levíticos formavam um anel protetor interno entre o Tabernáculo e as doze tribos, assegurando reverência contínua.",
+        "comments": [
+          {
+            "characterId": "itamar",
+            "role": "Sacerdote · Filho de Arão",
+            "text": "Cada corda, estaca e cortina conta. Servir nos bastidores do santuário é cuidar do encontro de toda uma nação com Deus.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm03-1",
+      "eraId": "nm_03",
+      "seriesTitle": "Números 3 · Guardiões do Santuário",
+      "nextLabel": "Próximo: Como Transportar o Sagrado no Deserto",
+      "nextReelId": "reel-nm04-1",
+      "characterId": "eleazar",
+      "videoAsset": "assets/media/nm_03/videos/nm03_levitas_reel.mp4",
+      "posterAsset": "assets/media/nm_03/nm03_levitas_guardioes_post.jpg",
+      "mediaHint": "Transição 2D suave mostrando os três clãs levíticos assumindo seus postos ao redor da Tenda iluminada.",
+      "durationLabel": "0:28",
+      "likes": 625,
+      "caption": "De Gérson a Merari, recebemos o privilégio de servir no lugar dos primogênitos de todo Israel ao redor da Tenda do Encontro.",
+      "subtitle": "“Os levitas serão meus; eu sou o Senhor.” — Nm 3.45",
+      "ref": "Nm 3.1–51 · ONBV",
+      "comments": []
+    }
+  ]
+}

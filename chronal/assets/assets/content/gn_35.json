@@ -1,0 +1,295 @@
+{
+  "characters": {
+    "benjamim": {
+      "id": "benjamim",
+      "name": "Benjamim",
+      "handle": "@benjamim",
+      "avatar": "assets/characters/benjamim/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/benjamim/sheet.jpg",
+      "status": "Filho caçula de Israel · Gn 35; 42–45",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_35",
+      "bio": "Décimo segundo e último filho de Jacó, nascido no caminho de Belém no momento em que sua mãe Raquel faleceu. Seu nome — escolhido pelo pai — significa “filho da minha mão direita”.",
+      "lineage": "Filho caçula de Jacó e Raquel · Irmão de José (Gn 35.16–20; 42–45)"
+    }
+  },
+  "terms": {
+    "enterrarIdolos": {
+      "word": "enterrou sob o carvalho em Siquém",
+      "characterId": "jaco",
+      "question": "Por que Jacó mandou toda a família entregar os ídolos antes de subir a Betel?",
+      "characterAnswer": "Porque não podíamos subir à Casa de Deus carregando deuses estrangeiros de Harã e do saque de Siquém! Antes de construir o altar em Betel, purificamos nossas tendas, trocamos de roupas e enterramos todo ídolo debaixo do carvalho.",
+      "appNote": "A purificação em Gn 35.2–4 marca uma verdadeira renovação espiritual da casa de Jacó — e Deus responde espalhando um temor protetor sobre todas as cidades vizinhas durante a viagem (v. 5).",
+      "ref": "Gn 35.2–5 · ONBV"
+    },
+    "benoniBenjamim": {
+      "word": "Benoni… Benjamim",
+      "characterId": "jaco",
+      "question": "Por que Jacó mudou o nome que Raquel deu ao bebê morrendo?",
+      "characterAnswer": "No último suspiro de um parto doloroso, minha amada Raquel o chamou de “Benoni” — “Filho da minha tristeza”. Com o coração partido, mas recusando que o menino carregasse a culpa da dor pela vida toda, eu o chamei de “Benjamim” — “Filho da minha mão direita”, filho de honra e consolo.",
+      "appNote": "Raquel foi sepultada na estrada para Efrata — isto é, Belém! Séculos depois, o profeta Jeremias e o Evangelho de Mateus recordariam o “choro de Raquel” em Belém.",
+      "ref": "Gn 35.16–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_35",
+      "title": "Retorno a Betel · Benjamim, Raquel e Isaque",
+      "ref": "Gn 35.1–29",
+      "state": "playable",
+      "description": "Jacó purifica sua casa e retorna a Betel para cumprir seu voto; nascem as doze tribos completas com Benjamim, em meio às despedidas de Raquel e de Isaque.",
+      "avatars": [
+        "jaco",
+        "raquel",
+        "benjamim",
+        "isaque",
+        "esau"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_35": [
+      {
+        "id": "st-gn35-1",
+        "characterId": "jaco",
+        "time": "Betel · Voto cumprido",
+        "image": "assets/media/gn_35/gn35_retorno_betel_post.jpg",
+        "mediaHint": "Colina luminosa de Betel: Jacó/Israel (aparência canônica) erguendo o altar El-Betel e derramando azeite e oferta sobre a coluna de pedra diante de toda a sua família purificada com vestes limpas.",
+        "ref": "Gn 35.1–15 · ONBV",
+        "caption": "Enterramos todos os ídolos em Siquém, subimos a Betel e Deus voltou a confirmar minha promessa: “Seu nome é Israel; uma nação e uma comunidade de nações virão de você.”"
+      },
+      {
+        "id": "st-gn35-2",
+        "characterId": "jaco",
+        "time": "Caminho de Belém · Luto e vida",
+        "image": "assets/media/gn_35/gn35_raquel_benjamim_post.jpg",
+        "mediaHint": "Entardecer comovente na estrada de Belém: Jacó (aparência canônica) segurando ternamente o recém-nascido Benjamim diante da coluna de pedra erguida sobre o túmulo de Raquel, sob céu violeta e dourado.",
+        "ref": "Gn 35.16–20 · ONBV",
+        "caption": "No caminho de Belém perdi o grande amor da minha vida, Raquel — mas ela me deixou Benjamim, o filho da minha mão direita."
+      },
+      {
+        "id": "st-gn35-3",
+        "characterId": "esau",
+        "time": "Hebrom · Adeus ao pai Isaque",
+        "image": "assets/media/gn_35/gn35_adeus_isaque_post.jpg",
+        "mediaHint": "Entrada de pedra em Hebrom/Manre: Esaú e Jacó (aparências canônicas), ambos mais maduros e reconciliados, lado a lado em respeito silencioso sepultando seu pai Isaque aos 180 anos.",
+        "ref": "Gn 35.27–29 · ONBV",
+        "caption": "Nosso pai Isaque descansou aos 180 anos, cheio de dias. Assim como ele fez com Ismael por Abraão, eu e Jacó o sepultamos juntos em paz."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_35": [
+      {
+        "id": "post-gn35-purificacao-betel",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Siquém → Betel · Renovação da aliança",
+        "ref": "Gn 35.1–15 · ONBV",
+        "badge": "Gênesis 35 · Parte 1/3 · De volta a Betel",
+        "image": "assets/media/gn_35/gn35_retorno_betel_post.jpg",
+        "mediaHint": "Colina de Betel sob céu aberto e claro: Jacó/Israel (aparência canônica) de braços erguidos em adoração junto ao altar El-Betel enquanto toda a sua família renovada o acompanha em paz.",
+        "featuredCharacters": [
+          "jaco"
+        ],
+        "likes": 768,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em meio à crise de Siquém, Deus me chamou de volta a "
+          },
+          {
+            "type": "term",
+            "key": "betel",
+            "value": "Betel"
+          },
+          {
+            "type": "text",
+            "value": ". Pedi à minha família que entregasse todos os ídolos estrangeiros, os "
+          },
+          {
+            "type": "term",
+            "key": "enterrarIdolos",
+            "value": "enterrou sob o carvalho em Siquém"
+          },
+          {
+            "type": "text",
+            "value": ", e Deus nos guardou pelo caminho! Em Betel ergui o altar El-Betel e ouvi de novo o "
+          },
+          {
+            "type": "term",
+            "key": "elShaddai",
+            "value": "Deus Todo-Poderoso"
+          },
+          {
+            "type": "text",
+            "value": " confirmar meu novo nome: Israel."
+          }
+        ],
+        "verse": {
+          "id": "gn-35-1-15",
+          "ref": "Gênesis 35.1–15",
+          "book": "gn",
+          "chapter": 35,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.35.NVI"
+        },
+        "contextNote": "O voto feito vinte anos antes em Gn 28 enfim é cumprido por completo! Até a fiel Débora, ama de Rebeca que viera com ela de Harã em Gn 24, recebe menção honrosa sob o “Carvalho do Pranto” (v. 8).",
+        "comments": []
+      },
+      {
+        "id": "post-gn35-raquel-benjamim",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Estrada de Belém · Luto e nascimento",
+        "ref": "Gn 35.16–22 · ONBV",
+        "badge": "Gênesis 35 · Parte 2/3 · Raquel e Benjamim",
+        "image": "assets/media/gn_35/gn35_raquel_benjamim_post.jpg",
+        "mediaHint": "Estrada suave entre colinas rumo a Belém ao entardecer dourado: Jacó (aparência canônica, com lágrimas nos olhos) segurando com ternura o recém-nascido Benjamim junto à coluna memorial do túmulo de Raquel.",
+        "featuredCharacters": [
+          "jaco",
+          "raquel",
+          "benjamim"
+        ],
+        "likes": 912,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A pouca distância de Efrata — Belém — "
+          },
+          {
+            "type": "mention",
+            "characterId": "raquel",
+            "value": "@raquel"
+          },
+          {
+            "type": "text",
+            "value": " entrou em trabalho de parto difícil. Ao ver que tinha mais um filho — resposta à sua oração quando nasceu "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " — ela partiu chamando-o de "
+          },
+          {
+            "type": "term",
+            "key": "benoniBenjamim",
+            "value": "Benoni… Benjamim"
+          },
+          {
+            "type": "text",
+            "value": ". Sepultei meu grande amor no caminho de Belém e ergui uma coluna sobre sua sepultura."
+          }
+        ],
+        "verse": {
+          "id": "gn-35-16-22",
+          "ref": "Gênesis 35.16–22",
+          "book": "gn",
+          "chapter": 35,
+          "fromVerse": 16,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.35.NVI"
+        },
+        "contextNote": "Com o nascimento de Benjamim completam-se os doze filhos de Israel (v. 22–26). A perda de Raquel explica o apego imenso — e quase protetor demais — que Jacó terá por José e Benjamim nos capítulos 37–45.",
+        "comments": []
+      },
+      {
+        "id": "post-gn35-doze-filhos-isaque",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Manre (Hebrom) · Fim de uma geração",
+        "ref": "Gn 35.23–29 · ONBV",
+        "badge": "Gênesis 35 · Parte 3/3 · As doze tribos e Isaque",
+        "image": "assets/media/gn_35/gn35_adeus_isaque_post.jpg",
+        "mediaHint": "Carvalhos de Manre em Hebrom sob céu dourado sereno: Jacó e Esaú (aparências canônicas) reunidos em paz com os doze filhos de Israel ao fundo durante a despedida de Isaque aos 180 anos.",
+        "featuredCharacters": [
+          "isaque",
+          "jaco",
+          "esau",
+          "benjamim"
+        ],
+        "likes": 642,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Estão completos os doze filhos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " (Rúben, Simeão, Levi, Judá, Issacar, Zebulom, José, "
+          },
+          {
+            "type": "mention",
+            "characterId": "benjamim",
+            "value": "@benjamim"
+          },
+          {
+            "type": "text",
+            "value": ", Dã, Naftali, Gade e Aser). Chegando a Hebrom, "
+          },
+          {
+            "type": "mention",
+            "characterId": "isaque",
+            "value": "@isaque"
+          },
+          {
+            "type": "text",
+            "value": " descansou aos 180 anos — e seus filhos "
+          },
+          {
+            "type": "mention",
+            "characterId": "esau",
+            "value": "@esau.cacador"
+          },
+          {
+            "type": "text",
+            "value": " e Jacó o sepultaram juntos em paz."
+          }
+        ],
+        "verse": {
+          "id": "gn-35-23-29",
+          "ref": "Gênesis 35.23–29",
+          "book": "gn",
+          "chapter": 35,
+          "fromVerse": 23,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.35.NVI"
+        },
+        "contextNote": "Repare na simetria com Gn 25.9: Isaque e Ismael sepultaram Abraão juntos; agora Esaú e Jacó sepultam Isaque juntos. A paz entre os irmãos permaneceu firme até o fim.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn35-1",
+      "eraId": "gn_35",
+      "seriesTitle": "Retorno a Betel · Renovação e Despedidas",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn35-1",
+      "characterId": "jaco",
+      "videoAsset": "assets/media/gn_35/videos/gn35_retorno_betel.mp4",
+      "posterAsset": "assets/media/gn_35/gn35_retorno_betel_post.jpg",
+      "mediaHint": "Vídeo animado: luz da manhã sobre o altar de Betel seguido pela silhueta terna de Jacó com o pequeno Benjamim junto à estrada de Belém.",
+      "durationLabel": "0:12",
+      "likes": 790,
+      "caption": "Em Betel cumpri meu voto de vinte anos; na estrada de Belém segurei Benjamim nos braços enquanto me despedia da minha amada Raquel.",
+      "subtitle": "“Teu nome será Israel; uma nação e reis procederão de ti.” — Gn 35.10–11",
+      "ref": "Gn 35.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

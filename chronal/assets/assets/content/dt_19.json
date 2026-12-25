@@ -1,0 +1,112 @@
+{
+  "characters": {},
+  "terms": {
+    "estradaRefugio": {
+      "word": "prepararás o caminho e dividirás o território em três regiões",
+      "characterId": "anciaos_israel",
+      "question": "Por que Moisés se preocupou até com a largura e a conservação das estradas até as cidades de refúgio?",
+      "characterAnswer": "Porque justiça que chega tarde demais não salva ninguém! Se um machado escapar do cabo enquanto dois vizinhos cortam lenha na mata e acontecer uma tragédia sem ódio nem intenção, o caminho até o refúgio precisa ser acessível de qualquer ponto da terra — assim não se derrama sangue inocente em Israel!",
+      "appNote": "A regra de Dt 19.15 ('pela boca de duas ou três testemunhas se estabelecerá o fato') e a pena de reciprocidade para falso testemunho (Dt 19.18–21) fundaram princípios duradouros de processo legal justo.",
+      "ref": "Dt 19.2–6, 14–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_19",
+      "title": "Cidades de Refúgio e Verdade no Tribunal",
+      "ref": "Dt 19.1–21",
+      "state": "playable",
+      "description": "Moisés determina caminhos bem preparados até as cidades de refúgio para proteger quem matou sem intenção, proíbe mover marcos de fronteira e impõe rigor ético contra testemunhas falsas.",
+      "avatars": [
+        "moises",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_19": [
+      {
+        "id": "st-dt19-1",
+        "characterId": "anciaos_israel",
+        "time": "Caminhos de Canaã · Proteção ao Inocente",
+        "image": "assets/media/dt_19/dt19_refugio_marcos_post.jpg",
+        "mediaHint": "Estrada larga e sinalizada em meio às colinas de Canaã conduzindo às portas abertas de uma cidade de refúgio, com pedras de marco territorial firmes ao longo dos campos.",
+        "ref": "Dt 19.1–21 · ONBV",
+        "caption": "Os caminhos até as cidades de refúgio precisam ser claros e bem cuidados — para que nenhum inocente perca a vida por acidente, e nenhuma mentira prevaleça no tribunal!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_19": [
+      {
+        "id": "post-dt19-refugio-testemunhas",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Direito Penal & Civil",
+        "ref": "Dt 19.1–21 · ONBV",
+        "badge": "Deuteronômio 19 · Refúgio, Marcos & Testemunhas",
+        "image": "assets/media/dt_19/dt19_refugio_marcos_post.jpg",
+        "mediaHint": "Portas abertas de uma cidade de refúgio nas montanhas com estrada bem pavimentada e juízes examinando cuidadosamente duas testemunhas diante dos anciãos.",
+        "featuredCharacters": [
+          "moises",
+          "anciaos_israel"
+        ],
+        "likes": 786,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Para que sangue inocente jamais seja derramado na terra que o Senhor lhes dá, separem cidades de refúgio: "
+          },
+          {
+            "type": "term",
+            "key": "estradaRefugio",
+            "value": "prepararás o caminho e dividirás o território em três regiões"
+          },
+          {
+            "type": "text",
+            "value": ", protegendo quem feriu sem intenção, mas sem acobertar o assassino premeditado. Jamais removam o marco de pedra da terra do seu vizinho! E no tribunal, uma só testemunha não basta contra ninguém — se alguém levantar falso testemunho malicioso, receberá exatamente o que tramou contra o irmão!"
+          }
+        ],
+        "verse": {
+          "id": "dt-19-1-21",
+          "ref": "Deuteronômio 19.1–21",
+          "book": "dt",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.19.NVI"
+        },
+        "contextNote": "O princípio 'olho por olho' em Dt 19.21 era um teto de proporcionalidade judicial aplicada pelos tribunais — jamais licença para vingança privada desmedida.",
+        "comments": [
+          {
+            "characterId": "anciaos_israel",
+            "role": "Juízes das tribos",
+            "text": "Proteger quem agiu sem dolo, respeitar o limite da terra do vizinho e punir a mentira no tribunal: é assim que a paz mora nas nossas vilas.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt19-1",
+      "eraId": "dt_19",
+      "seriesTitle": "Justiça que Protege · Caminhos de Refúgio",
+      "nextLabel": "Ir para Dt 20",
+      "nextReelId": "reel-dt20-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_19/videos/dt19_refugio_reel.mp4",
+      "posterAsset": "assets/media/dt_19/dt19_refugio_marcos_post.jpg",
+      "mediaHint": "Estrada iluminada pelo sol matinal atravessando colinas até as portas abertas de uma cidade de refúgio.",
+      "durationLabel": "0:27",
+      "likes": 760,
+      "caption": "Estradas abertas para o inocente, respeito às fronteiras do vizinho e verdade acima de tudo nos tribunais!",
+      "subtitle": "“Somente pelo depoimento de duas ou três testemunhas se confirmará o fato.” — Dt 19.15",
+      "ref": "Dt 19.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

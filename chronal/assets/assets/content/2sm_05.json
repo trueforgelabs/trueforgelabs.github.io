@@ -1,0 +1,126 @@
+{
+  "characters": {},
+  "terms": {
+    "fortalezaDeSiao": {
+      "word": "fortaleza de Sião",
+      "characterId": "davi",
+      "question": "Por que escolher Jerusalém como capital?",
+      "characterAnswer": "Porque ficava na fronteira entre Judá e Benjamim, sem pertencer a nenhuma tribo, e era forte sobre o monte. Ninguém de Israel a tinha conquistado desde Josué. Ali eu poderia reinar sobre todas as tribos sem favorecer a minha.",
+      "appNote": "Davi reinou 40 anos: 7 e meio em Hebrom e 33 em Jerusalém (2 Sm 5.4–5). 'Sião' passou a designar a cidade inteira e, nos Salmos e profetas, o lugar da presença de Deus.",
+      "ref": "2 Sm 5.6–9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_05",
+      "title": "A Cidade de Davi",
+      "ref": "2 Sm 5.1–25",
+      "state": "playable",
+      "description": "Todas as tribos vão a Hebrom e ungem Davi rei sobre Israel. Davi conquista a fortaleza de Sião dos jebuseus e a chama de Cidade de Davi. Hirão, rei de Tiro, envia cedros e artesãos, e Davi derrota os filisteus no vale de Refaim.",
+      "avatars": [
+        "davi",
+        "joabe",
+        "anciaos_israel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_05": [
+      {
+        "id": "st-2sm05-1",
+        "characterId": "davi",
+        "time": "Fortaleza de Sião · Jerusalém",
+        "image": "assets/media/2sm_05/2sm05_cidade_davi_post.jpg",
+        "mediaHint": "Davi de pé nas muralhas recém-conquistadas da fortaleza de Sião, olhando para as colinas de Jerusalém, enquanto trabalhadores de Tiro descarregam toras de cedro.",
+        "ref": "2 Sm 5.1–25 · ONBV",
+        "caption": "Os anciãos de todas as tribos vieram a Hebrom e disseram: somos do seu sangue! Fizemos aliança diante do Senhor e eles me ungiram rei de Israel."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_05": [
+      {
+        "id": "post-2sm05-cidade-davi",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Fortaleza de Sião · Jerusalém",
+        "ref": "2 Sm 5.1–25 · ONBV",
+        "badge": "2 Samuel 5 · Jerusalém · Rei de Todo Israel",
+        "image": "assets/media/2sm_05/2sm05_cidade_davi_post.jpg",
+        "mediaHint": "Davi de pé nas muralhas recém-conquistadas da fortaleza de Sião, olhando para as colinas de Jerusalém, enquanto trabalhadores de Tiro descarregam toras de cedro.",
+        "featuredCharacters": [
+          "davi",
+          "anciaos_israel",
+          "joabe"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os jebuseus zombaram: nem cegos e aleijados deixariam você entrar! Mas subimos pelo canal de água e tomamos a "
+          },
+          {
+            "type": "term",
+            "key": "fortalezaDeSiao",
+            "value": "fortaleza de Sião"
+          },
+          {
+            "type": "text",
+            "value": ". Agora ela se chama Cidade de Davi. Os "
+          },
+          {
+            "type": "mention",
+            "characterId": "anciaos_israel",
+            "value": "@anciaos.israel"
+          },
+          {
+            "type": "text",
+            "value": " me ungiram rei sobre todas as tribos — e eu vejo que o Senhor firmou o meu reino por amor do seu povo."
+          }
+        ],
+        "verse": {
+          "id": "2sm-05-1-25",
+          "ref": "2 Samuel 5.1–25",
+          "book": "2sm",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.5.NVI"
+        },
+        "contextNote": "Jerusalém havia sido atacada em Jz 1.8 e continuava jebuseia (Js 15.63; Jz 1.21). 1 Cr 11.6 atribui a Joabe a primeira subida, que lhe rendeu o comando do exército.",
+        "comments": [
+          {
+            "characterId": "anciaos_israel",
+            "role": "Tribos de Israel",
+            "text": "Mesmo quando Saul era rei, era você quem conduzia Israel nas batalhas. O Senhor disse: você apascentará o meu povo."
+          },
+          {
+            "characterId": "joabe",
+            "role": "Comandante de Davi",
+            "text": "Fui o primeiro a subir. Agora o exército é meu."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm05-1",
+      "eraId": "2sm_05",
+      "seriesTitle": "2 Samuel · Davi Rei",
+      "nextLabel": "Ir para 2 Sm 6",
+      "nextReelId": "reel-2sm06-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/2sm_05/videos/2sm05_cidade_davi_reel.mp4",
+      "posterAsset": "assets/media/2sm_05/2sm05_cidade_davi_post.jpg",
+      "mediaHint": "Davi de pé nas muralhas recém-conquistadas da fortaleza de Sião, olhando para as colinas de Jerusalém, enquanto trabalhadores de Tiro descarregam toras de cedro.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Tomamos a fortaleza de Sião. Agora ela se chama Cidade de Davi.",
+      "subtitle": "“tomaram a fortaleza de Sião, que depois se chamou “Cidade de Davi”” — 2 Sm 5.7",
+      "ref": "2 Sm 5.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

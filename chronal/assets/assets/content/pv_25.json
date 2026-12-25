@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "proverbios25": {
+      "word": "Um bom conselho, dado na hora certa, é como uma bandeja de prata coberta de maçãs de ouro",
+      "characterId": "salomao",
+      "question": "Por que o tempo da palavra importa?",
+      "characterAnswer": "Porque a mesma palavra pode curar ou ferir, conforme o momento. Um conselho certo na hora errada não serve. Eu aprendi a esperar o momento de falar.",
+      "appNote": "Pv 25–29 foi copiado pelos secretários de Ezequias, rei de Judá (25.1), que restaurou o culto (2 Cr 29–31). Paulo cita 25.21–22 em Rm 12.20.",
+      "ref": "Pv 25 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_25",
+      "title": "Maçãs de Ouro",
+      "ref": "Pv 25.1–28",
+      "state": "playable",
+      "description": "Uma nova coleção: provérbios de Salomão copiados pelos escribas do rei Ezequias. A glória de Deus é esconder as coisas; a do rei, investigá-las. Uma palavra dita no tempo certo é como maçãs de ouro em bandeja de prata. Se o inimigo tem fome, dê-lhe pão.",
+      "avatars": [
+        "salomao",
+        "ezequias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_25": [
+      {
+        "id": "st-pv25-1",
+        "characterId": "salomao",
+        "time": "Os Escribas de Ezequias",
+        "image": "assets/media/pv_25/pv25_proverbios_25_post.jpg",
+        "mediaHint": "Escribas do rei Ezequias copiando rolos antigos numa sala do palácio, e sobre a mesa uma bandeja de prata com maçãs douradas.",
+        "ref": "Pv 25.1–28 · ONBV",
+        "caption": "Séculos depois de mim, os escribas do rei Ezequias copiaram estes provérbios."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_25": [
+      {
+        "id": "post-pv25-proverbios-25",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Os Escribas de Ezequias",
+        "ref": "Pv 25.1–28 · ONBV",
+        "badge": "Provérbios 25 · Copiados por Ezequias · Palavra Certa",
+        "image": "assets/media/pv_25/pv25_proverbios_25_post.jpg",
+        "mediaHint": "Escribas do rei Ezequias copiando rolos antigos numa sala do palácio, e sobre a mesa uma bandeja de prata com maçãs douradas.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 1025,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A glória de Deus é ocultar certas coisas; a glória dos reis é investigá-las. "
+          },
+          {
+            "type": "term",
+            "key": "proverbios25",
+            "value": "Um bom conselho, dado na hora certa, é como uma bandeja de prata coberta de maçãs de ouro"
+          },
+          {
+            "type": "text",
+            "value": ". Se o seu inimigo estiver com fome, dê-lhe algo para comer. Eu digo: assim você amontoa brasas sobre a cabeça dele."
+          }
+        ],
+        "verse": {
+          "id": "pv-25-1-28",
+          "ref": "Provérbios 25.1–28",
+          "book": "pv",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.25.NVI"
+        },
+        "contextNote": "O rei Ezequias reinou em Judá cerca de 250 anos depois de Salomão (2 Rs 18.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv25-1",
+      "eraId": "pv_25",
+      "seriesTitle": "Provérbios · Copiados por Ezequias",
+      "nextLabel": "Ir para Pv 26",
+      "nextReelId": "reel-pv26-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/pv_25/videos/pv25_proverbios_25_reel.mp4",
+      "posterAsset": "assets/media/pv_25/pv25_proverbios_25_post.jpg",
+      "mediaHint": "Escribas do rei Ezequias copiando rolos antigos numa sala do palácio, e sobre a mesa uma bandeja de prata com maçãs douradas.",
+      "durationLabel": "0:31",
+      "likes": 1115,
+      "caption": "Uma palavra no tempo certo é como maçãs de ouro. Eu escrevi, e Ezequias guardou.",
+      "subtitle": "“Um bom conselho, dado na hora certa, é como uma bandeja de prata coberta de maçãs de ouro” — Pv 25.11",
+      "ref": "Pv 25.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

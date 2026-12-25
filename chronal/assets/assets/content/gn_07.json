@@ -1,0 +1,320 @@
+{
+  "terms": {
+    "animaisPuros": {
+      "word": "sete casais de cada animal puro",
+      "characterId": "noe",
+      "question": "Por que entraram sete casais dos animais puros e apenas um casal dos demais?",
+      "characterAnswer": "Um casal basta para preservar cada espécie — mas os animais puros também serão necessários depois do dilúvio para os sacrifícios de gratidão e sustento sem ameaçar sua continuidade.",
+      "appNote": "A distinção entre animais puros e impuros já existia antes da Lei de Moisés. Os sete casais (ou sete pares) garantiram que Noé pudesse oferecer holocaustos de gratidão em Gn 8.20 sem extinguir nenhuma espécie.",
+      "ref": "Gn 7.2–3 · ONBV"
+    },
+    "fontesDoAbismo": {
+      "word": "fontes do grande abismo",
+      "characterId": "criacao",
+      "question": "A água do dilúvio veio só da chuva?",
+      "characterAnswer": "Não foi uma chuva comum: foi uma reversão momentânea da própria Criação, quando as águas das profundezas da terra irromperam junto com as águas suspensas acima do firmamento.",
+      "appNote": "A expressão \"tehom rabbah\" (grande abismo) remete diretamente ao \"tehom\" de Gn 1.2 e às águas separadas pelo firmamento no Dia 2 (Gn 1.6–8). O dilúvio é narrado teologicamente como uma “des-criação” antes de um novo começo.",
+      "ref": "Gn 7.11 · ONBV"
+    },
+    "quarentaDias": {
+      "word": "quarenta dias e quarenta noites",
+      "characterId": "criacao",
+      "question": "O número 40 tem um peso especial na Bíblia?",
+      "characterAnswer": "Sim — quarenta marca tempos inteiros de provação, purificação e travessia antes de um novo começo diante de Deus.",
+      "appNote": "Quarenta dias de chuva no dilúvio, quarenta anos de Israel no deserto, quarenta dias de Moisés no Sinai e quarenta dias de Jesus no deserto. Note que a chuva durou 40 dias, mas as águas prevaleceram por 150 dias (Gn 7.24) — e Noé passou pouco mais de um ano inteiro dentro da Arca.",
+      "ref": "Gn 7.12, 17, 24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_07",
+      "title": "O Dilúvio · A Porta Fechada",
+      "ref": "Gn 7.1–24",
+      "state": "playable",
+      "description": "Os animais sobem a rampa da Arca, o próprio Senhor fecha a porta por fora e as águas cobrem a terra por cento e cinquenta dias.",
+      "avatars": [
+        "noe",
+        "sem",
+        "cam",
+        "jafe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_07": [
+      {
+        "id": "st-gn07-1",
+        "characterId": "noe",
+        "time": "Contagem regressiva · 7 dias",
+        "image": "assets/media/gn_07/gn07_entrada_animais_post.jpg",
+        "mediaHint": "Casais de animais e aves subindo ordenadamente pela rampa de madeira da Arca sob nuvens densas que se aproximam no horizonte.",
+        "ref": "Gn 7.1–9 · ONBV",
+        "caption": "Faltam sete dias. Pares de aves, rebanhos e animais selvagens sobem pela rampa em fila calma, sem nenhum tumulto."
+      },
+      {
+        "id": "st-gn07-2",
+        "characterId": "sem",
+        "time": "17º dia do 2º mês · A porta",
+        "image": "assets/media/gn_07/gn07_porta_fechada_post.jpg",
+        "mediaHint": "Interior da arca à luz de lamparinas enquanto a enorme porta lateral de cipreste se fecha com segurança e as primeiras gotas grossas batem no teto.",
+        "ref": "Gn 7.16 · ONBV",
+        "caption": "Não fomos nós que trancamos a porta lateral — o próprio Senhor a fechou por fora segundos antes da primeira tempestade cair."
+      },
+      {
+        "id": "st-gn07-3",
+        "characterId": "criacao",
+        "time": "40 dias e 40 noites · Águas",
+        "image": "assets/media/gn_07/gn07_arca_diluvio_post.jpg",
+        "mediaHint": "A Arca de Noé (aparência fiel à obra de Gn 6) flutuando firme sobre águas imensas sob cortinas de chuva intensa e céu tempestuoso.",
+        "ref": "Gn 7.17–24 · ONBV",
+        "caption": "Quando o chão debaixo dos pés cede, a arca se ergue inteira sobre as águas — o único refúgio de vida sobre o oceano sem fim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_07": [
+      {
+        "id": "post-gn07-entrada",
+        "type": "image",
+        "characterId": "noe",
+        "time": "Gênesis 7 · Sete dias antes da chuva",
+        "ref": "Gn 7.1–10 · ONBV",
+        "badge": "Gênesis 7 · Parte 1/4 · Embarque",
+        "image": "assets/media/gn_07/gn07_entrada_animais_post.jpg",
+        "mediaHint": "Noé (aparência canônica exata com barba branca) na rampa da Arca recebendo casais ordenados de elefantes, cervos, leões, cordeiros e aves que sobem tranquilamente enquanto nuvens escuras se formam ao longe.",
+        "featuredCharacters": [
+          "noe",
+          "sem"
+        ],
+        "likes": 594,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Chegou o chamado final: “Entre na arca, você e toda a sua família.” Acolhemos "
+          },
+          {
+            "type": "term",
+            "key": "animaisPuros",
+            "value": "sete casais de cada animal puro"
+          },
+          {
+            "type": "text",
+            "value": " e das aves do céu, e um casal de cada animal impuro. Durante sete dias aguardamos lá dentro enquanto o céu escurecia sobre a colina."
+          }
+        ],
+        "verse": {
+          "id": "gn-7-1-10",
+          "ref": "Gênesis 7.1–10",
+          "book": "gn",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.7.NVI"
+        },
+        "contextNote": "Repare na frase de Gn 7.1: Deus diz “ENTRE na arca” (e não “vá para a arca”) — um convite íntimo que sugere que a própria presença protetora do Senhor estava dentro do refúgio com a família de Noé.",
+        "comments": [
+          {
+            "characterId": "jafe",
+            "role": "Na rampa",
+            "text": "Os animais que antes fugiam do som humano simplesmente subiram a rampa em silêncio e entraram nos compartimentos.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn07-porta-fechada",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Ano 600 · 17º dia do 2º mês",
+        "ref": "Gn 7.11–16 · ONBV",
+        "badge": "Gênesis 7 · Parte 2/4 · O Senhor fecha a porta",
+        "image": "assets/media/gn_07/gn07_porta_fechada_post.jpg",
+        "mediaHint": "Cena emocionante no interior aquecido por lamparinas: Noé, Sem, Cam e Jafé (aparências canônicas) olhando para a gigantesca porta lateral de cipreste selada enquanto a chuva começa a rugir lá fora.",
+        "featuredCharacters": [
+          "noe",
+          "sem",
+          "cam",
+          "jafe"
+        ],
+        "likes": 642,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No décimo sétimo dia do segundo mês, todas as "
+          },
+          {
+            "type": "term",
+            "key": "fontesDoAbismo",
+            "value": "fontes do grande abismo"
+          },
+          {
+            "type": "text",
+            "value": " jorraram e as comportas do céu se abriram. A chuva caiu por "
+          },
+          {
+            "type": "term",
+            "key": "quarentaDias",
+            "value": "quarenta dias e quarenta noites"
+          },
+          {
+            "type": "text",
+            "value": ". Depois que "
+          },
+          {
+            "type": "mention",
+            "characterId": "noe",
+            "value": "@noe.construtor"
+          },
+          {
+            "type": "text",
+            "value": " e sua família entraram, o próprio Senhor fechou a porta da arca por fora."
+          }
+        ],
+        "verse": {
+          "id": "gn-7-11-16",
+          "ref": "Gênesis 7.11–16",
+          "book": "gn",
+          "chapter": 7,
+          "fromVerse": 11,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.7.NVI"
+        },
+        "contextNote": "“E o Senhor fechou a porta” (Gn 7.16) é um dos momentos mais solenes de Gênesis: a segurança da família não dependeu de trancas humanas, mas da mão fiel de Deus selando a arca contra a tempestade.",
+        "comments": []
+      },
+      {
+        "id": "post-gn07-aguas-sobem",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 7 · Sobre os montes mais altos",
+        "ref": "Gn 7.17–20 · ONBV",
+        "badge": "Gênesis 7 · Parte 3/4 · A Arca flutua",
+        "image": "assets/media/gn_07/gn07_arca_diluvio_post.jpg",
+        "mediaHint": "A Arca de Noé (design idêntico ao de Gn 6) erguida com estabilidade sobre ondas profundas em meio a chuvas torrenciais e nuvens pesadas, sem nenhuma terra visível.",
+        "likes": 538,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Por "
+          },
+          {
+            "type": "term",
+            "key": "quarentaDias",
+            "value": "quarenta dias e quarenta noites"
+          },
+          {
+            "type": "text",
+            "value": " as águas cresceram sem cessar, levantando a arca acima da colina até cobrirem os cumes mais altos em quinze côvados. Toda a obra de cipreste e betume cumpriu sua missão: flutuar segura sobre o oceano imenso."
+          }
+        ],
+        "verse": {
+          "id": "gn-7-17-20",
+          "ref": "Gênesis 7.17–20",
+          "book": "gn",
+          "chapter": 7,
+          "fromVerse": 17,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.7.NVI"
+        },
+        "contextNote": "A altura da Arca era 30 côvados; com metade do calado submerso (~15 côvados), as águas subindo 15 côvados acima dos montes mais altos garantiam que o casco não encalhasse nem se chocasse contra rochas durante a tempestade.",
+        "comments": [
+          {
+            "characterId": "sem",
+            "role": "No convés intermediário",
+            "text": "Sentimos o casco soltar do chão pela primeira vez hoje de madrugada. Nem uma gota atravessou o betume.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn07-silencio-150-dias",
+        "type": "image",
+        "characterId": "noe",
+        "time": "Gênesis 7 · 150 dias sobre as águas",
+        "ref": "Gn 7.21–24 · ONBV",
+        "badge": "Diálogo · Parte 4/4 · Silêncio na Arca",
+        "image": "assets/media/gn_07/gn07_interior_calma_post.jpg",
+        "mediaHint": "Interior silencioso e acolhedor da Arca à luz suave de lamparinas: Noé, Sem e Jafé (aparências canônicas) cuidando serenamente dos animais nos compartimentos de madeira enquanto as águas balançam suavemente lá fora.",
+        "featuredCharacters": [
+          "noe",
+          "sem",
+          "jafe"
+        ],
+        "likes": 512,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Por cento e cinquenta dias as águas prevaleceram sobre toda a terra. No silêncio do casco iluminado por lamparinas, eu e toda a minha família aguardamos em fé que o Senhor volte a abrir o horizonte."
+          }
+        ],
+        "verse": {
+          "id": "gn-7-21-24",
+          "ref": "Gênesis 7.21–24",
+          "book": "gn",
+          "chapter": 7,
+          "fromVerse": 21,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.7.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Gênesis 7 termina no ponto mais profundo do silêncio (150 dias de águas), preparando o grande eixo estrutural da história em Gênesis 8.1: “Deus se lembrou de Noé”.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "O peso do silêncio (Gn 7.21–23)",
+            "text": "Toda criatura terrestre fora da arca pereceu sob as águas. Restaram apenas Noé e todos os que estavam protegidos com ele dentro do casco de madeira.",
+            "replies": []
+          },
+          {
+            "characterId": "sem",
+            "role": "Dentro da arca",
+            "text": "Pai, já se passaram semanas desde que a chuva parou de cair com força, mas lá fora ainda só se ouve água batendo no casco. Quanto tempo mais até o chão aparecer?",
+            "replies": [
+              {
+                "characterId": "noe",
+                "role": "Esperança firme (Gn 7.24)",
+                "text": "Não podemos ver o horizonte daqui de dentro, meu filho. Mas o mesmo Deus que fechou esta porta lá fora não se esqueceu de nós. Vamos continuar cuidando de cada criatura até Ele chamar."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn07-1",
+      "eraId": "gn_07",
+      "seriesTitle": "O Dilúvio · Parte 1/2 — A Rampa e a Porta",
+      "nextLabel": "Parte 2/2 — Quarenta Dias sobre as Águas",
+      "nextReelId": "reel-gn07-2",
+      "characterId": "noe",
+      "videoAsset": "assets/media/gn_07/videos/gn07_entrada_animais.mp4",
+      "posterAsset": "assets/media/gn_07/gn07_entrada_animais_post.jpg",
+      "mediaHint": "Vídeo animado: casais de animais subindo serenamente a rampa de cipreste sob nuvens escuras e trovões distantes antes de a grande porta se fechar.",
+      "durationLabel": "0:13",
+      "likes": 560,
+      "caption": "De dois em dois, as criaturas sobem a rampa enquanto o céu escurece — e o próprio Senhor fecha a porta da arca.",
+      "subtitle": "“E o Senhor fechou a porta atrás dele.” — Gn 7.16",
+      "ref": "Gn 7.1–16 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn07-2",
+      "eraId": "gn_07",
+      "seriesTitle": "O Dilúvio · Parte 2/2 — Sobre o Abismo",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn07-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/gn_07/videos/gn07_diluvio_arca.mp4",
+      "posterAsset": "assets/media/gn_07/gn07_arca_diluvio_post.jpg",
+      "mediaHint": "Vídeo animado: a Arca de cipreste flutuando estável sobre o mar imenso sob chuva intensa e som profundo de tempestade e ondas.",
+      "durationLabel": "0:14",
+      "likes": 605,
+      "caption": "Rompidas as fontes do grande abismo, a arca flutua intacta por cento e cinquenta dias guardando a semente de um novo começo.",
+      "subtitle": "“As águas prevaleceram sobre a terra durante cento e cinquenta dias.” — Gn 7.24",
+      "ref": "Gn 7.17–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

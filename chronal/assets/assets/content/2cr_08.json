@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "lugarSanto": {
+      "word": "ali tinha estado a arca do Senhor, e o lugar é santo",
+      "characterId": "salomao",
+      "question": "Por que você mudou a filha do faraó de palácio?",
+      "characterAnswer": "Porque a arca do Senhor tinha estado na Cidade de Davi, e eu não queria que aquele lugar fosse tratado como comum. A santidade de Deus pede que se faça diferença entre o santo e o comum.",
+      "appNote": "O casamento com a filha do faraó é mencionado em 1 Rs 3.1. A frota de Salomão buscava ouro em Ofir com marinheiros de Hirão (2 Cr 8.17–18).",
+      "ref": "2 Cr 8.11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_08",
+      "title": "O Lugar é Santo",
+      "ref": "2 Cr 8.1–18",
+      "state": "playable",
+      "description": "Em vinte anos, Salomão constrói o templo e o palácio, fortifica cidades e usa como trabalhadores os povos que ficaram na terra. Ele muda a filha do faraó para outro palácio, porque a Cidade de Davi é santa. Organiza os sacrifícios, os turnos dos sacerdotes e levitas, e envia navios a Ofir.",
+      "avatars": [
+        "salomao",
+        "filha_farao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_08": [
+      {
+        "id": "st-2cr08-1",
+        "characterId": "salomao",
+        "time": "Jerusalém · Vinte Anos de Obras",
+        "image": "assets/media/2cr_08/2cr08_obras_de_salomao_post.jpg",
+        "mediaHint": "Salomão observando a filha do faraó com sua comitiva saindo da Cidade de Davi rumo a um novo palácio, com o templo ao fundo e operários trabalhando nas muralhas.",
+        "ref": "2 Cr 8.1–18 · ONBV",
+        "caption": "Levei vinte anos para construir o templo do Senhor e o meu palácio. Depois, fortifiquei as cidades do reino."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_08": [
+      {
+        "id": "post-2cr08-obras-de-salomao",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Jerusalém · Vinte Anos de Obras",
+        "ref": "2 Cr 8.1–18 · ONBV",
+        "badge": "2 Crônicas 8 · Jerusalém · Lugares Santos",
+        "image": "assets/media/2cr_08/2cr08_obras_de_salomao_post.jpg",
+        "mediaHint": "Salomão observando a filha do faraó com sua comitiva saindo da Cidade de Davi rumo a um novo palácio, com o templo ao fundo e operários trabalhando nas muralhas.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A minha esposa, filha do faraó, não podia morar no palácio de Davi, porque "
+          },
+          {
+            "type": "term",
+            "key": "lugarSanto",
+            "value": "ali tinha estado a arca do Senhor, e o lugar é santo"
+          },
+          {
+            "type": "text",
+            "value": ". Construí para ela outro palácio. No templo, organizei os sacrifícios de cada dia, dos sábados e das festas, como Moisés ordenou e como meu pai Davi estabeleceu."
+          }
+        ],
+        "verse": {
+          "id": "2cr-08-1-18",
+          "ref": "2 Crônicas 8.1–18",
+          "book": "2cr",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.8.NVI"
+        },
+        "contextNote": "Salomão segue a ordem de Davi para os turnos dos sacerdotes, dos levitas e dos porteiros (2 Cr 8.14).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr08-1",
+      "eraId": "2cr_08",
+      "seriesTitle": "2 Crônicas · O Templo de Salomão",
+      "nextLabel": "Ir para 2 Cr 9",
+      "nextReelId": "reel-2cr09-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/2cr_08/videos/2cr08_obras_de_salomao_reel.mp4",
+      "posterAsset": "assets/media/2cr_08/2cr08_obras_de_salomao_post.jpg",
+      "mediaHint": "Salomão observando a filha do faraó com sua comitiva saindo da Cidade de Davi rumo a um novo palácio, com o templo ao fundo e operários trabalhando nas muralhas.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Mudei a rainha de palácio: a arca tinha estado ali, e o lugar era santo.",
+      "subtitle": "“a arca do Senhor está lá, e o lugar é santo” — 2 Cr 8.11",
+      "ref": "2 Cr 8.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

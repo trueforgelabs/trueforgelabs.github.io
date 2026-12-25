@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "quemEOHomem": {
+      "word": "Afinal de contas, quem é o homem para que o Senhor se interesse tanto por ele",
+      "characterId": "jo",
+      "question": "Por que você fez essa pergunta a Deus?",
+      "characterAnswer": "Eu me sentia vigiado em cada passo, como se Deus não me deixasse nem engolir a saliva. Eu não fugia dele: falava diretamente com ele, mesmo ferido.",
+      "appNote": "Jó inverte a pergunta do Sl 8.4 ('por que Deus dá tanta atenção ao homem?'): no salmo, o cuidado de Deus é motivo de louvor; para Jó, naquele momento, parece um peso.",
+      "ref": "Jó 7.11–21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_07",
+      "title": "Quem é o Homem?",
+      "ref": "Jó 7.1–21",
+      "state": "playable",
+      "description": "Jó compara a vida a um trabalho pesado e os seus dias à lançadeira de um tecelão. Não consegue mais ficar calado e fala da amargura da sua alma. Pergunta a Deus por que dá tanta atenção ao homem e por que o escolheu como alvo.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_07": [
+      {
+        "id": "st-jo07-1",
+        "characterId": "jo",
+        "time": "Noite sem Descanso",
+        "image": "assets/media/jo_07/jo07_quem_e_o_homem_post.jpg",
+        "mediaHint": "Jó deitado no chão durante a noite, virando-se de um lado para outro, com os olhos abertos, sob um céu cheio de estrelas.",
+        "ref": "Jó 7.1–21 · ONBV",
+        "caption": "Quando me deito, penso: quando vou me levantar? A noite custa a passar, e eu me reviro até o amanhecer."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_07": [
+      {
+        "id": "post-jo07-quem-e-o-homem",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Noite sem Descanso",
+        "ref": "Jó 7.1–21 · ONBV",
+        "badge": "Jó 7 · Uz · Uma Pergunta a Deus",
+        "image": "assets/media/jo_07/jo07_quem_e_o_homem_post.jpg",
+        "mediaHint": "Jó deitado no chão durante a noite, virando-se de um lado para outro, com os olhos abertos, sob um céu cheio de estrelas.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Meus dias correm mais depressa do que a lançadeira de um tecelão, vazios e sem esperança. Por isso não posso ficar calado: vou falar da tristeza do meu coração. "
+          },
+          {
+            "type": "term",
+            "key": "quemEOHomem",
+            "value": "Afinal de contas, quem é o homem para que o Senhor se interesse tanto por ele"
+          },
+          {
+            "type": "text",
+            "value": " e vigie cada um de seus passos? Por que me escolheu como alvo das suas flechas?"
+          }
+        ],
+        "verse": {
+          "id": "jo-07-1-21",
+          "ref": "Jó 7.1–21",
+          "book": "jo",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.7.NVI"
+        },
+        "contextNote": "Ao contrário dos amigos, que falam sobre Deus, Jó fala com Deus (Jó 7.7–21).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo07-1",
+      "eraId": "jo_07",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 8",
+      "nextReelId": "reel-jo08-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_07/videos/jo07_quem_e_o_homem_reel.mp4",
+      "posterAsset": "assets/media/jo_07/jo07_quem_e_o_homem_post.jpg",
+      "mediaHint": "Jó deitado no chão durante a noite, virando-se de um lado para outro, com os olhos abertos, sob um céu cheio de estrelas.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Quem é o homem para que o Senhor vigie cada um dos meus passos?",
+      "subtitle": "“quem é o homem para que o Senhor se interesse tanto por ele” — Jó 7.17",
+      "ref": "Jó 7.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "characters": {
+    "sealtiel": {
+      "id": "sealtiel",
+      "name": "Sealtiel",
+      "handle": "@sealtiel.juda",
+      "avatar": "assets/characters/sealtiel/avatar.jpg",
+      "sheetAsset": "assets/characters/sealtiel/sheet.jpg",
+      "status": "Casa de Davi no exílio · 1 Cr 3; Mt 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1cr_03",
+      "bio": "Filho de Joaquim (Jeconias), nascido durante os anos de cativeiro na Babilônia. Por meio dele a linhagem real de Davi atravessou o exílio até Zorobabel.",
+      "lineage": "Filho de Joaquim (Jeconias) · Pai de Zorobabel (1 Cr 3.17; Ed 3.2; Mt 1.12; Lc 3.27)"
+    }
+  },
+  "terms": {
+    "lampadaDeDavi": {
+      "word": "a casa de Davi",
+      "characterId": "criacao",
+      "question": "Por que a lista continua depois do exílio?",
+      "characterAnswer": "Porque o Senhor prometeu a Davi um trono para sempre. Mesmo sem rei em Jerusalém, a família continuava viva. Zorobabel voltou da Babilônia e liderou a reconstrução do templo.",
+      "appNote": "Zorobabel aparece em Ed 3.2, Ag 1.1 e na genealogia de Jesus (Mt 1.12). A promessa a Davi está em 1 Cr 17.11–14.",
+      "ref": "1 Cr 3.17–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_03",
+      "title": "Os Filhos de Davi",
+      "ref": "1 Cr 3.1–24",
+      "state": "playable",
+      "description": "Os filhos de Davi nascidos em Hebrom e em Jerusalém, entre eles Salomão, filho de Bate-Seba. Depois, a linhagem dos reis de Judá de Salomão a Josias e aos últimos reis, e os descendentes do rei Jeconias no exílio, como Zorobabel.",
+      "avatars": [
+        "davi",
+        "salomao",
+        "bate_seba",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_03": [
+      {
+        "id": "st-1cr03-1",
+        "characterId": "criacao",
+        "time": "Registros das Famílias · Casa de Davi",
+        "image": "assets/media/1cr_03/1cr03_filhos_de_davi_post.jpg",
+        "mediaHint": "Uma árvore genealógica entalhada em madeira com coroas em cada ramo, de Davi e Salomão até um ramo final que continua além de um portão da Babilônia.",
+        "ref": "1 Cr 3.1–24 · ONBV",
+        "caption": "Davi reinou sete anos e seis meses em Hebrom e trinta e três anos em Jerusalém. A casa dele continuou mesmo depois do exílio."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_03": [
+      {
+        "id": "post-1cr03-filhos-de-davi",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Registros das Famílias · Casa de Davi",
+        "ref": "1 Cr 3.1–24 · ONBV",
+        "badge": "1 Crônicas 3 · Genealogias · A Casa Real",
+        "image": "assets/media/1cr_03/1cr03_filhos_de_davi_post.jpg",
+        "mediaHint": "Uma árvore genealógica entalhada em madeira com coroas em cada ramo, de Davi e Salomão até um ramo final que continua além de um portão da Babilônia.",
+        "featuredCharacters": [
+          "davi",
+          "salomao"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em Hebrom nasceram Amnom, Daniel, "
+          },
+          {
+            "type": "mention",
+            "characterId": "absalao",
+            "value": "@absalao.principe"
+          },
+          {
+            "type": "text",
+            "value": " e Adonias. Em Jerusalém, com "
+          },
+          {
+            "type": "mention",
+            "characterId": "bate_seba",
+            "value": "@bateseba"
+          },
+          {
+            "type": "text",
+            "value": ", nasceram Simeia, Sobabe, Natã e "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": ". Depois vem a linhagem dos reis, até Jeconias, levado preso. Mas "
+          },
+          {
+            "type": "term",
+            "key": "lampadaDeDavi",
+            "value": "a casa de Davi"
+          },
+          {
+            "type": "text",
+            "value": " continuou: Zorobabel nasceu dessa família."
+          }
+        ],
+        "verse": {
+          "id": "1cr-03-1-24",
+          "ref": "1 Crônicas 3.1–24",
+          "book": "1cr",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.3.NVI"
+        },
+        "contextNote": "O capítulo liga a promessa a Davi (1 Cr 17) ao povo que voltou do exílio (1 Cr 9).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr03-1",
+      "eraId": "1cr_03",
+      "seriesTitle": "1 Crônicas · As Genealogias",
+      "nextLabel": "Ir para 1 Cr 4",
+      "nextReelId": "reel-1cr04-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1cr_03/videos/1cr03_filhos_de_davi_reel.mp4",
+      "posterAsset": "assets/media/1cr_03/1cr03_filhos_de_davi_post.jpg",
+      "mediaHint": "Uma árvore genealógica entalhada em madeira com coroas em cada ramo, de Davi e Salomão até um ramo final que continua além de um portão da Babilônia.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Do rei Davi a Zorobabel: a casa de Davi sobreviveu ao exílio.",
+      "subtitle": "“Simeia, Sobabe, Natã e Salomão” — 1 Cr 3.5",
+      "ref": "1 Cr 3.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "characters": {
+    "abimeleque": {
+      "id": "abimeleque",
+      "name": "Abimeleque",
+      "handle": "@rei.abimeleque",
+      "avatar": "assets/characters/abimeleque/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/abimeleque/sheet.jpg",
+      "status": "Rei de Gerar · Gn 20",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_20",
+      "bio": "Rei de Gerar no Neguebe. Advertido por Deus em sonho quanto a Sara, demonstrou temor a Deus e integridade de coração — devolvendo Sara intacta com generosa reparação pública.",
+      "lineage": "Rei de Gerar · Contemporâneo de Abraão (Gn 20.1–18)"
+    }
+  },
+  "terms": {
+    "gerar": {
+      "word": "Gerar",
+      "characterId": "abimeleque",
+      "question": "Onde ficava o reino de Gerar?",
+      "characterAnswer": "No sul fértil entre o Neguebe e a costa mediterrânea — uma cidade próspera de pastagens e poços, onde Abraão e mais tarde seu filho Isaque vieram habitar.",
+      "appNote": "Gerar situava-se a noroeste de Berseba, na região posteriormente ligada aos filisteus. O título “Abimeleque” (“meu pai é rei”) era provavelmente um título real dinástico naquela região.",
+      "ref": "Gn 20.1–2 · ONBV"
+    },
+    "profetaAbraao": {
+      "word": "ele é profeta e orará por você",
+      "characterId": "criacao",
+      "question": "Abraão é a primeira pessoa chamada de “profeta” na Bíblia?",
+      "characterAnswer": "Sim! Deus chama Abraão de profeta — seu porta-voz e intercessor — justamente depois de ele ter tropeçado no medo, mostrando que o Senhor restaura e usa pessoas imperfeitas para abençoar outros!",
+      "appNote": "Gênesis 20.7 é a primeiríssima ocorrência da palavra “profeta” (*navi*) em toda a Escritura. Mesmo após o erro de Abraão em Gerar, Deus o chama de profeta e restaura a casa de Abimeleque por meio de sua oração (v. 17).",
+      "ref": "Gn 20.7, 17 · ONBV"
+    },
+    "milPecasPrata": {
+      "word": "mil peças de prata",
+      "characterId": "abimeleque",
+      "question": "Por que Abimeleque entregou mil peças de prata como “véu para os olhos”?",
+      "characterAnswer": "Uma quantia altíssima de reparação pública para que ninguém na minha corte nem no acampamento de Abraão jamais lançasse qualquer suspeita sobre a honra e a pureza de Sara.",
+      "appNote": "A expressão “cobertura/véu para os olhos” era um termo jurídico antigo significando “prova pública irrefutável de inocência”. Isso também garante com clareza absoluta que o bebê Isaque em Gn 21 é filho de Abraão!",
+      "ref": "Gn 20.16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_20",
+      "title": "Abraão e Abimeleque em Gerar",
+      "ref": "Gn 20.1–18",
+      "state": "playable",
+      "description": "Abraão tropeça outra vez no medo em Gerar, Deus adverte o rei Abimeleque em sonho, a honra de Sara é protegida e a oração traz cura.",
+      "avatars": [
+        "abraao",
+        "sara",
+        "abimeleque"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_20": [
+      {
+        "id": "st-gn20-1",
+        "characterId": "abimeleque",
+        "time": "Noite em Gerar · Sonho solene",
+        "image": "assets/media/gn_20/gn20_sonho_abimeleque_post.jpg",
+        "mediaHint": "Abimeleque (aparência canônica: rei sereno e digno de manto real em câmara de pedra à noite) despertando sobressaltado e reverente após o aviso de Deus em sonho.",
+        "ref": "Gn 20.3–7 · ONBV",
+        "caption": "Deus me apareceu em sonho esta noite e me impediu de pecar por ignorância. Amanhã ao amanhecer vou devolver Sara intacta a Abraão."
+      },
+      {
+        "id": "st-gn20-2",
+        "characterId": "abraao",
+        "time": "Palácio de Gerar · Confronto",
+        "image": "assets/media/gn_20/gn20_confronto_gerar_post.jpg",
+        "mediaHint": "Abimeleque confrontando Abraão (aparências canônicas) no pátio real de Gerar diante dos oficiais, enquanto Abraão abaixa o olhar reconhecendo o próprio temor.",
+        "ref": "Gn 20.8–13 · ONBV",
+        "caption": "Pensei que não havia temor de Deus em Gerar — e acabei aprendendo integridade com o próprio rei da cidade."
+      },
+      {
+        "id": "st-gn20-3",
+        "characterId": "sara",
+        "time": "Gerar · Honra protegida",
+        "image": "assets/media/gn_20/gn20_restauracao_gerar_post.jpg",
+        "mediaHint": "Abraão, Sara e Abimeleque (aparências canônicas) em reconciliação serena ao ar livre em Gerar, com rebanhos e presentes de paz ao fundo sob céu luminoso.",
+        "ref": "Gn 20.14–18 · ONBV",
+        "caption": "Mais uma vez o Senhor guardou a minha honra e a promessa do filho que está prestes a chegar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_20": [
+      {
+        "id": "post-gn20-sonho-abimeleque",
+        "type": "image",
+        "characterId": "abimeleque",
+        "time": "Noite em Gerar · Aviso em sonho",
+        "ref": "Gn 20.1–7 · ONBV",
+        "badge": "Gênesis 20 · Parte 1/4 · Sonho divino",
+        "image": "assets/media/gn_20/gn20_sonho_abimeleque_post.jpg",
+        "mediaHint": "Câmara real de Gerar iluminada por luar azulado e um feixe dourado suave: o rei Abimeleque (aparência canônica) acordando em temor reverente diante da advertência de Deus.",
+        "featuredCharacters": [
+          "abimeleque",
+          "sara"
+        ],
+        "likes": 486,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " chegou a "
+          },
+          {
+            "type": "term",
+            "key": "gerar",
+            "value": "Gerar"
+          },
+          {
+            "type": "text",
+            "value": ", apresentou "
+          },
+          {
+            "type": "mention",
+            "characterId": "sara",
+            "value": "@sara"
+          },
+          {
+            "type": "text",
+            "value": " como sua irmã, e eu mandei trazê-la ao palácio sem saber que era casada. Esta noite Deus me advertiu em sonho — reconheceu a integridade do meu coração, impediu que eu a tocasse e ordenou: devolva-a ao marido, pois "
+          },
+          {
+            "type": "term",
+            "key": "profetaAbraao",
+            "value": "ele é profeta e orará por você"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-20-1-7",
+          "ref": "Gênesis 20.1–7",
+          "book": "gn",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.20.NVI"
+        },
+        "contextNote": "Gênesis 20 traz uma surpresa desconcertante e muito humana: o rei estrangeiro age com mais temor a Deus naquela noite do que o próprio patriarca Abraão — provando que Deus é soberano sobre todos os povos.",
+        "comments": []
+      },
+      {
+        "id": "post-gn20-confronto-gerar",
+        "type": "image",
+        "characterId": "abimeleque",
+        "time": "Manhã em Gerar · “O que você nos fez?”",
+        "ref": "Gn 20.8–13 · ONBV",
+        "badge": "Diálogo · Parte 2/4 · Confronto no palácio",
+        "image": "assets/media/gn_20/gn20_confronto_gerar_post.jpg",
+        "mediaHint": "Pátio iluminado do palácio de Gerar pela manhã: Abimeleque (aparência canônica) questionando firmemente Abraão (aparência canônica) diante de seus oficiais atentos.",
+        "featuredCharacters": [
+          "abimeleque",
+          "abraao"
+        ],
+        "likes": 512,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No pátio de Gerar, confrontei "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " com franqueza e retidão — surpreso ao ver que velhos medos ainda podiam dominar um homem tão abençoado por Deus."
+          }
+        ],
+        "verse": {
+          "id": "gn-20-8-13",
+          "ref": "Gênesis 20.8–13",
+          "book": "gn",
+          "chapter": 20,
+          "fromVerse": 8,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.20.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare como o texto expõe o preconceito de Abraão (“pensei que não havia temor de Deus aqui”) — e Deus o corrige por meio de um rei gentio íntegro.",
+        "comments": [
+          {
+            "characterId": "abimeleque",
+            "role": "Pergunta direta (Gn 20.8–10)",
+            "text": "Levantei-me de madrugada e contei tudo aos meus oficiais, que ficaram cheios de temor. Abraão, o que foi que você nos fez? Em que pequei contra você para atrair tamanha culpa sobre mim e o meu reino? Você fez conosco coisas que não se fazem!",
+            "replies": [
+              {
+                "characterId": "abraao",
+                "role": "A confissão do medo (Gn 20.11–12)",
+                "text": "Eu julguei apressadamente que não havia temor de Deus neste lugar e temi que me matassem por causa da minha esposa. Além disso, ela é realmente minha meia-irmã por parte de pai, embora não da mesma mãe, e tornou-se minha mulher."
+              },
+              {
+                "characterId": "abraao",
+                "role": "Um pacto antigo de peregrinação (Gn 20.13)",
+                "text": "Desde que Deus me fez sair errante da casa de meu pai, combinamos esse gesto em todos os lugares por onde passássemos. Reconheço que errei ao duvidar do temor de Deus aqui em Gerar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn20-devolucao-prata",
+        "type": "image",
+        "characterId": "sara",
+        "time": "Gerar · Honra pública restaurada",
+        "ref": "Gn 20.14–16 · ONBV",
+        "badge": "Gênesis 20 · Parte 3/4 · Reparação pública",
+        "image": "assets/media/gn_20/gn20_restauracao_gerar_post.jpg",
+        "mediaHint": "Abimeleque devolvendo Sara intacta a Abraão (aparências canônicas) diante do acampamento com ovelhas, bois e um cofre de prata simbolizando restauração pública de honra.",
+        "featuredCharacters": [
+          "abimeleque",
+          "abraao",
+          "sara"
+        ],
+        "likes": 468,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": ""
+          },
+          {
+            "type": "mention",
+            "characterId": "abimeleque",
+            "value": "@rei.abimeleque"
+          },
+          {
+            "type": "text",
+            "value": " me devolveu a "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " com presentes generosos, liberdade total de viver em sua terra e "
+          },
+          {
+            "type": "term",
+            "key": "milPecasPrata",
+            "value": "mil peças de prata"
+          },
+          {
+            "type": "text",
+            "value": " para que minha honra ficasse completamente protegida diante de todos."
+          }
+        ],
+        "verse": {
+          "id": "gn-20-14-16",
+          "ref": "Gênesis 20.14–16",
+          "book": "gn",
+          "chapter": 20,
+          "fromVerse": 14,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.20.NVI"
+        },
+        "contextNote": "A ironia gentil de Abimeleque chamando Abraão de “seu irmão” ao entregar as mil peças de prata (v. 16) repreende o engano com elegância e sela a pureza de Sara às vésperas do nascimento de Isaque em Gn 21.",
+        "comments": []
+      },
+      {
+        "id": "post-gn20-oracao-cura",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Gerar · Oração e cura",
+        "ref": "Gn 20.17–18 · ONBV",
+        "badge": "Gênesis 20 · Parte 4/4 · Porta para Isaque",
+        "image": "assets/media/gn_20/gn20_oracao_cura_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) orando de mãos erguidas sob o sol dourado de Gerar ao lado de Abimeleque enquanto a paz e a fertilidade retornam ao reino.",
+        "featuredCharacters": [
+          "abraao",
+          "abimeleque",
+          "sara"
+        ],
+        "likes": 584,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Orei a Deus em favor de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abimeleque",
+            "value": "@rei.abimeleque"
+          },
+          {
+            "type": "text",
+            "value": ", e o Senhor curou o rei, sua esposa e suas servas, que haviam ficado estéreis enquanto "
+          },
+          {
+            "type": "mention",
+            "characterId": "sara",
+            "value": "@sara"
+          },
+          {
+            "type": "text",
+            "value": " estava no palácio. Ao orar pela fertilidade de outra casa, meu próprio coração se enche de expectativa: o tempo marcado para o nascimento de Isaque chegou!"
+          }
+        ],
+        "verse": {
+          "id": "gn-20-17-18",
+          "ref": "Gênesis 20.17–18",
+          "book": "gn",
+          "chapter": 20,
+          "fromVerse": 17,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.20.NVI"
+        },
+        "contextNote": "Que fechamento poético antes de Gênesis 21: Abraão, cujo casamento esperava um filho há décadas, ora pela fertilidade da casa de Abimeleque — e na frase seguinte (Gn 21.1) Deus visita Sara e faz nascer Isaque!",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Transição · Gn 20 → Gn 21",
+            "text": "Com a honra de Sara protegida em Gerar e a casa de Abimeleque curada pela oração de Abraão, aproxima-se enfim o tempo marcado para o cumprimento da promessa.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn20-1",
+      "eraId": "gn_20",
+      "seriesTitle": "Gerar · Parte 1/2 — O Sonho de Abimeleque",
+      "nextLabel": "Parte 2/2 — Honra Restaurada e Cura",
+      "nextReelId": "reel-gn20-2",
+      "characterId": "abimeleque",
+      "videoAsset": "assets/media/gn_20/videos/gn20_sonho_abimeleque.mp4",
+      "posterAsset": "assets/media/gn_20/gn20_sonho_abimeleque_post.jpg",
+      "mediaHint": "Vídeo animado: luz noturna na câmara real de Gerar enquanto Abimeleque desperta em reverência após o sonho de advertência.",
+      "durationLabel": "0:12",
+      "likes": 470,
+      "caption": "Na noite silenciosa de Gerar, Deus me avisou em sonho, protegeu Sara e guardou a integridade do meu coração.",
+      "subtitle": "“Sei que você agiu com integridade de coração; por isso o impedi de pecar.” — Gn 20.6",
+      "ref": "Gn 20.1–13 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn20-2",
+      "eraId": "gn_20",
+      "seriesTitle": "Gerar · Parte 2/2 — Oração e Restauração",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn20-1",
+      "characterId": "abraao",
+      "videoAsset": "assets/media/gn_20/videos/gn20_restauracao_gerar.mp4",
+      "posterAsset": "assets/media/gn_20/gn20_oracao_cura_post.jpg",
+      "mediaHint": "Vídeo animado: reconciliação serena em Gerar e a oração de Abraão sob o céu aberto, preparando o nascimento de Isaque em Gênesis 21.",
+      "durationLabel": "0:12",
+      "likes": 524,
+      "caption": "Devolvida a honra de Sara, orei por Abimeleque — e a cura de sua casa abriu caminho para o milagre há tantos anos prometido.",
+      "subtitle": "“Então Abraão orou a Deus, e Deus curou Abimeleque, sua esposa e suas servas.” — Gn 20.17",
+      "ref": "Gn 20.14–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

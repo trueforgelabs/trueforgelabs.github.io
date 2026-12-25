@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo148": {
+      "word": "Louvem o Senhor o sol e a lua",
+      "characterId": "criacao",
+      "question": "O sol e a lua podem louvar?",
+      "characterAnswer": "Eles louvam existindo como Deus os fez. O salmo convida toda a criação, do céu ao mar, a fazer parte do mesmo coro. Ninguém fica de fora, nem os velhos, nem as crianças.",
+      "appNote": "O Sl 148 inspirou o 'Cântico do Irmão Sol' de Francisco de Assis. A ordem vai do céu para a terra, como em Gn 1.",
+      "ref": "Sl 148 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_148",
+      "title": "Toda a Criação Louva",
+      "ref": "Sl 148.1–14",
+      "state": "playable",
+      "description": "O louvor começa nos céus, com anjos, sol, lua e estrelas, e desce à terra: monstros marinhos, fogo, granizo, neve, montes, árvores, animais, reis e povos, moços e moças, velhos e crianças. Todos devem louvar o nome do Senhor, o único que é exaltado.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_148": [
+      {
+        "id": "st-sl148-1",
+        "characterId": "criacao",
+        "time": "Do Céu à Terra",
+        "image": "assets/media/sl_148/sl148_salmo_148_post.jpg",
+        "mediaHint": "Uma cena cósmica: anjos, sol, lua e estrelas no alto; montanhas, árvores, animais e pessoas de todas as idades embaixo, todos voltados para o alto.",
+        "ref": "Sl 148.1–14 · ONBV",
+        "caption": "O salmista chama: Aleluia! Louvem o Senhor nos céus!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_148": [
+      {
+        "id": "post-sl148-salmo-148",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Do Céu à Terra",
+        "ref": "Sl 148.1–14 · ONBV",
+        "badge": "Salmos 148 · Salmo · Um Coro Cósmico",
+        "image": "assets/media/sl_148/sl148_salmo_148_post.jpg",
+        "mediaHint": "Uma cena cósmica: anjos, sol, lua e estrelas no alto; montanhas, árvores, animais e pessoas de todas as idades embaixo, todos voltados para o alto.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 776,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Louvem o Senhor, anjos e exércitos celestiais! "
+          },
+          {
+            "type": "term",
+            "key": "salmo148",
+            "value": "Louvem o Senhor o sol e a lua"
+          },
+          {
+            "type": "text",
+            "value": "! Louvem o Senhor da terra: mares, fogo, granizo e neve, montes e árvores, animais e aves, reis e povos, moços e moças, velhos e crianças!"
+          }
+        ],
+        "verse": {
+          "id": "sl-148-1-14",
+          "ref": "Salmos 148.1–14",
+          "book": "sl",
+          "chapter": 148,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.148.NVI"
+        },
+        "contextNote": "O salmo convoca moços e moças, velhos e crianças (Sl 148.12).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl148-1",
+      "eraId": "sl_148",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 149",
+      "nextReelId": "reel-sl149-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_148/videos/sl148_salmo_148_reel.mp4",
+      "posterAsset": "assets/media/sl_148/sl148_salmo_148_post.jpg",
+      "mediaHint": "Uma cena cósmica: anjos, sol, lua e estrelas no alto; montanhas, árvores, animais e pessoas de todas as idades embaixo, todos voltados para o alto.",
+      "durationLabel": "0:34",
+      "likes": 758,
+      "caption": "Sol, lua, mar, montes, animais e pessoas: toda a criação louva o Senhor.",
+      "subtitle": "“Louvem o Senhor o sol e a lua” — Sl 148.3",
+      "ref": "Sl 148.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

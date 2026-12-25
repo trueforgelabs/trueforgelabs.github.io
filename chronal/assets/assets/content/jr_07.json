@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias7": {
+      "word": "Vocês pensam que o meu templo é um esconderijo de ladrões",
+      "characterId": "jeremias",
+      "question": "O templo não protegia o povo?",
+      "characterAnswer": "Eu vi o povo tratar o templo como amuleto. Mas Deus não mora num prédio que cobre pecados. Silo também tinha o tabernáculo, e foi destruída.",
+      "appNote": "Jesus cita 7.11 ao purificar o templo (Mt 21.13). Silo abrigou o tabernáculo nos dias de Eli (1 Sm 1–4). O vale de Hinom (7.31) deu origem ao nome Geena.",
+      "ref": "Jr 7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_07",
+      "title": "O Sermão no Templo",
+      "ref": "Jr 7.1–34",
+      "state": "playable",
+      "description": "Na porta do templo, Jeremias diz ao povo que não confie em palavras enganosas: templo do Senhor, templo do Senhor! Eles roubam, matam, adulteram e depois vêm ao templo achando que estão seguros. O templo virou covil de ladrões. Deus fará com ele o que fez com Silo. Nem a oração de Jeremias vai mudar isso.",
+      "avatars": [
+        "jeremias",
+        "eli"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_07": [
+      {
+        "id": "st-jr07-1",
+        "characterId": "jeremias",
+        "time": "Na Porta do Templo",
+        "image": "assets/media/jr_07/jr07_jeremias_7_post.jpg",
+        "mediaHint": "Jeremias de pé na porta do templo, apontando para dentro, enquanto o povo entra com sacrifícios e as mãos sujas.",
+        "ref": "Jr 7.1–34 · ONBV",
+        "caption": "Eu fiquei na porta do templo e falei a todos que entravam."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_07": [
+      {
+        "id": "post-jr07-jeremias-7",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Na Porta do Templo",
+        "ref": "Jr 7.1–34 · ONBV",
+        "badge": "Jeremias 7 · Jerusalém · Covil de Ladrões",
+        "image": "assets/media/jr_07/jr07_jeremias_7_post.jpg",
+        "mediaHint": "Jeremias de pé na porta do templo, apontando para dentro, enquanto o povo entra com sacrifícios e as mãos sujas.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles repetem: templo do Senhor! Eu digo a palavra de Deus: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias7",
+            "value": "Vocês pensam que o meu templo é um esconderijo de ladrões"
+          },
+          {
+            "type": "text",
+            "value": "? Vão até Silo e vejam o que eu fiz lá."
+          }
+        ],
+        "verse": {
+          "id": "jr-07-1-34",
+          "ref": "Jeremias 7.1–34",
+          "book": "jr",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.7.NVI"
+        },
+        "contextNote": "O capítulo 26 conta a reação ao mesmo sermão: Jeremias quase foi morto.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr07-1",
+      "eraId": "jr_07",
+      "seriesTitle": "Jeremias · O Chamado e os Avisos",
+      "nextLabel": "Ir para Jr 8",
+      "nextReelId": "reel-jr08-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_07/videos/jr07_jeremias_7_reel.mp4",
+      "posterAsset": "assets/media/jr_07/jr07_jeremias_7_post.jpg",
+      "mediaHint": "Jeremias de pé na porta do templo, apontando para dentro, enquanto o povo entra com sacrifícios e as mãos sujas.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Eu digo: o templo de Deus não é esconderijo de ladrões.",
+      "subtitle": "“Vocês pensam que o meu templo é um esconderijo de ladrões” — Jr 7.11",
+      "ref": "Jr 7.1–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

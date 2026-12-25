@@ -1,0 +1,106 @@
+{
+  "characters": {},
+  "terms": {
+    "daniel2": {
+      "word": "há um Deus nos céus que revela segredos",
+      "characterId": "daniel",
+      "question": "Como Daniel ficou tão calmo diante do rei?",
+      "characterAnswer": "Eu não fiquei calmo por mim. Orei com os meus amigos e louvei a Deus antes de falar com o rei. Eu sabia que o segredo não era meu, era de Deus.",
+      "appNote": "Os metais costumam ser lidos como Babilônia, Média-Pérsia, Grécia e Roma. Jesus fala da pedra rejeitada que esmaga em Lc 20.17–18. 2.4–7.28 foi escrito em aramaico.",
+      "ref": "Dn 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dn_02",
+      "title": "A Estátua e a Pedra",
+      "ref": "Dn 2.1–49",
+      "state": "playable",
+      "description": "Nabucodonosor tem um sonho e exige que os sábios contem o sonho e o significado, ou morrerão. Ninguém consegue. Daniel pede tempo, ora com os amigos, e Deus revela o segredo. A estátua tem cabeça de ouro, peito de prata, ventre de bronze, pernas de ferro e pés de ferro e barro. Uma pedra cortada sem mãos a destrói e vira uma montanha: o reino de Deus.",
+      "avatars": [
+        "daniel",
+        "nabucodonosor",
+        "sadraque",
+        "mesaque",
+        "abede_nego"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dn_02": [
+      {
+        "id": "st-dn02-1",
+        "characterId": "daniel",
+        "time": "Diante do Rei",
+        "image": "assets/media/dn_02/dn02_daniel_2_post.jpg",
+        "mediaHint": "Daniel diante de Nabucodonosor descrevendo uma estátua enorme de metais, enquanto uma pedra rola de uma montanha em direção aos pés de barro.",
+        "ref": "Dn 2.1–49 · ONBV",
+        "caption": "Eu contei ao rei o sonho que ninguém sabia."
+      }
+    ]
+  },
+  "postsByEra": {
+    "dn_02": [
+      {
+        "id": "post-dn02-daniel-2",
+        "type": "image",
+        "characterId": "daniel",
+        "time": "Diante do Rei",
+        "ref": "Dn 2.1–49 · ONBV",
+        "badge": "Daniel 2 · Babilônia · O Reino que Não Acaba",
+        "image": "assets/media/dn_02/dn02_daniel_2_post.jpg",
+        "mediaHint": "Daniel diante de Nabucodonosor descrevendo uma estátua enorme de metais, enquanto uma pedra rola de uma montanha em direção aos pés de barro.",
+        "featuredCharacters": [
+          "daniel"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os sábios iam morrer, e eu orei com os meus amigos. Deus me mostrou o sonho. Eu disse ao rei: "
+          },
+          {
+            "type": "term",
+            "key": "daniel2",
+            "value": "há um Deus nos céus que revela segredos"
+          },
+          {
+            "type": "text",
+            "value": ". Uma pedra vai derrubar todos os reinos."
+          }
+        ],
+        "verse": {
+          "id": "dn-02-1-49",
+          "ref": "Daniel 2.1–49",
+          "book": "dn",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 49,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DAN.2.NVI"
+        },
+        "contextNote": "O capítulo 2 é o primeiro de vários em que Daniel mostra que Deus governa os reinos humanos.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dn02-1",
+      "eraId": "dn_02",
+      "seriesTitle": "Daniel · Fiéis na Babilônia",
+      "nextLabel": "Ir para Dn 3",
+      "nextReelId": "reel-dn03-1",
+      "characterId": "daniel",
+      "videoAsset": "assets/media/dn_02/videos/dn02_daniel_2_reel.mp4",
+      "posterAsset": "assets/media/dn_02/dn02_daniel_2_post.jpg",
+      "mediaHint": "Daniel diante de Nabucodonosor descrevendo uma estátua enorme de metais, enquanto uma pedra rola de uma montanha em direção aos pés de barro.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu disse ao rei: há um Deus nos céus que revela segredos.",
+      "subtitle": "“há um Deus nos céus que revela segredos” — Dn 2.28",
+      "ref": "Dn 2.1–49 · ONBV",
+      "comments": []
+    }
+  ]
+}

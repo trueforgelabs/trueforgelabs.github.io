@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "galatas3": {
+      "word": "Ó gálatas insensatos! Quem os enfeitiçou?",
+      "characterId": "paulo",
+      "question": "Para que serviu a Lei?",
+      "characterAnswer": "A Lei foi como um guia que acompanha a criança até a idade certa. Eu vivi sob ela. Quando Cristo veio, nós passamos a ser filhos pela fé.",
+      "appNote": "A promessa a Abraão não podia ser cancelada pela Lei, dada quatrocentos e trinta anos depois (3.17).",
+      "ref": "Gl 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gl_03",
+      "title": "Ó Gálatas Insensatos",
+      "ref": "Gl 3.1–29",
+      "state": "playable",
+      "description": "Quem enfeitiçou os gálatas? Eles receberam o Espírito pela fé, e não pela Lei. Abraão creu em Deus, e os que creem são filhos de Abraão. Cristo os resgatou da maldição da Lei, tornando-se maldição em seu lugar. A Lei, vinda quatrocentos e trinta anos depois, não cancela a promessa; ela foi um guia até Cristo. Em Cristo não há judeu nem grego, escravo nem livre, homem nem mulher.",
+      "avatars": [
+        "paulo",
+        "jesus",
+        "abraao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gl_03": [
+      {
+        "id": "st-gl03-1",
+        "characterId": "paulo",
+        "time": "Às Igrejas da Galácia",
+        "image": "assets/media/gl_03/gl03_galatas_3_post.jpg",
+        "mediaHint": "Um menino caminhando para a escola ao lado de um tutor numa rua romana, com tábuas de escrever nas mãos.",
+        "ref": "Gl 3.1–29 · ONBV",
+        "caption": "Eu não acredito que eles esqueceram a cruz."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gl_03": [
+      {
+        "id": "post-gl03-galatas-3",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Às Igrejas da Galácia",
+        "ref": "Gl 3.1–29 · ONBV",
+        "badge": "Gálatas 3 · Galácia · Filhos pela Fé",
+        "image": "assets/media/gl_03/gl03_galatas_3_post.jpg",
+        "mediaHint": "Um menino caminhando para a escola ao lado de um tutor numa rua romana, com tábuas de escrever nas mãos.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu mostrei a cruz diante dos olhos deles com a minha pregação. Agora pergunto: "
+          },
+          {
+            "type": "term",
+            "key": "galatas3",
+            "value": "Ó gálatas insensatos! Quem os enfeitiçou?"
+          }
+        ],
+        "verse": {
+          "id": "gl-03-1-29",
+          "ref": "Gálatas 3.1–29",
+          "book": "gl",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GAL.3.NVI"
+        },
+        "contextNote": "3.28: todos são um em Cristo Jesus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gl03-1",
+      "eraId": "gl_03",
+      "seriesTitle": "Gálatas · Filhos pela Fé",
+      "nextLabel": "Ir para Gl 4",
+      "nextReelId": "reel-gl04-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/gl_03/videos/gl03_galatas_3_reel.mp4",
+      "posterAsset": "assets/media/gl_03/gl03_galatas_3_post.jpg",
+      "mediaHint": "Um menino caminhando para a escola ao lado de um tutor numa rua romana, com tábuas de escrever nas mãos.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu digo: somos todos iguais; somos um em Cristo Jesus.",
+      "subtitle": "“todos vocês são filhos de Deus por meio da fé em Jesus Cristo” — Gl 3.26",
+      "ref": "Gl 3.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

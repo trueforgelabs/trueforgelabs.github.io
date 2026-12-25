@@ -1,0 +1,154 @@
+{
+  "characters": {},
+  "terms": {
+    "altarIncenso": {
+      "word": "Altar de Incenso diante do Véu",
+      "characterId": "arao",
+      "question": "O que simbolizava o incenso perfumado queimado manhã e tarde diante do Véu?",
+      "characterAnswer": "Diferente do altar de bronze no pátio, este pequeno altar todo revestido de ouro ficava dentro do Lugar Santo, bem diante do Véu da Arca! Toda manhã e toda tarde, ao cuidar das lâmpadas, eu queimava ali incenso aromático — símbolo das orações do povo subindo continuamente a Deus!",
+      "appNote": "A fórmula do óleo santo da unção e do incenso (v. 22–38) era exclusiva para o culto ao Senhor — ensinando a diferença entre o sagrado e o uso comercial comum.",
+      "ref": "Êx 30.1–10, 22–38 · ONBV"
+    },
+    "meioSicloIgual": {
+      "word": "nem o rico dará mais nem o pobre dará menos",
+      "characterId": "moises",
+      "question": "Por que o rico e o pobre pagavam exatamente o mesmo meio ciclo de prata no recenseamento?",
+      "characterAnswer": "Para deixar gravada uma verdade eterna no coração de Israel: diante de Deus, a vida do mais pobre vale EXATAMENTE o mesmo que a vida do príncipe mais rico! Todos contribuíam igualmente com meio ciclo para a manutenção da Tenda do Encontro!",
+      "appNote": "A Bacia de Bronze (v. 17–21), colocada entre a Tenda e o Altar para os sacerdotes lavarem mãos e pés antes de servir, ensina pureza e reverência no serviço diário.",
+      "ref": "Êx 30.11–21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_30",
+      "title": "O Altar de Incenso, a Bacia e o Óleo da Unção",
+      "ref": "Êx 30.1–38",
+      "state": "playable",
+      "description": "Completam-se os utensílios sagrados: o Altar de Incenso de ouro, o meio ciclo igual para rico e pobre, a Bacia de Bronze, o óleo da unção e o perfume sagrado.",
+      "avatars": [
+        "arao",
+        "moises",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_30": [
+      {
+        "id": "st-ex30-1",
+        "characterId": "arao",
+        "time": "Lugar Santo · Perfume de oração",
+        "image": "assets/media/ex_30/ex30_altar_incenso_post.jpg",
+        "mediaHint": "Interior dourado do Lugar Santo diante do Véu: o delicado Altar de Incenso revestido de ouro puro com colunas suaves de fumaça aromática azulada subindo sob o brilho das sete lâmpadas da Menorá.",
+        "ref": "Êx 30.1–38 · ONBV",
+        "caption": "Manhã e tarde o incenso aromático sobe diante do Véu, a Bacia de Bronze purifica mãos e pés no pátio e o meio ciclo lembra que rico e pobre têm igual valor diante de Deus!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_30": [
+      {
+        "id": "post-ex30-incenso-resgate",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Lugar Santo · Oração contínua e igualdade",
+        "ref": "Êx 30.1–16 · ONBV",
+        "badge": "Êxodo 30 · Parte 1/2 · Altar de Incenso e Resgate",
+        "image": "assets/media/ex_30/ex30_altar_incenso_post.jpg",
+        "mediaHint": "Arão (aparência canônica) oferecendo incenso perfumado sobre o altar de ouro diante do Véu enquanto a fragrância luminosa sobe em silêncio reverente.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 714,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Bem diante do Véu fica o "
+          },
+          {
+            "type": "term",
+            "key": "altarIncenso",
+            "value": "Altar de Incenso diante do Véu"
+          },
+          {
+            "type": "text",
+            "value": ", revestido de ouro puro, onde nenhuma oferta profana pode ser queimada. E para o sustento do santuário durante o recenseamento, cada pessoa entrega meio ciclo de prata — "
+          },
+          {
+            "type": "term",
+            "key": "meioSicloIgual",
+            "value": "nem o rico dará mais nem o pobre dará menos"
+          },
+          {
+            "type": "text",
+            "value": ", proclamando a igual dignidade de toda vida humana diante de Deus!"
+          }
+        ],
+        "verse": {
+          "id": "ex-30-1-16",
+          "ref": "Êxodo 30.1–16",
+          "book": "ex",
+          "chapter": 30,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.30.NVI"
+        },
+        "contextNote": "Repare na beleza social de Êxodo 30.15: ninguém podia comprar status privilegiado diante de Deus pagando mais, e ninguém ficava excluído por ter pouco!",
+        "comments": []
+      },
+      {
+        "id": "post-ex30-bacia-oleo-incenso",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Átrio e Santuário · Pureza e perfume exclusivo",
+        "ref": "Êx 30.17–38 · ONBV",
+        "badge": "Êxodo 30 · Parte 2/2 · Bacia, Óleo e Incenso",
+        "image": "assets/media/ex_30/ex30_bacia_oleo_post.jpg",
+        "mediaHint": "A grande Bacia de Bronze cheia de água límpida entre o altar e a Tenda, acompanhada de frascos de mirra, canela, cálamo, cássia e especiarias finas para o óleo sagrado e o incenso.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 625,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Entre a Tenda e o Altar fica a Bacia de Bronze cheia de água para que os sacerdotes lavem mãos e pés antes de servir. E Deus revelou receitas exclusivas de perfumista para o óleo sagrado da unção (mirra, canela, cálamo, cássia e azeite) e o incenso puro — reservados inteiramente para o santuário santo!"
+          }
+        ],
+        "verse": {
+          "id": "ex-30-17-38",
+          "ref": "Êxodo 30.17–38",
+          "book": "ex",
+          "chapter": 30,
+          "fromVerse": 17,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.30.NVI"
+        },
+        "contextNote": "Visão (ouro e cores), audição (sinos do manto), tato (lavagem na bacia) e olfato (óleo perfumado e incenso): a adoração no Tabernáculo envolvia todos os sentidos humanos!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex30-1",
+      "eraId": "ex_30",
+      "seriesTitle": "Altar de Incenso · Orações que Sobem",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex30-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/ex_30/videos/ex30_altar_incenso.mp4",
+      "posterAsset": "assets/media/ex_30/ex30_altar_incenso_post.jpg",
+      "mediaHint": "Vídeo animado: fumaça aromática dourada subindo serenamente do Altar de Incenso diante do Véu do Lugar Santíssimo ao amanhecer e ao cair da tarde.",
+      "durationLabel": "0:12",
+      "likes": 690,
+      "caption": "Incenso perfumado manhã e tarde, água pura na Bacia de Bronze e valor igual para rico e pobre diante de Deus.",
+      "subtitle": "“Nem o rico dará mais, nem o pobre dará menos.” — Êx 30.15",
+      "ref": "Êx 30.1–38 · ONBV",
+      "comments": []
+    }
+  ]
+}

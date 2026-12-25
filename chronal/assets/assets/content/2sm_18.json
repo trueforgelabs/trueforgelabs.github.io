@@ -1,0 +1,126 @@
+{
+  "characters": {},
+  "terms": {
+    "meuFilhoAbsalao": {
+      "word": "Meu filho Absalão, meu filho, meu filho Absalão!",
+      "characterId": "davi",
+      "question": "Por que você chorou tanto por um filho que tentou tomar o seu trono e a sua vida?",
+      "characterAnswer": "Porque ele continuava sendo meu filho. Eu via nele o meu próprio pecado: a espada que entrou na minha casa por causa do que fiz com Urias. Quem me dera ter morrido em seu lugar, Absalão!",
+      "appNote": "O lamento de Davi (2 Sm 18.33) é um dos momentos mais emotivos da Bíblia. Absalão havia erguido uma coluna para si mesmo no vale do Rei, pois não tinha filho para lembrar seu nome (18.18).",
+      "ref": "2 Sm 18.33 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_18",
+      "title": "Meu Filho Absalão",
+      "ref": "2 Sm 18.1–33",
+      "state": "playable",
+      "description": "Davi organiza o exército em Maanaim e pede: tratem com brandura o jovem Absalão. Na floresta de Efraim, Absalão fica preso pelos cabelos num carvalho, e Joabe o mata contra a ordem do rei. Ao receber a notícia, Davi chora: meu filho Absalão, quem me dera ter morrido em seu lugar!",
+      "avatars": [
+        "davi",
+        "absalao",
+        "joabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_18": [
+      {
+        "id": "st-2sm18-1",
+        "characterId": "davi",
+        "time": "Porta de Maanaim · Quarto sobre a Porta",
+        "image": "assets/media/2sm_18/2sm18_carvalho_absalao_post.jpg",
+        "mediaHint": "Davi subindo as escadas do quarto sobre a porta de Maanaim, com as mãos no rosto, chorando, enquanto um mensageiro etíope permanece parado na entrada.",
+        "ref": "2 Sm 18.1–33 · ONBV",
+        "caption": "Fiquei sentado entre as duas portas da cidade esperando notícias. O vigia anunciou dois corredores. Eu só queria saber uma coisa: o jovem Absalão está bem?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_18": [
+      {
+        "id": "post-2sm18-carvalho-absalao",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Porta de Maanaim · Quarto sobre a Porta",
+        "ref": "2 Sm 18.1–33 · ONBV",
+        "badge": "2 Samuel 18 · Maanaim · Quem Me Dera Morrer em Seu Lugar",
+        "image": "assets/media/2sm_18/2sm18_carvalho_absalao_post.jpg",
+        "mediaHint": "Davi subindo as escadas do quarto sobre a porta de Maanaim, com as mãos no rosto, chorando, enquanto um mensageiro etíope permanece parado na entrada.",
+        "featuredCharacters": [
+          "davi",
+          "absalao",
+          "joabe"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pedi a "
+          },
+          {
+            "type": "mention",
+            "characterId": "joabe",
+            "value": "@joabe.comandante"
+          },
+          {
+            "type": "text",
+            "value": " diante de todos: tratem com brandura o jovem "
+          },
+          {
+            "type": "mention",
+            "characterId": "absalao",
+            "value": "@absalao.principe"
+          },
+          {
+            "type": "text",
+            "value": ", por amor de mim. Venceram a batalha na floresta de Efraim — mas meu filho ficou preso pelos cabelos num carvalho, e Joabe cravou três dardos no seu coração. "
+          },
+          {
+            "type": "term",
+            "key": "meuFilhoAbsalao",
+            "value": "Meu filho Absalão, meu filho, meu filho Absalão!"
+          }
+        ],
+        "verse": {
+          "id": "2sm-18-1-33",
+          "ref": "2 Samuel 18.1–33",
+          "book": "2sm",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.18.NVI"
+        },
+        "contextNote": "A vitória do exército de Davi virou luto, e os soldados entraram na cidade 'como quem tem vergonha por ter fugido da batalha' (2 Sm 19.2–3).",
+        "comments": [
+          {
+            "characterId": "joabe",
+            "role": "Comandante do exército",
+            "text": "Eu não ia perder tempo com ele. Enquanto Absalão vivesse, o reino não teria paz."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm18-1",
+      "eraId": "2sm_18",
+      "seriesTitle": "2 Samuel · A Revolta de Absalão",
+      "nextLabel": "Ir para 2 Sm 19",
+      "nextReelId": "reel-2sm19-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/2sm_18/videos/2sm18_carvalho_absalao_reel.mp4",
+      "posterAsset": "assets/media/2sm_18/2sm18_carvalho_absalao_post.jpg",
+      "mediaHint": "Davi subindo as escadas do quarto sobre a porta de Maanaim, com as mãos no rosto, chorando, enquanto um mensageiro etíope permanece parado na entrada.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "Vencemos a batalha e eu perdi meu filho. Absalão, meu filho, meu filho!",
+      "subtitle": "“Meu filho Absalão, meu filho, meu filho Absalão!” — 2 Sm 18.33",
+      "ref": "2 Sm 18.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

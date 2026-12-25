@@ -1,0 +1,201 @@
+{
+  "characters": {},
+  "terms": {
+    "niloEmSangue": {
+      "word": "as águas do Nilo se transformaram em sangue",
+      "characterId": "moises",
+      "question": "Por que a primeira praga atingiu justamente o rio Nilo?",
+      "characterAnswer": "O Egito chamava o Nilo de “dádiva dos deuses” — adoravam Hapi, deus da cheia do rio, como fonte de toda vida. Quando Arão estendeu o cajado e toda água do Nilo, canais, lagos e até jarras de pedra virou sangue, Deus provou logo no primeiro sinal quem é realmente o Senhor da criação!",
+      "appNote": "Os magos egípcios conseguiram imitar a transformação de água em sangue — mas repare na ironia: eles só aumentaram o problema, incapazes de devolver água limpa ao povo!",
+      "ref": "Êx 7.14–25 · ONBV"
+    },
+    "cajadoEngoleSerpentes": {
+      "word": "o cajado de Arão engoliu os cajados deles",
+      "characterId": "arao",
+      "question": "O que significava o cajado de Arão engolir os cajados dos magos do Egito?",
+      "characterAnswer": "Antes mesmo da primeira praga, Deus deu um sinal claro ao Faraó sem ferir ninguém: mesmo quando os magos da corte reproduziram o sinal das serpentes com suas artes ocultas, a serpente do meu cajado engoliu todas as deles — anunciando quem venceria aquele embate!",
+      "appNote": "A idade de Moisés (80) e Arão (83) registrada no v. 7 mostra que Deus nunca limita sua obra à juventude — a maior missão da vida deles começou aos oitenta anos.",
+      "ref": "Êx 7.7–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_07",
+      "title": "As Serpentes e a 1ª Praga · O Nilo em Sangue",
+      "ref": "Êx 7.1–25",
+      "state": "playable",
+      "description": "Começa o grande embate espiritual no Egito: o cajado de Arão engole os dos magos, e as águas sagradas do Nilo se transformam em sangue por sete dias.",
+      "avatars": [
+        "moises",
+        "arao",
+        "farao_exodo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_07": [
+      {
+        "id": "st-ex07-1",
+        "characterId": "arao",
+        "time": "Palácio Real · Sinal das serpentes",
+        "image": "assets/media/ex_07/ex07_cajado_serpentes_post.jpg",
+        "mediaHint": "Salão real egípcio monumental: Arão e Moisés (aparências canônicas) de pé serenos enquanto a serpente do cajado de Arão domina as serpentes dos magos egípcios diante do Faraó do Êxodo chocado.",
+        "ref": "Êx 7.8–13 · ONBV",
+        "caption": "Os magos imitaram o sinal das serpentes, mas o meu cajado engoliu todos os cajados deles! Mesmo assim o Faraó endureceu o coração."
+      },
+      {
+        "id": "st-ex07-2",
+        "characterId": "moises",
+        "time": "Margens do Nilo · 1ª Praga",
+        "image": "assets/media/ex_07/ex07_nilo_sangue_post.jpg",
+        "mediaHint": "Manhã dramática às margens do rio Nilo: Moisés e Arão (aparências canônicas) tocando o rio com o cajado diante do Faraó e sua escolta enquanto as águas azuladas se transformam instantaneamente em correnteza carmesim.",
+        "ref": "Êx 7.14–25 · ONBV",
+        "caption": "“Nisto saberás que eu sou o Senhor!” Arão feriu as águas do Nilo diante dos olhos do Faraó, e o grande rio do Egito se tornou sangue por sete dias."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_07": [
+      {
+        "id": "post-ex07-cajado-magos",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Corte do Egito · 80 e 83 anos",
+        "ref": "Êx 7.1–13 · ONBV",
+        "badge": "Êxodo 7 · Parte 1/2 · Duelo de sinais",
+        "image": "assets/media/ex_07/ex07_cajado_serpentes_post.jpg",
+        "mediaHint": "Piso de mármore pintado da corte do Faraó: Moisés e Arão enfrentando os sábios e magos egípcios enquanto a serpente do cajado de Arão engole as demais.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "farao_exodo"
+        ],
+        "likes": 784,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Aos oitenta anos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " e oitenta e três meus, voltamos diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_exodo",
+            "value": "@farao.exodo"
+          },
+          {
+            "type": "text",
+            "value": ". Quando ele exigiu um milagre, lancei meu cajado ao chão — os magos egípcios imitaram o prodígio, mas "
+          },
+          {
+            "type": "term",
+            "key": "cajadoEngoleSerpentes",
+            "value": "o meu cajado engoliu os cajados deles"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "ex-7-1-13",
+          "ref": "Êxodo 7.1–13",
+          "book": "ex",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.7.NVI"
+        },
+        "contextNote": "As dez pragas não são meros fenômenos naturais aleatórios — Êxodo 12.12 explica que cada uma delas é um juízo direto contra os falsos deuses adorados pelo Egito!",
+        "comments": []
+      },
+      {
+        "id": "post-ex07-primeira-praga-sangue",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Margens do Nilo · 1ª Praga",
+        "ref": "Êx 7.14–25 · ONBV",
+        "badge": "Êxodo 7 · Parte 2/2 · 1ª Praga · Sangue",
+        "image": "assets/media/ex_07/ex07_nilo_sangue_post.jpg",
+        "mediaHint": "Cena épica nas margens do Nilo ao amanhecer: Arão erguendo o cajado ao lado de Moisés diante do Faraó atônito enquanto as águas do grande rio e dos canais egípcios ficam inteiramente vermelhas de sangue.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "farao_exodo"
+        ],
+        "likes": 918,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pela manhã fomos ao encontro de "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_exodo",
+            "value": "@farao.exodo"
+          },
+          {
+            "type": "text",
+            "value": " na beira do rio. À vista de toda a corte, "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " feriu o rio com o cajado e "
+          },
+          {
+            "type": "term",
+            "key": "niloEmSangue",
+            "value": "as águas do Nilo se transformaram em sangue"
+          },
+          {
+            "type": "text",
+            "value": " — até nas vasilhas de madeira e pedra! Por sete dias os egípcios cavaram poços à beira do rio para beber, mas o Faraó deu as costas e voltou ao palácio."
+          }
+        ],
+        "verse": {
+          "id": "ex-7-14-25",
+          "ref": "Êxodo 7.14–25",
+          "book": "ex",
+          "chapter": 7,
+          "fromVerse": 14,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.7.NVI"
+        },
+        "contextNote": "Repare na justiça poética da primeira praga: em Êxodo 1.22, o Faraó mandou lançar os bebês hebreus no Nilo — agora Deus transforma o próprio Nilo em sangue diante dos olhos do rei!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex07-1",
+      "eraId": "ex_07",
+      "seriesTitle": "As Dez Pragas · 1ª Praga — O Nilo em Sangue",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex07-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_07/videos/ex07_nilo_sangue.mp4",
+      "posterAsset": "assets/media/ex_07/ex07_nilo_sangue_post.jpg",
+      "mediaHint": "Vídeo animado: o cajado de Arão tocando as águas calmas do Nilo e ondas carmesim se espalhando pelo grande rio do Egito diante do Faraó.",
+      "durationLabel": "0:12",
+      "likes": 895,
+      "caption": "O primeiro grande sinal atinge o coração do Egito: as águas sagradas do Nilo viram sangue diante do Faraó.",
+      "subtitle": "“Nisto saberás que eu sou o Senhor!” — Êx 7.17",
+      "ref": "Êx 7.14–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

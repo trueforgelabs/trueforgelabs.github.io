@@ -1,0 +1,196 @@
+{
+  "characters": {
+    "elcana": {
+      "id": "elcana",
+      "name": "Elcana",
+      "handle": "@elcana.efraim",
+      "avatar": "assets/characters/elcana/avatar.jpg",
+      "sheetAsset": "assets/characters/elcana/sheet.jpg",
+      "status": "Subia todo ano a Siló com a família",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1sm_01",
+      "bio": "Homem de Ramataim-Zofim, nas montanhas de Efraim. Todo ano eu subia a Siló para adorar e oferecer sacrifícios — e dava a Ana uma porção especial, porque eu a amava.",
+      "lineage": "Montanhas de Efraim · Marido de Ana"
+    },
+    "ana": {
+      "id": "ana",
+      "name": "Ana",
+      "handle": "@ana.rama",
+      "avatar": "assets/characters/ana/avatar.jpg",
+      "sheetAsset": "assets/characters/ana/sheet.jpg",
+      "status": "Pedi ao Senhor, e Ele me ouviu",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1sm_01",
+      "bio": "Mulher de Elcana, de Ramataim. Chorei por anos sem filhos e derramei minha alma diante do Senhor em Siló. Ele me deu Samuel, e eu o devolvi ao Senhor por toda a vida.",
+      "lineage": "Montanhas de Efraim · Mulher de Elcana"
+    },
+    "eli": {
+      "id": "eli",
+      "name": "Eli",
+      "handle": "@eli.silo",
+      "avatar": "assets/characters/eli/avatar.jpg",
+      "sheetAsset": "assets/characters/eli/sheet.jpg",
+      "status": "Sacerdote de Siló, de olhos cansados",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "1sm_01",
+      "bio": "Sacerdote e juiz em Siló. Pensei que Ana estivesse embriagada, mas a abençoei; criei o menino Samuel no santuário e ouvi dele o juízo sobre a minha casa, porque não corrigi meus filhos.",
+      "lineage": "Sacerdote de Siló · Descendente de Arão"
+    },
+    "samuel": {
+      "id": "samuel",
+      "name": "Samuel",
+      "handle": "@samuel.profeta",
+      "avatar": "assets/characters/samuel/avatar.jpg",
+      "sheetAsset": "assets/characters/samuel/sheet.jpg",
+      "status": "Fale, Senhor, o seu servo está ouvindo",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1sm_01",
+      "bio": "Filho de Elcana e Ana, consagrado ao Senhor desde menino em Siló. Ouvi a voz de Deus de noite no santuário, julguei Israel de Ramá e ungi os dois primeiros reis: Saul e Davi.",
+      "lineage": "Filho de Elcana e Ana · Profeta e juiz de Israel"
+    }
+  },
+  "terms": {
+    "votoDeAna": {
+      "word": "voto ao Senhor",
+      "characterId": "ana",
+      "question": "Como você teve coragem de entregar o filho que pediu por tantos anos?",
+      "characterAnswer": "Porque eu nunca pedi um filho só para mim! Pedi para o Senhor, e Ele respondeu. Quando desmamei Samuel, eu o levei a Siló com um novilho, farinha e vinho, e disse a Eli: eu sou aquela mulher que orava aqui. Agora ele pertence ao Senhor.",
+      "appNote": "O nome Samuel soa como 'pedido a Deus' ou 'ouvido por Deus' (1 Sm 1.20). O voto de Ana inclui a consagração nazireia (cabelos nunca cortados), como a de Sansão.",
+      "ref": "1 Sm 1.11, 27–28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_01",
+      "title": "A Oração de Ana",
+      "ref": "1 Sm 1.1–28",
+      "state": "playable",
+      "description": "Elcana sobe todos os anos a Siló com suas duas mulheres. Ana, estéril e provocada por Penina, ora em silêncio no santuário; Eli pensa que ela está embriagada, mas a abençoa. Nasce Samuel, e Ana o entrega ao Senhor em Siló.",
+      "avatars": [
+        "ana",
+        "elcana",
+        "eli",
+        "samuel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_01": [
+      {
+        "id": "st-1sm01-1",
+        "characterId": "ana",
+        "time": "Santuário de Siló",
+        "image": "assets/media/1sm_01/1sm01_oracao_ana_post.jpg",
+        "mediaHint": "Ana ajoelhada à porta do santuário de Siló, com os lábios se movendo em oração silenciosa, enquanto o idoso Eli observa sentado ao lado do batente.",
+        "ref": "1 Sm 1.1–28 · ONBV",
+        "caption": "Chorei tanto que nem consegui comer na festa. Subi ao santuário e derramei minha alma diante do Senhor, só mexendo os lábios. Eli achou que eu estava bêbada!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_01": [
+      {
+        "id": "post-1sm01-oracao-ana",
+        "type": "image",
+        "characterId": "ana",
+        "time": "Santuário de Siló",
+        "ref": "1 Sm 1.1–28 · ONBV",
+        "badge": "1 Samuel 1 · Siló · Voto e Resposta",
+        "image": "assets/media/1sm_01/1sm01_oracao_ana_post.jpg",
+        "mediaHint": "Ana ajoelhada à porta do santuário de Siló, com os lábios se movendo em oração silenciosa, enquanto o idoso Eli observa sentado ao lado do batente.",
+        "featuredCharacters": [
+          "ana",
+          "eli",
+          "samuel"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fiz um "
+          },
+          {
+            "type": "term",
+            "key": "votoDeAna",
+            "value": "voto ao Senhor"
+          },
+          {
+            "type": "text",
+            "value": ": se o Senhor me desse um filho, eu o devolveria a Ele por toda a vida. "
+          },
+          {
+            "type": "mention",
+            "characterId": "eli",
+            "value": "@eli.silo"
+          },
+          {
+            "type": "text",
+            "value": " me abençoou, e hoje voltei a Siló com "
+          },
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": " pela mão. Pedi ao Senhor este menino, e Ele me ouviu!"
+          }
+        ],
+        "verse": {
+          "id": "1sm-01-1-28",
+          "ref": "1 Samuel 1.1–28",
+          "book": "1sm",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.1.NVI"
+        },
+        "contextNote": "1 Samuel começa como Juízes e Rute terminam: uma família comum em tempo de crise espiritual, por meio da qual Deus prepara um líder para Israel.",
+        "comments": [
+          {
+            "characterId": "elcana",
+            "role": "Marido de Ana",
+            "text": "Ana, por que você chora? Por que não come? Eu não sou melhor para você do que dez filhos?",
+            "replies": [
+              {
+                "characterId": "ana",
+                "role": "Mulher de Elcana",
+                "text": "Você é bom para mim, Elcana. Mas esta dor eu precisava entregar ao Senhor."
+              }
+            ]
+          },
+          {
+            "characterId": "eli",
+            "role": "Sacerdote de Siló",
+            "text": "Vá em paz, e que o Deus de Israel lhe conceda o que você pediu."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm01-1",
+      "eraId": "1sm_01",
+      "seriesTitle": "1 Samuel · Ana e Samuel",
+      "nextLabel": "Ir para 1 Sm 2",
+      "nextReelId": "reel-1sm02-1",
+      "characterId": "ana",
+      "videoAsset": "assets/media/1sm_01/videos/1sm01_oracao_ana_reel.mp4",
+      "posterAsset": "assets/media/1sm_01/1sm01_oracao_ana_post.jpg",
+      "mediaHint": "Ana ajoelhada à porta do santuário de Siló, com os lábios se movendo em oração silenciosa, enquanto o idoso Eli observa sentado ao lado do batente.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Pedi este filho ao Senhor, e Ele me ouviu. Agora eu o devolvo a Ele.",
+      "subtitle": "“Pedi ao Senhor que me desse este filho, e ele atendeu ao meu pedido.” — 1 Sm 1.27",
+      "ref": "1 Sm 1.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

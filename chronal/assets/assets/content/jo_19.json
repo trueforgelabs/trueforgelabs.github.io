@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "meuRedentor": {
+      "word": "Eu sei que o meu Redentor vive",
+      "characterId": "jo",
+      "question": "Como você teve essa certeza no meio de tanto abandono?",
+      "characterAnswer": "Quando todos me deixaram, só sobrou isso. Eu não tinha mais família, nem saúde, nem amigos. Mas eu sabia que havia alguém vivo que iria me resgatar, e que eu mesmo o veria.",
+      "appNote": "'Redentor' traduz goel, o parente próximo que resgatava, vingava ou defendia um familiar (Lv 25.25; Rt 4). Jó 19.25 é um dos textos mais citados sobre a esperança da ressurreição.",
+      "ref": "Jó 19.21–27 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_19",
+      "title": "Eu Sei que o meu Redentor Vive",
+      "ref": "Jó 19.1–29",
+      "state": "playable",
+      "description": "Jó lamenta que todos o abandonaram: irmãos, conhecidos, empregados, a própria esposa. Implora compaixão aos amigos. Então deseja que suas palavras fossem gravadas na rocha para sempre: ele sabe que o seu Redentor vive e que, mesmo depois da morte, verá a Deus com os próprios olhos.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_19": [
+      {
+        "id": "st-jo19-1",
+        "characterId": "jo",
+        "time": "Segunda Rodada · Jó Responde",
+        "image": "assets/media/jo_19/jo19_meu_redentor_vive_post.jpg",
+        "mediaHint": "Jó gravando letras numa rocha com um cinzel de ferro, com o rosto iluminado pelo nascer do sol.",
+        "ref": "Jó 19.1–29 · ONBV",
+        "caption": "Meus irmãos se afastaram de mim, meus parentes me abandonaram, e até a minha própria esposa acha o meu hálito repugnante."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_19": [
+      {
+        "id": "post-jo19-meu-redentor-vive",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Segunda Rodada · Jó Responde",
+        "ref": "Jó 19.1–29 · ONBV",
+        "badge": "Jó 19 · Uz · Gravado na Rocha",
+        "image": "assets/media/jo_19/jo19_meu_redentor_vive_post.jpg",
+        "mediaHint": "Jó gravando letras numa rocha com um cinzel de ferro, com o rosto iluminado pelo nascer do sol.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Tenham misericórdia de mim, meus amigos, porque a mão de Deus me derrubou! Quem me dera que as minhas palavras fossem gravadas na rocha para sempre: "
+          },
+          {
+            "type": "term",
+            "key": "meuRedentor",
+            "value": "Eu sei que o meu Redentor vive"
+          },
+          {
+            "type": "text",
+            "value": " e finalmente se colocará a meu favor sobre a terra. Depois que a minha carne for consumida, estarei na presença de Deus."
+          }
+        ],
+        "verse": {
+          "id": "jo-19-1-29",
+          "ref": "Jó 19.1–29",
+          "book": "jo",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.19.NVI"
+        },
+        "contextNote": "Este é o ponto alto da esperança de Jó, no meio do debate (Jó 19.25–27).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo19-1",
+      "eraId": "jo_19",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 20",
+      "nextReelId": "reel-jo20-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_19/videos/jo19_meu_redentor_vive_reel.mp4",
+      "posterAsset": "assets/media/jo_19/jo19_meu_redentor_vive_post.jpg",
+      "mediaHint": "Jó gravando letras numa rocha com um cinzel de ferro, com o rosto iluminado pelo nascer do sol.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "Todos me abandonaram. Mas eu sei que o meu Redentor vive.",
+      "subtitle": "“Eu sei que o meu Redentor vive” — Jó 19.25",
+      "ref": "Jó 19.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

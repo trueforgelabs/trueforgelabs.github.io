@@ -1,0 +1,121 @@
+{
+  "characters": {},
+  "terms": {
+    "inimigoEHama": {
+      "word": "o inimigo e adversário é Hamã, este homem perverso",
+      "characterId": "ester",
+      "question": "Como você teve coragem de acusar Hamã diante dele?",
+      "characterAnswer": "Eu já tinha arriscado a vida ao entrar sem ser chamada. Depois de três dias de jejum e dois banquetes, não havia mais o que esperar. Revelar que eu era judia era também revelar que o decreto me atingia.",
+      "appNote": "A reviravolta é marca do livro: Hamã é enforcado na forca que preparou (Et 7.10), como diz Pv 26.27: 'quem cava uma cova cairá nela'.",
+      "ref": "Et 7.3–10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "et_07",
+      "title": "O Inimigo é Hamã",
+      "ref": "Et 7.1–10",
+      "state": "playable",
+      "description": "No segundo banquete, o rei pergunta de novo o pedido de Ester. Ela revela que ela e seu povo foram vendidos para ser destruídos, e aponta Hamã. O rei sai furioso para o jardim; Hamã se joga sobre o sofá da rainha para implorar, e o rei volta. Harbona lembra a forca preparada para Mordecai, e Hamã é enforcado nela.",
+      "avatars": [
+        "ester",
+        "xerxes",
+        "hama"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "et_07": [
+      {
+        "id": "st-et07-1",
+        "characterId": "ester",
+        "time": "Segundo Banquete · Salão da Rainha",
+        "image": "assets/media/et_07/et07_hama_desmascarado_post.jpg",
+        "mediaHint": "A rainha Ester de pé apontando para Hamã, que empalidece à mesa do banquete, enquanto o rei Xerxes se levanta furioso derrubando a taça de vinho.",
+        "ref": "Et 7.1–10 · ONBV",
+        "caption": "No segundo dia, enquanto bebíamos vinho, o rei perguntou outra vez: qual é o seu pedido, rainha Ester?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "et_07": [
+      {
+        "id": "post-et07-hama-desmascarado",
+        "type": "image",
+        "characterId": "ester",
+        "time": "Segundo Banquete · Salão da Rainha",
+        "ref": "Et 7.1–10 · ONBV",
+        "badge": "Ester 7 · Susã · A Forca de Hamã",
+        "image": "assets/media/et_07/et07_hama_desmascarado_post.jpg",
+        "mediaHint": "A rainha Ester de pé apontando para Hamã, que empalidece à mesa do banquete, enquanto o rei Xerxes se levanta furioso derrubando a taça de vinho.",
+        "featuredCharacters": [
+          "ester",
+          "hama",
+          "xerxes"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pedi ao rei: poupe a minha vida e a vida do meu povo, porque fomos vendidos para ser destruídos. O rei perguntou: quem ousou fazer isso? Respondi: "
+          },
+          {
+            "type": "term",
+            "key": "inimigoEHama",
+            "value": "o inimigo e adversário é Hamã, este homem perverso"
+          },
+          {
+            "type": "text",
+            "value": "! O rei saiu furioso para o jardim. Naquele dia, Hamã morreu na forca que tinha preparado para "
+          },
+          {
+            "type": "mention",
+            "characterId": "mordecai",
+            "value": "@mordecai.susa"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "et-07-1-10",
+          "ref": "Ester 7.1–10",
+          "book": "et",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EST.7.NVI"
+        },
+        "contextNote": "Harbona, oficial do rei, lembra que a forca de vinte metros foi preparada para Mordecai, 'o homem que salvou o rei' (Et 7.9).",
+        "comments": [
+          {
+            "characterId": "xerxes",
+            "role": "Rei da Pérsia",
+            "text": "Enforquem Hamã nela!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-et07-1",
+      "eraId": "et_07",
+      "seriesTitle": "Ester · Os Banquetes",
+      "nextLabel": "Ir para Et 8",
+      "nextReelId": "reel-et08-1",
+      "characterId": "ester",
+      "videoAsset": "assets/media/et_07/videos/et07_hama_desmascarado_reel.mp4",
+      "posterAsset": "assets/media/et_07/et07_hama_desmascarado_post.jpg",
+      "mediaHint": "A rainha Ester de pé apontando para Hamã, que empalidece à mesa do banquete, enquanto o rei Xerxes se levanta furioso derrubando a taça de vinho.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "O inimigo é Hamã! E ele morreu na forca que preparou.",
+      "subtitle": "“O inimigo e adversário é Hamã, este homem perverso” — Et 7.6",
+      "ref": "Et 7.1–10 · ONBV",
+      "comments": []
+    }
+  ]
+}

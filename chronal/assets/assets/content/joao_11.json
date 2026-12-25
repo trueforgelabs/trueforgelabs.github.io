@@ -1,0 +1,147 @@
+{
+  "characters": {
+    "maria_betania": {
+      "id": "maria_betania",
+      "name": "Maria, irmã de Marta",
+      "handle": "@maria.de.betania",
+      "avatar": "assets/characters/maria_betania/avatar.jpg",
+      "sheetAsset": "assets/characters/maria_betania/sheet.jpg",
+      "status": "A casa encheu-se de perfume",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "joao_11",
+      "bio": "Moro em Betânia com Marta e Lázaro. Chorei aos pés de Jesus quando meu irmão morreu e, seis dias antes da Páscoa, derramei nardo nos pés dele e os enxuguei com os meus cabelos.",
+      "lineage": "Betânia · Irmã de Marta e Lázaro"
+    },
+    "lazaro": {
+      "id": "lazaro",
+      "name": "Lázaro de Betânia",
+      "handle": "@lazaro.de.betania",
+      "avatar": "assets/characters/lazaro/avatar.jpg",
+      "sheetAsset": "assets/characters/lazaro/sheet.jpg",
+      "status": "Venha para fora!",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "joao_11",
+      "bio": "Irmão de Marta e Maria, amigo de Jesus. Fiquei quatro dias no túmulo até ouvir a voz dele me chamando. Depois, os sacerdotes principais quiseram me matar também.",
+      "lineage": "Betânia · Irmão de Marta e Maria"
+    },
+    "tome": {
+      "id": "tome",
+      "name": "Tomé, chamado Dídimo",
+      "handle": "@tome.didimo",
+      "avatar": "assets/characters/tome/avatar.jpg",
+      "sheetAsset": "assets/characters/tome/sheet.jpg",
+      "status": "Meu Senhor e meu Deus!",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "joao_11",
+      "bio": "Um dos Doze, apelidado de Gêmeo. Eu disse que iríamos morrer com o Mestre, perguntei qual era o caminho e não acreditei até ver as marcas dos cravos.",
+      "lineage": "Um dos Doze"
+    }
+  },
+  "terms": {
+    "joao11": {
+      "word": "Você crê nisto, Marta?",
+      "characterId": "marta",
+      "question": "Por que Jesus chorou, se ia ressuscitar Lázaro?",
+      "characterAnswer": "Eu vi as lágrimas dele diante do túmulo. Ele sabia o que ia fazer e mesmo assim chorou com a gente. Ele ama de verdade quem sofre.",
+      "appNote": "Betânia ficava a cerca de três quilômetros de Jerusalém (11.18). Depois desse sinal, os líderes decidiram matar Jesus (11.53).",
+      "ref": "Jo 11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_11",
+      "title": "A Ressurreição e a Vida",
+      "ref": "Jo 11.1–57",
+      "state": "playable",
+      "description": "Lázaro, de Betânia, irmão de Maria e Marta, adoece. Jesus espera mais dois dias. Tomé diz: vamos morrer com o Mestre. Lázaro está no túmulo havia quatro dias quando Jesus chega. Marta diz: se o Senhor estivesse aqui, meu irmão não teria morrido. Ele responde: eu sou a ressurreição e a vida. Jesus chora, manda tirar a pedra e grita: Lázaro, venha para fora! O morto sai. Caifás diz que é melhor um morrer pelo povo.",
+      "avatars": [
+        "marta",
+        "jesus",
+        "maria_betania",
+        "lazaro",
+        "tome",
+        "caifas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_11": [
+      {
+        "id": "st-joao11-1",
+        "characterId": "marta",
+        "time": "Em Betânia",
+        "image": "assets/media/joao_11/joao11_joao_11_post.jpg",
+        "mediaHint": "Um homem envolto em faixas de linho saindo de um túmulo cavado na rocha, enquanto duas irmãs olham sem acreditar.",
+        "ref": "Jo 11.1–57 · ONBV",
+        "caption": "Eu ouvi a pergunta que mudou o meu luto."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_11": [
+      {
+        "id": "post-joao11-joao-11",
+        "type": "image",
+        "characterId": "marta",
+        "time": "Em Betânia",
+        "ref": "Jo 11.1–57 · ONBV",
+        "badge": "João 11 · Betânia · Quatro Dias",
+        "image": "assets/media/joao_11/joao11_joao_11_post.jpg",
+        "mediaHint": "Um homem envolto em faixas de linho saindo de um túmulo cavado na rocha, enquanto duas irmãs olham sem acreditar.",
+        "featuredCharacters": [
+          "marta"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Meu irmão estava sepultado havia quatro dias. Ele me disse que é a ressurreição e a vida e perguntou: "
+          },
+          {
+            "type": "term",
+            "key": "joao11",
+            "value": "Você crê nisto, Marta?"
+          },
+          {
+            "type": "text",
+            "value": " Eu disse que sim."
+          }
+        ],
+        "verse": {
+          "id": "joao-11-1-57",
+          "ref": "João 11.1–57",
+          "book": "joao",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 57,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.11.NVI"
+        },
+        "contextNote": "O versículo mais curto, 11.35, diz apenas: Jesus chorou.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao11-1",
+      "eraId": "joao_11",
+      "seriesTitle": "João · A Ressurreição e a Vida",
+      "nextLabel": "Ir para Jo 12",
+      "nextReelId": "reel-joao12-1",
+      "characterId": "marta",
+      "videoAsset": "assets/media/joao_11/videos/joao11_joao_11_reel.mp4",
+      "posterAsset": "assets/media/joao_11/joao11_joao_11_post.jpg",
+      "mediaHint": "Um homem envolto em faixas de linho saindo de um túmulo cavado na rocha, enquanto duas irmãs olham sem acreditar.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Eu disse: Eu creio que o Senhor é o Cristo, o Filho de Deus.",
+      "subtitle": "“Eu sou a ressurreição e a vida” — Jo 11.25",
+      "ref": "Jo 11.1–57 · ONBV",
+      "comments": []
+    }
+  ]
+}

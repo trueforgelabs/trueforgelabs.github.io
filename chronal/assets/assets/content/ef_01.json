@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "efesios1": {
+      "word": "nos abençoou com todas as bênçãos do céu",
+      "characterId": "paulo",
+      "question": "Por que começar uma carta com louvor?",
+      "characterAnswer": "Porque eu queria que os irmãos de Éfeso vissem tudo o que já receberam: escolha, adoção, perdão e o selo do Espírito. Eu escrevi de uma prisão, e mesmo assim me sentia rico.",
+      "appNote": "Paulo viveu em Éfeso por cerca de três anos, ensinando noite e dia (At 20.31).",
+      "ref": "Ef 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ef_01",
+      "title": "Bênçãos do Céu",
+      "ref": "Ef 1.1–23",
+      "state": "playable",
+      "description": "Paulo escreve aos santos em Éfeso. Ele louva a Deus, que antes da criação do mundo escolheu o seu povo, o adotou na sua família por meio de Jesus Cristo e o redimiu pelo seu sangue. Os que creram foram marcados pelo Espírito Santo. Paulo ora para que os corações deles sejam inundados de luz e conheçam o poder que ressuscitou Cristo e o colocou acima de tudo, como cabeça da igreja.",
+      "avatars": [
+        "paulo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ef_01": [
+      {
+        "id": "st-ef01-1",
+        "characterId": "paulo",
+        "time": "Na Prisão",
+        "image": "assets/media/ef_01/ef01_efesios_1_post.jpg",
+        "mediaHint": "Um homem idoso acorrentado ditando uma carta à luz de uma lamparina, enquanto um companheiro escreve num rolo de papiro.",
+        "ref": "Ef 1.1–23 · ONBV",
+        "caption": "Eu escrevi louvando, mesmo acorrentado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ef_01": [
+      {
+        "id": "post-ef01-efesios-1",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Na Prisão",
+        "ref": "Ef 1.1–23 · ONBV",
+        "badge": "Efésios 1 · Éfeso · Escolhidos em Cristo",
+        "image": "assets/media/ef_01/ef01_efesios_1_post.jpg",
+        "mediaHint": "Um homem idoso acorrentado ditando uma carta à luz de uma lamparina, enquanto um companheiro escreve num rolo de papiro.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu estava preso, mas as primeiras palavras foram de louvor. Eu lembrei que Deus "
+          },
+          {
+            "type": "term",
+            "key": "efesios1",
+            "value": "nos abençoou com todas as bênçãos do céu"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ef-01-1-23",
+          "ref": "Efésios 1.1–23",
+          "book": "ef",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EPH.1.NVI"
+        },
+        "contextNote": "A carta quase não cita nomes: só Tíquico, o portador (6.21).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ef01-1",
+      "eraId": "ef_01",
+      "seriesTitle": "Efésios · Riquezas em Cristo",
+      "nextLabel": "Ir para Ef 2",
+      "nextReelId": "reel-ef02-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/ef_01/videos/ef01_efesios_1_reel.mp4",
+      "posterAsset": "assets/media/ef_01/ef01_efesios_1_post.jpg",
+      "mediaHint": "Um homem idoso acorrentado ditando uma carta à luz de uma lamparina, enquanto um companheiro escreve num rolo de papiro.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu orei para que os corações deles fossem inundados de luz.",
+      "subtitle": "“Ele nos redimiu por meio do seu sangue, perdoando os nossos pecados” — Ef 1.7",
+      "ref": "Ef 1.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

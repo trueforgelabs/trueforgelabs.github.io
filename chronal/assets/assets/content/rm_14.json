@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "romanos14": {
+      "word": "o Reino de Deus não é o que comemos ou bebemos",
+      "characterId": "paulo",
+      "question": "Quem está certo sobre a comida?",
+      "characterAnswer": "Eu estou seguro de que nenhuma comida é impura por si mesma. Mas se a minha liberdade faz o irmão tropeçar, eu deixo de lado a minha liberdade por amor a ele.",
+      "appNote": "Os debates eram sobre carne e sobre guardar os dias de festa judaicos (14.2–6).",
+      "ref": "Rm 14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_14",
+      "title": "Somos do Senhor",
+      "ref": "Rm 14.1–23",
+      "state": "playable",
+      "description": "Acolham o irmão de fé fraca sem discutir opiniões. Uns comem carne, outros não; uns guardam dias especiais, outros não. Ninguém deve julgar o irmão, pois todos prestarão contas a Deus. Não sejam pedra de tropeço: o Reino de Deus não é comida e bebida, mas justiça, paz e alegria no Espírito Santo.",
+      "avatars": [
+        "paulo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_14": [
+      {
+        "id": "st-rm14-1",
+        "characterId": "paulo",
+        "time": "À Mesa",
+        "image": "assets/media/rm_14/rm14_romanos_14_post.jpg",
+        "mediaHint": "Uma mesa comprida numa casa romana com pratos diferentes, carne de um lado e verduras do outro, e irmãos conversando.",
+        "ref": "Rm 14.1–23 · ONBV",
+        "caption": "Eu peço que ninguém julgue o irmão à mesa."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_14": [
+      {
+        "id": "post-rm14-romanos-14",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "À Mesa",
+        "ref": "Rm 14.1–23 · ONBV",
+        "badge": "Romanos 14 · Roma · Fortes e Fracos",
+        "image": "assets/media/rm_14/rm14_romanos_14_post.jpg",
+        "mediaHint": "Uma mesa comprida numa casa romana com pratos diferentes, carne de um lado e verduras do outro, e irmãos conversando.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na igreja de Roma, uns comiam carne e outros não. Eu lembrei a todos: "
+          },
+          {
+            "type": "term",
+            "key": "romanos14",
+            "value": "o Reino de Deus não é o que comemos ou bebemos"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-14-1-23",
+          "ref": "Romanos 14.1–23",
+          "book": "rm",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.14.NVI"
+        },
+        "contextNote": "14.8: quer vivamos, quer morramos, somos do Senhor.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm14-1",
+      "eraId": "rm_14",
+      "seriesTitle": "Romanos · O Culto Vivo",
+      "nextLabel": "Ir para Rm 15",
+      "nextReelId": "reel-rm15-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/rm_14/videos/rm14_romanos_14_reel.mp4",
+      "posterAsset": "assets/media/rm_14/rm14_romanos_14_post.jpg",
+      "mediaHint": "Uma mesa comprida numa casa romana com pratos diferentes, carne de um lado e verduras do outro, e irmãos conversando.",
+      "durationLabel": "0:36",
+      "likes": 1264,
+      "caption": "Eu digo: quer vivamos, quer morramos, somos do Senhor.",
+      "subtitle": "“Deem uma calorosa acolhida a qualquer irmão” — Rm 14.1",
+      "ref": "Rm 14.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

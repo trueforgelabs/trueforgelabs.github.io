@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "lucas23": {
+      "word": "Pai, nas tuas mãos entrego o meu espírito",
+      "characterId": "centuriao",
+      "question": "O que o centurião viu?",
+      "characterAnswer": "Eu ouvi ele pedir perdão pelos que o crucificavam e prometer o paraíso a um criminoso. Eu vi a escuridão ao meio-dia. Eu disse o que era verdade: este homem era inocente.",
+      "appNote": "Pilatos declara três vezes que não encontra motivo para condenar Jesus (23.4, 14, 22).",
+      "ref": "Lc 23 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_23",
+      "title": "Pai, Perdoa-lhes",
+      "ref": "Lc 23.1–56",
+      "state": "playable",
+      "description": "Pilatos não acha culpa em Jesus e o manda a Herodes, que zomba dele. A multidão pede Barrabás, e Pilatos entrega Jesus. Simão de Cirene carrega a cruz. No lugar chamado Caveira, Jesus é crucificado entre dois criminosos e diz: Pai, perdoa-lhes. Promete o paraíso a um deles. Ao meio-dia a terra escurece. Ele entrega o espírito ao Pai, e José, de Arimateia, o coloca num sepulcro novo.",
+      "avatars": [
+        "centuriao",
+        "jesus",
+        "pilatos",
+        "jose_arimateia"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_23": [
+      {
+        "id": "st-lc23-1",
+        "characterId": "centuriao",
+        "time": "Na Cruz",
+        "image": "assets/media/lc_23/lc23_lucas_23_post.jpg",
+        "mediaHint": "Um soldado romano de capacete olhando para cima ao pé de uma cruz sob um céu escurecido, com a lança abaixada.",
+        "ref": "Lc 23.1–56 · ONBV",
+        "caption": "Eu dirigi a execução de um inocente."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_23": [
+      {
+        "id": "post-lc23-lucas-23",
+        "type": "image",
+        "characterId": "centuriao",
+        "time": "Na Cruz",
+        "ref": "Lc 23.1–56 · ONBV",
+        "badge": "Lucas 23 · Caveira · A Escuridão",
+        "image": "assets/media/lc_23/lc23_lucas_23_post.jpg",
+        "mediaHint": "Um soldado romano de capacete olhando para cima ao pé de uma cruz sob um céu escurecido, com a lança abaixada.",
+        "featuredCharacters": [
+          "centuriao"
+        ],
+        "likes": 951,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu já tinha visto muitos morrerem amaldiçoando. Ele morreu orando: "
+          },
+          {
+            "type": "term",
+            "key": "lucas23",
+            "value": "Pai, nas tuas mãos entrego o meu espírito"
+          },
+          {
+            "type": "text",
+            "value": " Eu louvei a Deus ali mesmo."
+          }
+        ],
+        "verse": {
+          "id": "lc-23-1-56",
+          "ref": "Lucas 23.1–56",
+          "book": "lc",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 56,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.23.NVI"
+        },
+        "contextNote": "José, de Arimateia, membro do Conselho que não concordou com a decisão, coloca o corpo num sepulcro novo, cavado na rocha (23.50–53).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc23-1",
+      "eraId": "lc_23",
+      "seriesTitle": "Lucas · A Cruz e Emaús",
+      "nextLabel": "Ir para Lc 24",
+      "nextReelId": "reel-lc24-1",
+      "characterId": "centuriao",
+      "videoAsset": "assets/media/lc_23/videos/lc23_lucas_23_reel.mp4",
+      "posterAsset": "assets/media/lc_23/lc23_lucas_23_post.jpg",
+      "mediaHint": "Um soldado romano de capacete olhando para cima ao pé de uma cruz sob um céu escurecido, com a lança abaixada.",
+      "durationLabel": "0:37",
+      "likes": 1033,
+      "caption": "Eu disse: Verdadeiramente este homem era inocente.",
+      "subtitle": "“Pai, perdoa-lhes, porque não sabem o que estão fazendo” — Lc 23.34",
+      "ref": "Lc 23.1–56 · ONBV",
+      "comments": []
+    }
+  ]
+}

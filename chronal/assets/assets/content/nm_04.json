@@ -1,0 +1,126 @@
+{
+  "characters": {},
+  "terms": {
+    "panosAzuisArca": {
+      "word": "cobrir cada peça sagrada antes da marcha",
+      "characterId": "itamar",
+      "question": "Por que só os sacerdotes podiam cobrir a Arca e os móveis antes de os coatitas os carregarem?",
+      "characterAnswer": "Para proteger a vida dos nossos próprios irmãos! Antes de levantarmos acampamento, nosso pai Arão e nós cobrimos a Arca, a Mesa, a Menorá e os altares com o véu e panos de azul, púrpura e carmesim, colocando os varais nos ombros dos coatitas para que carregassem o sagrado com segurança e temor.",
+      "appNote": "Foram contados 8.580 levitas ativos entre 30 e 50 anos (2.750 coatitas, 2.630 gersonitas e 3.200 meraritas), demonstrando cuidado extremo com o limite saudável de idade para o serviço pesado.",
+      "ref": "Nm 4.4–49 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_04",
+      "title": "O Transporte das Peças Sagradas",
+      "ref": "Nm 4.1–49",
+      "state": "playable",
+      "description": "Moisés e Arão instruem os levitas de trinta a cinquenta anos sobre como cobrir com panos azuis e púrpura e carregar nos ombros os móveis sagrados sem jamais profaná-los.",
+      "avatars": [
+        "arao",
+        "eleazar",
+        "itamar",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_04": [
+      {
+        "id": "st-nm04-1",
+        "characterId": "itamar",
+        "time": "Preparação da Marcha · Levitas",
+        "image": "assets/media/nm_04/nm04_transporte_sagrado_post.jpg",
+        "mediaHint": "Sacerdotes cobrindo cuidadosamente a Arca da Aliança com pano azul celeste e peles protetoras enquanto levitas seguram os varais de madeira de acácia.",
+        "ref": "Nm 4.5–20 · ONBV",
+        "caption": "Cada peça do Tabernáculo tem dono, cobertura e lugar nos ombros de um levita — nenhum detalhe da casa de Deus fica ao acaso!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_04": [
+      {
+        "id": "post-nm04-servico-levitas",
+        "type": "image",
+        "characterId": "itamar",
+        "time": "Deserto do Sinai · Logística Sagrada",
+        "ref": "Nm 4.1–49 · ONBV",
+        "badge": "Números 4 · Capítulo completo · Reverência na jornada",
+        "image": "assets/media/nm_04/nm04_transporte_sagrado_post.jpg",
+        "mediaHint": "Cena detalhada no pátio do Tabernáculo: panos azuis, púrpura e carmesim cobrindo os móveis dourados sob a supervisão de Eleazar e Itamar.",
+        "featuredCharacters": [
+          "itamar",
+          "eleazar",
+          "arao",
+          "moises"
+        ],
+        "likes": 651,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando a Nuvem se levantar, nosso pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ", meu irmão "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e eu entraremos primeiro para "
+          },
+          {
+            "type": "term",
+            "key": "panosAzuisArca",
+            "value": "cobrir cada peça sagrada antes da marcha"
+          },
+          {
+            "type": "text",
+            "value": ". Aos 8.580 levitas de trinta a cinquenta anos foi confiada sua tarefa exata — porque servir no caminho exige tanta reverência quanto adorar no altar!"
+          }
+        ],
+        "verse": {
+          "id": "nm-4-1-49",
+          "ref": "Números 4.1–49",
+          "book": "nm",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 49,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.4.NVI"
+        },
+        "contextNote": "O trabalho pesado de transportar o Tabernáculo tinha faixa etária definida (30 a 50 anos), unindo vigor físico, maturidade e respeito pelos mais velhos.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm04-1",
+      "eraId": "nm_04",
+      "seriesTitle": "Números 4 · Reverência na Marcha",
+      "nextLabel": "Próximo: Restituição e Proteção no Acampamento",
+      "nextReelId": "reel-nm05-1",
+      "characterId": "itamar",
+      "videoAsset": "assets/media/nm_04/videos/nm04_transporte_reel.mp4",
+      "posterAsset": "assets/media/nm_04/nm04_transporte_sagrado_post.jpg",
+      "mediaHint": "Panos azuis envolvendo suavemente os objetos dourados enquanto os varais se erguem prontos para o deserto.",
+      "durationLabel": "0:27",
+      "likes": 612,
+      "caption": "Cada peça coberta com zelo, cada nome chamado para sua missão: caminhar com Deus exige cuidado em cada passo.",
+      "subtitle": "“Cada um recebeu o encargo do que devia fazer e transportar.” — Nm 4.49",
+      "ref": "Nm 4.1–49 · ONBV",
+      "comments": []
+    }
+  ]
+}

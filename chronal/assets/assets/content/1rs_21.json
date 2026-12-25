@@ -1,0 +1,158 @@
+{
+  "characters": {
+    "nabote": {
+      "id": "nabote",
+      "name": "Nabote",
+      "handle": "@nabote.jezreel",
+      "avatar": "assets/characters/nabote/avatar.jpg",
+      "sheetAsset": "assets/characters/nabote/sheet.jpg",
+      "status": "Não vendi a herança dos meus pais",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_21",
+      "bio": "Morador de Jezreel, dono de uma vinha ao lado do palácio de Acabe. O rei quis comprá-la, mas a Lei do Senhor não me permitia entregar a herança dos meus pais.",
+      "lineage": "Jezreel"
+    }
+  },
+  "terms": {
+    "herancaDosPais": {
+      "word": "O Senhor me proíbe de dar essa terra que é herança dos meus pais",
+      "characterId": "nabote",
+      "question": "Por que você não aceitou uma vinha melhor em troca?",
+      "characterAnswer": "Porque a terra não era minha para negociar. O Senhor a deu à minha família quando Israel entrou em Canaã, e a Lei manda que a herança fique na tribo e no clã. Vender ao rei seria trocar a promessa por conveniência.",
+      "appNote": "A Lei protegia a herança familiar (Lv 25.23; Nm 36.7). O crime contra Nabote será lembrado na queda da casa de Acabe (2 Rs 9.21–26).",
+      "ref": "1 Rs 21.3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_21",
+      "title": "A Vinha de Nabote",
+      "ref": "1 Rs 21.1–29",
+      "state": "playable",
+      "description": "Acabe quer comprar a vinha de Nabote, em Jezreel, mas Nabote se recusa a vender a herança de seus pais. Jezabel arma um julgamento falso com duas testemunhas, e Nabote é apedrejado. Quando Acabe vai tomar posse da vinha, Elias o encontra e anuncia o juízo sobre ele e sobre Jezabel. Acabe se humilha.",
+      "avatars": [
+        "nabote",
+        "acabe",
+        "jezabel",
+        "elias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_21": [
+      {
+        "id": "st-1rs21-1",
+        "characterId": "nabote",
+        "time": "Vinha de Nabote · Jezreel",
+        "image": "assets/media/1rs_21/1rs21_vinha_nabote_post.jpg",
+        "mediaHint": "Nabote de pé entre as fileiras de sua vinha ao lado do palácio de Jezreel, balançando a cabeça diante de Acabe, que aponta para a vinha com um saco de moedas na mão.",
+        "ref": "1 Rs 21.1–29 · ONBV",
+        "caption": "O rei queria minha vinha para plantar verduras ao lado do palácio. Ofereceu outra melhor ou dinheiro. Mas esta terra é herança dos meus pais."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_21": [
+      {
+        "id": "post-1rs21-vinha-nabote",
+        "type": "image",
+        "characterId": "nabote",
+        "time": "Vinha de Nabote · Jezreel",
+        "ref": "1 Rs 21.1–29 · ONBV",
+        "badge": "1 Reis 21 · Jezreel · A Herança que Não se Vende",
+        "image": "assets/media/1rs_21/1rs21_vinha_nabote_post.jpg",
+        "mediaHint": "Nabote de pé entre as fileiras de sua vinha ao lado do palácio de Jezreel, balançando a cabeça diante de Acabe, que aponta para a vinha com um saco de moedas na mão.",
+        "featuredCharacters": [
+          "nabote",
+          "acabe",
+          "jezabel",
+          "elias"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Respondi a "
+          },
+          {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
+            "type": "text",
+            "value": ": "
+          },
+          {
+            "type": "term",
+            "key": "herancaDosPais",
+            "value": "O Senhor me proíbe de dar essa terra que é herança dos meus pais"
+          },
+          {
+            "type": "text",
+            "value": " Ele voltou para o palácio emburrado e não quis comer. Depois, duas testemunhas falsas disseram que amaldiçoei a Deus e o rei. Fui levado para fora da cidade. A carta saiu com o selo do rei, escrita por "
+          },
+          {
+            "type": "mention",
+            "characterId": "jezabel",
+            "value": "@jezabel.sidom"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1rs-21-1-29",
+          "ref": "1 Reis 21.1–29",
+          "book": "1rs",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.21.NVI"
+        },
+        "contextNote": "Elias anuncia que os cães lamberão o sangue de Acabe e comerão Jezabel junto ao muro de Jezreel (1 Rs 21.19–23). Acabe se humilha, e Deus adia o juízo para os dias do filho (21.27–29).",
+        "comments": [
+          {
+            "characterId": "elias",
+            "role": "Profeta do Senhor",
+            "text": "Você matou e ainda tomou posse? No lugar onde os cães lamberam o sangue de Nabote, lamberão também o seu!",
+            "replies": [
+              {
+                "characterId": "acabe",
+                "role": "Rei de Israel",
+                "text": "Então você me achou, meu inimigo?"
+              }
+            ]
+          },
+          {
+            "characterId": "jezabel",
+            "role": "Rainha de Israel",
+            "text": "Não é você quem manda em Israel? Levante-se e coma. Eu vou dar a você a vinha de Nabote."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs21-1",
+      "eraId": "1rs_21",
+      "seriesTitle": "1 Reis · Elias e Acabe",
+      "nextLabel": "Ir para 1 Rs 22",
+      "nextReelId": "reel-1rs22-1",
+      "characterId": "nabote",
+      "videoAsset": "assets/media/1rs_21/videos/1rs21_vinha_nabote_reel.mp4",
+      "posterAsset": "assets/media/1rs_21/1rs21_vinha_nabote_post.jpg",
+      "mediaHint": "Nabote de pé entre as fileiras de sua vinha ao lado do palácio de Jezreel, balançando a cabeça diante de Acabe, que aponta para a vinha com um saco de moedas na mão.",
+      "durationLabel": "0:35",
+      "likes": 951,
+      "caption": "Recusei vender a herança dos meus pais ao rei — e paguei com a vida.",
+      "subtitle": "“O Senhor me proíbe de dar essa terra que é herança dos meus pais” — 1 Rs 21.3",
+      "ref": "1 Rs 21.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

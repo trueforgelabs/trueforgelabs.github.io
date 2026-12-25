@@ -1,0 +1,109 @@
+{
+  "characters": {},
+  "terms": {
+    "queixadaDeJumento": {
+      "word": "queixada de jumento",
+      "characterId": "sansao",
+      "question": "Por que lutar com uma queixada de jumento?",
+      "characterAnswer": "Foi o que estava ao meu alcance quando as cordas se romperam! Uma queixada ainda fresca, dura como pedra. Mas depois daquela vitória aprendi que até o homem mais forte desmaia de sede — e só o Senhor fez água sair da terra para mim.",
+      "appNote": "Jz 15 traz a primeira oração registrada de Sansão (v. 18). O nome En-Hacoré significa 'fonte do que clamou', e Ramate-Leí, 'colina da queixada'.",
+      "ref": "Jz 15.15–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_15",
+      "title": "Raposas e a Queixada de Jumento",
+      "ref": "Jz 15.1–20",
+      "state": "playable",
+      "description": "Sansão descobre que sua noiva foi dada a outro e solta trezentas raposas com tochas nas plantações filisteias. Entregue amarrado pelos homens de Judá, rompe as cordas e mata mil filisteus com uma queixada de jumento. Sedento, clama, e Deus faz brotar água em Leí.",
+      "avatars": [
+        "sansao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_15": [
+      {
+        "id": "st-jz15-1",
+        "characterId": "sansao",
+        "time": "Ramate-Leí · Território de Judá",
+        "image": "assets/media/jz_15/jz15_queixada_jumento_post.jpg",
+        "mediaHint": "Sansão erguendo uma queixada de jumento sobre um campo de batalha em Leí, com cordas rompidas caindo dos braços e campos de trigo queimados ao longe.",
+        "ref": "Jz 15.1–20 · ONBV",
+        "caption": "Os homens de Judá me amarraram com duas cordas novas para me entregar aos filisteus. Quando gritaram contra mim em Leí, as cordas viraram linho queimado nos meus braços."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_15": [
+      {
+        "id": "post-jz15-queixada-jumento",
+        "type": "image",
+        "characterId": "sansao",
+        "time": "Ramate-Leí · Território de Judá",
+        "ref": "Jz 15.1–20 · ONBV",
+        "badge": "Juízes 15 · Leí · A Fonte do que Clamou",
+        "image": "assets/media/jz_15/jz15_queixada_jumento_post.jpg",
+        "mediaHint": "Sansão erguendo uma queixada de jumento sobre um campo de batalha em Leí, com cordas rompidas caindo dos braços e campos de trigo queimados ao longe.",
+        "featuredCharacters": [
+          "sansao"
+        ],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Com uma "
+          },
+          {
+            "type": "term",
+            "key": "queixadaDeJumento",
+            "value": "queixada de jumento"
+          },
+          {
+            "type": "text",
+            "value": " fiz montões e montões de inimigos. Mas logo depois achei que ia morrer de sede e clamei ao Senhor. Ele abriu a terra em Leí e brotou água! Chamei a fonte de En-Hacoré — a fonte do que clamou."
+          }
+        ],
+        "verse": {
+          "id": "jz-15-1-20",
+          "ref": "Juízes 15.1–20",
+          "book": "jz",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.15.NVI"
+        },
+        "contextNote": "Os homens de Judá, três mil deles, preferem entregar Sansão aos filisteus a enfrentar os dominadores (Jz 15.11) — sinal de como Israel havia se acomodado à opressão.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "Sansão julgou Israel durante vinte anos, no tempo em que os filisteus dominavam a terra."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz15-1",
+      "eraId": "jz_15",
+      "seriesTitle": "Tempo dos Juízes · A Saga de Sansão",
+      "nextLabel": "Ir para Jz 16",
+      "nextReelId": "reel-jz16-1",
+      "characterId": "sansao",
+      "videoAsset": "assets/media/jz_15/videos/jz15_queixada_jumento_reel.mp4",
+      "posterAsset": "assets/media/jz_15/jz15_queixada_jumento_post.jpg",
+      "mediaHint": "Sansão erguendo uma queixada de jumento sobre um campo de batalha em Leí, com cordas rompidas caindo dos braços e campos de trigo queimados ao longe.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Rompi as cordas, derrotei mil inimigos — e só sobrevivi porque Deus fez brotar uma fonte quando eu clamei.",
+      "subtitle": "“O Senhor deu hoje grande libertação a Israel por meu intermédio.” — Jz 15.18",
+      "ref": "Jz 15.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

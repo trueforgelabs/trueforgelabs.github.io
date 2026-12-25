@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo54": {
+      "word": "Deus é quem me ajuda",
+      "characterId": "davi",
+      "question": "Como é ser traído pelos do seu próprio povo?",
+      "characterAnswer": "Dói mais que a espada. Os zifeus eram da minha tribo de Judá. Mas Deus estava do meu lado, e Saul teve de voltar para enfrentar os filisteus.",
+      "appNote": "1 Sm 23.19–28 e 26.1 contam as duas vezes em que os zifeus delataram Davi. Na primeira, Saul desistiu por causa de um ataque filisteu.",
+      "ref": "Sl 54 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_54",
+      "title": "Traído pelos Zifeus",
+      "ref": "Sl 54.1–7",
+      "state": "playable",
+      "description": "Os moradores de Zife contam a Saul onde Davi está escondido. Cercado, Davi pede que Deus o salve pelo seu nome. Ele declara que Deus é o seu ajudador e promete oferecer sacrifício voluntário em gratidão.",
+      "avatars": [
+        "davi",
+        "saul"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_54": [
+      {
+        "id": "st-sl54-1",
+        "characterId": "davi",
+        "time": "Esconderijo no Deserto de Zife",
+        "image": "assets/media/sl_54/sl54_salmo_54_post.jpg",
+        "mediaHint": "Davi escondido nas rochas do deserto de Zife, enquanto ao longe moradores apontam o caminho para os soldados de Saul.",
+        "ref": "Sl 54.1–7 · ONBV",
+        "caption": "Os zifeus foram a Saul e disseram: Davi não está escondido entre nós?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_54": [
+      {
+        "id": "post-sl54-salmo-54",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Esconderijo no Deserto de Zife",
+        "ref": "Sl 54.1–7 · ONBV",
+        "badge": "Salmos 54 · Salmo de Davi · Deus é o Meu Ajudador",
+        "image": "assets/media/sl_54/sl54_salmo_54_post.jpg",
+        "mediaHint": "Davi escondido nas rochas do deserto de Zife, enquanto ao longe moradores apontam o caminho para os soldados de Saul.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 898,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ó Deus, salve-me pela força do seu nome! Estrangeiros se levantam contra mim e não pensam em Deus. "
+          },
+          {
+            "type": "term",
+            "key": "salmo54",
+            "value": "Deus é quem me ajuda"
+          },
+          {
+            "type": "text",
+            "value": "; o Senhor sustenta a minha vida. Eu lhe oferecerei um sacrifício voluntário."
+          }
+        ],
+        "verse": {
+          "id": "sl-54-1-7",
+          "ref": "Salmos 54.1–7",
+          "book": "sl",
+          "chapter": 54,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.54.NVI"
+        },
+        "contextNote": "O título diz que o salmo foi escrito quando os zifeus foram a Saul para dizer onde Davi estava escondido.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl54-1",
+      "eraId": "sl_54",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 55",
+      "nextReelId": "reel-sl55-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_54/videos/sl54_salmo_54_reel.mp4",
+      "posterAsset": "assets/media/sl_54/sl54_salmo_54_post.jpg",
+      "mediaHint": "Davi escondido nas rochas do deserto de Zife, enquanto ao longe moradores apontam o caminho para os soldados de Saul.",
+      "durationLabel": "0:36",
+      "likes": 1104,
+      "caption": "Os zifeus me entregaram, mas Deus é quem me ajuda.",
+      "subtitle": "“Deus é quem me ajuda” — Sl 54.4",
+      "ref": "Sl 54.1–7 · ONBV",
+      "comments": []
+    }
+  ]
+}

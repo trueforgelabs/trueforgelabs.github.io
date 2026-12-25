@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "dizimoTrienal": {
+      "word": "para que o levita, o estrangeiro, o órfão e a viúva comam e se fartem",
+      "characterId": "levitas_arca",
+      "question": "Como funcionava na prática o dízimo ensinado às portas de Canaã?",
+      "characterAnswer": "Ele tinha dois movimentos cheios de beleza: todos os anos as famílias separavam a décima parte da colheita para celebrar com alegria diante do Senhor (podendo até trocar por prata se o caminho fosse longo!). E ao fim de cada três anos, todo esse dízimo era depositado nas portas das próprias cidades — formando uma mesa farta e digna para nós levitas, para o estrangeiro, para o órfão e para a viúva!",
+      "appNote": "Dt 14.1 inaugura a identidade filial ('Filhos sois do Senhor, vosso Deus') e Dt 14.28–29 estabelece um dos primeiros sistemas organizados de proteção social da história antiga.",
+      "ref": "Dt 14.1, 22–29 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_14",
+      "title": "Filhos do Senhor e o Dízimo Solidário",
+      "ref": "Dt 14.1–29",
+      "state": "playable",
+      "description": "Moisés afirma a dignidade de Israel como filhos do Senhor, recapitula os alimentos puros e institui o dízimo celebrado em festa diante de Deus e o dízimo trienal dedicado integralmente aos vulneráveis.",
+      "avatars": [
+        "moises",
+        "levitas_arca",
+        "nova_geracao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_14": [
+      {
+        "id": "st-dt14-1",
+        "characterId": "nova_geracao",
+        "time": "Campinas de Moabe · Filhos do Senhor",
+        "image": "assets/media/dt_14/dt14_dizimo_partilha_post.jpg",
+        "mediaHint": "Celeiro comunitário aberto às portas de uma vila em Canaã com cestos de trigo, azeite, figos e pão sendo partilhados alegremente com levitas, estrangeiros, órfãos e viúvas.",
+        "ref": "Dt 14.1–29 · ONBV",
+        "caption": "Que lindo saber que a generosidade faz parte da nossa adoração: a cada três anos, todo o dízimo fica nas portas das nossas cidades para que nenhum estrangeiro, órfão ou viúva passe fome!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_14": [
+      {
+        "id": "post-dt14-filhos-dizimo",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Identidade & Generosidade",
+        "ref": "Dt 14.1–29 · ONBV",
+        "badge": "Deuteronômio 14 · Filhos de Deus & Partilha",
+        "image": "assets/media/dt_14/dt14_dizimo_partilha_post.jpg",
+        "mediaHint": "Famílias israelitas trazendo cestos de grãos, uvas e azeite para uma grande mesa comunitária partilhada com crianças órfãs, viúvas, viajantes estrangeiros e levitas.",
+        "featuredCharacters": [
+          "moises",
+          "levitas_arca",
+          "nova_geracao"
+        ],
+        "likes": 864,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Vocês são filhos do Senhor, seu Deus! Por isso, até no luto não firam o próprio corpo com ritos pagãos, e na mesa guardem a santidade que distingue o povo escolhido. Todos os anos separem o dízimo da colheita para celebrar diante do Senhor e aprender a temê-lo sempre — e a cada três anos, depositem o dízimo nas portas das suas cidades "
+          },
+          {
+            "type": "term",
+            "key": "dizimoTrienal",
+            "value": "para que o levita, o estrangeiro, o órfão e a viúva comam e se fartem"
+          },
+          {
+            "type": "text",
+            "value": "! Assim o Senhor abençoará toda obra das suas mãos!"
+          }
+        ],
+        "verse": {
+          "id": "dt-14-1-29",
+          "ref": "Deuteronômio 14.1–29",
+          "book": "dt",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.14.NVI"
+        },
+        "contextNote": "Em Dt 14.23, o propósito explícito do dízimo é pedagógico: 'para que aprendas a temer o Senhor, teu Deus, todos os dias' — educando o coração contra a avareza.",
+        "comments": [
+          {
+            "characterId": "levitas_arca",
+            "role": "Guardiões do Santuário",
+            "text": "Adoração verdadeira sempre transborda em pão na mesa de quem mais precisa!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt14-1",
+      "eraId": "dt_14",
+      "seriesTitle": "Filhos do Senhor · Mesa Farta para Todos",
+      "nextLabel": "Ir para Dt 15",
+      "nextReelId": "reel-dt15-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_14/videos/dt14_partilha_reel.mp4",
+      "posterAsset": "assets/media/dt_14/dt14_dizimo_partilha_post.jpg",
+      "mediaHint": "Cestos de trigo, azeite e pão sendo compartilhados com sorriso e dignidade nas portas de uma cidade antiga ao entardecer.",
+      "durationLabel": "0:29",
+      "likes": 836,
+      "caption": "Filhos do Senhor cuidam uns dos outros: a cada três anos, a colheita vira mesa farta para o órfão, a viúva, o estrangeiro e o levita!",
+      "subtitle": "“Filhos sois do Senhor, vosso Deus.” — Dt 14.1",
+      "ref": "Dt 14.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

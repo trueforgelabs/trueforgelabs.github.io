@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "quarentaDiasProstrado": {
+      "word": "prostrei-me diante do Senhor quarenta dias e quarenta noites",
+      "characterId": "moises",
+      "question": "Por que você traz de volta uma ferida tão dolorosa como o bezerro de ouro justamente às vésperas de entrarem em Canaã?",
+      "characterAnswer": "Não é para humilhar vocês sem propósito — é para curar a ilusão de superioridade! Quem acha que conquistou a bênção por merecimento próprio logo se corrompe. Lembrar que sobrevivemos pela intercessão e pela misericórdia de Deus mantém o nosso joelho dobrado e o coração grato!",
+      "appNote": "Dt 9.4–6 repete três vezes a lição de graça: 'Não é por causa da tua justiça'. A intercessão de Moisés por Arão (Dt 9.20) mostra o poder da misericórdia sobre a ira.",
+      "ref": "Dt 9.4–6, 18–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_09",
+      "title": "Não pela Tua Justiça: Memória do Bezerro",
+      "ref": "Dt 9.1–29",
+      "state": "playable",
+      "description": "Moisés desarma toda justiça própria lembrando que Israel não herda Canaã por mérito moral, mas pela fidelidade de Deus — revisitando o bezerro de ouro, as tábuas quebradas e seus quarenta dias de intercessão.",
+      "avatars": [
+        "moises",
+        "eleazar",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_09": [
+      {
+        "id": "st-dt09-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Humildade",
+        "image": "assets/media/dt_09/dt09_intercessao_moises_post.jpg",
+        "mediaHint": "Moisés prostrado em oração intensa no monte envolto em nuvens, intercedendo por Israel e por Arão diante do Senhor, com as tábuas partidas lembradas ao fundo.",
+        "ref": "Dt 9.1–29 · ONBV",
+        "caption": "Não pensem 'o Senhor nos trouxe por causa da nossa justiça'. Eu passei quarenta dias e quarenta noites prostrado sem pão nem água intercedendo por vocês e por Arão — estamos aqui só pela graça!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_09": [
+      {
+        "id": "post-dt09-nao-pela-justica",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Lição de Graça",
+        "ref": "Dt 9.1–29 · ONBV",
+        "badge": "Deuteronômio 9 · Humildade & Intercessão",
+        "image": "assets/media/dt_09/dt09_intercessao_moises_post.jpg",
+        "mediaHint": "Cena dramática e reverente: Moisés em oração fervorosa por Israel, lembrando o contraste entre o fogo no Sinai e a fragilidade humana.",
+        "featuredCharacters": [
+          "moises",
+          "eleazar",
+          "anciaos_israel"
+        ],
+        "likes": 856,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Vocês estão prestes a atravessar o Jordão diante de cidades muradas até os céus — mas jamais digam no coração 'é pela minha justiça que recebo esta terra'! Eu nunca esqueci o dia em que desci do Sinai com as tábuas escritas pelo dedo de Deus e vi o bezerro fundido. Quebrei as tábuas diante dos olhos do povo, reduzi o ídolo a pó e "
+          },
+          {
+            "type": "term",
+            "key": "quarentaDiasProstrado",
+            "value": "prostrei-me diante do Senhor quarenta dias e quarenta noites"
+          },
+          {
+            "type": "text",
+            "value": ", sem comer pão nem beber água, orando por Israel e também por meu irmão Arão. O Senhor me ouviu — porque somos o seu povo pela misericórdia dEle!"
+          }
+        ],
+        "verse": {
+          "id": "dt-09-1-29",
+          "ref": "Deuteronômio 9.1–29",
+          "book": "dt",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.9.NVI"
+        },
+        "contextNote": "A honestidade histórica de Deuteronômio impressiona: nenhuma nação antiga preservava registros tão francos de suas próprias falhas para exaltar unicamente a graça de Deus.",
+        "comments": [
+          {
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
+            "text": "Ouvir como você orou até pelo meu pai Arão naquele dia escuro renova em mim o peso sagrado do sacerdócio: servimos apenas pela misericórdia do Senhor.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt09-1",
+      "eraId": "dt_09",
+      "seriesTitle": "Pela Graça · Quarenta Dias de Oração",
+      "nextLabel": "Ir para Dt 10",
+      "nextReelId": "reel-dt10-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_09/videos/dt09_intercessao_reel.mp4",
+      "posterAsset": "assets/media/dt_09/dt09_intercessao_moises_post.jpg",
+      "mediaHint": "Moisés em silêncio e intercessão sob a luz das nuvens no Sinai, destacando a humildade diante da misericórdia divina.",
+      "durationLabel": "0:31",
+      "likes": 830,
+      "caption": "Não estamos às portas da promessa por justiça própria — estamos aqui porque o Senhor ouviu a intercessão e nos salvou por graça!",
+      "subtitle": "“Não é por causa da tua justiça que herdas esta boa terra.” — Dt 9.6",
+      "ref": "Dt 9.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "characters": {
+    "malaquias": {
+      "id": "malaquias",
+      "name": "Malaquias",
+      "handle": "@profeta.malaquias",
+      "avatar": "assets/characters/malaquias/avatar.jpg",
+      "sheetAsset": "assets/characters/malaquias/sheet.jpg",
+      "status": "Eu enviarei o meu mensageiro",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ml_01",
+      "bio": "Profeta em Jerusalém depois da volta do exílio, quando o templo já estava de pé mas o coração do povo esfriou. O meu nome quer dizer meu mensageiro. Anunciei o mensageiro que prepararia o caminho do Senhor.",
+      "lineage": "Profeta em Judá · Depois do exílio"
+    }
+  },
+  "terms": {
+    "malaquias1": {
+      "word": "De que maneira o Senhor nos amou?",
+      "characterId": "malaquias",
+      "question": "Por que o povo duvidava do amor de Deus?",
+      "characterAnswer": "Porque a vida depois do exílio era dura e as promessas pareciam demorar. Eu vi o coração deles esfriar, e o culto virar obrigação: davam a Deus o animal que sobrava.",
+      "appNote": "Malaquias profetizou por volta da época de Neemias, quando os sacerdotes desonravam o templo (Ne 13.10, 29). Paulo cita 1.2–3 em Rm 9.13.",
+      "ref": "Ml 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ml_01",
+      "title": "Como Nos Amou?",
+      "ref": "Ml 1.1–14",
+      "state": "playable",
+      "description": "Deus diz ao povo: eu sempre amei vocês. Eles perguntam: de que maneira? Deus lembra que escolheu Jacó e não Esaú. Depois acusa os sacerdotes: se eu sou pai, onde está a minha honra? Eles oferecem no altar animais cegos, aleijados e doentes, que não teriam coragem de dar ao governador. Melhor alguém fechar as portas do templo. O nome de Deus será grande entre as nações.",
+      "avatars": [
+        "malaquias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ml_01": [
+      {
+        "id": "st-ml01-1",
+        "characterId": "malaquias",
+        "time": "No Altar do Templo",
+        "image": "assets/media/ml_01/ml01_malaquias_1_post.jpg",
+        "mediaHint": "Sacerdotes levando ao altar um cordeiro manco e cego, enquanto o profeta aponta para o rebanho bom guardado no curral.",
+        "ref": "Ml 1.1–14 · ONBV",
+        "caption": "Eu ouvi o povo perguntar como Deus os amou."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ml_01": [
+      {
+        "id": "post-ml01-malaquias-1",
+        "type": "image",
+        "characterId": "malaquias",
+        "time": "No Altar do Templo",
+        "ref": "Ml 1.1–14 · ONBV",
+        "badge": "Malaquias 1 · Jerusalém · O Altar Desprezado",
+        "image": "assets/media/ml_01/ml01_malaquias_1_post.jpg",
+        "mediaHint": "Sacerdotes levando ao altar um cordeiro manco e cego, enquanto o profeta aponta para o rebanho bom guardado no curral.",
+        "featuredCharacters": [
+          "malaquias"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus disse que sempre amou o seu povo. Eu ouvi a resposta deles: "
+          },
+          {
+            "type": "term",
+            "key": "malaquias1",
+            "value": "De que maneira o Senhor nos amou?"
+          }
+        ],
+        "verse": {
+          "id": "ml-01-1-14",
+          "ref": "Malaquias 1.1–14",
+          "book": "ml",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAL.1.NVI"
+        },
+        "contextNote": "O livro é um diálogo: Deus fala, o povo pergunta como, e Deus responde.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ml01-1",
+      "eraId": "ml_01",
+      "seriesTitle": "Malaquias · O Mensageiro que Prepara o Caminho",
+      "nextLabel": "Ir para Ml 2",
+      "nextReelId": "reel-ml02-1",
+      "characterId": "malaquias",
+      "videoAsset": "assets/media/ml_01/videos/ml01_malaquias_1_reel.mp4",
+      "posterAsset": "assets/media/ml_01/ml01_malaquias_1_post.jpg",
+      "mediaHint": "Sacerdotes levando ao altar um cordeiro manco e cego, enquanto o profeta aponta para o rebanho bom guardado no curral.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu ouvi o povo perguntar: de que maneira Deus nos amou?",
+      "subtitle": "“De que maneira o Senhor nos amou?” — Ml 1.2",
+      "ref": "Ml 1.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

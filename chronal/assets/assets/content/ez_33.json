@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel33": {
+      "word": "não fico contente quando o pecador morre",
+      "characterId": "ezequiel",
+      "question": "Por que o povo ouvia sem praticar?",
+      "characterAnswer": "Porque eu era como um cantor de músicas de amor para eles. Gostavam da voz, mas não da mensagem. Eu vi que ouvir não é obedecer.",
+      "appNote": "Tg 1.22 manda ser praticante da palavra, não só ouvinte. 33.21 marca a chegada da notícia por volta de janeiro de 585 a.C.",
+      "ref": "Ez 33 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_33",
+      "title": "A Cidade Caiu",
+      "ref": "Ez 33.1–33",
+      "state": "playable",
+      "description": "Deus renova o chamado de Ezequiel como vigia. Ele não tem prazer na morte do ímpio, mas quer que ele se converta e viva. No 12º ano, um fugitivo chega: a cidade caiu! Ezequiel volta a falar. O povo vem ouvi-lo como quem ouve uma canção bonita, mas não pratica nada.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_33": [
+      {
+        "id": "st-ez33-1",
+        "characterId": "ezequiel",
+        "time": "A Notícia Chega",
+        "image": "assets/media/ez_33/ez33_ezequiel_33_post.jpg",
+        "mediaHint": "Um fugitivo exausto chegando a Tel-Abibe e caindo diante de Ezequiel, enquanto o profeta abre a boca pela primeira vez em anos.",
+        "ref": "Ez 33.1–33 · ONBV",
+        "caption": "Eu recebi a notícia de que Jerusalém tinha caído."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_33": [
+      {
+        "id": "post-ez33-ezequiel-33",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "A Notícia Chega",
+        "ref": "Ez 33.1–33 · ONBV",
+        "badge": "Ezequiel 33 · Babilônia · Uma Canção Bonita",
+        "image": "assets/media/ez_33/ez33_ezequiel_33_post.jpg",
+        "mediaHint": "Um fugitivo exausto chegando a Tel-Abibe e caindo diante de Ezequiel, enquanto o profeta abre a boca pela primeira vez em anos.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 721,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O fugitivo chegou: a cidade caiu! E eu voltei a falar. Deus disse: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel33",
+            "value": "não fico contente quando o pecador morre"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ez-33-1-33",
+          "ref": "Ezequiel 33.1–33",
+          "book": "ez",
+          "chapter": 33,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.33.NVI"
+        },
+        "contextNote": "Com a queda de Jerusalém, a mensagem de Ezequiel muda de juízo para esperança (33–48).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez33-1",
+      "eraId": "ez_33",
+      "seriesTitle": "Ezequiel · Ossos que Vivem",
+      "nextLabel": "Ir para Ez 34",
+      "nextReelId": "reel-ez34-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_33/videos/ez33_ezequiel_33_reel.mp4",
+      "posterAsset": "assets/media/ez_33/ez33_ezequiel_33_post.jpg",
+      "mediaHint": "Um fugitivo exausto chegando a Tel-Abibe e caindo diante de Ezequiel, enquanto o profeta abre a boca pela primeira vez em anos.",
+      "durationLabel": "0:31",
+      "likes": 843,
+      "caption": "Eu ouvi Deus: eu não fico contente quando o pecador morre.",
+      "subtitle": "“não fico contente quando o pecador morre” — Ez 33.11",
+      "ref": "Ez 33.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "characters": {
+    "noe": {
+      "id": "noe",
+      "name": "Noé",
+      "handle": "@noe.construtor",
+      "avatar": "assets/characters/noe/avatar.jpg",
+      "diedIn": "gn_09",
+      "sheetAsset": "assets/characters/noe/sheet.jpg",
+      "status": "Em obra · A Arca",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_06",
+      "bio": "Filho de Lameque e bisneto de Enoque. Homem íntegro que anda com Deus, erguendo em terra seca uma embarcação de madeira de cipreste segundo cada medida ordenada.",
+      "lineage": "Filho de Lameque · Pai de Sem, Cam e Jafé (Gn 5.29–9.29)",
+      "buildLog": {
+        "title": "Diário de Obra — A Arca de Noé",
+        "ref": "Gn 6.14–16 · ONBV",
+        "specs": [
+          {
+            "label": "Material",
+            "value": "Madeira de cipreste + betume"
+          },
+          {
+            "label": "Medidas",
+            "value": "300 × 50 × 30 côvados (~135m)"
+          },
+          {
+            "label": "Estrutura",
+            "value": "3 andares + compartimentos"
+          },
+          {
+            "label": "Vedação",
+            "value": "Betume por dentro e por fora"
+          }
+        ],
+        "steps": [
+          {
+            "label": "1. Corte e preparo das vigas de cipreste",
+            "state": "done"
+          },
+          {
+            "label": "2. Quilha e estrutura principal em terra seca",
+            "state": "done"
+          },
+          {
+            "label": "3. Impermeabilização com betume interno e externo",
+            "state": "active"
+          },
+          {
+            "label": "4. Divisórias dos três andares e despensas",
+            "state": "pending"
+          },
+          {
+            "label": "5. Abertura superior (1 côvado) e porta lateral",
+            "state": "pending"
+          }
+        ]
+      }
+    },
+    "sem": {
+      "id": "sem",
+      "name": "Sem",
+      "handle": "@sem.filhodenoe",
+      "avatar": "assets/characters/sem/avatar.jpg",
+      "diedIn": "gn_11",
+      "sheetAsset": "assets/characters/sem/sheet.jpg",
+      "status": "Na oficina da Arca",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_06",
+      "bio": "Filho de Noé. Trabalhando lado a lado com meu pai e meus irmãos nas vigas de cipreste. Cada encaixe de madeira carrega uma promessa.",
+      "lineage": "Filho de Noé · Irmão de Cam e Jafé"
+    },
+    "cam": {
+      "id": "cam",
+      "name": "Cam",
+      "handle": "@cam.filhodenoe",
+      "avatar": "assets/characters/cam/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/cam/sheet.jpg",
+      "status": "Ajudando na obra",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_06",
+      "bio": "Filho de Noé e futuro pai de Cuxe, Mizraim, Pute e Canaã. Acompanhando a preparação da arca no estaleiro da colina.",
+      "lineage": "Filho de Noé · Irmão de Sem e Jafé"
+    },
+    "jafe": {
+      "id": "jafe",
+      "name": "Jafé",
+      "handle": "@jafe.filhodenoe",
+      "avatar": "assets/characters/jafe/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/jafe/sheet.jpg",
+      "status": "Ajudando na obra",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_06",
+      "bio": "Filho de Noé, de temperamento sereno e leal. Trabalhando com Sem no acabamento das divisórias e vigas da arca.",
+      "lineage": "Filho de Noé · Irmão de Sem e Cam"
+    }
+  },
+  "terms": {
+    "nefilins": {
+      "word": "nefilins",
+      "characterId": "criacao",
+      "question": "Quem eram os “nefilins” citados em Gênesis 6.4?",
+      "characterAnswer": "Homens de estatura e fama temível antes do dilúvio — heróis antigos cuja força alimentou a cultura de violência que encheu a terra.",
+      "appNote": "A palavra hebraica \"nephilim\" (ligada a “caídos” ou “gigantes/guerreiros”) aparece em Gn 6.4 e Nm 13.33. Independentemente das diferentes interpretações sobre os “filhos de Deus” em Gn 6.2, o ponto central do texto é o colapso moral e a violência que antecederam o dilúvio.",
+      "ref": "Gn 6.4 · ONBV"
+    },
+    "graca": {
+      "word": "encontrou graça",
+      "characterId": "noe",
+      "question": "Noé foi salvo por ser perfeito ou pela graça de Deus?",
+      "characterAnswer": "Primeiro veio o olhar de favor imerecido do Senhor sobre mim. Caminhar em integridade foi a resposta de quem confiou nessa graça antes mesmo de ver uma nuvem de chuva.",
+      "appNote": "Gênesis 6.8 é a primeiríssima ocorrência da palavra “graça” (\"chen\") em toda a Bíblia. Ela precede a descrição da justiça de Noé no versículo 9.",
+      "ref": "Gn 6.8 · ONBV"
+    },
+    "covado": {
+      "word": "côvados",
+      "characterId": "noe",
+      "question": "Quanto mede exatamente um côvado na prática?",
+      "characterAnswer": "É a distância do meu cotovelo até a ponta do dedo médio. Marcamos trezentos côvados de ponta a ponta no chão da colina — dá para cansar as pernas só de caminhar ao redor do casco.",
+      "appNote": "No Antigo Oriente Próximo, 1 côvado equivalia a cerca de 45 cm. Pelas medidas de Gn 6.15, a Arca media aproximadamente 135 metros de comprimento, 22,5 m de largura e 13,5 m de altura — proporção de estabilidade marítima notável.",
+      "ref": "Gn 6.15 · ONBV"
+    },
+    "betume": {
+      "word": "betume",
+      "characterId": "noe",
+      "question": "Por que revestir a arca com betume por dentro e por fora?",
+      "characterAnswer": "Sob o sol seco da colina a madeira trabalha e abre frestas. O betume quente penetra em cada junta e transforma o casco inteiro em uma peça impermeável.",
+      "appNote": "Asfalto natural viscoso abundante na Mesopotâmia. No hebraico, a palavra usada para revestir com betume (\"kaphar\") é a mesma raiz usada depois para “expiação/cobertura” no Tabernáculo!",
+      "ref": "Gn 6.14 · ONBV"
+    },
+    "alianca": {
+      "word": "aliança",
+      "characterId": "criacao",
+      "question": "Por que Gênesis 6.18 é um marco tão importante?",
+      "characterAnswer": "É a primeira vez que o Senhor firma esse pacto solene: Ele se compromete pessoalmente a preservar a vida de Noé, de sua família e das criaturas em meio ao juízo das águas.",
+      "appNote": "Termo hebraico \"berit\" (pacto/aliança). A partir de Noé (Gn 6.18; 9.9), o conceito de aliança se torna a espinha dorsal de toda a Escritura (Abraão, Sinai, Davi e Nova Aliança).",
+      "ref": "Gn 6.18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_06",
+      "title": "A Arca · Diário de Obra",
+      "ref": "Gn 6.1–22",
+      "state": "playable",
+      "description": "A terra se enche de violência, Noé encontra graça e inicia em terra seca o projeto monumental da Arca com Sem, Cam e Jafé.",
+      "avatars": [
+        "noe",
+        "sem",
+        "cam",
+        "jafe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_06": [
+      {
+        "id": "st-gn06-1",
+        "characterId": "noe",
+        "time": "Etapa 3/5 · Vedação com betume",
+        "image": "assets/media/gn_06/gn06_arca_betume_story.jpg",
+        "ref": "Gn 6.14 · ONBV",
+        "caption": "Os raios de sol do fim da tarde atravessam as costelas de cipreste enquanto selamos cada junta do convés inferior com betume quente."
+      },
+      {
+        "id": "st-gn06-2",
+        "characterId": "sem",
+        "time": "Estaleiro na colina · Sol aberto",
+        "image": "assets/media/gn_06/gn06_arca_obra_post.jpg",
+        "ref": "Gn 6.22 · ONBV",
+        "caption": "Mais um dia de céu limpo no vale. Os vizinhos pararam outra vez para rir de um casco de três andares erguido tão longe do mar."
+      },
+      {
+        "id": "st-gn06-3",
+        "characterId": "criacao",
+        "time": "Gênesis 6 · Projeto em terra seca",
+        "image": "assets/media/gn_06/gn06_arca_timelapse_poster.jpg",
+        "ref": "Gn 6.15–16 · ONBV",
+        "caption": "Trezentos côvados de comprimento, cinquenta de largura, trinta de altura — erguida em obediência silenciosa antes das primeiras nuvens."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_06": [
+      {
+        "id": "post-gn06-corrupcao-graca",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 6 · Tristeza divina e um fio de graça",
+        "ref": "Gn 6.1–8 · ONBV",
+        "badge": "Gênesis 6 · Parte 1/4",
+        "image": "assets/media/gn_06/gn06_terra_corrompida_post.jpg",
+        "mediaHint": "Contraste dramático editorial: ao fundo, cidades turbulentas sob nuvens pesadas representando violência; em primeiro plano tranquilo, Noé (aparência canônica exata) caminhando em paz sob um feixe suave de luz.",
+        "featuredCharacters": [
+          "noe"
+        ],
+        "likes": 512,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Com a humanidade se multiplicando e os "
+          },
+          {
+            "type": "term",
+            "key": "nefilins",
+            "value": "nefilins"
+          },
+          {
+            "type": "text",
+            "value": " dominando os dias antigos, os pensamentos do coração humano inclinam-se continuamente para o mal. O coração de Deus se enche de profunda tristeza — até a frase que muda o rumo da história: "
+          },
+          {
+            "type": "mention",
+            "characterId": "noe",
+            "value": "@noe.construtor"
+          },
+          {
+            "type": "text",
+            "value": " "
+          },
+          {
+            "type": "term",
+            "key": "graca",
+            "value": "encontrou graça"
+          },
+          {
+            "type": "text",
+            "value": " aos olhos do Senhor."
+          }
+        ],
+        "verse": {
+          "id": "gn-6-1-8",
+          "ref": "Gênesis 6.1–8",
+          "book": "gn",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.6.NVI"
+        },
+        "contextNote": "O juízo de Gênesis 6 não nasce de capricho ou frieza: o texto usa linguagem profundamente humana (“entristeceu-se no íntimo do coração”) para mostrar a dor de Deus ao ver Sua criação “muito boa” destruída pela violência.",
+        "comments": []
+      },
+      {
+        "id": "post-gn06-familia-noe",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 6 · Quem era Noé",
+        "ref": "Gn 6.9–13 · ONBV",
+        "badge": "Gênesis 6 · Parte 2/4",
+        "image": "assets/media/gn_06/gn06_familia_noe_post.jpg",
+        "mediaHint": "Noé (aparência canônica exata com barba branca e pomba próxima) reunido com seus três filhos Sem (aparência canônica exata), Cam e Jafé ao redor de uma mesa simples ao ar livre enquanto observam o vale.",
+        "featuredCharacters": [
+          "noe",
+          "sem",
+          "cam",
+          "jafe"
+        ],
+        "likes": 438,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Assim como seu bisavô "
+          },
+          {
+            "type": "mention",
+            "characterId": "enoque",
+            "value": "@enoque"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "noe",
+            "value": "@noe.construtor"
+          },
+          {
+            "type": "text",
+            "value": " era homem justo, íntegro em sua geração e andava com Deus. Pai de "
+          },
+          {
+            "type": "mention",
+            "characterId": "sem",
+            "value": "@sem.filhodenoe"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "cam",
+            "value": "@cam.filhodenoe"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "jafe",
+            "value": "@jafe.filhodenoe"
+          },
+          {
+            "type": "text",
+            "value": ", ele recebe de Deus o anúncio solene de que a terra cheia de violência chegou ao seu limite."
+          }
+        ],
+        "verse": {
+          "id": "gn-6-9-13",
+          "ref": "Gênesis 6.9–13",
+          "book": "gn",
+          "chapter": 6,
+          "fromVerse": 9,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.6.NVI"
+        },
+        "contextNote": "“Íntegro em sua geração” não significa impecável sem falhas (como veremos em Gn 9), mas leal de coração inteiro em contraste com a violência generalizada ao redor.",
+        "comments": [
+          {
+            "characterId": "noe",
+            "role": "Olhando o vale",
+            "text": "Meu bisavô @enoque sempre dizia que andar com Deus é permanecer fiel mesmo quando ninguém mais caminha na mesma direção.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn06-projeto-arca",
+        "type": "image",
+        "characterId": "noe",
+        "time": "Estaleiro na colina · Diário de Obra",
+        "ref": "Gn 6.14–16 · ONBV",
+        "badge": "Diário de Obra · Parte 3/4",
+        "image": "assets/media/gn_06/gn06_arca_obra_post.jpg",
+        "likes": 628,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fechamos hoje o flanco oeste do casco em madeira de cipreste. São trezentos "
+          },
+          {
+            "type": "term",
+            "key": "covado",
+            "value": "côvados"
+          },
+          {
+            "type": "text",
+            "value": " de ponta a ponta, três andares internos e vedação completa com "
+          },
+          {
+            "type": "term",
+            "key": "betume",
+            "value": "betume"
+          },
+          {
+            "type": "text",
+            "value": " por dentro e por fora — cada medida seguindo exatamente a planta recebida."
+          }
+        ],
+        "verse": {
+          "id": "gn-6-14-16",
+          "ref": "Gênesis 6.14–16",
+          "book": "gn",
+          "chapter": 6,
+          "fromVerse": 14,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.6.NVI"
+        },
+        "contextNote": "O hebraico usa \"tebah\" (arca/caixa flutuante) — exatamente a mesma palavra usada depois para o cesto de junco que salvou o bebê Moisés no Nilo (Êx 2.3). Sem velas nem leme, a arca foi projetada para estabilidade absoluta, não para ser guiada por mãos humanas.",
+        "comments": [
+          {
+            "characterId": "sem",
+            "role": "Filho · na obra",
+            "text": "Os caldeirões de betume já estão prontos para vedarmos o segundo pavimento amanhã cedo, pai.",
+            "replies": [
+              {
+                "characterId": "noe",
+                "role": "Autor",
+                "text": "Ótimo, Sem. Vamos conferir primeiro as junções junto à porta lateral."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn06-alianca-obediencia",
+        "type": "image",
+        "characterId": "sem",
+        "time": "Estaleiro na colina · Obediência silenciosa",
+        "ref": "Gn 6.17–22 · ONBV",
+        "badge": "Diálogo · Parte 4/4 · Primeira Aliança",
+        "image": "assets/media/gn_06/gn06_arca_betume_story.jpg",
+        "likes": 544,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus anuncia as águas do dilúvio e firma pela primeira vez uma "
+          },
+          {
+            "type": "term",
+            "key": "alianca",
+            "value": "aliança"
+          },
+          {
+            "type": "text",
+            "value": " de preservação com meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "noe",
+            "value": "@noe.construtor"
+          },
+          {
+            "type": "text",
+            "value": ", com toda a nossa família e com os casais de animais. Sem discutir nem hesitar, ele cumpre absolutamente tudo o que o Senhor ordenou."
+          }
+        ],
+        "verse": {
+          "id": "gn-6-17-22",
+          "ref": "Gênesis 6.17–22",
+          "book": "gn",
+          "chapter": 6,
+          "fromVerse": 17,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.6.NVI"
+        },
+        "contextNote": "Um detalhe extraordinário do texto bíblico: durante toda a construção da Arca e todo o dilúvio (Gn 6–8), nenhuma fala direta de Noé é registrada — apenas sua obediência íntegra e silenciosa.",
+        "comments": [
+          {
+            "characterId": "sem",
+            "role": "As perguntas dos vizinhos",
+            "text": "Hoje um mercador subiu a colina rindo para perguntar onde pretendemos achar água suficiente para mover uma estrutura desse tamanho. Ninguém respondeu com raiva — voltamos aos encaixes de cipreste.",
+            "replies": []
+          },
+          {
+            "characterId": "jafe",
+            "role": "Preparando as despensas (Gn 6.21)",
+            "text": "Os compartimentos de grãos, frutas secas e feno já estão quase cheios. Não vai faltar alimento nem para nossa família nem para cada casal de animais que Deus trouxer até a porta.",
+            "replies": []
+          },
+          {
+            "characterId": "noe",
+            "role": "Exatamente como foi ordenado (Gn 6.18, 22)",
+            "text": "O Senhor firmou Sua aliança conosco. Quem deu cada medida também governa o tempo — nossa parte é executar tudo exatamente como Ele ordenou.",
+            "replies": []
+          }
+        ],
+        "featuredCharacters": [
+          "noe",
+          "jafe"
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn06-1",
+      "eraId": "gn_06",
+      "seriesTitle": "Diário de Obra · Parte 1/2 — A Arca na Colina",
+      "nextLabel": "Parte 2/2 — Vedação com Betume",
+      "nextReelId": "reel-gn06-2",
+      "characterId": "noe",
+      "videoAsset": "assets/media/gn_06/videos/gn06_arca_timelapse.mp4",
+      "posterAsset": "assets/media/gn_06/gn06_arca_timelapse_poster.jpg",
+      "mediaHint": "Timelapse animado quadro a quadro da Arca de três andares sendo erguida sobre a colina seca com som de martelos, serras de madeira e vento seco.",
+      "durationLabel": "0:14",
+      "likes": 612,
+      "caption": "Timelapse da construção em terra seca — três andares de cipreste erguidos no alto da colina antes das primeiras nuvens.",
+      "subtitle": "“Faça uma arca de madeira de cipreste... de trezentos côvados de comprimento.” — Gn 6.14–15",
+      "ref": "Gn 6.14–16 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn06-2",
+      "eraId": "gn_06",
+      "seriesTitle": "Diário de Obra · Parte 2/2 — Betume por Dentro",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn06-1",
+      "characterId": "sem",
+      "videoAsset": "assets/media/gn_06/videos/gn06_betume_casco.mp4",
+      "posterAsset": "assets/media/gn_06/gn06_arca_betume_story.jpg",
+      "mediaHint": "Vídeo animado no interior das vigas da arca com poeira luminosa nos raios de sol da tarde e fumaça leve do betume quente selando o casco.",
+      "durationLabel": "0:12",
+      "likes": 498,
+      "caption": "Por dentro do casco de cipreste: cada junta vedada com betume quente enquanto a luz do entardecer atravessa a abertura superior.",
+      "subtitle": "“E Noé fez tudo exatamente conforme Deus lhe havia ordenado.” — Gn 6.22",
+      "ref": "Gn 6.14, 22 · ONBV",
+      "comments": []
+    }
+  ]
+}

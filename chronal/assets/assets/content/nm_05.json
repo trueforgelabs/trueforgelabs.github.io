@@ -1,0 +1,106 @@
+{
+  "characters": {},
+  "terms": {
+    "restituicaoConfissao": {
+      "word": "confessar o erro e restituir com acréscimo",
+      "characterId": "moises",
+      "question": "O que acontece quando alguém lesou o próximo e depois a vítima não tem parente vivo para receber a reparação?",
+      "characterAnswer": "A pessoa ainda confessa seu erro, devolve o valor inteiro somado a um quinto e entrega ao Senhor no santuário! Ninguém fica impune nem preso à culpa quando escolhe a verdade e a reparação concreta.",
+      "appNote": "Números 5 também traz a prova das águas amargas (v. 11–31): no mundo antigo, um marido ciumento podia punir ou matar a esposa apenas por suspeita; a lei transferia o caso das mãos violentas do marido para o juízo de Deus diante do sacerdote, protegendo a mulher inocente (v. 28).",
+      "ref": "Nm 5.5–31 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_05",
+      "title": "Pureza, Confissão e Proteção Contra Injustiça",
+      "ref": "Nm 5.1–31",
+      "state": "playable",
+      "description": "O Senhor estabelece cuidados sanitários no acampamento, confissão com restituição integral mais um quinto e um rito solene que impede maridos ciumentos de punirem esposas sem provas.",
+      "avatars": [
+        "moises",
+        "arao",
+        "eleazar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_05": [
+      {
+        "id": "st-nm05-1",
+        "characterId": "moises",
+        "time": "Acampamento do Sinai · Justiça Prática",
+        "image": "assets/media/nm_05/nm05_justica_pureza_post.jpg",
+        "mediaHint": "Moisés ensinando às famílias diante da Tenda do Encontro sobre confissão sincera, restituição ao próximo e proteção contra acusações injustas.",
+        "ref": "Nm 5.5–10 · ONBV",
+        "caption": "Onde Deus habita no meio do povo, não cabem injustiça escondida nem acusação sem verdade — confissão e reparação restauram a paz!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_05": [
+      {
+        "id": "post-nm05-pureza-restituicao",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Deserto do Sinai · Comunidade Íntegra",
+        "ref": "Nm 5.1–31 · ONBV",
+        "badge": "Números 5 · Capítulo completo · Integridade no acampamento",
+        "image": "assets/media/nm_05/nm05_justica_pureza_post.jpg",
+        "mediaHint": "Cena comunitária serena diante das tendas: dois vizinhos se reconciliando com restituição justa enquanto o Tabernáculo brilha ao fundo.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "eleazar"
+        ],
+        "likes": 640,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Para que o acampamento onde o Senhor habita permaneça limpo e justo, entreguei hoje três orientações vitais ao povo: cuidado sanitário comunitário, "
+          },
+          {
+            "type": "term",
+            "key": "restituicaoConfissao",
+            "value": "confessar o erro e restituir com acréscimo"
+          },
+          {
+            "type": "text",
+            "value": " de um quinto a quem foi prejudicado, e um rito diante do Senhor para que nenhuma esposa seja julgada pela fúria cega do ciúme!"
+          }
+        ],
+        "verse": {
+          "id": "nm-5-1-31",
+          "ref": "Números 5.1–31",
+          "book": "nm",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.5.NVI"
+        },
+        "contextNote": "Em toda a legislação do Sinai, a justiça de Deus protege simultaneamente a saúde pública, a reparação às vítimas e o devido processo contra abusos.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm05-1",
+      "eraId": "nm_05",
+      "seriesTitle": "Números 5 · Justiça Onde Deus Habita",
+      "nextLabel": "Próximo: O Nazireu e a Bênção Sacerdotal",
+      "nextReelId": "reel-nm06-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/nm_05/videos/nm05_justica_reel.mp4",
+      "posterAsset": "assets/media/nm_05/nm05_justica_pureza_post.jpg",
+      "mediaHint": "Ilustração calorosa de reconciliação entre vizinhos à luz dourada do entardecer no acampamento.",
+      "durationLabel": "0:26",
+      "likes": 598,
+      "caption": "Onde Deus habita no meio das tendas, a culpa se cura com confissão sincera e reparação ao próximo.",
+      "subtitle": "“Não contaminem o acampamento onde eu habito no meio deles.” — Nm 5.3",
+      "ref": "Nm 5.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "characters": {
+    "paralitico_betesda": {
+      "id": "paralitico_betesda",
+      "name": "Paralítico de Betesda",
+      "handle": "@paralitico.de.betesda",
+      "avatar": "assets/characters/paralitico_betesda/avatar.jpg",
+      "sheetAsset": "assets/characters/paralitico_betesda/sheet.jpg",
+      "status": "Peguei a maca e andei",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "joao_05",
+      "bio": "Fiquei paralítico por 38 anos e passava os dias perto do tanque de Betesda, esperando a água se mover. Eu não tinha ninguém para me ajudar, até que ele mandou eu me levantar.",
+      "lineage": "Tanque de Betesda · Jerusalém"
+    }
+  },
+  "terms": {
+    "joao5": {
+      "word": "Levante-se! Pegue a sua maca e ande!",
+      "characterId": "paralitico_betesda",
+      "question": "Por que o homem foi questionado?",
+      "characterAnswer": "Porque era sábado, e eu estava carregando a maca. Eu nem sabia o nome de quem me curou. Depois ele me encontrou no templo e me disse para não voltar a pecar.",
+      "appNote": "Escavações em Jerusalém encontraram um tanque com dois reservatórios e pórticos perto do antigo portão das Ovelhas, ligado a Betesda.",
+      "ref": "Jo 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_05",
+      "title": "Levante-se e Ande",
+      "ref": "Jo 5.1–47",
+      "state": "playable",
+      "description": "Em Jerusalém, junto ao tanque de Betesda, perto do portão das Ovelhas, estão muitos doentes. Um homem paralítico havia 38 anos diz que não tem ninguém para ajudá-lo a entrar na água. Jesus manda: levante-se, pegue a sua maca e ande. Era sábado, e os líderes começam a persegui-lo. Jesus responde: meu Pai trabalha até agora, e eu trabalho também. João Batista, as obras e as Escrituras dão testemunho dele.",
+      "avatars": [
+        "paralitico_betesda",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_05": [
+      {
+        "id": "st-joao05-1",
+        "characterId": "paralitico_betesda",
+        "time": "No Tanque de Betesda",
+        "image": "assets/media/joao_05/joao05_joao_5_post.jpg",
+        "mediaHint": "Um homem magro segurando uma maca enrolada debaixo do braço, de pé entre colunas cobertas ao lado de um tanque de água em Jerusalém.",
+        "ref": "Jo 5.1–47 · ONBV",
+        "caption": "Eu carreguei a minha maca no sábado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_05": [
+      {
+        "id": "post-joao05-joao-5",
+        "type": "image",
+        "characterId": "paralitico_betesda",
+        "time": "No Tanque de Betesda",
+        "ref": "Jo 5.1–47 · ONBV",
+        "badge": "João 5 · Jerusalém · Os Cinco Alpendres",
+        "image": "assets/media/joao_05/joao05_joao_5_post.jpg",
+        "mediaHint": "Um homem magro segurando uma maca enrolada debaixo do braço, de pé entre colunas cobertas ao lado de um tanque de água em Jerusalém.",
+        "featuredCharacters": [
+          "paralitico_betesda"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu passei 38 anos esperando alguém me levar até a água. Ele perguntou se eu queria ser curado e disse: "
+          },
+          {
+            "type": "term",
+            "key": "joao5",
+            "value": "Levante-se! Pegue a sua maca e ande!"
+          }
+        ],
+        "verse": {
+          "id": "joao-05-1-47",
+          "ref": "João 5.1–47",
+          "book": "joao",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 47,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.5.NVI"
+        },
+        "contextNote": "Jesus diz que quem ouve a sua palavra já passou da morte para a vida (5.24).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao05-1",
+      "eraId": "joao_05",
+      "seriesTitle": "João · A Luz do Mundo",
+      "nextLabel": "Ir para Jo 6",
+      "nextReelId": "reel-joao06-1",
+      "characterId": "paralitico_betesda",
+      "videoAsset": "assets/media/joao_05/videos/joao05_joao_5_reel.mp4",
+      "posterAsset": "assets/media/joao_05/joao05_joao_5_post.jpg",
+      "mediaHint": "Um homem magro segurando uma maca enrolada debaixo do braço, de pé entre colunas cobertas ao lado de um tanque de água em Jerusalém.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu ouvi: Levante-se! Pegue a sua maca e ande!",
+      "subtitle": "“Meu Pai trabalha até agora e eu trabalho também” — Jo 5.17",
+      "ref": "Jo 5.1–47 · ONBV",
+      "comments": []
+    }
+  ]
+}

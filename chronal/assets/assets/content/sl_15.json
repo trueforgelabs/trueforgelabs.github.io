@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo15": {
+      "word": "quem poderá viver no seu santuário?",
+      "characterId": "davi",
+      "question": "Por que a resposta fala tanto da língua e do dinheiro?",
+      "characterAnswer": "Porque a adoração verdadeira aparece na vida diária. Eu não posso louvar a Deus no templo e enganar o meu próximo lá fora.",
+      "appNote": "Os Sl 15 e 24 são 'liturgias da porta': perguntas e respostas sobre quem pode entrar no santuário. Cf. Is 33.14–16.",
+      "ref": "Sl 15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_15",
+      "title": "Quem Morará no Teu Monte?",
+      "ref": "Sl 15.1–5",
+      "state": "playable",
+      "description": "Davi pergunta quem pode habitar no santuário do Senhor. A resposta é um retrato de vida íntegra: andar com retidão, falar a verdade de coração, não caluniar, cumprir a palavra mesmo com prejuízo e não aceitar suborno.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_15": [
+      {
+        "id": "st-sl15-1",
+        "characterId": "davi",
+        "time": "À Porta do Santuário",
+        "image": "assets/media/sl_15/sl15_salmo_15_post.jpg",
+        "mediaHint": "Um peregrino de pé diante das portas do santuário no monte, com o coração iluminado, enquanto um sacerdote o recebe.",
+        "ref": "Sl 15.1–5 · ONBV",
+        "caption": "Senhor, eu pergunto: quem poderá morar no seu santo monte?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_15": [
+      {
+        "id": "post-sl15-salmo-15",
+        "type": "image",
+        "characterId": "davi",
+        "time": "À Porta do Santuário",
+        "ref": "Sl 15.1–5 · ONBV",
+        "badge": "Salmos 15 · Salmo de Davi · Uma Vida Íntegra",
+        "image": "assets/media/sl_15/sl15_salmo_15_post.jpg",
+        "mediaHint": "Um peregrino de pé diante das portas do santuário no monte, com o coração iluminado, enquanto um sacerdote o recebe.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Senhor, "
+          },
+          {
+            "type": "term",
+            "key": "salmo15",
+            "value": "quem poderá viver no seu santuário?"
+          },
+          {
+            "type": "text",
+            "value": " É quem anda com integridade e fala a verdade de coração. Não calunia, não faz mal ao próximo, cumpre a palavra mesmo quando sai prejudicado. Eu quero viver assim, sem ser abalado."
+          }
+        ],
+        "verse": {
+          "id": "sl-15-1-5",
+          "ref": "Salmos 15.1–5",
+          "book": "sl",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.15.NVI"
+        },
+        "contextNote": "O salmo termina dizendo que quem vive assim 'permanecerá firme para sempre na presença de Deus' (Sl 15.5).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl15-1",
+      "eraId": "sl_15",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 16",
+      "nextReelId": "reel-sl16-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_15/videos/sl15_salmo_15_reel.mp4",
+      "posterAsset": "assets/media/sl_15/sl15_salmo_15_post.jpg",
+      "mediaHint": "Um peregrino de pé diante das portas do santuário no monte, com o coração iluminado, enquanto um sacerdote o recebe.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Eu perguntei quem pode morar no monte de Deus. A resposta foi uma vida inteira.",
+      "subtitle": "“quem poderá viver no seu santuário?” — Sl 15.1",
+      "ref": "Sl 15.1–5 · ONBV",
+      "comments": []
+    }
+  ]
+}

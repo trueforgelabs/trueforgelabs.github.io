@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "zacarias3": {
+      "word": "Esse homem é como um tição tirado da fogueira",
+      "characterId": "zacarias_profeta",
+      "question": "O que significam as roupas sujas?",
+      "characterAnswer": "O pecado do sacerdote e do povo. Eu vi que a acusação era verdadeira, mas Deus não deixou Satanás ter a última palavra: ele mesmo tirou a sujeira e vestiu o seu servo.",
+      "appNote": "Josué, filho de Jeozadaque, voltou do exílio com Zorobabel (Ed 3.2). Jd 9 usa a mesma repreensão: o Senhor o repreenda.",
+      "ref": "Zc 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "zc_03",
+      "title": "Roupas Novas",
+      "ref": "Zc 3.1–10",
+      "state": "playable",
+      "description": "Zacarias vê o sumo sacerdote Josué de pé diante do Anjo do Senhor, com roupas sujas, e Satanás ao lado para acusá-lo. O Senhor repreende Satanás: este homem é um tição tirado do fogo. As roupas sujas são tiradas, e Josué recebe roupas de festa e um turbante limpo. Deus promete enviar o seu servo, o Renovo, e tirar o pecado da terra num só dia.",
+      "avatars": [
+        "zacarias_profeta",
+        "jesua"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "zc_03": [
+      {
+        "id": "st-zc03-1",
+        "characterId": "zacarias_profeta",
+        "time": "Diante do Anjo do Senhor",
+        "image": "assets/media/zc_03/zc03_zacarias_3_post.jpg",
+        "mediaHint": "O sumo sacerdote de pé com roupas sujas diante de um anjo brilhante, enquanto servos lhe entregam roupas novas e um turbante limpo, e uma figura sombria recua.",
+        "ref": "Zc 3.1–10 · ONBV",
+        "caption": "Eu vi o sumo sacerdote receber roupas novas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "zc_03": [
+      {
+        "id": "post-zc03-zacarias-3",
+        "type": "image",
+        "characterId": "zacarias_profeta",
+        "time": "Diante do Anjo do Senhor",
+        "ref": "Zc 3.1–10 · ONBV",
+        "badge": "Zacarias 3 · Jerusalém · Um Tição Tirado do Fogo",
+        "image": "assets/media/zc_03/zc03_zacarias_3_post.jpg",
+        "mediaHint": "O sumo sacerdote de pé com roupas sujas diante de um anjo brilhante, enquanto servos lhe entregam roupas novas e um turbante limpo, e uma figura sombria recua.",
+        "featuredCharacters": [
+          "zacarias_profeta"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Satanás acusava Josué. Eu ouvi o Anjo responder: "
+          },
+          {
+            "type": "term",
+            "key": "zacarias3",
+            "value": "Esse homem é como um tição tirado da fogueira"
+          },
+          {
+            "type": "text",
+            "value": ". E ele recebeu roupas limpas."
+          }
+        ],
+        "verse": {
+          "id": "zc-03-1-10",
+          "ref": "Zacarias 3.1–10",
+          "book": "zc",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ZEC.3.NVI"
+        },
+        "contextNote": "O Renovo (3.8) é um título do Messias que também aparece em Is 11.1 e Jr 23.5.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-zc03-1",
+      "eraId": "zc_03",
+      "seriesTitle": "Zacarias · As Visões da Noite",
+      "nextLabel": "Ir para Zc 4",
+      "nextReelId": "reel-zc04-1",
+      "characterId": "zacarias_profeta",
+      "videoAsset": "assets/media/zc_03/videos/zc03_zacarias_3_reel.mp4",
+      "posterAsset": "assets/media/zc_03/zc03_zacarias_3_post.jpg",
+      "mediaHint": "O sumo sacerdote de pé com roupas sujas diante de um anjo brilhante, enquanto servos lhe entregam roupas novas e um turbante limpo, e uma figura sombria recua.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu vi Deus trocar as roupas sujas do sacerdote por roupas de festa.",
+      "subtitle": "“eu removi o seu pecado e agora vou lhe dar roupas novas de festa” — Zc 3.4",
+      "ref": "Zc 3.1–10 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo7": {
+      "word": "o Senhor é a minha proteção",
+      "characterId": "davi",
+      "question": "Por que você pediu para ser julgado?",
+      "characterAnswer": "Porque eu sabia que a acusação era falsa. Prefiro o julgamento de Deus ao dos homens. Ele vê o coração e não se deixa enganar.",
+      "appNote": "Cuxe, o benjamita, não é mencionado em outro lugar. Os benjamitas da família de Saul foram hostis a Davi (2 Sm 16.5–8).",
+      "ref": "Sl 7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_07",
+      "title": "Acusado Injustamente",
+      "ref": "Sl 7.1–17",
+      "state": "playable",
+      "description": "Davi é acusado por Cuxe, o benjamita. Ele se refugia no Senhor e pede que Deus o julgue: se tiver feito o mal, que o inimigo o alcance. Deus é um juiz justo, e o mal volta sobre a cabeça de quem o planeja.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_07": [
+      {
+        "id": "st-sl07-1",
+        "characterId": "davi",
+        "time": "Acusações de um Benjamita",
+        "image": "assets/media/sl_07/sl07_salmo_7_post.jpg",
+        "mediaHint": "Davi de pé diante de um trono de luz no céu, com as mãos abertas, enquanto um acusador aponta o dedo para ele.",
+        "ref": "Sl 7.1–17 · ONBV",
+        "caption": "Senhor, meu Deus, eu me refugio no Senhor. Salve-me de quem me persegue."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_07": [
+      {
+        "id": "post-sl07-salmo-7",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Acusações de um Benjamita",
+        "ref": "Sl 7.1–17 · ONBV",
+        "badge": "Salmos 7 · Salmo de Davi · O Juiz Justo",
+        "image": "assets/media/sl_07/sl07_salmo_7_post.jpg",
+        "mediaHint": "Davi de pé diante de um trono de luz no céu, com as mãos abertas, enquanto um acusador aponta o dedo para ele.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Senhor, meu Deus, "
+          },
+          {
+            "type": "term",
+            "key": "salmo7",
+            "value": "o Senhor é a minha proteção"
+          },
+          {
+            "type": "text",
+            "value": ". Se eu fiz o mal, se paguei com maldade a quem estava em paz comigo, que o inimigo me alcance. Mas Deus é juiz justo. Quem cava uma cova cai nela."
+          }
+        ],
+        "verse": {
+          "id": "sl-07-1-17",
+          "ref": "Salmos 7.1–17",
+          "book": "sl",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.7.NVI"
+        },
+        "contextNote": "O título chama o salmo de 'confissão' (hebraico shiggaion), talvez um lamento intenso.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl07-1",
+      "eraId": "sl_07",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 8",
+      "nextReelId": "reel-sl08-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_07/videos/sl07_salmo_7_reel.mp4",
+      "posterAsset": "assets/media/sl_07/sl07_salmo_7_post.jpg",
+      "mediaHint": "Davi de pé diante de um trono de luz no céu, com as mãos abertas, enquanto um acusador aponta o dedo para ele.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Fui acusado injustamente e entreguei a minha causa ao Juiz justo.",
+      "subtitle": "“o Senhor é a minha proteção” — Sl 7.1",
+      "ref": "Sl 7.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

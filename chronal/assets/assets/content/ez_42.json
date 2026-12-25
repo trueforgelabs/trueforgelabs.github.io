@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel42": {
+      "word": "Esse muro separava as coisas santas das coisas comuns",
+      "characterId": "ezequiel",
+      "question": "Por que separar o santo do comum?",
+      "characterAnswer": "Porque o povo tinha misturado tudo e levado ídolos ao templo. Eu vi que Deus queria ensinar de novo a diferença. Santo é o que pertence a ele.",
+      "appNote": "Lv 10.10 manda distinguir entre o santo e o comum. 22.26 acusa os sacerdotes de não fazerem essa distinção.",
+      "ref": "Ez 42 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_42",
+      "title": "O Santo e o Comum",
+      "ref": "Ez 42.1–20",
+      "state": "playable",
+      "description": "O guia leva Ezequiel às salas dos sacerdotes ao norte e ao sul, onde eles comem as ofertas santas e trocam de roupa antes de sair para o povo. Depois mede o muro de fora: um quadrado com o mesmo tamanho em cada lado. O muro separa o que é santo do que é comum.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_42": [
+      {
+        "id": "st-ez42-1",
+        "characterId": "ezequiel",
+        "time": "Salas dos Sacerdotes",
+        "image": "assets/media/ez_42/ez42_ezequiel_42_post.jpg",
+        "mediaHint": "Sacerdotes trocando as vestes de linho numa sala do templo antes de sair para o pátio onde o povo espera.",
+        "ref": "Ez 42.1–20 · ONBV",
+        "caption": "Eu vi o muro que separa o santo do comum."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_42": [
+      {
+        "id": "post-ez42-ezequiel-42",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "Salas dos Sacerdotes",
+        "ref": "Ez 42.1–20 · ONBV",
+        "badge": "Ezequiel 42 · O Novo Templo · Uma Fronteira Santa",
+        "image": "assets/media/ez_42/ez42_ezequiel_42_post.jpg",
+        "mediaHint": "Sacerdotes trocando as vestes de linho numa sala do templo antes de sair para o pátio onde o povo espera.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 1054,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi o homem medir o muro dos quatro lados. "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel42",
+            "value": "Esse muro separava as coisas santas das coisas comuns"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ez-42-1-20",
+          "ref": "Ezequiel 42.1–20",
+          "book": "ez",
+          "chapter": 42,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.42.NVI"
+        },
+        "contextNote": "As salas de 42.13–14 eram para os sacerdotes comerem as ofertas mais santas.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez42-1",
+      "eraId": "ez_42",
+      "seriesTitle": "Ezequiel · O Novo Templo",
+      "nextLabel": "Ir para Ez 43",
+      "nextReelId": "reel-ez43-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_42/videos/ez42_ezequiel_42_reel.mp4",
+      "posterAsset": "assets/media/ez_42/ez42_ezequiel_42_post.jpg",
+      "mediaHint": "Sacerdotes trocando as vestes de linho numa sala do templo antes de sair para o pátio onde o povo espera.",
+      "durationLabel": "0:32",
+      "likes": 1212,
+      "caption": "Eu vi: o muro separa o santo do comum.",
+      "subtitle": "“Esse muro separava as coisas santas das coisas comuns” — Ez 42.20",
+      "ref": "Ez 42.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

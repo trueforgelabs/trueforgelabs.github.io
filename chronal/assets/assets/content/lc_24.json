@@ -1,0 +1,115 @@
+{
+  "characters": {
+    "cleopas": {
+      "id": "cleopas",
+      "name": "Cléopas",
+      "handle": "@cleopas.de.emaus",
+      "avatar": "assets/characters/cleopas/avatar.jpg",
+      "sheetAsset": "assets/characters/cleopas/sheet.jpg",
+      "status": "O nosso coração queimava",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lc_24",
+      "bio": "Seguidor de Jesus. No domingo depois da cruz, eu voltava triste para Emaús quando um viajante caminhou conosco e explicou as Escrituras. Só o reconhecemos quando partiu o pão.",
+      "lineage": "Discípulo · Emaús"
+    }
+  },
+  "terms": {
+    "lucas24": {
+      "word": "os seus olhos foram abertos e eles o reconheceram",
+      "characterId": "cleopas",
+      "question": "Por que não o reconheceram antes?",
+      "characterAnswer": "Os nossos olhos estavam fechados. Eu achava que tudo tinha acabado na cruz. Ele começou por Moisés e pelos profetas e mostrou que o Cristo teria de sofrer antes de voltar à sua glória.",
+      "appNote": "Emaús ficava a onze quilômetros de Jerusalém (24.13). Os dois voltaram naquela mesma hora para contar aos onze (24.33).",
+      "ref": "Lc 24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_24",
+      "title": "O Coração Queimando",
+      "ref": "Lc 24.1–53",
+      "state": "playable",
+      "description": "No domingo, as mulheres encontram o túmulo aberto, e dois homens perguntam: por que procuram entre os mortos aquele que está vivo? Os apóstolos não acreditam, e Pedro corre ao túmulo. Dois discípulos vão para Emaús, e Jesus caminha com eles sem ser reconhecido. À mesa, parte o pão, e os olhos deles se abrem. Jesus aparece aos onze, explica as Escrituras e é elevado ao céu perto de Betânia.",
+      "avatars": [
+        "cleopas",
+        "jesus",
+        "maria_madalena",
+        "pedro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_24": [
+      {
+        "id": "st-lc24-1",
+        "characterId": "cleopas",
+        "time": "Na Estrada de Emaús",
+        "image": "assets/media/lc_24/lc24_lucas_24_post.jpg",
+        "mediaHint": "Dois viajantes cansados numa estrada de terra ao entardecer, caminhando ao lado de um terceiro homem que explica algo com as mãos.",
+        "ref": "Lc 24.1–53 · ONBV",
+        "caption": "Eu não reconheci quem andava comigo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_24": [
+      {
+        "id": "post-lc24-lucas-24",
+        "type": "image",
+        "characterId": "cleopas",
+        "time": "Na Estrada de Emaús",
+        "ref": "Lc 24.1–53 · ONBV",
+        "badge": "Lucas 24 · Emaús · O Pão Partido",
+        "image": "assets/media/lc_24/lc24_lucas_24_post.jpg",
+        "mediaHint": "Dois viajantes cansados numa estrada de terra ao entardecer, caminhando ao lado de um terceiro homem que explica algo com as mãos.",
+        "featuredCharacters": [
+          "cleopas"
+        ],
+        "likes": 988,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nós voltávamos tristes para Emaús. Um viajante explicou as Escrituras pelo caminho. À mesa, ele partiu o pão e, de repente, "
+          },
+          {
+            "type": "term",
+            "key": "lucas24",
+            "value": "os seus olhos foram abertos e eles o reconheceram"
+          }
+        ],
+        "verse": {
+          "id": "lc-24-1-53",
+          "ref": "Lucas 24.1–53",
+          "book": "lc",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 53,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.24.NVI"
+        },
+        "contextNote": "Lucas termina com Jesus elevado ao céu perto de Betânia, e os discípulos voltando a Jerusalém cheios de grande alegria (24.50–52).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc24-1",
+      "eraId": "lc_24",
+      "seriesTitle": "Lucas · A Cruz e Emaús",
+      "nextLabel": "Voltar a Lc 1",
+      "nextReelId": "reel-lc01-1",
+      "characterId": "cleopas",
+      "videoAsset": "assets/media/lc_24/videos/lc24_lucas_24_reel.mp4",
+      "posterAsset": "assets/media/lc_24/lc24_lucas_24_post.jpg",
+      "mediaHint": "Dois viajantes cansados numa estrada de terra ao entardecer, caminhando ao lado de um terceiro homem que explica algo com as mãos.",
+      "durationLabel": "0:30",
+      "likes": 1074,
+      "caption": "Eu disse: Não estava queimando o nosso coração quando ele nos falava?",
+      "subtitle": "“O Senhor ressuscitou realmente! Ele apareceu a Simão” — Lc 24.34",
+      "ref": "Lc 24.1–53 · ONBV",
+      "comments": []
+    }
+  ]
+}

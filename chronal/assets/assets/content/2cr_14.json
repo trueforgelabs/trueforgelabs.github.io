@@ -1,0 +1,116 @@
+{
+  "characters": {
+    "asa": {
+      "id": "asa",
+      "name": "Asa",
+      "handle": "@asa.juda",
+      "avatar": "assets/characters/asa/avatar.jpg",
+      "sheetAsset": "assets/characters/asa/sheet.jpg",
+      "status": "Rei de Judá",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2cr_14",
+      "bio": "Filho de Abias, rei de Judá. Derrubei os altares estrangeiros e clamei ao Senhor diante de um exército imenso. Mas, nos últimos anos, confiei no rei da Síria e nos médicos mais do que no Senhor.",
+      "lineage": "Filho de Abias · Rei de Judá"
+    }
+  },
+  "terms": {
+    "ninguemMaisPode": {
+      "word": "ninguém mais pode ajudar-nos",
+      "characterId": "asa",
+      "question": "Como você teve coragem de enfrentar um exército tão maior?",
+      "characterAnswer": "Eu não tive coragem por causa dos números; tive por causa de quem nos ajudava. Quando a diferença é impossível, só resta dizer: a batalha é tua, Senhor.",
+      "appNote": "Asa removeu os altares estrangeiros, os postes de Aserá e os altares de incenso (2 Cr 14.3–5). Relato paralelo resumido em 1 Rs 15.9–24.",
+      "ref": "2 Cr 14.9–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_14",
+      "title": "Ninguém Mais Pode Ajudar",
+      "ref": "2 Cr 14.1–15",
+      "state": "playable",
+      "description": "Asa, filho de Abias, faz o que é bom aos olhos do Senhor: derruba os altares estrangeiros e manda Judá buscar o Senhor. O país tem dez anos de paz. Então Zerá, o etíope, ataca com um exército imenso. Asa clama ao Senhor, e os etíopes são derrotados.",
+      "avatars": [
+        "asa"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_14": [
+      {
+        "id": "st-2cr14-1",
+        "characterId": "asa",
+        "time": "Vale de Zefetá · Perto de Maressa",
+        "image": "assets/media/2cr_14/2cr14_asa_clama_post.jpg",
+        "mediaHint": "O rei Asa de joelhos à frente do exército de Judá no vale de Zefetá, com as mãos erguidas, diante de um exército etíope imenso com trezentos carros de guerra.",
+        "ref": "2 Cr 14.1–15 · ONBV",
+        "caption": "Por dez anos houve paz, e aproveitei para fortificar as cidades. Então Zerá veio da Etiópia com um milhão de soldados."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_14": [
+      {
+        "id": "post-2cr14-asa-clama",
+        "type": "image",
+        "characterId": "asa",
+        "time": "Vale de Zefetá · Perto de Maressa",
+        "ref": "2 Cr 14.1–15 · ONBV",
+        "badge": "2 Crônicas 14 · Maressa · Fracos diante de um Exército",
+        "image": "assets/media/2cr_14/2cr14_asa_clama_post.jpg",
+        "mediaHint": "O rei Asa de joelhos à frente do exército de Judá no vale de Zefetá, com as mãos erguidas, diante de um exército etíope imenso com trezentos carros de guerra.",
+        "featuredCharacters": [
+          "asa"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Clamei ao Senhor: "
+          },
+          {
+            "type": "term",
+            "key": "ninguemMaisPode",
+            "value": "ninguém mais pode ajudar-nos"
+          },
+          {
+            "type": "text",
+            "value": "! Aqui estamos, fracos diante deste exército. Ajuda-nos, porque confiamos em ti, e em teu nome enfrentamos esta multidão. Não permitas que simples homens prevaleçam contra ti! E o Senhor derrotou os etíopes diante de nós."
+          }
+        ],
+        "verse": {
+          "id": "2cr-14-1-15",
+          "ref": "2 Crônicas 14.1–15",
+          "book": "2cr",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.14.NVI"
+        },
+        "contextNote": "Asa ordenou que Judá buscasse o Senhor e obedecesse à Lei, e o Senhor deu descanso ao país (2 Cr 14.4–7).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr14-1",
+      "eraId": "2cr_14",
+      "seriesTitle": "2 Crônicas · O Reino de Judá",
+      "nextLabel": "Ir para 2 Cr 15",
+      "nextReelId": "reel-2cr15-1",
+      "characterId": "asa",
+      "videoAsset": "assets/media/2cr_14/videos/2cr14_asa_clama_reel.mp4",
+      "posterAsset": "assets/media/2cr_14/2cr14_asa_clama_post.jpg",
+      "mediaHint": "O rei Asa de joelhos à frente do exército de Judá no vale de Zefetá, com as mãos erguidas, diante de um exército etíope imenso com trezentos carros de guerra.",
+      "durationLabel": "0:36",
+      "likes": 1264,
+      "caption": "Somos fracos diante deste exército, mas confiamos em ti, Senhor.",
+      "subtitle": "“Ó Senhor, ninguém mais pode ajudar-nos!” — 2 Cr 14.11",
+      "ref": "2 Cr 14.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

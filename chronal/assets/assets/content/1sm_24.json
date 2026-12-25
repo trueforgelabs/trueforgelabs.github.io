@@ -1,0 +1,119 @@
+{
+  "characters": {},
+  "terms": {
+    "ungidoDoSenhor": {
+      "word": "o ungido do Senhor",
+      "characterId": "davi",
+      "question": "Por que você não matou Saul quando teve a chance?",
+      "characterAnswer": "Porque o óleo que estava sobre a cabeça dele foi derramado pelo Senhor, assim como o óleo sobre a minha. Se eu tomasse o trono à força, estaria ensinando que qualquer um pode fazer o mesmo comigo. Deixei a justiça nas mãos de Deus.",
+      "appNote": "A expressão 'ungido do Senhor' (mashiach YHWH) dá origem ao termo 'Messias'. Davi repete o princípio em 1 Sm 26.9–11 e 2 Sm 1.14.",
+      "ref": "1 Sm 24.6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_24",
+      "title": "Na Caverna de En-Gedi",
+      "ref": "1 Sm 24.1–22",
+      "state": "playable",
+      "description": "Saul entra numa caverna em En-Gedi sem saber que Davi e seus homens estão escondidos no fundo. Davi corta apenas a ponta do manto do rei e se arrepende até disso. Fora da caverna, Davi mostra o pedaço do manto, e Saul chora: 'você é mais justo do que eu'.",
+      "avatars": [
+        "davi",
+        "saul"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_24": [
+      {
+        "id": "st-1sm24-1",
+        "characterId": "davi",
+        "time": "Caverna de En-Gedi · Rochas das Cabras Selvagens",
+        "image": "assets/media/1sm_24/1sm24_caverna_engedi_post.jpg",
+        "mediaHint": "Davi agachado na penumbra de uma caverna em En-Gedi, cortando silenciosamente a ponta do manto de Saul, que está de costas perto da entrada iluminada.",
+        "ref": "1 Sm 24.1–22 · ONBV",
+        "caption": "O rei entrou sozinho na caverna onde estávamos escondidos. Meus homens sussurraram: é hoje o dia que o Senhor prometeu! Cheguei perto com a faca na mão."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_24": [
+      {
+        "id": "post-1sm24-caverna-engedi",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Caverna de En-Gedi · Rochas das Cabras Selvagens",
+        "ref": "1 Sm 24.1–22 · ONBV",
+        "badge": "1 Samuel 24 · En-Gedi · O Ungido do Senhor",
+        "image": "assets/media/1sm_24/1sm24_caverna_engedi_post.jpg",
+        "mediaHint": "Davi agachado na penumbra de uma caverna em En-Gedi, cortando silenciosamente a ponta do manto de Saul, que está de costas perto da entrada iluminada.",
+        "featuredCharacters": [
+          "davi",
+          "saul"
+        ],
+        "likes": 988,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Cortei só a ponta do manto de "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": ", e até isso pesou na minha consciência. Não vou estender a mão contra "
+          },
+          {
+            "type": "term",
+            "key": "ungidoDoSenhor",
+            "value": "o ungido do Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". Lá fora, mostrei o pedaço do manto e perguntei: por que o rei persegue um cachorro morto, uma pulga? O rei chorou e disse que sou mais justo do que ele."
+          }
+        ],
+        "verse": {
+          "id": "1sm-24-1-22",
+          "ref": "1 Samuel 24.1–22",
+          "book": "1sm",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.24.NVI"
+        },
+        "contextNote": "Saul reconhece publicamente que Davi será rei e pede que ele não extermine sua descendência (1 Sm 24.20–21).",
+        "comments": [
+          {
+            "characterId": "saul",
+            "role": "Rei de Israel",
+            "text": "É a sua voz, Davi, meu filho? Você é mais justo do que eu. Agora sei que você será rei."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm24-1",
+      "eraId": "1sm_24",
+      "seriesTitle": "1 Samuel · Davi Fugitivo",
+      "nextLabel": "Ir para 1 Sm 25",
+      "nextReelId": "reel-1sm25-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1sm_24/videos/1sm24_caverna_engedi_reel.mp4",
+      "posterAsset": "assets/media/1sm_24/1sm24_caverna_engedi_post.jpg",
+      "mediaHint": "Davi agachado na penumbra de uma caverna em En-Gedi, cortando silenciosamente a ponta do manto de Saul, que está de costas perto da entrada iluminada.",
+      "durationLabel": "0:30",
+      "likes": 1074,
+      "caption": "Tive o rei ao alcance da faca. Cortei só a ponta do manto — e me arrependi.",
+      "subtitle": "“de estender a minha mão contra o ungido do Senhor” — 1 Sm 24.6",
+      "ref": "1 Sm 24.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

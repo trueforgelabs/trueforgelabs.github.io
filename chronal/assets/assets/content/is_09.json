@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "isaias9": {
+      "word": "Pois nasceu um menino; um filho nos foi dado",
+      "characterId": "isaias",
+      "question": "Quem é esse menino?",
+      "characterAnswer": "Eu vi que ele se senta no trono de Davi para sempre e é chamado Deus Poderoso. Não é um rei comum. É o próprio Deus vindo como filho.",
+      "appNote": "Mt 4.13–16 cita 9.1–2 quando Jesus começa o ministério na Galileia. Lc 1.32–33 ecoa 9.7: o trono de Davi e um reino sem fim.",
+      "ref": "Is 9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "is_09",
+      "title": "Um Menino nos Nasceu",
+      "ref": "Is 9.1–21",
+      "state": "playable",
+      "description": "A escuridão não vai durar. A Galileia, terra de Zebulom e Naftali, verá uma grande luz. Nasceu um menino, e ele será chamado Maravilhoso Conselheiro, Deus Poderoso, Pai Eterno e Príncipe da Paz. O seu reino no trono de Davi não terá fim. Mas Israel orgulhoso continuará sob a mão estendida do juízo.",
+      "avatars": [
+        "isaias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "is_09": [
+      {
+        "id": "st-is09-1",
+        "characterId": "isaias",
+        "time": "Uma Luz na Galileia",
+        "image": "assets/media/is_09/is09_isaias_9_post.jpg",
+        "mediaHint": "Uma estrada escura pelos montes da Galileia, iluminada de repente por uma grande luz que nasce no horizonte.",
+        "ref": "Is 9.1–21 · ONBV",
+        "caption": "Eu vi uma luz brilhar sobre quem andava no escuro."
+      }
+    ]
+  },
+  "postsByEra": {
+    "is_09": [
+      {
+        "id": "post-is09-isaias-9",
+        "type": "image",
+        "characterId": "isaias",
+        "time": "Uma Luz na Galileia",
+        "ref": "Is 9.1–21 · ONBV",
+        "badge": "Isaías 9 · Galileia · O Príncipe da Paz",
+        "image": "assets/media/is_09/is09_isaias_9_post.jpg",
+        "mediaHint": "Uma estrada escura pelos montes da Galileia, iluminada de repente por uma grande luz que nasce no horizonte.",
+        "featuredCharacters": [
+          "isaias"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O povo que anda na escuridão verá uma grande luz. Eu anuncio: "
+          },
+          {
+            "type": "term",
+            "key": "isaias9",
+            "value": "Pois nasceu um menino; um filho nos foi dado"
+          },
+          {
+            "type": "text",
+            "value": ". Ele será chamado Maravilhoso Conselheiro, Deus Poderoso, Pai Eterno e Príncipe da Paz."
+          }
+        ],
+        "verse": {
+          "id": "is-09-1-21",
+          "ref": "Isaías 9.1–21",
+          "book": "is",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ISA.9.NVI"
+        },
+        "contextNote": "Zebulom e Naftali foram as primeiras tribos levadas pela Assíria (2 Rs 15.29); por isso a luz começa justamente ali.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-is09-1",
+      "eraId": "is_09",
+      "seriesTitle": "Isaías · A Visão sobre Judá",
+      "nextLabel": "Ir para Is 10",
+      "nextReelId": "reel-is10-1",
+      "characterId": "isaias",
+      "videoAsset": "assets/media/is_09/videos/is09_isaias_9_reel.mp4",
+      "posterAsset": "assets/media/is_09/is09_isaias_9_post.jpg",
+      "mediaHint": "Uma estrada escura pelos montes da Galileia, iluminada de repente por uma grande luz que nasce no horizonte.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Eu anuncio: nasceu um menino, e ele será o Príncipe da Paz.",
+      "subtitle": "“Pois nasceu um menino; um filho nos foi dado” — Is 9.6",
+      "ref": "Is 9.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

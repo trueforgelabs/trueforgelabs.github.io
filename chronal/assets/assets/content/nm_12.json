@@ -1,0 +1,137 @@
+{
+  "characters": {},
+  "terms": {
+    "oracaoCuraMiria": {
+      "word": "“Ó Deus, cura-a, peço-te!”",
+      "characterId": "moises",
+      "question": "Por que você não se vingou nem se defendeu quando seus próprios irmãos o atacaram?",
+      "characterAnswer": "Porque quem se sabe chamado por Deus não precisa lutar por si mesmo — e quando vi minha irmã Miriã coberta de lepra, meu coração se despedaçou na hora! Só consegui clamar em cinco palavras simples: “Ó Deus, cura-a, peço-te!” E todo o acampamento esperou sete dias por ela antes de seguir viagem.",
+      "appNote": "Números 12.3 descreve Moisés como o homem mais humilde da terra, e v. 6–8 revela o grau único de intimidade que Deus tinha com ele (“falo com ele face a face, claramente”).",
+      "ref": "Nm 12.1–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_12",
+      "title": "Miriã e Arão Criticam Moisés",
+      "ref": "Nm 12.1–16",
+      "state": "playable",
+      "description": "A dor vem de dentro da própria família: Miriã e Arão criticam Moisés por causa de sua esposa cuxita e questionam sua autoridade. O Senhor sai em defesa de Moisés, mas é o próprio Moisés quem clama pela cura da irmã.",
+      "avatars": [
+        "moises",
+        "miria",
+        "arao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_12": [
+      {
+        "id": "st-nm12-1",
+        "characterId": "miria",
+        "time": "Hazerote · Humildade e Restauração",
+        "image": "assets/media/nm_12/nm12_miria_restauracao_post.jpg",
+        "mediaHint": "Moisés intercedendo de mãos erguidas diante da Nuvem à entrada da Tenda enquanto Arão olha com tristeza e Miriã se curva humilhada fora das tendas.",
+        "ref": "Nm 12.1–15 · ONBV",
+        "caption": "Deixei o ciúme e o preconceito falarem mais alto contra meu próprio irmão — e mesmo ferido, foi ele quem clamou sem hesitar pela minha cura!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_12": [
+      {
+        "id": "post-nm12-miria-cura",
+        "type": "image",
+        "characterId": "miria",
+        "time": "Hazerote · Crise na Família",
+        "ref": "Nm 12.1–16 · ONBV",
+        "badge": "Números 12 · Capítulo completo · Humildade vence a inveja",
+        "image": "assets/media/nm_12/nm12_miria_restauracao_post.jpg",
+        "mediaHint": "Cena emocional diante da Tenda do Encontro: a coluna de nuvem à porta, Moisés orando fervorosamente pela cura de Miriã e todo Israel aguardando em silêncio.",
+        "featuredCharacters": [
+          "miria",
+          "moises",
+          "arao"
+        ],
+        "likes": 824,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Hoje aprendi da forma mais dura quanto a inveja machuca. Falei com "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " contra meu irmão "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " por causa de sua esposa cuxita e questionei se Deus só falava por meio dele. O Senhor ouviu, defendeu meu irmão face a face e a lepra me atingiu — mas Moisés nem hesitou e clamou: "
+          },
+          {
+            "type": "term",
+            "key": "oracaoCuraMiria",
+            "value": "“Ó Deus, cura-a, peço-te!”"
+          },
+          {
+            "type": "text",
+            "value": " Sete dias depois fui restaurada e voltamos juntos a caminhar."
+          }
+        ],
+        "verse": {
+          "id": "nm-12-1-16",
+          "ref": "Números 12.1–16",
+          "book": "nm",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.12.NVI"
+        },
+        "contextNote": "O fato de toda a nação parar por sete dias esperando Miriã (v. 15) mostra o enorme respeito que o povo ainda tinha por ela, mesmo em sua disciplina.",
+        "comments": [
+          {
+            "characterId": "arao",
+            "role": "Sumo Sacerdote",
+            "text": "Eu também falhei em me calar e entrar na crítica. Obrigado, irmão, por interceder por nós sem guardar amargura.",
+            "replies": []
+          },
+          {
+            "characterId": "moises",
+            "role": "Líder de Israel",
+            "text": "Você vigiou o meu cesto no Nilo quando eu era um bebê, minha irmã. Jamais seguiríamos viagem deixando você para trás.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm12-1",
+      "eraId": "nm_12",
+      "seriesTitle": "Números 12 · A Oração que Cura",
+      "nextLabel": "Próximo: Os Doze Espias em Canaã",
+      "nextReelId": "reel-nm13-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/nm_12/videos/nm12_cura_miria_reel.mp4",
+      "posterAsset": "assets/media/nm_12/nm12_miria_restauracao_post.jpg",
+      "mediaHint": "Coluna de nuvem pairando à entrada da Tenda enquanto Moisés ergue as mãos em súplica pela irmã Miriã.",
+      "durationLabel": "0:30",
+      "likes": 770,
+      "caption": "Quando o ataque veio da minha própria família, não respondi com raiva — orei pela cura da minha irmã e esperamos sete dias por ela.",
+      "subtitle": "“Ó Deus, cura-a, peço-te!” — Nm 12.13",
+      "ref": "Nm 12.1–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

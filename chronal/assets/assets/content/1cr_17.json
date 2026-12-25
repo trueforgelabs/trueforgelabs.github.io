@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "casaParaDavi": {
+      "word": "uma casa para mim",
+      "characterId": "davi",
+      "question": "Que casa o Senhor prometeu construir para você?",
+      "characterAnswer": "Não uma casa de pedra, mas uma família de reis. Eu queria fazer algo para Deus, e ele me respondeu com o que ele faria por mim. A promessa é maior do que o meu reinado.",
+      "appNote": "Relato paralelo em 2 Sm 7. A promessa de um trono eterno (1 Cr 17.12–14) é retomada nos profetas e aplicada a Jesus em Lc 1.32–33.",
+      "ref": "1 Cr 17.10–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_17",
+      "title": "Uma Casa para Davi",
+      "ref": "1 Cr 17.1–27",
+      "state": "playable",
+      "description": "Davi quer construir uma casa para a arca. Natã aprova, mas naquela noite Deus lhe fala: não será Davi quem construirá; o Senhor é que fará uma casa para Davi. Um filho dele construirá o templo, e o trono dele será firmado para sempre. Davi se senta diante do Senhor e ora.",
+      "avatars": [
+        "davi",
+        "nata"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_17": [
+      {
+        "id": "st-1cr17-1",
+        "characterId": "davi",
+        "time": "Palácio de Cedro · Noite da Promessa",
+        "image": "assets/media/1cr_17/1cr17_alianca_com_davi_post.jpg",
+        "mediaHint": "Davi sentado em silêncio diante da tenda da arca à noite, com as mãos abertas no colo, enquanto o profeta Natã se afasta pelo pátio iluminado por tochas.",
+        "ref": "1 Cr 17.1–27 · ONBV",
+        "caption": "Eu morava numa casa com paredes de cedro, e a arca do Senhor estava numa tenda. Contei isso a Natã."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_17": [
+      {
+        "id": "post-1cr17-alianca-com-davi",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Palácio de Cedro · Noite da Promessa",
+        "ref": "1 Cr 17.1–27 · ONBV",
+        "badge": "1 Crônicas 17 · Jerusalém · A Aliança com Davi",
+        "image": "assets/media/1cr_17/1cr17_alianca_com_davi_post.jpg",
+        "mediaHint": "Davi sentado em silêncio diante da tenda da arca à noite, com as mãos abertas no colo, enquanto o profeta Natã se afasta pelo pátio iluminado por tochas.",
+        "featuredCharacters": [
+          "davi",
+          "nata"
+        ],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu queria construir uma casa para Deus, e Deus me prometeu "
+          },
+          {
+            "type": "term",
+            "key": "casaParaDavi",
+            "value": "uma casa para mim"
+          },
+          {
+            "type": "text",
+            "value": ". Um dos meus filhos construirá o templo, e o trono dele será firme para sempre. Entrei na tenda, me sentei diante do Senhor e só consegui perguntar: quem sou eu, ó Senhor Deus?"
+          }
+        ],
+        "verse": {
+          "id": "1cr-17-1-27",
+          "ref": "1 Crônicas 17.1–27",
+          "book": "1cr",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.17.NVI"
+        },
+        "contextNote": "Natã primeiro aprova o plano de Davi, mas na mesma noite recebe a palavra do Senhor e volta com outra mensagem (1 Cr 17.2–4).",
+        "comments": [
+          {
+            "characterId": "nata",
+            "role": "Profeta",
+            "text": "Assim diz o Senhor: não será você que vai construir uma casa para eu morar."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr17-1",
+      "eraId": "1cr_17",
+      "seriesTitle": "1 Crônicas · O Reino de Davi",
+      "nextLabel": "Ir para 1 Cr 18",
+      "nextReelId": "reel-1cr18-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1cr_17/videos/1cr17_alianca_com_davi_reel.mp4",
+      "posterAsset": "assets/media/1cr_17/1cr17_alianca_com_davi_post.jpg",
+      "mediaHint": "Davi sentado em silêncio diante da tenda da arca à noite, com as mãos abertas no colo, enquanto o profeta Natã se afasta pelo pátio iluminado por tochas.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "Quis construir uma casa para Deus. Ele prometeu construir uma casa para mim.",
+      "subtitle": "“Quem sou eu, ó Senhor Deus” — 1 Cr 17.16",
+      "ref": "1 Cr 17.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

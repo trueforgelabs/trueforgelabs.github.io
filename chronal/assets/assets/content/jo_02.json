@@ -1,0 +1,191 @@
+{
+  "characters": {
+    "elifaz": {
+      "id": "elifaz",
+      "name": "Elifaz",
+      "handle": "@elifaz.tema",
+      "avatar": "assets/characters/elifaz/avatar.jpg",
+      "sheetAsset": "assets/characters/elifaz/sheet.jpg",
+      "status": "Amigo de Jó",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jo_02",
+      "bio": "Natural de Temã. Vim com Bildade e Zofar consolar o meu amigo Jó. Numa noite, uma voz me falou no silêncio, e acredito que ninguém inocente sofre sem motivo.",
+      "lineage": "Temã"
+    },
+    "bildade": {
+      "id": "bildade",
+      "name": "Bildade",
+      "handle": "@bildade.sua",
+      "avatar": "assets/characters/bildade/avatar.jpg",
+      "sheetAsset": "assets/characters/bildade/sheet.jpg",
+      "status": "Amigo de Jó",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jo_02",
+      "bio": "Natural de Suá. Aprendi com os antigos que Deus não torce a justiça: o justo prospera e a luz do perverso se apaga. Vim consolar Jó, mas não pude concordar com ele.",
+      "lineage": "Suá"
+    },
+    "zofar": {
+      "id": "zofar",
+      "name": "Zofar",
+      "handle": "@zofar.naamate",
+      "avatar": "assets/characters/zofar/avatar.jpg",
+      "sheetAsset": "assets/characters/zofar/sheet.jpg",
+      "status": "Amigo de Jó",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jo_02",
+      "bio": "Natural de Naamate. Fui o terceiro amigo a responder a Jó. Ninguém conhece os mistérios de Deus, e a alegria dos maus dura só um momento.",
+      "lineage": "Naamate"
+    }
+  },
+  "terms": {
+    "seteDias": {
+      "word": "sete dias e noites, sem dizer uma única palavra",
+      "characterId": "criacao",
+      "question": "O que os amigos de Jó fizeram certo?",
+      "characterAnswer": "Eles vieram de longe, choraram com Jó e se sentaram no chão com ele em silêncio, porque viram que o seu sofrimento era grande demais. Enquanto ficaram calados, foram um consolo.",
+      "appNote": "Sete dias era o período tradicional de luto (Gn 50.10). Elifaz vem de Temã, ligada a Edom (Jr 49.7); a terra de Uz também é associada a Edom (Lm 4.21).",
+      "ref": "Jó 2.11–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_02",
+      "title": "Sete Dias em Silêncio",
+      "ref": "Jó 2.1–13",
+      "state": "playable",
+      "description": "Satanás volta à presença do Senhor e recebe permissão para ferir o corpo de Jó, sem lhe tirar a vida. Jó fica coberto de feridas e se senta sobre as cinzas. Sua esposa lhe diz para amaldiçoar a Deus e morrer, mas Jó não peca com os lábios. Três amigos, Elifaz, Bildade e Zofar, vêm consolá-lo e se sentam com ele sete dias e sete noites, em silêncio.",
+      "avatars": [
+        "jo",
+        "elifaz",
+        "bildade",
+        "zofar",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_02": [
+      {
+        "id": "st-jo02-1",
+        "characterId": "criacao",
+        "time": "Monte de Cinzas · Sete Dias e Sete Noites",
+        "image": "assets/media/jo_02/jo02_sete_dias_em_silencio_post.jpg",
+        "mediaHint": "Jó coberto de feridas sentado num monte de cinzas, segurando um caco, e três amigos com as roupas rasgadas sentados ao redor dele em silêncio, sob o céu noturno.",
+        "ref": "Jó 2.1–13 · ONBV",
+        "caption": "Jó ficou coberto de feridas dos pés à cabeça e se sentou sobre um monte de cinzas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_02": [
+      {
+        "id": "post-jo02-sete-dias-em-silencio",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Monte de Cinzas · Sete Dias e Sete Noites",
+        "ref": "Jó 2.1–13 · ONBV",
+        "badge": "Jó 2 · Uz · A Segunda Prova",
+        "image": "assets/media/jo_02/jo02_sete_dias_em_silencio_post.jpg",
+        "mediaHint": "Jó coberto de feridas sentado num monte de cinzas, segurando um caco, e três amigos com as roupas rasgadas sentados ao redor dele em silêncio, sob o céu noturno.",
+        "featuredCharacters": [
+          "jo",
+          "elifaz",
+          "bildade",
+          "zofar"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A esposa de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jo",
+            "value": "@jo.de.uz"
+          },
+          {
+            "type": "text",
+            "value": " disse: amaldiçoe a Deus e morra! Ele respondeu: já recebemos tantas coisas boas de Deus, por que não receber também o mal? Então chegaram "
+          },
+          {
+            "type": "mention",
+            "characterId": "elifaz",
+            "value": "@elifaz.tema"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "bildade",
+            "value": "@bildade.sua"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "zofar",
+            "value": "@zofar.naamate"
+          },
+          {
+            "type": "text",
+            "value": ". Mal o reconheceram. Rasgaram as roupas e se sentaram com ele "
+          },
+          {
+            "type": "term",
+            "key": "seteDias",
+            "value": "sete dias e noites, sem dizer uma única palavra"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jo-02-1-13",
+          "ref": "Jó 2.1–13",
+          "book": "jo",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.2.NVI"
+        },
+        "contextNote": "Satanás recebeu permissão para ferir Jó, mas não para tirar a sua vida (Jó 2.6).",
+        "comments": [
+          {
+            "characterId": "jo",
+            "role": "Morador de Uz",
+            "text": "Eu disse a ela: já recebemos tantas coisas boas de Deus, por que não receber também o mal?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo02-1",
+      "eraId": "jo_02",
+      "seriesTitle": "Jó · A Prova",
+      "nextLabel": "Ir para Jó 3",
+      "nextReelId": "reel-jo03-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/jo_02/videos/jo02_sete_dias_em_silencio_reel.mp4",
+      "posterAsset": "assets/media/jo_02/jo02_sete_dias_em_silencio_post.jpg",
+      "mediaHint": "Jó coberto de feridas sentado num monte de cinzas, segurando um caco, e três amigos com as roupas rasgadas sentados ao redor dele em silêncio, sob o céu noturno.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Os três amigos se sentaram com ele sete dias e noites, sem dizer uma palavra.",
+      "subtitle": "“sem dizer uma única palavra” — Jó 2.13",
+      "ref": "Jó 2.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

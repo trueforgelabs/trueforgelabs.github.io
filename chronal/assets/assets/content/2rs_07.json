@@ -1,0 +1,118 @@
+{
+  "characters": {},
+  "terms": {
+    "diaDeBoasNoticias": {
+      "word": "este é um dia de boas notícias",
+      "characterId": "criacao",
+      "question": "Por que os leprosos decidiram avisar a cidade?",
+      "characterAnswer": "Porque guardar a boa notícia só para eles enquanto a cidade morria de fome não era certo. Os excluídos, que viviam fora dos muros, foram os primeiros a anunciar a salvação.",
+      "appNote": "O Senhor fez os sírios ouvirem barulho de carros e cavalos, e eles fugiram pensando que Israel tinha contratado os hititas e os egípcios (2 Rs 7.6). O oficial que duvidou 'mesmo se o Senhor abrisse as janelas do céu' morre pisoteado (7.2, 17–20).",
+      "ref": "2 Rs 7.3–11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_07",
+      "title": "Um Dia de Boas Notícias",
+      "ref": "2 Rs 7.1–20",
+      "state": "playable",
+      "description": "Eliseu anuncia que no dia seguinte a farinha será vendida barata na porta de Samaria; o ajudante do rei zomba. Quatro leprosos famintos vão ao acampamento sírio e o encontram vazio: o Senhor fez os sírios ouvirem um grande exército. Os leprosos avisam a cidade, o povo saqueia o acampamento, e o ajudante do rei morre pisoteado no portão.",
+      "avatars": [
+        "eliseu",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_07": [
+      {
+        "id": "st-2rs07-1",
+        "characterId": "criacao",
+        "time": "Porta de Samaria · Fim do Cerco",
+        "image": "assets/media/2rs_07/2rs07_boas_noticias_post.jpg",
+        "mediaHint": "Quatro leprosos de roupas rasgadas entrando ao entardecer num acampamento sírio abandonado, com tendas vazias, cavalos amarrados e sacos de comida espalhados.",
+        "ref": "2 Rs 7.1–20 · ONBV",
+        "caption": "Quatro homens com lepra estavam sentados à porta de Samaria e diziam: por que ficar aqui até morrer? Vamos ao acampamento dos sírios."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_07": [
+      {
+        "id": "post-2rs07-boas-noticias",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Porta de Samaria · Fim do Cerco",
+        "ref": "2 Rs 7.1–20 · ONBV",
+        "badge": "2 Reis 7 · Samaria · O Acampamento Vazio",
+        "image": "assets/media/2rs_07/2rs07_boas_noticias_post.jpg",
+        "mediaHint": "Quatro leprosos de roupas rasgadas entrando ao entardecer num acampamento sírio abandonado, com tendas vazias, cavalos amarrados e sacos de comida espalhados.",
+        "featuredCharacters": [
+          "eliseu"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os leprosos comeram, beberam e esconderam prata e ouro. Então pararam: "
+          },
+          {
+            "type": "term",
+            "key": "diaDeBoasNoticias",
+            "value": "este é um dia de boas notícias"
+          },
+          {
+            "type": "text",
+            "value": ", e nós estamos calados! Correram à porta e avisaram a cidade. No dia seguinte, a farinha foi vendida pelo preço que "
+          },
+          {
+            "type": "mention",
+            "characterId": "eliseu",
+            "value": "@eliseu.profeta"
+          },
+          {
+            "type": "text",
+            "value": " tinha anunciado, e o oficial que zombou viu tudo, mas não comeu."
+          }
+        ],
+        "verse": {
+          "id": "2rs-07-1-20",
+          "ref": "2 Reis 7.1–20",
+          "book": "2rs",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.7.NVI"
+        },
+        "contextNote": "A palavra de Eliseu se cumpre nos mínimos detalhes, inclusive no preço da farinha e da cevada (2 Rs 7.16).",
+        "comments": [
+          {
+            "characterId": "eliseu",
+            "role": "Profeta do Senhor",
+            "text": "Amanhã, por volta desta hora, na porta de Samaria, se venderão nove litros de farinha por uma peça de prata."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs07-1",
+      "eraId": "2rs_07",
+      "seriesTitle": "2 Reis · Os Milagres de Eliseu",
+      "nextLabel": "Ir para 2 Rs 8",
+      "nextReelId": "reel-2rs08-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/2rs_07/videos/2rs07_boas_noticias_reel.mp4",
+      "posterAsset": "assets/media/2rs_07/2rs07_boas_noticias_post.jpg",
+      "mediaHint": "Quatro leprosos de roupas rasgadas entrando ao entardecer num acampamento sírio abandonado, com tendas vazias, cavalos amarrados e sacos de comida espalhados.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Quatro leprosos encontraram o acampamento vazio: este é um dia de boas notícias!",
+      "subtitle": "“Este é um dia de boas notícias, e nós não podemos ficar calados!” — 2 Rs 7.9",
+      "ref": "2 Rs 7.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

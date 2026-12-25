@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse4": {
+      "word": "Santo! Santo! Santo é o Senhor Deus Todo-poderoso",
+      "characterId": "joao_apostolo",
+      "question": "Por que os anciãos lançam as coroas?",
+      "characterAnswer": "Porque eu vi que toda glória pertence a quem está no trono. Eles depositavam as coroas diante dele e diziam que ele é digno, porque criou todas as coisas.",
+      "appNote": "Os quatro seres viventes, com formas de leão, boi, homem e águia, lembram a visão de Ezequiel (Ez 1.10).",
+      "ref": "Ap 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_04",
+      "title": "Santo! Santo! Santo!",
+      "ref": "Ap 4.1–11",
+      "state": "playable",
+      "description": "João vê uma porta aberta no céu e é chamado a subir. Há um trono e alguém sentado nele, brilhando como jaspe, com um arco-íris como esmeralda. Ao redor, vinte e quatro anciãos de branco com coroas de ouro e quatro seres viventes cheios de olhos, que dizem dia e noite: Santo! Santo! Santo! Os anciãos lançam as suas coroas diante do trono: o Senhor é digno, porque criou todas as coisas.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_04": [
+      {
+        "id": "st-ap04-1",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Trono",
+        "image": "assets/media/ap_04/ap04_apocalipse_4_post.jpg",
+        "mediaHint": "Um trono de luz cercado por um arco-íris verde-esmeralda, com vinte e quatro anciãos de branco ao redor e um mar de cristal à frente.",
+        "ref": "Ap 4.1–11 · ONBV",
+        "caption": "Eu vi um trono no céu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_04": [
+      {
+        "id": "post-ap04-apocalipse-4",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Trono",
+        "ref": "Ap 4.1–11 · ONBV",
+        "badge": "Apocalipse 4 · O Céu · O Trono",
+        "image": "assets/media/ap_04/ap04_apocalipse_4_post.jpg",
+        "mediaHint": "Um trono de luz cercado por um arco-íris verde-esmeralda, com vinte e quatro anciãos de branco ao redor e um mar de cristal à frente.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi uma porta aberta no céu. Diante do trono, quatro seres viventes diziam dia e noite: "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse4",
+            "value": "Santo! Santo! Santo é o Senhor Deus Todo-poderoso"
+          }
+        ],
+        "verse": {
+          "id": "ap-04-1-11",
+          "ref": "Apocalipse 4.1–11",
+          "book": "ap",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.4.NVI"
+        },
+        "contextNote": "4.11: todas as coisas foram criadas e chamadas à existência por um ato da vontade de Deus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap04-1",
+      "eraId": "ap_04",
+      "seriesTitle": "Apocalipse · O Trono e os Selos",
+      "nextLabel": "Ir para Ap 5",
+      "nextReelId": "reel-ap05-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_04/videos/ap04_apocalipse_4_reel.mp4",
+      "posterAsset": "assets/media/ap_04/ap04_apocalipse_4_post.jpg",
+      "mediaHint": "Um trono de luz cercado por um arco-íris verde-esmeralda, com vinte e quatro anciãos de branco ao redor e um mar de cristal à frente.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Eu ouvi: Santo! Santo! Santo é o Senhor Deus Todo-poderoso.",
+      "subtitle": "“digno é de receber a glória, a honra e o poder” — Ap 4.11",
+      "ref": "Ap 4.1–11 · ONBV",
+      "comments": []
+    }
+  ]
+}

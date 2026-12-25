@@ -1,0 +1,112 @@
+{
+  "characters": {},
+  "terms": {
+    "homemFiel": {
+      "word": "um homem fiel, que temia a Deus mais do que a maioria",
+      "characterId": "neemias",
+      "question": "Por que escolher Hananias para comandar a cidade?",
+      "characterAnswer": "Porque um muro sem pessoas fiéis não protege ninguém. Pedra se reconstrói em cinquenta e dois dias; caráter leva uma vida. Escolhi quem temia a Deus.",
+      "appNote": "A lista de Ne 7.6–73 repete a de Ed 2, com pequenas diferenças de números. A cidade só seria repovoada com o sorteio de Ne 11.",
+      "ref": "Ne 7.1–5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ne_07",
+      "title": "Uma Cidade Grande e Vazia",
+      "ref": "Ne 7.1–73",
+      "state": "playable",
+      "description": "Com o muro pronto e as portas no lugar, Neemias põe seu irmão Hanani e Hananias, homem fiel e temente a Deus, no comando de Jerusalém. A cidade é grande, mas tem poucos moradores. Neemias encontra o registro dos primeiros que voltaram e reúne o povo por famílias. Muitos contribuem para a obra.",
+      "avatars": [
+        "neemias",
+        "zorobabel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ne_07": [
+      {
+        "id": "st-ne07-1",
+        "characterId": "neemias",
+        "time": "Jerusalém · Portas no Lugar",
+        "image": "assets/media/ne_07/ne07_cidade_vazia_post.jpg",
+        "mediaHint": "Neemias entregando as chaves das portas de Jerusalém a Hananias, comandante da fortaleza, enquanto a cidade aparece com muitas ruas vazias e poucas casas reconstruídas.",
+        "ref": "Ne 7.1–73 · ONBV",
+        "caption": "As portas foram colocadas no lugar, e nomeei porteiros, cantores e levitas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ne_07": [
+      {
+        "id": "post-ne07-cidade-vazia",
+        "type": "image",
+        "characterId": "neemias",
+        "time": "Jerusalém · Portas no Lugar",
+        "ref": "Ne 7.1–73 · ONBV",
+        "badge": "Neemias 7 · Jerusalém · Fiéis no Comando",
+        "image": "assets/media/ne_07/ne07_cidade_vazia_post.jpg",
+        "mediaHint": "Neemias entregando as chaves das portas de Jerusalém a Hananias, comandante da fortaleza, enquanto a cidade aparece com muitas ruas vazias e poucas casas reconstruídas.",
+        "featuredCharacters": [
+          "neemias"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Entreguei o governo de Jerusalém ao meu irmão Hanani e a Hananias, comandante da fortaleza, "
+          },
+          {
+            "type": "term",
+            "key": "homemFiel",
+            "value": "um homem fiel, que temia a Deus mais do que a maioria"
+          },
+          {
+            "type": "text",
+            "value": ". Mandei: não abram as portas antes do sol esquentar. A cidade era grande, mas as casas não tinham sido reconstruídas. Encontrei o registro dos que voltaram com "
+          },
+          {
+            "type": "mention",
+            "characterId": "zorobabel",
+            "value": "@zorobabel.juda"
+          },
+          {
+            "type": "text",
+            "value": " e reuni o povo por famílias."
+          }
+        ],
+        "verse": {
+          "id": "ne-07-1-73",
+          "ref": "Neemias 7.1–73",
+          "book": "ne",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 73,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NEH.7.NVI"
+        },
+        "contextNote": "A cidade era grande e espaçosa, mas a população era pequena (Ne 7.4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ne07-1",
+      "eraId": "ne_07",
+      "seriesTitle": "Neemias · O Povo",
+      "nextLabel": "Ir para Ne 8",
+      "nextReelId": "reel-ne08-1",
+      "characterId": "neemias",
+      "videoAsset": "assets/media/ne_07/videos/ne07_cidade_vazia_reel.mp4",
+      "posterAsset": "assets/media/ne_07/ne07_cidade_vazia_post.jpg",
+      "mediaHint": "Neemias entregando as chaves das portas de Jerusalém a Hananias, comandante da fortaleza, enquanto a cidade aparece com muitas ruas vazias e poucas casas reconstruídas.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "O muro ficou pronto. Agora eu precisava de gente fiel para guardar a cidade.",
+      "subtitle": "“um homem muito fiel, temente a Deus” — Ne 7.2",
+      "ref": "Ne 7.1–73 · ONBV",
+      "comments": []
+    }
+  ]
+}

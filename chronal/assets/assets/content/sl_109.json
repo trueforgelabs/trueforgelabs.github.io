@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo109": {
+      "word": "Sempre procurei demonstrar amor por eles, mas enquanto eu orava em seu favor eles tentavam me destruir.",
+      "characterId": "davi",
+      "question": "Como entender as palavras duras deste salmo?",
+      "characterAnswer": "Eu estava sendo destruído com mentiras. Não tomei a vingança nas mãos; entreguei tudo a Deus, com toda a dor que sentia. Ele é o juiz, não eu.",
+      "appNote": "É o mais duro dos salmos imprecatórios. Pedro aplica 109.8 a Judas em At 1.20. Jesus ensinou a orar pelos inimigos (Mt 5.44).",
+      "ref": "Sl 109 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_109",
+      "title": "Eu Só Orava",
+      "ref": "Sl 109.1–31",
+      "state": "playable",
+      "description": "Davi é atacado com mentiras e ódio por pessoas a quem ele amava. Em troca do seu amor, recebe acusação. Ele entrega o caso a Deus com palavras duras contra o acusador. Pobre e ferido, pede socorro pelo amor de Deus, que se aproxima do pobre.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_109": [
+      {
+        "id": "st-sl109-1",
+        "characterId": "davi",
+        "time": "Pago com o Mal",
+        "image": "assets/media/sl_109/sl109_salmo_109_post.jpg",
+        "mediaHint": "Davi ajoelhado em oração enquanto homens à sua volta o apontam e cochicham acusações.",
+        "ref": "Sl 109.1–31 · ONBV",
+        "caption": "Eu orava por eles, e eles me acusavam."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_109": [
+      {
+        "id": "post-sl109-salmo-109",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Pago com o Mal",
+        "ref": "Sl 109.1–31 · ONBV",
+        "badge": "Salmos 109 · Salmo de Davi · Perto do Pobre",
+        "image": "assets/media/sl_109/sl109_salmo_109_post.jpg",
+        "mediaHint": "Davi ajoelhado em oração enquanto homens à sua volta o apontam e cochicham acusações.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1133,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles me atacaram sem motivo. "
+          },
+          {
+            "type": "term",
+            "key": "salmo109",
+            "value": "Sempre procurei demonstrar amor por eles, mas enquanto eu orava em seu favor eles tentavam me destruir."
+          },
+          {
+            "type": "text",
+            "value": " Ajude-me, Senhor, meu Deus! Salve-me por causa do seu amor. Que eles saibam que foi a sua mão. O Senhor se aproxima do pobre para livrá-lo."
+          }
+        ],
+        "verse": {
+          "id": "sl-109-1-31",
+          "ref": "Salmos 109.1–31",
+          "book": "sl",
+          "chapter": 109,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.109.NVI"
+        },
+        "contextNote": "Davi diz que o Senhor se aproxima do pobre para livrar a sua vida (Sl 109.31).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl109-1",
+      "eraId": "sl_109",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 110",
+      "nextReelId": "reel-sl110-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_109/videos/sl109_salmo_109_reel.mp4",
+      "posterAsset": "assets/media/sl_109/sl109_salmo_109_post.jpg",
+      "mediaHint": "Davi ajoelhado em oração enquanto homens à sua volta o apontam e cochicham acusações.",
+      "durationLabel": "0:35",
+      "likes": 959,
+      "caption": "Eu respondia com amor e oração. Entreguei a Deus quem me pagou com o mal.",
+      "subtitle": "“Sempre procurei demonstrar amor por eles” — Sl 109.4",
+      "ref": "Sl 109.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

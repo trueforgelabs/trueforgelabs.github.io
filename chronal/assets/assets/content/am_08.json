@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "amos8": {
+      "word": "fome de ouvir a Palavra do Senhor",
+      "characterId": "amos",
+      "question": "O que é fome da palavra?",
+      "characterAnswer": "É procurar a voz de Deus e não encontrar. Eu avisei que eles iam correr de mar a mar atrás de uma palavra que antes desprezaram.",
+      "appNote": "Em hebraico, cesto de frutas de verão (qayits) soa como fim (qets), um jogo de palavras em 8.2. Balanças falsas eram proibidas pela lei (Dt 25.13–15).",
+      "ref": "Am 8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "am_08",
+      "title": "Fome da Palavra",
+      "ref": "Am 8.1–14",
+      "state": "playable",
+      "description": "Deus mostra um cesto de frutas maduras: Israel está maduro para o castigo. Os comerciantes não veem a hora de acabar o sábado para vender com balanças falsas e comprar o pobre por um par de sandálias. Deus jura que não vai esquecer. Vai escurecer o sol ao meio-dia e mandar uma fome, não de pão, mas de ouvir a palavra do Senhor.",
+      "avatars": [
+        "amos"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "am_08": [
+      {
+        "id": "st-am08-1",
+        "characterId": "amos",
+        "time": "No Mercado",
+        "image": "assets/media/am_08/am08_amos_8_post.jpg",
+        "mediaHint": "Um cesto de frutas maduras sobre uma banca de mercado, ao lado de comerciantes ajustando balanças falsas.",
+        "ref": "Am 8.1–14 · ONBV",
+        "caption": "Eu vi um cesto de frutas maduras."
+      }
+    ]
+  },
+  "postsByEra": {
+    "am_08": [
+      {
+        "id": "post-am08-amos-8",
+        "type": "image",
+        "characterId": "amos",
+        "time": "No Mercado",
+        "ref": "Am 8.1–14 · ONBV",
+        "badge": "Amós 8 · Israel · Uma Fome Diferente",
+        "image": "assets/media/am_08/am08_amos_8_post.jpg",
+        "mediaHint": "Um cesto de frutas maduras sobre uma banca de mercado, ao lado de comerciantes ajustando balanças falsas.",
+        "featuredCharacters": [
+          "amos"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles mal esperavam o sábado acabar para roubar na balança. Eu anunciei uma fome estranha: "
+          },
+          {
+            "type": "term",
+            "key": "amos8",
+            "value": "fome de ouvir a Palavra do Senhor"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "am-08-1-14",
+          "ref": "Amós 8.1–14",
+          "book": "am",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/AMO.8.NVI"
+        },
+        "contextNote": "8.6 repete a acusação de 2.6: o pobre comprado por um par de sandálias.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-am08-1",
+      "eraId": "am_08",
+      "seriesTitle": "Amós · As Visões do Prumo",
+      "nextLabel": "Ir para Am 9",
+      "nextReelId": "reel-am09-1",
+      "characterId": "amos",
+      "videoAsset": "assets/media/am_08/videos/am08_amos_8_reel.mp4",
+      "posterAsset": "assets/media/am_08/am08_amos_8_post.jpg",
+      "mediaHint": "Um cesto de frutas maduras sobre uma banca de mercado, ao lado de comerciantes ajustando balanças falsas.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Eu anunciei: vai faltar a palavra do Senhor.",
+      "subtitle": "“fome de ouvir a Palavra do Senhor” — Am 8.11",
+      "ref": "Am 8.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

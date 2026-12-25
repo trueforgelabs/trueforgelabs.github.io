@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "segundaPascoa": {
+      "word": "Segunda Páscoa para quem estava de luto ou em viagem",
+      "characterId": "moises",
+      "question": "O que aconteceu quando homens em luto vieram perguntar se perderiam a Páscoa?",
+      "characterAnswer": "Eu não inventei uma resposta na hora — disse a eles: “Esperem, vou ouvir o que o Senhor ordena a respeito de vocês!” E Deus respondeu com misericórdia pura: abriu uma Segunda Páscoa um mês depois para quem estivesse em luto ou em viagem distante, estendendo a mesma mesa também ao estrangeiro!",
+      "appNote": "Números 9.8 mostra a humildade de liderança de Moisés (“esperem, vou consultar o Senhor”) e a flexibilidade compassiva da lei de Deus quando o desejo de adorar encontra um impedimento real.",
+      "ref": "Nm 9.6–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_09",
+      "title": "A Segunda Páscoa e a Nuvem que Guia",
+      "ref": "Nm 9.1–23",
+      "state": "playable",
+      "description": "Homens impedidos por luto perguntam por que ficariam fora da Páscoa — e Deus cria a Segunda Páscoa por compaixão! Acima da Tenda, a Nuvem de dia e o Fogo de noite ditam cada parada e cada partida.",
+      "avatars": [
+        "moises",
+        "arao",
+        "josue",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_09": [
+      {
+        "id": "st-nm09-1",
+        "characterId": "moises",
+        "time": "Deserto do Sinai · Nuvem e Fogo",
+        "image": "assets/media/nm_09/nm09_nuvem_fogo_tenda_post.jpg",
+        "mediaHint": "Tabernáculo à noite iluminado por uma majestosa coluna de fogo dourado sob o céu estrelado do deserto, com famílias israelitas olhando em paz.",
+        "ref": "Nm 9.15–23 · ONBV",
+        "caption": "Dois dias, um mês ou um ano inteiro: quando a Nuvem pousava, descansávamos; quando se erguia, levantávamos acampamento! Nosso relógio está nas mãos do Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_09": [
+      {
+        "id": "post-nm09-pascoa-nuvem",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Deserto do Sinai · Compaixão e Direção",
+        "ref": "Nm 9.1–23 · ONBV",
+        "badge": "Números 9 · Capítulo completo · Ninguém fica excluído",
+        "image": "assets/media/nm_09/nm09_nuvem_fogo_tenda_post.jpg",
+        "mediaHint": "Cena dividida entre entardecer e noite estrelada: famílias celebrando a Páscoa ao redor das tendas enquanto a Coluna de Fogo resplandece sobre o Tabernáculo.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "josue"
+        ],
+        "likes": 776,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Celebramos a primeira Páscoa em liberdade no deserto! Quando homens contaminados pelo luto perguntaram por que seriam excluídos, consultei o Senhor — e Ele abriu a "
+          },
+          {
+            "type": "term",
+            "key": "segundaPascoa",
+            "value": "Segunda Páscoa para quem estava de luto ou em viagem"
+          },
+          {
+            "type": "text",
+            "value": "! E sobre a Tenda, a Nuvem de dia e o Fogo de noite nunca nos deixam: ao sinal do Senhor acampamos, ao sinal do Senhor partimos!"
+          }
+        ],
+        "verse": {
+          "id": "nm-9-1-23",
+          "ref": "Números 9.1–23",
+          "book": "nm",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.9.NVI"
+        },
+        "contextNote": "O ritmo do deserto ensinava confiança radical: Israel não decidia o cronograma — seguia a presença visível de Deus dia após dia.",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "Sucessor de Moisés",
+            "text": "Dormir olhando para a coluna de fogo sobre a Tenda traz uma paz que nenhum muro de cidade pode oferecer.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm09-1",
+      "eraId": "nm_09",
+      "seriesTitle": "Números 9 · A Nuvem de Dia e o Fogo de Noite",
+      "nextLabel": "Próximo: As Trombetas de Prata e a Partida do Sinai",
+      "nextReelId": "reel-nm10-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/nm_09/videos/nm09_nuvem_fogo_reel.mp4",
+      "posterAsset": "assets/media/nm_09/nm09_nuvem_fogo_tenda_post.jpg",
+      "mediaHint": "Transição mágica de dia para noite sobre o Tabernáculo: a Nuvem branca transforma-se em Coluna de Fogo iluminando todo o deserto.",
+      "durationLabel": "0:32",
+      "likes": 745,
+      "caption": "Quando a Nuvem repousa, descansamos; quando ela se ergue, marchamos. Viver no deserto é aprender a caminhar no ritmo da presença de Deus.",
+      "subtitle": "“À ordem do Senhor acampavam, e à ordem do Senhor partiam.” — Nm 9.23",
+      "ref": "Nm 9.15–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "characters": {},
+  "terms": {
+    "batalhaDeDeus": {
+      "word": "a batalha não é de vocês, mas de Deus",
+      "characterId": "josafa",
+      "question": "Por que colocar cantores à frente do exército?",
+      "characterAnswer": "Porque o Senhor tinha dito que não precisaríamos lutar, só ficar firmes e ver o livramento. Então fomos como quem já tinha recebido a vitória: louvando. A primeira linha da batalha foi a gratidão.",
+      "appNote": "Jaaziel era levita, descendente de Asafe (2 Cr 20.14). O vale de Beraca significa 'vale da bênção' (20.26).",
+      "ref": "2 Cr 20.12–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_20",
+      "title": "A Batalha é de Deus",
+      "ref": "2 Cr 20.1–37",
+      "state": "playable",
+      "description": "Moabitas, amonitas e meunitas marcham contra Judá. Josafá proclama jejum e ora diante do povo: não sabemos o que fazer, mas estamos olhando para o Senhor. O Espírito vem sobre o levita Jaaziel: a batalha não é de vocês, mas de Deus. Josafá põe cantores à frente do exército, e os inimigos se destroem entre si. O lugar é chamado vale de Beraca.",
+      "avatars": [
+        "josafa",
+        "asafe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_20": [
+      {
+        "id": "st-2cr20-1",
+        "characterId": "josafa",
+        "time": "Deserto de Tecoa · Cantores à Frente",
+        "image": "assets/media/2cr_20/2cr20_cantores_na_frente_post.jpg",
+        "mediaHint": "Um coro de levitas de vestes brancas marchando à frente do exército de Judá pelo deserto de Tecoa, cantando, enquanto ao longe os exércitos inimigos lutam entre si.",
+        "ref": "2 Cr 20.1–37 · ONBV",
+        "caption": "Me disseram que um exército enorme vinha do outro lado do mar Morto. Fiquei com medo e resolvi buscar o Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_20": [
+      {
+        "id": "post-2cr20-cantores-na-frente",
+        "type": "image",
+        "characterId": "josafa",
+        "time": "Deserto de Tecoa · Cantores à Frente",
+        "ref": "2 Cr 20.1–37 · ONBV",
+        "badge": "2 Crônicas 20 · Beraca · Os Cantores à Frente do Exército",
+        "image": "assets/media/2cr_20/2cr20_cantores_na_frente_post.jpg",
+        "mediaHint": "Um coro de levitas de vestes brancas marchando à frente do exército de Judá pelo deserto de Tecoa, cantando, enquanto ao longe os exércitos inimigos lutam entre si.",
+        "featuredCharacters": [
+          "josafa"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Orei diante de todo Judá: não temos força contra esse exército, não sabemos o que fazer, mas os nossos olhos estão em ti. O levita Jaaziel profetizou: "
+          },
+          {
+            "type": "term",
+            "key": "batalhaDeDeus",
+            "value": "a batalha não é de vocês, mas de Deus"
+          },
+          {
+            "type": "text",
+            "value": "! Na manhã seguinte, pus cantores à frente do exército. Quando começaram a louvar, o Senhor fez os inimigos lutarem entre si."
+          }
+        ],
+        "verse": {
+          "id": "2cr-20-1-37",
+          "ref": "2 Crônicas 20.1–37",
+          "book": "2cr",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.20.NVI"
+        },
+        "contextNote": "O povo leva três dias para recolher os despojos e volta a Jerusalém com harpas e trombetas (2 Cr 20.25–28).",
+        "comments": [
+          {
+            "characterId": "asafe",
+            "role": "Família dos cantores",
+            "text": "Louvem o Senhor, pois o seu amor dura para sempre!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr20-1",
+      "eraId": "2cr_20",
+      "seriesTitle": "2 Crônicas · Josafá",
+      "nextLabel": "Ir para 2 Cr 21",
+      "nextReelId": "reel-2cr21-1",
+      "characterId": "josafa",
+      "videoAsset": "assets/media/2cr_20/videos/2cr20_cantores_na_frente_reel.mp4",
+      "posterAsset": "assets/media/2cr_20/2cr20_cantores_na_frente_post.jpg",
+      "mediaHint": "Um coro de levitas de vestes brancas marchando à frente do exército de Judá pelo deserto de Tecoa, cantando, enquanto ao longe os exércitos inimigos lutam entre si.",
+      "durationLabel": "0:34",
+      "likes": 910,
+      "caption": "Não sabemos o que fazer, mas os nossos olhos estão em ti.",
+      "subtitle": "“a batalha não é de vocês, mas de Deus!” — 2 Cr 20.15",
+      "ref": "2 Cr 20.1–37 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo40": {
+      "word": "Colocou uma nova canção em minha boca",
+      "characterId": "davi",
+      "question": "O que é esse cântico novo?",
+      "characterAnswer": "É o louvor que nasce de um livramento recente. Eu não cantava algo decorado; cantava o que Deus tinha acabado de fazer por mim. E muita gente ouviu e passou a confiar nele.",
+      "appNote": "Hb 10.5–7 aplica 40.6–8 a Cristo, que veio fazer a vontade de Deus. Os versículos 13–17 reaparecem como o Sl 70.",
+      "ref": "Sl 40 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_40",
+      "title": "Um Cântico Novo na Boca",
+      "ref": "Sl 40.1–17",
+      "state": "playable",
+      "description": "Davi esperou com paciência, e o Senhor o tirou de um poço de lama e firmou os seus pés na rocha. Deus pôs na sua boca um cântico novo. Ele entende que Deus não quer só sacrifícios, mas um coração disposto a fazer a sua vontade.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_40": [
+      {
+        "id": "st-sl40-1",
+        "characterId": "davi",
+        "time": "Tirado do Poço",
+        "image": "assets/media/sl_40/sl40_salmo_40_post.jpg",
+        "mediaHint": "Uma mão estendida do céu puxando um homem para fora de um poço de lama, colocando-o sobre uma rocha firme ao sol.",
+        "ref": "Sl 40.1–17 · ONBV",
+        "caption": "Eu esperei com paciência pelo Senhor, e ele se inclinou para mim e ouviu o meu clamor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_40": [
+      {
+        "id": "post-sl40-salmo-40",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Tirado do Poço",
+        "ref": "Sl 40.1–17 · ONBV",
+        "badge": "Salmos 40 · Salmo de Davi · Pés na Rocha",
+        "image": "assets/media/sl_40/sl40_salmo_40_post.jpg",
+        "mediaHint": "Uma mão estendida do céu puxando um homem para fora de um poço de lama, colocando-o sobre uma rocha firme ao sol.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 980,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele me tirou do poço da destruição, do lamaçal, e pôs os meus pés na rocha. "
+          },
+          {
+            "type": "term",
+            "key": "salmo40",
+            "value": "Colocou uma nova canção em minha boca"
+          },
+          {
+            "type": "text",
+            "value": ", um hino ao nosso Deus. O Senhor não quis sacrifícios; então eu disse: aqui estou, tenho prazer em fazer a sua vontade."
+          }
+        ],
+        "verse": {
+          "id": "sl-40-1-17",
+          "ref": "Salmos 40.1–17",
+          "book": "sl",
+          "chapter": 40,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.40.NVI"
+        },
+        "contextNote": "Davi diz que a lei de Deus está dentro do seu coração (Sl 40.8).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl40-1",
+      "eraId": "sl_40",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 41",
+      "nextReelId": "reel-sl41-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_40/videos/sl40_salmo_40_reel.mp4",
+      "posterAsset": "assets/media/sl_40/sl40_salmo_40_post.jpg",
+      "mediaHint": "Uma mão estendida do céu puxando um homem para fora de um poço de lama, colocando-o sobre uma rocha firme ao sol.",
+      "durationLabel": "0:30",
+      "likes": 1130,
+      "caption": "Deus me tirou do poço de lama e pôs um cântico novo na minha boca.",
+      "subtitle": "“Colocou uma nova canção em minha boca” — Sl 40.3",
+      "ref": "Sl 40.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

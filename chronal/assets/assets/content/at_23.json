@@ -1,0 +1,118 @@
+{
+  "characters": {
+    "lisias": {
+      "id": "lisias",
+      "name": "Cláudio Lísias",
+      "handle": "@comandante.lisias",
+      "avatar": "assets/characters/lisias/avatar.jpg",
+      "sheetAsset": "assets/characters/lisias/sheet.jpg",
+      "status": "Cidadão romano não se açoita sem julgamento",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_23",
+      "bio": "Comandante da guarnição romana em Jerusalém. Tirei Paulo das mãos da multidão, descobri que era cidadão romano e o mandei à noite, bem escoltado, para o governador Félix.",
+      "lineage": "Comandante romano · Jerusalém"
+    }
+  },
+  "terms": {
+    "atos23": {
+      "word": "Cláudio Lísias ao Excelentíssimo Governador Félix",
+      "characterId": "lisias",
+      "question": "Por que Lísias protegeu Paulo?",
+      "characterAnswer": "Porque eu soube que ele era cidadão romano. Eu não achei nada digno de prisão ou de morte; era uma questão das crenças judaicas. Era melhor deixar o caso com o governador.",
+      "appNote": "Lísias mandou 200 soldados, 200 lanceiros e 70 cavaleiros para levar Paulo a Cesareia (23.23).",
+      "ref": "At 23 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_23",
+      "title": "Tenha Coragem, Paulo",
+      "ref": "At 23.1–35",
+      "state": "playable",
+      "description": "Diante do Sinédrio, Paulo declara que é fariseu e que está sendo julgado por crer na ressurreição; fariseus e saduceus brigam, e o comandante o retira à força. Na noite seguinte, o Senhor aparece a Paulo: tenha coragem; você também deve testemunhar em Roma. Mais de quarenta homens juram não comer até matá-lo, mas o sobrinho de Paulo descobre a trama. O comandante Cláudio Lísias o envia de noite a Cesareia, com centenas de soldados e uma carta ao governador Félix.",
+      "avatars": [
+        "lisias",
+        "paulo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_23": [
+      {
+        "id": "st-at23-1",
+        "characterId": "lisias",
+        "time": "Na Fortaleza, à Noite",
+        "image": "assets/media/at_23/at23_atos_23_post.jpg",
+        "mediaHint": "Um comandante romano escrevendo uma carta à luz de uma lamparina, enquanto soldados e cavalos se preparam no pátio da fortaleza.",
+        "ref": "At 23.1–35 · ONBV",
+        "caption": "Eu tirei um cidadão romano de Jerusalém à noite."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_23": [
+      {
+        "id": "post-at23-atos-23",
+        "type": "image",
+        "characterId": "lisias",
+        "time": "Na Fortaleza, à Noite",
+        "ref": "At 23.1–35 · ONBV",
+        "badge": "Atos 23 · Jerusalém · A Trama dos Quarenta",
+        "image": "assets/media/at_23/at23_atos_23_post.jpg",
+        "mediaHint": "Um comandante romano escrevendo uma carta à luz de uma lamparina, enquanto soldados e cavalos se preparam no pátio da fortaleza.",
+        "featuredCharacters": [
+          "lisias"
+        ],
+        "likes": 951,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu comandava a guarnição de Jerusalém. Um rapaz me contou da trama. Naquela noite, mandei preparar os soldados e escrevi: "
+          },
+          {
+            "type": "term",
+            "key": "atos23",
+            "value": "Cláudio Lísias ao Excelentíssimo Governador Félix"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "at-23-1-35",
+          "ref": "Atos 23.1–35",
+          "book": "at",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.23.NVI"
+        },
+        "contextNote": "O Senhor apareceu ao lado de Paulo e disse que ele também deveria testemunhar em Roma (23.11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at23-1",
+      "eraId": "at_23",
+      "seriesTitle": "Atos · A Caminho de Roma",
+      "nextLabel": "Ir para At 24",
+      "nextReelId": "reel-at24-1",
+      "characterId": "lisias",
+      "videoAsset": "assets/media/at_23/videos/at23_atos_23_reel.mp4",
+      "posterAsset": "assets/media/at_23/at23_atos_23_post.jpg",
+      "mediaHint": "Um comandante romano escrevendo uma carta à luz de uma lamparina, enquanto soldados e cavalos se preparam no pátio da fortaleza.",
+      "durationLabel": "0:37",
+      "likes": 1033,
+      "caption": "Eu mandei Paulo para Cesareia às nove horas da noite.",
+      "subtitle": "“Tenha coragem, Paulo” — At 23.11",
+      "ref": "At 23.1–35 · ONBV",
+      "comments": []
+    }
+  ]
+}

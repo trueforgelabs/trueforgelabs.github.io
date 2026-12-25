@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo123": {
+      "word": "Como o servo que olha para o seu senhor",
+      "characterId": "criacao",
+      "question": "Por que olhar para as mãos do senhor?",
+      "characterAnswer": "Porque o servo esperava ali o sinal, a ordem ou o socorro. Os peregrinos esperavam do mesmo modo pela misericórdia de Deus, sem tirar os olhos dele.",
+      "appNote": "O Sl 123 tem apenas quatro versículos. O desprezo dos orgulhosos lembra o tempo da volta do exílio, quando os vizinhos zombavam (Ne 2.19; 4.1–4).",
+      "ref": "Sl 123 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_123",
+      "title": "Os Olhos Voltados para o Senhor",
+      "ref": "Sl 123.1–4",
+      "state": "playable",
+      "description": "Os peregrinos levantam os olhos para Deus que habita nos céus, como o servo olha para a mão do seu senhor. Eles estão cansados do desprezo dos orgulhosos e pedem misericórdia.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_123": [
+      {
+        "id": "st-sl123-1",
+        "characterId": "criacao",
+        "time": "Esperando Misericórdia",
+        "image": "assets/media/sl_123/sl123_salmo_123_post.jpg",
+        "mediaHint": "Um servo olhando atentamente para as mãos do seu senhor, e ao lado um grupo de peregrinos erguendo os olhos para o céu.",
+        "ref": "Sl 123.1–4 · ONBV",
+        "caption": "Os peregrinos dizem: levantamos os nossos olhos para o Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_123": [
+      {
+        "id": "post-sl123-salmo-123",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Esperando Misericórdia",
+        "ref": "Sl 123.1–4 · ONBV",
+        "badge": "Salmos 123 · Cântico de Peregrinação · Como Servos",
+        "image": "assets/media/sl_123/sl123_salmo_123_post.jpg",
+        "mediaHint": "Um servo olhando atentamente para as mãos do seu senhor, e ao lado um grupo de peregrinos erguendo os olhos para o céu.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 1051,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo123",
+            "value": "Como o servo que olha para o seu senhor"
+          },
+          {
+            "type": "text",
+            "value": ", até que tenha misericórdia de nós. Tenha misericórdia, Senhor, porque estamos cansados de tanto desprezo e da zombaria dos orgulhosos."
+          }
+        ],
+        "verse": {
+          "id": "sl-123-1-4",
+          "ref": "Salmos 123.1–4",
+          "book": "sl",
+          "chapter": 123,
+          "fromVerse": 1,
+          "toVerse": 4,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.123.NVI"
+        },
+        "contextNote": "Os peregrinos estão cansados da zombaria dos orgulhosos (Sl 123.4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl123-1",
+      "eraId": "sl_123",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 124",
+      "nextReelId": "reel-sl124-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_123/videos/sl123_salmo_123_reel.mp4",
+      "posterAsset": "assets/media/sl_123/sl123_salmo_123_post.jpg",
+      "mediaHint": "Um servo olhando atentamente para as mãos do seu senhor, e ao lado um grupo de peregrinos erguendo os olhos para o céu.",
+      "durationLabel": "0:33",
+      "likes": 933,
+      "caption": "Como servos atentos, os peregrinos esperam a misericórdia do Senhor.",
+      "subtitle": "“Como o servo que olha para o seu senhor” — Sl 123.2",
+      "ref": "Sl 123.1–4 · ONBV",
+      "comments": []
+    }
+  ]
+}

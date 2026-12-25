@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "amos9": {
+      "word": "reconstruirei a tenda caída de Davi",
+      "characterId": "amos",
+      "question": "Como um livro tão duro termina com esperança?",
+      "characterAnswer": "Porque o juízo de Deus não era a última palavra. Eu anunciei a queda, mas também ouvi que ele vai reerguer a casa de Davi e plantar o seu povo para nunca mais ser arrancado.",
+      "appNote": "Tiago cita 9.11–12 no concílio de Jerusalém para mostrar que os gentios também seriam chamados (At 15.16–17).",
+      "ref": "Am 9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "am_09",
+      "title": "A Tenda de Davi",
+      "ref": "Am 9.1–15",
+      "state": "playable",
+      "description": "Amós vê o Senhor junto ao altar mandando derrubar o templo: ninguém vai escapar, nem no fundo da terra nem no céu. Israel não é melhor que os etíopes; Deus também levou os filisteus e os sírios. Mas no fim vem a promessa: naquele dia Deus vai levantar a tenda caída de Davi, mudar a sorte do seu povo e plantá-lo na sua terra para sempre.",
+      "avatars": [
+        "amos",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "am_09": [
+      {
+        "id": "st-am09-1",
+        "characterId": "amos",
+        "time": "Depois da Ruína",
+        "image": "assets/media/am_09/am09_amos_9_post.jpg",
+        "mediaHint": "Uma tenda velha sendo levantada de novo entre ruínas, com vinhas novas plantadas nos montes ao redor.",
+        "ref": "Am 9.1–15 · ONBV",
+        "caption": "Eu vi Deus prometer levantar o que caiu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "am_09": [
+      {
+        "id": "post-am09-amos-9",
+        "type": "image",
+        "characterId": "amos",
+        "time": "Depois da Ruína",
+        "ref": "Am 9.1–15 · ONBV",
+        "badge": "Amós 9 · Israel · Plantados para Sempre",
+        "image": "assets/media/am_09/am09_amos_9_post.jpg",
+        "mediaHint": "Uma tenda velha sendo levantada de novo entre ruínas, com vinhas novas plantadas nos montes ao redor.",
+        "featuredCharacters": [
+          "amos"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de tanto juízo, eu ouvi a promessa: "
+          },
+          {
+            "type": "term",
+            "key": "amos9",
+            "value": "reconstruirei a tenda caída de Davi"
+          },
+          {
+            "type": "text",
+            "value": ". E o povo vai plantar vinhas e comer delas de novo."
+          }
+        ],
+        "verse": {
+          "id": "am-09-1-15",
+          "ref": "Amós 9.1–15",
+          "book": "am",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/AMO.9.NVI"
+        },
+        "contextNote": "9.7 lembra que Deus guiou também outros povos: os filisteus de Caftor e os sírios de Quir.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-am09-1",
+      "eraId": "am_09",
+      "seriesTitle": "Amós · As Visões do Prumo",
+      "nextLabel": "Voltar a Am 1",
+      "nextReelId": "reel-am01-1",
+      "characterId": "amos",
+      "videoAsset": "assets/media/am_09/videos/am09_amos_9_reel.mp4",
+      "posterAsset": "assets/media/am_09/am09_amos_9_post.jpg",
+      "mediaHint": "Uma tenda velha sendo levantada de novo entre ruínas, com vinhas novas plantadas nos montes ao redor.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Eu ouvi: Deus vai reconstruir a tenda caída de Davi.",
+      "subtitle": "“reconstruirei a tenda caída de Davi” — Am 9.11",
+      "ref": "Am 9.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

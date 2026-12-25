@@ -1,0 +1,276 @@
+{
+  "characters": {
+    "hamul": {
+      "id": "hamul",
+      "name": "Hamul",
+      "handle": "@hamul.juda",
+      "avatar": "assets/characters/hamul/avatar.jpg",
+      "sheetAsset": "assets/characters/hamul/sheet.jpg",
+      "status": "Filho de Perez · Gn 46; Nm 26",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_46",
+      "bio": "Segundo filho de Perez e neto de Judá. Desceu ao Egito com a casa de Jacó e originou o clã dos hamulitas na tribo de Judá.",
+      "lineage": "Filho de Perez · Irmão de Hezrom · Tribo de Judá (Gn 46.12; Nm 26.21; 1 Cr 2.5)"
+    }
+  },
+  "terms": {
+    "naoTemasDescer": {
+      "word": "“Não tenha medo de descer ao Egito”",
+      "characterId": "jaco",
+      "question": "Por que Jacó parou em Berseba para oferecer sacrifícios antes de cruzar a fronteira do Egito?",
+      "characterAnswer": "Porque em tempos de fome o Senhor havia ordenado ao meu pai Isaque que NÃO descesse ao Egito! Antes de tirar toda a minha família da Terra Prometida, parei em Berseba para oferecer sacrifícios — e Deus falou comigo à noite: “Não tema descer; eu descerei com você, farei de você ali uma grande nação e certamente o trarei de volta!”",
+      "appNote": "A visão de Berseba (Gn 46.2–4) responde à proibição anterior dada a Isaque em Gênesis 26.2, sendo a última vez que Deus fala diretamente a um patriarca em Gênesis — preparando a proteção em Gósen e o futuro Êxodo quatro séculos depois!",
+      "ref": "Gn 46.1–4 · ONBV"
+    },
+    "terraDeGosen": {
+      "word": "terra de Gósen",
+      "characterId": "jose",
+      "question": "Por que José escolheu justamente a região de Gósen para sua família morar?",
+      "characterAnswer": "Gósen fica no delta fértil do leste do Nilo — pastagem excelente para os rebanhos da nossa família e, ao mesmo tempo, separada dos centros urbanos egípcios! Assim minha família pôde sobreviver à fome e crescer preservando sua fé e identidade como povo de Deus.",
+      "appNote": "Setenta pessoas da casa de Jacó entraram no Egito (v. 27) — e quatrocentos anos depois sairiam de Gósen como uma grande nação no livro de Êxodo!",
+      "ref": "Gn 46.26–34 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_46",
+      "title": "Descida ao Egito · Reencontro em Gósen",
+      "ref": "Gn 46.1–34",
+      "state": "playable",
+      "description": "Em Berseba Deus garante a Jacó que descerá com ele ao Egito; setenta membros de Israel cruzam a fronteira, e pai e filho se abraçam em lágrimas em Gósen.",
+      "avatars": [
+        "jaco",
+        "jose",
+        "juda",
+        "benjamim"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_46": [
+      {
+        "id": "st-gn46-1",
+        "characterId": "jaco",
+        "time": "Berseba · Visão noturna",
+        "image": "assets/media/gn_46/gn46_visao_berseba_post.jpg",
+        "mediaHint": "Altar aceso em Berseba sob céu estrelado luminoso: Jacó idoso (aparência canônica) em oração reverente recebendo a promessa de paz de Deus antes de cruzar a fronteira rumo ao Egito.",
+        "ref": "Gn 46.1–7 · ONBV",
+        "caption": "Ofereci sacrifícios em Berseba ao Deus do meu pai Isaque, e Ele me tranquilizou em visão: “Eu mesmo descerei com você ao Egito e José fechará os seus olhos.”"
+      },
+      {
+        "id": "st-gn46-2",
+        "characterId": "jose",
+        "time": "Terra de Gósen · O abraço de pai e filho",
+        "image": "assets/media/gn_46/gn46_reencontro_gosen_post.jpg",
+        "mediaHint": "Planície verdejante de Gósen iluminada pelo sol dourado: José (aparência canônica, com seu carro real parado ao lado) lançando-se ao pescoço do pai idoso Jacó (aparência canônica) em um abraço longo e choroso diante das setenta pessoas da família.",
+        "ref": "Gn 46.28–30 · ONBV",
+        "caption": "Subi no meu carro real até Gósen para receber o meu pai. Lancei-me ao pescoço dele e choramos abraçados por um longo tempo — vinte e dois anos de saudade enfim curados!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_46": [
+      {
+        "id": "post-gn46-berseba-visao",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Berseba · A última visão patriarcal",
+        "ref": "Gn 46.1–7 · ONBV",
+        "badge": "Gênesis 46 · Parte 1/3 · “Eu descerei com você”",
+        "image": "assets/media/gn_46/gn46_visao_berseba_post.jpg",
+        "mediaHint": "Noite estrelada em Berseba: Jacó idoso (aparência canônica) junto ao altar de pedra enquanto os carros egípcios e toda a família descansam prontos para a jornada histórica ao Egito.",
+        "featuredCharacters": [
+          "jaco",
+          "juda",
+          "benjamim"
+        ],
+        "likes": 790,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes de deixar Canaã, parei em "
+          },
+          {
+            "type": "term",
+            "key": "berseba",
+            "value": "Berseba"
+          },
+          {
+            "type": "text",
+            "value": " para adorar o Deus de meu pai Isaque. Naquela noite Deus chamou “Jacó! Jacó!” — respondi “Eis-me aqui” e ouvi: "
+          },
+          {
+            "type": "term",
+            "key": "naoTemasDescer",
+            "value": "“Não tenha medo de descer ao Egito”"
+          },
+          {
+            "type": "text",
+            "value": ", pois ali farei de você uma grande nação, eu mesmo o trarei de volta e "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " fechará seus olhos com as próprias mãos!"
+          }
+        ],
+        "verse": {
+          "id": "gn-46-1-7",
+          "ref": "Gênesis 46.1–7",
+          "book": "gn",
+          "chapter": 46,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.46.NVI"
+        },
+        "contextNote": "A promessa “certamente te farei voltar” cumpre-se duplamente: primeiro no retorno do corpo de Jacó para Macpela (Gn 50), e depois no grande Êxodo de toda a nação israelita!",
+        "comments": []
+      },
+      {
+        "id": "post-gn46-setenta-pessoas",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Canaã → Egito · Setenta vidas preservadas",
+        "ref": "Gn 46.8–27 · ONBV",
+        "badge": "Gênesis 46 · Parte 2/3 · As 70 pessoas de Israel",
+        "image": "assets/media/gn_46/gn46_caravana_israel_post.jpg",
+        "mediaHint": "Caravana familiar atravessando a fronteira dourada do Sinai rumo ao vale verde do delta do Egito: carros egípcios, rebanhos, mulheres, crianças e os filhos de Israel liderados por Judá adiante do caminho.",
+        "featuredCharacters": [
+          "jaco",
+          "juda",
+          "benjamim"
+        ],
+        "likes": 620,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O registro sagrado guarda cada nome dos descendentes de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " — filhos de Lia, Zilpa, Raquel e Bila, incluindo Diná e os dois filhos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " já nascidos no Egito: ao todo setenta pessoas da casa de Israel reunidas em segurança na "
+          },
+          {
+            "type": "term",
+            "key": "terraDeGosen",
+            "value": "terra de Gósen"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-46-8-27",
+          "ref": "Gênesis 46.8–27",
+          "book": "gn",
+          "chapter": 46,
+          "fromVerse": 8,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.46.NVI"
+        },
+        "contextNote": "O número “setenta” na Bíblia simboliza plenitude (lembra as 70 nações da Tabela das Nações em Gn 10!). A família de Israel entra como um microcosmo da humanidade que Deus deseja abençoar.",
+        "comments": []
+      },
+      {
+        "id": "post-gn46-abraco-gosen",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Gósen · Depois de 22 anos",
+        "ref": "Gn 46.28–34 · ONBV",
+        "badge": "Gênesis 46 · Parte 3/3 · Pai e filho enfim juntos",
+        "image": "assets/media/gn_46/gn46_reencontro_gosen_post.jpg",
+        "mediaHint": "Cena luminosa e tocante nas pastagens de Gósen: José (aparência canônica) e Jacó idoso (aparência canônica) abraçados forte em pranto longo de alegria enquanto Judá e os irmãos sorriem emocionados ao redor.",
+        "featuredCharacters": [
+          "jose",
+          "jaco",
+          "juda"
+        ],
+        "likes": 1340,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Meu pai enviou "
+          },
+          {
+            "type": "mention",
+            "characterId": "juda",
+            "value": "@juda"
+          },
+          {
+            "type": "text",
+            "value": " adiante para abrir caminho até a "
+          },
+          {
+            "type": "term",
+            "key": "terraDeGosen",
+            "value": "terra de Gósen"
+          },
+          {
+            "type": "text",
+            "value": ". Preparei meu carro real e corri ao encontro de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": "! Lancei-me ao pescoço dele e choramos longamente — e ele disse: “Agora já posso morrer em paz, pois vi o seu rosto e sei que você ainda vive!”"
+          }
+        ],
+        "verse": {
+          "id": "gn-46-28-34",
+          "ref": "Gênesis 46.28–34",
+          "book": "gn",
+          "chapter": 46,
+          "fromVerse": 28,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.46.NVI"
+        },
+        "contextNote": "Repare quem Jacó envia à frente como líder da família em Gn 46.28: Judá! E o abraço entre Jacó e José fecha a ferida aberta há 22 anos lá em Gn 37.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn46-1",
+      "eraId": "gn_46",
+      "seriesTitle": "Gósen · O Abraço Depois de 22 Anos",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn46-1",
+      "characterId": "jose",
+      "videoAsset": "assets/media/gn_46/videos/gn46_reencontro_gosen.mp4",
+      "posterAsset": "assets/media/gn_46/gn46_reencontro_gosen_post.jpg",
+      "mediaHint": "Vídeo animado: o carro real de José chegando às pastagens verdes de Gósen e o abraço demorado entre pai e filho após vinte e dois anos de separação.",
+      "durationLabel": "0:12",
+      "likes": 1290,
+      "caption": "Vinte e dois anos de saudade terminaram hoje nas pastagens de Gósen, quando me lancei ao pescoço do meu pai Israel.",
+      "subtitle": "“Agora já posso morrer, pois vi o seu rosto e sei que você vive!” — Gn 46.30",
+      "ref": "Gn 46.28–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

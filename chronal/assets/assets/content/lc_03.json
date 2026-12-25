@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "lucas3": {
+      "word": "Se alguém tem duas túnicas",
+      "characterId": "joao_batista",
+      "question": "O que é se arrepender, para João?",
+      "characterAnswer": "Eu não pedia rituais novos. Eu pedia justiça no dia a dia: repartir a roupa e a comida, cobrar só o devido, não extorquir. O arrependimento aparece nas mãos.",
+      "appNote": "Lucas data a pregação de João pelos governantes da época: Tibério, Pilatos, Herodes, Filipe, Lisânias, Anás e Caifás (3.1–2).",
+      "ref": "Lc 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_03",
+      "title": "Preparem um Caminho",
+      "ref": "Lc 3.1–38",
+      "state": "playable",
+      "description": "No décimo quinto ano de Tibério, a mensagem do Senhor vem a João, filho de Zacarias, no deserto. Ele chama o povo ao arrependimento e responde às multidões, aos cobradores de impostos e aos soldados. Herodes o prende. Jesus é batizado, o Espírito Santo desce como pomba, e a voz do céu diz: você é meu Filho muito amado. Lucas traça a genealogia de Jesus até Adão.",
+      "avatars": [
+        "joao_batista",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_03": [
+      {
+        "id": "st-lc03-1",
+        "characterId": "joao_batista",
+        "time": "No Jordão",
+        "image": "assets/media/lc_03/lc03_lucas_3_post.jpg",
+        "mediaHint": "Um pregador vestido com roupa rústica falando a uma multidão de cobradores e soldados à beira do rio Jordão.",
+        "ref": "Lc 3.1–38 · ONBV",
+        "caption": "Eu disse aos soldados para não extorquirem ninguém."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_03": [
+      {
+        "id": "post-lc03-lucas-3",
+        "type": "image",
+        "characterId": "joao_batista",
+        "time": "No Jordão",
+        "ref": "Lc 3.1–38 · ONBV",
+        "badge": "Lucas 3 · Jordão · Duas Túnicas",
+        "image": "assets/media/lc_03/lc03_lucas_3_post.jpg",
+        "mediaHint": "Um pregador vestido com roupa rústica falando a uma multidão de cobradores e soldados à beira do rio Jordão.",
+        "featuredCharacters": [
+          "joao_batista"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles me perguntavam o que fazer. Eu respondia: "
+          },
+          {
+            "type": "term",
+            "key": "lucas3",
+            "value": "Se alguém tem duas túnicas"
+          },
+          {
+            "type": "text",
+            "value": ", dê uma a quem não tiver nenhuma."
+          }
+        ],
+        "verse": {
+          "id": "lc-03-1-38",
+          "ref": "Lucas 3.1–38",
+          "book": "lc",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.3.NVI"
+        },
+        "contextNote": "A genealogia de Lucas sobe de Jesus até Adão e termina em Deus (3.38).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc03-1",
+      "eraId": "lc_03",
+      "seriesTitle": "Lucas · Na Galileia",
+      "nextLabel": "Ir para Lc 4",
+      "nextReelId": "reel-lc04-1",
+      "characterId": "joao_batista",
+      "videoAsset": "assets/media/lc_03/videos/lc03_lucas_3_reel.mp4",
+      "posterAsset": "assets/media/lc_03/lc03_lucas_3_post.jpg",
+      "mediaHint": "Um pregador vestido com roupa rústica falando a uma multidão de cobradores e soldados à beira do rio Jordão.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu batizei com água, mas ele batiza com o Espírito Santo e com fogo.",
+      "subtitle": "“Você é meu Filho muito amado; em você está o meu prazer” — Lc 3.22",
+      "ref": "Lc 3.1–38 · ONBV",
+      "comments": []
+    }
+  ]
+}

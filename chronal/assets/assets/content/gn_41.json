@@ -1,0 +1,402 @@
+{
+  "characters": {
+    "farao": {
+      "id": "farao",
+      "name": "Faraó do Egito",
+      "handle": "@farao.egito",
+      "avatar": "assets/characters/farao/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/farao/sheet.jpg",
+      "status": "Soberano do Egito · Gn 41–50",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_41",
+      "bio": "Monarca do Egito nos dias de José. Ao reconhecer o Espírito de Deus na sabedoria do jovem hebreu que interpretou seus sonhos das sete vacas e sete espigas, entregou-lhe o anel de sinete e o governo de todo o Egito.",
+      "lineage": "Faraó da corte egípcia nos dias de José e Jacó (Gn 41–50)"
+    },
+    "azenate": {
+      "id": "azenate",
+      "name": "Azenate",
+      "handle": "@azenate",
+      "avatar": "assets/characters/azenate/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/azenate/sheet.jpg",
+      "status": "Esposa de José · Gn 41; 46",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_41",
+      "bio": "Filha de Potífera, sacerdote de Om (Heliópolis), dada em casamento a José pelo Faraó. Tornou-se mãe de Manassés e Efraim — os dois filhos de José adotados por Jacó entre as tribos de Israel.",
+      "lineage": "Filha de Potífera de Om · Esposa de José · Mãe de Manassés e Efraim (Gn 41.45, 50–52)"
+    },
+    "potifera": {
+      "id": "potifera",
+      "name": "Potífera",
+      "handle": "@potifera.om",
+      "avatar": "assets/characters/potifera/avatar.jpg",
+      "sheetAsset": "assets/characters/potifera/sheet.jpg",
+      "status": "Sacerdote de Om · Gn 41",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_41",
+      "bio": "Sacerdote da cidade egípcia de Om e pai de Azenate, que o Faraó deu por esposa a José.",
+      "lineage": "Pai de Azenate · Sacerdote de Om no Egito (Gn 41.45, 50; 46.20)"
+    }
+  },
+  "terms": {
+    "seteVacasEspigas": {
+      "word": "sete vacas… sete espigas",
+      "characterId": "jose",
+      "question": "Por que o Faraó teve dois sonhos diferentes com exatamente o mesmo significado?",
+      "characterAnswer": "Expliquei ao Faraó que os dois sonhos são um só: sete anos de fartura extraordinária seguidos de sete anos de fome tão severa que apagará a memória da abundância. O sonho veio dobrado porque Deus já decidiu firmemente fazê-lo acontecer em breve!",
+      "appNote": "A vaca e o trigo às margens do Nilo eram os símbolos máximos da economia egípcia (dependente da cheia anual do rio). O vento leste abrasador representava as secas severas vindas do deserto.",
+      "ref": "Gn 41.25–32 · ONBV"
+    },
+    "zafenatePaneia": {
+      "word": "Zafenate-Paneia",
+      "characterId": "farao",
+      "question": "Por que o Faraó deu a José o nome egípcio Zafenate-Paneia?",
+      "characterAnswer": "Ao colocá-lo sobre toda a terra do Egito com meu anel de sinete, vestes de linho fino e corrente de ouro, dei-lhe um título real de honra que significa “Deus fala e ele vive” — o Sustentador da Vida no Egito!",
+      "appNote": "José saiu da masmorra para o segundo carro real do Egito aos 30 anos (v. 46) — treze anos depois de ser vendido aos 17 em Gn 37. Ele recebeu a autoridade total do selo do Faraó.",
+      "ref": "Gn 41.41–46 · ONBV"
+    },
+    "manassesEfraim": {
+      "word": "Manassés e Efraim",
+      "characterId": "jose",
+      "question": "O que revelam os nomes que José deu aos seus dois filhos nascidos no Egito?",
+      "characterAnswer": "Mesmo vestido como governador egípcio, dei nomes hebraicos aos meus filhos! “Manassés” significa “Deus me fez esquecer toda a minha aflição”, e “Efraim” significa “Deus me fez prosperar na terra do meu sofrimento” — prova de que a amargura não venceu meu coração.",
+      "appNote": "Os nomes dos filhos de José revelam a cura interior que o prepara para perdoar seus irmãos nos capítulos 42–45.",
+      "ref": "Gn 41.50–52 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_41",
+      "title": "Os Sonhos do Faraó · Governador do Egito",
+      "ref": "Gn 41.1–57",
+      "state": "playable",
+      "description": "Dois anos depois, o Faraó acorda perturbado com dois sonhos; o copeiro enfim lembra-se de José, que sai da masmorra direto para o segundo trono do Egito.",
+      "avatars": [
+        "jose",
+        "farao",
+        "copeiro",
+        "azenate"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_41": [
+      {
+        "id": "st-gn41-1",
+        "characterId": "farao",
+        "time": "Palácio do Nilo · Noite perturbada",
+        "image": "assets/media/gn_41/gn41_sonhos_farao_post.jpg",
+        "mediaHint": "Salão monumental do palácio egípcio à beira do Nilo ao amanhecer: Faraó (aparência canônica) inquieto no trono enquanto magos e sábios egípcios baixam os olhos incapazes de decifrar as visões etéreas de sete vacas gordas/magras e sete espigas.",
+        "ref": "Gn 41.1–8 · ONBV",
+        "caption": "Sonhei com sete vacas magras devorando sete gordas e sete espigas secas engolindo sete cheias — e nenhum mago ou sábio do Egito consegue interpretar!"
+      },
+      {
+        "id": "st-gn41-2",
+        "characterId": "jose",
+        "time": "Trono do Egito · “Não está em mim”",
+        "image": "assets/media/gn_41/gn41_jose_farao_post.jpg",
+        "mediaHint": "Sala do trono do Egito iluminada por colunas douradas: José (aparência canônica, recém-barbeado e vestido de linho limpo) falando com serenidade diante do Faraó atento e da corte egípcia maravilhada.",
+        "ref": "Gn 41.14–36 · ONBV",
+        "caption": "Tiraram-me depressa da masmorra! Diante do Faraó deixei claro desde a primeira palavra: não está em mim — é Deus quem dá a resposta de paz ao rei."
+      },
+      {
+        "id": "st-gn41-3",
+        "characterId": "jose",
+        "time": "Egito · Celeiros cheios",
+        "image": "assets/media/gn_41/gn41_governador_egito_post.jpg",
+        "mediaHint": "José (aparência canônica, com colar de ouro, anel de sinete e manto de linho branco de governador egípcio) inspecionando celeiros monumentais transbordando de trigo dourado ao lado de Azenate (aparência canônica).",
+        "ref": "Gn 41.37–57 · ONBV",
+        "caption": "Aos trinta anos recebi o anel do Faraó, casei-me com Azenate, nasceram Manassés e Efraim — e agora toda a terra vem ao Egito comprar pão."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_41": [
+      {
+        "id": "post-gn41-sonhos-farao",
+        "type": "image",
+        "characterId": "farao",
+        "time": "Palácio Real · Dois sonhos inexplicáveis",
+        "ref": "Gn 41.1–13 · ONBV",
+        "badge": "Gênesis 41 · Parte 1/4 · Dois anos depois",
+        "image": "assets/media/gn_41/gn41_sonhos_farao_post.jpg",
+        "mediaHint": "Salão egípcio imponente com vista para o rio Nilo: Faraó (aparência canônica) perturbado cercado por magos confusos, enquanto o chefe dos copeiros (aparência canônica) dá um passo à frente lembrando-se subitamente de José.",
+        "featuredCharacters": [
+          "farao",
+          "copeiro"
+        ],
+        "likes": 835,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Acordei profundamente perturbado após dois sonhos vívidos junto ao Nilo — "
+          },
+          {
+            "type": "term",
+            "key": "seteVacasEspigas",
+            "value": "sete vacas… sete espigas"
+          },
+          {
+            "type": "text",
+            "value": " — e nenhum dos magos ou sábios do Egito soube explicá-los! Foi então que meu "
+          },
+          {
+            "type": "mention",
+            "characterId": "copeiro",
+            "value": "@copeiro.farao"
+          },
+          {
+            "type": "text",
+            "value": " confessou sua falta: “Hoje me lembro do jovem hebreu "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": ", que interpretou com perfeição nossos sonhos na prisão!”"
+          }
+        ],
+        "verse": {
+          "id": "gn-41-1-13",
+          "ref": "Gênesis 41.1–13",
+          "book": "gn",
+          "chapter": 41,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.41.NVI"
+        },
+        "contextNote": "O silêncio de dois anos em Gn 40.23 termina exatamente no momento em que todo o império egípcio precisa da sabedoria de Deus através de José.",
+        "comments": [
+          {
+            "characterId": "copeiro",
+            "role": "Oficial do Faraó",
+            "text": "Hoje reconheço a minha ingratidão de dois anos atrás — mas o tempo exato de Deus finalmente chegou!",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn41-jose-diante-farao",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Sala do Trono · Sabedoria do Alto",
+        "ref": "Gn 41.14–36 · ONBV",
+        "badge": "Diálogo · Parte 2/4 · Da prisão ao palácio",
+        "image": "assets/media/gn_41/gn41_jose_farao_post.jpg",
+        "mediaHint": "Salão real egípcio monumental: José (aparência canônica, firme e humilde) apresentando a interpretação dos sonhos e o plano de reserva de grãos diante do Faraó (aparência canônica) e dos conselheiros atentos.",
+        "featuredCharacters": [
+          "jose",
+          "farao"
+        ],
+        "likes": 1068,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Numa só manhã fui tirado da masmorra, barbeado e conduzido diante do "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao",
+            "value": "@farao.egito"
+          },
+          {
+            "type": "text",
+            "value": ". Revelei o sentido das "
+          },
+          {
+            "type": "term",
+            "key": "seteVacasEspigas",
+            "value": "sete vacas… sete espigas"
+          },
+          {
+            "type": "text",
+            "value": " e propus um plano de reserva para salvar vidas — dando todo crédito ao Deus vivo."
+          }
+        ],
+        "verse": {
+          "id": "gn-41-14-36",
+          "ref": "Gênesis 41.14–36",
+          "book": "gn",
+          "chapter": 41,
+          "fromVerse": 14,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.41.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare no cuidado histórico do texto: os egípcios barbeavam o rosto ao comparecer diante do Faraó (v. 14), ao contrário dos semitas de Canaã que usavam barba.",
+        "comments": [
+          {
+            "characterId": "farao",
+            "role": "O desafio do rei (Gn 41.15)",
+            "text": "Tive um sonho e ninguém consegue interpretá-lo. Ouvi dizer que basta você ouvir um sonho para saber o significado dele!",
+            "replies": [
+              {
+                "characterId": "jose",
+                "role": "Toda glória a Deus (Gn 41.16, 25–32)",
+                "text": "Não está em mim! Deus mesmo dará ao faraó uma resposta favorável. Os dois sonhos são um só: virão sete anos de imensa fartura em todo o Egito, seguidos de sete anos de fome devastadora. Deus revelou ao rei o que está prestes a fazer!"
+              },
+              {
+                "characterId": "jose",
+                "role": "O plano dos celeiros (Gn 41.33–36)",
+                "text": "Portanto, escolha agora o faraó um homem sábio e criterioso sobre o Egito, recolha a quinta parte das colheitas durante os sete anos de fartura e armazene cereais nas cidades, para que o país não pereça na fome!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn41-governador-egito",
+        "type": "image",
+        "characterId": "farao",
+        "time": "Egito · O anel de sinete",
+        "ref": "Gn 41.37–49 · ONBV",
+        "badge": "Gênesis 41 · Parte 3/4 · Segundo no trono",
+        "image": "assets/media/gn_41/gn41_governador_egito_post.jpg",
+        "mediaHint": "Cerimônia majestosa em frente ao palácio egípcio: Faraó (aparência canônica) colocando o anel real e o colar de ouro em José (aparência canônica, com vestes brancas finas) diante da multidão enquanto carruagens e celeiros aparecem ao fundo.",
+        "featuredCharacters": [
+          "farao",
+          "jose",
+          "azenate"
+        ],
+        "likes": 1152,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Perguntei aos meus oficiais: “Onde acharíamos alguém como este homem, em quem está o Espírito de Deus?” Tirei do dedo o meu anel de sinete, coloquei-o em "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": ", dei-lhe o nome "
+          },
+          {
+            "type": "term",
+            "key": "zafenatePaneia",
+            "value": "Zafenate-Paneia"
+          },
+          {
+            "type": "text",
+            "value": ", dei-lhe "
+          },
+          {
+            "type": "mention",
+            "characterId": "azenate",
+            "value": "@azenate"
+          },
+          {
+            "type": "text",
+            "value": " por esposa e o constituí governador sobre toda a terra do Egito!"
+          }
+        ],
+        "verse": {
+          "id": "gn-41-37-49",
+          "ref": "Gênesis 41.37–49",
+          "book": "gn",
+          "chapter": 41,
+          "fromVerse": 37,
+          "toVerse": 49,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.41.NVI"
+        },
+        "contextNote": "Em menos de 24 horas, Deus transforma um prisioneiro estrangeiro no governador da maior potência do mundo antigo — e os sete anos de abundância provam que a revelação era verdadeira.",
+        "comments": []
+      },
+      {
+        "id": "post-gn41-filhos-fome-mundial",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Egito · A fome chega a todas as terras",
+        "ref": "Gn 41.50–57 · ONBV",
+        "badge": "Gênesis 41 · Parte 4/4 · Celeiro das nações",
+        "image": "assets/media/gn_41/gn41_celeiros_fome_post.jpg",
+        "mediaHint": "Grandes celeiros reais do Egito abertos sob sol quente: José (aparência canônica) e Azenate com os pequenos Manassés e Efraim ao fundo enquanto filas de caravanas de povos distantes chegam em busca de trigo.",
+        "featuredCharacters": [
+          "jose",
+          "azenate"
+        ],
+        "likes": 896,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes que a fome chegasse, "
+          },
+          {
+            "type": "mention",
+            "characterId": "azenate",
+            "value": "@azenate"
+          },
+          {
+            "type": "text",
+            "value": " me deu dois filhos — "
+          },
+          {
+            "type": "term",
+            "key": "manassesEfraim",
+            "value": "Manassés e Efraim"
+          },
+          {
+            "type": "text",
+            "value": " — sinais de que Deus curou minha dor e me fez frutificar! Agora começaram os sete anos de fome severa em todas as terras; abri os celeiros do Egito e povos de toda parte vêm comprar mantimentos — e sei que em breve a estrada de Canaã também trará rostos conhecidos."
+          }
+        ],
+        "verse": {
+          "id": "gn-41-50-57",
+          "ref": "Gênesis 41.50–57",
+          "book": "gn",
+          "chapter": 41,
+          "fromVerse": 50,
+          "toVerse": 57,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.41.NVI"
+        },
+        "contextNote": "O palco está armado para o reencontro mais emocionante de Gênesis: a fome atinge Canaã, e os dez irmãos que venderam José terão de se curvar diante do governador do Egito para sobreviver!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn41-1",
+      "eraId": "gn_41",
+      "seriesTitle": "Governador do Egito · Parte 1/2 — Os Sonhos do Faraó",
+      "nextLabel": "Parte 2/2 — O Anel de Sinete",
+      "nextReelId": "reel-gn41-2",
+      "characterId": "farao",
+      "videoAsset": "assets/media/gn_41/videos/gn41_sonhos_farao.mp4",
+      "posterAsset": "assets/media/gn_41/gn41_sonhos_farao_post.jpg",
+      "mediaHint": "Vídeo animado: névoa dourada sobre o Nilo evocando os sonhos das sete vacas e das sete espigas enquanto José é chamado às pressas da masmorra ao palácio.",
+      "durationLabel": "0:12",
+      "likes": 940,
+      "caption": "Dois sonhos perturbam o Faraó — e num só dia Deus tira José da masmorra para diante do trono.",
+      "subtitle": "“Não está em mim; Deus dará ao faraó uma resposta favorável.” — Gn 41.16",
+      "ref": "Gn 41.1–36 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn41-2",
+      "eraId": "gn_41",
+      "seriesTitle": "Governador do Egito · Parte 2/2 — Celeiro do Mundo",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn41-1",
+      "characterId": "jose",
+      "videoAsset": "assets/media/gn_41/videos/gn41_governador_egito.mp4",
+      "posterAsset": "assets/media/gn_41/gn41_governador_egito_post.jpg",
+      "mediaHint": "Vídeo animado: José recebendo o anel de sinete do Faraó e abrindo os grandes celeiros dourados do Egito para salvar multidões da fome.",
+      "durationLabel": "0:12",
+      "likes": 1090,
+      "caption": "Com o anel do Faraó na mão e a sabedoria do Espírito de Deus, enchi os celeiros que alimentarão o mundo inteiro na fome.",
+      "subtitle": "“Onde encontraríamos alguém como este, em quem está o Espírito de Deus?” — Gn 41.38",
+      "ref": "Gn 41.37–57 · ONBV",
+      "comments": []
+    }
+  ]
+}

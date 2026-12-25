@@ -1,0 +1,121 @@
+{
+  "characters": {},
+  "terms": {
+    "daMeEsteMonte": {
+      "word": "dê-me a região montanhosa",
+      "characterId": "calebe",
+      "question": "Aos 85 anos, você poderia escolher uma planície tranquila — por que pedir logo o monte de Hebrom, onde moram os gigantes anaquins?",
+      "characterAnswer": "Porque eu segui o Senhor de todo o coração quarenta e cinco anos atrás, e não vou descansar antes de ver a promessa inteira cumprida! Se o Senhor estiver comigo, eu mesmo expulsarei os gigantes de Hebrom, exatamente como Ele prometeu!",
+      "appNote": "Calebe é o retrato da perseverança fiel: esperou 45 anos (dos 40 aos 85) e escolheu o território mais desafiador, Hebrom (Js 14.10–14).",
+      "ref": "Js 14.10–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_14",
+      "title": "Calebe aos 85 Anos: Dá-me Este Monte",
+      "ref": "Js 14.1–15",
+      "state": "playable",
+      "description": "Em Gilgal, Calebe se apresenta diante de Josué aos oitenta e cinco anos, lembra a promessa feita por Moisés em Cades-Barneia e pede com vigor a região montanhosa de Hebrom.",
+      "avatars": [
+        "calebe",
+        "josue",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_14": [
+      {
+        "id": "st-js14-1",
+        "characterId": "calebe",
+        "time": "Gilgal · Partilha de Judá",
+        "image": "assets/media/js_14/js14_calebe_hebrom_post.jpg",
+        "mediaHint": "Calebe aos 85 anos, forte e vigoroso, com barba branca e semblante determinado, apontando para as colinas de Hebrom enquanto fala diante de Josué em Gilgal.",
+        "ref": "Js 14.1–15 · ONBV",
+        "caption": "Tenho oitenta e cinco anos hoje, mas sinto no corpo o mesmo vigor do dia em que Moisés me enviou a espiar esta terra! Por isso vim pedir a Josué: dá-me este monte de Hebrom que o Senhor me prometeu!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_14": [
+      {
+        "id": "post-js14-calebe-hebrom",
+        "type": "image",
+        "characterId": "calebe",
+        "time": "Gilgal · Partilha de Judá",
+        "ref": "Js 14.1–15 · ONBV",
+        "badge": "Josué 14 · Calebe aos 85 Anos · Hebrom",
+        "image": "assets/media/js_14/js14_calebe_hebrom_post.jpg",
+        "mediaHint": "Calebe aos 85 anos, forte e vigoroso, com barba branca e semblante determinado, apontando para as colinas de Hebrom enquanto fala diante de Josué em Gilgal.",
+        "featuredCharacters": [
+          "calebe",
+          "josue"
+        ],
+        "likes": 1058,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Esperei quarenta e cinco anos por este dia! Hoje me apresentei diante do meu velho amigo "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " e pedi: "
+          },
+          {
+            "type": "term",
+            "key": "daMeEsteMonte",
+            "value": "dê-me a região montanhosa"
+          },
+          {
+            "type": "text",
+            "value": " de Hebrom! Aos oitenta e cinco anos continuo forte para a batalha, porque sempre segui o Senhor de todo o coração!"
+          }
+        ],
+        "verse": {
+          "id": "js-14-1-15",
+          "ref": "Josué 14.1–15",
+          "book": "js",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.14.NVI"
+        },
+        "contextNote": "Josué abençoa Calebe e lhe concede Hebrom (antiga Quiriate-Arba) como herança perpétua pela sua fidelidade inabalável.",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "Líder de Israel",
+            "text": "Com o coração cheio de alegria eu abençoo você e lhe entrego Hebrom, meu irmão! Ninguém em Israel merece mais este monte do que você.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js14-1",
+      "eraId": "js_14",
+      "seriesTitle": "Herança em Canaã · Hebrom",
+      "nextLabel": "Ir para Js 15",
+      "nextReelId": "reel-js15-1",
+      "characterId": "calebe",
+      "videoAsset": "assets/media/js_14/videos/js14_calebe_hebrom_reel.mp4",
+      "posterAsset": "assets/media/js_14/js14_calebe_hebrom_post.jpg",
+      "mediaHint": "Calebe aos 85 anos, forte e vigoroso, com barba branca e semblante determinado, apontando para as colinas de Hebrom enquanto fala diante de Josué em Gilgal.",
+      "durationLabel": "0:32",
+      "likes": 1046,
+      "caption": "Oitenta e cinco anos de idade, quarenta e cinco anos de espera — e o mesmo fogo no peito: dá-me este monte!",
+      "subtitle": "“Agora, pois, dê-me a região montanhosa que o Senhor me prometeu naquele dia.” — Js 14.12",
+      "ref": "Js 14.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

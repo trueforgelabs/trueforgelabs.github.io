@@ -1,0 +1,112 @@
+{
+  "characters": {},
+  "terms": {
+    "ninguemCarregaArca": {
+      "word": "Ninguém carrega a arca de Deus a não ser os levitas",
+      "characterId": "davi",
+      "question": "O que mudou entre a primeira e a segunda tentativa?",
+      "characterAnswer": "Na primeira, fizemos do nosso jeito. Na segunda, procuramos o que a Lei mandava. A alegria foi a mesma, mas agora com obediência.",
+      "appNote": "As instruções sobre carregar a arca estão em Êx 25.14 e Nm 4.15. Relato paralelo em 2 Sm 6.12–23. Obede-Edom aparece como porteiro e músico na procissão (1 Cr 15.18, 24).",
+      "ref": "1 Cr 15.2, 12–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_15",
+      "title": "A Arca Sobe a Jerusalém",
+      "ref": "1 Cr 15.1–29",
+      "state": "playable",
+      "description": "Davi prepara um lugar para a arca e ordena que só os levitas a carreguem. Os levitas se consagram e levam a arca nos ombros, com varas, como Moisés mandou. Cantores e músicos tocam com alegria, e a arca entra na Cidade de Davi. Mical, da janela, vê Davi dançando e o despreza.",
+      "avatars": [
+        "davi",
+        "mical",
+        "obede_edom"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_15": [
+      {
+        "id": "st-1cr15-1",
+        "characterId": "davi",
+        "time": "Cidade de Davi · Procissão da Arca",
+        "image": "assets/media/1cr_15/1cr15_arca_em_jerusalem_post.jpg",
+        "mediaHint": "Levitas de linho fino carregando a arca nos ombros com varas, Davi dançando com um manto de linho à frente da procissão, e Mical olhando da janela do palácio.",
+        "ref": "1 Cr 15.1–29 · ONBV",
+        "caption": "Desta vez reuni os sacerdotes e os levitas: consagrem-se e levem a arca como o Senhor mandou por meio de Moisés."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_15": [
+      {
+        "id": "post-1cr15-arca-em-jerusalem",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Cidade de Davi · Procissão da Arca",
+        "ref": "1 Cr 15.1–29 · ONBV",
+        "badge": "1 Crônicas 15 · Jerusalém · A Arca no seu Lugar",
+        "image": "assets/media/1cr_15/1cr15_arca_em_jerusalem_post.jpg",
+        "mediaHint": "Levitas de linho fino carregando a arca nos ombros com varas, Davi dançando com um manto de linho à frente da procissão, e Mical olhando da janela do palácio.",
+        "featuredCharacters": [
+          "davi",
+          "mical",
+          "obede_edom"
+        ],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Da primeira vez, o Senhor nos feriu porque não fizemos como ele mandou. Agora os levitas carregaram a arca nos ombros, com varas. Os cantores tocaram címbalos, harpas e liras, e eu dancei com um manto de linho fino. "
+          },
+          {
+            "type": "term",
+            "key": "ninguemCarregaArca",
+            "value": "Ninguém carrega a arca de Deus a não ser os levitas"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1cr-15-1-29",
+          "ref": "1 Crônicas 15.1–29",
+          "book": "1cr",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.15.NVI"
+        },
+        "contextNote": "Mical, filha de Saul, vê Davi pulando e dançando e o despreza em seu coração (1 Cr 15.29).",
+        "comments": [
+          {
+            "characterId": "mical",
+            "role": "Filha de Saul",
+            "text": "Vi da janela o rei pulando e dançando como qualquer um do povo."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr15-1",
+      "eraId": "1cr_15",
+      "seriesTitle": "1 Crônicas · A Arca",
+      "nextLabel": "Ir para 1 Cr 16",
+      "nextReelId": "reel-1cr16-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1cr_15/videos/1cr15_arca_em_jerusalem_reel.mp4",
+      "posterAsset": "assets/media/1cr_15/1cr15_arca_em_jerusalem_post.jpg",
+      "mediaHint": "Levitas de linho fino carregando a arca nos ombros com varas, Davi dançando com um manto de linho à frente da procissão, e Mical olhando da janela do palácio.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Desta vez os levitas levaram a arca nos ombros, e eu dancei diante do Senhor.",
+      "subtitle": "“ninguém poderá carregar a arca de Deus, a não ser os levitas” — 1 Cr 15.2",
+      "ref": "1 Cr 15.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

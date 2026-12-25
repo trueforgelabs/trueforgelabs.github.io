@@ -1,0 +1,138 @@
+{
+  "characters": {
+    "naama": {
+      "id": "naama",
+      "name": "Naamã",
+      "handle": "@naama.siria",
+      "avatar": "assets/characters/naama/avatar.jpg",
+      "sheetAsset": "assets/characters/naama/sheet.jpg",
+      "status": "Curado no Jordão",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2rs_05",
+      "bio": "Comandante do exército do rei da Síria, homem valente e respeitado, mas leproso. Uma menina israelita que servia minha mulher me falou do profeta de Samaria. Mergulhei sete vezes no Jordão e voltei com a pele de uma criança.",
+      "lineage": "Comandante do exército da Síria"
+    }
+  },
+  "terms": {
+    "terraDeIsrael": {
+      "word": "duas mulas carregadas com a terra de Israel",
+      "characterId": "naama",
+      "question": "Por que você levou terra de Israel para a Síria?",
+      "characterAnswer": "Porque nunca mais quero oferecer sacrifícios a outro deus, só ao Senhor. Eu queria adorá-lo sobre o chão da terra dele, mesmo longe dali. E pedi perdão por ter de acompanhar o meu rei ao templo de Rimom.",
+      "appNote": "Jesus cita Naamã em Lc 4.27: havia muitos leprosos em Israel, mas só o sírio foi purificado. Geazi aceita prata e roupas mentindo em nome de Eliseu e fica 'branco como a neve' (2 Rs 5.27).",
+      "ref": "2 Rs 5.15–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_05",
+      "title": "Naamã no Jordão",
+      "ref": "2 Rs 5.1–27",
+      "state": "playable",
+      "description": "Naamã, comandante do exército da Síria, tem lepra. Uma menina israelita cativa fala do profeta de Samaria. Eliseu nem sai de casa: manda Naamã se lavar sete vezes no Jordão. Naamã se revolta, mas os servos o convencem, e sua pele fica como a de uma criança. Eliseu recusa presentes; Geazi corre atrás de Naamã, mente e recebe a lepra dele.",
+      "avatars": [
+        "naama",
+        "eliseu",
+        "geazi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_05": [
+      {
+        "id": "st-2rs05-1",
+        "characterId": "naama",
+        "time": "Rio Jordão · Sétimo Mergulho",
+        "image": "assets/media/2rs_05/2rs05_naama_jordao_post.jpg",
+        "mediaHint": "Naamã, comandante sírio, emergindo do rio Jordão pela sétima vez e olhando espantado para os braços com pele limpa, enquanto seus servos e o carro de guerra esperam na margem.",
+        "ref": "2 Rs 5.1–27 · ONBV",
+        "caption": "Eu pensei que o profeta sairia, invocaria o nome do seu Deus e passaria a mão sobre a lepra. Ele nem me recebeu: mandou um recado para eu me lavar num rio de Israel."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_05": [
+      {
+        "id": "post-2rs05-naama-jordao",
+        "type": "image",
+        "characterId": "naama",
+        "time": "Rio Jordão · Sétimo Mergulho",
+        "ref": "2 Rs 5.1–27 · ONBV",
+        "badge": "2 Reis 5 · Jordão · Sete Mergulhos",
+        "image": "assets/media/2rs_05/2rs05_naama_jordao_post.jpg",
+        "mediaHint": "Naamã, comandante sírio, emergindo do rio Jordão pela sétima vez e olhando espantado para os braços com pele limpa, enquanto seus servos e o carro de guerra esperam na margem.",
+        "featuredCharacters": [
+          "naama",
+          "eliseu",
+          "geazi"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os rios de Damasco não são melhores do que todos os rios de Israel? Fui embora furioso. Mas meus servos me disseram: se o profeta pedisse algo difícil, o senhor não faria? Mergulhei sete vezes no Jordão, e minha pele ficou como a de uma criança. Agora sei que só em Israel existe o Deus verdadeiro. Levei "
+          },
+          {
+            "type": "term",
+            "key": "terraDeIsrael",
+            "value": "duas mulas carregadas com a terra de Israel"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2rs-05-1-27",
+          "ref": "2 Reis 5.1–27",
+          "book": "2rs",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.5.NVI"
+        },
+        "contextNote": "A cura começa pela fé de uma menina israelita levada como cativa (2 Rs 5.2–3).",
+        "comments": [
+          {
+            "characterId": "eliseu",
+            "role": "Profeta do Senhor",
+            "text": "Pela vida do Senhor, a quem sirvo, não aceitarei nada."
+          },
+          {
+            "characterId": "geazi",
+            "role": "Servo de Eliseu",
+            "text": "Meu senhor me mandou dizer que acabaram de chegar dois discípulos dos profetas...",
+            "replies": [
+              {
+                "characterId": "eliseu",
+                "role": "Profeta do Senhor",
+                "text": "Geazi, em espírito eu estive com você. Este não era o momento de aceitar prata nem roupas."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs05-1",
+      "eraId": "2rs_05",
+      "seriesTitle": "2 Reis · Os Milagres de Eliseu",
+      "nextLabel": "Ir para 2 Rs 6",
+      "nextReelId": "reel-2rs06-1",
+      "characterId": "naama",
+      "videoAsset": "assets/media/2rs_05/videos/2rs05_naama_jordao_reel.mp4",
+      "posterAsset": "assets/media/2rs_05/2rs05_naama_jordao_post.jpg",
+      "mediaHint": "Naamã, comandante sírio, emergindo do rio Jordão pela sétima vez e olhando espantado para os braços com pele limpa, enquanto seus servos e o carro de guerra esperam na margem.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Sete mergulhos no Jordão, e a minha pele ficou como a de uma criança.",
+      "subtitle": "“Agora sei que só em Israel existe o Deus verdadeiro!” — 2 Rs 5.15",
+      "ref": "2 Rs 5.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

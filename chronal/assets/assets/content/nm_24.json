@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "estrelaDeJaco": {
+      "word": "“Uma estrela procederá de Jacó; um cetro se levantará de Israel”",
+      "characterId": "balaao",
+      "question": "O que você enxergou ao olhar para o horizonte distante na última profecia?",
+      "characterAnswer": "Eu vi alguém, mas não para agora; contemplei-o, mas não de perto: uma Estrela luminosa surgindo de Jacó e um Cetro real levantando-se de Israel para reinar sobre as nações! Balaque bateu as palmas em fúria e me mandou embora sem nenhuma recompensa — mas o que Deus falou permanece para sempre!",
+      "appNote": "A profecia da Estrela e do Cetro (Nm 24.17) ecoa diretamente a bênção de Jacó sobre Judá (Gn 49.10) e inspirou séculos depois os magos do Oriente que viram a estrela do Rei recém-nascido em Belém (Mt 2.2)!",
+      "ref": "Nm 24.15–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_24",
+      "title": "A Estrela que Procederá de Jacó",
+      "ref": "Nm 24.1–25",
+      "state": "playable",
+      "description": "No alto do Peor, Balaão abandona de vez seus encantamentos: o Espírito de Deus vem sobre ele e revela o brilho das tendas de Israel e uma profecia messiânica inesquecível — “Uma estrela procederá de Jacó!”",
+      "avatars": [
+        "balaao",
+        "balaque",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_24": [
+      {
+        "id": "st-nm24-1",
+        "characterId": "balaao",
+        "time": "Cume do Peor · Visão do Futuro",
+        "image": "assets/media/nm_24/nm24_estrela_jaco_post.jpg",
+        "mediaHint": "Do alto do monte Peor ao crepúsculo, uma estrela brilhante resplandece sobre as tendas organizadas de Israel espalhadas como vales de jardins junto a um rio.",
+        "ref": "Nm 24.5–17 · ONBV",
+        "caption": "Como são belas as tuas tendas, ó Jacó! E lá adiante no tempo, vejo uma Estrela nascer de Israel!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_24": [
+      {
+        "id": "post-nm24-estrela-jaco",
+        "type": "image",
+        "characterId": "balaao",
+        "time": "Cume do Peor · Terceiro e Quarto Oráculos",
+        "ref": "Nm 24.1–25 · ONBV",
+        "badge": "Números 24 · Capítulo completo · Visão da Estrela",
+        "image": "assets/media/nm_24/nm24_estrela_jaco_post.jpg",
+        "mediaHint": "Panorama majestoso do cume do Peor: o acampamento de Israel resplandecendo em ordem abaixo enquanto uma estrela radiante brilha no céu azul profundo e Balaque se vira furioso.",
+        "featuredCharacters": [
+          "balaao",
+          "balaque"
+        ],
+        "likes": 902,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Desta vez nem recorri a presságios: olhei direto para as tribos acampadas em ordem e o Espírito de Deus veio sobre mim! Exclamei “Como são belas as tuas tendas, ó Jacó! Benditos os que te abençoarem!” "
+          },
+          {
+            "type": "mention",
+            "characterId": "balaque",
+            "value": "@balaque.moabe"
+          },
+          {
+            "type": "text",
+            "value": " explodiu em ira e me expulsou sem ouro — mas antes de partir anunciei a visão do futuro: "
+          },
+          {
+            "type": "term",
+            "key": "estrelaDeJaco",
+            "value": "“Uma estrela procederá de Jacó; um cetro se levantará de Israel”"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "nm-24-1-25",
+          "ref": "Números 24.1–25",
+          "book": "nm",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.24.NVI"
+        },
+        "contextNote": "Três tentativas de maldição transformaram-se em quatro bênçãos cada vez maiores — culminando na esperança messiânica da Estrela de Jacó.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm24-1",
+      "eraId": "nm_24",
+      "seriesTitle": "Números 24 · Uma Estrela Procederá de Jacó",
+      "nextLabel": "Próximo: Baal-Peor e o Zelo de Fineias",
+      "nextReelId": "reel-nm25-1",
+      "characterId": "balaao",
+      "videoAsset": "assets/media/nm_24/videos/nm24_estrela_reel.mp4",
+      "posterAsset": "assets/media/nm_24/nm24_estrela_jaco_post.jpg",
+      "mediaHint": "Céu crepuscular sobre as tendas iluminadas de Israel enquanto uma estrela dourada surge brilhando no horizonte.",
+      "durationLabel": "0:33",
+      "likes": 872,
+      "caption": "Nenhuma riqueza do palácio de Moabe pôde calar o que vi no horizonte: uma Estrela surgirá de Jacó e um Cetro se levantará de Israel!",
+      "subtitle": "“Uma estrela procederá de Jacó; um cetro se levantará de Israel.” — Nm 24.17",
+      "ref": "Nm 24.15–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

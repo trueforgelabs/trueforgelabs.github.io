@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo104": {
+      "word": "Ó Senhor, quantas são as suas obras",
+      "characterId": "criacao",
+      "question": "Por que tantos detalhes da natureza?",
+      "characterAnswer": "Porque cada criatura, da cegonha ao leão, depende de Deus. O salmista olha o mundo como uma casa cuidada pelo seu dono, cheia de sabedoria em cada canto.",
+      "appNote": "O Sl 104 segue a ordem da criação de Gn 1. Hb 1.7 cita 104.4. O texto lembra hinos egípcios ao sol, mas aqui é Deus quem governa o sol e a lua (104.19).",
+      "ref": "Sl 104 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_104",
+      "title": "Quantas São as Tuas Obras",
+      "ref": "Sl 104.1–35",
+      "state": "playable",
+      "description": "Um hino à criação. Deus se veste de luz, estende os céus, põe limites ao mar e faz brotar fontes nos vales. Ele dá erva ao gado, vinho e pão ao homem, árvores para as aves, rochas para os cabritos. Tudo espera nele o alimento, e o seu sopro renova a face da terra.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_104": [
+      {
+        "id": "st-sl104-1",
+        "characterId": "criacao",
+        "time": "A Criação em Festa",
+        "image": "assets/media/sl_104/sl104_salmo_104_post.jpg",
+        "mediaHint": "Uma paisagem cheia de vida: fontes descendo dos montes, cegonhas nos ciprestes, cabritos nas rochas, leões ao luar e navios no mar.",
+        "ref": "Sl 104.1–35 · ONBV",
+        "caption": "O salmista louva: Senhor, meu Deus, como o Senhor é grandioso!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_104": [
+      {
+        "id": "post-sl104-salmo-104",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "A Criação em Festa",
+        "ref": "Sl 104.1–35 · ONBV",
+        "badge": "Salmos 104 · Salmo · O Sopro que Renova",
+        "image": "assets/media/sl_104/sl104_salmo_104_post.jpg",
+        "mediaHint": "Uma paisagem cheia de vida: fontes descendo dos montes, cegonhas nos ciprestes, cabritos nas rochas, leões ao luar e navios no mar.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 948,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele faz brotar fontes nos vales e dá de beber aos animais. Ele dá o vinho que alegra o coração e o pão que dá força. "
+          },
+          {
+            "type": "term",
+            "key": "salmo104",
+            "value": "Ó Senhor, quantas são as suas obras"
+          },
+          {
+            "type": "text",
+            "value": "! Quando ele envia o seu sopro, a terra se enche de vida."
+          }
+        ],
+        "verse": {
+          "id": "sl-104-1-35",
+          "ref": "Salmos 104.1–35",
+          "book": "sl",
+          "chapter": 104,
+          "fromVerse": 1,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.104.NVI"
+        },
+        "contextNote": "O salmo termina com a primeira 'Aleluia' dos Salmos (Sl 104.35).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl104-1",
+      "eraId": "sl_104",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 105",
+      "nextReelId": "reel-sl105-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_104/videos/sl104_salmo_104_reel.mp4",
+      "posterAsset": "assets/media/sl_104/sl104_salmo_104_post.jpg",
+      "mediaHint": "Uma paisagem cheia de vida: fontes descendo dos montes, cegonhas nos ciprestes, cabritos nas rochas, leões ao luar e navios no mar.",
+      "durationLabel": "0:30",
+      "likes": 754,
+      "caption": "Quantas são as obras do Senhor! Tudo vive do seu sopro.",
+      "subtitle": "“Ó Senhor, quantas são as suas obras” — Sl 104.24",
+      "ref": "Sl 104.1–35 · ONBV",
+      "comments": []
+    }
+  ]
+}

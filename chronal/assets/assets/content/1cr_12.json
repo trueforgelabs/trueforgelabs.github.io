@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "conheciamOsTempos": {
+      "word": "conheciam bem os fatos daquele tempo",
+      "characterId": "davi",
+      "question": "O que significa dizer que os homens de Issacar conheciam os tempos?",
+      "characterAnswer": "Eles entendiam o que estava acontecendo e sabiam qual era o melhor caminho para Israel. Não vieram só com armas; vieram com discernimento.",
+      "appNote": "A lista de 1 Cr 12 mostra o apoio de todas as tribos a Davi. A festa em Hebrom durou três dias, com comida trazida até de Issacar, Zebulom e Naftali (1 Cr 12.39–40).",
+      "ref": "1 Cr 12.32 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_12",
+      "title": "Os Que Conheciam os Tempos",
+      "ref": "1 Cr 12.1–40",
+      "state": "playable",
+      "description": "Guerreiros de várias tribos se juntam a Davi em Ziclague, quando ele ainda fugia de Saul: arqueiros que atiravam com as duas mãos, gaditas rápidos como veados nas montanhas. O Espírito vem sobre Amasai, que declara lealdade a Davi. Milhares vão a Hebrom para fazê-lo rei, entre eles os chefes de Issacar, que conheciam os tempos.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_12": [
+      {
+        "id": "st-1cr12-1",
+        "characterId": "davi",
+        "time": "Ziclague e Hebrom · Exército Crescente",
+        "image": "assets/media/1cr_12/1cr12_exercito_de_deus_post.jpg",
+        "mediaHint": "Guerreiros de várias tribos chegando a Hebrom com arcos, lanças e escudos, enquanto Davi os recebe e carroças trazem pão, figos e vinho para a festa.",
+        "ref": "1 Cr 12.1–40 · ONBV",
+        "caption": "Em Ziclague, homens de Benjamim, de Gade, de Judá e de Manassés vieram até mim, um grupo após o outro."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_12": [
+      {
+        "id": "post-1cr12-exercito-de-deus",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Ziclague e Hebrom · Exército Crescente",
+        "ref": "1 Cr 12.1–40 · ONBV",
+        "badge": "1 Crônicas 12 · Hebrom · Todo Israel com Davi",
+        "image": "assets/media/1cr_12/1cr12_exercito_de_deus_post.jpg",
+        "mediaHint": "Guerreiros de várias tribos chegando a Hebrom com arcos, lanças e escudos, enquanto Davi os recebe e carroças trazem pão, figos e vinho para a festa.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando Amasai e os seus chegaram, eu perguntei se vinham em paz. O Espírito desceu sobre ele: nós somos seus, ó Davi! Dia a dia mais homens se juntavam a mim, até que tive um exército muito grande. Os chefes de Issacar "
+          },
+          {
+            "type": "term",
+            "key": "conheciamOsTempos",
+            "value": "conheciam bem os fatos daquele tempo"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1cr-12-1-40",
+          "ref": "1 Crônicas 12.1–40",
+          "book": "1cr",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.12.NVI"
+        },
+        "contextNote": "Todos os guerreiros vieram a Hebrom 'com o único objetivo de fazer Davi rei de Israel' (1 Cr 12.38).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr12-1",
+      "eraId": "1cr_12",
+      "seriesTitle": "1 Crônicas · O Reino de Davi",
+      "nextLabel": "Ir para 1 Cr 13",
+      "nextReelId": "reel-1cr13-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1cr_12/videos/1cr12_exercito_de_deus_reel.mp4",
+      "posterAsset": "assets/media/1cr_12/1cr12_exercito_de_deus_post.jpg",
+      "mediaHint": "Guerreiros de várias tribos chegando a Hebrom com arcos, lanças e escudos, enquanto Davi os recebe e carroças trazem pão, figos e vinho para a festa.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Dia a dia mais homens vinham a mim, até eu ter um grande exército: o exército de Deus.",
+      "subtitle": "“o exército de Deus” — 1 Cr 12.22",
+      "ref": "1 Cr 12.1–40 · ONBV",
+      "comments": []
+    }
+  ]
+}

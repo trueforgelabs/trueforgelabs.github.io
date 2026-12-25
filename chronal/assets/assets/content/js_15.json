@@ -1,0 +1,178 @@
+{
+  "characters": {
+    "otniel": {
+      "id": "otniel",
+      "name": "Otniel",
+      "handle": "@otniel.quenez",
+      "avatar": "assets/characters/otniel/avatar.jpg",
+      "sheetAsset": "assets/characters/otniel/sheet.jpg",
+      "status": "Conquistador de Quiriate-Sefer",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "js_15",
+      "bio": "Filho de Quenaz, parente valente de Calebe que tomou Quiriate-Sefer (Debir) e recebeu Acsa por esposa na herança de Judá.",
+      "lineage": "Filho de Quenaz · Tribo de Judá"
+    },
+    "acsa": {
+      "id": "acsa",
+      "name": "Acsa",
+      "handle": "@acsa.calebe",
+      "avatar": "assets/characters/acsa/avatar.jpg",
+      "sheetAsset": "assets/characters/acsa/sheet.jpg",
+      "status": "Filha de Calebe · Fontes do Neguebe",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "js_15",
+      "bio": "Filha ousada de Calebe que pediu ao pai não apenas terras áridas no sul, mas também as fontes superiores e inferiores de água para sua família florescer.",
+      "lineage": "Filha de Calebe · Esposa de Otniel · Tribo de Judá"
+    },
+    "quenaz": {
+      "id": "quenaz",
+      "name": "Quenaz",
+      "handle": "@quenaz.juda",
+      "avatar": "assets/characters/quenaz/avatar.jpg",
+      "sheetAsset": "assets/characters/quenaz/sheet.jpg",
+      "status": "Pai de Otniel · Js 15; Jz 3",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "js_15",
+      "bio": "Irmão mais novo de Calebe na tribo de Judá e pai de Otniel, o primeiro juiz de Israel.",
+      "lineage": "Pai de Otniel · Tribo de Judá (Js 15.17; Jz 3.9; 1 Cr 4.13)"
+    }
+  },
+  "terms": {
+    "fontesDeAgua": {
+      "word": "fontes de água",
+      "characterId": "acsa",
+      "question": "Por que você fez questão de ir pessoalmente falar com seu pai Calebe para pedir fontes de água?",
+      "characterAnswer": "Porque terra sem água no Neguebe não sustenta uma família! Eu conheço o coração generoso do meu pai — pedi com ousadia uma bênção completa, e ele não me deu só uma nascente, mas tanto as fontes de cima quanto as de baixo!",
+      "appNote": "O pedido sábio e corajoso de Acsa (Js 15.18–19) mostra iniciativa feminina na preservação da herança familiar em Judá, ecoando as filhas de Zelofeade.",
+      "ref": "Js 15.16–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_15",
+      "title": "A Herança de Judá, Otniel e Acsa",
+      "ref": "Js 15.1–63",
+      "state": "playable",
+      "description": "São traçadas as fronteiras da tribo de Judá. Calebe conquista Hebrom, Otniel toma Quiriate-Sefer (Debir) e se casa com Acsa, que pede ao pai fontes de água no Neguebe.",
+      "avatars": [
+        "acsa",
+        "otniel",
+        "calebe",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_15": [
+      {
+        "id": "st-js15-1",
+        "characterId": "acsa",
+        "time": "Hebrom e Neguebe · Território de Judá",
+        "image": "assets/media/js_15/js15_acsa_fontes_post.jpg",
+        "mediaHint": "Acsa descendo do jumento diante de seu pai Calebe em uma colina ensolarada do Neguebe, com Otniel ao lado e nascentes cristalinas brilhando no vale ao fundo.",
+        "ref": "Js 15.1–63 · ONBV",
+        "caption": "Meu pai deu a terra do sul para mim e Otniel depois da vitória em Quiriate-Sefer, mas eu não me contentei com terra seca! Desci do jumento e pedi uma bênção a mais: dá-me também fontes de água — e ele me deu as fontes superiores e as inferiores!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_15": [
+      {
+        "id": "post-js15-acsa-fontes",
+        "type": "image",
+        "characterId": "acsa",
+        "time": "Hebrom e Neguebe · Território de Judá",
+        "ref": "Js 15.1–63 · ONBV",
+        "badge": "Josué 15 · Herança de Judá · Fontes de Acsa",
+        "image": "assets/media/js_15/js15_acsa_fontes_post.jpg",
+        "mediaHint": "Acsa descendo do jumento diante de seu pai Calebe em uma colina ensolarada do Neguebe, com Otniel ao lado e nascentes cristalinas brilhando no vale ao fundo.",
+        "featuredCharacters": [
+          "acsa",
+          "otniel",
+          "calebe"
+        ],
+        "likes": 1075,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois que "
+          },
+          {
+            "type": "mention",
+            "characterId": "otniel",
+            "value": "@otniel.quenez"
+          },
+          {
+            "type": "text",
+            "value": " conquistou Quiriate-Sefer com bravura, fui até meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "calebe",
+            "value": "@calebe.juda"
+          },
+          {
+            "type": "text",
+            "value": " pedir uma bênção completa: além da terra do Neguebe, pedi "
+          },
+          {
+            "type": "term",
+            "key": "fontesDeAgua",
+            "value": "fontes de água"
+          },
+          {
+            "type": "text",
+            "value": " — e ele me concedeu as fontes superiores e inferiores!"
+          }
+        ],
+        "verse": {
+          "id": "js-15-1-63",
+          "ref": "Josué 15.1–63",
+          "book": "js",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 63,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.15.NVI"
+        },
+        "contextNote": "Josué 15 detalha o extenso território de Judá e apresenta Otniel, que mais tarde se tornaria o primeiro juiz de Israel.",
+        "comments": [
+          {
+            "characterId": "otniel",
+            "role": "Marido de Acsa",
+            "text": "Tomar Quiriate-Sefer foi grande honra, mas ter ao meu lado uma esposa com tanta sabedoria e coragem é bênção ainda maior!",
+            "replies": []
+          },
+          {
+            "characterId": "calebe",
+            "role": "Pai de Acsa",
+            "text": "Você puxou a coragem da família, minha filha! As fontes de cima e as de baixo são suas!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js15-1",
+      "eraId": "js_15",
+      "seriesTitle": "Herança em Canaã · Neguebe de Judá",
+      "nextLabel": "Ir para Js 16",
+      "nextReelId": "reel-js16-1",
+      "characterId": "acsa",
+      "videoAsset": "assets/media/js_15/videos/js15_acsa_fontes_reel.mp4",
+      "posterAsset": "assets/media/js_15/js15_acsa_fontes_post.jpg",
+      "mediaHint": "Acsa descendo do jumento diante de seu pai Calebe em uma colina ensolarada do Neguebe, com Otniel ao lado e nascentes cristalinas brilhando no vale ao fundo.",
+      "durationLabel": "0:32",
+      "likes": 1065,
+      "caption": "Terra seca sem água não floresce! Pedi ao meu pai com ousadia — e recebi tanto as fontes superiores quanto as inferiores!",
+      "subtitle": "“Dê-me também fontes de água! Então Calebe lhe deu as fontes superiores e as inferiores.” — Js 15.19",
+      "ref": "Js 15.1–63 · ONBV",
+      "comments": []
+    }
+  ]
+}

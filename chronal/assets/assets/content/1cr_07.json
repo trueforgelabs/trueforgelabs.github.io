@@ -1,0 +1,119 @@
+{
+  "characters": {},
+  "terms": {
+    "berias": {
+      "word": "Berias",
+      "characterId": "criacao",
+      "question": "Por que o filho de Efraim se chamou Berias?",
+      "characterAnswer": "Porque nasceu depois de uma desgraça na família, e o nome lembra essa dor. Mas a família não acabou ali: dela veio Josué, que levaria Israel à terra prometida.",
+      "appNote": "Berias soa como 'em desgraça' em hebraico (1 Cr 7.23). A linhagem de Efraim até Josué está em 1 Cr 7.25–27.",
+      "ref": "1 Cr 7.20–27 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_07",
+      "title": "O Luto de Efraim",
+      "ref": "1 Cr 7.1–40",
+      "state": "playable",
+      "description": "As genealogias de Issacar, Benjamim, Naftali, Manassés, Efraim e Aser. Os filhos de Efraim são mortos ao tentar tomar o gado de Gate; Efraim chora muitos dias e dá ao filho que nasce depois o nome de Berias. Da família de Efraim vem Josué, filho de Num.",
+      "avatars": [
+        "efraim",
+        "josue",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_07": [
+      {
+        "id": "st-1cr07-1",
+        "characterId": "criacao",
+        "time": "Montes de Efraim · Dias de Luto",
+        "image": "assets/media/1cr_07/1cr07_tribos_do_norte_post.jpg",
+        "mediaHint": "Efraim idoso sentado à porta de sua casa, de vestes rasgadas, consolado pelos irmãos, enquanto uma mulher segura um recém-nascido no colo.",
+        "ref": "1 Cr 7.1–40 · ONBV",
+        "caption": "Os filhos de Efraim desceram para tomar o gado de Gate e foram mortos. O pai chorou por muitos dias."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_07": [
+      {
+        "id": "post-1cr07-tribos-do-norte",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Montes de Efraim · Dias de Luto",
+        "ref": "1 Cr 7.1–40 · ONBV",
+        "badge": "1 Crônicas 7 · Tribos de Israel · Da Dor à Esperança",
+        "image": "assets/media/1cr_07/1cr07_tribos_do_norte_post.jpg",
+        "mediaHint": "Efraim idoso sentado à porta de sua casa, de vestes rasgadas, consolado pelos irmãos, enquanto uma mulher segura um recém-nascido no colo.",
+        "featuredCharacters": [
+          "efraim",
+          "josue"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "efraim",
+            "value": "@efraim"
+          },
+          {
+            "type": "text",
+            "value": " chorou durante muitos dias a morte dos filhos, e os irmãos vieram consolá-lo. Depois nasceu um menino, e ele o chamou "
+          },
+          {
+            "type": "term",
+            "key": "berias",
+            "value": "Berias"
+          },
+          {
+            "type": "text",
+            "value": ". Gerações depois, da mesma família nasceu "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": ", filho de Num."
+          }
+        ],
+        "verse": {
+          "id": "1cr-07-1-40",
+          "ref": "1 Crônicas 7.1–40",
+          "book": "1cr",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.7.NVI"
+        },
+        "contextNote": "Aser tinha 26 mil soldados registrados, homens escolhidos e valentes (1 Cr 7.40).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr07-1",
+      "eraId": "1cr_07",
+      "seriesTitle": "1 Crônicas · As Genealogias",
+      "nextLabel": "Ir para 1 Cr 8",
+      "nextReelId": "reel-1cr08-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1cr_07/videos/1cr07_tribos_do_norte_reel.mp4",
+      "posterAsset": "assets/media/1cr_07/1cr07_tribos_do_norte_post.jpg",
+      "mediaHint": "Efraim idoso sentado à porta de sua casa, de vestes rasgadas, consolado pelos irmãos, enquanto uma mulher segura um recém-nascido no colo.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Efraim chorou os filhos mortos. Da mesma família nasceu Josué.",
+      "subtitle": "“sabiam lutar muito bem” — 1 Cr 7.40",
+      "ref": "1 Cr 7.1–40 · ONBV",
+      "comments": []
+    }
+  ]
+}

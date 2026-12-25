@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias19": {
+      "word": "Vou quebrar esta cidade e seu povo em pedaços",
+      "characterId": "jeremias",
+      "question": "Qual a diferença entre o vaso do oleiro e o vaso quebrado?",
+      "characterAnswer": "O barro mole ainda pode ser refeito. O vaso já queimado e quebrado não tem conserto. Eu mostrei que o tempo de se moldar estava acabando.",
+      "appNote": "O vale de Hinom virou símbolo do juízo; em grego, Geena, palavra usada por Jesus para o inferno (Mt 10.28). 2 Rs 23.10 conta que Josias profanou Tofete para acabar com esses sacrifícios.",
+      "ref": "Jr 19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_19",
+      "title": "O Vaso Quebrado",
+      "ref": "Jr 19.1–15",
+      "state": "playable",
+      "description": "Deus manda Jeremias comprar um vaso de barro e levar anciãos e sacerdotes ao vale de Hinom, perto da porta do Oleiro. Ali o povo queimava os filhos em sacrifício. Jeremias quebra o vaso diante deles: assim Deus vai quebrar este povo e esta cidade, de um jeito que não se pode consertar.",
+      "avatars": [
+        "jeremias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_19": [
+      {
+        "id": "st-jr19-1",
+        "characterId": "jeremias",
+        "time": "No Vale de Hinom",
+        "image": "assets/media/jr_19/jr19_jeremias_19_post.jpg",
+        "mediaHint": "Jeremias erguendo um jarro de barro e quebrando-o no chão diante de anciãos assustados, num vale cheio de altares pagãos.",
+        "ref": "Jr 19.1–15 · ONBV",
+        "caption": "Eu quebrei o vaso diante dos anciãos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_19": [
+      {
+        "id": "post-jr19-jeremias-19",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "No Vale de Hinom",
+        "ref": "Jr 19.1–15 · ONBV",
+        "badge": "Jeremias 19 · Vale de Hinom · Sem Conserto",
+        "image": "assets/media/jr_19/jr19_jeremias_19_post.jpg",
+        "mediaHint": "Jeremias erguendo um jarro de barro e quebrando-o no chão diante de anciãos assustados, num vale cheio de altares pagãos.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu levei os anciãos ao vale onde queimavam crianças. Quebrei o vaso e disse a palavra do Senhor: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias19",
+            "value": "Vou quebrar esta cidade e seu povo em pedaços"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jr-19-1-15",
+          "ref": "Jeremias 19.1–15",
+          "book": "jr",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.19.NVI"
+        },
+        "contextNote": "A porta do Oleiro (19.2) ficava perto de onde se jogavam cacos de cerâmica.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr19-1",
+      "eraId": "jr_19",
+      "seriesTitle": "Jeremias · Sinais e Lamentos",
+      "nextLabel": "Ir para Jr 20",
+      "nextReelId": "reel-jr20-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_19/videos/jr19_jeremias_19_reel.mp4",
+      "posterAsset": "assets/media/jr_19/jr19_jeremias_19_post.jpg",
+      "mediaHint": "Jeremias erguendo um jarro de barro e quebrando-o no chão diante de anciãos assustados, num vale cheio de altares pagãos.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "Eu quebrei o vaso: assim Deus vai quebrar a cidade.",
+      "subtitle": "“Vou quebrar esta cidade e seu povo em pedaços” — Jr 19.11",
+      "ref": "Jr 19.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

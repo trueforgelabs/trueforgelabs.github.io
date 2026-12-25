@@ -1,0 +1,236 @@
+{
+  "characters": {
+    "uri": {
+      "id": "uri",
+      "name": "Uri",
+      "handle": "@uri.juda",
+      "avatar": "assets/characters/uri/avatar.jpg",
+      "sheetAsset": "assets/characters/uri/sheet.jpg",
+      "status": "Tribo de Judá · Êx 31.2",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "ex_31",
+      "bio": "Filho de Hur e pai de Bezalel, da tribo de Judá, ligando o companheiro de Moisés ao mestre artesão do Tabernáculo.",
+      "lineage": "Filho de Hur · Pai de Bezalel · Tribo de Judá (Êx 31.2)"
+    },
+    "bezalel": {
+      "id": "bezalel",
+      "name": "Bezalel",
+      "handle": "@bezalel.artesao",
+      "avatar": "assets/characters/bezalel/avatar.jpg",
+      "sheetAsset": "assets/characters/bezalel/sheet.jpg",
+      "status": "Mestre artesão · Êx 31; 35–39",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_31",
+      "bio": "Filho de Uri e neto de Hur, da tribo de Judá. Cheio do Espírito de Deus com sabedoria, entendimento e habilidade artística — chamado para transformar ouro, madeira, pedras e tecidos no Tabernáculo sagrado.",
+      "lineage": "Filho de Uri · Neto de Hur · Tribo de Judá (Êx 31.2–5; 35.30–38.22)"
+    },
+    "aoliabe": {
+      "id": "aoliabe",
+      "name": "Aoliabe",
+      "handle": "@aoliabe.artesao",
+      "avatar": "assets/characters/aoliabe/avatar.jpg",
+      "sheetAsset": "assets/characters/aoliabe/sheet.jpg",
+      "status": "Tecelão e gravador · Êx 31; 35–38",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_31",
+      "bio": "Filho de Aisamaque, da tribo de Dã. Parceiro criativo escolhido por Deus ao lado de Bezalel, mestre em bordado, tecelagem artística e gravação, além de professor que capacitou toda a equipe de artesãos.",
+      "lineage": "Filho de Aisamaque · Tribo de Dã (Êx 31.6; 35.34; 38.23)"
+    },
+    "aisamaque": {
+      "id": "aisamaque",
+      "name": "Aisamaque",
+      "handle": "@aisamaque.da",
+      "avatar": "assets/characters/aisamaque/avatar.jpg",
+      "sheetAsset": "assets/characters/aisamaque/sheet.jpg",
+      "status": "Pai de Aoliabe · Êx 31",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_31",
+      "bio": "Homem da tribo de Dã e pai de Aoliabe, o artesão escolhido por Deus para auxiliar Bezalel na obra do tabernáculo.",
+      "lineage": "Pai de Aoliabe · Tribo de Dã (Êx 31.6; 35.34; 38.23)"
+    }
+  },
+  "terms": {
+    "espiritoParaArte": {
+      "word": "cheio do Espírito de Deus, com sabedoria, inteligência e habilidade artística",
+      "characterId": "bezalel",
+      "question": "Bezalel é mesmo a primeira pessoa na Bíblia chamada de “cheia do Espírito de Deus”?",
+      "characterAnswer": "Sim! Não fui chamado como profeta nem guerreiro, mas como artista, ourives, carpinteiro e lapidador! Deus encheu meu coração com o seu Espírito para criar beleza, excelência técnica e formar uma equipe inteira com Aoliabe!",
+      "appNote": "A parceria entre Bezalel (da grande tribo de Judá) e Aoliabe (da pequena tribo de Dã) simboliza que toda a comunidade — grandes e pequenos — participa com seus dons na obra de Deus!",
+      "ref": "Êx 31.1–11 · ONBV"
+    },
+    "dedoDeDeusTabuas": {
+      "word": "duas tábuas de pedra escritas pelo dedo de Deus",
+      "characterId": "moises",
+      "question": "Qual o significado de Deus encerrar os 40 dias no Sinai reforçando o Sábado e entregando as duas tábuas?",
+      "characterAnswer": "Antes de começar a construção do Tabernáculo, Deus deixou claro: nem a obra mais sagrada do mundo tem permissão de atropelar o descanso do sábado! E então colocou em minhas mãos as duas tábuas de pedra do Testemunho gravadas pelo próprio dedo de Deus!",
+      "appNote": "No próximo capítulo (Êx 32), o contraste será chocante: enquanto Deus entregava as tábuas no topo do monte, o povo lá embaixo fundia um bezerro de ouro!",
+      "ref": "Êx 31.12–18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_31",
+      "title": "Bezalel e Aoliabe · O Sábado e as Duas Tábuas",
+      "ref": "Êx 31.1–18",
+      "state": "playable",
+      "description": "Deus chama pelo nome os artesãos Bezalel e Aoliabe cheios do Espírito de Deus, reafirma o sábado como sinal da aliança e entrega a Moisés as duas tábuas escritas pelo dedo de Deus.",
+      "avatars": [
+        "bezalel",
+        "aoliabe",
+        "moises",
+        "hur"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_31": [
+      {
+        "id": "st-ex31-1",
+        "characterId": "bezalel",
+        "time": "Oficina do deserto · Vocação artística",
+        "image": "assets/media/ex_31/ex31_bezalel_aoliabe_post.jpg",
+        "mediaHint": "Oficina luminosa de tendas no Sinai: Bezalel e Aoliabe (aparências canônicas) examinando projetos, fios dourados, pedras preciosas e madeira de acácia com entusiasmo e excelência criativa.",
+        "ref": "Êx 31.1–11 · ONBV",
+        "caption": "Deus nos chamou pelo nome e nos encheu do seu Espírito para criar em ouro, prata, bronze, pedras, madeira e tecidos a casa portátil do Senhor!"
+      },
+      {
+        "id": "st-ex31-2",
+        "characterId": "moises",
+        "time": "Fim dos 40 dias no Sinai · Duas tábuas",
+        "image": "assets/media/ex_31/ex31_duas_tabuas_post.jpg",
+        "mediaHint": "Topo luminoso do Monte Sinai após 40 dias: Moisés (aparência canônica) recebendo com reverência solene as duas tábuas de pedra gravadas em brilho dourado pelo dedo de Deus.",
+        "ref": "Êx 31.12–18 · ONBV",
+        "caption": "Encerrados os quarenta dias no monte, recebi em minhas mãos as duas tábuas de pedra do Testemunho escritas pelo próprio dedo de Deus — sem imaginar o que encontraria lá embaixo!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_31": [
+      {
+        "id": "post-ex31-chamado-artesaos",
+        "type": "image",
+        "characterId": "bezalel",
+        "time": "Sinai · O Espírito na arte e no ofício",
+        "ref": "Êx 31.1–11 · ONBV",
+        "badge": "Êxodo 31 · Parte 1/2 · Bezalel e Aoliabe",
+        "image": "assets/media/ex_31/ex31_bezalel_aoliabe_post.jpg",
+        "mediaHint": "Bezalel (aparência canônica, com ferramentas de ourives e carpintaria fina) e Aoliabe (aparência canônica, com tecidos azuis, púrpura e carmesim) planejando o Tabernáculo sob a luz dourada do Sinai.",
+        "featuredCharacters": [
+          "bezalel",
+          "aoliabe",
+          "hur",
+          "moises"
+        ],
+        "likes": 864,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Neto de "
+          },
+          {
+            "type": "mention",
+            "characterId": "hur",
+            "value": "@hur"
+          },
+          {
+            "type": "text",
+            "value": ", nunca imaginei que Deus chamaria um artesão pelo nome no alto do Sinai! O Senhor me encheu — "
+          },
+          {
+            "type": "term",
+            "key": "espiritoParaArte",
+            "value": "cheio do Espírito de Deus, com sabedoria, inteligência e habilidade artística"
+          },
+          {
+            "type": "text",
+            "value": " — e colocou ao meu lado "
+          },
+          {
+            "type": "mention",
+            "characterId": "aoliabe",
+            "value": "@aoliabe.artesao"
+          },
+          {
+            "type": "text",
+            "value": " e dezenas de artesãos habilidosos para dar vida a todo o projeto do Tabernáculo!"
+          }
+        ],
+        "verse": {
+          "id": "ex-31-1-11",
+          "ref": "Êxodo 31.1–11",
+          "book": "ex",
+          "chapter": 31,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.31.NVI"
+        },
+        "contextNote": "O trabalho manual, o design, a arquitetura e a beleza são abençoados pelo Espírito de Deus — assim como o Criador moldou o universo em Gênesis 1 com ordem e beleza!",
+        "comments": []
+      },
+      {
+        "id": "post-ex31-sabado-tabuas",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Cume do Sinai · Sinal da Aliança",
+        "ref": "Êx 31.12–18 · ONBV",
+        "badge": "Êxodo 31 · Parte 2/2 · O Sábado e as Tábuas",
+        "image": "assets/media/ex_31/ex31_duas_tabuas_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) segurando com admiração solene as duas tábuas de pedra gravadas pelo dedo de Deus no alto do Sinai envolto em luz celeste.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 920,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes de descer do monte, o Senhor selou o sábado como sinal perpétuo entre Ele e Israel — lembrando que nem a construção do próprio santuário está acima do descanso em Deus! E então colocou em minhas mãos as "
+          },
+          {
+            "type": "term",
+            "key": "dedoDeDeusTabuas",
+            "value": "duas tábuas de pedra escritas pelo dedo de Deus"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ex-31-12-18",
+          "ref": "Êxodo 31.12–18",
+          "book": "ex",
+          "chapter": 31,
+          "fromVerse": 12,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.31.NVI"
+        },
+        "contextNote": "Repare na frase poética de Êxodo 31.17: Deus “descansou e tomou alento” — convidando um povo ex-escravo a descobrir que sua identidade não é o que produz, mas ser amado e santificado pelo Criador!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex31-1",
+      "eraId": "ex_31",
+      "seriesTitle": "Bezalel e as Tábuas · Arte Cheia do Espírito",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex31-1",
+      "characterId": "bezalel",
+      "videoAsset": "assets/media/ex_31/videos/ex31_bezalel_aoliabe.mp4",
+      "posterAsset": "assets/media/ex_31/ex31_bezalel_aoliabe_post.jpg",
+      "mediaHint": "Vídeo animado: ferramentas douradas, fios azuis e púrpura nas mãos de Bezalel e Aoliabe seguidos por Moisés recebendo as duas tábuas no topo do Sinai.",
+      "durationLabel": "0:12",
+      "likes": 810,
+      "caption": "O Espírito de Deus me encheu de sabedoria junto com Aoliabe para a arte sagrada, enquanto Moisés recebe as duas tábuas escritas pelo dedo de Deus.",
+      "subtitle": "“Eu o enchi do Espírito de Deus, com sabedoria e habilidade artística.” — Êx 31.3",
+      "ref": "Êx 31.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

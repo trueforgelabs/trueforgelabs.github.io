@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "lucas8": {
+      "word": "Apenas confie em mim",
+      "characterId": "jairo",
+      "question": "Por que Jesus mandou guardar segredo?",
+      "characterAnswer": "Eu não sei todas as razões. Eu sei que ele não buscava fama. Ele mandou dar comida à menina e insistiu que não contássemos a ninguém o que tinha acontecido.",
+      "appNote": "Lucas conta que algumas mulheres sustentavam Jesus com os próprios recursos, entre elas Joana, esposa de Cuza, administrador do rei Herodes (8.3).",
+      "ref": "Lc 8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_08",
+      "title": "Menina, Levante-se",
+      "ref": "Lc 8.1–56",
+      "state": "playable",
+      "description": "Algumas mulheres seguem Jesus e sustentam o grupo com os próprios bens, entre elas Maria Madalena e Joana. Ele conta a parábola da semente, acalma a tempestade e liberta o geraseno. Jairo, líder da sinagoga, pede pela única filha de doze anos. No caminho, uma mulher que sofria havia doze anos toca no manto dele. Chega a notícia da morte, mas Jesus diz: não tenha medo, e levanta a menina.",
+      "avatars": [
+        "jairo",
+        "jesus",
+        "maria_madalena"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_08": [
+      {
+        "id": "st-lc08-1",
+        "characterId": "jairo",
+        "time": "Na Casa de Jairo",
+        "image": "assets/media/lc_08/lc08_lucas_8_post.jpg",
+        "mediaHint": "Um quarto simples com uma menina de doze anos ficando de pé, os pais espantados e Jesus segurando a mão dela.",
+        "ref": "Lc 8.1–56 · ONBV",
+        "caption": "Eu vi a minha única filha ficar de pé."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_08": [
+      {
+        "id": "post-lc08-lucas-8",
+        "type": "image",
+        "characterId": "jairo",
+        "time": "Na Casa de Jairo",
+        "ref": "Lc 8.1–56 · ONBV",
+        "badge": "Lucas 8 · Galileia · A Única Filha",
+        "image": "assets/media/lc_08/lc08_lucas_8_post.jpg",
+        "mediaHint": "Um quarto simples com uma menina de doze anos ficando de pé, os pais espantados e Jesus segurando a mão dela.",
+        "featuredCharacters": [
+          "jairo"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ela era a minha única filha, de doze anos. Quando disseram que tinha morrido, ele me disse: Não tenha medo! "
+          },
+          {
+            "type": "term",
+            "key": "lucas8",
+            "value": "Apenas confie em mim"
+          }
+        ],
+        "verse": {
+          "id": "lc-08-1-56",
+          "ref": "Lucas 8.1–56",
+          "book": "lc",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 56,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.8.NVI"
+        },
+        "contextNote": "A mulher curada sofria havia doze anos, a mesma idade da filha de Jairo (8.42–43).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc08-1",
+      "eraId": "lc_08",
+      "seriesTitle": "Lucas · Na Galileia",
+      "nextLabel": "Ir para Lc 9",
+      "nextReelId": "reel-lc09-1",
+      "characterId": "jairo",
+      "videoAsset": "assets/media/lc_08/videos/lc08_lucas_8_reel.mp4",
+      "posterAsset": "assets/media/lc_08/lc08_lucas_8_post.jpg",
+      "mediaHint": "Um quarto simples com uma menina de doze anos ficando de pé, os pais espantados e Jesus segurando a mão dela.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Eu ouvi: Menina, levante-se!",
+      "subtitle": "“a sua fé curou você! Vá em paz” — Lc 8.48",
+      "ref": "Lc 8.1–56 · ONBV",
+      "comments": []
+    }
+  ]
+}

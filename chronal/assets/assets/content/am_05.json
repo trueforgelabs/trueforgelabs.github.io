@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "amos5": {
+      "word": "O que eu quero ver é a justiça correndo como um rio",
+      "characterId": "amos",
+      "question": "Deus não gostava de culto?",
+      "characterAnswer": "Gostava de culto verdadeiro. Eu vi gente cantar no templo e roubar no tribunal. Deus não quer música que cubra a injustiça; quer justiça que corra sem parar.",
+      "appNote": "Estêvão cita 5.25–27 no seu discurso em At 7.42–43. A porta da cidade (5.12, 15) era o lugar dos tribunais.",
+      "ref": "Am 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "am_05",
+      "title": "Que a Justiça Corra",
+      "ref": "Am 5.1–27",
+      "state": "playable",
+      "description": "Amós canta um lamento pela virgem Israel caída. Deus chama: busquem-me e vivam; não busquem Betel, Gilgal nem Berseba. Ele criou as Plêiades e o Órion. Odeiem o mal, amem o bem. O dia do Senhor será trevas, e não luz. Deus odeia as festas e os cânticos deles: o que ele quer é a justiça correndo como um rio.",
+      "avatars": [
+        "amos"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "am_05": [
+      {
+        "id": "st-am05-1",
+        "characterId": "amos",
+        "time": "Junto à Porta da Cidade",
+        "image": "assets/media/am_05/am05_amos_5_post.jpg",
+        "mediaHint": "Um rio largo correndo forte por um vale seco, enquanto ao fundo um altar de festa fica vazio.",
+        "ref": "Am 5.1–27 · ONBV",
+        "caption": "Eu disse que Deus queria justiça, não festas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "am_05": [
+      {
+        "id": "post-am05-amos-5",
+        "type": "image",
+        "characterId": "amos",
+        "time": "Junto à Porta da Cidade",
+        "ref": "Am 5.1–27 · ONBV",
+        "badge": "Amós 5 · Israel · O Rio que Não Para",
+        "image": "assets/media/am_05/am05_amos_5_post.jpg",
+        "mediaHint": "Um rio largo correndo forte por um vale seco, enquanto ao fundo um altar de festa fica vazio.",
+        "featuredCharacters": [
+          "amos"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles cantavam alto nas festas. Eu ouvi Deus dizer que estava cansado das canções. "
+          },
+          {
+            "type": "term",
+            "key": "amos5",
+            "value": "O que eu quero ver é a justiça correndo como um rio"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "am-05-1-27",
+          "ref": "Amós 5.1–27",
+          "book": "am",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/AMO.5.NVI"
+        },
+        "contextNote": "5.4 resume o livro: busquem a Deus e vivam.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-am05-1",
+      "eraId": "am_05",
+      "seriesTitle": "Amós · Que a Justiça Corra",
+      "nextLabel": "Ir para Am 6",
+      "nextReelId": "reel-am06-1",
+      "characterId": "amos",
+      "videoAsset": "assets/media/am_05/videos/am05_amos_5_reel.mp4",
+      "posterAsset": "assets/media/am_05/am05_amos_5_post.jpg",
+      "mediaHint": "Um rio largo correndo forte por um vale seco, enquanto ao fundo um altar de festa fica vazio.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu disse: Deus quer ver a justiça correndo como um rio.",
+      "subtitle": "“O que eu quero ver é a justiça correndo como um rio” — Am 5.24",
+      "ref": "Am 5.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

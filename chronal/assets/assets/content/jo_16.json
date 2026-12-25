@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "testemunhaNosCeus": {
+      "word": "a minha testemunha está nos céus",
+      "characterId": "jo",
+      "question": "Quem seria essa testemunha nos céus?",
+      "characterAnswer": "Eu não sabia explicar. Só sabia que, se nenhum homem me defendia, alguém no céu conhecia a verdade sobre mim. Eu me agarrei a isso.",
+      "appNote": "De um árbitro inexistente (Jó 9.33) Jó passa a uma testemunha nos céus (16.19) e, logo depois, ao Redentor que vive (19.25). Cf. 1 Jo 2.1: 'existe alguém para interceder por vocês diante do Pai'.",
+      "ref": "Jó 16.2–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_16",
+      "title": "Minha Testemunha Está nos Céus",
+      "ref": "Jó 16.1–22",
+      "state": "playable",
+      "description": "Jó chama os amigos de consoladores que só aumentam o sofrimento. Ele se sente atacado por Deus e pelas pessoas. Mas, mesmo assim, declara que tem uma testemunha nos céus e um advogado nas alturas, enquanto derrama lágrimas diante de Deus.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_16": [
+      {
+        "id": "st-jo16-1",
+        "characterId": "jo",
+        "time": "Segunda Rodada · Jó Responde",
+        "image": "assets/media/jo_16/jo16_testemunha_nos_ceus_post.jpg",
+        "mediaHint": "Jó com o rosto vermelho de choro erguendo os olhos para o céu aberto, onde a luz rompe as nuvens.",
+        "ref": "Jó 16.1–22 · ONBV",
+        "caption": "Eu também poderia falar como vocês, se estivessem no meu lugar. Mas eu os animaria com palavras."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_16": [
+      {
+        "id": "post-jo16-testemunha-nos-ceus",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Segunda Rodada · Jó Responde",
+        "ref": "Jó 16.1–22 · ONBV",
+        "badge": "Jó 16 · Uz · Um Advogado nas Alturas",
+        "image": "assets/media/jo_16/jo16_testemunha_nos_ceus_post.jpg",
+        "mediaHint": "Jó com o rosto vermelho de choro erguendo os olhos para o céu aberto, onde a luz rompe as nuvens.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Que espécie de amigos são vocês? Querem me consolar ou me acusar? Meu rosto está vermelho de chorar. Mas vocês fiquem sabendo que "
+          },
+          {
+            "type": "term",
+            "key": "testemunhaNosCeus",
+            "value": "a minha testemunha está nos céus"
+          },
+          {
+            "type": "text",
+            "value": "; o meu advogado está nas alturas. Vocês zombam de mim enquanto eu derramo lágrimas diante de Deus."
+          }
+        ],
+        "verse": {
+          "id": "jo-16-1-22",
+          "ref": "Jó 16.1–22",
+          "book": "jo",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.16.NVI"
+        },
+        "contextNote": "Jó continua a falar com Deus, mesmo se sentindo atacado por ele (Jó 16.12–17).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo16-1",
+      "eraId": "jo_16",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 17",
+      "nextReelId": "reel-jo17-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_16/videos/jo16_testemunha_nos_ceus_reel.mp4",
+      "posterAsset": "assets/media/jo_16/jo16_testemunha_nos_ceus_post.jpg",
+      "mediaHint": "Jó com o rosto vermelho de choro erguendo os olhos para o céu aberto, onde a luz rompe as nuvens.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Ninguém me defende na terra, mas a minha testemunha está nos céus.",
+      "subtitle": "“a minha testemunha está nos céus” — Jó 16.19",
+      "ref": "Jó 16.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

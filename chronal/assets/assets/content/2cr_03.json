@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jaquimEBoaz": {
+      "word": "duas colunas, Jaquim e Boaz",
+      "characterId": "salomao",
+      "question": "O que significam os nomes das colunas?",
+      "characterAnswer": "Jaquim lembra 'ele firma', e Boaz, 'nele está a força'. Quem entrava no templo passava entre duas lembranças: é o Senhor quem firma e quem dá força.",
+      "appNote": "Moriá é o monte onde Abraão levou Isaque (Gn 22.2). A eira de Araúna foi comprada por Davi (1 Cr 21.22–26). Relato paralelo em 1 Rs 6–7.",
+      "ref": "2 Cr 3.1, 15–17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_03",
+      "title": "No Monte Moriá",
+      "ref": "2 Cr 3.1–17",
+      "state": "playable",
+      "description": "Salomão começa a construir o templo em Jerusalém, no monte Moriá, onde o Senhor apareceu a Davi, na eira de Araúna. O santuário é revestido de ouro puro, com querubins de ouro no Lugar Santíssimo, um véu de linho azul, púrpura e vermelho, e duas colunas chamadas Jaquim e Boaz.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_03": [
+      {
+        "id": "st-2cr03-1",
+        "characterId": "salomao",
+        "time": "Monte Moriá · Início da Construção",
+        "image": "assets/media/2cr_03/2cr03_monte_moria_post.jpg",
+        "mediaHint": "Pedreiros erguendo as paredes do templo no alto do monte Moriá, com o rei Salomão observando ao lado de duas grandes colunas de bronze ainda sendo levantadas.",
+        "ref": "2 Cr 3.1–17 · ONBV",
+        "caption": "Comecei a obra no segundo mês do quarto ano do meu reinado, no lugar que meu pai tinha escolhido."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_03": [
+      {
+        "id": "post-2cr03-monte-moria",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Monte Moriá · Início da Construção",
+        "ref": "2 Cr 3.1–17 · ONBV",
+        "badge": "2 Crônicas 3 · Moriá · O Lugar Escolhido",
+        "image": "assets/media/2cr_03/2cr03_monte_moria_post.jpg",
+        "mediaHint": "Pedreiros erguendo as paredes do templo no alto do monte Moriá, com o rei Salomão observando ao lado de duas grandes colunas de bronze ainda sendo levantadas.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Construí o templo no alto do monte Moriá, na antiga eira de Araúna, o jebuseu, onde o Senhor apareceu a meu pai. Revesti o Lugar Santíssimo de ouro puro e coloquei ali dois querubins de asas abertas. Diante do templo, ergui "
+          },
+          {
+            "type": "term",
+            "key": "jaquimEBoaz",
+            "value": "duas colunas, Jaquim e Boaz"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2cr-03-1-17",
+          "ref": "2 Crônicas 3.1–17",
+          "book": "2cr",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.3.NVI"
+        },
+        "contextNote": "O monte do sacrifício de Isaque, o altar de Davi e o templo de Salomão ficam no mesmo lugar (Gn 22; 1 Cr 21–22; 2 Cr 3.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr03-1",
+      "eraId": "2cr_03",
+      "seriesTitle": "2 Crônicas · O Templo de Salomão",
+      "nextLabel": "Ir para 2 Cr 4",
+      "nextReelId": "reel-2cr04-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/2cr_03/videos/2cr03_monte_moria_reel.mp4",
+      "posterAsset": "assets/media/2cr_03/2cr03_monte_moria_post.jpg",
+      "mediaHint": "Pedreiros erguendo as paredes do templo no alto do monte Moriá, com o rei Salomão observando ao lado de duas grandes colunas de bronze ainda sendo levantadas.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "No monte onde Abraão levou Isaque, comecei a construir a casa do Senhor.",
+      "subtitle": "“no alto do monte Moriá” — 2 Cr 3.1",
+      "ref": "2 Cr 3.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

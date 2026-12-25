@@ -1,0 +1,129 @@
+{
+  "characters": {
+    "joel": {
+      "id": "joel",
+      "name": "Joel",
+      "handle": "@profeta.joel",
+      "avatar": "assets/characters/joel/avatar.jpg",
+      "sheetAsset": "assets/characters/joel/sheet.jpg",
+      "status": "Rasguem o coração, não as roupas",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jl_01",
+      "bio": "Filho de Petuel, profeta em Judá. Vi os gafanhotos acabarem com tudo e chamei o povo ao jejum no templo. Anunciei o dia do Senhor e a promessa de que Deus derramaria o seu Espírito sobre todos.",
+      "lineage": "Filho de Petuel · Profeta em Judá"
+    },
+    "petuel": {
+      "id": "petuel",
+      "name": "Petuel",
+      "handle": "@petuel.juda",
+      "avatar": "assets/characters/petuel/avatar.jpg",
+      "sheetAsset": "assets/characters/petuel/sheet.jpg",
+      "status": "Pai do profeta Joel · Jl 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jl_01",
+      "bio": "Pai do profeta Joel, que anunciou o Dia do Senhor e o derramamento do Espírito sobre toda a humanidade.",
+      "lineage": "Pai do profeta Joel (Jl 1.1)"
+    }
+  },
+  "terms": {
+    "joel1": {
+      "word": "Está chegando o dia do Senhor",
+      "characterId": "joel",
+      "question": "Por que contar isso aos filhos?",
+      "characterAnswer": "Porque uma desgraça assim não podia ser esquecida. Eu queria que cada geração lembrasse que, quando tudo acaba, é hora de clamar ao Senhor.",
+      "appNote": "Joel não data a sua mensagem; muitos a situam antes ou depois do exílio. A praga lembra a oitava praga do Egito (Êx 10.12–15). Ap 9.3–11 usa a imagem dos gafanhotos.",
+      "ref": "Jl 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jl_01",
+      "title": "Os Gafanhotos",
+      "ref": "Jl 1.1–20",
+      "state": "playable",
+      "description": "O Senhor fala a Joel, filho de Petuel. Uma praga de gafanhotos vem em ondas: o cortador, o migrador, o saltador e o devorador, e nada sobra. As vinhas e as figueiras secam, as ofertas do templo acabam e o gado muge de fome. Joel chama os sacerdotes ao pano de saco e o povo a um jejum, porque o dia do Senhor está chegando.",
+      "avatars": [
+        "joel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jl_01": [
+      {
+        "id": "st-jl01-1",
+        "characterId": "joel",
+        "time": "Nos Campos de Judá",
+        "image": "assets/media/jl_01/jl01_joel_1_post.jpg",
+        "mediaHint": "Uma nuvem escura de gafanhotos cobrindo vinhas e figueiras de Judá, enquanto um agricultor olha os galhos descascados.",
+        "ref": "Jl 1.1–20 · ONBV",
+        "caption": "Eu vi os gafanhotos comerem tudo o que restava."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jl_01": [
+      {
+        "id": "post-jl01-joel-1",
+        "type": "image",
+        "characterId": "joel",
+        "time": "Nos Campos de Judá",
+        "ref": "Jl 1.1–20 · ONBV",
+        "badge": "Joel 1 · Judá · A Terra que Chora",
+        "image": "assets/media/jl_01/jl01_joel_1_post.jpg",
+        "mediaHint": "Uma nuvem escura de gafanhotos cobrindo vinhas e figueiras de Judá, enquanto um agricultor olha os galhos descascados.",
+        "featuredCharacters": [
+          "joel"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Primeiro veio um enxame, depois outro e mais outro. Eu chamei os sacerdotes para o jejum e avisei: "
+          },
+          {
+            "type": "term",
+            "key": "joel1",
+            "value": "Está chegando o dia do Senhor"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jl-01-1-20",
+          "ref": "Joel 1.1–20",
+          "book": "jl",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOL.1.NVI"
+        },
+        "contextNote": "O dia do Senhor é o tema central do livro, que aparece em 1.15, 2.1, 2.11, 2.31 e 3.14.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jl01-1",
+      "eraId": "jl_01",
+      "seriesTitle": "Joel · O Dia do Senhor",
+      "nextLabel": "Ir para Jl 2",
+      "nextReelId": "reel-jl02-1",
+      "characterId": "joel",
+      "videoAsset": "assets/media/jl_01/videos/jl01_joel_1_reel.mp4",
+      "posterAsset": "assets/media/jl_01/jl01_joel_1_post.jpg",
+      "mediaHint": "Uma nuvem escura de gafanhotos cobrindo vinhas e figueiras de Judá, enquanto um agricultor olha os galhos descascados.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu avisei: está chegando o dia do Senhor.",
+      "subtitle": "“Está chegando o dia do Senhor” — Jl 1.15",
+      "ref": "Jl 1.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "characters": {
+    "hazael": {
+      "id": "hazael",
+      "name": "Hazael",
+      "handle": "@hazael.damasco",
+      "avatar": "assets/characters/hazael/avatar.jpg",
+      "sheetAsset": "assets/characters/hazael/sheet.jpg",
+      "status": "Rei da Síria",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2rs_08",
+      "bio": "Oficial de Ben-Hadade, rei da Síria. Levei quarenta camelos de presentes ao profeta Eliseu em Damasco, e ele chorou ao olhar para mim. No dia seguinte, eu era rei da Síria.",
+      "lineage": "Damasco · Rei da Síria"
+    }
+  },
+  "terms": {
+    "hazaelRei": {
+      "word": "que ele se tornaria o rei da Síria",
+      "characterId": "eliseu",
+      "question": "Por que você chorou ao ver Hazael?",
+      "characterAnswer": "Porque o Senhor me mostrou o sofrimento que viria sobre Israel pelas mãos dele. Um profeta não se alegra com o juízo que anuncia. Eu vi o futuro e chorei pelo meu povo.",
+      "appNote": "O Senhor tinha mandado Elias ungir Hazael rei da Síria (1 Rs 19.15). No dia seguinte à visita, Hazael sufoca Ben-Hadade com um cobertor molhado (2 Rs 8.15). Uma inscrição assíria chama Hazael de 'filho de ninguém', isto é, um usurpador.",
+      "ref": "2 Rs 8.7–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_08",
+      "title": "Eliseu Chora diante de Hazael",
+      "ref": "2 Rs 8.1–29",
+      "state": "playable",
+      "description": "A sunamita volta de sete anos na terra dos filisteus e pede ao rei sua casa e seu campo justamente quando Geazi conta o milagre do filho dela. Em Damasco, o rei Ben-Hadade adoece e manda Hazael consultar Eliseu. O profeta chora: Hazael será rei e fará grande mal a Israel. No dia seguinte, Hazael sufoca Ben-Hadade e toma o trono. Em Judá, Jeorão e Acazias andam no caminho da casa de Acabe.",
+      "avatars": [
+        "eliseu",
+        "hazael",
+        "sunamita",
+        "geazi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_08": [
+      {
+        "id": "st-2rs08-1",
+        "characterId": "eliseu",
+        "time": "Damasco · Quarenta Camelos",
+        "image": "assets/media/2rs_08/2rs08_hazael_damasco_post.jpg",
+        "mediaHint": "Eliseu chorando, de olhar fixo em Hazael, um oficial sírio constrangido, numa sala em Damasco, enquanto quarenta camelos carregados de presentes esperam do lado de fora.",
+        "ref": "2 Rs 8.1–29 · ONBV",
+        "caption": "Hazael chegou com quarenta camelos carregados dos melhores produtos de Damasco. Olhei para ele até que ele ficou constrangido, e chorei."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_08": [
+      {
+        "id": "post-2rs08-hazael-damasco",
+        "type": "image",
+        "characterId": "eliseu",
+        "time": "Damasco · Quarenta Camelos",
+        "ref": "2 Rs 8.1–29 · ONBV",
+        "badge": "2 Reis 8 · Damasco · O Futuro Rei da Síria",
+        "image": "assets/media/2rs_08/2rs08_hazael_damasco_post.jpg",
+        "mediaHint": "Eliseu chorando, de olhar fixo em Hazael, um oficial sírio constrangido, numa sala em Damasco, enquanto quarenta camelos carregados de presentes esperam do lado de fora.",
+        "featuredCharacters": [
+          "eliseu",
+          "hazael"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "hazael",
+            "value": "@hazael.damasco"
+          },
+          {
+            "type": "text",
+            "value": " me perguntou por que eu chorava. Respondi: eu sei o mal que você fará aos israelitas, às suas fortalezas, aos seus jovens e às suas crianças. Ele disse que era apenas um cão. Mas o Senhor me mostrou "
+          },
+          {
+            "type": "term",
+            "key": "hazaelRei",
+            "value": "que ele se tornaria o rei da Síria"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2rs-08-1-29",
+          "ref": "2 Reis 8.1–29",
+          "book": "2rs",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.8.NVI"
+        },
+        "contextNote": "Jeorão de Judá se casa com uma filha de Acabe e segue os reis de Israel, mas o Senhor não destrói Judá por causa da promessa a Davi (2 Rs 8.18–19).",
+        "comments": [
+          {
+            "characterId": "hazael",
+            "role": "Oficial da Síria",
+            "text": "Como o seu servo, que não passa de um cão, poderia fazer essas barbaridades?"
+          },
+          {
+            "characterId": "sunamita",
+            "role": "Mulher de Suném",
+            "text": "O rei me devolveu a casa, o campo e tudo o que o campo produziu enquanto eu estava fora."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs08-1",
+      "eraId": "2rs_08",
+      "seriesTitle": "2 Reis · Os Milagres de Eliseu",
+      "nextLabel": "Ir para 2 Rs 9",
+      "nextReelId": "reel-2rs09-1",
+      "characterId": "eliseu",
+      "videoAsset": "assets/media/2rs_08/videos/2rs08_hazael_damasco_reel.mp4",
+      "posterAsset": "assets/media/2rs_08/2rs08_hazael_damasco_post.jpg",
+      "mediaHint": "Eliseu chorando, de olhar fixo em Hazael, um oficial sírio constrangido, numa sala em Damasco, enquanto quarenta camelos carregados de presentes esperam do lado de fora.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Olhei para o futuro rei da Síria e chorei pelo meu povo.",
+      "subtitle": "“O Senhor me mostrou que você se tornará o rei da Síria” — 2 Rs 8.13",
+      "ref": "2 Rs 8.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

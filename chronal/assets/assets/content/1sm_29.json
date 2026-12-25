@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "dezenasDeMilhares": {
+      "word": "dezenas de milhares",
+      "characterId": "davi",
+      "question": "O que você teria feito se tivesse ido à batalha ao lado dos filisteus?",
+      "characterAnswer": "Eu me fazia essa pergunta a cada passo. Lutar contra Saul e Jônatas? Trair Aquis no meio da guerra? Deus usou a desconfiança dos próprios filisteus para me livrar de uma escolha impossível.",
+      "appNote": "O refrão 'Saul matou milhares, e Davi dezenas de milhares' (1 Sm 18.7; 21.11; 29.5) persegue Davi até entre os filisteus.",
+      "ref": "1 Sm 29.5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_29",
+      "title": "Dispensado do Exército Filisteu",
+      "ref": "1 Sm 29.1–11",
+      "state": "playable",
+      "description": "Os filisteus se reúnem em Afeca. Davi e seus homens marcham na retaguarda com Aquis, mas os comandantes filisteus desconfiam: não é este o Davi que as mulheres cantavam? Aquis, a contragosto, manda Davi voltar para Ziclague.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_29": [
+      {
+        "id": "st-1sm29-1",
+        "characterId": "davi",
+        "time": "Afeca · Revista das Tropas Filisteias",
+        "image": "assets/media/1sm_29/1sm29_dispensado_aquis_post.jpg",
+        "mediaHint": "Davi e seus homens na retaguarda das tropas filisteias em Afeca, enquanto comandantes filisteus com elmos de plumas apontam para ele e discutem com o rei Aquis.",
+        "ref": "1 Sm 29.1–11 · ONBV",
+        "caption": "Marchei com meus homens atrás do rei Aquis em direção à batalha contra Israel. Eu não sabia o que faria quando a luta começasse."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_29": [
+      {
+        "id": "post-1sm29-dispensado-aquis",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Afeca · Revista das Tropas Filisteias",
+        "ref": "1 Sm 29.1–11 · ONBV",
+        "badge": "1 Samuel 29 · Afeca · Livre de uma Armadilha",
+        "image": "assets/media/1sm_29/1sm29_dispensado_aquis_post.jpg",
+        "mediaHint": "Davi e seus homens na retaguarda das tropas filisteias em Afeca, enquanto comandantes filisteus com elmos de plumas apontam para ele e discutem com o rei Aquis.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1173,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os comandantes filisteus perguntaram: o que estes hebreus fazem aqui? Não é este o Davi das "
+          },
+          {
+            "type": "term",
+            "key": "dezenasDeMilhares",
+            "value": "dezenas de milhares"
+          },
+          {
+            "type": "text",
+            "value": "? Aquis me defendeu, dizendo que eu era perfeito como um anjo de Deus, mas mandou que eu voltasse. Protestei — e por dentro agradeci ao Senhor."
+          }
+        ],
+        "verse": {
+          "id": "1sm-29-1-11",
+          "ref": "1 Samuel 29.1–11",
+          "book": "1sm",
+          "chapter": 29,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.29.NVI"
+        },
+        "contextNote": "Ser mandado embora de Afeca permite que Davi chegue a tempo de salvar a sua família em Ziclague (1 Sm 30).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm29-1",
+      "eraId": "1sm_29",
+      "seriesTitle": "1 Samuel · En-Dor e Gilboa",
+      "nextLabel": "Ir para 1 Sm 30",
+      "nextReelId": "reel-1sm30-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1sm_29/videos/1sm29_dispensado_aquis_reel.mp4",
+      "posterAsset": "assets/media/1sm_29/1sm29_dispensado_aquis_post.jpg",
+      "mediaHint": "Davi e seus homens na retaguarda das tropas filisteias em Afeca, enquanto comandantes filisteus com elmos de plumas apontam para ele e discutem com o rei Aquis.",
+      "durationLabel": "0:35",
+      "likes": 1279,
+      "caption": "Os filisteus não me quiseram na batalha. O Senhor me livrou de lutar contra o meu povo.",
+      "subtitle": "“você é tão perfeito como um anjo de Deus” — 1 Sm 29.9",
+      "ref": "1 Sm 29.1–11 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "characters": {
+    "febe": {
+      "id": "febe",
+      "name": "Febe, serva da igreja em Cencreia",
+      "handle": "@febe.de.cencreia",
+      "avatar": "assets/characters/febe/avatar.jpg",
+      "sheetAsset": "assets/characters/febe/sheet.jpg",
+      "status": "Servindo a igreja",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "rm_16",
+      "bio": "Irmã estimada e serva da igreja em Cencreia. Trabalhei arduamente ali e ajudei a muitos, inclusive a Paulo. Ele pediu aos irmãos de Roma que me recebessem com uma calorosa acolhida.",
+      "lineage": "Serva da igreja em Cencreia"
+    },
+    "tercio": {
+      "id": "tercio",
+      "name": "Tércio",
+      "handle": "@tercio.escriba",
+      "avatar": "assets/characters/tercio/avatar.jpg",
+      "sheetAsset": "assets/characters/tercio/sheet.jpg",
+      "status": "Escrevendo o que ele dita",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "rm_16",
+      "bio": "Irmão em Cristo que redigiu a carta de Paulo aos romanos, palavra por palavra, enquanto ele ditava. No fim, eu também mandei as minhas saudações no Senhor.",
+      "lineage": "Redator da carta aos romanos"
+    }
+  },
+  "terms": {
+    "romanos16": {
+      "word": "Eu, Tércio, aquele que está redigindo esta carta",
+      "characterId": "tercio",
+      "question": "Quem são todos esses nomes?",
+      "characterAnswer": "São irmãos e irmãs que Paulo conhecia: Febe, Priscila e Áqüila, Andrônico e Júnias e muitos outros. Eu escrevi mais de vinte nomes. Uma igreja é feita de pessoas.",
+      "appNote": "Paulo estava hospedado na casa de Gaio, onde a igreja se reunia (16.23). Febe servia a igreja de Cencreia, porto vizinho de Corinto (16.1).",
+      "ref": "Rm 16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_16",
+      "title": "Eu, Tércio",
+      "ref": "Rm 16.1–27",
+      "state": "playable",
+      "description": "Paulo recomenda Febe, serva da igreja em Cencreia, que irá visitar Roma. Saúda Priscila e Áqüila, que arriscaram a vida por ele, Andrônico e Júnias, e muitos irmãos e irmãs. Adverte contra quem causa divisões. Tércio, que redige a carta, envia saudações, assim como Gaio, Erasto e Quarto. A carta termina em louvor ao único Deus sábio.",
+      "avatars": [
+        "tercio",
+        "paulo",
+        "febe",
+        "priscila",
+        "aquila",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_16": [
+      {
+        "id": "st-rm16-1",
+        "characterId": "tercio",
+        "time": "Na Casa de Gaio",
+        "image": "assets/media/rm_16/rm16_romanos_16_post.jpg",
+        "mediaHint": "Um escriba terminando de escrever um rolo de papiro numa mesa de madeira, com um homem ao lado ditando as últimas palavras.",
+        "ref": "Rm 16.1–27 · ONBV",
+        "caption": "Eu escrevi cada palavra que ele ditou."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_16": [
+      {
+        "id": "post-rm16-romanos-16",
+        "type": "image",
+        "characterId": "tercio",
+        "time": "Na Casa de Gaio",
+        "ref": "Rm 16.1–27 · ONBV",
+        "badge": "Romanos 16 · Cencreia · As Saudações",
+        "image": "assets/media/rm_16/rm16_romanos_16_post.jpg",
+        "mediaHint": "Um escriba terminando de escrever um rolo de papiro numa mesa de madeira, com um homem ao lado ditando as últimas palavras.",
+        "featuredCharacters": [
+          "tercio"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu passei dias escrevendo o que Paulo ditava. No fim, ele me deixou acrescentar a minha linha: "
+          },
+          {
+            "type": "term",
+            "key": "romanos16",
+            "value": "Eu, Tércio, aquele que está redigindo esta carta"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-16-1-27",
+          "ref": "Romanos 16.1–27",
+          "book": "rm",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.16.NVI"
+        },
+        "contextNote": "16.20: o Deus de paz esmagará Satanás debaixo dos pés dos irmãos.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm16-1",
+      "eraId": "rm_16",
+      "seriesTitle": "Romanos · O Culto Vivo",
+      "nextLabel": "Voltar a Rm 1",
+      "nextReelId": "reel-rm01-1",
+      "characterId": "tercio",
+      "videoAsset": "assets/media/rm_16/videos/rm16_romanos_16_reel.mp4",
+      "posterAsset": "assets/media/rm_16/rm16_romanos_16_post.jpg",
+      "mediaHint": "Um escriba terminando de escrever um rolo de papiro numa mesa de madeira, com um homem ao lado ditando as últimas palavras.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Eu, Tércio, envio também as minhas saudações no Senhor.",
+      "subtitle": "“A Deus, que é o único sábio, seja a glória para todo o sempre” — Rm 16.27",
+      "ref": "Rm 16.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

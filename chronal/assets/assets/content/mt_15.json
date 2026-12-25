@@ -1,0 +1,113 @@
+{
+  "characters": {
+    "mulher_cananeia": {
+      "id": "mulher_cananeia",
+      "name": "Mulher de Canaã",
+      "handle": "@mae.de.tiro",
+      "avatar": "assets/characters/mulher_cananeia/avatar.jpg",
+      "sheetAsset": "assets/characters/mulher_cananeia/sheet.jpg",
+      "status": "Até as migalhas bastam",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_15",
+      "bio": "Mulher de Canaã, da região de Tiro e Sidom. A minha filha sofria, e eu gritei atrás de Jesus mesmo quando os discípulos queriam me mandar embora.",
+      "lineage": "Região de Tiro e Sidom"
+    }
+  },
+  "terms": {
+    "mateus15": {
+      "word": "até os cachorros podem comer as migalhas que caem da mesa dos seus donos",
+      "characterId": "mulher_cananeia",
+      "question": "Por que ela não desistiu?",
+      "characterAnswer": "Porque a minha filha sofria e eu sabia que só ele podia ajudar. Eu aceitei ser a última da fila, contanto que recebesse uma migalha. E ele me deu a mesa inteira.",
+      "appNote": "Tiro e Sidom ficavam fora de Israel, na Fenícia. Mc 7.26 chama a mulher de grega, nascida na Fenícia da Síria.",
+      "ref": "Mt 15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_15",
+      "title": "As Migalhas da Mesa",
+      "ref": "Mt 15.1–39",
+      "state": "playable",
+      "description": "Fariseus de Jerusalém reclamam que os discípulos não lavam as mãos. Jesus responde que o que torna alguém impuro sai do coração. Na região de Tiro e Sidom, uma mulher cananeia grita pela filha endemoninhada. Ele parece não responder, mas ela insiste: até os cachorrinhos comem as migalhas. Jesus elogia a sua grande fé, e a filha é curada. Depois ele alimenta quatro mil pessoas.",
+      "avatars": [
+        "mulher_cananeia",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_15": [
+      {
+        "id": "st-mt15-1",
+        "characterId": "mulher_cananeia",
+        "time": "Na Região de Tiro",
+        "image": "assets/media/mt_15/mt15_mateus_15_post.jpg",
+        "mediaHint": "Uma mulher estrangeira ajoelhada na estrada diante de Jesus e dos discípulos, com as mãos estendidas, perto do litoral de Tiro.",
+        "ref": "Mt 15.1–39 · ONBV",
+        "caption": "Eu insisti até ouvir que a minha fé era grande."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_15": [
+      {
+        "id": "post-mt15-mateus-15",
+        "type": "image",
+        "characterId": "mulher_cananeia",
+        "time": "Na Região de Tiro",
+        "ref": "Mt 15.1–39 · ONBV",
+        "badge": "Mateus 15 · Tiro e Sidom · Uma Fé Grande",
+        "image": "assets/media/mt_15/mt15_mateus_15_post.jpg",
+        "mediaHint": "Uma mulher estrangeira ajoelhada na estrada diante de Jesus e dos discípulos, com as mãos estendidas, perto do litoral de Tiro.",
+        "featuredCharacters": [
+          "mulher_cananeia"
+        ],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu não era do povo dele, mas gritei mesmo assim. Quando ele falou do pão dos filhos, eu respondi: "
+          },
+          {
+            "type": "term",
+            "key": "mateus15",
+            "value": "até os cachorros podem comer as migalhas que caem da mesa dos seus donos"
+          }
+        ],
+        "verse": {
+          "id": "mt-15-1-39",
+          "ref": "Mateus 15.1–39",
+          "book": "mt",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 39,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.15.NVI"
+        },
+        "contextNote": "O capítulo coloca lado a lado os líderes religiosos que rejeitam Jesus e uma estrangeira que crê.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt15-1",
+      "eraId": "mt_15",
+      "seriesTitle": "Mateus · O Reino na Galileia",
+      "nextLabel": "Ir para Mt 16",
+      "nextReelId": "reel-mt16-1",
+      "characterId": "mulher_cananeia",
+      "videoAsset": "assets/media/mt_15/videos/mt15_mateus_15_reel.mp4",
+      "posterAsset": "assets/media/mt_15/mt15_mateus_15_post.jpg",
+      "mediaHint": "Uma mulher estrangeira ajoelhada na estrada diante de Jesus e dos discípulos, com as mãos estendidas, perto do litoral de Tiro.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Eu disse a ele: até as migalhas bastam.",
+      "subtitle": "“sua fé é grande, e o seu pedido será atendido” — Mt 15.28",
+      "ref": "Mt 15.1–39 · ONBV",
+      "comments": []
+    }
+  ]
+}

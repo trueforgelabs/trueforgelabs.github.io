@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "marchaNasAmoreiras": {
+      "word": "um som como de gente marchando no alto das amoreiras",
+      "characterId": "davi",
+      "question": "Por que esperar o som nas amoreiras?",
+      "characterAnswer": "Porque a batalha era do Senhor, e ele ia na frente. O som era o sinal de que o exército de Deus já estava em marcha. Eu só precisava seguir.",
+      "appNote": "Baal-Perazim significa 'o Senhor que rompe'. Relato paralelo em 2 Sm 5.17–25. Davi manda queimar os ídolos que os filisteus abandonaram (1 Cr 14.12).",
+      "ref": "1 Cr 14.13–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_14",
+      "title": "O Som nas Amoreiras",
+      "ref": "1 Cr 14.1–17",
+      "state": "playable",
+      "description": "Hirão, rei de Tiro, envia cedro e artesãos para o palácio de Davi. Davi entende que o Senhor firmou o seu reino. Os filisteus atacam no vale de Refaim; Davi consulta a Deus e vence em Baal-Perazim. No segundo ataque, Deus manda esperar o som de marcha no alto das amoreiras.",
+      "avatars": [
+        "davi",
+        "hirao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_14": [
+      {
+        "id": "st-1cr14-1",
+        "characterId": "davi",
+        "time": "Vale de Refaim · Alto das Amoreiras",
+        "image": "assets/media/1cr_14/1cr14_baal_perazim_post.jpg",
+        "mediaHint": "Davi e seus soldados escondidos atrás de um bosque de amoreiras no vale de Refaim, olhando para as copas das árvores que se agitam como se um exército invisível marchasse.",
+        "ref": "1 Cr 14.1–17 · ONBV",
+        "caption": "Os filisteus souberam que eu tinha sido ungido rei e vieram atrás de mim. Perguntei a Deus: devo atacar?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_14": [
+      {
+        "id": "post-1cr14-baal-perazim",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Vale de Refaim · Alto das Amoreiras",
+        "ref": "1 Cr 14.1–17 · ONBV",
+        "badge": "1 Crônicas 14 · Refaim · Deus Saiu Adiante",
+        "image": "assets/media/1cr_14/1cr14_baal_perazim_post.jpg",
+        "mediaHint": "Davi e seus soldados escondidos atrás de um bosque de amoreiras no vale de Refaim, olhando para as copas das árvores que se agitam como se um exército invisível marchasse.",
+        "featuredCharacters": [
+          "davi",
+          "hirao"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em Baal-Perazim, o Senhor rompeu os meus inimigos como a água rompe uma represa. Quando os filisteus voltaram, Deus disse: não ataque de frente. Dê a volta e, quando ouvir "
+          },
+          {
+            "type": "term",
+            "key": "marchaNasAmoreiras",
+            "value": "um som como de gente marchando no alto das amoreiras"
+          },
+          {
+            "type": "text",
+            "value": ", ataque, porque eu saí adiante de você."
+          }
+        ],
+        "verse": {
+          "id": "1cr-14-1-17",
+          "ref": "1 Crônicas 14.1–17",
+          "book": "1cr",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.14.NVI"
+        },
+        "contextNote": "Davi percebe que o Senhor o firmou como rei 'por amor de Israel, o seu povo' (1 Cr 14.2).",
+        "comments": [
+          {
+            "characterId": "hirao",
+            "role": "Rei de Tiro",
+            "text": "Mandei pedreiros, carpinteiros e muita madeira de cedro para o palácio do rei Davi."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr14-1",
+      "eraId": "1cr_14",
+      "seriesTitle": "1 Crônicas · O Reino de Davi",
+      "nextLabel": "Ir para 1 Cr 15",
+      "nextReelId": "reel-1cr15-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1cr_14/videos/1cr14_baal_perazim_reel.mp4",
+      "posterAsset": "assets/media/1cr_14/1cr14_baal_perazim_post.jpg",
+      "mediaHint": "Davi e seus soldados escondidos atrás de um bosque de amoreiras no vale de Refaim, olhando para as copas das árvores que se agitam como se um exército invisível marchasse.",
+      "durationLabel": "0:36",
+      "likes": 1264,
+      "caption": "Quando ouvi a marcha nas amoreiras, soube que Deus tinha saído adiante.",
+      "subtitle": "“um som como de gente marchando no alto das amoreiras” — 1 Cr 14.15",
+      "ref": "1 Cr 14.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

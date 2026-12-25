@@ -1,0 +1,129 @@
+{
+  "characters": {
+    "agur": {
+      "id": "agur",
+      "name": "Agur",
+      "handle": "@agur.massa",
+      "avatar": "assets/characters/agur/avatar.jpg",
+      "sheetAsset": "assets/characters/agur/sheet.jpg",
+      "status": "Nem pobreza nem riqueza",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "pv_30",
+      "bio": "Filho de Jaque, da terra de Massá. Estou cansado e reconheço que não sou sábio. Observo a criação, as coisas que não entendo e os pequenos animais que ensinam sabedoria.",
+      "lineage": "Filho de Jaque · Massá"
+    },
+    "jaque": {
+      "id": "jaque",
+      "name": "Jaque",
+      "handle": "@jaque.massa",
+      "avatar": "assets/characters/jaque/avatar.jpg",
+      "sheetAsset": "assets/characters/jaque/sheet.jpg",
+      "status": "Pai de Agur · Pv 30",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "pv_30",
+      "bio": "Homem de Massá e pai de Agur, autor dos provérbios de sabedoria registrados em Provérbios 30.",
+      "lineage": "Pai de Agur · Massá (Pv 30.1)"
+    }
+  },
+  "terms": {
+    "proverbios30": {
+      "word": "não me deixe ficar muito rico nem muito pobre",
+      "characterId": "agur",
+      "question": "Por que não pedir riqueza?",
+      "characterAnswer": "Porque, rico, eu poderia esquecer Deus e dizer: quem é o Senhor? Pobre, eu poderia roubar e desonrar o seu nome. Eu pedi só o suficiente, para continuar dependendo dele.",
+      "appNote": "Agur só aparece aqui. Massá pode ser uma tribo árabe ligada a Ismael (Gn 25.14). A oração de 30.8 lembra o pedido do pão de cada dia na oração de Jesus (Mt 6.11).",
+      "ref": "Pv 30 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_30",
+      "title": "Nem Pobreza nem Riqueza",
+      "ref": "Pv 30.1–33",
+      "state": "playable",
+      "description": "Agur, filho de Jaque, confessa que não é sábio e pergunta quem subiu aos céus e conhece o nome de Deus e do seu filho. Toda palavra de Deus é verdadeira. Ele pede duas coisas: afastar a mentira e não ser nem pobre nem rico. Depois observa coisas que vêm em grupos de quatro: mistérios e pequenos animais sábios.",
+      "avatars": [
+        "agur"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_30": [
+      {
+        "id": "st-pv30-1",
+        "characterId": "agur",
+        "time": "Terra de Massá",
+        "image": "assets/media/pv_30/pv30_proverbios_30_post.jpg",
+        "mediaHint": "Agur sentado numa pedra ao entardecer, observando uma águia no céu, uma cobra numa rocha, um navio no mar ao longe e formigas aos seus pés.",
+        "ref": "Pv 30.1–33 · ONBV",
+        "caption": "Eu estou cansado, ó Deus. Reconheço que não sou sábio."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_30": [
+      {
+        "id": "post-pv30-proverbios-30",
+        "type": "image",
+        "characterId": "agur",
+        "time": "Terra de Massá",
+        "ref": "Pv 30.1–33 · ONBV",
+        "badge": "Provérbios 30 · Os Ditados de Agur · Dois Pedidos",
+        "image": "assets/media/pv_30/pv30_proverbios_30_post.jpg",
+        "mediaHint": "Agur sentado numa pedra ao entardecer, observando uma águia no céu, uma cobra numa rocha, um navio no mar ao longe e formigas aos seus pés.",
+        "featuredCharacters": [
+          "agur"
+        ],
+        "likes": 1210,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quem subiu aos céus e desceu? Quem pegou o vento com as mãos? Qual é o nome dele e o do seu filho? Eu faço dois pedidos a Deus: "
+          },
+          {
+            "type": "term",
+            "key": "proverbios30",
+            "value": "não me deixe ficar muito rico nem muito pobre"
+          },
+          {
+            "type": "text",
+            "value": ". Dê-me só o pão de cada dia. Há quatro animais pequenos e sábios: as formigas, os coelhos, os gafanhotos e a lagartixa."
+          }
+        ],
+        "verse": {
+          "id": "pv-30-1-33",
+          "ref": "Provérbios 30.1–33",
+          "book": "pv",
+          "chapter": 30,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.30.NVI"
+        },
+        "contextNote": "Agur fala de três coisas misteriosas, quatro que não entende: o voo da águia, a cobra na pedra, o navio no mar e o homem com uma mulher (Pv 30.18–19).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv30-1",
+      "eraId": "pv_30",
+      "seriesTitle": "Provérbios · Agur e Lemuel",
+      "nextLabel": "Ir para Pv 31",
+      "nextReelId": "reel-pv31-1",
+      "characterId": "agur",
+      "videoAsset": "assets/media/pv_30/videos/pv30_proverbios_30_reel.mp4",
+      "posterAsset": "assets/media/pv_30/pv30_proverbios_30_post.jpg",
+      "mediaHint": "Agur sentado numa pedra ao entardecer, observando uma águia no céu, uma cobra numa rocha, um navio no mar ao longe e formigas aos seus pés.",
+      "durationLabel": "0:36",
+      "likes": 720,
+      "caption": "Eu pedi a Deus: nem pobreza nem riqueza, só o pão de cada dia.",
+      "subtitle": "“não me deixe ficar muito rico nem muito pobre” — Pv 30.8",
+      "ref": "Pv 30.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "isaias24": {
+      "word": "o Senhor Todo-poderoso vai reinar em Jerusalém",
+      "characterId": "isaias",
+      "question": "Por que um juízo sobre a terra inteira?",
+      "characterAnswer": "Porque eu vi que toda a humanidade quebrou a aliança, não só Judá. O juízo é universal, e o reino de Deus também será.",
+      "appNote": "Os capítulos 24–27 são chamados de Apocalipse de Isaías, por falarem do fim do mundo. Ap 21.23 ecoa 24.23: a cidade não precisa de sol nem de lua.",
+      "ref": "Is 24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "is_24",
+      "title": "A Terra Abalada",
+      "ref": "Is 24.1–23",
+      "state": "playable",
+      "description": "O Senhor vai devastar a terra inteira por causa da quebra da aliança eterna. Sacerdote e povo, senhor e escravo, ninguém escapa. A alegria do vinho acaba. Mas dos confins da terra ouvem-se cânticos ao Justo. No fim, o Senhor vai reinar em Sião, e até o sol e a lua ficarão envergonhados diante da sua glória.",
+      "avatars": [
+        "isaias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "is_24": [
+      {
+        "id": "st-is24-1",
+        "characterId": "isaias",
+        "time": "O Juízo do Mundo",
+        "image": "assets/media/is_24/is24_isaias_24_post.jpg",
+        "mediaHint": "Uma paisagem rachada e vazia sob um céu escuro, com um feixe de luz dourada descendo sobre o monte Sião.",
+        "ref": "Is 24.1–23 · ONBV",
+        "caption": "Eu vi a terra inteira cambalear como um bêbado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "is_24": [
+      {
+        "id": "post-is24-isaias-24",
+        "type": "image",
+        "characterId": "isaias",
+        "time": "O Juízo do Mundo",
+        "ref": "Is 24.1–23 · ONBV",
+        "badge": "Isaías 24 · O Mundo · O Reino de Sião",
+        "image": "assets/media/is_24/is24_isaias_24_post.jpg",
+        "mediaHint": "Uma paisagem rachada e vazia sob um céu escuro, com um feixe de luz dourada descendo sobre o monte Sião.",
+        "featuredCharacters": [
+          "isaias"
+        ],
+        "likes": 988,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi a terra tremer como uma cabana ao vento. Mas no fim "
+          },
+          {
+            "type": "term",
+            "key": "isaias24",
+            "value": "o Senhor Todo-poderoso vai reinar em Jerusalém"
+          },
+          {
+            "type": "text",
+            "value": ", e a lua ficará humilhada diante da sua glória."
+          }
+        ],
+        "verse": {
+          "id": "is-24-1-23",
+          "ref": "Isaías 24.1–23",
+          "book": "is",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ISA.24.NVI"
+        },
+        "contextNote": "A aliança eterna quebrada (24.5) lembra a aliança de Deus com toda a humanidade depois do dilúvio (Gn 9.16).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-is24-1",
+      "eraId": "is_24",
+      "seriesTitle": "Isaías · O Juízo e a Esperança",
+      "nextLabel": "Ir para Is 25",
+      "nextReelId": "reel-is25-1",
+      "characterId": "isaias",
+      "videoAsset": "assets/media/is_24/videos/is24_isaias_24_reel.mp4",
+      "posterAsset": "assets/media/is_24/is24_isaias_24_post.jpg",
+      "mediaHint": "Uma paisagem rachada e vazia sob um céu escuro, com um feixe de luz dourada descendo sobre o monte Sião.",
+      "durationLabel": "0:30",
+      "likes": 1074,
+      "caption": "Eu vi: o Senhor vai reinar em Sião.",
+      "subtitle": "“o Senhor Todo-poderoso vai reinar em Jerusalém” — Is 24.23",
+      "ref": "Is 24.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "tiago5": {
+      "word": "A oração fervorosa de um homem justo tem grande poder",
+      "characterId": "tiago_irmao",
+      "question": "Por que lembrar de Elias?",
+      "characterAnswer": "Porque ele era tão humano quanto nós. Eu queria que os irmãos orassem uns pelos outros sem achar que uma oração poderosa é só para os grandes profetas.",
+      "appNote": "5.11 lembra a perseverança de Jó no sofrimento.",
+      "ref": "Tg 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "tg_05",
+      "title": "A Oração do Justo",
+      "ref": "Tg 5.1–20",
+      "state": "playable",
+      "description": "Tiago adverte os ricos que enganaram os trabalhadores no pagamento: o clamor deles chegou ao Senhor. Os irmãos devem ser pacientes como o lavrador que espera a chuva, lembrando os profetas e a perseverança de Jó. Quem sofre deve orar; quem está doente deve chamar os líderes da igreja. Elias era humano como nós, e a sua oração fechou e abriu o céu.",
+      "avatars": [
+        "tiago_irmao",
+        "jesus",
+        "elias",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "tg_05": [
+      {
+        "id": "st-tg05-1",
+        "characterId": "tiago_irmao",
+        "time": "Esperando a Chuva",
+        "image": "assets/media/tg_05/tg05_tiago_5_post.jpg",
+        "mediaHint": "Um lavrador parado na beira de um campo seco olhando nuvens escuras se juntarem no horizonte.",
+        "ref": "Tg 5.1–20 · ONBV",
+        "caption": "Eu lembrei que Elias era humano como nós."
+      }
+    ]
+  },
+  "postsByEra": {
+    "tg_05": [
+      {
+        "id": "post-tg05-tiago-5",
+        "type": "image",
+        "characterId": "tiago_irmao",
+        "time": "Esperando a Chuva",
+        "ref": "Tg 5.1–20 · ONBV",
+        "badge": "Tiago 5 · Os Campos · A Chuva",
+        "image": "assets/media/tg_05/tg05_tiago_5_post.jpg",
+        "mediaHint": "Um lavrador parado na beira de um campo seco olhando nuvens escuras se juntarem no horizonte.",
+        "featuredCharacters": [
+          "tiago_irmao"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Elias orou, e não choveu; orou de novo, e choveu. Eu escrevi aos irmãos: "
+          },
+          {
+            "type": "term",
+            "key": "tiago5",
+            "value": "A oração fervorosa de um homem justo tem grande poder"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "tg-05-1-20",
+          "ref": "Tiago 5.1–20",
+          "book": "tg",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JAS.5.NVI"
+        },
+        "contextNote": "5.4: o clamor dos trabalhadores enganados no pagamento chegou aos ouvidos do Senhor.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-tg05-1",
+      "eraId": "tg_05",
+      "seriesTitle": "Tiago · A Língua e a Paciência",
+      "nextLabel": "Voltar a Tg 1",
+      "nextReelId": "reel-tg01-1",
+      "characterId": "tiago_irmao",
+      "videoAsset": "assets/media/tg_05/videos/tg05_tiago_5_reel.mp4",
+      "posterAsset": "assets/media/tg_05/tg05_tiago_5_post.jpg",
+      "mediaHint": "Um lavrador parado na beira de um campo seco olhando nuvens escuras se juntarem no horizonte.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu escrevi: sejam pacientes, como o lavrador que espera a chuva.",
+      "subtitle": "“tenham coragem, pois a vinda do Senhor está próxima” — Tg 5.8",
+      "ref": "Tg 5.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

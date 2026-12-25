@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "atos28": {
+      "word": "ensinava acerca do Senhor Jesus Cristo",
+      "characterId": "paulo",
+      "question": "Por que a história termina em Roma?",
+      "characterAnswer": "Termina comigo em Roma, ainda esperando o julgamento, mas pregando com toda a liberdade. Eu estava preso; a palavra, não. A boa-nova que começou em Jerusalém chegou ao centro do império.",
+      "appNote": "Malta fica no meio do Mediterrâneo, ao sul da Sicília. Paulo morou dois anos em Roma numa casa alugada (28.30).",
+      "ref": "At 28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_28",
+      "title": "Com Toda a Coragem",
+      "ref": "At 28.1–31",
+      "state": "playable",
+      "description": "Em Malta, os moradores acendem uma fogueira; uma cobra venenosa se prende na mão de Paulo, que a sacode no fogo sem sofrer dano. Ele cura o pai de Públio, o homem principal da ilha, e outros doentes. Três meses depois, eles seguem para Roma, e irmãos vão ao encontro deles na via Ápia. Em Roma, Paulo mora sob a custódia de um soldado e fala aos judeus do Reino de Deus e de Jesus; alguns creem, outros não. Durante dois anos, numa casa alugada, ele recebe todos e ensina sobre o Senhor Jesus Cristo com toda a coragem e liberdade.",
+      "avatars": [
+        "paulo",
+        "julio"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_28": [
+      {
+        "id": "st-at28-1",
+        "characterId": "paulo",
+        "time": "Em Roma",
+        "image": "assets/media/at_28/at28_atos_28_post.jpg",
+        "mediaHint": "Um homem idoso acorrentado a um soldado romano, sentado numa casa alugada, falando a visitantes que chegam pela porta aberta.",
+        "ref": "At 28.1–31 · ONBV",
+        "caption": "Eu cheguei a Roma acorrentado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_28": [
+      {
+        "id": "post-at28-atos-28",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Em Roma",
+        "ref": "At 28.1–31 · ONBV",
+        "badge": "Atos 28 · Roma · A Casa Alugada",
+        "image": "assets/media/at_28/at28_atos_28_post.jpg",
+        "mediaHint": "Um homem idoso acorrentado a um soldado romano, sentado numa casa alugada, falando a visitantes que chegam pela porta aberta.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 1136,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu cheguei a Roma como prisioneiro, mas com a porta aberta. Durante dois anos, recebi todos que vinham e "
+          },
+          {
+            "type": "term",
+            "key": "atos28",
+            "value": "ensinava acerca do Senhor Jesus Cristo"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "at-28-1-31",
+          "ref": "Atos 28.1–31",
+          "book": "at",
+          "chapter": 28,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.28.NVI"
+        },
+        "contextNote": "A promessa de 1.8 se cumpre: a boa-nova chega até Roma, o centro do império.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at28-1",
+      "eraId": "at_28",
+      "seriesTitle": "Atos · A Caminho de Roma",
+      "nextLabel": "Voltar a At 1",
+      "nextReelId": "reel-at01-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/at_28/videos/at28_atos_28_reel.mp4",
+      "posterAsset": "assets/media/at_28/at28_atos_28_post.jpg",
+      "mediaHint": "Um homem idoso acorrentado a um soldado romano, sentado numa casa alugada, falando a visitantes que chegam pela porta aberta.",
+      "durationLabel": "0:34",
+      "likes": 1238,
+      "caption": "Eu sacudi a cobra no fogo e não sofri nada.",
+      "subtitle": "“Falava a eles com toda a coragem a respeito do Reino de Deus” — At 28.31",
+      "ref": "At 28.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "characters": {},
+  "terms": {
+    "jabesGileade": {
+      "word": "Jabes-Gileade",
+      "characterId": "criacao",
+      "question": "Por que os homens de Jabes-Gileade arriscaram a vida pelos corpos de Saul e seus filhos?",
+      "characterAnswer": "Porque nunca esqueceram o dia em que Saul, ainda no início do reinado, os livrou dos amonitas. Atravessaram o Jordão de noite, tiraram os corpos do muro, queimaram-nos em Jabes, sepultaram os ossos debaixo de um carvalho e jejuaram sete dias.",
+      "appNote": "1 Sm 31 encerra o livro com a lealdade que abriu o reinado de Saul (1 Sm 11). O lamento de Davi por Saul e Jônatas continua em 2 Sm 1.",
+      "ref": "1 Sm 31.11–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_31",
+      "title": "A Queda no Monte Gilboa",
+      "ref": "1 Sm 31.1–13",
+      "state": "playable",
+      "description": "Os filisteus derrotam Israel no monte Gilboa. Jônatas e mais dois filhos de Saul morrem; Saul, ferido pelos arqueiros, se lança sobre a própria espada. Os filisteus penduram os corpos no muro de Bete-Seã, mas os valentes de Jabes-Gileade os resgatam e os sepultam.",
+      "avatars": [
+        "saul",
+        "jonatas",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_31": [
+      {
+        "id": "st-1sm31-1",
+        "characterId": "saul",
+        "time": "Monte Gilboa · Fim da Batalha",
+        "image": "assets/media/1sm_31/1sm31_monte_gilboa_post.jpg",
+        "mediaHint": "Encosta do monte Gilboa ao entardecer após a batalha, com o estandarte de Israel caído, a coroa de Saul no chão e homens de Jabes-Gileade caminhando à noite rumo às muralhas de Bete-Seã.",
+        "ref": "1 Sm 31.1–13 · ONBV",
+        "caption": "Os arqueiros filisteus me alcançaram, e meus filhos já tinham caído. Pedi ao meu escudeiro que me matasse antes que os incircuncisos me encontrassem."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_31": [
+      {
+        "id": "post-1sm31-monte-gilboa",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Monte Gilboa · Fim da Batalha",
+        "ref": "1 Sm 31.1–13 · ONBV",
+        "badge": "1 Samuel 31 · Gilboa · Fim do Primeiro Rei",
+        "image": "assets/media/1sm_31/1sm31_monte_gilboa_post.jpg",
+        "mediaHint": "Encosta do monte Gilboa ao entardecer após a batalha, com o estandarte de Israel caído, a coroa de Saul no chão e homens de Jabes-Gileade caminhando à noite rumo às muralhas de Bete-Seã.",
+        "featuredCharacters": [
+          "saul",
+          "jonatas"
+        ],
+        "likes": 1247,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No monte Gilboa caíram "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "jonatas",
+            "value": "@jonatas.principe"
+          },
+          {
+            "type": "text",
+            "value": " e os irmãos dele. O primeiro rei de Israel morreu atirando-se sobre a própria espada. Os filisteus penduraram os corpos no muro de Bete-Seã, mas os valentes de "
+          },
+          {
+            "type": "term",
+            "key": "jabesGileade",
+            "value": "Jabes-Gileade"
+          },
+          {
+            "type": "text",
+            "value": " caminharam a noite inteira para resgatá-los."
+          }
+        ],
+        "verse": {
+          "id": "1sm-31-1-13",
+          "ref": "1 Samuel 31.1–13",
+          "book": "1sm",
+          "chapter": 31,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.31.NVI"
+        },
+        "contextNote": "O fim de Saul cumpre a palavra de Samuel em En-Dor (1 Sm 28.19). 1 Cr 10 reconta a mesma batalha.",
+        "comments": [
+          {
+            "characterId": "jonatas",
+            "role": "Filho de Saul",
+            "text": "Lutei ao lado do meu pai até o fim. Que o Senhor guarde o meu amigo Davi e a aliança que fizemos."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm31-1",
+      "eraId": "1sm_31",
+      "seriesTitle": "1 Samuel · En-Dor e Gilboa",
+      "nextLabel": "Voltar a 1 Sm 1",
+      "nextReelId": "reel-1sm01-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1sm_31/videos/1sm31_monte_gilboa_reel.mp4",
+      "posterAsset": "assets/media/1sm_31/1sm31_monte_gilboa_post.jpg",
+      "mediaHint": "Encosta do monte Gilboa ao entardecer após a batalha, com o estandarte de Israel caído, a coroa de Saul no chão e homens de Jabes-Gileade caminhando à noite rumo às muralhas de Bete-Seã.",
+      "durationLabel": "0:37",
+      "likes": 761,
+      "caption": "No monte Gilboa, caiu o primeiro rei de Israel.",
+      "subtitle": "“Depois sepultaram os seus restos debaixo de um carvalho em Jabes, e jejuaram durante sete dias.” — 1 Sm 31.13",
+      "ref": "1 Sm 31.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

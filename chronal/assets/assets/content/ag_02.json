@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "ageu2": {
+      "word": "A glória deste templo será maior que a glória do primeiro",
+      "characterId": "ageu",
+      "question": "Como um templo menor teria mais glória?",
+      "characterAnswer": "Não seria pelo ouro, porque todo o ouro já é de Deus. Eu anunciei que ele mesmo encheria aquela casa de glória e traria a paz para aquele lugar.",
+      "appNote": "Os mais velhos choraram ao ver os alicerces do novo templo (Ed 3.12). Hb 12.26–27 cita 2.6 sobre o abalo final dos céus e da terra. Zorobabel aparece na genealogia de Jesus (Mt 1.12).",
+      "ref": "Ag 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ag_02",
+      "title": "Uma Glória Maior",
+      "ref": "Ag 2.1–23",
+      "state": "playable",
+      "description": "Os mais velhos acham o novo templo pequeno perto do antigo. Deus manda: tenham coragem, Zorobabel, Josué e todo o povo, e trabalhem, porque eu estou com vocês e o meu Espírito permanece entre vocês. Ele vai sacudir as nações, e a glória deste templo será maior que a do primeiro. A partir do dia dos alicerces, Deus promete abençoar, e escolhe Zorobabel como o seu anel de selar.",
+      "avatars": [
+        "ageu",
+        "zorobabel",
+        "jesua"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ag_02": [
+      {
+        "id": "st-ag02-1",
+        "characterId": "ageu",
+        "time": "No Canteiro do Templo",
+        "image": "assets/media/ag_02/ag02_ageu_2_post.jpg",
+        "mediaHint": "Trabalhadores levantando os alicerces de um templo modesto, enquanto idosos choram ao lembrar o antigo e um profeta os encoraja.",
+        "ref": "Ag 2.1–23 · ONBV",
+        "caption": "Eu disse ao povo: tenham coragem e trabalhem."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ag_02": [
+      {
+        "id": "post-ag02-ageu-2",
+        "type": "image",
+        "characterId": "ageu",
+        "time": "No Canteiro do Templo",
+        "ref": "Ag 2.1–23 · ONBV",
+        "badge": "Ageu 2 · Jerusalém · O Anel de Selar",
+        "image": "assets/media/ag_02/ag02_ageu_2_post.jpg",
+        "mediaHint": "Trabalhadores levantando os alicerces de um templo modesto, enquanto idosos choram ao lembrar o antigo e um profeta os encoraja.",
+        "featuredCharacters": [
+          "ageu"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Alguns achavam o novo templo pequeno demais. Eu anunciei a promessa: "
+          },
+          {
+            "type": "term",
+            "key": "ageu2",
+            "value": "A glória deste templo será maior que a glória do primeiro"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ag-02-1-23",
+          "ref": "Ageu 2.1–23",
+          "book": "ag",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/HAG.2.NVI"
+        },
+        "contextNote": "O anel de selar de 2.23 reverte o juízo de Jr 22.24 sobre Conias, avô de Zorobabel.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ag02-1",
+      "eraId": "ag_02",
+      "seriesTitle": "Ageu · Reconstruam a Casa",
+      "nextLabel": "Voltar a Ag 1",
+      "nextReelId": "reel-ag01-1",
+      "characterId": "ageu",
+      "videoAsset": "assets/media/ag_02/videos/ag02_ageu_2_reel.mp4",
+      "posterAsset": "assets/media/ag_02/ag02_ageu_2_post.jpg",
+      "mediaHint": "Trabalhadores levantando os alicerces de um templo modesto, enquanto idosos choram ao lembrar o antigo e um profeta os encoraja.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu anunciei: a glória deste templo será maior que a do primeiro.",
+      "subtitle": "“A glória deste templo será maior que a glória do primeiro” — Ag 2.9",
+      "ref": "Ag 2.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

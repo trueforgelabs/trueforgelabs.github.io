@@ -1,0 +1,222 @@
+{
+  "characters": {
+    "filhas_zelofeade": {
+      "id": "filhas_zelofeade",
+      "name": "Filhas de Zelofeade",
+      "handle": "@filhas.zelofeade",
+      "avatar": "assets/characters/filhas_zelofeade/avatar.jpg",
+      "sheetAsset": "assets/characters/filhas_zelofeade/sheet.jpg",
+      "status": "Marco de justiça e coragem",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "nm_27",
+      "bio": "Cinco irmãs da tribo de Manassés — Macla, Noa, Hogla, Milca e Tirza — que se apresentaram com coragem diante de Moisés, Eleazar e toda a congregação para garantir que o nome e a herança de sua família não se perdessem.",
+      "lineage": "Filhas de Zelofeade · Clã de Manassés"
+    }
+  },
+  "terms": {
+    "filhasTemRazao": {
+      "word": "“As filhas de Zelofeade têm razão!”",
+      "characterId": "filhas_zelofeade",
+      "question": "Como vocês cinco reuniram coragem para falar diante de Moisés, Eleazar e todos os líderes de Israel?",
+      "characterAnswer": "Nosso pai morreu no deserto sem participar de nenhuma rebelião, e não deixou filhos homens — só nós cinco! Se ficássemos caladas, o nome da nossa casa desapareceria na partilha de Canaã. Fomos juntas à entrada da Tenda pedir justiça com respeito, Moisés levou nossa causa ao Senhor, e o próprio Deus respondeu: “Elas têm razão! Dê a elas posse de herança!”",
+      "appNote": "Números 27.1–11 é um marco revolucionário de direito feminino no mundo antigo: a coragem de Macla, Noa, Hogla, Milca e Tirza estabeleceu lei permanente de herança para todas as filhas de Israel!",
+      "ref": "Nm 27.1–11 · ONBV"
+    },
+    "ovelhasSemPastor": {
+      "word": "“para que a comunidade não fique como ovelhas sem pastor”",
+      "characterId": "moises",
+      "question": "Ao saber que não entraria em Canaã, qual foi sua primeira preocupação?",
+      "characterAnswer": "Não foi comigo — foi com este povo que amo! Quando o Senhor me mandou subir o monte Abarim para contemplar de longe a terra prometida, meu primeiro clamor foi pedir um sucessor fiel para que Israel jamais ficasse como ovelhas sem pastor. E com alegria impus as mãos sobre Josué, homem em quem está o Espírito!",
+      "appNote": "A imagem “ovelhas sem pastor” (Nm 27.17) atravessa os profetas (1 Rs 22.17; Ez 34) até a compaixão de Jesus pelas multidões em Mateus 9.36 e Marcos 6.34.",
+      "ref": "Nm 27.12–23 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_27",
+      "title": "As Filhas de Zelofeade e a Sucessão de Josué",
+      "ref": "Nm 27.1–23",
+      "state": "playable",
+      "description": "Cinco irmãs corajosas — Macla, Noa, Hogla, Milca e Tirza — pedem justiça para herdar a terra do pai, e Deus responde: “As filhas de Zelofeade têm razão!” Em seguida, Moisés ora por um pastor para Israel e impõe as mãos sobre Josué.",
+      "avatars": [
+        "filhas_zelofeade",
+        "moises",
+        "josue",
+        "eleazar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_27": [
+      {
+        "id": "st-nm27-1",
+        "characterId": "filhas_zelofeade",
+        "time": "Entrada da Tenda · Voz Ouvida",
+        "image": "assets/media/nm_27/nm27_filhas_zelofeade_post.jpg",
+        "mediaHint": "Cinco irmãs israelitas — Macla, Noa, Hogla, Milca e Tirza — de pé com dignidade e coragem diante de Moisés, Eleazar e os anciãos à entrada da Tenda do Encontro.",
+        "ref": "Nm 27.1–8 · ONBV",
+        "caption": "Falamos com coragem pelo nome do nosso pai diante de toda a congregação — e o próprio Senhor respondeu: “Vocês têm razão!” Hoje nasceu justiça para todas as filhas de Israel!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_27": [
+      {
+        "id": "post-nm27-filhas-zelofeade",
+        "type": "image",
+        "characterId": "filhas_zelofeade",
+        "time": "Tenda do Encontro · Justiça e Herança",
+        "ref": "Nm 27.1–11 · ONBV",
+        "badge": "Números 27 · Parte 1/2 · Coragem que mudou a lei",
+        "image": "assets/media/nm_27/nm27_filhas_zelofeade_post.jpg",
+        "mediaHint": "Macla, Noa, Hogla, Milca e Tirza apresentando sua petição firme e serena perante Moisés, Eleazar e os líderes tribais na entrada iluminada da Tenda do Encontro.",
+        "featuredCharacters": [
+          "filhas_zelofeade",
+          "moises",
+          "eleazar"
+        ],
+        "likes": 942,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nós cinco — Macla, Noa, Hogla, Milca e Tirza — fomos juntas diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": ", de "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e de toda a congregação: por que o nome do nosso pai Zelofeade deveria desaparecer do seu clã só por não ter tido filhos homens? Moisés levou nossa causa ao Senhor — e Deus respondeu sem hesitar: "
+          },
+          {
+            "type": "term",
+            "key": "filhasTemRazao",
+            "value": "“As filhas de Zelofeade têm razão!”"
+          },
+          {
+            "type": "text",
+            "value": " Não só receberemos nossa herança em Canaã, como isso virou lei permanente de justiça em todo Israel!"
+          }
+        ],
+        "verse": {
+          "id": "nm-27-1-11",
+          "ref": "Números 27.1–11",
+          "book": "nm",
+          "chapter": 27,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.27.NVI"
+        },
+        "contextNote": "A coragem respeitosa das cinco irmãs e a humildade de Moisés em consultar o Senhor transformaram um pedido familiar em proteção legal histórica.",
+        "comments": [
+          {
+            "characterId": "moises",
+            "role": "Líder de Israel",
+            "text": "A fé de vocês cinco impressionou o acampamento inteiro: vocês pediram terra que ainda nem cruzamos o rio para conquistar — isso é confiar de verdade na promessa!",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-nm27-sucessao-josue",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Diante da Congregação · Passagem do Bastão",
+        "ref": "Nm 27.12–23 · ONBV",
+        "badge": "Números 27 · Parte 2/2 · Ordenação de Josué",
+        "image": "assets/media/nm_27/nm27_ordenacao_josue_post.jpg",
+        "mediaHint": "Cena emocionante diante de toda a comunidade: Moisés impondo as mãos com ternura sobre a cabeça de Josué diante de Eleazar e das doze tribos sob luz dourada.",
+        "featuredCharacters": [
+          "moises",
+          "josue",
+          "eleazar",
+          "calebe"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor me chamou para subir o monte Abarim e contemplar de longe a Terra Prometida. Sem pensar em mim mesmo, orei logo pelo futuro do povo, "
+          },
+          {
+            "type": "term",
+            "key": "ovelhasSemPastor",
+            "value": "“para que a comunidade não fique como ovelhas sem pastor”"
+          },
+          {
+            "type": "text",
+            "value": ". Hoje impus as mãos sobre "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e de todo Israel, passando-lhe parte da minha autoridade para conduzir a nação ao outro lado do Jordão!"
+          }
+        ],
+        "verse": {
+          "id": "nm-27-12-23",
+          "ref": "Números 27.12–23",
+          "book": "nm",
+          "chapter": 27,
+          "fromVerse": 12,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.27.NVI"
+        },
+        "contextNote": "A sucessão transparente e pública de Moisés para Josué garante unidade nacional sem disputa de poder.",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "Sucessor de Moisés",
+            "text": "Treino há quarenta anos ao seu lado, mas o peso de carregar este povo faz meus joelhos dobrarem diante do Senhor. Obrigado por cada ensino, Moisés.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm27-1",
+      "eraId": "nm_27",
+      "seriesTitle": "Números 27 · Justiça às Filhas e o Novo Pastor",
+      "nextLabel": "Próximo: O Ritmo Diário de Adoração",
+      "nextReelId": "reel-nm28-1",
+      "characterId": "filhas_zelofeade",
+      "videoAsset": "assets/media/nm_27/videos/nm27_zelofeade_josue_reel.mp4",
+      "posterAsset": "assets/media/nm_27/nm27_filhas_zelofeade_post.jpg",
+      "mediaHint": "As cinco irmãs diante da Tenda do Encontro recebendo o veredito justo, seguido pela imposição de mãos de Moisés sobre Josué.",
+      "durationLabel": "0:35",
+      "likes": 896,
+      "caption": "Pedimos com coragem pela herança da nossa família diante de todo Israel — e Deus mesmo respondeu: “Vocês têm razão!”",
+      "subtitle": "“As filhas de Zelofeade têm razão!” — Nm 27.7",
+      "ref": "Nm 27.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

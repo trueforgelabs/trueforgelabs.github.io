@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "mateus5": {
+      "word": "Felizes são os humildes, porque o Reino dos céus é dado a eles.",
+      "characterId": "pedro",
+      "question": "Quem são os felizes?",
+      "characterAnswer": "Não eram os que eu imaginava. Eu ouvi a lista e vi que eram os humildes, os que choram, os que perdoam. Um Reino diferente de tudo o que eu conhecia.",
+      "appNote": "Os capítulos 5 a 7 formam o Sermão do Monte, o primeiro dos cinco grandes discursos de Mateus. Lucas traz um sermão parecido, na planície (Lc 6.20–49).",
+      "ref": "Mt 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_05",
+      "title": "Felizes os Humildes",
+      "ref": "Mt 5.1–48",
+      "state": "playable",
+      "description": "Jesus sobe ao monte e ensina os discípulos. Felizes os humildes, os que choram, os mansos, os que têm fome de justiça, os misericordiosos, os puros de coração e os que promovem a paz. Vocês são o sal da terra e a luz do mundo. Ele não veio abolir a lei, mas cumpri-la: a ira já é homicídio, o desejo já é adultério. Amem os inimigos e orem pelos que perseguem vocês.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_05": [
+      {
+        "id": "st-mt05-1",
+        "characterId": "pedro",
+        "time": "No Monte",
+        "image": "assets/media/mt_05/mt05_mateus_5_post.jpg",
+        "mediaHint": "Uma multidão sentada na encosta de um monte verde junto ao mar da Galileia, ouvindo em silêncio um mestre sentado no alto.",
+        "ref": "Mt 5.1–48 · ONBV",
+        "caption": "Eu ouvi um ensino que virava tudo ao contrário."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_05": [
+      {
+        "id": "post-mt05-mateus-5",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Monte",
+        "ref": "Mt 5.1–48 · ONBV",
+        "badge": "Mateus 5 · Galileia · O Sermão do Monte",
+        "image": "assets/media/mt_05/mt05_mateus_5_post.jpg",
+        "mediaHint": "Uma multidão sentada na encosta de um monte verde junto ao mar da Galileia, ouvindo em silêncio um mestre sentado no alto.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu esperava ouvir que os fortes venceriam. Ele começou pelos fracos: "
+          },
+          {
+            "type": "term",
+            "key": "mateus5",
+            "value": "Felizes são os humildes, porque o Reino dos céus é dado a eles."
+          }
+        ],
+        "verse": {
+          "id": "mt-05-1-48",
+          "ref": "Mateus 5.1–48",
+          "book": "mt",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 48,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.5.NVI"
+        },
+        "contextNote": "Seis vezes Jesus contrasta o que foi dito antigamente com o seu próprio ensino.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt05-1",
+      "eraId": "mt_05",
+      "seriesTitle": "Mateus · O Sermão do Monte",
+      "nextLabel": "Ir para Mt 6",
+      "nextReelId": "reel-mt06-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mt_05/videos/mt05_mateus_5_reel.mp4",
+      "posterAsset": "assets/media/mt_05/mt05_mateus_5_post.jpg",
+      "mediaHint": "Uma multidão sentada na encosta de um monte verde junto ao mar da Galileia, ouvindo em silêncio um mestre sentado no alto.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu ouvi: felizes são os humildes, porque o Reino dos céus é dado a eles.",
+      "subtitle": "“Amem os seus inimigos! Orem por aqueles que perseguem vocês!” — Mt 5.44",
+      "ref": "Mt 5.1–48 · ONBV",
+      "comments": []
+    }
+  ]
+}

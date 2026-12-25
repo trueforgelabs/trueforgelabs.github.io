@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jaquimEBoaz": {
+      "word": "Jaquim e Boaz",
+      "characterId": "salomao",
+      "question": "Por que as colunas do templo receberam nomes?",
+      "characterAnswer": "Jaquim significa 'Ele estabelece', e Boaz, 'nele está a força'. Quem entra na casa do Senhor passa entre essas duas palavras. Também lembro de Boaz, o antepassado do meu pai, que resgatou Rute em Belém.",
+      "appNote": "O 'Mar' de bronze (1 Rs 7.23–26) servia para as abluções dos sacerdotes. As colunas e o Mar serão quebrados pelos babilônios em 2 Rs 25.13.",
+      "ref": "1 Rs 7.21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_07",
+      "title": "Colunas de Bronze e o Mar Fundido",
+      "ref": "1 Rs 7.1–51",
+      "state": "playable",
+      "description": "Salomão constrói o seu palácio em treze anos. Hirão, um artesão de bronze de Tiro, faz as colunas Jaquim e Boaz, o grande tanque chamado Mar, as bases com rodas e todos os utensílios do templo; Salomão faz os objetos de ouro do interior.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_07": [
+      {
+        "id": "st-1rs07-1",
+        "characterId": "salomao",
+        "time": "Vale do Jordão · Fundição de Bronze",
+        "image": "assets/media/1rs_07/1rs07_mar_fundido_post.jpg",
+        "mediaHint": "Artesãos de Tiro despejando bronze derretido em moldes de argila no vale do Jordão, com as colunas Jaquim e Boaz já erguidas na entrada do templo e o grande Mar de bronze sobre doze bois.",
+        "ref": "1 Rs 7.1–51 · ONBV",
+        "caption": "Mandei buscar em Tiro um mestre do bronze, filho de uma viúva da tribo de Naftali. Ele fundiu tudo no vale do Jordão, em moldes de barro."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_07": [
+      {
+        "id": "post-1rs07-mar-fundido",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Vale do Jordão · Fundição de Bronze",
+        "ref": "1 Rs 7.1–51 · ONBV",
+        "badge": "1 Reis 7 · O Templo · Jaquim e Boaz",
+        "image": "assets/media/1rs_07/1rs07_mar_fundido_post.jpg",
+        "mediaHint": "Artesãos de Tiro despejando bronze derretido em moldes de argila no vale do Jordão, com as colunas Jaquim e Boaz já erguidas na entrada do templo e o grande Mar de bronze sobre doze bois.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na entrada do templo erguemos duas colunas de bronze: "
+          },
+          {
+            "type": "term",
+            "key": "jaquimEBoaz",
+            "value": "Jaquim e Boaz"
+          },
+          {
+            "type": "text",
+            "value": ". No pátio, o Mar fundido, um tanque gigantesco sobre doze bois, três olhando para cada lado. Era tanto bronze que nem se pesou."
+          }
+        ],
+        "verse": {
+          "id": "1rs-07-1-51",
+          "ref": "1 Reis 7.1–51",
+          "book": "1rs",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 51,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.7.NVI"
+        },
+        "contextNote": "O palácio de Salomão levou treze anos, quase o dobro do templo (1 Rs 6.38; 7.1), detalhe que o texto registra sem comentário.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs07-1",
+      "eraId": "1rs_07",
+      "seriesTitle": "1 Reis · O Templo",
+      "nextLabel": "Ir para 1 Rs 8",
+      "nextReelId": "reel-1rs08-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/1rs_07/videos/1rs07_mar_fundido_reel.mp4",
+      "posterAsset": "assets/media/1rs_07/1rs07_mar_fundido_post.jpg",
+      "mediaHint": "Artesãos de Tiro despejando bronze derretido em moldes de argila no vale do Jordão, com as colunas Jaquim e Boaz já erguidas na entrada do templo e o grande Mar de bronze sobre doze bois.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Bronze derretido no vale do Jordão: colunas, bacias e um Mar sobre doze bois.",
+      "subtitle": "“A uma, a que estava ao sul, deu o nome de Jaquim; e à outra, que ficava ao norte, deu o nome de Boaz.” — 1 Rs 7.21",
+      "ref": "1 Rs 7.1–51 · ONBV",
+      "comments": []
+    }
+  ]
+}

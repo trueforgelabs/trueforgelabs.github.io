@@ -1,0 +1,122 @@
+{
+  "characters": {},
+  "terms": {
+    "conselhoFrustrado": {
+      "word": "o Senhor fez com que o conselho de Aitofel não fosse aceito",
+      "characterId": "husai",
+      "question": "Se o conselho de Aitofel era melhor, por que Absalão preferiu o seu?",
+      "characterAnswer": "Porque eu falei ao orgulho dele: um exército imenso, ele à frente, a glória toda dele. Mas não foi só a minha eloquência. O rei tinha orado para que o conselho de Aitofel virasse loucura — e o Senhor respondeu.",
+      "appNote": "O texto afirma explicitamente a mão de Deus na história (2 Sm 17.14), respondendo à oração de Davi em 15.31. Aitofel, percebendo a derrota, põe a casa em ordem e se enforca (17.23).",
+      "ref": "2 Sm 17.14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_17",
+      "title": "O Conselho de Husai",
+      "ref": "2 Sm 17.1–29",
+      "state": "playable",
+      "description": "Aitofel propõe atacar Davi naquela mesma noite com doze mil homens. Husai convence Absalão a esperar e reunir todo Israel. O Senhor frustra o bom conselho de Aitofel. Jônatas e Aimaás levam a notícia a Davi escondidos num poço; Aitofel volta para casa e se enforca. Davi chega a Maanaim, onde Barzilai o sustenta.",
+      "avatars": [
+        "husai",
+        "aitofel",
+        "absalao",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_17": [
+      {
+        "id": "st-2sm17-1",
+        "characterId": "husai",
+        "time": "Conselho de Absalão · Jerusalém",
+        "image": "assets/media/2sm_17/2sm17_conselho_husai_post.jpg",
+        "mediaHint": "Husai falando com gestos amplos diante de Absalão e dos anciãos, enquanto Aitofel, sentado de braços cruzados, percebe que seu conselho foi rejeitado.",
+        "ref": "2 Sm 17.1–29 · ONBV",
+        "caption": "Aitofel queria atacar o rei naquela mesma noite, enquanto ele estava cansado. Era o conselho certo — e eu precisava desfazê-lo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_17": [
+      {
+        "id": "post-2sm17-conselho-husai",
+        "type": "image",
+        "characterId": "husai",
+        "time": "Conselho de Absalão · Jerusalém",
+        "ref": "2 Sm 17.1–29 · ONBV",
+        "badge": "2 Samuel 17 · Jerusalém · O Senhor Frustra o Conselho",
+        "image": "assets/media/2sm_17/2sm17_conselho_husai_post.jpg",
+        "mediaHint": "Husai falando com gestos amplos diante de Absalão e dos anciãos, enquanto Aitofel, sentado de braços cruzados, percebe que seu conselho foi rejeitado.",
+        "featuredCharacters": [
+          "husai",
+          "aitofel",
+          "absalao"
+        ],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Lembrei a "
+          },
+          {
+            "type": "mention",
+            "characterId": "absalao",
+            "value": "@absalao.principe"
+          },
+          {
+            "type": "text",
+            "value": " que o pai dele é um guerreiro como uma ursa a quem roubaram os filhotes. Disse: reúna todo Israel, de Dã a Berseba, e vá você mesmo à frente! Eles preferiram o meu conselho, porque "
+          },
+          {
+            "type": "term",
+            "key": "conselhoFrustrado",
+            "value": "o Senhor fez com que o conselho de Aitofel não fosse aceito"
+          },
+          {
+            "type": "text",
+            "value": " Mandei avisar o rei para atravessar o Jordão sem demora."
+          }
+        ],
+        "verse": {
+          "id": "2sm-17-1-29",
+          "ref": "2 Samuel 17.1–29",
+          "book": "2sm",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.17.NVI"
+        },
+        "contextNote": "Barzilai, Sobi (filho do rei amonita) e Maquir (que abrigara Mefibosete) levam camas, utensílios e comida a Davi em Maanaim (2 Sm 17.27–29).",
+        "comments": [
+          {
+            "characterId": "aitofel",
+            "role": "Conselheiro de Absalão",
+            "text": "Se não atacarem agora, tudo estará perdido. Vou para casa em Gilo pôr minha casa em ordem."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm17-1",
+      "eraId": "2sm_17",
+      "seriesTitle": "2 Samuel · A Revolta de Absalão",
+      "nextLabel": "Ir para 2 Sm 18",
+      "nextReelId": "reel-2sm18-1",
+      "characterId": "husai",
+      "videoAsset": "assets/media/2sm_17/videos/2sm17_conselho_husai_reel.mp4",
+      "posterAsset": "assets/media/2sm_17/2sm17_conselho_husai_post.jpg",
+      "mediaHint": "Husai falando com gestos amplos diante de Absalão e dos anciãos, enquanto Aitofel, sentado de braços cruzados, percebe que seu conselho foi rejeitado.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "O melhor conselho foi rejeitado, porque o Senhor ouviu a oração do rei.",
+      "subtitle": "“O conselho de Husai, o arquita, é mais sábio do que o de Aitofel” — 2 Sm 17.14",
+      "ref": "2 Sm 17.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "characters": {},
+  "terms": {
+    "deusNaoMente": {
+      "word": "“Deus não é homem para que minta”",
+      "characterId": "balaao",
+      "question": "Por que Balaque ficou furioso ao ouvir seus dois primeiros oráculos?",
+      "characterAnswer": "Porque ele pagou caro por maldições e recebeu as maiores bênçãos que meus lábios já pronunciaram! Mesmo mudando o mirante para o alto do Pisga, a palavra de Deus rompeu pela minha boca: “Deus não é homem para que minta, nem filho de homem para que se arrependa. Recebi ordem para abençoar; Ele abençoou, e eu não posso mudar isso!”",
+      "appNote": "Números 23.19 é uma das declarações mais solenes de toda a Escritura sobre a fidelidade imutável de Deus — saída ironicamente da boca de um adivinho contratado por um inimigo!",
+      "ref": "Nm 23.18–24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_23",
+      "title": "Os Primeiros Oráculos: Ninguém Amaldiçoa Quem Deus Abençoou",
+      "ref": "Nm 23.1–30",
+      "state": "playable",
+      "description": "Por duas vezes Balaque ergue sete altares nos montes de Moabe esperando ouvir maldições contra Israel — e por duas vezes Deus transforma a boca de Balaão em bênçãos retumbantes: “Deus não é homem para que minta!”",
+      "avatars": [
+        "balaao",
+        "balaque",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_23": [
+      {
+        "id": "st-nm23-1",
+        "characterId": "balaque",
+        "time": "Alto do Pisga · Frustração Real",
+        "image": "assets/media/nm_23/nm23_oraculos_moabe_post.jpg",
+        "mediaHint": "Sete altares de pedra fumegando no topo de uma montanha rochosa com vista panorâmica para as tendas brancas de Israel lá embaixo no vale; Balaão com braços abertos em profecia e Balaque exasperado.",
+        "ref": "Nm 23.11–26 · ONBV",
+        "caption": "Sete altares, novilhos, carneiros e dois mirantes diferentes — e toda vez que mando amaldiçoar esse povo, saem apenas bênçãos ainda maiores!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_23": [
+      {
+        "id": "post-nm23-dois-oraculos",
+        "type": "image",
+        "characterId": "balaao",
+        "time": "Bamote-Baal e Alto do Pisga · Moabe",
+        "ref": "Nm 23.1–30 · ONBV",
+        "badge": "Números 23 · Capítulo completo · Bênção irreversível",
+        "image": "assets/media/nm_23/nm23_oraculos_moabe_post.jpg",
+        "mediaHint": "Topo das montanhas de Moabe sob céu amplo: sete altares fumegantes, Balaão falando inspirado para o vale iluminado onde Israel acampa em paz e Balaque incrédulo ao lado.",
+        "featuredCharacters": [
+          "balaao",
+          "balaque"
+        ],
+        "likes": 846,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Duas vezes "
+          },
+          {
+            "type": "mention",
+            "characterId": "balaque",
+            "value": "@balaque.moabe"
+          },
+          {
+            "type": "text",
+            "value": " ergueu sete altares esperando que eu amaldiçoasse Israel lá embaixo no vale. Em Bamote-Baal perguntei: “Como amaldiçoarei a quem Deus não amaldiçoou?” E no alto do Pisga declarei diante do rei furioso: "
+          },
+          {
+            "type": "term",
+            "key": "deusNaoMente",
+            "value": "“Deus não é homem para que minta”"
+          },
+          {
+            "type": "text",
+            "value": " — nenhuma feitiçaria nem encantamento prevalece contra Jacó, porque o Senhor está com eles!"
+          }
+        ],
+        "verse": {
+          "id": "nm-23-1-30",
+          "ref": "Números 23.1–30",
+          "book": "nm",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.23.NVI"
+        },
+        "contextNote": "Mesmo com todos os tropeços de Israel no deserto, Deus olha para o seu povo através da sua aliança fiel e o protege invisivelmente dos ataques espirituais inimigos.",
+        "comments": [
+          {
+            "characterId": "balaque",
+            "role": "Rei de Moabe",
+            "text": "Não os amaldiçoe, mas pelo menos pare de abençoá-los! Vamos ao cume do Peor — quem sabe de lá o resultado muda!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm23-1",
+      "eraId": "nm_23",
+      "seriesTitle": "Números 23 · “Deus Não é Homem Para que Minta”",
+      "nextLabel": "Próximo: A Estrela que Procederá de Jacó",
+      "nextReelId": "reel-nm24-1",
+      "characterId": "balaao",
+      "videoAsset": "assets/media/nm_23/videos/nm23_oraculos_reel.mp4",
+      "posterAsset": "assets/media/nm_23/nm23_oraculos_moabe_post.jpg",
+      "mediaHint": "Vista aérea dos sete altares no alto do Pisga descendo até o imenso acampamento pacífico de Israel banhado de luz dourada.",
+      "durationLabel": "0:32",
+      "likes": 804,
+      "caption": "O rei pediu maldição, mas minha boca só pôde proclamar a verdade: Deus não mente, e ninguém desfaz a bênção que Ele decretou!",
+      "subtitle": "“Deus não é homem para que minta… Ele abençoou, e não posso mudar isso.” — Nm 23.19–20",
+      "ref": "Nm 23.18–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "characters": {
+    "cornelio": {
+      "id": "cornelio",
+      "name": "Cornélio, o centurião",
+      "handle": "@cornelio.centuriao",
+      "avatar": "assets/characters/cornelio/avatar.jpg",
+      "sheetAsset": "assets/characters/cornelio/sheet.jpg",
+      "status": "Minhas orações subiram até Deus",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_10",
+      "bio": "Centurião romano do regimento Italiano, em Cesareia. Eu e a minha família temíamos a Deus. Um anjo mandou chamar Pedro, e o Espírito Santo desceu sobre a minha casa.",
+      "lineage": "Centurião · Regimento Italiano"
+    }
+  },
+  "terms": {
+    "atos10": {
+      "word": "Eu não sou um deus; sou homem como você!",
+      "characterId": "cornelio",
+      "question": "Por que era difícil para Pedro entrar ali?",
+      "characterAnswer": "Porque a lei dos judeus não deixava um judeu entrar na casa de um gentio. Ele mesmo disse isso ao chegar. Deus tinha mostrado a ele numa visão que não devia chamar ninguém de impuro. Eu e a minha casa recebemos o Espírito enquanto ele falava.",
+      "appNote": "Cornélio comandava um regimento chamado Italiano (10.1). Cesareia era a capital romana da Judeia, à beira do Mediterrâneo.",
+      "ref": "At 10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_10",
+      "title": "Não Chame de Impuro",
+      "ref": "At 10.1–48",
+      "state": "playable",
+      "description": "Em Cesareia, o centurião Cornélio, homem piedoso que ora e dá esmolas, vê um anjo que o manda chamar Pedro. Em Jope, Pedro tem uma visão de animais impuros e ouve: não chame de impuro o que Deus purificou. Ele vai à casa de Cornélio e entende que Deus aceita pessoas de todas as nações. Enquanto Pedro fala de Jesus, o Espírito Santo desce sobre todos os que ouvem, e eles são batizados.",
+      "avatars": [
+        "cornelio",
+        "pedro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_10": [
+      {
+        "id": "st-at10-1",
+        "characterId": "cornelio",
+        "time": "Em Cesareia",
+        "image": "assets/media/at_10/at10_atos_10_post.jpg",
+        "mediaHint": "Um centurião romano ajoelhado na entrada da sua casa diante de um pescador judeu, que o levanta pelo braço.",
+        "ref": "At 10.1–48 · ONBV",
+        "caption": "Eu me ajoelhei diante de Pedro."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_10": [
+      {
+        "id": "post-at10-atos-10",
+        "type": "image",
+        "characterId": "cornelio",
+        "time": "Em Cesareia",
+        "ref": "At 10.1–48 · ONBV",
+        "badge": "Atos 10 · Cesareia · A Casa de um Gentio",
+        "image": "assets/media/at_10/at10_atos_10_post.jpg",
+        "mediaHint": "Um centurião romano ajoelhado na entrada da sua casa diante de um pescador judeu, que o levanta pelo braço.",
+        "featuredCharacters": [
+          "cornelio"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu era centurião romano e orava ao Deus de Israel. Quando Pedro entrou, eu me prostrei. Ele me levantou e disse: "
+          },
+          {
+            "type": "term",
+            "key": "atos10",
+            "value": "Eu não sou um deus; sou homem como você!"
+          }
+        ],
+        "verse": {
+          "id": "at-10-1-48",
+          "ref": "Atos 10.1–48",
+          "book": "at",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 48,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.10.NVI"
+        },
+        "contextNote": "Pedro declara que, em cada nação, Deus tem aqueles que o adoram e são aceitáveis a ele (10.35).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at10-1",
+      "eraId": "at_10",
+      "seriesTitle": "Atos · Judeia, Samaria e os Gentios",
+      "nextLabel": "Ir para At 11",
+      "nextReelId": "reel-at11-1",
+      "characterId": "cornelio",
+      "videoAsset": "assets/media/at_10/videos/at10_atos_10_reel.mp4",
+      "posterAsset": "assets/media/at_10/at10_atos_10_post.jpg",
+      "mediaHint": "Um centurião romano ajoelhado na entrada da sua casa diante de um pescador judeu, que o levanta pelo braço.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Eu vi o Espírito Santo descer sobre a minha casa.",
+      "subtitle": "“Não chame de impuro o que Deus purificou” — At 10.15",
+      "ref": "At 10.1–48 · ONBV",
+      "comments": []
+    }
+  ]
+}

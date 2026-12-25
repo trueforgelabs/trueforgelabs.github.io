@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "emComumComDavi": {
+      "word": "que temos em comum com Davi",
+      "characterId": "roboao",
+      "question": "Por que você seguiu o conselho dos jovens?",
+      "characterAnswer": "Porque eu queria mostrar força logo no começo. Achei que a bondade seria fraqueza. Perdi dez tribos num dia. Mas o Senhor também conduzia tudo isso, para cumprir a palavra do profeta Aías.",
+      "appNote": "A palavra de Aías a Jeroboão está em 1 Rs 11.29–39, citada em 2 Cr 10.15. Relato paralelo em 1 Rs 12.",
+      "ref": "2 Cr 10.13–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_10",
+      "title": "Que Temos em Comum com Davi?",
+      "ref": "2 Cr 10.1–19",
+      "state": "playable",
+      "description": "Roboão vai a Siquém para ser proclamado rei. O povo, liderado por Jeroboão, pede alívio do trabalho pesado. Roboão despreza o conselho dos anciãos e segue o dos jovens: prometo um jugo mais pesado. As tribos do norte se separam, e Roboão foge para Jerusalém.",
+      "avatars": [
+        "roboao",
+        "jeroboao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_10": [
+      {
+        "id": "st-2cr10-1",
+        "characterId": "roboao",
+        "time": "Siquém · Assembleia de Israel",
+        "image": "assets/media/2cr_10/2cr10_divisao_do_reino_post.jpg",
+        "mediaHint": "O jovem rei Roboão de pé diante da multidão em Siquém, apontando com arrogância, enquanto os anciãos baixam a cabeça e o povo começa a dar as costas.",
+        "ref": "2 Cr 10.1–19 · ONBV",
+        "caption": "Os anciãos que serviram meu pai me aconselharam a ser bondoso com o povo. Os jovens que cresceram comigo disseram outra coisa."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_10": [
+      {
+        "id": "post-2cr10-divisao-do-reino",
+        "type": "image",
+        "characterId": "roboao",
+        "time": "Siquém · Assembleia de Israel",
+        "ref": "2 Cr 10.1–19 · ONBV",
+        "badge": "2 Crônicas 10 · Siquém · O Reino se Divide",
+        "image": "assets/media/2cr_10/2cr10_divisao_do_reino_post.jpg",
+        "mediaHint": "O jovem rei Roboão de pé diante da multidão em Siquém, apontando com arrogância, enquanto os anciãos baixam a cabeça e o povo começa a dar as costas.",
+        "featuredCharacters": [
+          "roboao",
+          "jeroboao"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Respondi ao povo com dureza: meu pai pôs sobre vocês um jugo pesado; eu o farei ainda mais pesado! O povo gritou: "
+          },
+          {
+            "type": "term",
+            "key": "emComumComDavi",
+            "value": "que temos em comum com Davi"
+          },
+          {
+            "type": "text",
+            "value": "? Vamos para casa, ó Israel! As tribos do norte foram embora, e eu precisei fugir para Jerusalém."
+          }
+        ],
+        "verse": {
+          "id": "2cr-10-1-19",
+          "ref": "2 Crônicas 10.1–19",
+          "book": "2cr",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.10.NVI"
+        },
+        "contextNote": "Crônicas segue apenas os reis de Judá daqui em diante, mencionando Israel quando os dois reinos se cruzam.",
+        "comments": [
+          {
+            "characterId": "jeroboao",
+            "role": "Líder de Israel",
+            "text": "Alivie o trabalho pesado que o seu pai nos impôs, e nós serviremos você."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr10-1",
+      "eraId": "2cr_10",
+      "seriesTitle": "2 Crônicas · O Reino de Judá",
+      "nextLabel": "Ir para 2 Cr 11",
+      "nextReelId": "reel-2cr11-1",
+      "characterId": "roboao",
+      "videoAsset": "assets/media/2cr_10/videos/2cr10_divisao_do_reino_reel.mp4",
+      "posterAsset": "assets/media/2cr_10/2cr10_divisao_do_reino_post.jpg",
+      "mediaHint": "O jovem rei Roboão de pé diante da multidão em Siquém, apontando com arrogância, enquanto os anciãos baixam a cabeça e o povo começa a dar as costas.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Prometi um jugo mais pesado, e dez tribos me deram as costas.",
+      "subtitle": "“Que temos em comum com Davi?” — 2 Cr 10.16",
+      "ref": "2 Cr 10.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

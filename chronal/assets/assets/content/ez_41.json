@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel41": {
+      "word": "Agora nós estamos dentro do Lugar Santíssimo",
+      "characterId": "ezequiel",
+      "question": "Por que Ezequiel não entrou no Lugar Santíssimo?",
+      "characterAnswer": "Porque só o sumo sacerdote entrava ali, uma vez por ano. Eu era sacerdote, mas não tinha esse direito. O guia entrou e me disse o nome do lugar.",
+      "appNote": "Lv 16 descreve a entrada do sumo sacerdote no Lugar Santíssimo no Dia da Expiação. Hb 10.19–20 diz que Jesus abriu o caminho para o santuário.",
+      "ref": "Ez 41 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_41",
+      "title": "O Lugar Santíssimo",
+      "ref": "Ez 41.1–26",
+      "state": "playable",
+      "description": "O homem mede o santuário interno, o Lugar Santíssimo, e as salas laterais em três andares ao redor do templo. As paredes são revestidas de madeira e decoradas com querubins e palmeiras; cada querubim tem um rosto de homem e outro de leão. Diante do santuário há uma mesa de madeira: a mesa que está diante do Senhor.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_41": [
+      {
+        "id": "st-ez41-1",
+        "characterId": "ezequiel",
+        "time": "Dentro do Templo",
+        "image": "assets/media/ez_41/ez41_ezequiel_41_post.jpg",
+        "mediaHint": "O interior de um templo revestido de madeira com entalhes de querubins e palmeiras, e uma porta para uma sala quadrada interior.",
+        "ref": "Ez 41.1–26 · ONBV",
+        "caption": "Eu entrei no templo novo e vi o Lugar Santíssimo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_41": [
+      {
+        "id": "post-ez41-ezequiel-41",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "Dentro do Templo",
+        "ref": "Ez 41.1–26 · ONBV",
+        "badge": "Ezequiel 41 · O Novo Templo · Querubins e Palmeiras",
+        "image": "assets/media/ez_41/ez41_ezequiel_41_post.jpg",
+        "mediaHint": "O interior de um templo revestido de madeira com entalhes de querubins e palmeiras, e uma porta para uma sala quadrada interior.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 1017,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O homem mediu a sala do fundo e me disse: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel41",
+            "value": "Agora nós estamos dentro do Lugar Santíssimo"
+          },
+          {
+            "type": "text",
+            "value": ". Eu fiquei na porta, sem entrar."
+          }
+        ],
+        "verse": {
+          "id": "ez-41-1-26",
+          "ref": "Ezequiel 41.1–26",
+          "book": "ez",
+          "chapter": 41,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.41.NVI"
+        },
+        "contextNote": "As palmeiras e querubins lembram as decorações do templo de Salomão (1 Rs 6.29).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez41-1",
+      "eraId": "ez_41",
+      "seriesTitle": "Ezequiel · O Novo Templo",
+      "nextLabel": "Ir para Ez 42",
+      "nextReelId": "reel-ez42-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_41/videos/ez41_ezequiel_41_reel.mp4",
+      "posterAsset": "assets/media/ez_41/ez41_ezequiel_41_post.jpg",
+      "mediaHint": "O interior de um templo revestido de madeira com entalhes de querubins e palmeiras, e uma porta para uma sala quadrada interior.",
+      "durationLabel": "0:31",
+      "likes": 1171,
+      "caption": "Eu ouvi: agora estamos dentro do Lugar Santíssimo.",
+      "subtitle": "“Agora nós estamos dentro do Lugar Santíssimo” — Ez 41.4",
+      "ref": "Ez 41.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

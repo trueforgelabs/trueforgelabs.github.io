@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "isaias42": {
+      "word": "Não quebrará o caniço rachado",
+      "characterId": "isaias",
+      "question": "Quem é o servo?",
+      "characterAnswer": "Às vezes o servo é Israel, que falhou. Mas eu vi também um servo que faz o que Israel não fez: traz luz às nações. Mt 12.18–21 diz que esse servo é Jesus.",
+      "appNote": "Mt 12.18–21 cita 42.1–4 sobre Jesus. A voz do céu no batismo de Jesus (Mt 3.17) ecoa 42.1: em quem tenho prazer. Lc 2.32 ecoa a luz para os gentios.",
+      "ref": "Is 42 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "is_42",
+      "title": "O Servo Escolhido",
+      "ref": "Is 42.1–25",
+      "state": "playable",
+      "description": "Deus apresenta o seu servo: ele tem o Espírito de Deus e trará justiça às nações. Não grita nas ruas, não quebra a cana rachada nem apaga o pavio que fumega. Ele será aliança para o povo e luz para os gentios. Toda a terra deve cantar um cântico novo. Mas Israel, o servo cego e surdo, não entendeu.",
+      "avatars": [
+        "isaias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "is_42": [
+      {
+        "id": "st-is42-1",
+        "characterId": "isaias",
+        "time": "O Primeiro Cântico do Servo",
+        "image": "assets/media/is_42/is42_isaias_42_post.jpg",
+        "mediaHint": "Um homem humilde segurando com cuidado uma cana rachada e protegendo uma pequena chama do vento.",
+        "ref": "Is 42.1–25 · ONBV",
+        "caption": "Eu ouvi Deus apresentar o seu servo escolhido."
+      }
+    ]
+  },
+  "postsByEra": {
+    "is_42": [
+      {
+        "id": "post-is42-isaias-42",
+        "type": "image",
+        "characterId": "isaias",
+        "time": "O Primeiro Cântico do Servo",
+        "ref": "Is 42.1–25 · ONBV",
+        "badge": "Isaías 42 · As Nações · Luz para os Povos",
+        "image": "assets/media/is_42/is42_isaias_42_post.jpg",
+        "mediaHint": "Um homem humilde segurando com cuidado uma cana rachada e protegendo uma pequena chama do vento.",
+        "featuredCharacters": [
+          "isaias"
+        ],
+        "likes": 1054,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus diz: aí está o meu servo, em quem tenho prazer. Eu vi que ele não grita nas ruas e "
+          },
+          {
+            "type": "term",
+            "key": "isaias42",
+            "value": "Não quebrará o caniço rachado"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "is-42-1-25",
+          "ref": "Isaías 42.1–25",
+          "book": "is",
+          "chapter": 42,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ISA.42.NVI"
+        },
+        "contextNote": "Os cânticos do Servo são quatro: 42.1–9, 49.1–13, 50.4–11 e 52.13–53.12.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-is42-1",
+      "eraId": "is_42",
+      "seriesTitle": "Isaías · Consolem o Meu Povo",
+      "nextLabel": "Ir para Is 43",
+      "nextReelId": "reel-is43-1",
+      "characterId": "isaias",
+      "videoAsset": "assets/media/is_42/videos/is42_isaias_42_reel.mp4",
+      "posterAsset": "assets/media/is_42/is42_isaias_42_post.jpg",
+      "mediaHint": "Um homem humilde segurando com cuidado uma cana rachada e protegendo uma pequena chama do vento.",
+      "durationLabel": "0:32",
+      "likes": 1212,
+      "caption": "Eu ouvi Deus: o meu servo não quebra o caniço rachado.",
+      "subtitle": "“Não quebrará o caniço rachado” — Is 42.3",
+      "ref": "Is 42.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

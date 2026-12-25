@@ -1,0 +1,235 @@
+{
+  "characters": {},
+  "terms": {
+    "senhorPelejara": {
+      "word": "“O Senhor pelejará por vocês; fiquem calmos!”",
+      "characterId": "moises",
+      "question": "Qual era o cenário impossível que cercava Israel à beira do Mar Vermelho?",
+      "characterAnswer": "O mar profundo na frente, o deserto fechado aos lados e seiscentos carros de guerra do Faraó avançando atrás de nós! O povo entrou em pânico — e eu gritei pela fé: “Não tenham medo! Fiquem firmes e vejam o livramento que o Senhor fará hoje!” E Deus respondeu: “Diga ao povo que marche!”",
+      "appNote": "A travessia do Mar Vermelho em Êxodo 14 é o maior marco redentor do Antigo Testamento, celebrado em Salmos, profetas e até no Apocalipse.",
+      "ref": "Êx 14.13–15 · ONBV"
+    },
+    "muralhasDeAgua": {
+      "word": "muralha de água à direita e outra à esquerda",
+      "characterId": "moises",
+      "question": "Como a abertura do Mar Vermelho ecoa o livro de Gênesis?",
+      "characterAnswer": "Um vento forte de Deus soprou a noite toda sobre o mar, separou as águas e fez aparecer terra seca no meio — exatamente como o sopro do Criador sobre as águas no início do mundo e o vento que baixou as águas no Dilúvio de Noé! Nasceu ali uma nova criação: o povo livre de Israel!",
+      "appNote": "A coluna de nuvem mudou-se da frente para trás de Israel (v. 19–20), lançando trevas sobre o exército egípcio e iluminando toda a travessia dos israelitas durante a noite!",
+      "ref": "Êx 14.19–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_14",
+      "title": "A Travessia do Mar Vermelho · Livramento",
+      "ref": "Êx 14.1–31",
+      "state": "playable",
+      "description": "Encurralados entre os carros do Faraó e o mar, Israel vê o impossível acontecer: Deus abre o Mar Vermelho em muralhas de água, conduz o povo em terra seca e encerra a escravidão para sempre.",
+      "avatars": [
+        "moises",
+        "farao_exodo",
+        "miria",
+        "arao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_14": [
+      {
+        "id": "st-ex14-1",
+        "characterId": "moises",
+        "time": "Pi-Hairote · Encurralados",
+        "image": "assets/media/ex_14/ex14_perseguicao_mar_post.jpg",
+        "mediaHint": "Entardecer tenso na praia do Mar Vermelho: nuvem de poeira ao fundo com 600 carros egípcios avançando enquanto a coluna de nuvem e fogo desce entre os dois acampamentos e Moisés (aparência canônica) ergue o cajado acalmando o povo assustado.",
+        "ref": "Êx 14.1–20 · ONBV",
+        "caption": "O Faraó se arrependeu e veio atrás de nós com seiscentos carros de guerra! Mas a Coluna de Nuvem passou para trás de nós protegendo nosso acampamento a noite inteira."
+      },
+      {
+        "id": "st-ex14-2",
+        "characterId": "moises",
+        "time": "Meio do Mar Vermelho · Terra seca!",
+        "image": "assets/media/ex_14/ex14_mar_vermelho_aberto_post.jpg",
+        "mediaHint": "Cena épica cinematográfica: Moisés (aparência canônica) com o cajado estendido enquanto o Mar Vermelho se abre em duas muralhas majestosas de água turquesa iluminadas pela coluna de fogo, e o povo inteiro marcha em terra seca pelo fundo do mar.",
+        "ref": "Êx 14.21–31 · ONBV",
+        "caption": "Estendi a mão sobre o mar, o vento forte soprou a noite toda e atravessamos em terra seca com muralhas de água à direita e à esquerda! Ao amanhecer, Israel viu o grande poder do Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_14": [
+      {
+        "id": "post-ex14-perseguicao-farao",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Margem do Mar · Sem saída humana",
+        "ref": "Êx 14.1–18 · ONBV",
+        "badge": "Diálogo · Parte 1/3 · “Fiquem firmes e vejam!”",
+        "image": "assets/media/ex_14/ex14_perseguicao_mar_post.jpg",
+        "mediaHint": "Acampamento à beira do mar sob céu crepuscular: os carros de guerra do Faraó despontando no horizonte poeirento enquanto Moisés (aparência canônica) fica firme diante do povo aterrorizado.",
+        "featuredCharacters": [
+          "moises",
+          "farao_exodo"
+        ],
+        "likes": 1185,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_exodo",
+            "value": "@farao.exodo"
+          },
+          {
+            "type": "text",
+            "value": " surgiu atrás de nós com seiscentos carros, o povo clamou em pânico que teria sido melhor morrer no Egito. Respondi pela fé: "
+          },
+          {
+            "type": "term",
+            "key": "senhorPelejara",
+            "value": "“O Senhor pelejará por vocês; fiquem calmos!”"
+          },
+          {
+            "type": "text",
+            "value": " E Deus ordenou: “Marchem!”"
+          }
+        ],
+        "verse": {
+          "id": "ex-14-1-18",
+          "ref": "Êxodo 14.1–18",
+          "book": "ex",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.14.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. A aparente armadilha geográfica de Pi-Hairote era, na verdade, o palco planejado por Deus para encerrar definitivamente a perseguição egípcia.",
+        "comments": [
+          {
+            "characterId": "farao_exodo",
+            "role": "Arrependimento orgulhoso (Êx 14.5–7)",
+            "text": "O que fizemos ao deixar Israel escapar de nos servir?! Preparem minha carruagem e seiscentos carros escolhidos — eles estão perdidos e cercados pelo mar!",
+            "replies": [
+              {
+                "characterId": "moises",
+                "role": "Palavra de fé no pânico (Êx 14.13–14)",
+                "text": "Não tenham medo! Fiquem firmes e vejam o livramento que o Senhor lhes trará hoje, porque os egípcios que vocês veem hoje nunca mais tornarão a ver! O Senhor pelejará por vocês; fiquem calmos!"
+              }
+            ]
+          },
+          {
+            "characterId": "criacao",
+            "role": "Ordem de marchar (Êx 14.15–16)",
+            "text": "O Senhor respondeu a Moisés: “Diga aos israelitas que marchem! Erga o seu cajado, estenda a mão sobre o mar e divida as águas, para que atravessem pelo meio do mar em terra seca!”",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-ex14-abertura-mar-vermelho",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Noite no Mar Vermelho · Caminho nas águas",
+        "ref": "Êx 14.19–25 · ONBV",
+        "badge": "Êxodo 14 · Parte 2/3 · Muralhas de água",
+        "image": "assets/media/ex_14/ex14_mar_vermelho_aberto_post.jpg",
+        "mediaHint": "Abertura majestosa do Mar Vermelho sob o brilho da coluna de fogo: duas muralhas imensas de água azul-turquesa suspensas à direita e à esquerda enquanto famílias israelitas marcham seguras pelo leito seco.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "miria"
+        ],
+        "likes": 1620,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Anjo de Deus e a coluna de nuvem se colocaram atrás de nós, lançando trevas sobre os egípcios e iluminando a nossa noite! Estendi a mão sobre o mar, um forte vento leste soprou a noite toda e abriu-se uma estrada seca com uma "
+          },
+          {
+            "type": "term",
+            "key": "muralhasDeAgua",
+            "value": "muralha de água à direita e outra à esquerda"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "ex-14-19-25",
+          "ref": "Êxodo 14.19–25",
+          "book": "ex",
+          "chapter": 14,
+          "fromVerse": 19,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.14.NVI"
+        },
+        "contextNote": "Até os soldados egípcios reconheceram por fim a resposta à pergunta do Faraó em Êxodo 5.2: “O Senhor está lutando por Israel contra o Egito!”",
+        "comments": []
+      },
+      {
+        "id": "post-ex14-amanhecer-livre",
+        "type": "image",
+        "characterId": "miria",
+        "time": "Outra margem · Alvorada da liberdade",
+        "ref": "Êx 14.26–31 · ONBV",
+        "badge": "Êxodo 14 · Parte 3/3 · “Israel viu o grande poder”",
+        "image": "assets/media/ex_14/ex14_outra_margem_post.jpg",
+        "mediaHint": "Amanhecer dourado radiante na margem oriental do Mar Vermelho: o mar calmo fechado novamente ao fundo enquanto Moisés, Miriã, Arão e toda a multidão de Israel celebram livres e maravilhados.",
+        "featuredCharacters": [
+          "miria",
+          "moises",
+          "arao"
+        ],
+        "likes": 1340,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Assim que o último israelita pisou firme na outra margem, "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " estendeu a mão e o mar voltou ao seu leito ao romper da manhã, encerrando para sempre a perseguição dos carros egípcios. Naquele dia o Senhor salvou Israel — e todo o povo temeu ao Senhor e confiou nele e em Moisés!"
+          }
+        ],
+        "verse": {
+          "id": "ex-14-26-31",
+          "ref": "Êxodo 14.26–31",
+          "book": "ex",
+          "chapter": 14,
+          "fromVerse": 26,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.14.NVI"
+        },
+        "contextNote": "Na margem oriental da liberdade, a gratidão explode imediatamente no primeiro grande hino musical registrado na Bíblia: o Cântico do Mar em Êxodo 15!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex14-1",
+      "eraId": "ex_14",
+      "seriesTitle": "Mar Vermelho · Muralhas de Água e Liberdade",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex14-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_14/videos/ex14_mar_vermelho.mp4",
+      "posterAsset": "assets/media/ex_14/ex14_mar_vermelho_aberto_post.jpg",
+      "mediaHint": "Vídeo animado épico: Moisés erguendo o cajado enquanto o vento abre duas muralhas monumentais no Mar Vermelho iluminadas pela coluna de fogo e Israel marcha para a liberdade.",
+      "durationLabel": "0:12",
+      "likes": 1590,
+      "caption": "Onde não havia caminho humano, Deus abriu uma estrada seca no meio do mar e salvou Israel para sempre.",
+      "subtitle": "“O Senhor pelejará por vocês; fiquem calmos!” — Êx 14.14",
+      "ref": "Êx 14.13–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

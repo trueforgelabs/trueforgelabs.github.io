@@ -1,0 +1,186 @@
+{
+  "characters": {
+    "eliseba": {
+      "id": "eliseba",
+      "name": "Eliseba",
+      "handle": "@eliseba.arao",
+      "avatar": "assets/characters/eliseba/avatar.jpg",
+      "sheetAsset": "assets/characters/eliseba/sheet.jpg",
+      "status": "Esposa de Arão · Êx 6",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_06",
+      "bio": "Filha de Aminadabe e irmã de Naassom, da tribo de Judá. Casou-se com o sumo sacerdote Arão e foi mãe de Nadabe, Abiú, Eleazar e Itamar.",
+      "lineage": "Filha de Aminadabe · Irmã de Naassom · Esposa de Arão (Êx 6.23)"
+    }
+  },
+  "terms": {
+    "setePromessas": {
+      "word": "sete promessas de redenção",
+      "characterId": "moises",
+      "question": "Quais são as sete promessas que Deus faz em Êxodo 6.6–8?",
+      "characterAnswer": "Sete vezes seguidas Deus diz “EU”: (1) Eu vos tirarei debaixo das cargas, (2) Eu vos livrarei da escravidão, (3) Eu vos resgatarei com braço estendido, (4) Eu vos tomarei por meu povo, (5) Eu serei o vosso Deus, (6) Eu vos levarei à terra jurada e (7) Eu vo-la darei por herança! Tudo depende da fidelidade do Senhor!",
+      "appNote": "Os quatro primeiros verbos (“tirarei, livrarei, resgatarei, tomarei”) deram origem aos quatro cálices tradicionais celebrados na ceia da Páscoa judaica (Sêder) até os dias de hoje!",
+      "ref": "Êx 6.6–8 · ONBV"
+    },
+    "espiritoQuebrantado": {
+      "word": "por causa do desânimo e da escravidão cruel",
+      "characterId": "criacao",
+      "question": "Por que Israel não conseguiu nem ouvir as promessas de Deus em Êxodo 6.9?",
+      "characterAnswer": "O hebraico diz literalmente “por causa da respiração curta” — a angústia da escravidão brutal deixava o povo sem fôlego até para ter esperança! E o mais belo: Deus não desiste de libertá-los mesmo quando estão cansados demais para crer!",
+      "appNote": "A genealogia que ocupa a segunda metade do capítulo (v. 14–27) ancora historicamente Moisés e Arão na tribo de Levi antes de iniciar a grande batalha das dez pragas em Êxodo 7.",
+      "ref": "Êx 6.9, 14–27 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_06",
+      "title": "“Agora Verás o Que Farei” · As Sete Promessas",
+      "ref": "Êx 6.1–30",
+      "state": "playable",
+      "description": "Em resposta ao clamor de Moisés, Deus anuncia as sete grandes promessas da redenção, confirma a linhagem de Moisés e Arão e os reenvia com poder diante do Faraó.",
+      "avatars": [
+        "moises",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_06": [
+      {
+        "id": "st-ex06-1",
+        "characterId": "moises",
+        "time": "Gósen · Resposta do Senhor",
+        "image": "assets/media/ex_06/ex06_promessas_redencao_post.jpg",
+        "mediaHint": "Amanhecer dourado rasgando nuvens densas sobre Gósen: Moisés (aparência canônica) erguendo-se fortalecido ao receber de Deus as sete promessas da redenção enquanto as famílias exaustas descansam ao fundo.",
+        "ref": "Êx 6.1–9 · ONBV",
+        "caption": "“Agora verás o que farei ao faraó!” O Senhor me deu sete promessas firmes de resgate — mas o povo estava tão esmagado pelo trabalho duro que já não tinha forças nem para ouvir."
+      },
+      {
+        "id": "st-ex06-2",
+        "characterId": "arao",
+        "time": "Casa de Levi · Raízes firmes",
+        "image": "assets/media/ex_06/ex06_genealogia_levi_post.jpg",
+        "mediaHint": "Moisés e Arão (aparências canônicas) caminhando ombro a ombro sob o sol matinal rumo ao palácio egípcio com renovada resolução, prontos para os grandes sinais que começam em Êxodo 7.",
+        "ref": "Êx 6.14–30 · ONBV",
+        "caption": "Filhos de Anrão e Joquebede, da tribo de Levi: fomos chamados pelo próprio Senhor para tirar os israelitas do Egito segundo os seus exércitos!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_06": [
+      {
+        "id": "post-ex06-sete-promessas",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Gósen · “Eu sou o Senhor!”",
+        "ref": "Êx 6.1–13 · ONBV",
+        "badge": "Êxodo 6 · Parte 1/2 · Promessa inabalável",
+        "image": "assets/media/ex_06/ex06_promessas_redencao_post.jpg",
+        "mediaHint": "Luz dourada intensa descendo sobre o acampamento em Gósen: Moisés (aparência canônica) anunciando as promessas de libertação a trabalhadores israelitas cansados e cabisbaixos.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 856,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus respondeu ao meu lamento sem me condenar: “Agora verás o que farei ao faraó!” Ele reafirmou o seu nome “SENHOR” com "
+          },
+          {
+            "type": "term",
+            "key": "setePromessas",
+            "value": "sete promessas de redenção"
+          },
+          {
+            "type": "text",
+            "value": ". Anunciei tudo aos israelitas, mas eles não conseguiram me ouvir "
+          },
+          {
+            "type": "term",
+            "key": "espiritoQuebrantado",
+            "value": "por causa do desânimo e da escravidão cruel"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ex-6-1-13",
+          "ref": "Êxodo 6.1–13",
+          "book": "ex",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.6.NVI"
+        },
+        "contextNote": "Repare na ênfase de Êxodo 6.3: os patriarcas conheciam o nome *YHWH* (já presente em Gênesis), mas agora Israel conhecerá na prática o significado pleno desse nome — o Deus Redentor que age poderosamente na história!",
+        "comments": []
+      },
+      {
+        "id": "post-ex06-genealogia-levi",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Linhagem de Israel · Os enviados de Deus",
+        "ref": "Êx 6.14–30 · ONBV",
+        "badge": "Êxodo 6 · Parte 2/2 · Raízes de Moisés e Arão",
+        "image": "assets/media/ex_06/ex06_genealogia_levi_post.jpg",
+        "mediaHint": "Moisés e Arão (aparências canônicas) caminhando juntos pela avenida das esfinges rumo ao palácio real, serenos e decididos antes do início das dez pragas.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 540,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes que comecem os grandes sinais no Egito, registro aqui com honra a linhagem dos nossos antepassados — Rúben, Simeão e a nossa casa de Levi, meus pais Anrão e Joquebede e meus filhos Nadabe, Abiú, Eleazar e Itamar. É a mim e ao meu irmão "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " que o Senhor confiou a missão de conduzir Israel para fora do Egito!"
+          }
+        ],
+        "verse": {
+          "id": "ex-6-14-30",
+          "ref": "Êxodo 6.14–30",
+          "book": "ex",
+          "chapter": 6,
+          "fromVerse": 14,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.6.NVI"
+        },
+        "contextNote": "As genealogias bíblicas nunca são preenchimento vazio: aqui ela apresenta desde já Nadabe, Abiú, Eleazar, Itamar e Fineias — a futura casa sacerdotal de Israel — e marca a virada para os dez sinais no Egito!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex06-1",
+      "eraId": "ex_06",
+      "seriesTitle": "As Sete Promessas · “Agora Verás o Que Farei”",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex06-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_06/videos/ex06_promessas_redencao.mp4",
+      "posterAsset": "assets/media/ex_06/ex06_promessas_redencao_post.jpg",
+      "mediaHint": "Vídeo animado: luz dourada vencendo as sombras sobre Gósen enquanto ecoam as sete promessas de redenção e Moisés e Arão voltam firmes rumo ao trono do Egito.",
+      "durationLabel": "0:12",
+      "likes": 780,
+      "caption": "Mesmo quando o povo está exausto demais para crer, Deus sela sete promessas firmes: “Eu vos resgatarei com braço estendido!”",
+      "subtitle": "“Eu os tomarei como meu povo e serei o seu Deus.” — Êx 6.7",
+      "ref": "Êx 6.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

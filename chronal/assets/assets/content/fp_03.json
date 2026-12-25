@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "filipenses3": {
+      "word": "Esquecendo o passado e aguardando esperançoso aquilo que está à frente",
+      "characterId": "paulo",
+      "question": "O que Paulo perdeu?",
+      "characterAnswer": "Eu perdi a confiança nos meus títulos: a linhagem, a circuncisão, a obediência à lei. Comparado ao ganho de conhecer a Cristo, aquilo valia menos que nada.",
+      "appNote": "Paulo era da tribo de Benjamim, a mesma do rei Saul, cujo nome ele também levava: Saulo (At 13.9).",
+      "ref": "Fp 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "fp_03",
+      "title": "Prossigo para o Prêmio",
+      "ref": "Fp 3.1–21",
+      "state": "playable",
+      "description": "Paulo manda alegrar-se no Senhor e alerta contra os que exigem a circuncisão para a salvação. Ele tinha todos os motivos para confiar na carne: circuncidado ao oitavo dia, da tribo de Benjamim, fariseu, perseguidor da igreja. Tudo isso ele considera perda diante de conhecer a Cristo. Esquecendo o passado, ele avança para o prêmio. A nossa pátria está no céu.",
+      "avatars": [
+        "paulo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "fp_03": [
+      {
+        "id": "st-fp03-1",
+        "characterId": "paulo",
+        "time": "Na Corrida",
+        "image": "assets/media/fp_03/fp03_filipenses_3_post.jpg",
+        "mediaHint": "Um corredor antigo inclinado para a frente na reta final de um estádio de pedra, com os olhos fixos na chegada.",
+        "ref": "Fp 3.1–21 · ONBV",
+        "caption": "Eu joguei fora tudo de que me orgulhava."
+      }
+    ]
+  },
+  "postsByEra": {
+    "fp_03": [
+      {
+        "id": "post-fp03-filipenses-3",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Na Corrida",
+        "ref": "Fp 3.1–21 · ONBV",
+        "badge": "Filipenses 3 · Filipos · Esquecendo o Passado",
+        "image": "assets/media/fp_03/fp03_filipenses_3_post.jpg",
+        "mediaHint": "Um corredor antigo inclinado para a frente na reta final de um estádio de pedra, com os olhos fixos na chegada.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu era hebreu, fariseu e zeloso a ponto de perseguir a igreja. Joguei tudo fora. Agora, "
+          },
+          {
+            "type": "term",
+            "key": "filipenses3",
+            "value": "Esquecendo o passado e aguardando esperançoso aquilo que está à frente"
+          },
+          {
+            "type": "text",
+            "value": ", eu corro para o prêmio."
+          }
+        ],
+        "verse": {
+          "id": "fp-03-1-21",
+          "ref": "Filipenses 3.1–21",
+          "book": "fp",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PHP.3.NVI"
+        },
+        "contextNote": "3.20: a nossa pátria está no céu.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-fp03-1",
+      "eraId": "fp_03",
+      "seriesTitle": "Filipenses · A Alegria na Prisão",
+      "nextLabel": "Ir para Fp 4",
+      "nextReelId": "reel-fp04-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/fp_03/videos/fp03_filipenses_3_reel.mp4",
+      "posterAsset": "assets/media/fp_03/fp03_filipenses_3_post.jpg",
+      "mediaHint": "Um corredor antigo inclinado para a frente na reta final de um estádio de pedra, com os olhos fixos na chegada.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu escrevi: esforço-me para chegar ao fim da corrida.",
+      "subtitle": "“o ganho inestimável de conhecer a Cristo Jesus, meu Senhor” — Fp 3.8",
+      "ref": "Fp 3.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

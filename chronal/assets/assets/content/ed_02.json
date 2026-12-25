@@ -1,0 +1,146 @@
+{
+  "characters": {
+    "zorobabel": {
+      "id": "zorobabel",
+      "name": "Zorobabel",
+      "handle": "@zorobabel.juda",
+      "avatar": "assets/characters/zorobabel/avatar.jpg",
+      "sheetAsset": "assets/characters/zorobabel/sheet.jpg",
+      "status": "Líder dos que voltaram",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ed_02",
+      "bio": "Filho de Sealtiel, da família do rei Davi. Liderei os exilados de volta da Babilônia para Jerusalém e comecei a reconstruir o templo do Senhor.",
+      "lineage": "Filho de Sealtiel · Casa de Davi"
+    },
+    "jesua": {
+      "id": "jesua",
+      "name": "Jesua",
+      "handle": "@jesua.sacerdote",
+      "avatar": "assets/characters/jesua/avatar.jpg",
+      "sheetAsset": "assets/characters/jesua/sheet.jpg",
+      "status": "Sumo sacerdote da volta",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ed_02",
+      "bio": "Filho de Jozadaque, sacerdote. Voltei da Babilônia com Zorobabel. Reconstruímos o altar no mesmo lugar de antes e voltamos a oferecer sacrifícios ao Senhor pela manhã e à tarde.",
+      "lineage": "Filho de Jozadaque · Sacerdote"
+    }
+  },
+  "terms": {
+    "deAcordoComPossibilidades": {
+      "word": "de acordo com as suas possibilidades",
+      "characterId": "zorobabel",
+      "question": "Por que a lista dos que voltaram é tão detalhada?",
+      "characterAnswer": "Porque cada nome era uma família que escolheu deixar a Babilônia para recomeçar numa terra em ruínas. Voltar não era obrigação; era fé. E alguns sacerdotes que não encontraram o registro das famílias tiveram de esperar uma resposta de Deus.",
+      "appNote": "A mesma lista aparece em Ne 7.6–73. Zorobabel é neto do rei Joaquim (1 Cr 3.17–19) e aparece na genealogia de Jesus (Mt 1.12–13).",
+      "ref": "Ed 2.64–69 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ed_02",
+      "title": "Os Que Voltaram",
+      "ref": "Ed 2.1–70",
+      "state": "playable",
+      "description": "A lista dos exilados que voltam para Jerusalém e Judá com Zorobabel, Jesua e outros líderes, família por família, com sacerdotes, levitas, cantores, porteiros e servidores do templo. Ao todo, 42.360 pessoas, além de servos e cantores. Ao chegar, os chefes das famílias contribuem para reconstruir o templo.",
+      "avatars": [
+        "zorobabel",
+        "jesua"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ed_02": [
+      {
+        "id": "st-ed02-1",
+        "characterId": "zorobabel",
+        "time": "Caminho da Babilônia a Jerusalém",
+        "image": "assets/media/ed_02/ed02_os_que_voltaram_post.jpg",
+        "mediaHint": "Uma longa caravana de famílias judias com camelos, jumentos e carroças chegando às ruínas de Jerusalém, liderada por Zorobabel e pelo sacerdote Jesua.",
+        "ref": "Ed 2.1–70 · ONBV",
+        "caption": "Cada família trouxe o seu registro. Contamos todos os que subiram da Babilônia: homens, mulheres, crianças, servos e cantores."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ed_02": [
+      {
+        "id": "post-ed02-os-que-voltaram",
+        "type": "image",
+        "characterId": "zorobabel",
+        "time": "Caminho da Babilônia a Jerusalém",
+        "ref": "Ed 2.1–70 · ONBV",
+        "badge": "Esdras 2 · Jerusalém · Quarenta e Dois Mil",
+        "image": "assets/media/ed_02/ed02_os_que_voltaram_post.jpg",
+        "mediaHint": "Uma longa caravana de famílias judias com camelos, jumentos e carroças chegando às ruínas de Jerusalém, liderada por Zorobabel e pelo sacerdote Jesua.",
+        "featuredCharacters": [
+          "zorobabel",
+          "jesua"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Voltamos à terra de onde Nabucodonosor nos levou: 42.360 pessoas, família por família. Quando chegamos às ruínas do templo, os chefes das famílias deram "
+          },
+          {
+            "type": "term",
+            "key": "deAcordoComPossibilidades",
+            "value": "de acordo com as suas possibilidades"
+          },
+          {
+            "type": "text",
+            "value": ": ouro, prata e roupas para os sacerdotes. "
+          },
+          {
+            "type": "mention",
+            "characterId": "jesua",
+            "value": "@jesua.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e eu íamos à frente."
+          }
+        ],
+        "verse": {
+          "id": "ed-02-1-70",
+          "ref": "Esdras 2.1–70",
+          "book": "ed",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 70,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZR.2.NVI"
+        },
+        "contextNote": "Sacerdotes que não encontraram seus nomes nos registros ficaram afastados até que um sacerdote consultasse o Urim e o Tumim (Ed 2.61–63).",
+        "comments": [
+          {
+            "characterId": "jesua",
+            "role": "Sacerdote",
+            "text": "Levamos cem vestes sacerdotais. O serviço do Senhor vai recomeçar."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ed02-1",
+      "eraId": "ed_02",
+      "seriesTitle": "Esdras · A Volta",
+      "nextLabel": "Ir para Ed 3",
+      "nextReelId": "reel-ed03-1",
+      "characterId": "zorobabel",
+      "videoAsset": "assets/media/ed_02/videos/ed02_os_que_voltaram_reel.mp4",
+      "posterAsset": "assets/media/ed_02/ed02_os_que_voltaram_post.jpg",
+      "mediaHint": "Uma longa caravana de famílias judias com camelos, jumentos e carroças chegando às ruínas de Jerusalém, liderada por Zorobabel e pelo sacerdote Jesua.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Voltamos quarenta e dois mil da Babilônia para uma cidade em ruínas.",
+      "subtitle": "“puderam contribuir generosamente para a reconstrução” — Ed 2.68",
+      "ref": "Ed 2.1–70 · ONBV",
+      "comments": []
+    }
+  ]
+}

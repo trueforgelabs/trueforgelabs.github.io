@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo24": {
+      "word": "Abram-se, ó portas eternas!",
+      "characterId": "davi",
+      "question": "Que procissão era essa?",
+      "characterAnswer": "Era a entrada do Senhor na sua cidade. Eu subi a Jerusalém com a arca, dançando e cantando. As portas tinham de se abrir para o verdadeiro Rei.",
+      "appNote": "Muitos associam o Sl 24 à subida da arca a Jerusalém (2 Sm 6.12–15). Paulo cita 24.1 em 1 Co 10.26.",
+      "ref": "Sl 24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_24",
+      "title": "O Rei da Glória",
+      "ref": "Sl 24.1–10",
+      "state": "playable",
+      "description": "A terra e tudo o que há nela pertencem ao Senhor. Quem pode subir ao seu monte? Quem tem mãos limpas e coração puro. Então as portas antigas são chamadas a se abrir para que entre o Rei da glória, o Senhor dos Exércitos.",
+      "avatars": [
+        "davi",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_24": [
+      {
+        "id": "st-sl24-1",
+        "characterId": "davi",
+        "time": "Subindo ao Monte Santo",
+        "image": "assets/media/sl_24/sl24_salmo_24_post.jpg",
+        "mediaHint": "Uma procissão subindo ao monte de Jerusalém com a arca coberta, e grandes portões de pedra da cidade se abrindo sob uma luz dourada.",
+        "ref": "Sl 24.1–10 · ONBV",
+        "caption": "A terra pertence ao Senhor, e eu subo ao seu monte com o povo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_24": [
+      {
+        "id": "post-sl24-salmo-24",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Subindo ao Monte Santo",
+        "ref": "Sl 24.1–10 · ONBV",
+        "badge": "Salmos 24 · Salmo de Davi · Abram-se as Portas",
+        "image": "assets/media/sl_24/sl24_salmo_24_post.jpg",
+        "mediaHint": "Uma procissão subindo ao monte de Jerusalém com a arca coberta, e grandes portões de pedra da cidade se abrindo sob uma luz dourada.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 988,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quem subirá ao monte do Senhor? Quem tem mãos limpas e coração puro. "
+          },
+          {
+            "type": "term",
+            "key": "salmo24",
+            "value": "Abram-se, ó portas eternas!"
+          },
+          {
+            "type": "text",
+            "value": " Abram-se para que entre o Rei da glória! Quem é o Rei da glória? O Senhor forte e poderoso, o Senhor dos Exércitos! Eu subo cantando."
+          }
+        ],
+        "verse": {
+          "id": "sl-24-1-10",
+          "ref": "Salmos 24.1–10",
+          "book": "sl",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.24.NVI"
+        },
+        "contextNote": "O salmo tem perguntas e respostas, cantadas provavelmente por grupos alternados (Sl 24.3, 8, 10).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl24-1",
+      "eraId": "sl_24",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 25",
+      "nextReelId": "reel-sl25-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_24/videos/sl24_salmo_24_reel.mp4",
+      "posterAsset": "assets/media/sl_24/sl24_salmo_24_post.jpg",
+      "mediaHint": "Uma procissão subindo ao monte de Jerusalém com a arca coberta, e grandes portões de pedra da cidade se abrindo sob uma luz dourada.",
+      "durationLabel": "0:30",
+      "likes": 1074,
+      "caption": "Abram-se, portas antigas! Eu canto: o Rei da glória vai entrar.",
+      "subtitle": "“Abram-se, ó portas eternas!” — Sl 24.7",
+      "ref": "Sl 24.1–10 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "characters": {
+    "estevao": {
+      "id": "estevao",
+      "name": "Estêvão",
+      "handle": "@estevao.dos.sete",
+      "avatar": "assets/characters/estevao/avatar.jpg",
+      "sheetAsset": "assets/characters/estevao/sheet.jpg",
+      "status": "Vejo os céus abertos",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_06",
+      "bio": "Um dos sete escolhidos para servir às viúvas em Jerusalém. Deus fez maravilhas por meio de mim. Diante do Sinédrio, contei a história de Israel e vi Jesus em pé à direita de Deus.",
+      "lineage": "Um dos sete · Jerusalém"
+    },
+    "filipe_evangelista": {
+      "id": "filipe_evangelista",
+      "name": "Filipe, o evangelista",
+      "handle": "@filipe.evangelista",
+      "avatar": "assets/characters/filipe_evangelista/avatar.jpg",
+      "sheetAsset": "assets/characters/filipe_evangelista/sheet.jpg",
+      "status": "Correndo ao lado da carruagem",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_06",
+      "bio": "Fui um dos sete escolhidos em Jerusalém. Anunciei o Cristo em Samaria e expliquei Isaías a um tesoureiro da Etiópia na estrada de Gaza. Moro em Cesareia com as minhas quatro filhas.",
+      "lineage": "Um dos sete · Cesareia"
+    }
+  },
+  "terms": {
+    "atos6": {
+      "word": "sete homens, sábios e cheios do Espírito Santo",
+      "characterId": "estevao",
+      "question": "Por que os apóstolos não serviam às mesas?",
+      "characterAnswer": "Eles precisavam se dedicar à oração e ao ensino da palavra. Eu aprendi que servir comida às viúvas também era obra do Espírito. Os sete foram escolhidos com o mesmo cuidado com que se escolhe um pregador.",
+      "appNote": "Os sete têm nomes gregos, e um deles era Nicolau de Antioquia, um estrangeiro convertido (6.5).",
+      "ref": "At 6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_06",
+      "title": "Os Sete",
+      "ref": "At 6.1–15",
+      "state": "playable",
+      "description": "Os judeus de fala grega reclamam que as suas viúvas são esquecidas na distribuição diária. Os apóstolos pedem que a igreja escolha sete homens cheios do Espírito e de sabedoria: Estêvão, Filipe e mais cinco. A palavra se espalha, e muitos sacerdotes creem. Estêvão, cheio de graça e do poder de Deus, faz sinais; acusado falsamente, é levado ao Sinédrio, e todos veem o seu rosto como o de um anjo.",
+      "avatars": [
+        "estevao",
+        "filipe_evangelista"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_06": [
+      {
+        "id": "st-at06-1",
+        "characterId": "estevao",
+        "time": "Na Distribuição Diária",
+        "image": "assets/media/at_06/at06_atos_6_post.jpg",
+        "mediaHint": "Um jovem servindo pão a viúvas numa fila em Jerusalém, enquanto outros homens organizam cestos.",
+        "ref": "At 6.1–15 · ONBV",
+        "caption": "Eu fui escolhido para servir às mesas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_06": [
+      {
+        "id": "post-at06-atos-6",
+        "type": "image",
+        "characterId": "estevao",
+        "time": "Na Distribuição Diária",
+        "ref": "At 6.1–15 · ONBV",
+        "badge": "Atos 6 · Jerusalém · Os Sete",
+        "image": "assets/media/at_06/at06_atos_6_post.jpg",
+        "mediaHint": "Um jovem servindo pão a viúvas numa fila em Jerusalém, enquanto outros homens organizam cestos.",
+        "featuredCharacters": [
+          "estevao"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "As viúvas de fala grega estavam sendo esquecidas. Os apóstolos pediram "
+          },
+          {
+            "type": "term",
+            "key": "atos6",
+            "value": "sete homens, sábios e cheios do Espírito Santo"
+          },
+          {
+            "type": "text",
+            "value": ", e eu fui um dos escolhidos."
+          }
+        ],
+        "verse": {
+          "id": "at-06-1-15",
+          "ref": "Atos 6.1–15",
+          "book": "at",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.6.NVI"
+        },
+        "contextNote": "6.7 diz que até muitos sacerdotes se converteram.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at06-1",
+      "eraId": "at_06",
+      "seriesTitle": "Atos · Testemunhas em Jerusalém",
+      "nextLabel": "Ir para At 7",
+      "nextReelId": "reel-at07-1",
+      "characterId": "estevao",
+      "videoAsset": "assets/media/at_06/videos/at06_atos_6_reel.mp4",
+      "posterAsset": "assets/media/at_06/at06_atos_6_post.jpg",
+      "mediaHint": "Um jovem servindo pão a viúvas numa fila em Jerusalém, enquanto outros homens organizam cestos.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Eu fui escolhido para cuidar das viúvas.",
+      "subtitle": "“Estêvão, homem cheio de graça e do poder de Deus” — At 6.8",
+      "ref": "At 6.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "characters": {
+    "obadias_mordomo": {
+      "id": "obadias_mordomo",
+      "name": "Obadias",
+      "handle": "@obadias.palacio",
+      "avatar": "assets/characters/obadias_mordomo/avatar.jpg",
+      "sheetAsset": "assets/characters/obadias_mordomo/sheet.jpg",
+      "status": "Temente ao Senhor no palácio de Acabe",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_18",
+      "bio": "Administrador do palácio do rei Acabe. Desde jovem temo o Senhor. Quando Jezabel matava os profetas, escondi cem deles em duas cavernas e os sustentei com pão e água.",
+      "lineage": "Administrador do palácio de Acabe"
+    }
+  },
+  "terms": {
+    "oscilarEntreDois": {
+      "word": "oscilando entre dois caminhos",
+      "characterId": "elias",
+      "question": "O que você quis dizer com 'oscilar entre dois caminhos'?",
+      "characterAnswer": "Israel mancava de um lado para o outro, servindo ao Senhor e a Baal ao mesmo tempo. Eu quis que decidissem de uma vez. Pedi um sinal que não deixasse dúvida — e encharquei o altar para que ninguém dissesse que foi truque.",
+      "appNote": "O desafio no Carmelo (1 Rs 18.20–40) acontece no território fronteiriço com a Fenícia. As doze pedras do altar (v. 31) representam as tribos de Israel, ainda que o reino esteja dividido.",
+      "ref": "1 Rs 18.21–39 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_18",
+      "title": "Fogo no Monte Carmelo",
+      "ref": "1 Rs 18.1–46",
+      "state": "playable",
+      "description": "No terceiro ano da seca, Elias manda Obadias chamar Acabe. No monte Carmelo, Elias desafia 450 profetas de Baal: o deus que responder com fogo é Deus. Baal não responde. Elias encharca o altar com água, ora, e o fogo do Senhor consome tudo. O povo grita: o Senhor é Deus! Depois, a chuva volta.",
+      "avatars": [
+        "elias",
+        "acabe",
+        "obadias_mordomo",
+        "anciaos_israel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_18": [
+      {
+        "id": "st-1rs18-1",
+        "characterId": "elias",
+        "time": "Monte Carmelo · Hora do Sacrifício da Tarde",
+        "image": "assets/media/1rs_18/1rs18_monte_carmelo_post.jpg",
+        "mediaHint": "Fogo descendo do céu sobre o altar encharcado de Elias no monte Carmelo, consumindo o novilho, as pedras e a água da valeta, enquanto profetas de Baal caem para trás e o povo se prostra.",
+        "ref": "1 Rs 18.1–46 · ONBV",
+        "caption": "Obadias, que escondeu cem profetas em cavernas, tremia ao levar meu recado ao rei. Acabe me chamou de perturbador de Israel. Respondi: quem perturba Israel é você e a sua família!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_18": [
+      {
+        "id": "post-1rs18-monte-carmelo",
+        "type": "image",
+        "characterId": "elias",
+        "time": "Monte Carmelo · Hora do Sacrifício da Tarde",
+        "ref": "1 Rs 18.1–46 · ONBV",
+        "badge": "1 Reis 18 · Carmelo · O Deus que Responde com Fogo",
+        "image": "assets/media/1rs_18/1rs18_monte_carmelo_post.jpg",
+        "mediaHint": "Fogo descendo do céu sobre o altar encharcado de Elias no monte Carmelo, consumindo o novilho, as pedras e a água da valeta, enquanto profetas de Baal caem para trás e o povo se prostra.",
+        "featuredCharacters": [
+          "elias",
+          "acabe",
+          "obadias_mordomo"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Perguntei ao povo: até quando vocês vão ficar "
+          },
+          {
+            "type": "term",
+            "key": "oscilarEntreDois",
+            "value": "oscilando entre dois caminhos"
+          },
+          {
+            "type": "text",
+            "value": "? Os profetas de Baal gritaram e se cortaram do amanhecer ao meio-dia, e ninguém respondeu. Reconstruí o altar com doze pedras, encharquei tudo de água três vezes e orei. O fogo do Senhor caiu e lambeu até a água da valeta. O povo gritou: o Senhor é Deus!"
+          }
+        ],
+        "verse": {
+          "id": "1rs-18-1-46",
+          "ref": "1 Reis 18.1–46",
+          "book": "1rs",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 46,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.18.NVI"
+        },
+        "contextNote": "Depois do fogo, Elias ora sete vezes no alto do Carmelo até ver uma nuvem do tamanho da mão de um homem, e corre à frente do carro de Acabe até Jezreel (1 Rs 18.41–46).",
+        "comments": [
+          {
+            "characterId": "obadias_mordomo",
+            "role": "Administrador do palácio",
+            "text": "O senhor não sabe que escondi cem profetas do Senhor em cavernas? Se eu disser ao rei que Elias está aqui e o Espírito levar você, ele me mata!"
+          },
+          {
+            "characterId": "anciaos_israel",
+            "role": "Povo de Israel",
+            "text": "O Senhor é Deus! O Senhor é Deus!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs18-1",
+      "eraId": "1rs_18",
+      "seriesTitle": "1 Reis · Elias e Acabe",
+      "nextLabel": "Ir para 1 Rs 19",
+      "nextReelId": "reel-1rs19-1",
+      "characterId": "elias",
+      "videoAsset": "assets/media/1rs_18/videos/1rs18_monte_carmelo_reel.mp4",
+      "posterAsset": "assets/media/1rs_18/1rs18_monte_carmelo_post.jpg",
+      "mediaHint": "Fogo descendo do céu sobre o altar encharcado de Elias no monte Carmelo, consumindo o novilho, as pedras e a água da valeta, enquanto profetas de Baal caem para trás e o povo se prostra.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "O deus que responder com fogo, esse é Deus. E o fogo do Senhor caiu!",
+      "subtitle": "“O Senhor é Deus! O Senhor é Deus!” — 1 Rs 18.39",
+      "ref": "1 Rs 18.1–46 · ONBV",
+      "comments": []
+    }
+  ]
+}

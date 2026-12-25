@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "tendaNaoCarregada": {
+      "word": "Não precisavam mais carregar o Tabernáculo",
+      "characterId": "criacao",
+      "question": "Por que os levitas precisavam de uma nova organização?",
+      "characterAnswer": "Porque no deserto eles carregavam a tenda de um lugar para outro. Com o povo estabelecido e o templo prestes a ser construído, o serviço passou a ser cuidar da casa, dos pães, das ofertas e do louvor todas as manhãs e tardes.",
+      "appNote": "Davi baixa a idade de serviço dos levitas para vinte anos (1 Cr 23.24–27), diferente de Nm 4.3. O louvor acontecia toda manhã e toda tarde (23.30).",
+      "ref": "1 Cr 23.25–32 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_23",
+      "title": "Os Levitas Organizados",
+      "ref": "1 Cr 23.1–32",
+      "state": "playable",
+      "description": "Já idoso, Davi faz de Salomão rei e reúne os líderes, os sacerdotes e os levitas. Os levitas com trinta anos ou mais são contados: 38 mil. Davi os divide entre supervisores do templo, oficiais e juízes, porteiros e músicos, e organiza as famílias de Gérson, Coate e Merari. Agora que a tenda não precisa mais ser carregada, eles servem no templo.",
+      "avatars": [
+        "davi",
+        "salomao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_23": [
+      {
+        "id": "st-1cr23-1",
+        "characterId": "criacao",
+        "time": "Assembleia de Israel · Velhice de Davi",
+        "image": "assets/media/1cr_23/1cr23_levitas_organizados_post.jpg",
+        "mediaHint": "O idoso rei Davi sentado diante de uma grande assembleia de levitas, enquanto escribas registram nomes em tábuas e o jovem Salomão está de pé ao seu lado.",
+        "ref": "1 Cr 23.1–32 · ONBV",
+        "caption": "Por esse tempo, Davi já era bem idoso e nomeou o seu filho Salomão como novo rei de Israel."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_23": [
+      {
+        "id": "post-1cr23-levitas-organizados",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Assembleia de Israel · Velhice de Davi",
+        "ref": "1 Cr 23.1–32 · ONBV",
+        "badge": "1 Crônicas 23 · Levitas · Uma Nova Missão",
+        "image": "assets/media/1cr_23/1cr23_levitas_organizados_post.jpg",
+        "mediaHint": "O idoso rei Davi sentado diante de uma grande assembleia de levitas, enquanto escribas registram nomes em tábuas e o jovem Salomão está de pé ao seu lado.",
+        "featuredCharacters": [
+          "davi",
+          "salomao"
+        ],
+        "likes": 951,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Trinta e oito mil levitas foram contados. "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " os dividiu: vinte e quatro mil para supervisionar o templo, seis mil para oficiais e juízes, quatro mil porteiros e quatro mil para louvar ao Senhor. "
+          },
+          {
+            "type": "term",
+            "key": "tendaNaoCarregada",
+            "value": "Não precisavam mais carregar o Tabernáculo"
+          },
+          {
+            "type": "text",
+            "value": ": agora o serviço seria no templo."
+          }
+        ],
+        "verse": {
+          "id": "1cr-23-1-32",
+          "ref": "1 Crônicas 23.1–32",
+          "book": "1cr",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.23.NVI"
+        },
+        "contextNote": "Arão e seus filhos foram separados para oferecer sacrifícios e abençoar o povo em nome do Senhor (1 Cr 23.13).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr23-1",
+      "eraId": "1cr_23",
+      "seriesTitle": "1 Crônicas · O Lugar do Templo",
+      "nextLabel": "Ir para 1 Cr 24",
+      "nextReelId": "reel-1cr24-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1cr_23/videos/1cr23_levitas_organizados_reel.mp4",
+      "posterAsset": "assets/media/1cr_23/1cr23_levitas_organizados_post.jpg",
+      "mediaHint": "O idoso rei Davi sentado diante de uma grande assembleia de levitas, enquanto escribas registram nomes em tábuas e o jovem Salomão está de pé ao seu lado.",
+      "durationLabel": "0:37",
+      "likes": 1033,
+      "caption": "Trinta e oito mil levitas, cada um com a sua tarefa na casa do Senhor.",
+      "subtitle": "“nomeou o seu filho Salomão como o novo rei de Israel” — 1 Cr 23.1",
+      "ref": "1 Cr 23.1–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

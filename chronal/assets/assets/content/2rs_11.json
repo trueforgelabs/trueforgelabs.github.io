@@ -1,0 +1,175 @@
+{
+  "characters": {
+    "atalia": {
+      "id": "atalia",
+      "name": "Atalia",
+      "handle": "@atalia.rainha",
+      "avatar": "assets/characters/atalia/avatar.jpg",
+      "sheetAsset": "assets/characters/atalia/sheet.jpg",
+      "status": "Traição! Traição!",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2rs_11",
+      "bio": "Mãe do rei Acazias de Judá, da casa de Acabe. Quando meu filho morreu, mandei matar toda a família real e reinei seis anos em Jerusalém.",
+      "lineage": "Casa de Acabe · Mãe de Acazias"
+    },
+    "joiada": {
+      "id": "joiada",
+      "name": "Joiada",
+      "handle": "@joiada.sacerdote",
+      "avatar": "assets/characters/joiada/avatar.jpg",
+      "sheetAsset": "assets/characters/joiada/sheet.jpg",
+      "status": "Sacerdote que guardou o menino rei",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2rs_11",
+      "bio": "Sacerdote do templo do Senhor em Jerusalém. Escondi o menino Joás no templo por seis anos. No sétimo, reuni a guarda, pus a coroa na cabeça dele e fiz o povo renovar a aliança com o Senhor.",
+      "lineage": "Sacerdote em Jerusalém"
+    },
+    "joas": {
+      "id": "joas",
+      "name": "Joás",
+      "handle": "@joas.juda",
+      "avatar": "assets/characters/joas/avatar.jpg",
+      "sheetAsset": "assets/characters/joas/sheet.jpg",
+      "status": "Rei aos sete anos",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2rs_11",
+      "bio": "Filho do rei Acazias de Judá. Fui salvo da matança por minha tia Jeoseba e cresci escondido no templo. Aos sete anos fui coroado rei e mandei reparar a casa do Senhor.",
+      "lineage": "Filho de Acazias · Rei de Judá"
+    }
+  },
+  "terms": {
+    "copiaDaAlianca": {
+      "word": "uma cópia da aliança",
+      "characterId": "joiada",
+      "question": "Por que entregar ao menino uma cópia da aliança?",
+      "characterAnswer": "Porque o rei de Israel deve governar debaixo da Lei do Senhor, não acima dela. A coroa mostrava que ele era o rei; a aliança mostrava a quem ele devia obedecer.",
+      "appNote": "Dt 17.18–20 manda o rei ter consigo uma cópia da Lei. A sobrevivência de Joás preserva a linhagem de Davi, ameaçada de extinção (2 Sm 7.16).",
+      "ref": "2 Rs 11.12, 17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_11",
+      "title": "O Menino Rei Escondido no Templo",
+      "ref": "2 Rs 11.1–21",
+      "state": "playable",
+      "description": "Quando o rei Acazias morre, sua mãe Atalia mata a família real de Judá e reina. Jeoseba esconde o pequeno Joás no templo por seis anos. No sétimo ano, o sacerdote Joiada arma os oficiais da guarda, coroa Joás e o proclama rei. Atalia grita traição e é morta. Joiada faz uma aliança entre o Senhor, o rei e o povo, e o templo de Baal é derrubado.",
+      "avatars": [
+        "joiada",
+        "joas",
+        "atalia"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_11": [
+      {
+        "id": "st-2rs11-1",
+        "characterId": "joiada",
+        "time": "Templo de Jerusalém · Sétimo Ano",
+        "image": "assets/media/2rs_11/2rs11_menino_rei_post.jpg",
+        "mediaHint": "O sacerdote Joiada colocando a coroa na cabeça de um menino de sete anos junto à coluna do templo, cercado por guardas com lanças e escudos e tocadores de trombeta.",
+        "ref": "2 Rs 11.1–21 · ONBV",
+        "caption": "Por seis anos escondi o menino no templo do Senhor, enquanto Atalia reinava sobre a terra."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_11": [
+      {
+        "id": "post-2rs11-menino-rei",
+        "type": "image",
+        "characterId": "joiada",
+        "time": "Templo de Jerusalém · Sétimo Ano",
+        "ref": "2 Rs 11.1–21 · ONBV",
+        "badge": "2 Reis 11 · Jerusalém · Viva o Rei!",
+        "image": "assets/media/2rs_11/2rs11_menino_rei_post.jpg",
+        "mediaHint": "O sacerdote Joiada colocando a coroa na cabeça de um menino de sete anos junto à coluna do templo, cercado por guardas com lanças e escudos e tocadores de trombeta.",
+        "featuredCharacters": [
+          "joiada",
+          "joas",
+          "atalia"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No sétimo ano, chamei os oficiais da guarda ao templo e mostrei a eles o filho do rei. Dei aos comandantes as lanças e os escudos do rei Davi. Trouxe "
+          },
+          {
+            "type": "mention",
+            "characterId": "joas",
+            "value": "@joas.juda"
+          },
+          {
+            "type": "text",
+            "value": " para fora, pus a coroa na cabeça dele, entreguei "
+          },
+          {
+            "type": "term",
+            "key": "copiaDaAlianca",
+            "value": "uma cópia da aliança"
+          },
+          {
+            "type": "text",
+            "value": " e o ungi. O povo aplaudiu: viva o rei! "
+          },
+          {
+            "type": "mention",
+            "characterId": "atalia",
+            "value": "@atalia.rainha"
+          },
+          {
+            "type": "text",
+            "value": " rasgou as roupas e gritou: traição!"
+          }
+        ],
+        "verse": {
+          "id": "2rs-11-1-21",
+          "ref": "2 Reis 11.1–21",
+          "book": "2rs",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.11.NVI"
+        },
+        "contextNote": "Joás tinha sete anos quando começou a reinar (2 Rs 11.21). Joiada renova a aliança e o povo destrói o templo de Baal em Jerusalém (11.17–18).",
+        "comments": [
+          {
+            "characterId": "atalia",
+            "role": "Rainha de Judá",
+            "text": "Traição! Traição!"
+          },
+          {
+            "characterId": "joas",
+            "role": "Rei de Judá",
+            "text": "Cresci entre os sacerdotes, na casa do Senhor. Agora o trono de Davi é meu."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs11-1",
+      "eraId": "2rs_11",
+      "seriesTitle": "2 Reis · Reis de Judá e de Israel",
+      "nextLabel": "Ir para 2 Rs 12",
+      "nextReelId": "reel-2rs12-1",
+      "characterId": "joiada",
+      "videoAsset": "assets/media/2rs_11/videos/2rs11_menino_rei_reel.mp4",
+      "posterAsset": "assets/media/2rs_11/2rs11_menino_rei_post.jpg",
+      "mediaHint": "O sacerdote Joiada colocando a coroa na cabeça de um menino de sete anos junto à coluna do templo, cercado por guardas com lanças e escudos e tocadores de trombeta.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Escondi o menino seis anos no templo, e aos sete anos eu o coroei rei.",
+      "subtitle": "“o proclamou rei, enquanto o povo aplaudia” — 2 Rs 11.12",
+      "ref": "2 Rs 11.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

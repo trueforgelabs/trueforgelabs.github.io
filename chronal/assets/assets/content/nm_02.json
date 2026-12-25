@@ -1,0 +1,121 @@
+{
+  "characters": {},
+  "terms": {
+    "tabernaculoCentro": {
+      "word": "quatro divisões voltadas para o centro",
+      "characterId": "criacao",
+      "question": "Por que todas as tendas de Israel olhavam para o Tabernáculo no meio?",
+      "characterAnswer": "Porque no centro da vida do povo não estava o palácio de um rei, mas a tenda da presença de Deus! De manhã, ao abrir a porta da tenda, cada família via primeiro a Nuvem do Senhor no coração do acampamento.",
+      "appNote": "A disposição em cruz ao redor do santuário (Judá a leste, Rúben ao sul, Efraim a oeste e Dã ao norte) organizava logística, defesa e adoração num único desenho simbólico.",
+      "ref": "Nm 2.1–34 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_02",
+      "title": "As Doze Tribos ao Redor do Tabernáculo",
+      "ref": "Nm 2.1–34",
+      "state": "playable",
+      "description": "Deus dispõe Israel em quatro grandes divisões com estandartes ao leste, sul, oeste e norte — todas voltadas para o Tabernáculo no centro exato do acampamento.",
+      "avatars": [
+        "moises",
+        "calebe",
+        "josue",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_02": [
+      {
+        "id": "st-nm02-1",
+        "characterId": "calebe",
+        "time": "Lado Leste · Estandarte de Judá",
+        "image": "assets/media/nm_02/nm02_acampamento_bandeiras_post.jpg",
+        "mediaHint": "Vista panorâmica das tendas de Israel alinhadas em quatro pontos cardeais com bandeiras coloridas ao redor do Tabernáculo dourado no centro.",
+        "ref": "Nm 2.2–9 · ONBV",
+        "caption": "Erguemos o estandarte de Judá voltado para o nascer do sol — seremos a primeira divisão a levantar marcha quando a Nuvem se mover!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_02": [
+      {
+        "id": "post-nm02-quatro-bandeiras",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Deserto do Sinai · Ordem do Acampamento",
+        "ref": "Nm 2.1–34 · ONBV",
+        "badge": "Números 2 · Capítulo completo · Deus no centro",
+        "image": "assets/media/nm_02/nm02_acampamento_bandeiras_post.jpg",
+        "mediaHint": "Mapa vivo e panorâmico do acampamento de Israel ao amanhecer: quatro grandes divisões com estandartes cercando os levitas e o Tabernáculo ao centro.",
+        "featuredCharacters": [
+          "moises",
+          "calebe",
+          "josue",
+          "arao"
+        ],
+        "likes": 768,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor desenhou a geografia do acampamento em "
+          },
+          {
+            "type": "term",
+            "key": "tabernaculoCentro",
+            "value": "quatro divisões voltadas para o centro"
+          },
+          {
+            "type": "text",
+            "value": ": a leste, Judá, Issacar e Zebulom abrem a marcha; ao sul, Rúben, Simeão e Gade; no coração, os levitas conduzem a Tenda do Encontro; a oeste, Efraim, Manassés e Benjamim; e ao norte, Dã, Aser e Naftali fecham a retaguarda!"
+          }
+        ],
+        "verse": {
+          "id": "nm-2-1-34",
+          "ref": "Números 2.1–34",
+          "book": "nm",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.2.NVI"
+        },
+        "contextNote": "A ordem de marcha mantinha o santuário protegido exatamente no meio da caravana: duas grandes divisões à frente e duas atrás.",
+        "comments": [
+          {
+            "characterId": "calebe",
+            "role": "Tribo de Judá",
+            "text": "Estar na frente da marcha ao lado de Issacar e Zebulom é honra e responsabilidade — nossos olhos ficam fixos na Nuvem.",
+            "replies": []
+          },
+          {
+            "characterId": "josue",
+            "role": "Sucessor de Moisés",
+            "text": "Pela minha tribo de Efraim, guardamos o flanco oeste logo atrás do santuário. Ordem e paz mantêm um povo inteiro de pé no deserto.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm02-1",
+      "eraId": "nm_02",
+      "seriesTitle": "Números 2 · Deus no Centro do Acampamento",
+      "nextLabel": "Próximo: Os Levitas e o Resgate dos Primogênitos",
+      "nextReelId": "reel-nm03-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/nm_02/videos/nm02_bandeiras_reel.mp4",
+      "posterAsset": "assets/media/nm_02/nm02_acampamento_bandeiras_post.jpg",
+      "mediaHint": "Câmera descendo do céu sobre as quatro alas de tendas em torno do Tabernáculo brilhando sob a Nuvem dourada.",
+      "durationLabel": "0:30",
+      "likes": 684,
+      "caption": "Quatro bandeiras, doze tribos e um único centro: para onde quer que olhem, as portas das tendas se voltam para a presença do Senhor.",
+      "subtitle": "“Acamparão ao redor da Tenda do Encontro, voltados para ela.” — Nm 2.2",
+      "ref": "Nm 2.1–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

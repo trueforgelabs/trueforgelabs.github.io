@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "julio": {
+      "id": "julio",
+      "name": "Júlio, o centurião",
+      "handle": "@julio.centuriao",
+      "avatar": "assets/characters/julio/avatar.jpg",
+      "sheetAsset": "assets/characters/julio/sheet.jpg",
+      "status": "Todos chegaram à praia",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_27",
+      "bio": "Centurião da guarda imperial. Levei Paulo e outros presos para Roma. Dei mais ouvidos ao capitão do que ao prisioneiro e enfrentamos o naufrágio. Não deixei que matassem os presos.",
+      "lineage": "Centurião da guarda imperial"
+    }
+  },
+  "terms": {
+    "atos27": {
+      "word": "Nenhum de nós perderá a vida",
+      "characterId": "julio",
+      "question": "Por que o centurião poupou os presos?",
+      "characterAnswer": "Os soldados queriam matá-los para que ninguém fugisse. Eu queria poupar a vida de Paulo e não permiti. Mandei quem sabia nadar pular primeiro, e os outros se agarrarem em tábuas. Todos chegaram à praia.",
+      "appNote": "Júlio era da guarda imperial e foi bondoso com Paulo desde o começo da viagem (27.1–3). A bordo havia 276 pessoas (27.37).",
+      "ref": "At 27 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_27",
+      "title": "Nenhum de Nós Perderá a Vida",
+      "ref": "At 27.1–44",
+      "state": "playable",
+      "description": "Paulo e outros presos embarcam para Roma sob a guarda do centurião Júlio. Paulo avisa que a viagem será perigosa, mas o centurião dá mais ouvidos ao capitão e ao dono do navio. Um vento violento chamado Nordeste arrasta o navio por muitos dias sem sol nem estrelas. Paulo conta que um anjo lhe prometeu que todos seriam salvos. Na décima quarta noite, ele toma pão, dá graças e come diante de todos. O navio encalha e se parte; os soldados querem matar os presos, mas o centurião os impede, e as 276 pessoas chegam à praia.",
+      "avatars": [
+        "julio",
+        "paulo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_27": [
+      {
+        "id": "st-at27-1",
+        "characterId": "julio",
+        "time": "No Mar, na Tempestade",
+        "image": "assets/media/at_27/at27_atos_27_post.jpg",
+        "mediaHint": "Um navio de carga sendo despedaçado pelas ondas perto de uma praia, com homens agarrados a tábuas sob um céu cinzento.",
+        "ref": "At 27.1–44 · ONBV",
+        "caption": "Eu não dei ouvidos ao prisioneiro."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_27": [
+      {
+        "id": "post-at27-atos-27",
+        "type": "image",
+        "characterId": "julio",
+        "time": "No Mar, na Tempestade",
+        "ref": "At 27.1–44 · ONBV",
+        "badge": "Atos 27 · Mar Mediterrâneo · O Naufrágio",
+        "image": "assets/media/at_27/at27_atos_27_post.jpg",
+        "mediaHint": "Um navio de carga sendo despedaçado pelas ondas perto de uma praia, com homens agarrados a tábuas sob um céu cinzento.",
+        "featuredCharacters": [
+          "julio"
+        ],
+        "likes": 1099,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu confiei mais no capitão do que em Paulo. Depois de muitos dias de tempestade, ele se levantou no meio de nós e disse: "
+          },
+          {
+            "type": "term",
+            "key": "atos27",
+            "value": "Nenhum de nós perderá a vida"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "at-27-1-44",
+          "ref": "Atos 27.1–44",
+          "book": "at",
+          "chapter": 27,
+          "fromVerse": 1,
+          "toVerse": 44,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.27.NVI"
+        },
+        "contextNote": "Paulo partiu o pão e deu graças a Deus diante de todos antes do naufrágio (27.35).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at27-1",
+      "eraId": "at_27",
+      "seriesTitle": "Atos · A Caminho de Roma",
+      "nextLabel": "Ir para At 28",
+      "nextReelId": "reel-at28-1",
+      "characterId": "julio",
+      "videoAsset": "assets/media/at_27/videos/at27_atos_27_reel.mp4",
+      "posterAsset": "assets/media/at_27/at27_atos_27_post.jpg",
+      "mediaHint": "Um navio de carga sendo despedaçado pelas ondas perto de uma praia, com homens agarrados a tábuas sob um céu cinzento.",
+      "durationLabel": "0:33",
+      "likes": 1197,
+      "caption": "Eu vi todos alcançarem a praia em segurança.",
+      "subtitle": "“eu creio em Deus que ocorrerá exatamente como ele disse” — At 27.25",
+      "ref": "At 27.1–44 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "characters": {
+    "abimeleque_isaque": {
+      "id": "abimeleque_isaque",
+      "name": "Abimeleque (dias de Isaque)",
+      "handle": "@abimeleque.gerar",
+      "avatar": "assets/characters/abimeleque_isaque/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/abimeleque_isaque/sheet.jpg",
+      "status": "Rei de Gerar · Gn 26",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_26",
+      "bio": "Rei de Gerar nos dias de Isaque, provavelmente filho ou neto do Abimeleque que Abraão conheceu. Protegeu Isaque e Rebeca, mandou-os sair quando ficaram poderosos demais e, por fim, foi até Berseba pedir paz.",
+      "lineage": "Rei de Gerar · Contemporâneo de Isaque (Gn 26.1–33)"
+    }
+  },
+  "terms": {
+    "reobote": {
+      "word": "Reobote",
+      "characterId": "isaque",
+      "question": "Por que Isaque preferiu recuar e cavar novos poços em vez de guerrear em Gerar?",
+      "characterAnswer": "Chamei o primeiro poço de Eseque (“Contenda”) e o segundo de Sitna (“Inimizade”) porque os pastores de Gerar disputaram ambos. Em vez de derramar sangue, continuei avançando e cavando até o terceiro — Reobote (“Espaço amplo”), porque agora o Senhor nos abriu espaço para frutificar em paz.",
+      "appNote": "A mansidão de Isaque (Gn 26.18–22) faz dele o grande pacificador entre os patriarcas: sem levantar espada, ele prospera tanto que o próprio rei Abimeleque vem pedir um tratado de paz.",
+      "ref": "Gn 26.19–22 · ONBV"
+    },
+    "cemPorUm": {
+      "word": "cem vezes mais",
+      "characterId": "isaque",
+      "question": "Isaque plantou lavouras durante uma época de fome?",
+      "characterAnswer": "Sim! Deus me disse para não descer ao Egito e permanecer em Gerar. Obedeci, semeei naquela terra seca e o Senhor abençoou a colheita a ponto de colher cem vezes mais no mesmo ano!",
+      "appNote": "Normalmente os patriarcas eram pastores seminômades; a colheita extraordinária de “cem por um” em ano de escassez (v. 12) era sinal inconfundível da bênção divina sobre Isaque.",
+      "ref": "Gn 26.12–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_26",
+      "title": "Os Poços de Isaque · Reobote",
+      "ref": "Gn 26.1–35",
+      "state": "playable",
+      "description": "Em tempo de fome, Deus renova a aliança a Isaque em Gerar; entre colheitas abundantes e disputas por água, Isaque vence pela paz até cavar Reobote.",
+      "avatars": [
+        "isaque",
+        "rebeca",
+        "abimeleque_isaque",
+        "esau"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_26": [
+      {
+        "id": "st-gn26-1",
+        "characterId": "isaque",
+        "time": "Gerar · Colheita em ano de fome",
+        "image": "assets/media/gn_26/gn26_colheita_gerar_post.jpg",
+        "mediaHint": "Campos dourados de trigo florescendo em Gerar: Isaque (aparência canônica) segurando espigas abundantes ao lado de Rebeca (aparência canônica) sob o céu azul luminoso.",
+        "ref": "Gn 26.1–14 · ONBV",
+        "caption": "Obedeci à voz do Senhor e não desci ao Egito. Semeei na terra de Gerar durante a fome e colhi cem vezes mais!"
+      },
+      {
+        "id": "st-gn26-2",
+        "characterId": "isaque",
+        "time": "Vale de Gerar · Poço de Reobote",
+        "image": "assets/media/gn_26/gn26_pocos_reobote_post.jpg",
+        "mediaHint": "Poço recém-cavado jorrando água cristalina no vale amplo de Reobote: servos de Isaque celebrando enquanto Isaque (aparência canônica) agradece em paz com o vale verdejante ao redor.",
+        "ref": "Gn 26.17–25 · ONBV",
+        "caption": "Entupiram os poços do meu pai e brigaram pelos dois primeiros que cavei. Continuei em paz e hoje abrimos Reobote — o Senhor nos deu espaço!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_26": [
+      {
+        "id": "post-gn26-promessa-gerar",
+        "type": "image",
+        "characterId": "isaque",
+        "time": "Gerar · Aliança renovada",
+        "ref": "Gn 26.1–16 · ONBV",
+        "badge": "Gênesis 26 · Parte 1/3 · Não desça ao Egito",
+        "image": "assets/media/gn_26/gn26_colheita_gerar_post.jpg",
+        "mediaHint": "Isaque e Rebeca (aparências canônicas) caminhando juntos entre campos prósperos e rebanhos em Gerar, enquanto ao fundo o palácio real observa com admiração.",
+        "featuredCharacters": [
+          "isaque",
+          "rebeca",
+          "abimeleque_isaque"
+        ],
+        "likes": 534,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Houve nova fome na terra, mas o Senhor apareceu a mim e confirmou o juramento feito a "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": ": “Fique nesta terra e eu estarei com você.” Tropecei no mesmo medo do meu pai ao apresentar "
+          },
+          {
+            "type": "mention",
+            "characterId": "rebeca",
+            "value": "@rebeca"
+          },
+          {
+            "type": "text",
+            "value": " como minha irmã diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abimeleque_isaque",
+            "value": "@abimeleque.gerar"
+          },
+          {
+            "type": "text",
+            "value": ", mas Deus nos guardou e fez nossa lavoura render "
+          },
+          {
+            "type": "term",
+            "key": "cemPorUm",
+            "value": "cem vezes mais"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-26-1-16",
+          "ref": "Gênesis 26.1–16",
+          "book": "gn",
+          "chapter": 26,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.26.NVI"
+        },
+        "contextNote": "Gênesis 26 é o único capítulo focado inteiramente em Isaque como protagonista. Ele repete a fraqueza do pai (o medo em Gerar), mas também herda a mesma bênção e fidelidade de Deus.",
+        "comments": []
+      },
+      {
+        "id": "post-gn26-pocos-reobote",
+        "type": "image",
+        "characterId": "isaque",
+        "time": "Vale de Gerar → Berseba · Poços de paz",
+        "ref": "Gn 26.17–25 · ONBV",
+        "badge": "Gênesis 26 · Parte 2/3 · Pacífico e perseverante",
+        "image": "assets/media/gn_26/gn26_pocos_reobote_post.jpg",
+        "mediaHint": "Vale luminoso com poço de pedra aberto e água límpida: Isaque (aparência canônica) erguendo um altar simples em Berseba sob céu calmo enquanto seus servos conduzem os rebanhos em paz.",
+        "featuredCharacters": [
+          "isaque"
+        ],
+        "likes": 642,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Reabri os poços de meu pai que os filisteus haviam entupido. Quando brigaram pelos dois primeiros — Eseque e Sitna — eu simplesmente recuei e cavei outro: "
+          },
+          {
+            "type": "term",
+            "key": "reobote",
+            "value": "Reobote"
+          },
+          {
+            "type": "text",
+            "value": ". Em Berseba o Senhor me apareceu naquela mesma noite: “Não tema, porque estou com você.” Construí ali um altar e invoquei o seu nome."
+          }
+        ],
+        "verse": {
+          "id": "gn-26-17-25",
+          "ref": "Gênesis 26.17–25",
+          "book": "gn",
+          "chapter": 26,
+          "fromVerse": 17,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.26.NVI"
+        },
+        "contextNote": "“Não tema, porque estou com você” (v. 24) é a mesma promessa de presença que sustenta os patriarcas em cada crise. A mansidão de Isaque desarma a hostilidade ao seu redor.",
+        "comments": []
+      },
+      {
+        "id": "post-gn26-pacto-berseba",
+        "type": "image",
+        "characterId": "abimeleque_isaque",
+        "time": "Berseba · Banquete de paz",
+        "ref": "Gn 26.26–35 · ONBV",
+        "badge": "Diálogo · Parte 3/3 · “Vimos que o Senhor está com você”",
+        "image": "assets/media/gn_26/gn26_pacto_paz_post.jpg",
+        "mediaHint": "Banquete de paz ao ar livre em Berseba sob as estrelas: Isaque (aparência canônica) e Abimeleque (aparência canônica) erguendo taças em amizade enquanto ao fundo servos anunciam água encontrada no novo poço.",
+        "featuredCharacters": [
+          "isaque",
+          "abimeleque_isaque",
+          "rebeca",
+          "esau"
+        ],
+        "likes": 518,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A postura pacífica de "
+          },
+          {
+            "type": "mention",
+            "characterId": "isaque",
+            "value": "@isaque"
+          },
+          {
+            "type": "text",
+            "value": " venceu a inveja e nos trouxe até "
+          },
+          {
+            "type": "term",
+            "key": "berseba",
+            "value": "Berseba"
+          },
+          {
+            "type": "text",
+            "value": " para selar paz. Naquele mesmo tempo, porém, os casamentos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "esau",
+            "value": "@esau.cacador"
+          },
+          {
+            "type": "text",
+            "value": " com duas mulheres hititas trouxeram profunda tristeza a Isaque e "
+          },
+          {
+            "type": "mention",
+            "characterId": "rebeca",
+            "value": "@rebeca"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-26-26-35",
+          "ref": "Gênesis 26.26–35",
+          "book": "gn",
+          "chapter": 26,
+          "fromVerse": 26,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.26.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Décadas separam este pacto do que Abraão fez em Gerar (Gn 21.22–34), por isso muitos estudiosos veem aqui um filho ou neto daquele rei: “Abimeleque” seria um nome ou título repetido na família real. O último detalhe (v. 34–35) prepara o terreno emocional para a grande crise familiar do capítulo 27.",
+        "comments": [
+          {
+            "characterId": "isaque",
+            "role": "Pergunta franca (Gn 26.26–27)",
+            "text": "Por que vocês vieram até mim agora, se me trataram com hostilidade e me mandaram sair da sua terra?",
+            "replies": [
+              {
+                "characterId": "abimeleque_isaque",
+                "role": "Reconhecimento da bênção (Gn 26.28–29)",
+                "text": "Porque vimos claramente que o Senhor está com você! Queremos selar um tratado de paz e amizade duradoura entre nós, pois agora você é bendito do Senhor."
+              },
+              {
+                "characterId": "isaque",
+                "role": "Banquete e água nova (Gn 26.30–33)",
+                "text": "Preparei um banquete para eles, comemos juntos e na manhã seguinte juramos paz. Naquele mesmo dia meus servos vieram correndo avisar: “Achamos água no poço!” — e a cidade permanece chamada Berseba."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn26-1",
+      "eraId": "gn_26",
+      "seriesTitle": "Isaque em Gerar · Os Poços de Reobote",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn26-1",
+      "characterId": "isaque",
+      "videoAsset": "assets/media/gn_26/videos/gn26_pocos_reobote.mp4",
+      "posterAsset": "assets/media/gn_26/gn26_pocos_reobote_post.jpg",
+      "mediaHint": "Vídeo animado: água brotando límpida no poço de Reobote sob céu dourado enquanto Isaque escolhe o caminho da paz em vez da contenda.",
+      "durationLabel": "0:12",
+      "likes": 615,
+      "caption": "Quando brigaram pelos poços que cavamos, não peguei em armas: recuei em paz até abrir Reobote — onde o Senhor nos deu espaço.",
+      "subtitle": "“Agora o Senhor nos deu espaço e prosperaremos nesta terra.” — Gn 26.22",
+      "ref": "Gn 26.17–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "lucas12": {
+      "word": "onde estiver o seu tesouro, ali estará também o seu coração",
+      "characterId": "pedro",
+      "question": "Qual era a pergunta de Pedro?",
+      "characterAnswer": "Eu perguntei se a parábola dos servos que esperam o patrão era só para nós ou para todos. Ele respondeu falando do servo fiel e ajuizado que cuida dos outros. Eu entendi que era para mim.",
+      "appNote": "A parábola do rico insensato (12.16–21) responde a um homem que pediu a Jesus para dividir uma herança (12.13).",
+      "ref": "Lc 12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_12",
+      "title": "Onde Está o Seu Tesouro",
+      "ref": "Lc 12.1–59",
+      "state": "playable",
+      "description": "Jesus alerta contra a hipocrisia e diz para não ter medo: vocês valem mais que muitos pardais. Um homem pede ajuda com uma herança, e ele conta do rico insensato que construiu celeiros maiores e morreu naquela noite. Não se preocupem, olhem os corvos e os lírios. Sejam como servos que esperam o patrão. Pedro pergunta para quem é a parábola.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_12": [
+      {
+        "id": "st-lc12-1",
+        "characterId": "pedro",
+        "time": "No Meio da Multidão",
+        "image": "assets/media/lc_12/lc12_lucas_12_post.jpg",
+        "mediaHint": "Um celeiro novo e enorme cheio de trigo sob um céu de entardecer, com um homem rico sozinho contando sacos.",
+        "ref": "Lc 12.1–59 · ONBV",
+        "caption": "Eu perguntei se a história era só para nós."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_12": [
+      {
+        "id": "post-lc12-lucas-12",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Meio da Multidão",
+        "ref": "Lc 12.1–59 · ONBV",
+        "badge": "Lucas 12 · Na Estrada · O Rico Insensato",
+        "image": "assets/media/lc_12/lc12_lucas_12_post.jpg",
+        "mediaHint": "Um celeiro novo e enorme cheio de trigo sob um céu de entardecer, com um homem rico sozinho contando sacos.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu ouvi a história de um rico que construiu celeiros maiores e morreu naquela noite. Depois disse: "
+          },
+          {
+            "type": "term",
+            "key": "lucas12",
+            "value": "onde estiver o seu tesouro, ali estará também o seu coração"
+          }
+        ],
+        "verse": {
+          "id": "lc-12-1-59",
+          "ref": "Lucas 12.1–59",
+          "book": "lc",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 59,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.12.NVI"
+        },
+        "contextNote": "Jesus manda olhar os corvos e os lírios para aprender a não viver ansioso (12.24–28).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc12-1",
+      "eraId": "lc_12",
+      "seriesTitle": "Lucas · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Lc 13",
+      "nextReelId": "reel-lc13-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/lc_12/videos/lc12_lucas_12_reel.mp4",
+      "posterAsset": "assets/media/lc_12/lc12_lucas_12_post.jpg",
+      "mediaHint": "Um celeiro novo e enorme cheio de trigo sob um céu de entardecer, com um homem rico sozinho contando sacos.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Eu ouvi: onde estiver o seu tesouro, ali estará também o seu coração.",
+      "subtitle": "“vocês valem muito mais para ele do que muitos pardais” — Lc 12.7",
+      "ref": "Lc 12.1–59 · ONBV",
+      "comments": []
+    }
+  ]
+}

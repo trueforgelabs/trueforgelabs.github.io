@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "oSenhorEJusto": {
+      "word": "o Senhor é justo",
+      "characterId": "roboao",
+      "question": "O que mudou quando vocês se humilharam?",
+      "characterAnswer": "O Senhor nos poupou da destruição, mas nos deixou servir ao rei do Egito por um tempo, para aprendermos a diferença entre servir a ele e servir aos reinos da terra. Os escudos de bronze me lembravam disso.",
+      "appNote": "A campanha de Sisaque (Sheshonq I) está registrada num relevo no templo de Carnaque, no Egito. 2 Cr 12.8 explica o propósito da derrota.",
+      "ref": "2 Cr 12.5–8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_12",
+      "title": "Escudos de Bronze no Lugar dos de Ouro",
+      "ref": "2 Cr 12.1–16",
+      "state": "playable",
+      "description": "Quando Roboão se firma, abandona a Lei do Senhor com todo Israel. No quinto ano, Sisaque, rei do Egito, invade Judá. O profeta Semaías anuncia: vocês me abandonaram, eu os abandono. O rei e os líderes se humilham, e Deus limita o castigo. Sisaque leva os tesouros e os escudos de ouro, e Roboão os substitui por escudos de bronze.",
+      "avatars": [
+        "roboao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_12": [
+      {
+        "id": "st-2cr12-1",
+        "characterId": "roboao",
+        "time": "Jerusalém · Invasão de Sisaque",
+        "image": "assets/media/2cr_12/2cr12_escudos_de_bronze_post.jpg",
+        "mediaHint": "O rei Roboão de cabeça baixa entregando a um guarda escudos de bronze, enquanto ao fundo soldados egípcios levam escudos de ouro do palácio.",
+        "ref": "2 Cr 12.1–16 · ONBV",
+        "caption": "O rei do Egito chegou com mil e duzentos carros e tomou as cidades fortificadas de Judá. O profeta Semaías nos disse: vocês me abandonaram."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_12": [
+      {
+        "id": "post-2cr12-escudos-de-bronze",
+        "type": "image",
+        "characterId": "roboao",
+        "time": "Jerusalém · Invasão de Sisaque",
+        "ref": "2 Cr 12.1–16 · ONBV",
+        "badge": "2 Crônicas 12 · Jerusalém · Humilhação e Misericórdia",
+        "image": "assets/media/2cr_12/2cr12_escudos_de_bronze_post.jpg",
+        "mediaHint": "O rei Roboão de cabeça baixa entregando a um guarda escudos de bronze, enquanto ao fundo soldados egípcios levam escudos de ouro do palácio.",
+        "featuredCharacters": [
+          "roboao"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu e os líderes nos humilhamos: "
+          },
+          {
+            "type": "term",
+            "key": "oSenhorEJusto",
+            "value": "o Senhor é justo"
+          },
+          {
+            "type": "text",
+            "value": "! Então o Senhor mandou dizer que não destruiria Jerusalém por meio de Sisaque. Mas ele levou os tesouros do templo e todos os escudos de ouro de Salomão. Mandei fazer escudos de bronze no lugar deles."
+          }
+        ],
+        "verse": {
+          "id": "2cr-12-1-16",
+          "ref": "2 Crônicas 12.1–16",
+          "book": "2cr",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.12.NVI"
+        },
+        "contextNote": "Roboão fez o que era mau porque não dispôs o coração para buscar o Senhor (2 Cr 12.14).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr12-1",
+      "eraId": "2cr_12",
+      "seriesTitle": "2 Crônicas · O Reino de Judá",
+      "nextLabel": "Ir para 2 Cr 13",
+      "nextReelId": "reel-2cr13-1",
+      "characterId": "roboao",
+      "videoAsset": "assets/media/2cr_12/videos/2cr12_escudos_de_bronze_reel.mp4",
+      "posterAsset": "assets/media/2cr_12/2cr12_escudos_de_bronze_post.jpg",
+      "mediaHint": "O rei Roboão de cabeça baixa entregando a um guarda escudos de bronze, enquanto ao fundo soldados egípcios levam escudos de ouro do palácio.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Perdi o ouro para o Egito; fiquei com escudos de bronze e uma lição.",
+      "subtitle": "“O Senhor foi justo no que fez!” — 2 Cr 12.6",
+      "ref": "2 Cr 12.1–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

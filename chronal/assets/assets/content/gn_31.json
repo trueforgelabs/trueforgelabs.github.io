@@ -1,0 +1,291 @@
+{
+  "characters": {},
+  "terms": {
+    "deusDeBetel": {
+      "word": "o Deus de Betel",
+      "characterId": "jaco",
+      "question": "Por que Deus se apresentou a Jacó em Harã como “o Deus de Betel”?",
+      "characterAnswer": "Para me lembrar daquela noite há vinte anos quando fugi sem nada além de um cajado, ungi a pedra com azeite e fiz o meu voto! Ele viu tudo o que Labão fez comigo e agora me chamava de volta para casa.",
+      "appNote": "A referência direta a Betel (Gn 31.13) fecha o ciclo de vinte anos de exílio e lembra a Jacó que Deus cumpriu integralmente a promessa de Gn 28.15.",
+      "ref": "Gn 31.11–13 · ONBV"
+    },
+    "mispa": {
+      "word": "Mispá",
+      "characterId": "labao",
+      "question": "A frase “O Senhor vigie entre mim e ti” (Mispá) era um voto romântico ou um pacto de fronteira?",
+      "characterAnswer": "Muita gente hoje cita essa frase como bênção carinhosa, mas aqui nos montes de Gileade ela foi um pacto solene de fronteira e limite: que Deus nos vigie para que nenhum dos dois cruze este marco de pedras com má intenção, e para que Jacó trate bem minhas filhas!",
+      "appNote": "“Mispá” significa “torre de vigia” e “Galeede” significa “monte do testemunho”. O pacto encerra pacificamente a longa disputa entre Jacó e Labão.",
+      "ref": "Gn 31.47–50 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_31",
+      "title": "A Fuga de Harã · Pacto em Mispá",
+      "ref": "Gn 31.1–55",
+      "state": "playable",
+      "description": "Após vinte anos sob as trapaças de Labão, Deus chama Jacó de volta a Canaã; perseguido até Gileade, Jacó é guardado por Deus e sela um pacto final de separação pacífica.",
+      "avatars": [
+        "jaco",
+        "labao",
+        "raquel",
+        "lia"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_31": [
+      {
+        "id": "st-gn31-1",
+        "characterId": "jaco",
+        "time": "Campo de Harã · Hora de voltar",
+        "image": "assets/media/gn_31/gn31_partida_hara_post.jpg",
+        "mediaHint": "Caravana familiar atravessando o rio Eufrates rumo às colinas de Gileade: Jacó (aparência canônica) liderando Raquel, Lia (aparências canônicas), os filhos montados em camelos e grandes rebanhos sob céu aberto.",
+        "ref": "Gn 31.1–21 · ONBV",
+        "caption": "O semblante de Labão mudou e o Deus de Betel me disse: “Volte para a terra de seus pais.” Raquel e Lia concordaram comigo, e partimos rumo a Canaã!"
+      },
+      {
+        "id": "st-gn31-2",
+        "characterId": "jaco",
+        "time": "Montes de Gileade · Desabafo de 20 anos",
+        "image": "assets/media/gn_31/gn31_pacto_mispa_post.jpg",
+        "mediaHint": "No alto dos montes rochosos de Gileade: Jacó e Labão (aparências canônicas) diante de um monte de pedras empilhadas (Mispá) com as tendas e famílias ao fundo, selando despedida solene sob céu dourado.",
+        "ref": "Gn 31.36–55 · ONBV",
+        "caption": "Vinte anos de calor de dia e geada de noite, e dez mudanças de salário — mas Deus não deixou Labão me mandar de mãos vazias. Erguemos o marco de Mispá e nos separamos em paz."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_31": [
+      {
+        "id": "post-gn31-chamado-fuga",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Padã-Arã → Eufrates · A grande partida",
+        "ref": "Gn 31.1–21 · ONBV",
+        "badge": "Gênesis 31 · Parte 1/3 · De volta para casa",
+        "image": "assets/media/gn_31/gn31_partida_hara_post.jpg",
+        "mediaHint": "Caravana longa de camelos, crianças, rebanhos e tendas deixando as planícies de Harã ao amanhecer: Jacó, Raquel e Lia (aparências canônicas) rumando decididos para as montanhas de Gileade.",
+        "featuredCharacters": [
+          "jaco",
+          "raquel",
+          "lia",
+          "labao"
+        ],
+        "likes": 618,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os filhos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "labao",
+            "value": "@labao.hara"
+          },
+          {
+            "type": "text",
+            "value": " me olhavam com inveja e o rosto do meu tio já não era o mesmo. Então "
+          },
+          {
+            "type": "term",
+            "key": "deusDeBetel",
+            "value": "o Deus de Betel"
+          },
+          {
+            "type": "text",
+            "value": " ordenou: “Volte para a terra onde nasceu.” Conversei no campo com "
+          },
+          {
+            "type": "mention",
+            "characterId": "raquel",
+            "value": "@raquel"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "lia",
+            "value": "@lia"
+          },
+          {
+            "type": "text",
+            "value": " — pela primeira vez unidas na mesma decisão — e cruzamos o Eufrates rumo a Canaã."
+          }
+        ],
+        "verse": {
+          "id": "gn-31-1-21",
+          "ref": "Gênesis 31.1–21",
+          "book": "gn",
+          "chapter": 31,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.31.NVI"
+        },
+        "contextNote": "Pela primeira vez desde o casamento, Raquel e Lia falam a uma só voz (v. 14–16), reconhecendo que o pai as tratou como mercadoria e escolhendo seguir o futuro com Jacó.",
+        "comments": []
+      },
+      {
+        "id": "post-gn31-perseguicao-confronto",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Montes de Gileade · Perseguição de 7 dias",
+        "ref": "Gn 31.22–42 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · Vinte anos de serviço",
+        "image": "assets/media/gn_31/gn31_confronto_gileade_post.jpg",
+        "mediaHint": "Acampamento nas encostas rochosas de Gileade: Labão (aparência canônica) confrontando Jacó (aparência canônica, firme e exausto após 20 anos de abusos) diante das tendas e dos parentes armados.",
+        "featuredCharacters": [
+          "jaco",
+          "labao",
+          "raquel"
+        ],
+        "likes": 654,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de sete dias de perseguição, "
+          },
+          {
+            "type": "mention",
+            "characterId": "labao",
+            "value": "@labao.hara"
+          },
+          {
+            "type": "text",
+            "value": " nos alcançou em Gileade. Deus o deteve em sonho na noite anterior — e depois que revistou todas as tendas (sem descobrir os ídolos escondidos sob a sela de "
+          },
+          {
+            "type": "mention",
+            "characterId": "raquel",
+            "value": "@raquel"
+          },
+          {
+            "type": "text",
+            "value": "), coloquei para fora vinte anos de exploração."
+          }
+        ],
+        "verse": {
+          "id": "gn-31-22-42",
+          "ref": "Gênesis 31.22–42",
+          "book": "gn",
+          "chapter": 31,
+          "fromVerse": 22,
+          "toVerse": 42,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.31.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare no humor irônico do texto sobre os ídolos falsos de Labão: “deuses” que podem ser roubados, escondidos numa sela e precisam que seu dono saia desesperado atrás deles!",
+        "comments": [
+          {
+            "characterId": "labao",
+            "role": "Acusação em Gileade (Gn 31.26–30)",
+            "text": "Por que você fugiu escondido levando minhas filhas como prisioneiras de guerra?! Eu tenho poder para fazer mal a vocês, mas o Deus do seu pai me advertiu esta noite em sonho para não falar com você nem bem nem mal. E além disso, por que roubou os meus deuses?!",
+            "replies": [
+              {
+                "characterId": "jaco",
+                "role": "O desabafo de vinte anos (Gn 31.36–41)",
+                "text": "Você revistou todas as minhas tendas e não achou nada! Vinte anos passei com você: de dia me consumia o calor, de noite a geada, e o sono fugia dos meus olhos. Servi catorze anos pelas suas filhas e seis pelos seus rebanhos, e dez vezes você mudou o meu salário!"
+              },
+              {
+                "characterId": "jaco",
+                "role": "O Temor de Isaque me defendeu (Gn 31.42)",
+                "text": "Se o Deus de meu pai — o Deus de Abraão e o Temor de Isaque — não estivesse comigo, hoje você teria me mandado embora de mãos vazias. Mas Deus viu a minha aflição e ontem à noite julgou a nossa causa!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn31-pacto-mispa",
+        "type": "image",
+        "characterId": "labao",
+        "time": "Gileade · Marco de pedras",
+        "ref": "Gn 31.43–55 · ONBV",
+        "badge": "Gênesis 31 · Parte 3/3 · Pacto de Mispá",
+        "image": "assets/media/gn_31/gn31_pacto_mispa_post.jpg",
+        "mediaHint": "Marco de pedras empilhadas no alto de Gileade sob o céu da manhã: Jacó e Labão (aparências canônicas) partilhando uma refeição de aliança enquanto Labão beija com afeto suas filhas Raquel e Lia e os netos na despedida final.",
+        "featuredCharacters": [
+          "labao",
+          "jaco",
+          "raquel",
+          "lia"
+        ],
+        "likes": 512,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ergui com "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " um monte de pedras e uma coluna como fronteira de paz — "
+          },
+          {
+            "type": "term",
+            "key": "mispa",
+            "value": "Mispá"
+          },
+          {
+            "type": "text",
+            "value": ": que o Senhor vigie entre nós dois quando estivermos longe um do outro, para que ele cuide bem de "
+          },
+          {
+            "type": "mention",
+            "characterId": "raquel",
+            "value": "@raquel"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "lia",
+            "value": "@lia"
+          },
+          {
+            "type": "text",
+            "value": ". De madrugada beijei meus netos e minhas filhas, abençoei-os e voltei para Harã."
+          }
+        ],
+        "verse": {
+          "id": "gn-31-43-55",
+          "ref": "Gênesis 31.43–55",
+          "book": "gn",
+          "chapter": 31,
+          "fromVerse": 43,
+          "toVerse": 55,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.31.NVI"
+        },
+        "contextNote": "O capítulo encerra definitivamente a era de Harã. Mas mal Jacó se livra de Labão atrás de si, um encontro ainda mais assustador o espera à frente em Canaã: seu irmão Esaú!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn31-1",
+      "eraId": "gn_31",
+      "seriesTitle": "Retorno a Canaã · O Pacto de Mispá",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn31-1",
+      "characterId": "jaco",
+      "videoAsset": "assets/media/gn_31/videos/gn31_pacto_mispa.mp4",
+      "posterAsset": "assets/media/gn_31/gn31_pacto_mispa_post.jpg",
+      "mediaHint": "Vídeo animado: vento soprando sobre o marco de pedras em Gileade enquanto Jacó encerra vinte anos de exílio e olha para o horizonte de Canaã.",
+      "durationLabel": "0:12",
+      "likes": 575,
+      "caption": "Após vinte anos de serviço sob o olhar fiel do Deus de Betel, selei paz com Labão e sigo de volta rumo à Terra Prometida.",
+      "subtitle": "“O Deus de Betel me disse: levante-se e volte à sua terra natal.” — Gn 31.13",
+      "ref": "Gn 31.1–55 · ONBV",
+      "comments": []
+    }
+  ]
+}

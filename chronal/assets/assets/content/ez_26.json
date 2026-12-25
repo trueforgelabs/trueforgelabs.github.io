@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel26": {
+      "word": "Farei de Tiro uma rocha nua",
+      "characterId": "ezequiel",
+      "question": "A profecia contra Tiro se cumpriu?",
+      "characterAnswer": "Eu vi Nabucodonosor cercar Tiro por muitos anos. Mais tarde, Alexandre jogou os escombros da cidade velha no mar para chegar à ilha. Hoje há pescadores ali.",
+      "appNote": "Nabucodonosor cercou Tiro por cerca de 13 anos (586–573 a.C.). Em 332 a.C., Alexandre construiu um aterro até a ilha com os escombros da cidade continental.",
+      "ref": "Ez 26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_26",
+      "title": "Tiro, Rocha Nua",
+      "ref": "Ez 26.1–21",
+      "state": "playable",
+      "description": "Tiro se alegrou com a queda de Jerusalém, achando que ganharia o comércio dela. Deus traz Nabucodonosor contra Tiro: as muralhas cairão, e a cidade será uma rocha nua, lugar de estender redes de pesca. Os príncipes do mar vão tremer e cantar um lamento pela cidade famosa.",
+      "avatars": [
+        "ezequiel",
+        "nabucodonosor"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_26": [
+      {
+        "id": "st-ez26-1",
+        "characterId": "ezequiel",
+        "time": "O Porto Altivo",
+        "image": "assets/media/ez_26/ez26_ezequiel_26_post.jpg",
+        "mediaHint": "A ilha de Tiro cercada de navios e muralhas, e no futuro a mesma rocha nua com redes de pescadores secando ao sol.",
+        "ref": "Ez 26.1–21 · ONBV",
+        "caption": "Eu anunciei que Tiro viraria uma rocha nua."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_26": [
+      {
+        "id": "post-ez26-ezequiel-26",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "O Porto Altivo",
+        "ref": "Ez 26.1–21 · ONBV",
+        "badge": "Ezequiel 26 · Fenícia · Redes ao Sol",
+        "image": "assets/media/ez_26/ez26_ezequiel_26_post.jpg",
+        "mediaHint": "A ilha de Tiro cercada de navios e muralhas, e no futuro a mesma rocha nua com redes de pescadores secando ao sol.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 1062,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Tiro disse: Jerusalém caiu, agora é a minha vez de crescer. Eu anunciei: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel26",
+            "value": "Farei de Tiro uma rocha nua"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ez-26-1-21",
+          "ref": "Ezequiel 26.1–21",
+          "book": "ez",
+          "chapter": 26,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.26.NVI"
+        },
+        "contextNote": "Ap 18 usa o lamento sobre Tiro (26–27) para descrever a queda da Babilônia.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez26-1",
+      "eraId": "ez_26",
+      "seriesTitle": "Ezequiel · Mensagens às Nações",
+      "nextLabel": "Ir para Ez 27",
+      "nextReelId": "reel-ez27-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_26/videos/ez26_ezequiel_26_reel.mp4",
+      "posterAsset": "assets/media/ez_26/ez26_ezequiel_26_post.jpg",
+      "mediaHint": "A ilha de Tiro cercada de navios e muralhas, e no futuro a mesma rocha nua com redes de pescadores secando ao sol.",
+      "durationLabel": "0:32",
+      "likes": 1156,
+      "caption": "Eu anunciei: Tiro vai virar rocha nua.",
+      "subtitle": "“Farei de Tiro uma rocha nua” — Ez 26.14",
+      "ref": "Ez 26.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

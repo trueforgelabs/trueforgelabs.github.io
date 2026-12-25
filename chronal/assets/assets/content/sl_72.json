@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo72": {
+      "word": "Estenda o seu reino de um mar a outro e desde o rio Eufrates até os confins da terra",
+      "characterId": "salomao",
+      "question": "Você orava por você mesmo?",
+      "characterAnswer": "Eu orava pelo rei que eu deveria ser. Mas o que pedi foi além de mim: um reino sem fim, que alcança todos os povos e cuida dos pobres. Nenhum rei de Israel cumpriu isso por inteiro.",
+      "appNote": "O versículo 20 diz: 'Aqui terminam as orações de Davi, filho de Jessé', encerrando o Segundo Livro dos Salmos. A rainha de Sabá visitou Salomão com presentes (1 Rs 10), como em 72.10.",
+      "ref": "Sl 72 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_72",
+      "title": "O Reinado do Rei Justo",
+      "ref": "Sl 72.1–20",
+      "state": "playable",
+      "description": "Uma oração pelo rei e pelo filho do rei: que governe com justiça, defenda os pobres e salve os necessitados. Que o seu reino vá de mar a mar e todas as nações o sirvam. O Segundo Livro termina com uma bênção e a nota: aqui terminam as orações de Davi.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_72": [
+      {
+        "id": "st-sl72-1",
+        "characterId": "salomao",
+        "time": "Oração pelo Filho do Rei",
+        "image": "assets/media/sl_72/sl72_salmo_72_post.jpg",
+        "mediaHint": "Um jovem rei no trono ouvindo um pobre ajoelhado à sua frente, enquanto embaixadores de terras distantes trazem presentes ao palácio.",
+        "ref": "Sl 72.1–20 · ONBV",
+        "caption": "Eu orei: ó Deus, ajude o rei a governar com a sua justiça."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_72": [
+      {
+        "id": "post-sl72-salmo-72",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Oração pelo Filho do Rei",
+        "ref": "Sl 72.1–20 · ONBV",
+        "badge": "Salmos 72 · Salmo de Salomão · De Mar a Mar",
+        "image": "assets/media/sl_72/sl72_salmo_72_post.jpg",
+        "mediaHint": "Um jovem rei no trono ouvindo um pobre ajoelhado à sua frente, enquanto embaixadores de terras distantes trazem presentes ao palácio.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 964,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Que o rei julgue o povo com justiça e defenda os pobres. Que ele seja como a chuva sobre o campo. "
+          },
+          {
+            "type": "term",
+            "key": "salmo72",
+            "value": "Estenda o seu reino de um mar a outro e desde o rio Eufrates até os confins da terra"
+          },
+          {
+            "type": "text",
+            "value": "! Que todas as nações o sirvam, porque ele socorre o pobre que clama. Eu peço isso a Deus."
+          }
+        ],
+        "verse": {
+          "id": "sl-72-1-20",
+          "ref": "Salmos 72.1–20",
+          "book": "sl",
+          "chapter": 72,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.72.NVI"
+        },
+        "contextNote": "O Sl 72 é um dos dois salmos atribuídos a Salomão (72 e 127).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl72-1",
+      "eraId": "sl_72",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 73",
+      "nextReelId": "reel-sl73-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/sl_72/videos/sl72_salmo_72_reel.mp4",
+      "posterAsset": "assets/media/sl_72/sl72_salmo_72_post.jpg",
+      "mediaHint": "Um jovem rei no trono ouvindo um pobre ajoelhado à sua frente, enquanto embaixadores de terras distantes trazem presentes ao palácio.",
+      "durationLabel": "0:30",
+      "likes": 1242,
+      "caption": "Eu orei por um rei justo, que reinasse de mar a mar.",
+      "subtitle": "“Estenda o seu reino de um mar a outro e desde o rio Eufrates até os confins da terra” — Sl 72.8",
+      "ref": "Sl 72.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

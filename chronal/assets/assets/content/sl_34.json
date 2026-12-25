@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo34": {
+      "word": "Provem e vejam que o Senhor é bom",
+      "characterId": "davi",
+      "question": "Por que convidar a provar?",
+      "characterAnswer": "Porque não se conhece a bondade de Deus só ouvindo falar. Eu provei: estava em perigo, sem saída, e ele me livrou. Agora convido os outros a provarem também.",
+      "appNote": "O título chama o rei de Abimeleque, provável título real filisteu; 1 Sm 21.10–15 o chama de Aquis. O Sl 34 é um acróstico. Jo 19.36 cita 34.20 na cruz.",
+      "ref": "Sl 34 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_34",
+      "title": "Provem e Vejam",
+      "ref": "Sl 34.1–22",
+      "state": "playable",
+      "description": "Depois de escapar fingindo-se de louco diante do rei de Gate, Davi louva a Deus em todo tempo. Ele buscou o Senhor e foi livrado de todos os temores. O anjo do Senhor acampa ao redor dos que o temem. O Senhor está perto dos que têm o coração quebrantado.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_34": [
+      {
+        "id": "st-sl34-1",
+        "characterId": "davi",
+        "time": "Fuga de Gate",
+        "image": "assets/media/sl_34/sl34_salmo_34_post.jpg",
+        "mediaHint": "Davi saindo apressado pelos portões de uma cidade filisteia, ainda com a barba desgrenhada, e depois cantando numa caverna com seus companheiros.",
+        "ref": "Sl 34.1–22 · ONBV",
+        "caption": "Eu fingi que estava louco diante do rei de Gate, e ele me expulsou. Escapei com vida."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_34": [
+      {
+        "id": "post-sl34-salmo-34",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Fuga de Gate",
+        "ref": "Sl 34.1–22 · ONBV",
+        "badge": "Salmos 34 · Salmo de Davi · O Anjo Acampa ao Redor",
+        "image": "assets/media/sl_34/sl34_salmo_34_post.jpg",
+        "mediaHint": "Davi saindo apressado pelos portões de uma cidade filisteia, ainda com a barba desgrenhada, e depois cantando numa caverna com seus companheiros.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 758,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Louvarei o Senhor em todo tempo. Busquei o Senhor, e ele me livrou de todos os meus medos. O anjo do Senhor acampa ao redor dos que o temem. "
+          },
+          {
+            "type": "term",
+            "key": "salmo34",
+            "value": "Provem e vejam que o Senhor é bom"
+          },
+          {
+            "type": "text",
+            "value": "! Feliz quem se refugia nele."
+          }
+        ],
+        "verse": {
+          "id": "sl-34-1-22",
+          "ref": "Salmos 34.1–22",
+          "book": "sl",
+          "chapter": 34,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.34.NVI"
+        },
+        "contextNote": "Davi escapou de Gate fingindo-se de louco (1 Sm 21.13).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl34-1",
+      "eraId": "sl_34",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 35",
+      "nextReelId": "reel-sl35-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_34/videos/sl34_salmo_34_reel.mp4",
+      "posterAsset": "assets/media/sl_34/sl34_salmo_34_post.jpg",
+      "mediaHint": "Davi saindo apressado pelos portões de uma cidade filisteia, ainda com a barba desgrenhada, e depois cantando numa caverna com seus companheiros.",
+      "durationLabel": "0:32",
+      "likes": 884,
+      "caption": "Eu provei e vi: o Senhor é bom. Ele me livrou de todos os medos.",
+      "subtitle": "“Provem e vejam que o Senhor é bom” — Sl 34.8",
+      "ref": "Sl 34.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

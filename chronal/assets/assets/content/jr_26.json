@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias26": {
+      "word": "Quanto a mim, estou em suas mãos",
+      "characterId": "jeremias",
+      "question": "Por que Jeremias não se defendeu mais?",
+      "characterAnswer": "Porque eu sabia que a minha vida estava nas mãos de Deus, não nas deles. Eu só disse a verdade e deixei o resultado com o Senhor.",
+      "appNote": "26.18 cita Mq 3.12: Jerusalém virará um monte de ruínas. O profeta Urias (26.20–23) não teve a mesma sorte e foi morto por Jeoaquim.",
+      "ref": "Jr 26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_26",
+      "title": "Julgado no Templo",
+      "ref": "Jr 26.1–24",
+      "state": "playable",
+      "description": "No começo do reinado de Jeoaquim, Jeremias repete no templo a mensagem de que ele seria como Silo. Sacerdotes, profetas e povo o agarram: você vai morrer! Os oficiais julgam o caso. Jeremias diz: estou nas mãos de vocês. Alguns anciãos lembram que Miqueias profetizou o mesmo e não foi morto. Aicam protege Jeremias.",
+      "avatars": [
+        "jeremias",
+        "jeoaquim"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_26": [
+      {
+        "id": "st-jr26-1",
+        "characterId": "jeremias",
+        "time": "O Tribunal na Porta Nova",
+        "image": "assets/media/jr_26/jr26_jeremias_26_post.jpg",
+        "mediaHint": "Jeremias cercado por sacerdotes furiosos na porta do templo, enquanto oficiais do rei chegam para julgar o caso.",
+        "ref": "Jr 26.1–24 · ONBV",
+        "caption": "Eu fui agarrado no templo e quase morto."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_26": [
+      {
+        "id": "post-jr26-jeremias-26",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "O Tribunal na Porta Nova",
+        "ref": "Jr 26.1–24 · ONBV",
+        "badge": "Jeremias 26 · Jerusalém · Um Julgamento",
+        "image": "assets/media/jr_26/jr26_jeremias_26_post.jpg",
+        "mediaHint": "Jeremias cercado por sacerdotes furiosos na porta do templo, enquanto oficiais do rei chegam para julgar o caso.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 1062,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles gritaram: você vai morrer! Eu disse: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias26",
+            "value": "Quanto a mim, estou em suas mãos"
+          },
+          {
+            "type": "text",
+            "value": ". Mas saibam que, se me matarem, vão derramar sangue inocente."
+          }
+        ],
+        "verse": {
+          "id": "jr-26-1-24",
+          "ref": "Jeremias 26.1–24",
+          "book": "jr",
+          "chapter": 26,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.26.NVI"
+        },
+        "contextNote": "Aicam, filho de Safã (26.24), era de uma família de oficiais que ajudou Jeremias; o seu filho Gedalias será governador.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr26-1",
+      "eraId": "jr_26",
+      "seriesTitle": "Jeremias · Reis e Falsos Profetas",
+      "nextLabel": "Ir para Jr 27",
+      "nextReelId": "reel-jr27-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_26/videos/jr26_jeremias_26_reel.mp4",
+      "posterAsset": "assets/media/jr_26/jr26_jeremias_26_post.jpg",
+      "mediaHint": "Jeremias cercado por sacerdotes furiosos na porta do templo, enquanto oficiais do rei chegam para julgar o caso.",
+      "durationLabel": "0:32",
+      "likes": 1156,
+      "caption": "Eu disse aos que queriam me matar: estou em suas mãos.",
+      "subtitle": "“Quanto a mim, estou em suas mãos” — Jr 26.14",
+      "ref": "Jr 26.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

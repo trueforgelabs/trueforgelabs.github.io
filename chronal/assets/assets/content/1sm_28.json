@@ -1,0 +1,143 @@
+{
+  "characters": {
+    "feiticeira_endor": {
+      "id": "feiticeira_endor",
+      "name": "Médium de En-Dor",
+      "handle": "@medium.endor",
+      "avatar": "assets/characters/feiticeira_endor/avatar.jpg",
+      "sheetAsset": "assets/characters/feiticeira_endor/sheet.jpg",
+      "status": "Escondida desde que o rei baniu os médiuns",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "1sm_28",
+      "bio": "Vivo escondida em En-Dor desde que o rei expulsou os médiuns de Israel. Numa noite, um homem disfarçado bateu à minha porta pedindo que eu chamasse Samuel — e eu gritei quando vi quem subia.",
+      "lineage": "En-Dor · Vale de Jezreel"
+    }
+  },
+  "terms": {
+    "amanhaComigo": {
+      "word": "amanhã você e seus filhos estarão comigo",
+      "characterId": "saul",
+      "question": "Por que você procurou uma médium se você mesmo a tinha proibido?",
+      "characterAnswer": "Porque o silêncio de Deus me apavorou mais do que o exército filisteu. Pedi respostas por sonhos, pelo Urim e por profetas, e nada. Em vez de me arrepender, procurei uma porta proibida. A resposta que encontrei foi a mesma que eu ouvia há anos.",
+      "appNote": "A Lei proibia consultar médiuns e os mortos (Lv 19.31; Dt 18.10–12). 1 Cr 10.13–14 atribui a morte de Saul também a essa consulta.",
+      "ref": "1 Sm 28.15–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_28",
+      "title": "A Médium de En-Dor",
+      "ref": "1 Sm 28.1–25",
+      "state": "playable",
+      "description": "Diante do exército filisteu em Suném, Saul fica aterrorizado. O Senhor não lhe responde por sonhos, nem pelo Urim, nem por profetas. Disfarçado, Saul procura uma médium em En-Dor e pede que chame Samuel, que anuncia: amanhã você e seus filhos estarão comigo.",
+      "avatars": [
+        "saul",
+        "feiticeira_endor",
+        "samuel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_28": [
+      {
+        "id": "st-1sm28-1",
+        "characterId": "saul",
+        "time": "En-Dor · Noite antes da Batalha",
+        "image": "assets/media/1sm_28/1sm28_medium_endor_post.jpg",
+        "mediaHint": "Saul disfarçado com uma capa simples, prostrado no chão de uma casa escura em En-Dor, enquanto uma mulher assustada aponta para uma figura idosa envolta em manto que surge da terra.",
+        "ref": "1 Sm 28.1–25 · ONBV",
+        "caption": "Eu mesmo expulsei os médiuns de Israel. Mas nesta noite, sem resposta de Deus, troquei de roupa e fui procurar uma mulher em En-Dor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_28": [
+      {
+        "id": "post-1sm28-medium-endor",
+        "type": "image",
+        "characterId": "saul",
+        "time": "En-Dor · Noite antes da Batalha",
+        "ref": "1 Sm 28.1–25 · ONBV",
+        "badge": "1 Samuel 28 · En-Dor · O Silêncio de Deus",
+        "image": "assets/media/1sm_28/1sm28_medium_endor_post.jpg",
+        "mediaHint": "Saul disfarçado com uma capa simples, prostrado no chão de uma casa escura em En-Dor, enquanto uma mulher assustada aponta para uma figura idosa envolta em manto que surge da terra.",
+        "featuredCharacters": [
+          "saul",
+          "feiticeira_endor"
+        ],
+        "likes": 1136,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pedi à "
+          },
+          {
+            "type": "mention",
+            "characterId": "feiticeira_endor",
+            "value": "@medium.endor"
+          },
+          {
+            "type": "text",
+            "value": " que chamasse Samuel. Quando ela gritou, entendi que era ele. Eu disse: Deus me abandonou e não me responde. "
+          },
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": " respondeu que o Senhor já tinha tirado o reino da minha mão — e que "
+          },
+          {
+            "type": "term",
+            "key": "amanhaComigo",
+            "value": "amanhã você e seus filhos estarão comigo"
+          },
+          {
+            "type": "text",
+            "value": " Caí no chão sem forças."
+          }
+        ],
+        "verse": {
+          "id": "1sm-28-1-25",
+          "ref": "1 Samuel 28.1–25",
+          "book": "1sm",
+          "chapter": 28,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.28.NVI"
+        },
+        "contextNote": "A mulher de En-Dor mostra compaixão inesperada: mata um bezerro e assa pão para dar forças ao rei antes da última noite (1 Sm 28.21–25).",
+        "comments": [
+          {
+            "characterId": "feiticeira_endor",
+            "role": "Médium de En-Dor",
+            "text": "Por que o senhor me enganou? O senhor é Saul! Eu arrisquei a minha vida por obedecê-lo. Pelo menos coma alguma coisa antes de partir."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm28-1",
+      "eraId": "1sm_28",
+      "seriesTitle": "1 Samuel · En-Dor e Gilboa",
+      "nextLabel": "Ir para 1 Sm 29",
+      "nextReelId": "reel-1sm29-1",
+      "characterId": "saul",
+      "videoAsset": "assets/media/1sm_28/videos/1sm28_medium_endor_reel.mp4",
+      "posterAsset": "assets/media/1sm_28/1sm28_medium_endor_post.jpg",
+      "mediaHint": "Saul disfarçado com uma capa simples, prostrado no chão de uma casa escura em En-Dor, enquanto uma mulher assustada aponta para uma figura idosa envolta em manto que surge da terra.",
+      "durationLabel": "0:34",
+      "likes": 1238,
+      "caption": "Deus não me respondia. Procurei uma porta proibida e ouvi o fim do meu reinado.",
+      "subtitle": "“Deus me abandonou e não me responde por profetas, nem por sonhos” — 1 Sm 28.15",
+      "ref": "1 Sm 28.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

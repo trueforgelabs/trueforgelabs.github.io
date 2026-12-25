@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "emVezDePedir": {
+      "word": "em vez de pedir orientação ao Senhor",
+      "characterId": "criacao",
+      "question": "Por que a morte de Saul é explicada assim?",
+      "characterAnswer": "Porque o problema de Saul não foi só perder uma batalha. Ele deixou de buscar o Senhor e procurou outra voz. O trono passou a Davi porque o Senhor quis um rei que o buscasse.",
+      "appNote": "O relato paralelo está em 1 Sm 31. A consulta à médium de En-Dor está em 1 Sm 28. Crônicas pula o reinado de Saul e começa a história com sua queda.",
+      "ref": "1 Cr 10.13–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_10",
+      "title": "A Queda de Saul no Gilboa",
+      "ref": "1 Cr 10.1–14",
+      "state": "playable",
+      "description": "Os filisteus vencem Israel no monte Gilboa. Os filhos de Saul morrem, e Saul, ferido, se lança sobre a própria espada. Os filisteus penduram sua cabeça no templo de Dagom, e os homens de Jabes-Gileade sepultam os ossos. O texto explica: Saul morreu por desobedecer ao Senhor e consultar uma médium.",
+      "avatars": [
+        "saul",
+        "jonatas",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_10": [
+      {
+        "id": "st-1cr10-1",
+        "characterId": "criacao",
+        "time": "Monte Gilboa · Dia da Derrota",
+        "image": "assets/media/1cr_10/1cr10_morte_de_saul_post.jpg",
+        "mediaHint": "O monte Gilboa ao entardecer, com estandartes de Israel caídos e o rei Saul sozinho, ferido, apoiado na espada, enquanto o exército filisteu avança.",
+        "ref": "1 Cr 10.1–14 · ONBV",
+        "caption": "Os filisteus perseguiram Saul e seus filhos. Jônatas, Abinadabe e Malquisua caíram no monte Gilboa."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_10": [
+      {
+        "id": "post-1cr10-morte-de-saul",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Monte Gilboa · Dia da Derrota",
+        "ref": "1 Cr 10.1–14 · ONBV",
+        "badge": "1 Crônicas 10 · Gilboa · O Fim de um Reinado",
+        "image": "assets/media/1cr_10/1cr10_morte_de_saul_post.jpg",
+        "mediaHint": "O monte Gilboa ao entardecer, com estandartes de Israel caídos e o rei Saul sozinho, ferido, apoiado na espada, enquanto o exército filisteu avança.",
+        "featuredCharacters": [
+          "saul",
+          "jonatas"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Assim morreram "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " e seus três filhos, e toda a família dele morreu no mesmo dia. Saul desobedeceu à palavra do Senhor e consultou uma médium "
+          },
+          {
+            "type": "term",
+            "key": "emVezDePedir",
+            "value": "em vez de pedir orientação ao Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". Por isso o Senhor deu o reino a Davi, filho de Jessé."
+          }
+        ],
+        "verse": {
+          "id": "1cr-10-1-14",
+          "ref": "1 Crônicas 10.1–14",
+          "book": "1cr",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.10.NVI"
+        },
+        "contextNote": "Os homens de Jabes-Gileade sepultam os ossos de Saul e de seus filhos debaixo de uma árvore e jejuam sete dias (1 Cr 10.11–12).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr10-1",
+      "eraId": "1cr_10",
+      "seriesTitle": "1 Crônicas · O Reino de Davi",
+      "nextLabel": "Ir para 1 Cr 11",
+      "nextReelId": "reel-1cr11-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1cr_10/videos/1cr10_morte_de_saul_reel.mp4",
+      "posterAsset": "assets/media/1cr_10/1cr10_morte_de_saul_post.jpg",
+      "mediaHint": "O monte Gilboa ao entardecer, com estandartes de Israel caídos e o rei Saul sozinho, ferido, apoiado na espada, enquanto o exército filisteu avança.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Saul consultou uma médium em vez de buscar o Senhor, e caiu no Gilboa.",
+      "subtitle": "“deu o reino a Davi, filho de Jessé” — 1 Cr 10.14",
+      "ref": "1 Cr 10.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

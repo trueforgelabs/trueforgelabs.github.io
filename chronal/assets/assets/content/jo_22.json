@@ -1,0 +1,109 @@
+{
+  "characters": {},
+  "terms": {
+    "facaAsPazes": {
+      "word": "Faça as pazes com ele",
+      "characterId": "elifaz",
+      "question": "Você tinha provas desses pecados de Jó?",
+      "characterAnswer": "Nenhuma. Eu deduzi. Se ele sofria tanto, devia ter pecado muito. Cheguei a inventar culpas para encaixar na minha explicação.",
+      "appNote": "Elifaz acusa Jó de pecados que ele não cometeu (Jó 22.5–9). No fim, é Jó quem ora pelos amigos, e o Senhor o atende (42.8–10).",
+      "ref": "Jó 22.5–30 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_22",
+      "title": "Faça as Pazes com Deus",
+      "ref": "Jó 22.1–30",
+      "state": "playable",
+      "description": "Elifaz abre a terceira rodada acusando Jó de pecados graves: explorar os pobres, negar água ao cansado e mandar viúvas embora sem nada. Mesmo assim, insiste: se Jó fizer as pazes com Deus e voltar para ele, será restaurado e a luz brilhará nos seus caminhos.",
+      "avatars": [
+        "elifaz",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_22": [
+      {
+        "id": "st-jo22-1",
+        "characterId": "elifaz",
+        "time": "Terceira Rodada · Elifaz Fala",
+        "image": "assets/media/jo_22/jo22_faca_as_pazes_post.jpg",
+        "mediaHint": "Elifaz estendendo a mão a Jó com um gesto de convite, enquanto ao fundo a luz da manhã ilumina um caminho.",
+        "ref": "Jó 22.1–30 · ONBV",
+        "caption": "Eu tive de perguntar: Jó, a sua maldade não é grande? Os seus pecados não têm fim?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_22": [
+      {
+        "id": "post-jo22-faca-as-pazes",
+        "type": "image",
+        "characterId": "elifaz",
+        "time": "Terceira Rodada · Elifaz Fala",
+        "ref": "Jó 22.1–30 · ONBV",
+        "badge": "Jó 22 · Temã · O Último Discurso",
+        "image": "assets/media/jo_22/jo22_faca_as_pazes_post.jpg",
+        "mediaHint": "Elifaz estendendo a mão a Jó com um gesto de convite, enquanto ao fundo a luz da manhã ilumina um caminho.",
+        "featuredCharacters": [
+          "elifaz"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Você deve ter tomado o penhor dos seus irmãos sem motivo e mandado embora as viúvas de mãos vazias. Por isso as armadilhas cercam você. Pare de discutir com Deus! "
+          },
+          {
+            "type": "term",
+            "key": "facaAsPazes",
+            "value": "Faça as pazes com ele"
+          },
+          {
+            "type": "text",
+            "value": ", e a tranquilidade voltará. Ponha no coração as palavras dele, e a luz brilhará nos seus caminhos."
+          }
+        ],
+        "verse": {
+          "id": "jo-22-1-30",
+          "ref": "Jó 22.1–30",
+          "book": "jo",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.22.NVI"
+        },
+        "contextNote": "Na terceira rodada, os discursos dos amigos ficam mais curtos até se esgotarem (Jó 22–27).",
+        "comments": [
+          {
+            "characterId": "jo",
+            "role": "Morador de Uz",
+            "text": "Se tão somente eu soubesse onde encontrá-lo!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo22-1",
+      "eraId": "jo_22",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 23",
+      "nextReelId": "reel-jo23-1",
+      "characterId": "elifaz",
+      "videoAsset": "assets/media/jo_22/videos/jo22_faca_as_pazes_reel.mp4",
+      "posterAsset": "assets/media/jo_22/jo22_faca_as_pazes_post.jpg",
+      "mediaHint": "Elifaz estendendo a mão a Jó com um gesto de convite, enquanto ao fundo a luz da manhã ilumina um caminho.",
+      "durationLabel": "0:36",
+      "likes": 992,
+      "caption": "Eu disse a Jó: pare de discutir com Deus e faça as pazes com ele.",
+      "subtitle": "“Faça as pazes com ele” — Jó 22.21",
+      "ref": "Jó 22.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

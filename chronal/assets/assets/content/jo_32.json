@@ -1,0 +1,134 @@
+{
+  "characters": {
+    "eliu": {
+      "id": "eliu",
+      "name": "Eliú",
+      "handle": "@eliu.buzita",
+      "avatar": "assets/characters/eliu/avatar.jpg",
+      "sheetAsset": "assets/characters/eliu/sheet.jpg",
+      "status": "Esperei a minha vez de falar",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jo_32",
+      "bio": "Filho de Baraquel, o buzita, da família de Rão. Eu era jovem e esperei os mais velhos falarem. Quando ficaram sem resposta para Jó, não consegui mais me calar.",
+      "lineage": "Filho de Baraquel · Família de Rão"
+    },
+    "baraquel": {
+      "id": "baraquel",
+      "name": "Baraquel",
+      "handle": "@baraquel.buz",
+      "avatar": "assets/characters/baraquel/avatar.jpg",
+      "sheetAsset": "assets/characters/baraquel/sheet.jpg",
+      "status": "Pai de Eliú · Jó 32",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jo_32",
+      "bio": "Buzita da família de Rão e pai de Eliú, o jovem que falou a Jó após o silêncio dos três amigos.",
+      "lineage": "Pai de Eliú · Buzita da família de Rão (Jó 32.2, 6)"
+    }
+  },
+  "terms": {
+    "espiritoNoHomem": {
+      "word": "na verdade é o espírito dentro do homem que lhe dá entendimento",
+      "characterId": "eliu",
+      "question": "Por que você ficou irado com todos?",
+      "characterAnswer": "Com Jó, porque ele se justificava mais do que justificava a Deus. Com os três, porque condenaram Jó sem conseguir responder a ele. Eu não podia ficar calado.",
+      "appNote": "Eliú não aparece antes nem é citado depois por Deus (Jó 42.7–9). O seu nome significa 'ele é o meu Deus'. Os seus discursos (32–37) preparam a chegada da tempestade (37.1–5; 38.1).",
+      "ref": "Jó 32.2–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_32",
+      "title": "O Jovem que Esperou",
+      "ref": "Jó 32.1–22",
+      "state": "playable",
+      "description": "Os três amigos param de responder. Eliú, filho de Baraquel, um jovem que estava ouvindo, fica irado com Jó, por se justificar diante de Deus, e com os amigos, por condenarem Jó sem resposta. Ele esperou por respeito aos mais velhos, mas agora não consegue mais se calar.",
+      "avatars": [
+        "eliu",
+        "jo",
+        "elifaz",
+        "bildade",
+        "zofar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_32": [
+      {
+        "id": "st-jo32-1",
+        "characterId": "eliu",
+        "time": "Quando os Amigos se Calam",
+        "image": "assets/media/jo_32/jo32_jovem_que_esperou_post.jpg",
+        "mediaHint": "O jovem Eliú se levantando no meio dos anciãos sentados em silêncio, com o rosto decidido, enquanto Jó o observa.",
+        "ref": "Jó 32.1–22 · ONBV",
+        "caption": "Eu sou jovem e vocês são velhos. Por isso esperei, com receio de dizer o que eu pensava."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_32": [
+      {
+        "id": "post-jo32-jovem-que-esperou",
+        "type": "image",
+        "characterId": "eliu",
+        "time": "Quando os Amigos se Calam",
+        "ref": "Jó 32.1–22 · ONBV",
+        "badge": "Jó 32 · Buz · Um Jovem Fala",
+        "image": "assets/media/jo_32/jo32_jovem_que_esperou_post.jpg",
+        "mediaHint": "O jovem Eliú se levantando no meio dos anciãos sentados em silêncio, com o rosto decidido, enquanto Jó o observa.",
+        "featuredCharacters": [
+          "eliu",
+          "jo"
+        ],
+        "likes": 1284,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu pensava: os mais velhos devem falar, a idade ensina sabedoria. Mas "
+          },
+          {
+            "type": "term",
+            "key": "espiritoNoHomem",
+            "value": "na verdade é o espírito dentro do homem que lhe dá entendimento"
+          },
+          {
+            "type": "text",
+            "value": ", o sopro do Todo-poderoso. Esperei, e nenhum de vocês respondeu a Jó. Estou cheio de palavras; o meu espírito me impulsiona a falar, como vinho guardado numa bolsa de couro nova, prestes a romper."
+          }
+        ],
+        "verse": {
+          "id": "jo-32-1-22",
+          "ref": "Jó 32.1–22",
+          "book": "jo",
+          "chapter": 32,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.32.NVI"
+        },
+        "contextNote": "Eliú é chamado buzita, possivelmente descendente de Buz, sobrinho de Abraão (Gn 22.21).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo32-1",
+      "eraId": "jo_32",
+      "seriesTitle": "Jó · A Voz de Eliú",
+      "nextLabel": "Ir para Jó 33",
+      "nextReelId": "reel-jo33-1",
+      "characterId": "eliu",
+      "videoAsset": "assets/media/jo_32/videos/jo32_jovem_que_esperou_reel.mp4",
+      "posterAsset": "assets/media/jo_32/jo32_jovem_que_esperou_post.jpg",
+      "mediaHint": "O jovem Eliú se levantando no meio dos anciãos sentados em silêncio, com o rosto decidido, enquanto Jó o observa.",
+      "durationLabel": "0:30",
+      "likes": 802,
+      "caption": "Eu esperei os mais velhos falarem. Agora não consigo mais me calar.",
+      "subtitle": "“é o espírito dentro do homem que lhe dá entendimento” — Jó 32.8",
+      "ref": "Jó 32.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

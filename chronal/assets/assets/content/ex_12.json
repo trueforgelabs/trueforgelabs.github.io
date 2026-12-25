@@ -1,0 +1,261 @@
+{
+  "characters": {},
+  "terms": {
+    "cordeiroPascoa": {
+      "word": "sangue do cordeiro nas duas laterais e na verga da porta",
+      "characterId": "moises",
+      "question": "O que significa a palavra “Páscoa” (Pesach) e o sinal do sangue na porta?",
+      "characterAnswer": "“Pesach” significa “passar por cima” ou “proteger cobrindo”! Nenhuma família israelita foi salva por ser perfeita, mas por confiar na palavra de Deus e abrigar-se debaixo do sangue do cordeiro sem defeito aplicado com um ramo de hissopo nos umbrais da porta!",
+      "appNote": "A Páscoa tornou-se o marco zero do calendário de Israel (v. 2: “este mês será para vocês o primeiro dos meses do ano”) — e séculos depois forneceu a imagem central do Cordeiro de Deus no Novo Testamento.",
+      "ref": "Êx 12.1–14 · ONBV"
+    },
+    "multidaoMista": {
+      "word": "grande multidão de estrangeiros",
+      "characterId": "criacao",
+      "question": "Apenas israelitas saíram do Egito na noite do Êxodo?",
+      "characterAnswer": "Não foram só os descendentes de Jacó! Junto aos seiscentos mil homens israelitas (além de mulheres e crianças), saiu também uma “grande multidão mista” de outros povos — egípcios e estrangeiros que creram no Deus vivo ao ver as suas maravilhas!",
+      "appNote": "O mesmo capítulo confirma que o estrangeiro que desejasse unir-se à aliança de Israel celebraria a Páscoa sob exatamente a mesma lei do natural da terra (v. 48–49)!",
+      "ref": "Êx 12.37–49 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_12",
+      "title": "A Primeira Páscoa e a Saída do Egito",
+      "ref": "Êx 12.1–51",
+      "state": "playable",
+      "description": "O sangue do cordeiro marca as portas de Israel, a meia-noite traz o juízo final sobre o Egito, o Faraó enfim se rende e após 430 anos Israel marcha livre na madrugada!",
+      "avatars": [
+        "moises",
+        "arao",
+        "farao_exodo",
+        "miria"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_12": [
+      {
+        "id": "st-ex12-1",
+        "characterId": "moises",
+        "time": "Noite de 14 de Abibe · O sangue na porta",
+        "image": "assets/media/ex_12/ex12_sangue_porta_post.jpg",
+        "mediaHint": "Noite serena iluminada por tochas em Gósen: um pai israelita aplicando o sangue do cordeiro com um ramo de hissopo na verga e nos batentes de madeira da porta enquanto sua família observa dentro de casa vestida para viajar.",
+        "ref": "Êx 12.1–28 · ONBV",
+        "caption": "“Quando eu vir o sangue, passarei por cima de vocês!” Cada família comeu o cordeiro assado, pães sem fermento e ervas amargas, já de sandálias nos pés e cajado na mão."
+      },
+      {
+        "id": "st-ex12-2",
+        "characterId": "farao_exodo",
+        "time": "Meia-noite no Egito · O grande clamor",
+        "image": "assets/media/ex_12/ex12_rendicao_farao_post.jpg",
+        "mediaHint": "Sala sombria do palácio egípcio de madrugada: o Faraó do Êxodo (aparência canônica, abatido e quebrantado no luto) mandando Moisés e Arão partirem imediatamente com todo o povo e rebanhos — pedindo até uma bênção.",
+        "ref": "Êx 12.29–36 · ONBV",
+        "caption": "À meia-noite o clamor tomou cada casa do Egito, inclusive a minha. Chamei Moisés e Arão ainda de noite: “Levantem-se, saiam com seus filhos e rebanhos — e abençoem-me também!”"
+      },
+      {
+        "id": "st-ex12-3",
+        "characterId": "miria",
+        "time": "Ramessés → Sucote · 430 anos depois, LIVRES!",
+        "image": "assets/media/ex_12/ex12_saida_egito_post.jpg",
+        "mediaHint": "Alvorada dourada sobre as estradas de Ramessés: multidão imensa de famílias israelitas, crianças, idosos, rebanhos e estrangeiros aliados marchando livres rumo ao deserto liderados por Moisés, Arão e Miriã.",
+        "ref": "Êx 12.37–51 · ONBV",
+        "caption": "Depois de quatrocentos e trinta anos, saímos de Ramessés à luz da manhã — não como fugitivos escondidos, mas livres com as mãos erguidas ao Deus que cumpriu sua promessa!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_12": [
+      {
+        "id": "post-ex12-instituicao-pascoa",
+        "type": "image",
+        "characterId": "moises",
+        "time": "14 de Abibe · O Cordeiro Pascal",
+        "ref": "Êx 12.1–28 · ONBV",
+        "badge": "Êxodo 12 · Parte 1/3 · A Primeira Páscoa",
+        "image": "assets/media/ex_12/ex12_sangue_porta_post.jpg",
+        "mediaHint": "Casa israelita em Gósen ao cair da noite: aplicação do sangue do cordeiro com ramo de hissopo sobre os umbrais da porta e mesa interior preparada com cordeiro assado, pães sem fermento e ervas amargas.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 1245,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus inaugurou um novo começo para Israel: “Este mês será o primeiro mês do ano para vocês!” Cada família escolheu um cordeiro de um ano sem defeito e passou o "
+          },
+          {
+            "type": "term",
+            "key": "cordeiroPascoa",
+            "value": "sangue do cordeiro nas duas laterais e na verga da porta"
+          },
+          {
+            "type": "text",
+            "value": ". Comemos depressa com os pães sem fermento, ervas amargas, sandálias nos pés e cajado na mão — é a Páscoa do Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "ex-12-1-28",
+          "ref": "Êxodo 12.1–28",
+          "book": "ex",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.12.NVI"
+        },
+        "contextNote": "Repare na pedagogia familiar em Êxodo 12.26–27: a Páscoa foi desenhada para despertar a curiosidade das crianças (“Que significa este rito?”) e manter viva a memória da graça libertadora de Deus.",
+        "comments": []
+      },
+      {
+        "id": "post-ex12-meia-noite-libertacao",
+        "type": "image",
+        "characterId": "farao_exodo",
+        "time": "Meia-noite · 10ª Praga e Rendição",
+        "ref": "Êx 12.29–36 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · “Levantem-se e saiam!”",
+        "image": "assets/media/ex_12/ex12_rendicao_farao_post.jpg",
+        "mediaHint": "Noite dramática no palácio egípcio: o Faraó do Êxodo quebrantado diante de Moisés e Arão ordenando a partida imediata e completa de Israel, enquanto vizinhos egípcios entregam prata, ouro e roupas às famílias hebreias.",
+        "featuredCharacters": [
+          "farao_exodo",
+          "moises",
+          "arao"
+        ],
+        "likes": 1060,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nesta madrugada minha casa chorou junto com todo o Egito. Chamei "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " ainda no escuro e mandei que partissem com todo o povo e seus rebanhos — pedindo até que me abençoassem! Os próprios egípcios os apressaram entregando prata, ouro e vestes."
+          }
+        ],
+        "verse": {
+          "id": "ex-12-29-36",
+          "ref": "Êxodo 12.29–36",
+          "book": "ex",
+          "chapter": 12,
+          "fromVerse": 29,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.12.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare no pedido chocante do Faraó em Êx 12.32 (“e abençoem-me também!”): o mesmo rei que zombou “Quem é o Senhor?” agora suplica pela bênção do Deus de Israel!",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "O grito da meia-noite (Êx 12.29–30)",
+            "text": "À meia-noite o Senhor feriu todos os primogênitos da terra do Egito, desde o filho do faraó sentado no trono até o do prisioneiro na masmorra. Levantou-se um grande clamor por todo o Egito, pois não havia casa onde não houvesse um morto.",
+            "replies": []
+          },
+          {
+            "characterId": "farao_exodo",
+            "role": "Rendição total na madrugada (Êx 12.31–32)",
+            "text": "Levantem-se e saiam do meio do meu povo, vocês e todos os israelitas! Vão adorar o Senhor exatamente como pediram! Levem seus rebanhos e seu gado — e, por favor, abençoem-me também!",
+            "replies": [
+              {
+                "characterId": "moises",
+                "role": "Despojando o Egito (Êx 12.33–36)",
+                "text": "Os egípcios nos apressavam para sair e nos entregaram livremente objetos de prata, ouro e vestes — cumprindo cada palavra que Deus prometera ao nosso pai Abraão há quatro séculos!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-ex12-marcha-liberdade",
+        "type": "image",
+        "characterId": "miria",
+        "time": "Ramessés → Sucote · A Grande Marcha",
+        "ref": "Êx 12.37–51 · ONBV",
+        "badge": "Êxodo 12 · Parte 3/3 · 430 anos depois",
+        "image": "assets/media/ex_12/ex12_saida_egito_post.jpg",
+        "mediaHint": "Amanhecer glorioso e vasto na estrada de Ramessés a Sucote: centenas de milhares de famílias israelitas, rebanhos e estrangeiros aliados marchando livres sob o céu aberto.",
+        "featuredCharacters": [
+          "miria",
+          "moises",
+          "arao"
+        ],
+        "likes": 1190,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Cerca de seiscentos mil homens a pé — além de mulheres, crianças, rebanhos e uma "
+          },
+          {
+            "type": "term",
+            "key": "multidaoMista",
+            "value": "grande multidão de estrangeiros"
+          },
+          {
+            "type": "text",
+            "value": " — marcharam de Ramessés para Sucote exatamente ao completar 430 anos! Foi uma noite de vigília do Senhor para tirar o seu povo do Egito — e na nossa Páscoa, uma só lei acolhe tanto o israelita quanto o estrangeiro que se une à aliança."
+          }
+        ],
+        "verse": {
+          "id": "ex-12-37-51",
+          "ref": "Êxodo 12.37–51",
+          "book": "ex",
+          "chapter": 12,
+          "fromVerse": 37,
+          "toVerse": 51,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.12.NVI"
+        },
+        "contextNote": "O cumprimento exato da profecia de 400+ anos dada a Abraão sob o céu estrelado em Gênesis 15.13–14: nenhum século de atraso, nenhuma promessa esquecida!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex12-1",
+      "eraId": "ex_12",
+      "seriesTitle": "A Primeira Páscoa · Parte 1/2 — O Sangue na Porta",
+      "nextLabel": "Parte 2/2 — A Marcha da Liberdade",
+      "nextReelId": "reel-ex12-2",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_12/videos/ex12_sangue_porta.mp4",
+      "posterAsset": "assets/media/ex_12/ex12_sangue_porta_post.jpg",
+      "mediaHint": "Vídeo animado: luz quente das lamparinas nas casas marcadas pelo sangue do cordeiro em Gósen na noite solene da primeira Páscoa.",
+      "durationLabel": "0:12",
+      "likes": 1180,
+      "caption": "Na noite de 14 de Abibe, o sangue do cordeiro nas portas protege Israel e inaugura a Páscoa do Senhor.",
+      "subtitle": "“Quando eu vir o sangue, passarei por cima de vocês.” — Êx 12.13",
+      "ref": "Êx 12.1–28 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-ex12-2",
+      "eraId": "ex_12",
+      "seriesTitle": "A Primeira Páscoa · Parte 2/2 — Livres Após 430 Anos",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-ex12-1",
+      "characterId": "miria",
+      "videoAsset": "assets/media/ex_12/videos/ex12_saida_egito.mp4",
+      "posterAsset": "assets/media/ex_12/ex12_saida_egito_post.jpg",
+      "mediaHint": "Vídeo animado: sol nascendo sobre a multidão imensa de famílias israelitas e aliados saindo livres de Ramessés rumo à liberdade.",
+      "durationLabel": "0:12",
+      "likes": 1220,
+      "caption": "Exatamente ao completarem 430 anos, Israel marcha livre do Egito com as mãos erguidas ao Deus fiel!",
+      "subtitle": "“Naquele mesmo dia o Senhor tirou os israelitas do Egito.” — Êx 12.51",
+      "ref": "Êx 12.37–51 · ONBV",
+      "comments": []
+    }
+  ]
+}

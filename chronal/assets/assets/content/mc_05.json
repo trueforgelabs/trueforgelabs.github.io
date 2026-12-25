@@ -1,0 +1,113 @@
+{
+  "characters": {
+    "jairo": {
+      "id": "jairo",
+      "name": "Jairo",
+      "handle": "@jairo.da.sinagoga",
+      "avatar": "assets/characters/jairo/avatar.jpg",
+      "sheetAsset": "assets/characters/jairo/sheet.jpg",
+      "status": "Não tenha medo. Apenas creia.",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mc_05",
+      "bio": "Líder da sinagoga à beira do mar da Galileia. A minha filhinha de doze anos estava morrendo, e eu me prostrei aos pés de Jesus no meio da multidão.",
+      "lineage": "Líder da sinagoga"
+    }
+  },
+  "terms": {
+    "marcos5": {
+      "word": "Não tenha medo. Apenas creia",
+      "characterId": "jairo",
+      "question": "O que Jairo sentiu na espera?",
+      "characterAnswer": "Desespero. Eu era líder da sinagoga e estava ajoelhado no chão. Quando a notícia chegou, só me restou a palavra dele. Ele pegou a mão da minha filha e ela se levantou.",
+      "appNote": "Talita cumi é aramaico, a língua que Jesus falava (5.41). A menina tinha doze anos, o mesmo tempo da doença da mulher (5.25, 42).",
+      "ref": "Mc 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_05",
+      "title": "Apenas Creia",
+      "ref": "Mc 5.1–43",
+      "state": "playable",
+      "description": "Na terra dos gerasenos, Jesus liberta um homem dominado por uma legião de demônios, e ele fica sentado, vestido e em perfeito juízo. Voltando, Jairo, líder da sinagoga, pede pela filhinha que está morrendo. No caminho, uma mulher que sofria de hemorragia havia doze anos toca no manto dele e é curada. Chegam a notícia: a menina morreu. Jesus diz: não tenha medo, apenas creia, e a levanta pela mão.",
+      "avatars": [
+        "jairo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_05": [
+      {
+        "id": "st-mc05-1",
+        "characterId": "jairo",
+        "time": "Na Casa de Jairo",
+        "image": "assets/media/mc_05/mc05_marcos_5_post.jpg",
+        "mediaHint": "Um pai ajoelhado aos pés de Jesus na multidão, enquanto uma mulher estende a mão para tocar a borda do manto dele.",
+        "ref": "Mc 5.1–43 · ONBV",
+        "caption": "Eu ouvi que a minha filha tinha morrido."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_05": [
+      {
+        "id": "post-mc05-marcos-5",
+        "type": "image",
+        "characterId": "jairo",
+        "time": "Na Casa de Jairo",
+        "ref": "Mc 5.1–43 · ONBV",
+        "badge": "Marcos 5 · Galileia · Talita Cumi",
+        "image": "assets/media/mc_05/mc05_marcos_5_post.jpg",
+        "mediaHint": "Um pai ajoelhado aos pés de Jesus na multidão, enquanto uma mulher estende a mão para tocar a borda do manto dele.",
+        "featuredCharacters": [
+          "jairo"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A minha filha estava morrendo, e ele parou no caminho por causa de uma mulher. Então vieram dizer que era tarde. Ele me olhou e disse: "
+          },
+          {
+            "type": "term",
+            "key": "marcos5",
+            "value": "Não tenha medo. Apenas creia"
+          }
+        ],
+        "verse": {
+          "id": "mc-05-1-43",
+          "ref": "Marcos 5.1–43",
+          "book": "mc",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.5.NVI"
+        },
+        "contextNote": "O homem liberto vira o primeiro mensageiro de Jesus na Decápolis (5.19–20).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc05-1",
+      "eraId": "mc_05",
+      "seriesTitle": "Marcos · O Servo na Galileia",
+      "nextLabel": "Ir para Mc 6",
+      "nextReelId": "reel-mc06-1",
+      "characterId": "jairo",
+      "videoAsset": "assets/media/mc_05/videos/mc05_marcos_5_reel.mp4",
+      "posterAsset": "assets/media/mc_05/mc05_marcos_5_post.jpg",
+      "mediaHint": "Um pai ajoelhado aos pés de Jesus na multidão, enquanto uma mulher estende a mão para tocar a borda do manto dele.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu ouvi: não tenha medo. Apenas creia.",
+      "subtitle": "“Filha, a sua fé a salvou! Vá em paz e fique livre do seu sofrimento” — Mc 5.34",
+      "ref": "Mc 5.1–43 · ONBV",
+      "comments": []
+    }
+  ]
+}

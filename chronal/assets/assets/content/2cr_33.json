@@ -1,0 +1,129 @@
+{
+  "characters": {
+    "manasses_rei": {
+      "id": "manasses_rei",
+      "name": "Manassés",
+      "handle": "@manasses.juda",
+      "avatar": "assets/characters/manasses_rei/avatar.jpg",
+      "sheetAsset": "assets/characters/manasses_rei/sheet.jpg",
+      "status": "Humilhei-me diante do Senhor",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2cr_33",
+      "bio": "Filho de Ezequias, rei de Judá desde os doze anos. Enchi Jerusalém de ídolos e de sangue inocente. Levado preso para a Babilônia com ganchos e correntes, clamei ao Deus dos meus pais, e ele me ouviu.",
+      "lineage": "Filho de Ezequias · Rei de Judá"
+    },
+    "amom": {
+      "id": "amom",
+      "name": "Amom",
+      "handle": "@amom.juda",
+      "avatar": "assets/characters/amom/avatar.jpg",
+      "sheetAsset": "assets/characters/amom/sheet.jpg",
+      "status": "Rei de Judá · 2 Rs 21; 2 Cr 33",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2cr_33",
+      "bio": "Filho de Manassés, rei de Judá. Voltou aos ídolos que o pai havia abandonado no fim da vida, não se humilhou diante do Senhor e morreu assassinado após dois anos de reinado.",
+      "lineage": "Filho de Manassés · Pai de Josias · Rei de Judá (2 Rs 21.19–26; 2 Cr 33.21–25; Mt 1.10)"
+    }
+  },
+  "terms": {
+    "manassesReconheceu": {
+      "word": "Então reconheci que o Senhor é Deus",
+      "characterId": "manasses_rei",
+      "question": "Como Deus pôde perdoar alguém que fez tanto mal?",
+      "characterAnswer": "Eu também me pergunto. Enchi Jerusalém de ídolos e de sangue. Mas, quando me humilhei, ele teve misericórdia. Se o Senhor ouviu a minha oração, ninguém está longe demais para voltar.",
+      "appNote": "O arrependimento de Manassés aparece só em Crônicas e ilustra 2 Cr 7.14. Ainda assim, 2 Rs 23.26 e 24.3 dizem que as consequências dos seus pecados permaneceram sobre Judá.",
+      "ref": "2 Cr 33.10–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_33",
+      "title": "Manassés se Humilha",
+      "ref": "2 Cr 33.1–25",
+      "state": "playable",
+      "description": "Manassés reconstrói os altares que Ezequias derrubou, adora as estrelas, queima os filhos no vale de Ben-Hinom e pratica feitiçaria. O Senhor fala, mas ele não ouve. Os assírios o levam preso com ganchos para a Babilônia. Na aflição, Manassés se humilha e ora, e Deus o traz de volta. Ele remove os ídolos e restaura o altar do Senhor. Seu filho Amom reina dois anos e é morto.",
+      "avatars": [
+        "manasses_rei"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_33": [
+      {
+        "id": "st-2cr33-1",
+        "characterId": "manasses_rei",
+        "time": "Babilônia · Um Rei Acorrentado",
+        "image": "assets/media/2cr_33/2cr33_manasses_se_humilha_post.jpg",
+        "mediaHint": "O rei Manassés de joelhos numa prisão da Babilônia, com ganchos e correntes de bronze, erguendo o rosto em oração, enquanto uma luz atravessa a janela gradeada.",
+        "ref": "2 Cr 33.1–25 · ONBV",
+        "caption": "Fiz Judá e Jerusalém se desviarem, piores que as nações que o Senhor tinha expulsado. Ele falou comigo e com o meu povo, mas não ouvimos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_33": [
+      {
+        "id": "post-2cr33-manasses-se-humilha",
+        "type": "image",
+        "characterId": "manasses_rei",
+        "time": "Babilônia · Um Rei Acorrentado",
+        "ref": "2 Cr 33.1–25 · ONBV",
+        "badge": "2 Crônicas 33 · Babilônia e Jerusalém · O Rei Arrependido",
+        "image": "assets/media/2cr_33/2cr33_manasses_se_humilha_post.jpg",
+        "mediaHint": "O rei Manassés de joelhos numa prisão da Babilônia, com ganchos e correntes de bronze, erguendo o rosto em oração, enquanto uma luz atravessa a janela gradeada.",
+        "featuredCharacters": [
+          "manasses_rei"
+        ],
+        "likes": 721,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os comandantes da Assíria me prenderam com ganchos e correntes de bronze e me levaram para a Babilônia. Na aflição, me humilhei diante do Deus dos meus pais e orei. Ele me ouviu e me trouxe de volta a Jerusalém. "
+          },
+          {
+            "type": "term",
+            "key": "manassesReconheceu",
+            "value": "Então reconheci que o Senhor é Deus"
+          },
+          {
+            "type": "text",
+            "value": ". Tirei os deuses estranhos do templo e restaurei o altar do Senhor."
+          }
+        ],
+        "verse": {
+          "id": "2cr-33-1-25",
+          "ref": "2 Crônicas 33.1–25",
+          "book": "2cr",
+          "chapter": 33,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.33.NVI"
+        },
+        "contextNote": "O povo continuou oferecendo sacrifícios nos altares das colinas, embora só ao Senhor (2 Cr 33.17). Amom, filho de Manassés, não se humilhou como o pai (33.23).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr33-1",
+      "eraId": "2cr_33",
+      "seriesTitle": "2 Crônicas · Os Últimos Reis",
+      "nextLabel": "Ir para 2 Cr 34",
+      "nextReelId": "reel-2cr34-1",
+      "characterId": "manasses_rei",
+      "videoAsset": "assets/media/2cr_33/videos/2cr33_manasses_se_humilha_reel.mp4",
+      "posterAsset": "assets/media/2cr_33/2cr33_manasses_se_humilha_post.jpg",
+      "mediaHint": "O rei Manassés de joelhos numa prisão da Babilônia, com ganchos e correntes de bronze, erguendo o rosto em oração, enquanto uma luz atravessa a janela gradeada.",
+      "durationLabel": "0:31",
+      "likes": 843,
+      "caption": "Levado acorrentado para a Babilônia, me humilhei — e Deus me trouxe de volta.",
+      "subtitle": "“o Senhor ouviu, teve misericórdia dele” — 2 Cr 33.13",
+      "ref": "2 Cr 33.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

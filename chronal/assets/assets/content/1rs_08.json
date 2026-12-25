@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "ceusNaoContem": {
+      "word": "os céus e os mais altos céus são pequenos para o Senhor caber neles",
+      "characterId": "salomao",
+      "question": "Se Deus não cabe no templo, para que construí-lo?",
+      "characterAnswer": "Eu sabia que nenhuma casa pode conter o Senhor. O templo não prende Deus; ele é o lugar onde o seu nome habita e para onde o povo volta o rosto ao orar, mesmo no exílio. A presença dEle é graça, não propriedade nossa.",
+      "appNote": "A oração de dedicação (1 Rs 8.22–53) inclui o estrangeiro que ora voltado para o templo (vv. 41–43) e o povo exilado que se arrepende (vv. 46–51), antecipando Daniel orando voltado para Jerusalém (Dn 6.10).",
+      "ref": "1 Rs 8.27–30 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_08",
+      "title": "A Glória Enche o Templo",
+      "ref": "1 Rs 8.1–66",
+      "state": "playable",
+      "description": "A arca é levada ao Santo dos Santos, e a nuvem da glória do Senhor enche o templo, de modo que os sacerdotes não conseguem ficar. Salomão abençoa o povo e faz uma longa oração: nem os céus podem conter Deus, mas que Ele ouça as orações feitas em direção àquela casa. A festa dura catorze dias.",
+      "avatars": [
+        "salomao",
+        "anciaos_israel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_08": [
+      {
+        "id": "st-1rs08-1",
+        "characterId": "salomao",
+        "time": "Pátio do Templo · Festa da Dedicação",
+        "image": "assets/media/1rs_08/1rs08_dedicacao_templo_post.jpg",
+        "mediaHint": "Salomão de joelhos diante do altar de bronze com as mãos erguidas para o céu, enquanto uma nuvem luminosa enche o templo e os sacerdotes recuam para fora.",
+        "ref": "1 Rs 8.1–66 · ONBV",
+        "caption": "Quando os sacerdotes saíram do Lugar Santo, a nuvem encheu a casa do Senhor. Eles não conseguiram ficar para servir, porque a glória do Senhor enchia o templo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_08": [
+      {
+        "id": "post-1rs08-dedicacao-templo",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Pátio do Templo · Festa da Dedicação",
+        "ref": "1 Rs 8.1–66 · ONBV",
+        "badge": "1 Reis 8 · Dedicação · Os Céus Não Te Contêm",
+        "image": "assets/media/1rs_08/1rs08_dedicacao_templo_post.jpg",
+        "mediaHint": "Salomão de joelhos diante do altar de bronze com as mãos erguidas para o céu, enquanto uma nuvem luminosa enche o templo e os sacerdotes recuam para fora.",
+        "featuredCharacters": [
+          "salomao",
+          "anciaos_israel"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ajoelhei diante de todo Israel e orei: "
+          },
+          {
+            "type": "term",
+            "key": "ceusNaoContem",
+            "value": "os céus e os mais altos céus são pequenos para o Senhor caber neles"
+          },
+          {
+            "type": "text",
+            "value": " Que os teus olhos estejam abertos noite e dia para esta casa. Quando o teu povo pecar e se arrepender, ou quando um estrangeiro vier de longe por causa do teu nome, ouve dos céus e perdoa!"
+          }
+        ],
+        "verse": {
+          "id": "1rs-08-1-66",
+          "ref": "1 Reis 8.1–66",
+          "book": "1rs",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 66,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.8.NVI"
+        },
+        "contextNote": "A nuvem que enche o templo (1 Rs 8.10–11) retoma a glória que encheu o tabernáculo no deserto (Êx 40.34–35).",
+        "comments": [
+          {
+            "characterId": "anciaos_israel",
+            "role": "Todo Israel",
+            "text": "Bendito seja o Senhor, que deu descanso ao seu povo, como prometeu! Nenhuma palavra das suas promessas deixou de se cumprir."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs08-1",
+      "eraId": "1rs_08",
+      "seriesTitle": "1 Reis · O Templo",
+      "nextLabel": "Ir para 1 Rs 9",
+      "nextReelId": "reel-1rs09-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/1rs_08/videos/1rs08_dedicacao_templo_reel.mp4",
+      "posterAsset": "assets/media/1rs_08/1rs08_dedicacao_templo_post.jpg",
+      "mediaHint": "Salomão de joelhos diante do altar de bronze com as mãos erguidas para o céu, enquanto uma nuvem luminosa enche o templo e os sacerdotes recuam para fora.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "A nuvem encheu o templo e eu orei: nem os céus podem conter-te!",
+      "subtitle": "“a glória do Senhor encheu todo o templo!” — 1 Rs 8.11",
+      "ref": "1 Rs 8.1–66 · ONBV",
+      "comments": []
+    }
+  ]
+}

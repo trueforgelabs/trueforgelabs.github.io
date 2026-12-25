@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo108": {
+      "word": "Ó Deus, o meu coração confia totalmente no Senhor",
+      "characterId": "davi",
+      "question": "Por que juntar duas canções antigas?",
+      "characterAnswer": "Porque as minhas palavras de antes serviam para um novo momento. O louvor da caverna e a confiança na guerra se uniram num só cântico.",
+      "appNote": "O Sl 108 é formado por Sl 57.7–11 e 60.5–12, com pequenas mudanças.",
+      "ref": "Sl 108 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_108",
+      "title": "Despertarei a Aurora",
+      "ref": "Sl 108.1–13",
+      "state": "playable",
+      "description": "Davi junta duas canções anteriores: o louvor que acorda a aurora e a confiança de que Deus dará vitória sobre Edom. O coração está firme, e com Deus o povo fará grandes coisas.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_108": [
+      {
+        "id": "st-sl108-1",
+        "characterId": "davi",
+        "time": "Um Coração Firme",
+        "image": "assets/media/sl_108/sl108_salmo_108_post.jpg",
+        "mediaHint": "Davi tocando harpa ao amanhecer num terraço, com o sol nascendo sobre montanhas distantes de Edom.",
+        "ref": "Sl 108.1–13 · ONBV",
+        "caption": "Ó Deus, o meu coração confia totalmente no Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_108": [
+      {
+        "id": "post-sl108-salmo-108",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Um Coração Firme",
+        "ref": "Sl 108.1–13 · ONBV",
+        "badge": "Salmos 108 · Salmo de Davi · Duas Canções em Uma",
+        "image": "assets/media/sl_108/sl108_salmo_108_post.jpg",
+        "mediaHint": "Davi tocando harpa ao amanhecer num terraço, com o sol nascendo sobre montanhas distantes de Edom.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1096,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo108",
+            "value": "Ó Deus, o meu coração confia totalmente no Senhor"
+          },
+          {
+            "type": "text",
+            "value": "; cantarei e tocarei com toda a alma. Acordem, harpa e lira! Eu vou acordar a aurora. Quem me levará à cidade fortificada? A ajuda do homem é inútil; com Deus faremos grandes feitos."
+          }
+        ],
+        "verse": {
+          "id": "sl-108-1-13",
+          "ref": "Salmos 108.1–13",
+          "book": "sl",
+          "chapter": 108,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.108.NVI"
+        },
+        "contextNote": "O salmo termina como o Sl 60: com a ajuda e a força de Deus, o povo vencerá (Sl 108.13).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl108-1",
+      "eraId": "sl_108",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 109",
+      "nextReelId": "reel-sl109-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_108/videos/sl108_salmo_108_reel.mp4",
+      "posterAsset": "assets/media/sl_108/sl108_salmo_108_post.jpg",
+      "mediaHint": "Davi tocando harpa ao amanhecer num terraço, com o sol nascendo sobre montanhas distantes de Edom.",
+      "durationLabel": "0:34",
+      "likes": 918,
+      "caption": "Eu juntei duas canções antigas: acordo a aurora e confio em Deus na batalha.",
+      "subtitle": "“Ó Deus, o meu coração confia totalmente no Senhor” — Sl 108.1",
+      "ref": "Sl 108.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

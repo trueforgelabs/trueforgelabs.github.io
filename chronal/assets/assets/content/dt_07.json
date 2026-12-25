@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "porqueVosAmou": {
+      "word": "porque o Senhor vos amou e guardou o juramento",
+      "characterId": "moises",
+      "question": "Por que você faz tanta questão de derrubar qualquer orgulho nacional antes de entrarmos em Canaã?",
+      "characterAnswer": "Porque o coração orgulhoso esquece a graça rapidinho! Vocês não estão atravessando o Jordão porque são maiores ou mais fortes que sete nações — vocês eram o menor de todos os povos. A única razão de estarmos vivos aqui hoje é o amor fiel de Deus, que guarda sua aliança até mil gerações!",
+      "appNote": "Dt 7.7–9 desmonta qualquer pretensão de superioridade étnica ou militar: a eleição de Israel é pura graça soberana e fidelidade à promessa feita aos patriarcas.",
+      "ref": "Dt 7.6–9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_07",
+      "title": "Escolhidos por Amor, Não por Tamanho",
+      "ref": "Dt 7.1–26",
+      "state": "playable",
+      "description": "Moisés lembra a Israel que sua eleição não vem de superioridade numérica, mas exclusivamente do amor fiel de Deus — chamando o povo a rejeitar a idolatria e caminhar sem medo diante de povos maiores.",
+      "avatars": [
+        "moises",
+        "nova_geracao",
+        "calebe",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_07": [
+      {
+        "id": "st-dt07-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Amor Fiel",
+        "image": "assets/media/dt_07/dt07_escolhidos_amor_post.jpg",
+        "mediaHint": "Luz suave da manhã sobre famílias israelitas humildes nas campinas de Moabe, com Moisés falando serenamente sobre o amor gracioso de Deus que mantém a aliança até mil gerações.",
+        "ref": "Dt 7.1–26 · ONBV",
+        "caption": "Não foi porque vocês eram o maior povo da terra que o Senhor os escolheu — vocês eram o menor de todos! Ele os escolheu simplesmente porque os amou!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_07": [
+      {
+        "id": "post-dt07-amor-fiel",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Identidade",
+        "ref": "Dt 7.1–26 · ONBV",
+        "badge": "Deuteronômio 7 · Povo Escolhido por Amor",
+        "image": "assets/media/dt_07/dt07_escolhidos_amor_post.jpg",
+        "mediaHint": "Moisés em meio à assembleia de Israel ao amanhecer, com Calebe e famílias da nova geração ouvindo com expressão de humildade e confiança.",
+        "featuredCharacters": [
+          "moises",
+          "calebe",
+          "nova_geracao"
+        ],
+        "likes": 892,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nunca deixem o orgulho enganar vocês! O Senhor não pôs o afeto em vocês por serem numerosos — vocês eram o menor de todos os povos —, mas "
+          },
+          {
+            "type": "term",
+            "key": "porqueVosAmou",
+            "value": "porque o Senhor vos amou e guardou o juramento"
+          },
+          {
+            "type": "text",
+            "value": " feito aos nossos pais. Portanto, não façam acordo com a idolatria nem cobicem a prata e o ouro de imagens que enlaçam o coração. E quando pensarem 'estas nações são maiores do que nós', lembrem-se das maravilhas do Egito: o Deus fiel, que guarda a misericórdia até mil gerações, está no meio de vocês!"
+          }
+        ],
+        "verse": {
+          "id": "dt-07-1-26",
+          "ref": "Deuteronômio 7.1–26",
+          "book": "dt",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.7.NVI"
+        },
+        "contextNote": "Dt 7.22 observa com realismo ecológico que Deus expulsaria os inimigos 'pouco a pouco' para que os animais selvagens não dominassem a terra antes de Israel povoá-la.",
+        "comments": [
+          {
+            "characterId": "calebe",
+            "role": "Fiel de coração inteiro",
+            "text": "Quem lembra do Deus que abriu o Mar Vermelho não mede o futuro pelo tamanho dos adversários!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt07-1",
+      "eraId": "dt_07",
+      "seriesTitle": "Escolhidos por Amor · Mil Gerações",
+      "nextLabel": "Ir para Dt 8",
+      "nextReelId": "reel-dt08-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_07/videos/dt07_amor_fiel_reel.mp4",
+      "posterAsset": "assets/media/dt_07/dt07_escolhidos_amor_post.jpg",
+      "mediaHint": "Luz dourada nascendo sobre as montanhas de Moabe e iluminando rostos serenos de pais e crianças de Israel.",
+      "durationLabel": "0:30",
+      "likes": 864,
+      "caption": "Não pelo nosso tamanho nem pela nossa força — o Senhor nos escolheu simplesmente porque nos amou!",
+      "subtitle": "“O Senhor, teu Deus, é o Deus fiel, que guarda a misericórdia até mil gerações.” — Dt 7.9",
+      "ref": "Dt 7.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

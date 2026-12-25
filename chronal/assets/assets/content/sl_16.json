@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo16": {
+      "word": "O Senhor me mostrará os caminhos da vida",
+      "characterId": "davi",
+      "question": "Você falava da sua própria vida?",
+      "characterAnswer": "Sim, mas eu disse mais do que eu mesmo vivi. Eu sabia que Deus não me deixaria apodrecer na sepultura. Essa esperança aponta para além de mim.",
+      "appNote": "Pedro (At 2.25–31) e Paulo (At 13.35) citam o Sl 16.10 como profecia da ressurreição de Jesus, já que Davi morreu e foi sepultado.",
+      "ref": "Sl 16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_16",
+      "title": "Os Caminhos da Vida",
+      "ref": "Sl 16.1–11",
+      "state": "playable",
+      "description": "Davi se refugia em Deus e declara que não tem bem nenhum além dele. O Senhor é a sua herança, e as divisas lhe caíram em lugares agradáveis. Ele confia que Deus não o abandonará no mundo dos mortos e lhe mostrará o caminho da vida.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_16": [
+      {
+        "id": "st-sl16-1",
+        "characterId": "davi",
+        "time": "Uma Herança Boa",
+        "image": "assets/media/sl_16/sl16_salmo_16_post.jpg",
+        "mediaHint": "Davi caminhando por campos verdes divididos em terrenos férteis, sob um céu claro, com o rosto cheio de alegria.",
+        "ref": "Sl 16.1–11 · ONBV",
+        "caption": "Proteja-me, ó Deus, porque no Senhor eu procuro abrigo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_16": [
+      {
+        "id": "post-sl16-salmo-16",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Uma Herança Boa",
+        "ref": "Sl 16.1–11 · ONBV",
+        "badge": "Salmos 16 · Salmo de Davi · Alegria Eterna",
+        "image": "assets/media/sl_16/sl16_salmo_16_post.jpg",
+        "mediaHint": "Davi caminhando por campos verdes divididos em terrenos férteis, sob um céu claro, com o rosto cheio de alegria.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor é a minha herança e o meu cálice. As divisas me caíram em lugares agradáveis. Ele não vai me abandonar no mundo dos mortos. "
+          },
+          {
+            "type": "term",
+            "key": "salmo16",
+            "value": "O Senhor me mostrará os caminhos da vida"
+          },
+          {
+            "type": "text",
+            "value": "; ao seu lado há alegria para sempre."
+          }
+        ],
+        "verse": {
+          "id": "sl-16-1-11",
+          "ref": "Salmos 16.1–11",
+          "book": "sl",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.16.NVI"
+        },
+        "contextNote": "O título chama o salmo de 'poema epigráfico' (hebraico miktam), como os Sl 56–60.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl16-1",
+      "eraId": "sl_16",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 17",
+      "nextReelId": "reel-sl17-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_16/videos/sl16_salmo_16_reel.mp4",
+      "posterAsset": "assets/media/sl_16/sl16_salmo_16_post.jpg",
+      "mediaHint": "Davi caminhando por campos verdes divididos em terrenos férteis, sob um céu claro, com o rosto cheio de alegria.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "O Senhor é a minha herança e me mostrará os caminhos da vida.",
+      "subtitle": "“O Senhor me mostrará os caminhos da vida” — Sl 16.11",
+      "ref": "Sl 16.1–11 · ONBV",
+      "comments": []
+    }
+  ]
+}

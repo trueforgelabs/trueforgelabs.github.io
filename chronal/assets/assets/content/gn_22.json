@@ -1,0 +1,349 @@
+{
+  "characters": {},
+  "terms": {
+    "regiaoMoria": {
+      "word": "região de Moriá",
+      "characterId": "criacao",
+      "question": "Qual é a importância histórica do monte Moriá?",
+      "characterAnswer": "Uma cadeia de montes silenciosa e elevada ao norte — um lugar escolhido por Deus onde o sacrifício de fé de Abraão deixou uma marca sagrada para todas as gerações futuras.",
+      "appNote": "A jornada de Berseba até Moriá levava cerca de três dias a pé (v. 4). Séculos depois, foi exatamente nessa mesma cadeia de montes — o monte Moriá em Jerusalém — que o rei Salomão construiu o Templo do Senhor (2 Crônicas 3.1)!",
+      "ref": "Gn 22.2–4 · ONBV"
+    },
+    "senhorProvera": {
+      "word": "O Senhor Proverá",
+      "characterId": "abraao",
+      "question": "O que significa “Javé-Jiré” (O Senhor Proverá)?",
+      "characterAnswer": "Significa literalmente “o Senhor vê” e, porque vê, Ele mesmo providencia o que falta! Quando Isaque perguntou onde estava o cordeiro, respondi pela fé: “Deus mesmo proverá o cordeiro” — e no monte Ele cumpriu essa palavra.",
+      "appNote": "Em hebraico, “YHWH Yireh” vem do verbo “ver”. O texto joga com o duplo sentido: no monte onde Deus é visto, Deus vê a necessidade e provê o sacrifício substituto.",
+      "ref": "Gn 22.8, 14 · ONBV"
+    },
+    "carneiroEspinhos": {
+      "word": "carneiro preso pelos chifres",
+      "characterId": "isaque",
+      "question": "Por que o carneiro substituto no lugar de Isaque marca toda a Bíblia?",
+      "characterAnswer": "Porque naquele altar aprendi que o nosso Deus não exige sacrifício humano como os deuses das nações ao redor — pelo contrário, Ele mesmo fornece o substituto que salva a vida!",
+      "appNote": "O sacrifício de crianças era prática comum entre povos cananeus antigos. Gênesis 22 rejeita categoricamente essa prática e antecipa o grande tema bíblico do Cordeiro provido pelo próprio Deus.",
+      "ref": "Gn 22.12–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_22",
+      "title": "O Monte Moriá · A Prova de Fé",
+      "ref": "Gn 22.1–24",
+      "state": "playable",
+      "description": "A prova mais profunda da vida de Abraão: três dias de caminhada com Isaque até o monte Moriá, o brado do céu e o carneiro provido pelo Senhor.",
+      "avatars": [
+        "abraao",
+        "isaque",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_22": [
+      {
+        "id": "st-gn22-1",
+        "characterId": "abraao",
+        "time": "Madrugada em Berseba · Partida silenciosa",
+        "image": "assets/media/gn_22/gn22_subida_moria_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) e o jovem Isaque (aparência canônica, carregando a lenha nos ombros) subindo uma trilha montanhosa banhada pela luz suave do terceiro dia em Moriá.",
+        "ref": "Gn 22.1–6 · ONBV",
+        "caption": "Três dias de estrada silenciosa rumo a Moriá. Disse aos servos: “Esperem aqui; nós dois subiremos para adorar e voltaremos até vocês.”"
+      },
+      {
+        "id": "st-gn22-2",
+        "characterId": "isaque",
+        "time": "Trilha do monte · A pergunta",
+        "image": "assets/media/gn_22/gn22_altar_carneiro_post.jpg",
+        "mediaHint": "No topo rochoso do monte Moriá iluminado por um raio dourado rasgando as nuvens, Abraão solta Isaque aliviado enquanto ambos olham para um carneiro preso pelos chifres num arbusto próximo.",
+        "ref": "Gn 22.7–14 · ONBV",
+        "caption": "Perguntei ao meu pai onde estava o cordeiro para o holocausto. Hoje eu sei, para sempre, que o Senhor mesmo provê."
+      },
+      {
+        "id": "st-gn22-3",
+        "characterId": "criacao",
+        "time": "Harã · Notícias da família de Naor",
+        "image": "assets/media/gn_22/gn22_promessa_estrelas_post.jpg",
+        "mediaHint": "Abraão e Isaque (aparências canônicas) descendo o monte Moriá abraçados ao pôr do sol dourado enquanto as primeiras estrelas brilham no céu imenso sobre Berseba.",
+        "ref": "Gn 22.15–24 · ONBV",
+        "caption": "De volta a Berseba, chegam notícias de Harã: na família de Betuel, irmão de Abraão, nasceu uma menina chamada Rebeca."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_22": [
+      {
+        "id": "post-gn22-chamado-subida",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Berseba → Moriá · Três dias de marcha",
+        "ref": "Gn 22.1–6 · ONBV",
+        "badge": "Gênesis 22 · Parte 1/4 · “Eis-me aqui”",
+        "image": "assets/media/gn_22/gn22_subida_moria_post.jpg",
+        "mediaHint": "Trilha de pedra subindo o monte Moriá: Abraão (aparência canônica, com o fogo e o cutelo) caminhando ao lado do jovem Isaque (aparência canônica, levando um feixe de lenha sobre os ombros) sob céu matinal solene.",
+        "featuredCharacters": [
+          "abraao",
+          "isaque"
+        ],
+        "likes": 842,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus me pôs à prova e chamou meu nome; respondi: “Eis-me aqui.” Pediu que eu levasse "
+          },
+          {
+            "type": "mention",
+            "characterId": "isaque",
+            "value": "@isaque"
+          },
+          {
+            "type": "text",
+            "value": ", meu único filho a quem amo, até a "
+          },
+          {
+            "type": "term",
+            "key": "regiaoMoria",
+            "value": "região de Moriá"
+          },
+          {
+            "type": "text",
+            "value": ". No terceiro dia avistei o monte de longe, deixei os servos com o jumento e subimos apenas nós dois juntos."
+          }
+        ],
+        "verse": {
+          "id": "gn-22-1-6",
+          "ref": "Gênesis 22.1–6",
+          "book": "gn",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.22.NVI"
+        },
+        "contextNote": "O narrador avisa logo no versículo 1 (“Deus pôs Abraão à prova”) para que o leitor saiba desde o início que Deus não desejava a morte de Isaque. Repare na fé de Abraão no v. 5: “nós adoraremos e voltaremos até vocês” (no plural).",
+        "comments": []
+      },
+      {
+        "id": "post-gn22-dialogo-cordeiro",
+        "type": "image",
+        "characterId": "isaque",
+        "time": "Subida de Moriá · Pai e filho",
+        "ref": "Gn 22.7–10 · ONBV",
+        "badge": "Diálogo · Parte 2/4 · Onde está o cordeiro?",
+        "image": "assets/media/gn_22/gn22_dialogo_cordeiro_post.jpg",
+        "mediaHint": "Close emotivo na trilha de Moriá: o jovem Isaque olhando com confiança para o rosto sereno e emocionado de Abraão (aparências canônicas) enquanto sobem juntos.",
+        "featuredCharacters": [
+          "isaque",
+          "abraao"
+        ],
+        "likes": 968,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No caminho estreito até o alto do monte, fiz a pergunta que ecoaria por milênios — e ouvi de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " a resposta mais profunda que já escutei: "
+          },
+          {
+            "type": "term",
+            "key": "senhorProvera",
+            "value": "O Senhor Proverá"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-22-7-10",
+          "ref": "Gênesis 22.7–10",
+          "book": "gn",
+          "chapter": 22,
+          "fromVerse": 7,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.22.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. A repetição “os dois caminharam juntos” (v. 6 e v. 8) destaca a sintonia e a entrega mútua entre pai e filho na subida.",
+        "comments": [
+          {
+            "characterId": "isaque",
+            "role": "A pergunta no caminho (Gn 22.7)",
+            "text": "Meu pai! Eis aqui o fogo e a lenha, mas onde está o cordeiro para o holocausto?",
+            "replies": [
+              {
+                "characterId": "abraao",
+                "role": "A resposta de fé (Gn 22.8)",
+                "text": "Deus mesmo, meu filho, proverá para si o cordeiro para o holocausto. Venha, vamos continuar juntos."
+              },
+              {
+                "characterId": "isaque",
+                "role": "Silêncio no altar (Gn 22.9–10)",
+                "text": "Quando chegamos ao topo, meu pai construiu o altar, arrumou a lenha e me amarrou sobre ela. Eu era jovem e forte o bastante para resistir, mas confiei no meu pai e no Deus dele."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn22-carneiro-provido",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Topo do Monte Moriá · “Não estendas a mão”",
+        "ref": "Gn 22.11–14 · ONBV",
+        "badge": "Gênesis 22 · Parte 3/4 · Javé-Jiré",
+        "image": "assets/media/gn_22/gn22_altar_carneiro_post.jpg",
+        "mediaHint": "Topo do monte Moriá inundado por luz celeste: Abraão (aparência canônica) abraçando Isaque já desamarrado com lágrimas de alívio, enquanto um carneiro robusto aparece preso pelos chifres em um arbusto denso ao fundo.",
+        "featuredCharacters": [
+          "abraao",
+          "isaque"
+        ],
+        "likes": 1120,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Naquele instante o Anjo do Senhor bradou do céu: “Abraão! Abraão! Não estenda a mão sobre o rapaz!” Olhei atrás de mim e vi um "
+          },
+          {
+            "type": "term",
+            "key": "carneiroEspinhos",
+            "value": "carneiro preso pelos chifres"
+          },
+          {
+            "type": "text",
+            "value": " nos arbustos. Ofereci o carneiro no lugar de "
+          },
+          {
+            "type": "mention",
+            "characterId": "isaque",
+            "value": "@isaque"
+          },
+          {
+            "type": "text",
+            "value": " e chamei aquele lugar de "
+          },
+          {
+            "type": "term",
+            "key": "senhorProvera",
+            "value": "O Senhor Proverá"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-22-11-14",
+          "ref": "Gênesis 22.11–14",
+          "book": "gn",
+          "chapter": 22,
+          "fromVerse": 11,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.22.NVI"
+        },
+        "contextNote": "O momento decisivo de todo o ciclo de Abraão: Deus intervém, afirma o valor absoluto da vida de Isaque e entrega Ele mesmo o sacrifício substituto.",
+        "comments": [
+          {
+            "characterId": "isaque",
+            "role": "Testemunha viva",
+            "text": "Desci daquele altar sabendo que a minha vida inteira pertence ao Deus que vê e provê.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn22-juramento-bencao",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Moriá → Berseba · Juramento solene",
+        "ref": "Gn 22.15–24 · ONBV",
+        "badge": "Gênesis 22 · Parte 4/4 · Bênção confirmada",
+        "image": "assets/media/gn_22/gn22_promessa_estrelas_post.jpg",
+        "mediaHint": "Abraão e Isaque (aparências canônicas) caminhando juntos de volta a Berseba ao entardecer dourado, sob um céu onde estrelas incontáveis começam a brilhar sobre o horizonte do mar.",
+        "featuredCharacters": [
+          "abraao",
+          "isaque"
+        ],
+        "likes": 694,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pela segunda vez o Anjo do Senhor falou do céu e confirmou com juramento a "
+          },
+          {
+            "type": "term",
+            "key": "bencaoTodasFamilias",
+            "value": "bênção sobre todas as nações"
+          },
+          {
+            "type": "text",
+            "value": " por meio da descendência de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " — numerosa como as estrelas do céu e a areia da praia. Ao retornar a Berseba, chegam notícias de Harã: na família de seu irmão Naor nasceu a jovem Rebeca."
+          }
+        ],
+        "verse": {
+          "id": "gn-22-15-24",
+          "ref": "Gênesis 22.15–24",
+          "book": "gn",
+          "chapter": 22,
+          "fromVerse": 15,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.22.NVI"
+        },
+        "contextNote": "O pequeno aviso genealógico no fim do capítulo (v. 20–24) não é aleatório: ele apresenta Rebeca, que em breve entrará em cena em Gênesis 24 como a esposa de Isaque!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn22-1",
+      "eraId": "gn_22",
+      "seriesTitle": "Monte Moriá · Parte 1/2 — A Subida de Pai e Filho",
+      "nextLabel": "Parte 2/2 — O Senhor Proverá",
+      "nextReelId": "reel-gn22-2",
+      "characterId": "abraao",
+      "videoAsset": "assets/media/gn_22/videos/gn22_subida_moria.mp4",
+      "posterAsset": "assets/media/gn_22/gn22_subida_moria_post.jpg",
+      "mediaHint": "Vídeo animado: brisa nas colinas de Moriá enquanto Abraão e Isaque sobem lado a lado em silêncio solene rumo ao cume.",
+      "durationLabel": "0:12",
+      "likes": 830,
+      "caption": "Três dias de caminhada, uma pergunta inesquecível e a fé de um pai que creu até o fim.",
+      "subtitle": "“Deus mesmo, meu filho, proverá para si o cordeiro.” — Gn 22.8",
+      "ref": "Gn 22.1–10 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn22-2",
+      "eraId": "gn_22",
+      "seriesTitle": "Monte Moriá · Parte 2/2 — Javé-Jiré",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn22-1",
+      "characterId": "isaque",
+      "videoAsset": "assets/media/gn_22/videos/gn22_altar_carneiro.mp4",
+      "posterAsset": "assets/media/gn_22/gn22_altar_carneiro_post.jpg",
+      "mediaHint": "Vídeo animado: feixe dourado descendo sobre o topo de Moriá, abraço emocionado de Abraão e Isaque e o carneiro provido nos arbustos.",
+      "durationLabel": "0:12",
+      "likes": 995,
+      "caption": "O brado do céu detém o cutelo e revela o carneiro substituto no topo do monte.",
+      "subtitle": "“No monte do Senhor se proverá.” — Gn 22.14",
+      "ref": "Gn 22.11–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

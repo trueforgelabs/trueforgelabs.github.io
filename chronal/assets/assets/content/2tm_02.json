@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "segundaTimoteo2": {
+      "word": "a palavra de Deus não está em cadeias",
+      "characterId": "paulo",
+      "question": "Como passar a fé adiante?",
+      "characterAnswer": "Eu pedi que Timóteo ensinasse homens de confiança, que por sua vez ensinariam outros. Eu não ia viver para sempre, mas a verdade tinha de continuar passando de mão em mão.",
+      "appNote": "2.17–18 cita Himeneu e Fileto, que diziam que a ressurreição dos mortos já tinha acontecido.",
+      "ref": "2Tm 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2tm_02",
+      "title": "Um Bom Soldado",
+      "ref": "2Tm 2.1–26",
+      "state": "playable",
+      "description": "Paulo pede que Timóteo seja forte na graça e ensine homens de confiança que ensinem outros. Ele deve sofrer como bom soldado, seguir as regras como atleta e trabalhar como lavrador. Paulo está preso como criminoso, mas a palavra de Deus não está presa. Timóteo deve ensinar corretamente a palavra da verdade, fugir dos desejos impuros da mocidade e corrigir com mansidão os que se opõem.",
+      "avatars": [
+        "paulo",
+        "timoteo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2tm_02": [
+      {
+        "id": "st-2tm02-1",
+        "characterId": "paulo",
+        "time": "Em Correntes",
+        "image": "assets/media/2tm_02/2tm02_segunda_timoteo_2_post.jpg",
+        "mediaHint": "Mãos acorrentadas segurando um rolo aberto, com a luz entrando por uma grade.",
+        "ref": "2Tm 2.1–26 · ONBV",
+        "caption": "Eu estava preso, mas a palavra não."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2tm_02": [
+      {
+        "id": "post-2tm02-segunda-timoteo-2",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Em Correntes",
+        "ref": "2Tm 2.1–26 · ONBV",
+        "badge": "2 Timóteo 2 · Roma · Soldado, Atleta e Lavrador",
+        "image": "assets/media/2tm_02/2tm02_segunda_timoteo_2_post.jpg",
+        "mediaHint": "Mãos acorrentadas segurando um rolo aberto, com a luz entrando por uma grade.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu fui posto na prisão como um criminoso. Mas escrevi a Timóteo: "
+          },
+          {
+            "type": "term",
+            "key": "segundaTimoteo2",
+            "value": "a palavra de Deus não está em cadeias"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2tm-02-1-26",
+          "ref": "2 Timóteo 2.1–26",
+          "book": "2tm",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2TI.2.NVI"
+        },
+        "contextNote": "2.13: mesmo quando somos infiéis, ele continua fiel.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2tm02-1",
+      "eraId": "2tm_02",
+      "seriesTitle": "2 Timóteo · Antes do Inverno",
+      "nextLabel": "Ir para 2Tm 3",
+      "nextReelId": "reel-2tm03-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/2tm_02/videos/2tm02_segunda_timoteo_2_reel.mp4",
+      "posterAsset": "assets/media/2tm_02/2tm02_segunda_timoteo_2_post.jpg",
+      "mediaHint": "Mãos acorrentadas segurando um rolo aberto, com a luz entrando por uma grade.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu escrevi: Tome parte nos meus sofrimentos como um bom soldado.",
+      "subtitle": "“ensina corretamente a palavra da verdade” — 2Tm 2.15",
+      "ref": "2Tm 2.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

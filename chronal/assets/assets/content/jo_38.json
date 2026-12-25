@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "ondeVoceEstava": {
+      "word": "onde você estava quando eu lancei os alicerces do mundo",
+      "characterId": "criacao",
+      "question": "Por que o Senhor respondeu a Jó com perguntas?",
+      "characterAnswer": "Jó pediu explicações, e o Senhor respondeu mostrando quem ele é. As perguntas não humilham Jó; elas o levam a ver a sabedoria que sustenta tudo, muito além do que ele conseguia compreender.",
+      "appNote": "Deus nunca explica a Jó a conversa com Satanás. Os discursos divinos (Jó 38–41) contêm mais de setenta perguntas sobre a criação. O próprio Senhor responde a Jó, e não aos amigos.",
+      "ref": "Jó 38.1–41 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_38",
+      "title": "Do Meio da Tempestade",
+      "ref": "Jó 38.1–41",
+      "state": "playable",
+      "description": "O Senhor finalmente responde a Jó do meio da tempestade. Em vez de explicar o sofrimento, faz perguntas: onde Jó estava quando os alicerces da terra foram lançados? Quem pôs limites ao mar, comanda a manhã, guarda a neve, prende as constelações e alimenta os filhotes dos corvos?",
+      "avatars": [
+        "criacao",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_38": [
+      {
+        "id": "st-jo38-1",
+        "characterId": "criacao",
+        "time": "A Voz na Tempestade",
+        "image": "assets/media/jo_38/jo38_do_meio_da_tempestade_post.jpg",
+        "mediaHint": "Um redemoinho de tempestade descendo do céu sobre Jó, pequeno, de pé na planície, olhando para o alto com espanto.",
+        "ref": "Jó 38.1–41 · ONBV",
+        "caption": "Quando Eliú acabou de falar, o Senhor respondeu a Jó do meio da tempestade."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_38": [
+      {
+        "id": "post-jo38-do-meio-da-tempestade",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "A Voz na Tempestade",
+        "ref": "Jó 38.1–41 · ONBV",
+        "badge": "Jó 38 · Uz · O Senhor Fala",
+        "image": "assets/media/jo_38/jo38_do_meio_da_tempestade_post.jpg",
+        "mediaHint": "Um redemoinho de tempestade descendo do céu sobre Jó, pequeno, de pé na planície, olhando para o alto com espanto.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 906,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quem é esse que obscurece a minha sabedoria? Prepare-se, pois vou lhe fazer perguntas: "
+          },
+          {
+            "type": "term",
+            "key": "ondeVoceEstava",
+            "value": "onde você estava quando eu lancei os alicerces do mundo"
+          },
+          {
+            "type": "text",
+            "value": "? Quando as estrelas cantavam e os anjos vibravam de alegria? Quem disse ao mar: até aqui você pode vir? Você pode acorrentar o Sete-estrelo? Quem alimenta os filhotes dos corvos?"
+          }
+        ],
+        "verse": {
+          "id": "jo-38-1-41",
+          "ref": "Jó 38.1–41",
+          "book": "jo",
+          "chapter": 38,
+          "fromVerse": 1,
+          "toVerse": 41,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.38.NVI"
+        },
+        "contextNote": "O Senhor fala diretamente com Jó, cumprindo o seu pedido de ser respondido (Jó 31.35; 38.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo38-1",
+      "eraId": "jo_38",
+      "seriesTitle": "Jó · A Voz na Tempestade",
+      "nextLabel": "Ir para Jó 39",
+      "nextReelId": "reel-jo39-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/jo_38/videos/jo38_do_meio_da_tempestade_reel.mp4",
+      "posterAsset": "assets/media/jo_38/jo38_do_meio_da_tempestade_post.jpg",
+      "mediaHint": "Um redemoinho de tempestade descendo do céu sobre Jó, pequeno, de pé na planície, olhando para o alto com espanto.",
+      "durationLabel": "0:36",
+      "likes": 1048,
+      "caption": "Onde você estava quando eu lancei os alicerces do mundo?",
+      "subtitle": "“onde você estava quando eu lancei os alicerces do mundo?” — Jó 38.4",
+      "ref": "Jó 38.1–41 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "poderNoTrovao": {
+      "word": "Deus mostra o seu maravilhoso poder no trovão",
+      "characterId": "eliu",
+      "question": "Você sabia que Deus ia falar?",
+      "characterAnswer": "Eu sentia a tempestade chegando e o meu coração tremia. Falei do trovão como a voz de Deus. Logo depois, foi ele mesmo quem falou, do meio da tempestade.",
+      "appNote": "Os discursos de Eliú terminam quando o Senhor fala do meio da tempestade (Jó 38.1). Eliú é o único que não é repreendido por Deus no epílogo (42.7).",
+      "ref": "Jó 37.1–24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_37",
+      "title": "O Trovão da Sua Voz",
+      "ref": "Jó 37.1–24",
+      "state": "playable",
+      "description": "Enquanto uma tempestade se aproxima, Eliú treme e descreve o trovão como a voz de Deus. Deus manda a neve e a chuva, os relâmpagos e o vento. Ele pede a Jó que pare e considere as maravilhas de Deus. Ninguém pode compreender o Todo-poderoso, mas ele é justo.",
+      "avatars": [
+        "eliu",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_37": [
+      {
+        "id": "st-jo37-1",
+        "characterId": "eliu",
+        "time": "A Tempestade se Aproxima",
+        "image": "assets/media/jo_37/jo37_trovao_da_voz_post.jpg",
+        "mediaHint": "Relâmpagos cortando um céu escuro de tempestade, enquanto Eliú aponta para o alto e Jó ergue os olhos.",
+        "ref": "Jó 37.1–24 · ONBV",
+        "caption": "Diante disso, o meu coração bate tão forte que parece que vai pular do peito."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_37": [
+      {
+        "id": "post-jo37-trovao-da-voz",
+        "type": "image",
+        "characterId": "eliu",
+        "time": "A Tempestade se Aproxima",
+        "ref": "Jó 37.1–24 · ONBV",
+        "badge": "Jó 37 · Buz · A Tempestade Chega",
+        "image": "assets/media/jo_37/jo37_trovao_da_voz_post.jpg",
+        "mediaHint": "Relâmpagos cortando um céu escuro de tempestade, enquanto Eliú aponta para o alto e Jó ergue os olhos.",
+        "featuredCharacters": [
+          "eliu",
+          "jo"
+        ],
+        "likes": 869,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ouçam o rugido da sua voz! "
+          },
+          {
+            "type": "term",
+            "key": "poderNoTrovao",
+            "value": "Deus mostra o seu maravilhoso poder no trovão"
+          },
+          {
+            "type": "text",
+            "value": "; ele faz coisas maravilhosas que não podemos compreender. Diz à neve: caia sobre a terra. Ouça com atenção, Jó! Pare e considere as maravilhas de Deus. Eu não consigo compreender o Todo-poderoso, mas ele é justo."
+          }
+        ],
+        "verse": {
+          "id": "jo-37-1-24",
+          "ref": "Jó 37.1–24",
+          "book": "jo",
+          "chapter": 37,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.37.NVI"
+        },
+        "contextNote": "O Senhor responde a Jó logo depois, do meio da tempestade (Jó 38.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo37-1",
+      "eraId": "jo_37",
+      "seriesTitle": "Jó · A Voz de Eliú",
+      "nextLabel": "Ir para Jó 38",
+      "nextReelId": "reel-jo38-1",
+      "characterId": "eliu",
+      "videoAsset": "assets/media/jo_37/videos/jo37_trovao_da_voz_reel.mp4",
+      "posterAsset": "assets/media/jo_37/jo37_trovao_da_voz_post.jpg",
+      "mediaHint": "Relâmpagos cortando um céu escuro de tempestade, enquanto Eliú aponta para o alto e Jó ergue os olhos.",
+      "durationLabel": "0:35",
+      "likes": 1007,
+      "caption": "O trovão chegou, e o meu coração tremia. Deus ia falar.",
+      "subtitle": "“Deus mostra o seu maravilhoso poder no trovão” — Jó 37.5",
+      "ref": "Jó 37.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

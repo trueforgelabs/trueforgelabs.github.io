@@ -1,0 +1,108 @@
+{
+  "characters": {},
+  "terms": {
+    "dozeOfertasIguais": {
+      "word": "doze dias de ofertas idênticas sem privilégio",
+      "characterId": "moises",
+      "question": "Por que cada líder tribal trouxe a sua oferta em um dia separado, mesmo trazendo todos exatamente a mesma coisa?",
+      "characterAnswer": "Porque diante de Deus nenhuma tribo — grande ou pequena — vale menos do que outra! Cada líder teve o seu próprio dia inteiro de honra para apresentar pratos de prata, incenso de ouro e ofertas de comunhão, e os seis carros com doze bois foram entregues aos levitas para aliviar a carga na marcha!",
+      "appNote": "Números 7 é o capítulo mais longo de toda a Torá (89 versículos), justamente por registrar com igual honra o nome e a oferta completa de cada uma das doze tribos — culminando na intimidade do versículo 89: Deus falando a Moisés de cima do Propiciatório.",
+      "ref": "Nm 7.1–89 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_07",
+      "title": "As Ofertas dos Doze Príncipes e a Voz sobre a Arca",
+      "ref": "Nm 7.1–89",
+      "state": "playable",
+      "description": "Por doze dias seguidos, cada chefe tribal traz sua oferta igual para a dedicação do altar — e, quando Moisés entra na Tenda, ouve a voz do Senhor falando de entre os querubins.",
+      "avatars": [
+        "moises",
+        "calebe",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_07": [
+      {
+        "id": "st-nm07-1",
+        "characterId": "moises",
+        "time": "Dedicação do Altar · 12 Dias de Festa",
+        "image": "assets/media/nm_07/nm07_ofertas_principes_post.jpg",
+        "mediaHint": "Seis carroças cobertas puxadas por doze bois chegando ao pátio do Tabernáculo enquanto os doze líderes tribais entregam bandejas de prata e taças de ouro.",
+        "ref": "Nm 7.1–89 · ONBV",
+        "caption": "Doze dias de generosidade igualitária — e quando entrei na Tenda do Encontro, ouvi novamente a voz suave do Senhor falando de entre os dois querubins!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_07": [
+      {
+        "id": "post-nm07-dedicacao-altar",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Tenda do Encontro · Dedicação do Altar",
+        "ref": "Nm 7.1–89 · ONBV",
+        "badge": "Números 7 · Capítulo completo · Honra igual às 12 tribos",
+        "image": "assets/media/nm_07/nm07_ofertas_principes_post.jpg",
+        "mediaHint": "Procissão festiva dos doze chefes tribais diante do Tabernáculo entregando seis carroças com bois aos levitas e taças de ouro para o altar.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "calebe",
+          "eleazar"
+        ],
+        "likes": 685,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na dedicação do altar, os doze líderes das tribos ofereceram seis carroças cobertas e doze bois aos gersonitas e meraritas — deixando os coatitas carregarem o santuário nos ombros. Depois vieram "
+          },
+          {
+            "type": "term",
+            "key": "dozeOfertasIguais",
+            "value": "doze dias de ofertas idênticas sem privilégio"
+          },
+          {
+            "type": "text",
+            "value": ", de Naassom de Judá até Airá de Naftali — e ao entrar na Tenda, ouvi a voz do Senhor falando comigo de cima do Propiciatório!"
+          }
+        ],
+        "verse": {
+          "id": "nm-7-1-89",
+          "ref": "Números 7.1–89",
+          "book": "nm",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 89,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.7.NVI"
+        },
+        "contextNote": "A repartição desigual dos carros (2 para Gérson, 4 para Merari, 0 para Coate) mostra sabedoria prática: cada grupo recebeu conforme o peso da sua tarefa.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm07-1",
+      "eraId": "nm_07",
+      "seriesTitle": "Números 7 · Doze Dias de Gratidão",
+      "nextLabel": "Próximo: As Sete Lâmpadas e os Levitas",
+      "nextReelId": "reel-nm08-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/nm_07/videos/nm07_dedicacao_reel.mp4",
+      "posterAsset": "assets/media/nm_07/nm07_ofertas_principes_post.jpg",
+      "mediaHint": "Luz suave entrando na Tenda do Encontro iluminando os querubins dourados sobre a Arca enquanto Moisés escuta em reverência.",
+      "durationLabel": "0:28",
+      "likes": 632,
+      "caption": "Cada tribo teve o seu dia de honra diante do altar — e dentro da Tenda, a voz do Senhor continuou falando de entre os querubins.",
+      "subtitle": "“Ouvia a voz que lhe falava de entre os dois querubins.” — Nm 7.89",
+      "ref": "Nm 7.1–89 · ONBV",
+      "comments": []
+    }
+  ]
+}

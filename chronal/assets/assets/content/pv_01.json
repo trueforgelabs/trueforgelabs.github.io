@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "proverbios1": {
+      "word": "Em primeiro lugar, temendo o Senhor",
+      "characterId": "salomao",
+      "question": "Por que começar pelo temor do Senhor?",
+      "characterAnswer": "Porque eu aprendi que toda sabedoria começa por reconhecer Deus. Quem não teme o Senhor pode saber muitas coisas, mas não sabe viver. Eu mesmo tive de lembrar disso.",
+      "appNote": "O título liga a coleção a Salomão, que pediu sabedoria a Deus em Gibeom (1 Rs 3.5–12) e compôs três mil provérbios (1 Rs 4.32). O lema de 1.7 volta em 9.10.",
+      "ref": "Pv 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_01",
+      "title": "O Princípio da Sabedoria",
+      "ref": "Pv 1.1–33",
+      "state": "playable",
+      "description": "Salomão apresenta os seus provérbios para dar sabedoria aos jovens e aos simples. O começo de tudo é temer o Senhor. Ele adverte o filho a não seguir os violentos que armam ciladas. A Sabedoria grita nas praças, chamando os que zombam, e avisa que quem a rejeitar colherá os frutos dos próprios caminhos.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_01": [
+      {
+        "id": "st-pv01-1",
+        "characterId": "salomao",
+        "time": "Palácio de Jerusalém · Um Pai Ensina",
+        "image": "assets/media/pv_01/pv01_proverbios_1_post.jpg",
+        "mediaHint": "O rei Salomão sentado com o filho jovem num terraço do palácio, enquanto lá embaixo, na praça, uma figura de luz chama as pessoas que passam.",
+        "ref": "Pv 1.1–33 · ONBV",
+        "caption": "Eu escrevi estes provérbios para dar juízo aos simples e conhecimento aos jovens."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_01": [
+      {
+        "id": "post-pv01-proverbios-1",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Palácio de Jerusalém · Um Pai Ensina",
+        "ref": "Pv 1.1–33 · ONBV",
+        "badge": "Provérbios 1 · Jerusalém · Os Provérbios de Salomão",
+        "image": "assets/media/pv_01/pv01_proverbios_1_post.jpg",
+        "mediaHint": "O rei Salomão sentado com o filho jovem num terraço do palácio, enquanto lá embaixo, na praça, uma figura de luz chama as pessoas que passam.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Como um homem se torna sábio? "
+          },
+          {
+            "type": "term",
+            "key": "proverbios1",
+            "value": "Em primeiro lugar, temendo o Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". Meu filho, ouça a instrução do seu pai e não abandone o ensino da sua mãe. Se os maus quiserem enganar você, não vá com eles. Ouça: a Sabedoria grita nas ruas!"
+          }
+        ],
+        "verse": {
+          "id": "pv-01-1-33",
+          "ref": "Provérbios 1.1–33",
+          "book": "pv",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.1.NVI"
+        },
+        "contextNote": "Os capítulos 1–9 são conselhos de um pai ao filho, intercalados com discursos da Sabedoria personificada.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv01-1",
+      "eraId": "pv_01",
+      "seriesTitle": "Provérbios · O Pai e a Sabedoria",
+      "nextLabel": "Ir para Pv 2",
+      "nextReelId": "reel-pv02-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/pv_01/videos/pv01_proverbios_1_reel.mp4",
+      "posterAsset": "assets/media/pv_01/pv01_proverbios_1_post.jpg",
+      "mediaHint": "O rei Salomão sentado com o filho jovem num terraço do palácio, enquanto lá embaixo, na praça, uma figura de luz chama as pessoas que passam.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu ensinei ao meu filho: a sabedoria começa no temor do Senhor.",
+      "subtitle": "“Em primeiro lugar, temendo o Senhor” — Pv 1.7",
+      "ref": "Pv 1.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

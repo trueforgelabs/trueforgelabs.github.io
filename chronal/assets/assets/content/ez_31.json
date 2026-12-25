@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel31": {
+      "word": "Você é semelhante à Assíria",
+      "characterId": "ezequiel",
+      "question": "Por que lembrar a Assíria ao Egito?",
+      "characterAnswer": "Porque a Assíria tinha sido o maior império, e Nínive caiu em 612 a.C. Eu queria que o faraó visse que tamanho não protege ninguém do orgulho.",
+      "appNote": "Dn 4 usa a mesma imagem de uma árvore enorme para Nabucodonosor. Na 2.8–3.19 descreve a queda de Nínive.",
+      "ref": "Ez 31 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_31",
+      "title": "O Cedro Derrubado",
+      "ref": "Ez 31.1–18",
+      "state": "playable",
+      "description": "Deus pergunta ao faraó: com quem você se parece? Pense na Assíria, que era como um cedro do Líbano, altíssimo, com aves nos galhos e povos na sua sombra. Nenhuma árvore do jardim de Deus se comparava a ela. Mas o seu coração se encheu de orgulho, e ela foi derrubada. O Egito terá o mesmo fim.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_31": [
+      {
+        "id": "st-ez31-1",
+        "characterId": "ezequiel",
+        "time": "O Maior dos Cedros",
+        "image": "assets/media/ez_31/ez31_ezequiel_31_post.jpg",
+        "mediaHint": "Um cedro gigantesco com aves nos galhos e povos à sua sombra, sendo derrubado e caindo sobre os montes.",
+        "ref": "Ez 31.1–18 · ONBV",
+        "caption": "Eu contei ao faraó a história do grande cedro."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_31": [
+      {
+        "id": "post-ez31-ezequiel-31",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "O Maior dos Cedros",
+        "ref": "Ez 31.1–18 · ONBV",
+        "badge": "Ezequiel 31 · Assíria e Egito · A Árvore Caída",
+        "image": "assets/media/ez_31/ez31_ezequiel_31_post.jpg",
+        "mediaHint": "Um cedro gigantesco com aves nos galhos e povos à sua sombra, sendo derrubado e caindo sobre os montes.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 1247,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu disse ao faraó: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel31",
+            "value": "Você é semelhante à Assíria"
+          },
+          {
+            "type": "text",
+            "value": ", o maior dos cedros. E a Assíria caiu por causa do orgulho."
+          }
+        ],
+        "verse": {
+          "id": "ez-31-1-18",
+          "ref": "Ezequiel 31.1–18",
+          "book": "ez",
+          "chapter": 31,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.31.NVI"
+        },
+        "contextNote": "O capítulo 31 é uma parábola do orgulho das nações.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez31-1",
+      "eraId": "ez_31",
+      "seriesTitle": "Ezequiel · Mensagens às Nações",
+      "nextLabel": "Ir para Ez 32",
+      "nextReelId": "reel-ez32-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_31/videos/ez31_ezequiel_31_reel.mp4",
+      "posterAsset": "assets/media/ez_31/ez31_ezequiel_31_post.jpg",
+      "mediaHint": "Um cedro gigantesco com aves nos galhos e povos à sua sombra, sendo derrubado e caindo sobre os montes.",
+      "durationLabel": "0:37",
+      "likes": 761,
+      "caption": "Eu disse ao faraó: olhe o que aconteceu com a Assíria.",
+      "subtitle": "“Você é semelhante à Assíria” — Ez 31.3",
+      "ref": "Ez 31.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

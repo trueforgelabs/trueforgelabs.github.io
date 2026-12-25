@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "primeiraJoao1": {
+      "word": "Deus é luz e nele não há escuridão nenhuma",
+      "characterId": "joao_apostolo",
+      "question": "E se pecarmos?",
+      "characterAnswer": "Eu não escrevi que nunca pecamos; dizer isso seria mentir. Escrevi que, se confessarmos, ele é fiel e justo para perdoar e nos limpar de toda maldade.",
+      "appNote": "1.1 insiste no testemunho de quem esteve perto: ver, ouvir e tocar.",
+      "ref": "1Jo 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1jo_01",
+      "title": "Deus É Luz",
+      "ref": "1Jo 1.1–10",
+      "state": "playable",
+      "description": "Quem escreve viu Cristo com os próprios olhos, ouviu a sua voz e tocou nele com as mãos, e anuncia isso para que todos participem da mesma comunhão. A mensagem é esta: Deus é luz, e nele não há escuridão nenhuma. Quem anda na luz tem comunhão, e o sangue de Jesus purifica de todo pecado. Se confessarmos os pecados, ele é fiel e justo para perdoar.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1jo_01": [
+      {
+        "id": "st-1jo01-1",
+        "characterId": "joao_apostolo",
+        "time": "Entre os Filhinhos",
+        "image": "assets/media/1jo_01/1jo01_primeira_joao_1_post.jpg",
+        "mediaHint": "Uma lamparina acesa numa sala escura, iluminando mãos estendidas ao redor de uma mesa de madeira.",
+        "ref": "1Jo 1.1–10 · ONBV",
+        "caption": "Eu toquei nele com as minhas próprias mãos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1jo_01": [
+      {
+        "id": "post-1jo01-primeira-joao-1",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Entre os Filhinhos",
+        "ref": "1Jo 1.1–10 · ONBV",
+        "badge": "1 João 1 · A Comunhão · A Luz",
+        "image": "assets/media/1jo_01/1jo01_primeira_joao_1_post.jpg",
+        "mediaHint": "Uma lamparina acesa numa sala escura, iluminando mãos estendidas ao redor de uma mesa de madeira.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi, ouvi e toquei. Por isso a mensagem que eu passo adiante é esta: "
+          },
+          {
+            "type": "term",
+            "key": "primeiraJoao1",
+            "value": "Deus é luz e nele não há escuridão nenhuma"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1jo-01-1-10",
+          "ref": "1 João 1.1–10",
+          "book": "1jo",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1JN.1.NVI"
+        },
+        "contextNote": "1.7: o sangue de Jesus, o Filho de Deus, nos purifica de todo pecado.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1jo01-1",
+      "eraId": "1jo_01",
+      "seriesTitle": "1 João · Deus É Luz",
+      "nextLabel": "Ir para 1Jo 2",
+      "nextReelId": "reel-1jo02-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/1jo_01/videos/1jo01_primeira_joao_1_reel.mp4",
+      "posterAsset": "assets/media/1jo_01/1jo01_primeira_joao_1_post.jpg",
+      "mediaHint": "Uma lamparina acesa numa sala escura, iluminando mãos estendidas ao redor de uma mesa de madeira.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu escrevi: eu mesmo o vi com os meus próprios olhos e o ouvi falar.",
+      "subtitle": "“ele é fiel e justo para perdoar os nossos pecados” — 1Jo 1.9",
+      "ref": "1Jo 1.1–10 · ONBV",
+      "comments": []
+    }
+  ]
+}

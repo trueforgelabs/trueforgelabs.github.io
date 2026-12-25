@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "sombraRecua": {
+      "word": "a sombra voltou dez pontos",
+      "characterId": "ezequias",
+      "question": "Por que você pediu que a sombra voltasse, e não que avançasse?",
+      "characterAnswer": "Porque a sombra avançar dez pontos seria fácil; é o que ela faz sempre. Voltar atrás era impossível. Só o Senhor podia fazer o tempo recuar, como estava fazendo com a minha vida.",
+      "appNote": "Ezequias recebe quinze anos a mais (2 Rs 20.6). O texto menciona o túnel que levou água para a cidade (20.20), identificado com o túnel de Siloé, ainda visível em Jerusalém.",
+      "ref": "2 Rs 20.8–11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_20",
+      "title": "A Sombra Volta Dez Pontos",
+      "ref": "2 Rs 20.1–21",
+      "state": "playable",
+      "description": "Ezequias adoece de morte, e Isaías manda que ele ponha a casa em ordem. O rei vira o rosto para a parede e chora. O Senhor ouve e acrescenta quinze anos à sua vida; como sinal, a sombra volta dez pontos no relógio de sol de Acaz. Mensageiros da Babilônia visitam Ezequias, que mostra todos os seus tesouros; Isaías anuncia que tudo será levado para a Babilônia.",
+      "avatars": [
+        "ezequias",
+        "isaias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_20": [
+      {
+        "id": "st-2rs20-1",
+        "characterId": "ezequias",
+        "time": "Quarto do Rei · Relógio de Sol de Acaz",
+        "image": "assets/media/2rs_20/2rs20_sombra_volta_post.jpg",
+        "mediaHint": "O rei Ezequias doente no leito com o rosto voltado para a parede, chorando, enquanto pela janela a sombra recua nos degraus do relógio de sol de Acaz.",
+        "ref": "2 Rs 20.1–21 · ONBV",
+        "caption": "Isaías me disse: ponha seus negócios em ordem, você vai morrer. Virei o rosto para a parede e orei."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_20": [
+      {
+        "id": "post-2rs20-sombra-volta",
+        "type": "image",
+        "characterId": "ezequias",
+        "time": "Quarto do Rei · Relógio de Sol de Acaz",
+        "ref": "2 Rs 20.1–21 · ONBV",
+        "badge": "2 Reis 20 · Jerusalém · Mais Quinze Anos",
+        "image": "assets/media/2rs_20/2rs20_sombra_volta_post.jpg",
+        "mediaHint": "O rei Ezequias doente no leito com o rosto voltado para a parede, chorando, enquanto pela janela a sombra recua nos degraus do relógio de sol de Acaz.",
+        "featuredCharacters": [
+          "ezequias",
+          "isaias"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Chorei amargamente: Senhor, lembra de como andei diante de ti com fidelidade. Isaías ainda não tinha saído do pátio quando voltou: o Senhor ouviu a sua oração e viu as suas lágrimas. Pedi um sinal, e "
+          },
+          {
+            "type": "term",
+            "key": "sombraRecua",
+            "value": "a sombra voltou dez pontos"
+          },
+          {
+            "type": "text",
+            "value": " no relógio de sol de Acaz."
+          }
+        ],
+        "verse": {
+          "id": "2rs-20-1-21",
+          "ref": "2 Reis 20.1–21",
+          "book": "2rs",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.20.NVI"
+        },
+        "contextNote": "Ezequias mostra tudo aos enviados de Merodaque-Baladã, e Isaías anuncia que os tesouros e alguns descendentes do rei serão levados para a Babilônia (2 Rs 20.12–18).",
+        "comments": [
+          {
+            "characterId": "isaias",
+            "role": "Profeta do Senhor",
+            "text": "Virá o tempo em que tudo o que existe neste palácio será levado para a Babilônia. Não ficará coisa alguma, diz o Senhor."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs20-1",
+      "eraId": "2rs_20",
+      "seriesTitle": "2 Reis · Ezequias e a Assíria",
+      "nextLabel": "Ir para 2 Rs 21",
+      "nextReelId": "reel-2rs21-1",
+      "characterId": "ezequias",
+      "videoAsset": "assets/media/2rs_20/videos/2rs20_sombra_volta_reel.mp4",
+      "posterAsset": "assets/media/2rs_20/2rs20_sombra_volta_post.jpg",
+      "mediaHint": "O rei Ezequias doente no leito com o rosto voltado para a parede, chorando, enquanto pela janela a sombra recua nos degraus do relógio de sol de Acaz.",
+      "durationLabel": "0:34",
+      "likes": 910,
+      "caption": "Chorei com o rosto para a parede, e o Senhor fez a sombra voltar.",
+      "subtitle": "“Ouvi a sua oração e vi as suas lágrimas e vou curá-lo” — 2 Rs 20.5",
+      "ref": "2 Rs 20.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

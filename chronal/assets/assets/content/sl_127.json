@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo127": {
+      "word": "Se o Senhor não construir a casa, em vão trabalharão os construtores",
+      "characterId": "salomao",
+      "question": "Você, que construiu o templo, disse isso?",
+      "characterAnswer": "Disse. Eu tinha recursos, sábios e operários. Mas aprendi que nenhuma obra fica de pé se Deus não está nela. Nem o templo, nem a família.",
+      "appNote": "É um dos dois salmos atribuídos a Salomão (72 e 127). A 'casa' pode ser o templo, um lar ou uma família, pois o hebraico usa a mesma palavra.",
+      "ref": "Sl 127 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_127",
+      "title": "Se o Senhor Não Edificar a Casa",
+      "ref": "Sl 127.1–5",
+      "state": "playable",
+      "description": "Se o Senhor não construir a casa, o trabalho dos construtores é inútil; se ele não guardar a cidade, os vigias vigiam em vão. É inútil trabalhar ansioso de madrugada a noite. Os filhos são presente do Senhor, como flechas na mão do guerreiro.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_127": [
+      {
+        "id": "st-sl127-1",
+        "characterId": "salomao",
+        "time": "Construindo uma Casa",
+        "image": "assets/media/sl_127/sl127_salmo_127_post.jpg",
+        "mediaHint": "Construtores trabalhando numa casa de pedra ao entardecer, com vigias na muralha da cidade e crianças brincando no quintal.",
+        "ref": "Sl 127.1–5 · ONBV",
+        "caption": "Eu construí casas, palácios e o templo. Aprendi que tudo depende do Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_127": [
+      {
+        "id": "post-sl127-salmo-127",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Construindo uma Casa",
+        "ref": "Sl 127.1–5 · ONBV",
+        "badge": "Salmos 127 · Salmo de Salomão · Trabalho em Vão",
+        "image": "assets/media/sl_127/sl127_salmo_127_post.jpg",
+        "mediaHint": "Construtores trabalhando numa casa de pedra ao entardecer, com vigias na muralha da cidade e crianças brincando no quintal.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 1199,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo127",
+            "value": "Se o Senhor não construir a casa, em vão trabalharão os construtores"
+          },
+          {
+            "type": "text",
+            "value": ". Se o Senhor não guardar a cidade, os guardas vigiam à toa. É inútil levantar de madrugada e dormir tarde, comendo o pão do sofrimento. Eu aprendi: os filhos são um presente do Senhor."
+          }
+        ],
+        "verse": {
+          "id": "sl-127-1-5",
+          "ref": "Salmos 127.1–5",
+          "book": "sl",
+          "chapter": 127,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.127.NVI"
+        },
+        "contextNote": "Os filhos são como flechas de um soldado valente (Sl 127.4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl127-1",
+      "eraId": "sl_127",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 128",
+      "nextReelId": "reel-sl128-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/sl_127/videos/sl127_salmo_127_reel.mp4",
+      "posterAsset": "assets/media/sl_127/sl127_salmo_127_post.jpg",
+      "mediaHint": "Construtores trabalhando numa casa de pedra ao entardecer, com vigias na muralha da cidade e crianças brincando no quintal.",
+      "durationLabel": "0:37",
+      "likes": 1097,
+      "caption": "Eu construí o templo e aprendi: se o Senhor não edificar, todo trabalho é em vão.",
+      "subtitle": "“Se o Senhor não construir a casa, em vão trabalharão os construtores” — Sl 127.1",
+      "ref": "Sl 127.1–5 · ONBV",
+      "comments": []
+    }
+  ]
+}

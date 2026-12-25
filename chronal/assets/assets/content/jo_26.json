@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "terraSobreONada": {
+      "word": "faz a terra flutuar sobre o nada",
+      "characterId": "jo",
+      "question": "Você também sabia falar da grandeza de Deus?",
+      "characterAnswer": "Eu sabia, e melhor do que os meus amigos imaginavam. O meu problema nunca foi duvidar do poder de Deus. Eu só não entendia por que ele parecia distante de mim.",
+      "appNote": "A descrição de Jó 26.7 é poética, mas surpreende pela imagem da terra suspensa no vazio. O trecho termina dizendo que tudo isso é só 'uma amostra' do poder de Deus (26.14).",
+      "ref": "Jó 26.6–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_26",
+      "title": "A Terra Suspensa sobre o Nada",
+      "ref": "Jó 26.1–14",
+      "state": "playable",
+      "description": "Jó ironiza a ajuda de Bildade e descreve ele mesmo a grandeza de Deus: a morte está exposta diante dele, ele estende o céu do norte sobre o vazio, suspende a terra sobre o nada, guarda as águas nas nuvens. E tudo isso é apenas a orla dos seus caminhos.",
+      "avatars": [
+        "jo",
+        "bildade"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_26": [
+      {
+        "id": "st-jo26-1",
+        "characterId": "jo",
+        "time": "Terceira Rodada · Jó Responde",
+        "image": "assets/media/jo_26/jo26_terra_sobre_o_nada_post.jpg",
+        "mediaHint": "A terra vista flutuando no espaço vazio, envolta em nuvens, e Jó contemplando o céu estrelado do norte.",
+        "ref": "Jó 26.1–14 · ONBV",
+        "caption": "Que socorro você me prestou, Bildade, quando eu estava sem forças? Que conselho deu a quem não tem sabedoria?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_26": [
+      {
+        "id": "post-jo26-terra-sobre-o-nada",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Terceira Rodada · Jó Responde",
+        "ref": "Jó 26.1–14 · ONBV",
+        "badge": "Jó 26 · Uz · A Grandeza de Deus",
+        "image": "assets/media/jo_26/jo26_terra_sobre_o_nada_post.jpg",
+        "mediaHint": "A terra vista flutuando no espaço vazio, envolta em nuvens, e Jó contemplando o céu estrelado do norte.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 1062,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A morte está nua diante de Deus. Ele estende os céus do norte sobre o espaço vazio e "
+          },
+          {
+            "type": "term",
+            "key": "terraSobreONada",
+            "value": "faz a terra flutuar sobre o nada"
+          },
+          {
+            "type": "text",
+            "value": ". Ele guarda as águas nas nuvens, e as nuvens não se rompem. Isso é apenas uma amostra do seu poder. Quem eu sou para compreender o trovão da sua força?"
+          }
+        ],
+        "verse": {
+          "id": "jo-26-1-14",
+          "ref": "Jó 26.1–14",
+          "book": "jo",
+          "chapter": 26,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.26.NVI"
+        },
+        "contextNote": "Jó mostra conhecer a majestade de Deus tão bem quanto os amigos (Jó 26).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo26-1",
+      "eraId": "jo_26",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 27",
+      "nextReelId": "reel-jo27-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_26/videos/jo26_terra_sobre_o_nada_reel.mp4",
+      "posterAsset": "assets/media/jo_26/jo26_terra_sobre_o_nada_post.jpg",
+      "mediaHint": "A terra vista flutuando no espaço vazio, envolta em nuvens, e Jó contemplando o céu estrelado do norte.",
+      "durationLabel": "0:32",
+      "likes": 1156,
+      "caption": "Eu sei: Deus suspende a terra sobre o nada, e isso é só uma amostra do seu poder.",
+      "subtitle": "“faz a terra flutuar sobre o nada” — Jó 26.7",
+      "ref": "Jó 26.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

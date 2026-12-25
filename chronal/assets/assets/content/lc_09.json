@@ -1,0 +1,120 @@
+{
+  "characters": {
+    "joao_apostolo": {
+      "id": "joao_apostolo",
+      "name": "João, filho de Zebedeu",
+      "handle": "@joao.filho.de.zebedeu",
+      "avatar": "assets/characters/joao_apostolo/avatar.jpg",
+      "sheetAsset": "assets/characters/joao_apostolo/sheet.jpg",
+      "status": "Larguei o barco do meu pai",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lc_09",
+      "bio": "Pescador, sócio de Simão, irmão de Tiago. Deixei tudo para seguir Jesus. Fui o discípulo a quem Jesus amava: estive reclinado ao lado dele na ceia, fiquei ao pé da cruz com a mãe dele e dei testemunho do que vi.",
+      "lineage": "Filho de Zebedeu · Irmão de Tiago · Apóstolo"
+    }
+  },
+  "terms": {
+    "lucas9": {
+      "word": "Senhor, podemos pedir que caia fogo do céu para queimar todos eles?",
+      "characterId": "joao_apostolo",
+      "question": "O que João aprendeu com a repreensão?",
+      "characterAnswer": "Que eu ainda não conhecia o meu próprio coração. Eu queria destruir quem nos rejeitou. Ele tinha vindo para salvar a vida das pessoas, inclusive daquela aldeia.",
+      "appNote": "Judeus e samaritanos tinham uma inimizade antiga. Em 9.51, Jesus resolve decididamente ir para Jerusalém, e daí em diante Lucas narra uma longa viagem.",
+      "ref": "Lc 9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_09",
+      "title": "Fogo do Céu?",
+      "ref": "Lc 9.1–62",
+      "state": "playable",
+      "description": "Jesus envia os doze, alimenta cinco mil e pergunta quem eles dizem que ele é. Pedro responde: o Cristo de Deus. Quem quiser segui-lo deve carregar a sua cruz cada dia. No monte, Moisés e Elias falam com ele sobre a sua partida em Jerusalém. Jesus decide firmemente ir para Jerusalém. Uma aldeia samaritana não o recebe, e Tiago e João querem pedir fogo do céu. Ele os repreende.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus",
+        "pedro",
+        "moises",
+        "elias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_09": [
+      {
+        "id": "st-lc09-1",
+        "characterId": "joao_apostolo",
+        "time": "Numa Aldeia Samaritana",
+        "image": "assets/media/lc_09/lc09_lucas_9_post.jpg",
+        "mediaHint": "Dois irmãos pescadores olhando com raiva para uma aldeia de casas de pedra na colina, enquanto Jesus se volta para eles.",
+        "ref": "Lc 9.1–62 · ONBV",
+        "caption": "Eu quis mandar fogo do céu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_09": [
+      {
+        "id": "post-lc09-lucas-9",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Numa Aldeia Samaritana",
+        "ref": "Lc 9.1–62 · ONBV",
+        "badge": "Lucas 9 · Samaria · O Caminho para Jerusalém",
+        "image": "assets/media/lc_09/lc09_lucas_9_post.jpg",
+        "mediaHint": "Dois irmãos pescadores olhando com raiva para uma aldeia de casas de pedra na colina, enquanto Jesus se volta para eles.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Uma aldeia de samaritanos não quis receber Jesus. Eu e o meu irmão perguntamos: "
+          },
+          {
+            "type": "term",
+            "key": "lucas9",
+            "value": "Senhor, podemos pedir que caia fogo do céu para queimar todos eles?"
+          },
+          {
+            "type": "text",
+            "value": " Ele se voltou e nos repreendeu."
+          }
+        ],
+        "verse": {
+          "id": "lc-09-1-62",
+          "ref": "Lucas 9.1–62",
+          "book": "lc",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 62,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.9.NVI"
+        },
+        "contextNote": "Na transfiguração, Moisés e Elias falam da partida de Jesus, que aconteceria em Jerusalém (9.31).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc09-1",
+      "eraId": "lc_09",
+      "seriesTitle": "Lucas · Na Galileia",
+      "nextLabel": "Ir para Lc 10",
+      "nextReelId": "reel-lc10-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/lc_09/videos/lc09_lucas_9_reel.mp4",
+      "posterAsset": "assets/media/lc_09/lc09_lucas_9_post.jpg",
+      "mediaHint": "Dois irmãos pescadores olhando com raiva para uma aldeia de casas de pedra na colina, enquanto Jesus se volta para eles.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Eu vi o rosto dele brilhar no monte.",
+      "subtitle": "“carregar sua cruz cada dia” — Lc 9.23",
+      "ref": "Lc 9.1–62 · ONBV",
+      "comments": []
+    }
+  ]
+}

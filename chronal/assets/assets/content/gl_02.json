@@ -1,0 +1,108 @@
+{
+  "characters": {},
+  "terms": {
+    "galatas2": {
+      "word": "tive de me opor publicamente a ele",
+      "characterId": "paulo",
+      "question": "Por que confrontar Pedro?",
+      "characterAnswer": "Porque comer separado dizia aos gentios que eles não eram irmãos completos. Eu não podia deixar que a verdade do evangelho fosse negada à mesa.",
+      "appNote": "Tito era grego e não foi obrigado a se circuncidar em Jerusalém (2.3).",
+      "ref": "Gl 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gl_02",
+      "title": "Cristo Vive em Mim",
+      "ref": "Gl 2.1–21",
+      "state": "playable",
+      "description": "Catorze anos depois, Paulo voltou a Jerusalém com Barnabé e Tito, que não foi obrigado a se circuncidar, embora fosse grego. Pedro, Tiago e João deram a mão direita a Paulo e Barnabé: eles iriam aos gentios, lembrando-se dos pobres. Em Antioquia, Paulo se opôs publicamente a Pedro, que deixou de comer com os gentios por medo. Ninguém é justificado pela Lei, mas pela fé em Cristo.",
+      "avatars": [
+        "paulo",
+        "jesus",
+        "pedro",
+        "barnabe",
+        "tito",
+        "tiago_irmao",
+        "joao_apostolo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gl_02": [
+      {
+        "id": "st-gl02-1",
+        "characterId": "paulo",
+        "time": "Em Antioquia",
+        "image": "assets/media/gl_02/gl02_galatas_2_post.jpg",
+        "mediaHint": "Uma mesa numa casa de Antioquia, onde um homem se levanta e se afasta dos gentios, enquanto outro o encara de pé.",
+        "ref": "Gl 2.1–21 · ONBV",
+        "caption": "Eu enfrentei Pedro diante de todos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gl_02": [
+      {
+        "id": "post-gl02-galatas-2",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Em Antioquia",
+        "ref": "Gl 2.1–21 · ONBV",
+        "badge": "Gálatas 2 · Antioquia · A Mesa Partilhada",
+        "image": "assets/media/gl_02/gl02_galatas_2_post.jpg",
+        "mediaHint": "Uma mesa numa casa de Antioquia, onde um homem se levanta e se afasta dos gentios, enquanto outro o encara de pé.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando Pedro veio a Antioquia, deixou de comer com os gentios por medo. Por isso eu "
+          },
+          {
+            "type": "term",
+            "key": "galatas2",
+            "value": "tive de me opor publicamente a ele"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gl-02-1-21",
+          "ref": "Gálatas 2.1–21",
+          "book": "gl",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GAL.2.NVI"
+        },
+        "contextNote": "2.9: Pedro, Tiago e João, reconhecidos como colunas, deram a mão direita a Paulo e Barnabé.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gl02-1",
+      "eraId": "gl_02",
+      "seriesTitle": "Gálatas · Um Só Evangelho",
+      "nextLabel": "Ir para Gl 3",
+      "nextReelId": "reel-gl03-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/gl_02/videos/gl02_galatas_2_reel.mp4",
+      "posterAsset": "assets/media/gl_02/gl02_galatas_2_post.jpg",
+      "mediaHint": "Uma mesa numa casa de Antioquia, onde um homem se levanta e se afasta dos gentios, enquanto outro o encara de pé.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu digo: eu próprio não vivo mais, e sim é Cristo quem vive em mim.",
+      "subtitle": "“Eu já fui crucificado com Cristo” — Gl 2.20",
+      "ref": "Gl 2.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

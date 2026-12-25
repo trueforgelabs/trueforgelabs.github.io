@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "paesDaPresenca": {
+      "word": "pães da presença",
+      "characterId": "davi",
+      "question": "Era permitido comer os pães consagrados do santuário?",
+      "characterAnswer": "A Lei reservava esses pães aos sacerdotes, depois de trocados por pães quentes no sábado. Mas eu e meus homens estávamos com fome e em perigo. O sacerdote preferiu salvar vidas a guardar o pão.",
+      "appNote": "Jesus cita este episódio (Mc 2.25–26; Mt 12.3–4) para ensinar que a misericórdia está acima do ritual. Os 'pães da presença' ficavam sobre a mesa do santuário (Lv 24.5–9).",
+      "ref": "1 Sm 21.1–6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_21",
+      "title": "Os Pães da Presença em Nobe",
+      "ref": "1 Sm 21.1–15",
+      "state": "playable",
+      "description": "Davi foge para Nobe e pede pão ao sacerdote Aimeleque, que lhe dá os pães consagrados e a espada de Golias. Doegue, o edomita, testemunha tudo. Davi foge para Aquis, rei de Gate, e se finge de louco para escapar.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_21": [
+      {
+        "id": "st-1sm21-1",
+        "characterId": "davi",
+        "time": "Santuário de Nobe · Fuga de Davi",
+        "image": "assets/media/1sm_21/1sm21_paes_nobe_post.jpg",
+        "mediaHint": "Davi recebendo do sacerdote Aimeleque os pães consagrados e uma espada enrolada num pano, enquanto um pastor edomita observa das sombras.",
+        "ref": "1 Sm 21.1–15 · ONBV",
+        "caption": "Cheguei a Nobe sozinho e com fome. Disse ao sacerdote que estava numa missão secreta do rei. A verdade é que eu fugia do rei."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_21": [
+      {
+        "id": "post-1sm21-paes-nobe",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Santuário de Nobe · Fuga de Davi",
+        "ref": "1 Sm 21.1–15 · ONBV",
+        "badge": "1 Samuel 21 · Nobe e Gate · O Fugitivo",
+        "image": "assets/media/1sm_21/1sm21_paes_nobe_post.jpg",
+        "mediaHint": "Davi recebendo do sacerdote Aimeleque os pães consagrados e uma espada enrolada num pano, enquanto um pastor edomita observa das sombras.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O sacerdote só tinha os "
+          },
+          {
+            "type": "term",
+            "key": "paesDaPresenca",
+            "value": "pães da presença"
+          },
+          {
+            "type": "text",
+            "value": " e me deu, porque meus homens estavam consagrados. Pedi uma arma, e ele disse: aqui está a espada de Golias, aquele que você matou no vale de Elá! Em Gate, para escapar do rei Aquis, fingi loucura e rabisquei as portas da cidade."
+          }
+        ],
+        "verse": {
+          "id": "1sm-21-1-15",
+          "ref": "1 Samuel 21.1–15",
+          "book": "1sm",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.21.NVI"
+        },
+        "contextNote": "Em Gate, cidade de Golias, Davi age como louco (1 Sm 21.13); a tradição associa a este momento os Salmos 34 e 56.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm21-1",
+      "eraId": "1sm_21",
+      "seriesTitle": "1 Samuel · Davi Fugitivo",
+      "nextLabel": "Ir para 1 Sm 22",
+      "nextReelId": "reel-1sm22-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1sm_21/videos/1sm21_paes_nobe_reel.mp4",
+      "posterAsset": "assets/media/1sm_21/1sm21_paes_nobe_post.jpg",
+      "mediaHint": "Davi recebendo do sacerdote Aimeleque os pães consagrados e uma espada enrolada num pano, enquanto um pastor edomita observa das sombras.",
+      "durationLabel": "0:35",
+      "likes": 951,
+      "caption": "Pão consagrado, a espada de Golias e uma fuga fingindo loucura.",
+      "subtitle": "“Tenho a espada de Golias, o filisteu — aquele que você matou no vale de Elá.” — 1 Sm 21.9",
+      "ref": "1 Sm 21.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "characters": {
+    "ageu": {
+      "id": "ageu",
+      "name": "Ageu",
+      "handle": "@ageu.profeta",
+      "avatar": "assets/characters/ageu/avatar.jpg",
+      "sheetAsset": "assets/characters/ageu/sheet.jpg",
+      "status": "Profeta da reconstrução",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ed_05",
+      "bio": "Profeta do Senhor em Jerusalém no segundo ano do rei Dario. Perguntei ao povo se era hora de morar em casas luxuosas enquanto a casa de Deus continuava em ruínas.",
+      "lineage": "Profeta em Jerusalém"
+    }
+  },
+  "terms": {
+    "olhosDeDeus": {
+      "word": "os olhos de Deus estavam sobre os líderes judeus",
+      "characterId": "ageu",
+      "question": "Por que os inimigos não conseguiram parar a obra desta vez?",
+      "characterAnswer": "Porque Deus cuidava dos que reconstruíam. Tatenai escreveu ao rei, mas, enquanto esperava a resposta, a obra continuou. Quando o povo voltou a obedecer, nenhuma carta conseguiu deter a casa de Deus.",
+      "appNote": "As mensagens de Ageu estão no livro que leva o seu nome (Ag 1.1–15) e foram datadas em 520 a.C. O profeta Zacarias, filho de Ido, profetizou no mesmo período (Zc 1.1).",
+      "ref": "Ed 5.1–5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ed_05",
+      "title": "Os Olhos de Deus sobre os Líderes",
+      "ref": "Ed 5.1–17",
+      "state": "playable",
+      "description": "Os profetas Ageu e Zacarias falam ao povo, e Zorobabel e Jesua recomeçam a reconstrução. Tatenai, governador da província, pergunta quem deu permissão e escreve ao rei Dario, citando o decreto de Ciro. Enquanto isso, os olhos de Deus estão sobre os líderes, e a obra não para.",
+      "avatars": [
+        "ageu",
+        "zorobabel",
+        "jesua"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ed_05": [
+      {
+        "id": "st-ed05-1",
+        "characterId": "ageu",
+        "time": "Jerusalém · Segundo Ano de Dario",
+        "image": "assets/media/ed_05/ed05_profetas_animam_post.jpg",
+        "mediaHint": "O profeta Ageu falando com o dedo erguido diante de casas bem acabadas, apontando para as ruínas do templo, enquanto Zorobabel e Jesua pegam ferramentas.",
+        "ref": "Ed 5.1–17 · ONBV",
+        "caption": "O povo dizia: ainda não chegou a hora de reconstruir a casa do Senhor. Mas suas próprias casas já estavam prontas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ed_05": [
+      {
+        "id": "post-ed05-profetas-animam",
+        "type": "image",
+        "characterId": "ageu",
+        "time": "Jerusalém · Segundo Ano de Dario",
+        "ref": "Ed 5.1–17 · ONBV",
+        "badge": "Esdras 5 · Jerusalém · A Obra Recomeça",
+        "image": "assets/media/ed_05/ed05_profetas_animam_post.jpg",
+        "mediaHint": "O profeta Ageu falando com o dedo erguido diante de casas bem acabadas, apontando para as ruínas do templo, enquanto Zorobabel e Jesua pegam ferramentas.",
+        "featuredCharacters": [
+          "ageu",
+          "zorobabel",
+          "jesua"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Perguntei ao povo: é hora de vocês morarem em casas luxuosas, enquanto a casa do Senhor continua em ruínas? "
+          },
+          {
+            "type": "mention",
+            "characterId": "zorobabel",
+            "value": "@zorobabel.juda"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "jesua",
+            "value": "@jesua.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " se levantaram e recomeçaram a obra. O governador Tatenai veio perguntar quem tinha dado permissão. Mas "
+          },
+          {
+            "type": "term",
+            "key": "olhosDeDeus",
+            "value": "os olhos de Deus estavam sobre os líderes judeus"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ed-05-1-17",
+          "ref": "Esdras 5.1–17",
+          "book": "ed",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZR.5.NVI"
+        },
+        "contextNote": "Os anciãos dos judeus responderam a Tatenai: somos servos do Deus do céu e da terra (Ed 5.11).",
+        "comments": [
+          {
+            "characterId": "zorobabel",
+            "role": "Governador de Judá",
+            "text": "O profeta tinha razão. Largamos as nossas casas e voltamos para a casa do Senhor."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ed05-1",
+      "eraId": "ed_05",
+      "seriesTitle": "Esdras · O Novo Templo",
+      "nextLabel": "Ir para Ed 6",
+      "nextReelId": "reel-ed06-1",
+      "characterId": "ageu",
+      "videoAsset": "assets/media/ed_05/videos/ed05_profetas_animam_reel.mp4",
+      "posterAsset": "assets/media/ed_05/ed05_profetas_animam_post.jpg",
+      "mediaHint": "O profeta Ageu falando com o dedo erguido diante de casas bem acabadas, apontando para as ruínas do templo, enquanto Zorobabel e Jesua pegam ferramentas.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "É hora de morar em casas luxuosas enquanto a casa de Deus está em ruínas?",
+      "subtitle": "“os olhos de Deus estavam sobre os líderes judeus” — Ed 5.5",
+      "ref": "Ed 5.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

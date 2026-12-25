@@ -1,0 +1,119 @@
+{
+  "characters": {
+    "epafras": {
+      "id": "epafras",
+      "name": "Epafras de Colossos",
+      "handle": "@epafras.de.colossos",
+      "avatar": "assets/characters/epafras/avatar.jpg",
+      "sheetAsset": "assets/characters/epafras/sheet.jpg",
+      "status": "Orando sem parar por Colossos",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "cl_01",
+      "bio": "Servo de Cristo Jesus, da cidade de Colossos. Levei o evangelho à minha cidade e depois fui ajudar Paulo, com quem também fiquei preso. Oro fervorosamente pelos irmãos de Colossos, Laodiceia e Hierápolis.",
+      "lineage": "Colossos · Cooperador de Paulo"
+    }
+  },
+  "terms": {
+    "colossenses1": {
+      "word": "Ele é a semelhança perfeita do Deus invisível",
+      "characterId": "epafras",
+      "question": "Por que Epafras estava com Paulo?",
+      "characterAnswer": "Eu estava ali em lugar dos irmãos, para ajudar Paulo. Eu contei o amor deles no Espírito e orava sem parar para que ficassem firmes e maduros na fé.",
+      "appNote": "Paulo não fundou a igreja de Colossos: o evangelho chegou por Epafras, e muitos ali nunca o viram pessoalmente (1.7; 2.1).",
+      "ref": "Cl 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "cl_01",
+      "title": "A Imagem do Deus Invisível",
+      "ref": "Cl 1.1–29",
+      "state": "playable",
+      "description": "Paulo e Timóteo escrevem aos irmãos de Colossos. O evangelho chegou a eles por meio de Epafras e frutifica no mundo todo. Paulo ora para que conheçam a vontade de Deus. Cristo é a semelhança perfeita do Deus invisível; nele foram criadas todas as coisas, ele sustenta tudo e é a cabeça da igreja. Pela cruz, Deus reconciliou consigo todas as coisas. O mistério é Cristo neles, a esperança da glória.",
+      "avatars": [
+        "epafras",
+        "paulo",
+        "jesus",
+        "timoteo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "cl_01": [
+      {
+        "id": "st-cl01-1",
+        "characterId": "epafras",
+        "time": "Longe de Casa",
+        "image": "assets/media/cl_01/cl01_colossenses_1_post.jpg",
+        "mediaHint": "Um homem de pé diante de um apóstolo acorrentado, contando notícias de uma cidade distante entre colinas.",
+        "ref": "Cl 1.1–29 · ONBV",
+        "caption": "Eu levei o evangelho a Colossos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "cl_01": [
+      {
+        "id": "post-cl01-colossenses-1",
+        "type": "image",
+        "characterId": "epafras",
+        "time": "Longe de Casa",
+        "ref": "Cl 1.1–29 · ONBV",
+        "badge": "Colossenses 1 · Colossos · Cristo Primeiro em Tudo",
+        "image": "assets/media/cl_01/cl01_colossenses_1_post.jpg",
+        "mediaHint": "Um homem de pé diante de um apóstolo acorrentado, contando notícias de uma cidade distante entre colinas.",
+        "featuredCharacters": [
+          "epafras"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu levei o evangelho à minha cidade e depois contei a Paulo o amor dos irmãos. Ele respondeu falando de Cristo: "
+          },
+          {
+            "type": "term",
+            "key": "colossenses1",
+            "value": "Ele é a semelhança perfeita do Deus invisível"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "cl-01-1-29",
+          "ref": "Colossenses 1.1–29",
+          "book": "cl",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/COL.1.NVI"
+        },
+        "contextNote": "1.27: Cristo no coração de vocês é a esperança da glória.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-cl01-1",
+      "eraId": "cl_01",
+      "seriesTitle": "Colossenses · Cristo Acima de Tudo",
+      "nextLabel": "Ir para Cl 2",
+      "nextReelId": "reel-cl02-1",
+      "characterId": "epafras",
+      "videoAsset": "assets/media/cl_01/videos/cl01_colossenses_1_reel.mp4",
+      "posterAsset": "assets/media/cl_01/cl01_colossenses_1_post.jpg",
+      "mediaHint": "Um homem de pé diante de um apóstolo acorrentado, contando notícias de uma cidade distante entre colinas.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu ouvi: Cristo no coração de vocês é a esperança da glória.",
+      "subtitle": "“é o seu poder que sustém todas as coisas” — Cl 1.17",
+      "ref": "Cl 1.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

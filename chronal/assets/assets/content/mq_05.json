@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "miqueias5": {
+      "word": "Ó Belém Efrata, você é apenas uma pequena vila da Judeia, mas será o lugar onde vai nascer o rei de Israel",
+      "characterId": "miqueias",
+      "question": "Por que Belém?",
+      "characterAnswer": "Porque Deus gosta de começar pelo pequeno. Belém era a terra de Davi. Eu anunciei que dali viria um pastor maior que ele, que seria a própria paz do povo.",
+      "appNote": "Os sábios citam 5.2 a Herodes para dizer onde o Messias nasceria (Mt 2.5–6). Belém é a cidade de Rute, de Boaz e de Davi (Rt 1.1; 1 Sm 16.1).",
+      "ref": "Mq 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mq_05",
+      "title": "Ó Belém Efrata",
+      "ref": "Mq 5.1–15",
+      "state": "playable",
+      "description": "Jerusalém está cercada e o seu juiz é ferido no rosto. Mas de Belém Efrata, pequena entre as cidades de Judá, vai sair o rei de Israel, cuja origem vem de tempos antigos. Ele vai pastorear o povo na força do Senhor, e ele mesmo será a paz. O resto de Jacó será como orvalho entre os povos, e Deus vai tirar os ídolos e os carros de guerra da terra.",
+      "avatars": [
+        "miqueias",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mq_05": [
+      {
+        "id": "st-mq05-1",
+        "characterId": "miqueias",
+        "time": "Sobre Belém",
+        "image": "assets/media/mq_05/mq05_miqueias_5_post.jpg",
+        "mediaHint": "A pequena vila de Belém ao entardecer, com pastores e rebanhos nas colinas e uma luz suave sobre as casas.",
+        "ref": "Mq 5.1–15 · ONBV",
+        "caption": "Eu anunciei que o rei viria da pequena Belém."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mq_05": [
+      {
+        "id": "post-mq05-miqueias-5",
+        "type": "image",
+        "characterId": "miqueias",
+        "time": "Sobre Belém",
+        "ref": "Mq 5.1–15 · ONBV",
+        "badge": "Miqueias 5 · Belém · O Pastor que Será a Paz",
+        "image": "assets/media/mq_05/mq05_miqueias_5_post.jpg",
+        "mediaHint": "A pequena vila de Belém ao entardecer, com pastores e rebanhos nas colinas e uma luz suave sobre as casas.",
+        "featuredCharacters": [
+          "miqueias"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Jerusalém estava cercada, e eu olhei para uma vila pequena. Eu disse: "
+          },
+          {
+            "type": "term",
+            "key": "miqueias5",
+            "value": "Ó Belém Efrata, você é apenas uma pequena vila da Judeia, mas será o lugar onde vai nascer o rei de Israel"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "mq-05-1-15",
+          "ref": "Miqueias 5.1–15",
+          "book": "mq",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MIC.5.NVI"
+        },
+        "contextNote": "5.5 resume o rei prometido: ele trará a paz.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mq05-1",
+      "eraId": "mq_05",
+      "seriesTitle": "Miqueias · O Rei que Vem de Belém",
+      "nextLabel": "Ir para Mq 6",
+      "nextReelId": "reel-mq06-1",
+      "characterId": "miqueias",
+      "videoAsset": "assets/media/mq_05/videos/mq05_miqueias_5_reel.mp4",
+      "posterAsset": "assets/media/mq_05/mq05_miqueias_5_post.jpg",
+      "mediaHint": "A pequena vila de Belém ao entardecer, com pastores e rebanhos nas colinas e uma luz suave sobre as casas.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu anunciei: de Belém vai sair o rei de Israel.",
+      "subtitle": "“Ó Belém Efrata, você é apenas uma pequena vila da Judeia, mas será o lugar onde vai nascer o rei de Israel” — Mq 5.2",
+      "ref": "Mq 5.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

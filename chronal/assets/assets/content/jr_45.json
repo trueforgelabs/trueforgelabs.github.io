@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias45": {
+      "word": "E você pensa em obter grandezas? Pare de pensar nisso!",
+      "characterId": "baruque",
+      "question": "O que Baruque esperava?",
+      "characterAnswer": "Eu era escriba de família importante. Talvez sonhasse com um cargo na corte. Deus me mostrou que, num mundo desabando, ficar vivo e fiel já é um grande presente.",
+      "appNote": "Seraías, irmão de Baruque, chefiou uma caravana que Zedequias mandou à Babilônia (51.59). Jesus ensina a não buscar o primeiro lugar (Mc 10.43–45).",
+      "ref": "Jr 45 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_45",
+      "title": "Uma Palavra para Baruque",
+      "ref": "Jr 45.1–5",
+      "state": "playable",
+      "description": "No quarto ano de Jeoaquim, quando escreveu o rolo, Baruque estava abatido: ai de mim, o Senhor juntou tristeza à minha dor. Deus responde por Jeremias: estou derrubando o que construí e arrancando o que plantei. E você procura grandes coisas para você? Não procure. Mas eu lhe darei a vida como prêmio, onde quer que você vá.",
+      "avatars": [
+        "baruque",
+        "jeremias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_45": [
+      {
+        "id": "st-jr45-1",
+        "characterId": "baruque",
+        "time": "Uma Mensagem Pessoal",
+        "image": "assets/media/jr_45/jr45_jeremias_45_post.jpg",
+        "mediaHint": "Baruque sentado com a pena na mão, cansado e triste, enquanto Jeremias coloca a mão no seu ombro.",
+        "ref": "Jr 45.1–5 · ONBV",
+        "caption": "Eu estava cansado, e Deus mandou uma palavra só para mim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_45": [
+      {
+        "id": "post-jr45-jeremias-45",
+        "type": "image",
+        "characterId": "baruque",
+        "time": "Uma Mensagem Pessoal",
+        "ref": "Jr 45.1–5 · ONBV",
+        "badge": "Jeremias 45 · Jerusalém · A Vida como Prêmio",
+        "image": "assets/media/jr_45/jr45_jeremias_45_post.jpg",
+        "mediaHint": "Baruque sentado com a pena na mão, cansado e triste, enquanto Jeremias coloca a mão no seu ombro.",
+        "featuredCharacters": [
+          "baruque"
+        ],
+        "likes": 1165,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu reclamava de tanta tristeza. Jeremias me trouxe a resposta do Senhor: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias45",
+            "value": "E você pensa em obter grandezas? Pare de pensar nisso!"
+          },
+          {
+            "type": "text",
+            "value": ". Mas eu vou dar a você a vida, onde quer que vá."
+          }
+        ],
+        "verse": {
+          "id": "jr-45-1-5",
+          "ref": "Jeremias 45.1–5",
+          "book": "jr",
+          "chapter": 45,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.45.NVI"
+        },
+        "contextNote": "O capítulo 45 é o mais curto de Jeremias: cinco versos para um amigo fiel.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr45-1",
+      "eraId": "jr_45",
+      "seriesTitle": "Jeremias · A Queda de Jerusalém",
+      "nextLabel": "Ir para Jr 46",
+      "nextReelId": "reel-jr46-1",
+      "characterId": "baruque",
+      "videoAsset": "assets/media/jr_45/videos/jr45_jeremias_45_reel.mp4",
+      "posterAsset": "assets/media/jr_45/jr45_jeremias_45_post.jpg",
+      "mediaHint": "Baruque sentado com a pena na mão, cansado e triste, enquanto Jeremias coloca a mão no seu ombro.",
+      "durationLabel": "0:35",
+      "likes": 735,
+      "caption": "Eu ouvi Deus: não procure grandezas para você.",
+      "subtitle": "“E você pensa em obter grandezas? Pare de pensar nisso!” — Jr 45.5",
+      "ref": "Jr 45.1–5 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+{
+  "defaultEraId": "gn_01",
+  "characters": {
+    "criacao": {
+      "id": "criacao",
+      "name": "Crônica da Criação",
+      "handle": "@relato.criacao",
+      "avatar": "assets/characters/criacao/avatar.jpg",
+      "status": "Sete Dias · Gn 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_01",
+      "bio": "Registro visual e cronológico dos acontecimentos — desde o “Haja luz” até a caminhada do povo da aliança ao longo das eras.",
+      "lineage": "Abertura da Linha do Tempo · Gênesis 1.1–2.3",
+      "buildLog": {
+        "title": "Diário da Criação — Os Sete Dias",
+        "ref": "Gn 1.1–2.3 · ONBV",
+        "specs": [
+          {
+            "label": "Dias 1–3 (Forma)",
+            "value": "Luz, céu/águas, terra seca e vegetação"
+          },
+          {
+            "label": "Dias 4–6 (Preenchimento)",
+            "value": "Luzeiros, mares/aves, animais e humanidade"
+          },
+          {
+            "label": "Clímax (Dia 6)",
+            "value": "Homem e mulher à imagem de Deus — “muito bom”"
+          },
+          {
+            "label": "Coroação (Dia 7)",
+            "value": "Descanso sagrado (shabat) e santificação do tempo"
+          }
+        ],
+        "steps": [
+          {
+            "label": "Dia 1 — “Haja luz”: separação entre dia e noite (Gn 1.1–5)",
+            "state": "done"
+          },
+          {
+            "label": "Dia 2 — O firmamento divide as águas abaixo e acima (Gn 1.6–8)",
+            "state": "done"
+          },
+          {
+            "label": "Dia 3 — Terra seca, mares e toda a vegetação (Gn 1.9–13)",
+            "state": "done"
+          },
+          {
+            "label": "Dia 4 — Sol, lua e estrelas marcam estações e anos (Gn 1.14–19)",
+            "state": "done"
+          },
+          {
+            "label": "Dia 5 — Seres marinhos e aves do céu abençoados (Gn 1.20–23)",
+            "state": "done"
+          },
+          {
+            "label": "Dia 6 — Animais da terra e criação de Adão e Eva (Gn 1.24–31)",
+            "state": "done"
+          },
+          {
+            "label": "Dia 7 — Descanso sagrado e conclusão da criação (Gn 2.1–3)",
+            "state": "active"
+          }
+        ]
+      }
+    },
+    "adao": {
+      "id": "adao",
+      "name": "Adão",
+      "handle": "@adao",
+      "avatar": "assets/characters/adao/avatar.jpg",
+      "diedIn": "gn_05",
+      "status": "Dia 6 · Primeiro amanhecer",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_01",
+      "bio": "Criado à imagem de Deus no sexto dia. Descobrindo pela primeira vez a luz sobre os vales, o som dos rios, os animais em paz e o chamado para cuidar da terra.",
+      "lineage": "Primeiro ser humano · Início das gerações (Gn 1.26–31)"
+    },
+    "eva": {
+      "id": "eva",
+      "name": "Eva",
+      "handle": "@eva",
+      "avatar": "assets/characters/eva/avatar.jpg",
+      "diedIn": "gn_07",
+      "status": "Dia 6 · À imagem de Deus",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_01",
+      "bio": "Criada à imagem de Deus ao lado de Adão no sexto dia. Contemplando o perfume das árvores frutíferas, o voo das aves e a bênção sobre toda a criação.",
+      "lineage": "Primeira mulher · Companheira no cuidado da terra (Gn 1.27–31)"
+    }
+  },
+  "terms": {
+    "semForma": {
+      "word": "sem forma e vazia",
+      "characterId": "criacao",
+      "question": "O que significa a terra ser “sem forma e vazia” no Dia 1?",
+      "characterAnswer": "Ainda não havia continentes, mares separados, céu expandido, plantas nem criaturas. Era uma tela intacta aguardando a primeira palavra criadora.",
+      "appNote": "No hebraico original, a expressão é \"tohu wabohu\" — um espaço ainda não moldado nem habitado. A estrutura de Gênesis 1 responde exatamente a essas duas palavras: nos Dias 1 a 3 Deus dá FORMA aos domínios; nos Dias 4 a 6 Ele preenche o VAZIO com seus habitantes.",
+      "ref": "Gn 1.2 · ONBV"
+    },
+    "abismo": {
+      "word": "abismo",
+      "characterId": "criacao",
+      "question": "O que a Bíblia chama de “abismo” antes da luz existir?",
+      "characterAnswer": "Antes do primeiro “Haja luz”, a escuridão cobria as águas profundas sem contorno nem fronteira — até o Espírito pairar sobre elas e a claridade romper o silêncio.",
+      "appNote": "Termo hebraico \"tehom\" (profundeza aquosa primordial). Ao contrário dos mitos antigos que retratavam o abismo como um monstro derrotado em batalha, Gênesis o apresenta totalmente submisso à palavra serena de Deus.",
+      "ref": "Gn 1.2 · ONBV"
+    },
+    "firmamento": {
+      "word": "firmamento",
+      "characterId": "criacao",
+      "question": "O que é o “firmamento” criado no segundo dia?",
+      "characterAnswer": "É a imensa abóbada aberta do céu que levantou as águas das nuvens lá em cima e abriu espaço respirável entre o oceano e as alturas.",
+      "appNote": "No hebraico, \"raqia\" significa \"expansão\" ou \"abóbada estendida\" (como uma tenda ou lâmina batida). O texto descreve o céu a partir da observação fenomenológica de quem olha para cima e vê a atmosfera separando as águas dos mares das águas suspensas nas nuvens.",
+      "ref": "Gn 1.6–8 · ONBV"
+    },
+    "segundoEspecie": {
+      "word": "segundo a sua espécie",
+      "characterId": "criacao",
+      "question": "Por que Gênesis repete tanto “segundo a sua espécie”?",
+      "characterAnswer": "Cada planta já nasce carregando em si a própria semente, e cada criatura preserva sua própria beleza e ordem — uma criação feita para continuar florescendo.",
+      "appNote": "A expressão hebraica \"lemino\" enfatiza ordem, diversidade e continuidade biológica. Aparece dez vezes em Gênesis 1, reforçando que a vida não nasce do caos, mas de um propósito ordenado.",
+      "ref": "Gn 1.11–12, 21, 24–25 · ONBV"
+    },
+    "luzeiros": {
+      "word": "luzeiros",
+      "characterId": "criacao",
+      "question": "Por que o texto chama o sol e a lua de “luzeiros” em vez de usar seus nomes?",
+      "characterAnswer": "Porque eles não são deuses para serem adorados — são luminárias acesas no teto do céu para servir à terra, marcando estações, dias e anos.",
+      "appNote": "No Antigo Oriente Próximo, os nomes do sol (Shamash) e da lua (Sin/Yareach) eram os mesmos nomes de divindades pagãs. Gênesis 1.14–16 usa intencionalmente \"me'orot\" (lâmpadas/luzeiros) para mostrar que são simples obras criadas por Deus.",
+      "ref": "Gn 1.14–18 · ONBV"
+    },
+    "seresMarinhos": {
+      "word": "grandes seres marinhos",
+      "characterId": "criacao",
+      "question": "Quem são os “grandes seres marinhos” criados no Dia 5?",
+      "characterAnswer": "As baleias e os gigantes que cortam as ondas luminosas do oceano — imensos no tamanho, mas nascidos da mesma palavra gentil que formou o menor peixinho.",
+      "appNote": "Em hebraico, \"tanninim\". Nas culturas vizinhas (como Canaã e Babilônia), esse termo designava dragões cósmicos temidos como rivais dos deuses. Aqui, Deus simplesmente os cria e os abençoa como parte boa da natureza.",
+      "ref": "Gn 1.21 · ONBV"
+    },
+    "imagem": {
+      "word": "imagem e semelhança",
+      "characterId": "adao",
+      "question": "O que significa ser criado à “imagem e semelhança” de Deus?",
+      "characterAnswer": "Não quer dizer que somos donos arrogantes da terra, mas representantes vivos do Criador — chamados para olhar cada vale, rio e criatura com o mesmo cuidado com que Ele olhou para nós.",
+      "appNote": "Em hebraico, \"tselem\" (imagem) e \"demut\" (semelhança). Na Antiguidade, apenas reis eram chamados de \"imagem da divindade\". Gênesis revoluciona isso ao estender essa dignidade real igualmente ao homem e à mulher (Gn 1.27).",
+      "ref": "Gn 1.26–27 · ONBV"
+    },
+    "muitoBom": {
+      "word": "muito bom",
+      "characterId": "eva",
+      "question": "Por que só no sexto dia a criação é chamada de “muito bom”?",
+      "characterAnswer": "Nos dias anteriores tudo já era belo e bom, mas quando abrimos os olhos e nos encontramos diante de tudo isso — homem e mulher juntos diante do Criador — a obra inteira alcançou sua plenitude.",
+      "appNote": "Nos Dias 1 a 5 a fórmula é \"tov\" (bom). Somente em Gênesis 1.31, contemplando o conjunto completo culminando na humanidade, o texto declara \"tov me'od\" (extremamente bom / muito bom).",
+      "ref": "Gn 1.31 · ONBV"
+    },
+    "santificou": {
+      "word": "santificou",
+      "characterId": "criacao",
+      "question": "Por que Deus descansou e “santificou” o sétimo dia?",
+      "characterAnswer": "Não por cansaço, mas por celebração plena. Depois de criar o espaço e a vida, o primeiro lugar que Deus declara santo não é um templo de pedra — é um dia inteiro separado no tempo.",
+      "appNote": "Do verbo hebraico \"shabat\" (cessar, repousar com satisfação) e \"qadash\" (separar como sagrado). Gênesis 2.1–3 encerra a narrativa dos sete dias sem a fórmula \"houve tarde e houve manhã\", sugerindo um descanso contínuo e convidativo.",
+      "ref": "Gn 2.2–3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_01",
+      "title": "Criação · Os Sete Dias",
+      "ref": "Gn 1.1–2.3",
+      "state": "playable",
+      "description": "Arco completo de Gênesis 1 — do abismo sem forma e “Haja luz” até o sexto dia com Adão e Eva e o descanso sagrado do sétimo dia.",
+      "avatars": [
+        "criacao",
+        "adao",
+        "eva"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_01": [
+      {
+        "id": "st-gn01-1",
+        "characterId": "criacao",
+        "time": "Dia 1 · Haja luz",
+        "image": "assets/media/gn_01/dia1_luz_story.jpg",
+        "ref": "Gn 1.1–5 · ONBV",
+        "caption": "Antes do sol, das estrelas ou da terra seca: a primeira palavra rasga a escuridão sobre o abismo e inaugura o tempo."
+      },
+      {
+        "id": "st-gn01-2",
+        "characterId": "criacao",
+        "time": "Dia 2 · Firmamento",
+        "image": "assets/media/gn_01/dia2_firmamento_post.jpg",
+        "ref": "Gn 1.6–8 · ONBV",
+        "caption": "As águas se separam: embaixo o oceano profundo; acima, a abóbada luminosa do céu segurando as nuvens."
+      },
+      {
+        "id": "st-gn01-3",
+        "characterId": "criacao",
+        "time": "Dia 5 · Mares e céus",
+        "image": "assets/media/gn_01/dia5_aguas_aves_post.jpg",
+        "ref": "Gn 1.20–23 · ONBV",
+        "caption": "Explosão de movimento: baleias saltam nas ondas cristalinas enquanto bandos de aves cruzam o céu pela primeira vez."
+      },
+      {
+        "id": "st-gn01-4",
+        "characterId": "adao",
+        "time": "Dia 6 · Primeiro amanhecer",
+        "image": "assets/media/gn_01/dia6_animais_post.jpg",
+        "ref": "Gn 1.24–28 · ONBV",
+        "caption": "Acabo de despertar neste vale. Os cervos bebem no riacho sem medo algum, e a luz da manhã atravessa cada folha."
+      },
+      {
+        "id": "st-gn01-5",
+        "characterId": "eva",
+        "time": "Dia 6 · Contemplação",
+        "image": "assets/media/gn_01/dia4_sol_post.jpg",
+        "ref": "Gn 1.27, 31 · ONBV",
+        "caption": "Olhar o sol sobre as montanhas verdes ao lado de Adão faz tudo parecer uma música silenciosa. Tudo ficou muito bom."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_01": [
+      {
+        "id": "post-gn01-dia1",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Dia 1 · No princípio",
+        "ref": "Gn 1.1–5 · ONBV",
+        "badge": "Criação · Dia 1/7",
+        "slides": [
+          {
+            "image": "assets/media/gn_01/dia1_vazio_frame.jpg",
+            "label": "1/2 · Antes da luz — o abismo sem forma (Gn 1.2)"
+          },
+          {
+            "image": "assets/media/gn_01/dia1_luz_post.jpg",
+            "label": "2/2 · “Haja luz!” — nasce o primeiro dia (Gn 1.3–5)"
+          }
+        ],
+        "likes": 418,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No princípio não havia sol, continentes nem horizonte. A terra era "
+          },
+          {
+            "type": "term",
+            "key": "semForma",
+            "value": "sem forma e vazia"
+          },
+          {
+            "type": "text",
+            "value": ", e a escuridão cobria o "
+          },
+          {
+            "type": "term",
+            "key": "abismo",
+            "value": "abismo"
+          },
+          {
+            "type": "text",
+            "value": " enquanto o Espírito de Deus se movia sobre as águas. Então ressoou a primeira palavra: “Haja luz!” A claridade rompeu o vazio e separou o dia da noite. Houve tarde e houve manhã: o primeiro dia."
+          }
+        ],
+        "verse": {
+          "id": "gn-1-1-5",
+          "ref": "Gênesis 1.1–5",
+          "book": "gn",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.1.NVI"
+        },
+        "contextNote": "Gênesis 1 abre com uma arquitetura simétrica e poética: nos Dias 1 a 3 Deus forma três grandes domínios (luz, céu/águas, terra seca/vegetação), e nos Dias 4 a 6 Ele preenche exatamente esses mesmos domínios (luzeiros, aves/peixes, animais/humanidade). No Dia 1 a luz existe antes do sol — mostrando que a fonte última da luz é o próprio Deus.",
+        "comments": [
+          {
+            "characterId": "adao",
+            "role": "Dia 6 · olhando para trás",
+            "text": "Quando abri os olhos no sexto dia, essa mesma luz já dourava cada rio do vale.",
+            "replies": [
+              {
+                "characterId": "eva",
+                "role": "Dia 6 · ao lado de Adão",
+                "text": "É impressionante pensar que tudo começou não com barulho, mas com uma palavra serena no escuro."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn01-dia2",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Dia 2 · Expansão do céu",
+        "ref": "Gn 1.6–8 · ONBV",
+        "badge": "Criação · Dia 2/7",
+        "image": "assets/media/gn_01/dia2_firmamento_post.jpg",
+        "likes": 312,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No meio das águas primordiais, Deus estendeu o "
+          },
+          {
+            "type": "term",
+            "key": "firmamento",
+            "value": "firmamento"
+          },
+          {
+            "type": "text",
+            "value": " — uma vasta abóbada azul separando o oceano profundo abaixo das nuvens luminosas suspensas nas alturas. Ainda não havia montanhas nem aves, mas o céu já estava aberto e respirável. Houve tarde e houve manhã: o segundo dia."
+          }
+        ],
+        "verse": {
+          "id": "gn-1-6-8",
+          "ref": "Gênesis 1.6–8",
+          "book": "gn",
+          "chapter": 1,
+          "fromVerse": 6,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.1.NVI"
+        },
+        "contextNote": "Curiosamente, o Dia 2 é o único dia sem a fórmula imediata “e Deus viu que era bom” — porque a organização das águas só se completa na primeira metade do Dia 3 (quando as águas abaixo se reúnem nos mares). Por isso, o Dia 3 recebe a declaração “era bom” duas vezes!",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Nota da jornada",
+            "text": "Repare no horizonte ainda totalmente líquido: a terra seca só emerge no terceiro dia.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn01-dia3",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Dia 3 · Dois atos criativos",
+        "ref": "Gn 1.9–13 · ONBV",
+        "badge": "Criação · Dia 3/7 · Duplo ato",
+        "slides": [
+          {
+            "image": "assets/media/gn_01/dia3_mares_terra_post.jpg",
+            "label": "1/2 · Terra seca emergindo dos mares (Gn 1.9–10)",
+            "mediaHint": "Continentes rochosos e falésias douradas emergindo dos mares azul-turquesa sob luz difusa (sem plantas, sem sol, sem animais)."
+          },
+          {
+            "image": "assets/media/gn_01/dia3_vegetacao_post.jpg",
+            "label": "2/2 · Sementes, relva e árvores frutíferas (Gn 1.11–13)",
+            "mediaHint": "Os mesmos vales costeiros cobertos de relva verde, flores silvestres e figueiras/romãzeiras carregadas de frutos (sem animais, sem sol)."
+          }
+        ],
+        "likes": 345,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O terceiro dia carrega dois milagres em sequência: primeiro a fronteira firme entre terra e mares; logo depois, o despertar silencioso de toda a flora, "
+          },
+          {
+            "type": "term",
+            "key": "segundoEspecie",
+            "value": "segundo a sua espécie"
+          },
+          {
+            "type": "text",
+            "value": ". Houve tarde e houve manhã: o terceiro dia."
+          }
+        ],
+        "verse": {
+          "id": "gn-1-9-13",
+          "ref": "Gênesis 1.9–13",
+          "book": "gn",
+          "chapter": 1,
+          "fromVerse": 9,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.1.NVI"
+        },
+        "contextNote": "O Dia 3 conclui a primeira tríade (formação dos ambientes). Com a terra firme e a vegetação produtora de alimento já estabelecidas, o habitat está preparado para receber a vida animal e humana que virá no Dia 6.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Terra seca e mares (Gn 1.9–10)",
+            "text": "Ao comando de Deus, as águas debaixo do céu recuaram para seus leitos e se reuniram nos mares. Pela primeira vez, penhascos, vales e planícies de terra seca emergiram sob a luz difusa — e Deus viu que isso era bom.",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "Sementes, ervas e árvores frutíferas (Gn 1.11–13)",
+            "text": "No mesmo dia, o chão nu cobriu-se de verde: relva macia, ervas com sementes e árvores carregadas de figos, romãs, azeitonas e flores, cada uma segundo a sua espécie. O palco da vida estava pronto e fértil antes mesmo da primeira criatura caminhar sobre ele.",
+            "replies": []
+          },
+          {
+            "characterId": "eva",
+            "role": "Dia 6 · caminhando pelo pomar",
+            "text": "Quando colhi o primeiro fruto maduro de um galho baixo, percebi que tudo já tinha sido preparado para nós três dias antes.",
+            "replies": [
+              {
+                "characterId": "adao",
+                "role": "Dia 6",
+                "text": "Cada árvore guarda dentro do fruto a promessa da próxima árvore. Nada aqui foi feito pela metade."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn01-dia4",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Dia 4 · O primeiro nascer do sol e a primeira noite",
+        "ref": "Gn 1.14–19 · ONBV",
+        "badge": "Criação · Dia 4/7",
+        "slides": [
+          {
+            "image": "assets/media/gn_01/dia4_sol_post.jpg",
+            "label": "1/2 · O luzeiro maior governando o dia (Gn 1.16)"
+          },
+          {
+            "image": "assets/media/gn_01/dia4_lua_estrelas_post.jpg",
+            "label": "2/2 · A lua prateada e as estrelas na primeira noite (Gn 1.16–18)",
+            "mediaHint": "Lua cheia prateada e céu estrelado refletidos em águas calmas sobre colinas arborizadas (sem animais, sem humanos)."
+          }
+        ],
+        "likes": 467,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Começa a fase de preenchimento dos céus. Deus colocou os "
+          },
+          {
+            "type": "term",
+            "key": "luzeiros",
+            "value": "luzeiros"
+          },
+          {
+            "type": "text",
+            "value": " no firmamento: o sol dourado governando o dia sobre as montanhas verdes, a lua prateada governando a noite e — numa frase quase despretensiosa — “também as estrelas”. Assim nasceram as estações, os calendários e os anos. Houve tarde e houve manhã: o quarto dia."
+          }
+        ],
+        "verse": {
+          "id": "gn-1-14-19",
+          "ref": "Gênesis 1.14–19",
+          "book": "gn",
+          "chapter": 1,
+          "fromVerse": 14,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.1.NVI"
+        },
+        "contextNote": "Repare na simetria: o Dia 4 preenche o domínio criado no Dia 1 (Luz/Dia/Noite). Em todo o Antigo Oriente, sol, lua e estrelas eram adorados como deuses soberanos; em Gênesis 1, as estrelas recebem apenas três palavras no hebraico — são lâmpadas servas no teto da criação.",
+        "comments": [
+          {
+            "characterId": "adao",
+            "role": "Dia 6 · ao entardecer",
+            "text": "Quando o sol baixou atrás das montanhas e a lua apareceu refletida no rio, ficamos em silêncio tentando contar os pontos brilhantes lá em cima.",
+            "replies": [
+              {
+                "characterId": "eva",
+                "role": "Dia 6",
+                "text": "Não deu nem para começar a contar — o céu inteiro acendeu de uma vez."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn01-dia5",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Dia 5 · Mares e céus despertam",
+        "ref": "Gn 1.20–23 · ONBV",
+        "badge": "Criação · Dia 5/7 · Primeira bênção",
+        "image": "assets/media/gn_01/dia5_aguas_aves_post.jpg",
+        "likes": 489,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O silêncio dos oceanos e dos céus se enche de movimento e canto! Surgem cardumes luminosos, tartarugas, golfinhos e os "
+          },
+          {
+            "type": "term",
+            "key": "seresMarinhos",
+            "value": "grandes seres marinhos"
+          },
+          {
+            "type": "text",
+            "value": " saltando nas ondas, enquanto águias, garças e aves coloridas rasgam o firmamento. Pela primeira vez na história da criação, Deus pronuncia uma bênção direta sobre os seres vivos: “Sejam férteis e multipliquem-se!” Houve tarde e houve manhã: o quinto dia."
+          }
+        ],
+        "verse": {
+          "id": "gn-1-20-23",
+          "ref": "Gênesis 1.20–23",
+          "book": "gn",
+          "chapter": 1,
+          "fromVerse": 20,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.1.NVI"
+        },
+        "contextNote": "O Dia 5 preenche exatamente os dois domínios separados no Dia 2 (águas abaixo e firmamento acima). É também a primeira vez que o verbo hebraico \"bara\" (criar algo novo) reaparece desde o versículo 1, marcando o surgimento da vida animal consciente (\"nephesh chayyah\").",
+        "comments": [
+          {
+            "characterId": "eva",
+            "role": "Dia 6 · ouvindo o amanhecer",
+            "text": "O primeiro som que ouvi além do vento nas folhas foi o canto das aves cruzando o vale.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn01-dia6-animais",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Dia 6 · Manhã — Vida sobre a terra",
+        "ref": "Gn 1.24–25 · ONBV",
+        "badge": "Criação · Dia 6/7 (Parte 1)",
+        "image": "assets/media/gn_01/dia6_animais_post.jpg",
+        "likes": 512,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Agora é a vez da terra firme receber seus habitantes. Dos rebanhos dóceis aos animais selvagens e pequenos seres que caminham entre a relva, cada criatura desperta em plena paz nos vales irrigados, "
+          },
+          {
+            "type": "term",
+            "key": "segundoEspecie",
+            "value": "segundo a sua espécie"
+          },
+          {
+            "type": "text",
+            "value": ". A mesa está posta — mas a obra-prima do sexto dia ainda está por chegar."
+          }
+        ],
+        "verse": {
+          "id": "gn-1-24-25",
+          "ref": "Gênesis 1.24–25",
+          "book": "gn",
+          "chapter": 1,
+          "fromVerse": 24,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.1.NVI"
+        },
+        "contextNote": "O Dia 6 espelha o Dia 3: assim como o Dia 3 teve dois atos criativos (terra seca + vegetação), o Dia 6 também tem dois atos solenes (animais terrestres + humanidade). Note em Gn 1.30 que toda a criação animal nasce em harmonia herbívora, sem predação nem derramamento de sangue.",
+        "comments": [
+          {
+            "characterId": "adao",
+            "role": "Dia 6 · junto ao riacho",
+            "text": "Dois cervos chegaram a poucos passos de mim para beber água e apenas inclinaram a cabeça. Nenhum deles conhece o medo.",
+            "replies": [
+              {
+                "characterId": "criacao",
+                "role": "Registro do Dia 6",
+                "text": "Em breve você dará um nome a cada um deles, lá no jardim que Deus vai preparar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn01-dia6-humanidade",
+        "type": "image",
+        "characterId": "adao",
+        "time": "Dia 6 · Tarde — Adão e Eva entram na história",
+        "ref": "Gn 1.26–31 · ONBV",
+        "badge": "Diálogo · Dia 6/7 (Clímax)",
+        "image": "assets/media/gn_01/dia6_humanidade_post.jpg",
+        "mediaHint": "Adão e Eva lado a lado no mirante do vale ao pôr do sol dourado, contemplando rios, árvores e animais em paz — mantendo 100% da aparência dos avatares canônicos.",
+        "featuredCharacters": [
+          "adao",
+          "eva"
+        ],
+        "likes": 684,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Criados à "
+          },
+          {
+            "type": "term",
+            "key": "imagem",
+            "value": "imagem e semelhança"
+          },
+          {
+            "type": "text",
+            "value": " de Deus — homem e mulher juntos — eu e "
+          },
+          {
+            "type": "mention",
+            "characterId": "eva",
+            "value": "@eva"
+          },
+          {
+            "type": "text",
+            "value": " recebemos a bênção da multiplicação, o cuidado da terra e a provisão das árvores frutíferas. Ao contemplar tudo o que fizera, Deus declarou que tudo havia ficado "
+          },
+          {
+            "type": "term",
+            "key": "muitoBom",
+            "value": "muito bom"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-1-26-31",
+          "ref": "Gênesis 1.26–31",
+          "book": "gn",
+          "chapter": 1,
+          "fromVerse": 26,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.1.NVI"
+        },
+        "contextNote": "Diálogo dramatizado: as falas entre Adão e Eva acima são uma recriação respeitosa para dar vida humana ao momento, sempre separadas visualmente do texto bíblico da ONBV. Em Gn 1.27, a poesia hebraica coloca homem e mulher em igualdade absoluta como portadores da imagem divina. O verbo “dominar” no contexto bíblico significa mordomia sábia e protetora — nunca exploração destrutiva.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "O conselho divino (Gn 1.26–27)",
+            "text": "Pela primeira vez, Deus não diz apenas “Haja...”. Ele faz uma pausa solene: “Façamos o ser humano à nossa imagem, conforme a nossa semelhança.” E assim, homem e mulher os criou, abençoando-os e confiando-lhes o cuidado de toda a terra e de todas as criaturas.",
+            "replies": []
+          },
+          {
+            "characterId": "adao",
+            "role": "Primeiro diálogo no vale",
+            "text": "Olhe para o tamanho deste vale, Eva. Os rios correm sem parar, as árvores estão carregadas de frutos e até os animais maiores descansam tranquilos à sombra. E Ele olhou para nós dois e disse para cuidarmos de tudo isso juntos.",
+            "replies": [
+              {
+                "characterId": "eva",
+                "role": "Resposta de Eva",
+                "text": "Não parece um peso, Adão — parece uma casa recém-aberta. Cada planta com semente e cada árvore frutífera foi dada a nós e também às aves e aos animais. É como se a terra inteira estivesse esperando alguém para admirá-la e guardá-la."
+              },
+              {
+                "characterId": "adao",
+                "role": "Ao cair da primeira tarde",
+                "text": "Então vamos caminhar por cada canto desse lugar. O sol já está dourando as copas das árvores... e tudo o que vejo em você e ao nosso redor é simplesmente muito bom."
+              }
+            ]
+          },
+          {
+            "characterId": "eva",
+            "role": "Dia 6 · primeira noite",
+            "text": "Nunca vou esquecer o primeiro pôr do sol ao seu lado, @adao — e o silêncio cheio de paz que veio depois.",
+            "replies": [
+              {
+                "characterId": "adao",
+                "role": "Autor",
+                "text": "Amanhã será o primeiro dia inteiro que viveremos desde o amanhecer, @eva."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn01-dia7",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Dia 7 · O Descanso Sagrado",
+        "ref": "Gn 2.1–3 · ONBV",
+        "badge": "Criação · Dia 7/7 · Conclusão",
+        "image": "assets/media/gn_01/dia7_descanso_post.jpg",
+        "mediaHint": "Entardecer sereno do sétimo dia sobre o vale da criação, com Adão e Eva contemplando em silêncio e paz a obra concluída — aparência idêntica às fichas canônicas.",
+        "featuredCharacters": [
+          "adao",
+          "eva"
+        ],
+        "likes": 592,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No sétimo dia, Deus abençoou e "
+          },
+          {
+            "type": "term",
+            "key": "santificou",
+            "value": "santificou"
+          },
+          {
+            "type": "text",
+            "value": " o tempo do descanso. Diferente dos seis dias anteriores, o relato do sétimo dia não termina com “passou-se a tarde e chegou a manhã” — um convite aberto para viver na paz do Criador."
+          }
+        ],
+        "verse": {
+          "id": "gn-2-1-3",
+          "ref": "Gênesis 2.1–3",
+          "book": "gn",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 3,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.2.NVI"
+        },
+        "contextNote": "Originalmente os capítulos da Bíblia não tinham divisões numeradas (essas só foram criadas no século XIII). Os versículos de Gênesis 2.1–3 são o fecho literário natural do poema dos sete dias de Gênesis 1. A partir de Gênesis 2.4, a narrativa muda o foco como uma câmera que dá zoom: saímos da visão cósmica dos sete dias para entrar de perto no Jardim do Éden.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Obra concluída (Gn 2.1–2)",
+            "text": "Céus, mares, luzes, florestas, aves, rebanhos e humanidade: tudo está concluído em harmonia. No sétimo dia, o Criador cessa Sua obra — não por fadiga, mas para contemplar e celebrar o mundo pronto.",
+            "replies": []
+          },
+          {
+            "characterId": "eva",
+            "role": "O primeiro dia inteiro da humanidade",
+            "text": "Nosso primeiro amanhecer completo não começa com pressa nem com tarefas — começa em descanso, gratidão e comunhão diante do Criador.",
+            "replies": []
+          },
+          {
+            "characterId": "adao",
+            "role": "Porta aberta para o Éden",
+            "text": "Antes de trabalharmos e cultivarmos o jardim, aprendemos a descansar na presença do Criador. O sétimo dia coroa toda a criação — e uma vida inteira no Éden está pronta para começar.",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "Fim do Arco · Gn 1",
+            "text": "Céus e terra completos, cada criatura em seu lugar e o sétimo dia consagrado ao descanso. O universo inteiro respira em paz diante do Criador.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn01-1",
+      "eraId": "gn_01",
+      "seriesTitle": "Criação · Parte 1/4 — Haja luz",
+      "nextLabel": "Parte 2/4 — Firmamento e o Primeiro Sol",
+      "nextReelId": "reel-gn01-2",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/gn_01/videos/gn01_dia1_haja_luz.mp4",
+      "posterAsset": "assets/media/gn_01/dia1_luz_story.jpg",
+      "durationLabel": "0:11",
+      "likes": 624,
+      "caption": "Do abismo sem forma ao primeiro lampejo de luz — sem sol, sem estrelas e sem terra seca: a primeira palavra inaugura o tempo.",
+      "subtitle": "“A escuridão cobria o abismo... Então Deus disse: — Haja luz! E houve luz.” — Gn 1.2–3",
+      "ref": "Gn 1.1–5 · ONBV",
+      "comments": [
+        {
+          "characterId": "adao",
+          "role": "Dia 6",
+          "text": "Saber que essa luz brilhou cinco dias antes de eu abrir os olhos me deixa sem palavras.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "reel-gn01-2",
+      "eraId": "gn_01",
+      "seriesTitle": "Criação · Parte 2/4 — Céu e Luzeiros",
+      "nextLabel": "Parte 3/4 — Mares, Céus e Terra Cheia de Vida",
+      "nextReelId": "reel-gn01-3",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/gn_01/videos/gn01_dias2_4_cosmos.mp4",
+      "posterAsset": "assets/media/gn_01/dia2_firmamento_post.jpg",
+      "durationLabel": "0:12",
+      "likes": 538,
+      "caption": "Das águas divididas pelo firmamento no Dia 2 até o primeiro nascer do sol dourando montanhas e oceanos no Dia 4.",
+      "subtitle": "“Deus fez o firmamento... e fez os dois grandes luzeiros para iluminar a terra.” — Gn 1.7, 16",
+      "ref": "Gn 1.6–19 · ONBV",
+      "comments": [
+        {
+          "characterId": "eva",
+          "role": "Dia 6",
+          "text": "Cada manhã o sol repete exatamente a mesma beleza do quarto dia.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "reel-gn01-3",
+      "eraId": "gn_01",
+      "seriesTitle": "Criação · Parte 3/4 — Explosão de Vida",
+      "nextLabel": "Parte 4/4 — Adão, Eva e o Sétimo Dia",
+      "nextReelId": "reel-gn01-4",
+      "characterId": "adao",
+      "videoAsset": "assets/media/gn_01/videos/gn01_dias5_6_vida.mp4",
+      "posterAsset": "assets/media/gn_01/dia5_aguas_aves_post.jpg",
+      "durationLabel": "0:13",
+      "likes": 715,
+      "caption": "Baleias e cardumes nos oceanos, aves riscando o firmamento e animais em perfeita paz nos vales irrigados — tudo pronto para a humanidade.",
+      "subtitle": "“E Deus viu tudo o que havia feito, e tudo havia ficado muito bom.” — Gn 1.31",
+      "ref": "Gn 1.20–31 · ONBV",
+      "comments": [
+        {
+          "characterId": "eva",
+          "role": "Dia 6 · no vale",
+          "text": "Do fundo do oceano até o alto das árvores, tudo pulsa em harmonia.",
+          "replies": [
+            {
+              "characterId": "adao",
+              "role": "Autor",
+              "text": "E agora somos nós os guardiões de toda essa beleza."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reel-gn01-4",
+      "eraId": "gn_01",
+      "seriesTitle": "Criação · Parte 4/4 — Humanidade e Descanso",
+      "nextLabel": "Voltar ao início — Parte 1/4: Haja luz",
+      "nextReelId": "reel-gn01-1",
+      "characterId": "eva",
+      "videoAsset": "assets/media/gn_01/videos/gn01_dia6_7_humanidade.mp4",
+      "posterAsset": "assets/media/gn_01/dia6_humanidade_post.jpg",
+      "mediaHint": "Vídeo animado com Adão e Eva contemplando o vale ao entardecer do Dia 6 até a serenidade do Descanso do Sétimo Dia (ancorado em adao/sheet.jpg e eva/sheet.jpg).",
+      "durationLabel": "0:14",
+      "likes": 648,
+      "caption": "Criados à imagem de Deus no sexto dia, Adão e eu descansamos e celebramos nosso primeiro dia completo diante da obra concluída.",
+      "subtitle": "“Abençoou Deus o sétimo dia e o santificou, porque nele descansou de toda a obra que realizara na criação.” — Gn 2.3",
+      "ref": "Gn 1.27–2.3 · ONBV",
+      "comments": [
+        {
+          "characterId": "adao",
+          "role": "Dia 7",
+          "text": "Nosso primeiro dia inteiro começou em paz, contemplando o que Deus fez.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}

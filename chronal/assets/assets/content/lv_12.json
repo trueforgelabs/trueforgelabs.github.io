@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "ofertaDasDuasRolinhas": {
+      "word": "duas rolinhas ou dois pombinhos",
+      "characterId": "arao",
+      "question": "Por que Levítico 12.8 aparece citado no Evangelho de Lucas no nascimento de Jesus?",
+      "characterAnswer": "Porque ao final do período de resguardo e recuperação pós-parto, toda mãe vem ao santuário agradecer pela vida do filho — e quem não tem posses para um cordeiro traz apenas duas rolinhas ou dois pombinhos, recebida com exatamente a mesma honra diante de Deus!",
+      "appNote": "A impureza ritual pós-parto em Levítico 12 não era pecado (dar à luz era bênção direta de Gn 1.28!), mas um tempo protegido de resguardo físico e emocional para a mãe se recuperar com o bebê. Séculos depois, foi exatamente essa oferta humilde dos pobres que Maria e José trouxeram ao Templo por Jesus (Lucas 2.24)!",
+      "ref": "Lv 12.1–8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_12",
+      "title": "Maternidade e Ação de Graças · A Oferta das Rolinhas",
+      "ref": "Lv 12.1–8",
+      "state": "playable",
+      "description": "O tempo protegido de resguardo após o nascimento de um filho, a circuncisão ao oitavo dia e o retorno da mãe ao santuário com gratidão — acessível até com duas rolinhas.",
+      "avatars": [
+        "moises",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_12": [
+      {
+        "id": "st-lv12-1",
+        "characterId": "arao",
+        "time": "Entrada da Tenda · Gratidão pela vida nova",
+        "image": "assets/media/lv_12/lv12_duas_rolinhas_post.jpg",
+        "mediaHint": "Cena terníssima à entrada do Tabernáculo sob sol suave da manhã: um jovem casal israelita sorrindo com seu bebê recém-nascido nos braços trazendo duas pequenas rolinhas brancas diante de Arão (aparência canônica).",
+        "ref": "Lv 12.1–8 · ONBV",
+        "caption": "Após o tempo de resguardo e recuperação da mãe, as famílias retornam ao santuário em gratidão pela vida nova — e Deus garante que até a família mais humilde possa celebrar com duas rolinhas!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_12": [
+      {
+        "id": "post-lv12-resguardo-duas-rolinhas",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Tabernáculo · Proteção à mãe e ao bebê",
+        "ref": "Lv 12.1–8 · ONBV",
+        "badge": "Levítico 12 · Capítulo completo · Vida Nova",
+        "image": "assets/media/lv_12/lv12_duas_rolinhas_post.jpg",
+        "mediaHint": "Casal humilde de Israel apresentando seu recém-nascido com alegria e duas rolinhas diante do sacerdote Arão à entrada da Tenda do Encontro.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 785,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No oitavo dia o menino recebe o sinal da aliança de Abraão; depois do período protegido de descanso e recuperação da mãe, ela retorna ao santuário para agradecer pela vida nova — podendo trazer um cordeiro ou, se não tiver recursos, apenas "
+          },
+          {
+            "type": "term",
+            "key": "ofertaDasDuasRolinhas",
+            "value": "duas rolinhas ou dois pombinhos"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "lv-12-1-8",
+          "ref": "Levítico 12.1–8",
+          "book": "lv",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.12.NVI"
+        },
+        "contextNote": "Séculos depois, em Lucas 2.22–24, Maria e José cumpririam exatamente Levítico 12.8 levando duas rolinhas ao Templo — revelando a simplicidade econômica da família em que Jesus nasceu!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv12-1",
+      "eraId": "lv_12",
+      "seriesTitle": "Levítico 12 · A Oferta das Duas Rolinhas",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv12-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/lv_12/videos/lv12_duas_rolinhas.mp4",
+      "posterAsset": "assets/media/lv_12/lv12_duas_rolinhas_post.jpg",
+      "mediaHint": "Vídeo animado: luz quente sobre um jovem casal com seu recém-nascido trazendo duas rolinhas em gratidão à entrada da Tenda.",
+      "durationLabel": "0:12",
+      "likes": 710,
+      "caption": "Tempo de descanso protegido para a mãe e ação de graças acessível a todos — a mesma oferta humilde de Maria e José séculos depois.",
+      "subtitle": "“Se não tiver posses para um cordeiro, trará duas rolinhas ou dois pombinhos.” — Lv 12.8",
+      "ref": "Lv 12.1–8 · ONBV",
+      "comments": []
+    }
+  ]
+}

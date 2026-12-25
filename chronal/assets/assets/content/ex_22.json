@@ -1,0 +1,151 @@
+{
+  "characters": {},
+  "terms": {
+    "porqueFostesEstrangeiros": {
+      "word": "pois vocês foram estrangeiros na terra do Egito",
+      "characterId": "moises",
+      "question": "Por que Deus repete tanto a lembrança do Egito ao defender estrangeiros, viúvas e órfãos?",
+      "characterAnswer": "Porque quem já provou a dor de ser oprimido nunca pode virar opressor! Deus avisa com firmeza que se um estrangeiro, uma viúva ou um órfão clamar a Ele em aflição, Ele ouvirá o clamor exatamente como ouviu o gemido de Israel no Egito!",
+      "appNote": "A proteção aos vulneráveis em Êxodo 22.21–27 é revolucionária: proíbe juros exploratórios contra pobres e ordena devolver a capa empenhada antes do pôr do sol, pois é a única coberta do pobre à noite — “porque eu sou compassivo!”",
+      "ref": "Êx 22.21–27 · ONBV"
+    },
+    "restituicaoJusta": {
+      "word": "restituição justa pelos bens do próximo",
+      "characterId": "moises",
+      "question": "Qual o princípio central das leis de propriedade em Êxodo 22.1–15?",
+      "characterAnswer": "Em vez de castigos que não ajudavam a vítima, a lei do Senhor exige restituição concreta: devolver o dobro ou mais em caso de furto, indenizar incêndios acidentais na lavoura do vizinho e guardar com integridade tudo o que foi confiado em depósito!",
+      "appNote": "Justiça restaurativa: o foco é reparar o dano sofrido pela vítima e cultivar confiança mútua dentro da comunidade.",
+      "ref": "Êx 22.1–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_22",
+      "title": "O Livro da Aliança (II) · Restituição e Compaixão",
+      "ref": "Êx 22.1–31",
+      "state": "playable",
+      "description": "Leis de restituição justa, honestidade nos negócios e proteção radical a estrangeiros, viúvas, órfãos e pobres — fundamentadas na memória do Egito e na compaixão de Deus.",
+      "avatars": [
+        "moises",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_22": [
+      {
+        "id": "st-ex22-1",
+        "characterId": "moises",
+        "time": "Sinai · “Porque eu sou compassivo”",
+        "image": "assets/media/ex_22/ex22_capa_pobre_post.jpg",
+        "mediaHint": "Entardecer âmbar no acampamento de Israel: um israelita devolvendo com gentileza a capa de lã ao vizinho pobre antes do pôr do sol enquanto crianças e famílias estrangeiras são acolhidas em paz.",
+        "ref": "Êx 22.21–27 · ONBV",
+        "caption": "“Não maltrate o estrangeiro, nem aflija a viúva ou o órfão; devolva a capa do seu próximo antes do pôr do sol — porque eu sou compassivo!”"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_22": [
+      {
+        "id": "post-ex22-restituicao-honestidade",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Justiça restaurativa",
+        "ref": "Êx 22.1–20 · ONBV",
+        "badge": "Êxodo 22 · Parte 1/2 · Restituição e fidelidade",
+        "image": "assets/media/ex_22/ex22_restituicao_post.jpg",
+        "mediaHint": "Cena comunitária ao ar livre no Sinai: pastores e agricultores acertando honestamente uma restituição justa de trigo e ovelhas diante dos anciãos.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 584,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Livro da Aliança ensina "
+          },
+          {
+            "type": "term",
+            "key": "restituicaoJusta",
+            "value": "restituição justa pelos bens do próximo"
+          },
+          {
+            "type": "text",
+            "value": ": se alguém furta, causa incêndio acidental na plantação alheia ou perde algo guardado em confiança, precisa reparar o dano com transparência — e o coração do povo permanece fiel somente ao Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "ex-22-1-20",
+          "ref": "Êxodo 22.1–20",
+          "book": "ex",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.22.NVI"
+        },
+        "contextNote": "Repare na equidade notável de Êxodo 22.2–3: até na defesa contra um invasor, a lei estabelece limites morais claros para evitar homicídio desnecessário à luz do dia.",
+        "comments": []
+      },
+      {
+        "id": "post-ex22-estrangeiro-viuva-pobre",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · O coração compassivo de Deus",
+        "ref": "Êx 22.21–31 · ONBV",
+        "badge": "Êxodo 22 · Parte 2/2 · Defesa dos vulneráveis",
+        "image": "assets/media/ex_22/ex22_capa_pobre_post.jpg",
+        "mediaHint": "Cena afetuosa ao pôr do sol no acampamento de Israel: famílias compartilhando pão e abrigo com estrangeiros, viúvas e órfãos enquanto um homem devolve a capa quente ao próximo antes da noite cair.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 962,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nenhum povo antigo tinha leis tão ternas pelos mais frágeis: “Não maltrate nem oprima o estrangeiro, "
+          },
+          {
+            "type": "term",
+            "key": "porqueFostesEstrangeiros",
+            "value": "pois vocês foram estrangeiros na terra do Egito"
+          },
+          {
+            "type": "text",
+            "value": "! Não aflija a viúva nem o órfão; não cobre juros do pobre; devolva a capa dele antes do pôr do sol, pois se ele clamar a mim, eu o ouvirei — porque eu sou compassivo!”"
+          }
+        ],
+        "verse": {
+          "id": "ex-22-21-31",
+          "ref": "Êxodo 22.21–31",
+          "book": "ex",
+          "chapter": 22,
+          "fromVerse": 21,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.22.NVI"
+        },
+        "contextNote": "“Porque eu sou compassivo!” (v. 27): a ética bíblica não é fria burocracia legal — ela nasce diretamente do caráter misericordioso de Deus!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex22-1",
+      "eraId": "ex_22",
+      "seriesTitle": "Livro da Aliança · “Porque Eu Sou Compassivo”",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex22-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_22/videos/ex22_capa_pobre.mp4",
+      "posterAsset": "assets/media/ex_22/ex22_capa_pobre_post.jpg",
+      "mediaHint": "Vídeo animado: luz dourada de pôr do sol no acampamento enquanto um vizinho devolve a capa quente ao pobre e famílias acolhem estrangeiros e órfãos.",
+      "durationLabel": "0:12",
+      "likes": 890,
+      "caption": "A lei do Sinai protege o estrangeiro, a viúva, o órfão e o pobre — porque o próprio Deus é compassivo!",
+      "subtitle": "“Se ele clamar a mim, eu o ouvirei, porque eu sou compassivo.” — Êx 22.27",
+      "ref": "Êx 22.21–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

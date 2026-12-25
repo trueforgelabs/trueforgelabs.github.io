@@ -1,0 +1,310 @@
+{
+  "characters": {
+    "raquel": {
+      "id": "raquel",
+      "name": "Raquel",
+      "handle": "@raquel",
+      "avatar": "assets/characters/raquel/avatar.jpg",
+      "diedIn": "gn_35",
+      "sheetAsset": "assets/characters/raquel/sheet.jpg",
+      "status": "Pastora amada · Gn 29–35",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_29",
+      "bio": "Filha mais nova de Labão, pastora de ovelhas em Harã e grande amor da vida de Jacó. Após longos anos de dor pela esterilidade, tornou-se mãe de José e Benjamim.",
+      "lineage": "Filha de Labão · Esposa de Jacó · Mãe de José e Benjamim (Gn 29–35)"
+    },
+    "lia": {
+      "id": "lia",
+      "name": "Lia",
+      "handle": "@lia",
+      "avatar": "assets/characters/lia/avatar.jpg",
+      "diedIn": "gn_45",
+      "sheetAsset": "assets/characters/lia/sheet.jpg",
+      "status": "Mãe de Judá e Levi · Gn 29–35",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_29",
+      "bio": "Filha mais velha de Labão, usada pelo pai no engano da noite de núpcias. Embora desprezada pelo marido, foi vista e honrada por Deus — tornando-se mãe de seis tribos, inclusive Levi e Judá.",
+      "lineage": "Filha de Labão · Esposa de Jacó · Mãe de Rúben, Simeão, Levi, Judá, Issacar, Zebulom e Diná (Gn 29–35)"
+    }
+  },
+  "terms": {
+    "seteAnosPoucosDias": {
+      "word": "pareceram poucos dias",
+      "characterId": "jaco",
+      "question": "Por que Jacó trabalhou sete anos para se casar com Raquel?",
+      "characterAnswer": "Cheguei a Harã de mãos vazias, sem dote nem rebanhos. Ofereci sete anos de trabalho pelo meu tio Labão pela mão de Raquel — e o meu amor por ela era tão grande que aqueles sete anos passaram como poucos dias.",
+      "appNote": "Gênesis 29.20 é um dos versículos mais poéticos sobre o amor humano na Bíblia. Logo em seguida, porém, o enganador Jacó provará do próprio veneno nas mãos de seu tio Labão!",
+      "ref": "Gn 29.18–20 · ONBV"
+    },
+    "nomeJuda": {
+      "word": "desta vez louvarei ao Senhor",
+      "characterId": "lia",
+      "question": "Qual a mudança no coração de Lia quando nasce seu quarto filho, Judá?",
+      "characterAnswer": "Nos três primeiros filhos — Rúben, Simeão e Levi — o nome de cada um era um grito de esperança para que Jacó finalmente me amasse. Mas quando nasceu Judá (“Louvor”), eu parei de mendigar o amor do meu marido e voltei o meu coração para adorar a Deus!",
+      "appNote": "A sequência dos nomes em Gn 29.32–35 revela a cura interior de Lia: de “agora meu marido me amará” até “desta vez louvarei ao Senhor”. Da linhagem de Judá viriam o rei Davi e o Messias!",
+      "ref": "Gn 29.31–35 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_29",
+      "title": "Harã · Raquel, Lia e o Engano de Labão",
+      "ref": "Gn 29.1–35",
+      "state": "playable",
+      "description": "Jacó chega ao poço de Harã, apaixona-se por Raquel, trabalha sete anos e é enganado por Labão na noite de núpcias — mas Deus vê a dor de Lia e a abençoa.",
+      "avatars": [
+        "jaco",
+        "raquel",
+        "lia",
+        "labao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_29": [
+      {
+        "id": "st-gn29-1",
+        "characterId": "jaco",
+        "time": "Poço de Harã · Amor à primeira vista",
+        "image": "assets/media/gn_29/gn29_poco_raquel_post.jpg",
+        "mediaHint": "Poço de campo em Harã sob sol luminoso: Jacó (aparência canônica) rolando sozinho a grande pedra da boca do poço para dar água às ovelhas de Raquel (aparência canônica, com cajado de pastora e sorriso encantado).",
+        "ref": "Gn 29.1–12 · ONBV",
+        "caption": "Quando vi Raquel chegando com as ovelhas do meu tio Labão, rolei sozinho a pedra pesada do poço e chorei de emoção ao me apresentar como seu parente."
+      },
+      {
+        "id": "st-gn29-2",
+        "characterId": "jaco",
+        "time": "Manhã após as núpcias · O engano",
+        "image": "assets/media/gn_29/gn29_engano_labao_post.jpg",
+        "mediaHint": "Pátio ensolarado de Harã pela manhã: Jacó (aparência canônica, perplexo e indignado) confrontando Labão (aparência canônica, sereno e astuto), enquanto Lia observa de longe com expressão ferida.",
+        "ref": "Gn 29.21–30 · ONBV",
+        "caption": "Trabalhei sete anos por Raquel — e quando amanheceu após a festa, era Lia! O enganador provou do próprio remédio."
+      },
+      {
+        "id": "st-gn29-3",
+        "characterId": "lia",
+        "time": "Tenda em Harã · “Desta vez louvarei”",
+        "image": "assets/media/gn_29/gn29_lia_juda_post.jpg",
+        "mediaHint": "Tenda tranquila iluminada por luz cálida: Lia (aparência canônica, serena e fortalecida) embalando o recém-nascido Judá com os três filhos pequenos por perto, olhando para o céu em gratidão.",
+        "ref": "Gn 29.31–35 · ONBV",
+        "caption": "Quando o Senhor viu que eu não era amada, abriu o meu ventre. Agora, com o nascimento de Judá, não espero mais aprovação humana: desta vez louvarei ao Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_29": [
+      {
+        "id": "post-gn29-poco-raquel",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Harã · O encontro no poço",
+        "ref": "Gn 29.1–20 · ONBV",
+        "badge": "Gênesis 29 · Parte 1/3 · Sete anos por amor",
+        "image": "assets/media/gn_29/gn29_poco_raquel_post.jpg",
+        "mediaHint": "Poço pastoral cercado por rebanhos de ovelhas em Harã: Jacó (aparência canônica) empurrando a grande pedra redonda enquanto Raquel (aparência canônica) observa admirada com o rebanho ao seu redor.",
+        "featuredCharacters": [
+          "jaco",
+          "raquel",
+          "labao"
+        ],
+        "likes": 864,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Cheguei ao poço de Harã e avistei "
+          },
+          {
+            "type": "mention",
+            "characterId": "raquel",
+            "value": "@raquel"
+          },
+          {
+            "type": "text",
+            "value": " trazendo as ovelhas de "
+          },
+          {
+            "type": "mention",
+            "characterId": "labao",
+            "value": "@labao.hara"
+          },
+          {
+            "type": "text",
+            "value": ". Rolei a pedra do poço, dei água ao seu rebanho e me apaixonei de imediato. Combinei servir meu tio por sete anos pela mão dela — e pelo imenso amor que eu sentia, esses sete anos me "
+          },
+          {
+            "type": "term",
+            "key": "seteAnosPoucosDias",
+            "value": "pareceram poucos dias"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-29-1-20",
+          "ref": "Gênesis 29.1–20",
+          "book": "gn",
+          "chapter": 29,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.29.NVI"
+        },
+        "contextNote": "Repare no espelho literário com Gênesis 24: ali o servo de Abraão chegou ao poço com dez camelos cheios de ouro; aqui Jacó chega a pé, sem nada — mas cheio de vigor e apaixonado.",
+        "comments": []
+      },
+      {
+        "id": "post-gn29-engano-labao",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Harã · A manhã da descoberta",
+        "ref": "Gn 29.21–30 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · O enganador enganado",
+        "image": "assets/media/gn_29/gn29_engano_labao_post.jpg",
+        "mediaHint": "Pátio de Harã à luz da manhã: Jacó (aparência canônica, indignado) encarando Labão (aparência canônica, impassível e astuto) após descobrir que Lia fora entregue sob o véu na noite de núpcias.",
+        "featuredCharacters": [
+          "jaco",
+          "labao",
+          "lia",
+          "raquel"
+        ],
+        "likes": 718,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No escuro da noite de núpcias, "
+          },
+          {
+            "type": "mention",
+            "characterId": "labao",
+            "value": "@labao.hara"
+          },
+          {
+            "type": "text",
+            "value": " colocou "
+          },
+          {
+            "type": "mention",
+            "characterId": "lia",
+            "value": "@lia"
+          },
+          {
+            "type": "text",
+            "value": " coberta pelo véu no lugar de "
+          },
+          {
+            "type": "mention",
+            "characterId": "raquel",
+            "value": "@raquel"
+          },
+          {
+            "type": "text",
+            "value": ". O que plantei em Berseba acabei colhendo em Harã — e acabei servindo catorze anos por duas irmãs rivais sob o mesmo teto."
+          }
+        ],
+        "verse": {
+          "id": "gn-29-21-30",
+          "ref": "Gênesis 29.21–30",
+          "book": "gn",
+          "chapter": 29,
+          "fromVerse": 21,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.29.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. A justiça poética em Gênesis é impressionante: Jacó enganou o pai sobre o primogênito usando o escuro da cegueira — e Labão engana Jacó sobre a primogênita usando o escuro da noite!",
+        "comments": [
+          {
+            "characterId": "jaco",
+            "role": "Confronto ao amanhecer (Gn 29.25)",
+            "text": "Que foi que você me fez, Labão?! Não foi por Raquel que eu trabalhei sete anos para você? Por que você me enganou dessa maneira?!",
+            "replies": [
+              {
+                "characterId": "labao",
+                "role": "A desculpa fria do costume (Gn 29.26–27)",
+                "text": "Não é costume na nossa terra dar a filha mais nova antes da primogênita. Termine a semana de festa com Lia, e então lhe daremos também Raquel — em troca de mais sete anos de serviço!"
+              },
+              {
+                "characterId": "jaco",
+                "role": "Colheita amarga (Gn 29.28–30)",
+                "text": "Eu que me passei pelo primogênito no escuro diante do meu pai cego agora fui enganado no escuro por causa de uma primogênita. Aceitei trabalhar mais sete anos para enfim ter Raquel comigo."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn29-deus-ve-lia",
+        "type": "image",
+        "characterId": "lia",
+        "time": "Harã · O olhar de Deus sobre a rejeitada",
+        "ref": "Gn 29.31–35 · ONBV",
+        "badge": "Gênesis 29 · Parte 3/3 · Rúben, Simeão, Levi e Judá",
+        "image": "assets/media/gn_29/gn29_lia_juda_post.jpg",
+        "mediaHint": "Cena afetuosa e digna: Lia (aparência canônica) com rosto sereno e luminoso segurando o bebê Judá nos braços, com os pequenos Rúben, Simeão e Levi brincando ao lado na tenda.",
+        "featuredCharacters": [
+          "lia",
+          "jaco",
+          "raquel"
+        ],
+        "likes": 896,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Dói viver ao lado de um marido que prefere outra. Mas o Senhor viu que eu não era amada e abriu o meu ventre! A cada filho — Rúben, Simeão e Levi — eu sonhava conquistar o coração de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": ". Hoje, ao dar à luz Judá, meu coração encontrou paz: "
+          },
+          {
+            "type": "term",
+            "key": "nomeJuda",
+            "value": "desta vez louvarei ao Senhor"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "gn-29-31-35",
+          "ref": "Gênesis 29.31–35",
+          "book": "gn",
+          "chapter": 29,
+          "fromVerse": 31,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.29.NVI"
+        },
+        "contextNote": "O Deus de Gênesis tem um cuidado especial pelos rejeitados — ontem Hagar, hoje Lia. Da esposa preterida nasceriam o sacerdócio (Levi) e a linhagem real do Messias (Judá).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn29-1",
+      "eraId": "gn_29",
+      "seriesTitle": "Harã · Sete Anos que Pareceram Poucos Dias",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn29-1",
+      "characterId": "jaco",
+      "videoAsset": "assets/media/gn_29/videos/gn29_poco_raquel.mp4",
+      "posterAsset": "assets/media/gn_29/gn29_poco_raquel_post.jpg",
+      "mediaHint": "Vídeo animado: luz dourada no poço de Harã quando Jacó rola a pedra e conhece Raquel — seguido do amanhecer do engano de Labão e do sorriso sereno de Lia com Judá.",
+      "durationLabel": "0:12",
+      "likes": 820,
+      "caption": "Do amor à primeira vista no poço de Harã ao engano de Labão — e o olhar terno de Deus sobre Lia.",
+      "subtitle": "“Trabalhou sete anos por Raquel, mas pareceram poucos dias pelo amor que tinha por ela.” — Gn 29.20",
+      "ref": "Gn 29.1–35 · ONBV",
+      "comments": []
+    }
+  ]
+}

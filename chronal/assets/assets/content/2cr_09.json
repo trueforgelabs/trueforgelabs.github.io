@@ -1,0 +1,119 @@
+{
+  "characters": {},
+  "terms": {
+    "nemAMetade": {
+      "word": "Não me contaram nem a metade",
+      "characterId": "rainha_saba",
+      "question": "O que mais impressionou você em Jerusalém?",
+      "characterAnswer": "Não foi o ouro. Eu tinha ouro. Foi ver que a sabedoria do rei vinha do Deus dele, e que esse Deus amava o povo a ponto de lhe dar um rei justo.",
+      "appNote": "Jesus menciona a 'rainha do Sul', que veio dos confins da terra para ouvir Salomão (Mt 12.42). Relato paralelo em 1 Rs 10.",
+      "ref": "2 Cr 9.5–8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_09",
+      "title": "A Rainha de Sabá e a Glória de Salomão",
+      "ref": "2 Cr 9.1–31",
+      "state": "playable",
+      "description": "A rainha de Sabá vem a Jerusalém com uma grande comitiva para provar Salomão com perguntas difíceis. Ela vê a sabedoria do rei, o palácio, os servos e os holocaustos, e fica sem fôlego. Ela louva o Senhor e troca presentes com Salomão. O livro descreve a riqueza do reino, e Salomão morre depois de quarenta anos.",
+      "avatars": [
+        "rainha_saba",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_09": [
+      {
+        "id": "st-2cr09-1",
+        "characterId": "rainha_saba",
+        "time": "Palácio de Salomão · Visita de Sabá",
+        "image": "assets/media/2cr_09/2cr09_rainha_de_saba_post.jpg",
+        "mediaHint": "A rainha de Sabá diante do trono de marfim e ouro de Salomão, com seis degraus guardados por leões, e camelos carregados de especiarias no pátio.",
+        "ref": "2 Cr 9.1–31 · ONBV",
+        "caption": "Eu tinha ouvido falar da fama de Salomão. Vim com camelos carregados de perfumes, ouro e pedras preciosas, para ver se era verdade."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_09": [
+      {
+        "id": "post-2cr09-rainha-de-saba",
+        "type": "image",
+        "characterId": "rainha_saba",
+        "time": "Palácio de Salomão · Visita de Sabá",
+        "ref": "2 Cr 9.1–31 · ONBV",
+        "badge": "2 Crônicas 9 · Jerusalém · Nem a Metade me Contaram",
+        "image": "assets/media/2cr_09/2cr09_rainha_de_saba_post.jpg",
+        "mediaHint": "A rainha de Sabá diante do trono de marfim e ouro de Salomão, com seis degraus guardados por leões, e camelos carregados de especiarias no pátio.",
+        "featuredCharacters": [
+          "rainha_saba",
+          "salomao"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fiz a "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": " todas as perguntas que estavam no meu coração, e ele respondeu a todas. Quando vi o palácio, a mesa, os servos e a escadaria até o templo, fiquei sem fôlego. "
+          },
+          {
+            "type": "term",
+            "key": "nemAMetade",
+            "value": "Não me contaram nem a metade"
+          },
+          {
+            "type": "text",
+            "value": "! Bendito seja o Senhor, o seu Deus! Como ele ama Israel!"
+          }
+        ],
+        "verse": {
+          "id": "2cr-09-1-31",
+          "ref": "2 Crônicas 9.1–31",
+          "book": "2cr",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.9.NVI"
+        },
+        "contextNote": "Salomão reina quarenta anos sobre todo Israel e é sepultado na Cidade de Davi; Roboão reina em seu lugar (2 Cr 9.30–31).",
+        "comments": [
+          {
+            "characterId": "salomao",
+            "role": "Rei de Israel",
+            "text": "Dei à rainha de Sabá tudo o que ela desejou e pediu."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr09-1",
+      "eraId": "2cr_09",
+      "seriesTitle": "2 Crônicas · O Templo de Salomão",
+      "nextLabel": "Ir para 2 Cr 10",
+      "nextReelId": "reel-2cr10-1",
+      "characterId": "rainha_saba",
+      "videoAsset": "assets/media/2cr_09/videos/2cr09_rainha_de_saba_reel.mp4",
+      "posterAsset": "assets/media/2cr_09/2cr09_rainha_de_saba_post.jpg",
+      "mediaHint": "A rainha de Sabá diante do trono de marfim e ouro de Salomão, com seis degraus guardados por leões, e camelos carregados de especiarias no pátio.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Vim ver com os meus olhos, e não me contaram nem a metade.",
+      "subtitle": "“Como ele ama Israel” — 2 Cr 9.8",
+      "ref": "2 Cr 9.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

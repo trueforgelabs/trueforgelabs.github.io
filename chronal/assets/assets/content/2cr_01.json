@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "sabedoriaEConhecimento": {
+      "word": "sabedoria e conhecimento",
+      "characterId": "salomao",
+      "question": "Por que o seu pedido agradou tanto a Deus?",
+      "characterAnswer": "Porque eu não pensei em mim, mas no povo que ele me confiou. Quem governa precisa saber julgar, e isso só vem dele. O Senhor gosta de dar a quem pede para servir.",
+      "appNote": "O altar de bronze foi feito por Bezalel no deserto (Êx 38.1–2; 2 Cr 1.5). Relato paralelo em 1 Rs 3.4–15.",
+      "ref": "2 Cr 1.7–12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_01",
+      "title": "Sabedoria e Conhecimento",
+      "ref": "2 Cr 1.1–17",
+      "state": "playable",
+      "description": "Salomão se firma no reino e vai com toda a assembleia ao altar de bronze em Gibeom, diante do Tabernáculo. Naquela noite, Deus lhe aparece: peça o que quiser. Salomão pede sabedoria e conhecimento para governar o povo, e Deus lhe dá isso e também riquezas e honra. Salomão junta carros e cavalos, e prata e ouro se tornam comuns em Jerusalém.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_01": [
+      {
+        "id": "st-2cr01-1",
+        "characterId": "salomao",
+        "time": "Altar de Bronze · Gibeom",
+        "image": "assets/media/2cr_01/2cr01_sabedoria_em_gibeom_post.jpg",
+        "mediaHint": "O jovem rei Salomão ajoelhado à noite diante do altar de bronze de Gibeom, com mil ofertas queimando e uma luz suave descendo do céu sobre ele.",
+        "ref": "2 Cr 1.1–17 · ONBV",
+        "caption": "Ofereci mil sacrifícios no altar de bronze que Bezalel tinha feito. Naquela noite, Deus me apareceu: peça o que quiser."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_01": [
+      {
+        "id": "post-2cr01-sabedoria-em-gibeom",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Altar de Bronze · Gibeom",
+        "ref": "2 Cr 1.1–17 · ONBV",
+        "badge": "2 Crônicas 1 · Gibeom · O Pedido de Salomão",
+        "image": "assets/media/2cr_01/2cr01_sabedoria_em_gibeom_post.jpg",
+        "mediaHint": "O jovem rei Salomão ajoelhado à noite diante do altar de bronze de Gibeom, com mil ofertas queimando e uma luz suave descendo do céu sobre ele.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pedi ao Senhor "
+          },
+          {
+            "type": "term",
+            "key": "sabedoriaEConhecimento",
+            "value": "sabedoria e conhecimento"
+          },
+          {
+            "type": "text",
+            "value": " para governar este povo. Quem pode, sozinho, dirigir uma nação tão grande? Deus me respondeu: você não pediu riqueza, honra nem vida longa. Por isso darei sabedoria e também o que você não pediu."
+          }
+        ],
+        "verse": {
+          "id": "2cr-01-1-17",
+          "ref": "2 Crônicas 1.1–17",
+          "book": "2cr",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.1.NVI"
+        },
+        "contextNote": "O Tabernáculo de Moisés estava em Gibeom, e a arca já estava em Jerusalém, na tenda que Davi preparou (2 Cr 1.3–4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr01-1",
+      "eraId": "2cr_01",
+      "seriesTitle": "2 Crônicas · O Templo de Salomão",
+      "nextLabel": "Ir para 2 Cr 2",
+      "nextReelId": "reel-2cr02-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/2cr_01/videos/2cr01_sabedoria_em_gibeom_reel.mp4",
+      "posterAsset": "assets/media/2cr_01/2cr01_sabedoria_em_gibeom_post.jpg",
+      "mediaHint": "O jovem rei Salomão ajoelhado à noite diante do altar de bronze de Gibeom, com mil ofertas queimando e uma luz suave descendo do céu sobre ele.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Pedi sabedoria para governar, e Deus me deu também o que eu não pedi.",
+      "subtitle": "“Peço que o Senhor me dê sabedoria e conhecimento” — 2 Cr 1.10",
+      "ref": "2 Cr 1.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "characters": {
+    "asafe": {
+      "id": "asafe",
+      "name": "Asafe",
+      "handle": "@asafe.cantor",
+      "avatar": "assets/characters/asafe/avatar.jpg",
+      "sheetAsset": "assets/characters/asafe/sheet.jpg",
+      "status": "Deem graças ao Senhor",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1cr_06",
+      "bio": "Levita, filho de Berequias. Fico à direita de Hemã, o cantor. O rei Davi me encarregou de tocar os címbalos e cantar hinos de ações de graças diante da arca do Senhor.",
+      "lineage": "Tribo de Levi · Família de Gérson"
+    },
+    "berequias_asafe": {
+      "id": "berequias_asafe",
+      "name": "Berequias",
+      "handle": "@berequias.levi",
+      "avatar": "assets/characters/berequias_asafe/avatar.jpg",
+      "sheetAsset": "assets/characters/berequias_asafe/sheet.jpg",
+      "status": "Pai de Asafe · 1 Cr 6",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1cr_06",
+      "bio": "Levita da família de Gérson e pai de Asafe, o líder de louvor e salmista designado por Davi.",
+      "lineage": "Pai de Asafe · Família de Gérson · Tribo de Levi (1 Cr 6.39; 15.17)"
+    }
+  },
+  "terms": {
+    "cantoresDoTabernaculo": {
+      "word": "Ministramos com cânticos diante do Tabernáculo",
+      "characterId": "asafe",
+      "question": "Por que os cantores aparecem na genealogia dos sacerdotes?",
+      "characterAnswer": "Porque cantar diante do Senhor também é serviço sagrado. O rei Davi organizou o louvor com o mesmo cuidado com que se organizavam os sacrifícios.",
+      "appNote": "Doze salmos levam o nome de Asafe (Sl 50; 73–83). Hemã é ligado ao Sl 88 e Etã ao Sl 89. As cidades levíticas cumprem Nm 35 e Js 21.",
+      "ref": "1 Cr 6.31–48 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_06",
+      "title": "Os Cantores da Casa do Senhor",
+      "ref": "1 Cr 6.1–81",
+      "state": "playable",
+      "description": "A tribo de Levi: a linhagem dos sumos sacerdotes de Arão até o exílio, as famílias de Gérson, Coate e Merari e os cantores que Davi nomeou: Hemã, Asafe e Etã. Os filhos de Arão oferecem os sacrifícios, e os levitas recebem cidades em todas as tribos.",
+      "avatars": [
+        "asafe",
+        "levi",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_06": [
+      {
+        "id": "st-1cr06-1",
+        "characterId": "asafe",
+        "time": "Diante do Tabernáculo · Grupos de Cantores",
+        "image": "assets/media/1cr_06/1cr06_cantores_de_levi_post.jpg",
+        "mediaHint": "Três grupos de levitas de roupas brancas cantando diante do tabernáculo, com Hemã ao centro, Asafe à direita e Etã à esquerda, segurando címbalos, harpas e liras.",
+        "ref": "1 Cr 6.1–81 · ONBV",
+        "caption": "Depois que a arca encontrou o seu lugar, Davi nomeou os dirigentes do canto. Eu fiquei à direita de Hemã."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_06": [
+      {
+        "id": "post-1cr06-cantores-de-levi",
+        "type": "image",
+        "characterId": "asafe",
+        "time": "Diante do Tabernáculo · Grupos de Cantores",
+        "ref": "1 Cr 6.1–81 · ONBV",
+        "badge": "1 Crônicas 6 · Levi · Ministério do Louvor",
+        "image": "assets/media/1cr_06/1cr06_cantores_de_levi_post.jpg",
+        "mediaHint": "Três grupos de levitas de roupas brancas cantando diante do tabernáculo, com Hemã ao centro, Asafe à direita e Etã à esquerda, segurando címbalos, harpas e liras.",
+        "featuredCharacters": [
+          "asafe",
+          "arao"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Somos levitas, filhos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "levi",
+            "value": "@levi"
+          },
+          {
+            "type": "text",
+            "value": ". Os filhos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " oferecem os sacrifícios no altar; nós cantamos. Hemã, neto do profeta Samuel, fica no centro; eu, à direita dele; Etã, à esquerda. "
+          },
+          {
+            "type": "term",
+            "key": "cantoresDoTabernaculo",
+            "value": "Ministramos com cânticos diante do Tabernáculo"
+          },
+          {
+            "type": "text",
+            "value": ", e depois no templo que Salomão construiu."
+          }
+        ],
+        "verse": {
+          "id": "1cr-06-1-81",
+          "ref": "1 Crônicas 6.1–81",
+          "book": "1cr",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 81,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.6.NVI"
+        },
+        "contextNote": "Só os descendentes de Arão podiam oferecer sacrifícios e queimar incenso; os outros levitas cuidavam do serviço do Tabernáculo (1 Cr 6.48–49).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr06-1",
+      "eraId": "1cr_06",
+      "seriesTitle": "1 Crônicas · As Genealogias",
+      "nextLabel": "Ir para 1 Cr 7",
+      "nextReelId": "reel-1cr07-1",
+      "characterId": "asafe",
+      "videoAsset": "assets/media/1cr_06/videos/1cr06_cantores_de_levi_reel.mp4",
+      "posterAsset": "assets/media/1cr_06/1cr06_cantores_de_levi_post.jpg",
+      "mediaHint": "Três grupos de levitas de roupas brancas cantando diante do tabernáculo, com Hemã ao centro, Asafe à direita e Etã à esquerda, segurando címbalos, harpas e liras.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Os filhos de Arão ofereciam sacrifícios; nós cantávamos diante do Senhor.",
+      "subtitle": "“Davi nomeou os dirigentes do canto” — 1 Cr 6.31",
+      "ref": "1 Cr 6.1–81 · ONBV",
+      "comments": []
+    }
+  ]
+}

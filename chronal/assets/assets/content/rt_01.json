@@ -1,0 +1,196 @@
+{
+  "characters": {
+    "noemi": {
+      "id": "noemi",
+      "name": "Noemi",
+      "handle": "@noemi.belem",
+      "avatar": "assets/characters/noemi/avatar.jpg",
+      "sheetAsset": "assets/characters/noemi/sheet.jpg",
+      "status": "De mãos vazias a avó de Obede",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "rt_01",
+      "bio": "Efrateia de Belém de Judá. Saí cheia para Moabe com meu marido e meus dois filhos e voltei viúva, de mãos vazias, pedindo que me chamassem de Mara — até ver o Senhor me dar de novo um menino no colo.",
+      "lineage": "Belém de Judá · Viúva de Elimeleque"
+    },
+    "elimeleque": {
+      "id": "elimeleque",
+      "name": "Elimeleque",
+      "handle": "@elimeleque",
+      "avatar": "assets/characters/elimeleque/avatar.jpg",
+      "sheetAsset": "assets/characters/elimeleque/sheet.jpg",
+      "status": "Partiu de Belém em tempo de fome",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "rt_01",
+      "bio": "Efrateu de Belém de Judá. Quando a fome chegou no tempo dos juízes, levei minha mulher Noemi e nossos filhos Malom e Quiliom para os campos de Moabe — e lá terminei os meus dias.",
+      "lineage": "Belém de Judá · Marido de Noemi"
+    },
+    "rute": {
+      "id": "rute",
+      "name": "Rute",
+      "handle": "@rute.moabita",
+      "avatar": "assets/characters/rute/avatar.jpg",
+      "sheetAsset": "assets/characters/rute/sheet.jpg",
+      "status": "Seu povo será o meu povo",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "rt_01",
+      "bio": "Moabita, viúva de Malom. Deixei pai, mãe e a terra onde nasci para seguir minha sogra Noemi até Belém. Recolhi espigas atrás dos ceifeiros nos campos de Boaz e encontrei abrigo sob as asas do Deus de Israel.",
+      "lineage": "Moabe · Viúva de Malom · Nora de Noemi"
+    },
+    "orfa": {
+      "id": "orfa",
+      "name": "Orfa",
+      "handle": "@orfa.moabita",
+      "avatar": "assets/characters/orfa/avatar.jpg",
+      "sheetAsset": "assets/characters/orfa/sheet.jpg",
+      "status": "Voltou para a casa de sua mãe",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "rt_01",
+      "bio": "Moabita, viúva de Quiliom. Chorei abraçada à minha sogra na estrada para Judá, mas beijei Noemi e voltei para o meu povo e para a casa da minha família.",
+      "lineage": "Moabe · Viúva de Quiliom"
+    }
+  },
+  "terms": {
+    "seuPovoMeuPovo": {
+      "word": "O seu povo será o meu povo e o seu Deus será o meu Deus!",
+      "characterId": "rute",
+      "question": "Por que deixar Moabe e seguir uma sogra viúva para uma terra estrangeira?",
+      "characterAnswer": "Porque eu vi em Noemi um Deus que eu não conhecia em Moabe. Ela tinha perdido tudo e ainda falava do Senhor! Não era só ela que eu seguia — eu escolhi o povo dela e o Deus dela, até a morte.",
+      "appNote": "A declaração de Rute (Rt 1.16–17) é um juramento formal invocando o nome do Senhor. Moabe descendia de Ló (Gn 19.37) e era um povo historicamente hostil a Israel (Dt 23.3).",
+      "ref": "Rt 1.16–17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rt_01",
+      "title": "Seu Povo Será o Meu Povo",
+      "ref": "Rt 1.1–22",
+      "state": "playable",
+      "description": "No tempo dos juízes, a fome leva Elimeleque, Noemi e seus filhos a Moabe. Os três homens morrem. Noemi decide voltar a Belém; Orfa se despede, mas Rute se apega à sogra: o seu povo será o meu povo e o seu Deus será o meu Deus. Chegam a Belém no início da colheita da cevada.",
+      "avatars": [
+        "noemi",
+        "rute",
+        "orfa",
+        "elimeleque"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rt_01": [
+      {
+        "id": "st-rt01-1",
+        "characterId": "rute",
+        "time": "Estrada de Moabe para Judá",
+        "image": "assets/media/rt_01/rt01_estrada_moabe_post.jpg",
+        "mediaHint": "Rute abraçada a Noemi numa estrada poeirenta entre as colinas de Moabe e de Judá, enquanto Orfa, ao fundo, se afasta olhando para trás ao pôr do sol.",
+        "ref": "Rt 1.1–22 · ONBV",
+        "caption": "Na estrada para Judá, minha sogra pediu que voltássemos para a casa de nossas mães. Orfa a beijou e voltou. Eu não consegui soltar a mão de Noemi."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rt_01": [
+      {
+        "id": "post-rt01-estrada-moabe",
+        "type": "image",
+        "characterId": "rute",
+        "time": "Estrada de Moabe para Judá",
+        "ref": "Rt 1.1–22 · ONBV",
+        "badge": "Rute 1 · Lealdade na Estrada · Rumo a Belém",
+        "image": "assets/media/rt_01/rt01_estrada_moabe_post.jpg",
+        "mediaHint": "Rute abraçada a Noemi numa estrada poeirenta entre as colinas de Moabe e de Judá, enquanto Orfa, ao fundo, se afasta olhando para trás ao pôr do sol.",
+        "featuredCharacters": [
+          "rute",
+          "noemi",
+          "orfa"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Noemi insistiu para que eu voltasse como "
+          },
+          {
+            "type": "mention",
+            "characterId": "orfa",
+            "value": "@orfa.moabita"
+          },
+          {
+            "type": "text",
+            "value": " voltou. Mas respondi a "
+          },
+          {
+            "type": "mention",
+            "characterId": "noemi",
+            "value": "@noemi.belem"
+          },
+          {
+            "type": "text",
+            "value": ": aonde a senhora for, eu irei; onde morrer, ali quero ser enterrada. "
+          },
+          {
+            "type": "term",
+            "key": "seuPovoMeuPovo",
+            "value": "O seu povo será o meu povo e o seu Deus será o meu Deus!"
+          },
+          {
+            "type": "text",
+            "value": " Chegamos a Belém juntas, bem quando começava a colheita da cevada."
+          }
+        ],
+        "verse": {
+          "id": "rt-01-1-22",
+          "ref": "Rute 1.1–22",
+          "book": "rt",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.1.NVI"
+        },
+        "contextNote": "Rute se passa 'quando Israel era dirigido pelos juízes' (Rt 1.1): num tempo em que cada um fazia o que achava certo (Jz 21.25), uma estrangeira mostra a lealdade (hesed) que faltava a Israel.",
+        "comments": [
+          {
+            "characterId": "noemi",
+            "role": "Voltando a Belém",
+            "text": "Não me chamem Noemi, me chamem Mara. Saí daqui cheia, e o Senhor me trouxe de volta de mãos vazias.",
+            "replies": [
+              {
+                "characterId": "rute",
+                "role": "Nora moabita",
+                "text": "Vazias não, minha sogra. Eu estou aqui com a senhora."
+              }
+            ]
+          },
+          {
+            "characterId": "orfa",
+            "role": "Viúva de Quiliom",
+            "text": "Chorei muito ao me despedir. Voltei para a casa da minha mãe, mas guardo no coração a bondade de Noemi."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rt01-1",
+      "eraId": "rt_01",
+      "seriesTitle": "Rute · De Moabe a Belém",
+      "nextLabel": "Ir para Rt 2",
+      "nextReelId": "reel-rt02-1",
+      "characterId": "rute",
+      "videoAsset": "assets/media/rt_01/videos/rt01_estrada_moabe_reel.mp4",
+      "posterAsset": "assets/media/rt_01/rt01_estrada_moabe_post.jpg",
+      "mediaHint": "Rute abraçada a Noemi numa estrada poeirenta entre as colinas de Moabe e de Judá, enquanto Orfa, ao fundo, se afasta olhando para trás ao pôr do sol.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu deixei Moabe para trás. Aonde Noemi for, eu irei.",
+      "subtitle": "“O seu povo será o meu povo e o seu Deus será o meu Deus!” — Rt 1.16",
+      "ref": "Rt 1.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

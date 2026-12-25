@@ -1,0 +1,106 @@
+{
+  "characters": {},
+  "terms": {
+    "torceAJustica": {
+      "word": "Você acha que Deus torce a justiça?",
+      "characterId": "bildade",
+      "question": "Você realmente disse que os filhos de Jó morreram por causa do pecado deles?",
+      "characterAnswer": "Eu disse. Para mim, a regra era simples: Deus abençoa o justo e castiga o perverso. Eu não conseguia imaginar outra explicação para a morte deles.",
+      "appNote": "Bildade é o mais duro dos amigos. A frase sobre os filhos de Jó (Jó 8.4) é cruel, e o prólogo mostra que o sofrimento de Jó não era castigo (1.8; 2.3).",
+      "ref": "Jó 8.3–7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_08",
+      "title": "Deus Torce a Justiça?",
+      "ref": "Jó 8.1–22",
+      "state": "playable",
+      "description": "Bildade, de Suá, responde com dureza: as palavras de Jó são vento. Deus não torce a justiça; se os filhos de Jó pecaram, receberam o castigo. Se Jó buscar a Deus, será restaurado. Ele apela à sabedoria dos antigos: o junco não cresce sem água.",
+      "avatars": [
+        "bildade",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_08": [
+      {
+        "id": "st-jo08-1",
+        "characterId": "bildade",
+        "time": "Primeira Rodada · Bildade Fala",
+        "image": "assets/media/jo_08/jo08_deus_torce_a_justica_post.jpg",
+        "mediaHint": "Bildade de pé, com um rolo antigo nas mãos, falando com firmeza a Jó, enquanto ao fundo juncos secam num pântano sem água.",
+        "ref": "Jó 8.1–22 · ONBV",
+        "caption": "Até quando você vai falar assim, Jó? Para mim, as suas palavras são como um vento forte."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_08": [
+      {
+        "id": "post-jo08-deus-torce-a-justica",
+        "type": "image",
+        "characterId": "bildade",
+        "time": "Primeira Rodada · Bildade Fala",
+        "ref": "Jó 8.1–22 · ONBV",
+        "badge": "Jó 8 · Suá · O Primeiro Discurso",
+        "image": "assets/media/jo_08/jo08_deus_torce_a_justica_post.jpg",
+        "mediaHint": "Bildade de pé, com um rolo antigo nas mãos, falando com firmeza a Jó, enquanto ao fundo juncos secam num pântano sem água.",
+        "featuredCharacters": [
+          "bildade",
+          "jo"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "torceAJustica",
+            "value": "Você acha que Deus torce a justiça?"
+          },
+          {
+            "type": "text",
+            "value": " Se os seus filhos pecaram, ele os entregou ao castigo. Mas se você buscar o Todo-poderoso, ele o restaurará. Pergunte às gerações antigas: o junco cresce sem água? Eu lhe digo: assim é o caminho dos que se esquecem de Deus."
+          }
+        ],
+        "verse": {
+          "id": "jo-08-1-22",
+          "ref": "Jó 8.1–22",
+          "book": "jo",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.8.NVI"
+        },
+        "contextNote": "Bildade promete que o futuro de Jó será maior que o passado (Jó 8.7), o que de fato acontece no fim (42.12), mas por motivos que ele não imaginava.",
+        "comments": [
+          {
+            "characterId": "jo",
+            "role": "Morador de Uz",
+            "text": "Eu sei disso muito bem. Mas pode um mortal ser considerado justo diante de Deus?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo08-1",
+      "eraId": "jo_08",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 9",
+      "nextReelId": "reel-jo09-1",
+      "characterId": "bildade",
+      "videoAsset": "assets/media/jo_08/videos/jo08_deus_torce_a_justica_reel.mp4",
+      "posterAsset": "assets/media/jo_08/jo08_deus_torce_a_justica_post.jpg",
+      "mediaHint": "Bildade de pé, com um rolo antigo nas mãos, falando com firmeza a Jó, enquanto ao fundo juncos secam num pântano sem água.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Eu disse a Jó: Deus não torce a justiça. Se você sofre, há um motivo.",
+      "subtitle": "“Você acha que Deus torce a justiça?” — Jó 8.3",
+      "ref": "Jó 8.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "homemDePaz": {
+      "word": "um homem de paz",
+      "characterId": "davi",
+      "question": "Por que o templo tinha de ser construído por um homem de paz?",
+      "characterAnswer": "Porque a casa do Senhor é um lugar de descanso e de paz. Eu lutei as guerras para que o reino tivesse descanso. Salomão, cujo nome lembra 'paz', colheria esse descanso e construiria a casa.",
+      "appNote": "O nome Salomão (Shelomoh) se parece com shalom, 'paz' (1 Cr 22.9). Davi deixa toneladas de ouro e prata reunidas para a obra (22.14).",
+      "ref": "1 Cr 22.6–10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_22",
+      "title": "Um Homem de Paz",
+      "ref": "1 Cr 22.1–19",
+      "state": "playable",
+      "description": "Davi reúne estrangeiros para cortar pedras e junta ferro, bronze e cedro em quantidade incalculável. Ele explica a Salomão que não pôde construir o templo por ter derramado muito sangue; o filho será um homem de paz. Davi o encarrega de construir e ordena aos líderes que o ajudem.",
+      "avatars": [
+        "davi",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_22": [
+      {
+        "id": "st-1cr22-1",
+        "characterId": "davi",
+        "time": "Jerusalém · Os Preparativos do Templo",
+        "image": "assets/media/1cr_22/1cr22_homem_de_paz_post.jpg",
+        "mediaHint": "Davi idoso mostrando ao jovem Salomão pilhas de pedras talhadas, toras de cedro, barras de ferro e bronze, enquanto pedreiros trabalham num canteiro de obras.",
+        "ref": "1 Cr 22.1–19 · ONBV",
+        "caption": "Meu filho Salomão ainda é jovem e sem experiência. O templo do Senhor precisa ser maravilhoso, famoso no mundo todo. Vou deixar tudo preparado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_22": [
+      {
+        "id": "post-1cr22-homem-de-paz",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Jerusalém · Os Preparativos do Templo",
+        "ref": "1 Cr 22.1–19 · ONBV",
+        "badge": "1 Crônicas 22 · Jerusalém · O Templo Preparado",
+        "image": "assets/media/1cr_22/1cr22_homem_de_paz_post.jpg",
+        "mediaHint": "Davi idoso mostrando ao jovem Salomão pilhas de pedras talhadas, toras de cedro, barras de ferro e bronze, enquanto pedreiros trabalham num canteiro de obras.",
+        "featuredCharacters": [
+          "davi",
+          "salomao"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Meu filho, eu queria construir uma casa para o nome do Senhor. Mas ele me disse: você derramou muito sangue. Ele me prometeu um filho que será "
+          },
+          {
+            "type": "term",
+            "key": "homemDePaz",
+            "value": "um homem de paz"
+          },
+          {
+            "type": "text",
+            "value": ". Agora, Salomão, seja forte e corajoso! Não tenha medo nem desanime. Levante-se e comece o trabalho!"
+          }
+        ],
+        "verse": {
+          "id": "1cr-22-1-19",
+          "ref": "1 Crônicas 22.1–19",
+          "book": "1cr",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.22.NVI"
+        },
+        "contextNote": "Davi ordena que todos os líderes de Israel ajudem Salomão: busquem o Senhor de todo o coração e construam o santuário (1 Cr 22.17–19).",
+        "comments": [
+          {
+            "characterId": "salomao",
+            "role": "Filho de Davi",
+            "text": "Meu pai preparou as pedras, o cedro e o bronze. A mim cabe construir."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr22-1",
+      "eraId": "1cr_22",
+      "seriesTitle": "1 Crônicas · O Lugar do Templo",
+      "nextLabel": "Ir para 1 Cr 23",
+      "nextReelId": "reel-1cr23-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1cr_22/videos/1cr22_homem_de_paz_reel.mp4",
+      "posterAsset": "assets/media/1cr_22/1cr22_homem_de_paz_post.jpg",
+      "mediaHint": "Davi idoso mostrando ao jovem Salomão pilhas de pedras talhadas, toras de cedro, barras de ferro e bronze, enquanto pedreiros trabalham num canteiro de obras.",
+      "durationLabel": "0:36",
+      "likes": 992,
+      "caption": "Eu lutei as guerras. Meu filho, homem de paz, construirá o templo.",
+      "subtitle": "“um filho que será um homem de paz” — 1 Cr 22.9",
+      "ref": "1 Cr 22.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

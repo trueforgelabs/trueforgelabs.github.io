@@ -1,0 +1,144 @@
+{
+  "characters": {
+    "hama": {
+      "id": "hama",
+      "name": "Hamã",
+      "handle": "@hama.agagita",
+      "avatar": "assets/characters/hama/avatar.jpg",
+      "sheetAsset": "assets/characters/hama/sheet.jpg",
+      "status": "O homem mais poderoso abaixo do rei",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "et_03",
+      "bio": "Filho de Hamedata, o agagita. O rei me pôs acima de todos os oficiais, e todos se curvavam diante de mim. Só um judeu na porta do palácio se recusava.",
+      "lineage": "Filho de Hamedata · Agagita"
+    },
+    "hamedata": {
+      "id": "hamedata",
+      "name": "Hamedata",
+      "handle": "@hamedata.agag",
+      "avatar": "assets/characters/hamedata/avatar.jpg",
+      "sheetAsset": "assets/characters/hamedata/sheet.jpg",
+      "status": "Pai de Hamã · Et 3",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "et_03",
+      "bio": "Agagita e pai de Hamã, o oficial persa que tramou a destruição dos judeus nos dias de Ester.",
+      "lineage": "Pai de Hamã · Agagita (Et 3.1, 10)"
+    }
+  },
+  "terms": {
+    "pur": {
+      "word": "o pur, a sorte,",
+      "characterId": "hama",
+      "question": "Por que você deixou a sorte decidir a data?",
+      "characterAnswer": "Eu queria o dia mais favorável. Os dados caíram quase um ano depois. Achei que o tempo jogava a meu favor. Não imaginei quanto podia acontecer em onze meses.",
+      "appNote": "Hamã é chamado de agagita, ligando-o a Agague, rei amalequita poupado por Saul (1 Sm 15.8–9); Mordecai descende da família de Quis, pai de Saul (Et 2.5). Da palavra 'pur' vem o nome da festa de Purim (9.24–26).",
+      "ref": "Et 3.5–11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "et_03",
+      "title": "Hamã Tira a Sorte",
+      "ref": "Et 3.1–15",
+      "state": "playable",
+      "description": "Xerxes promove Hamã, o agagita, acima de todos os oficiais. Todos se curvam diante dele, menos Mordecai. Furioso, Hamã decide destruir todo o povo judeu. Ele lança o pur, a sorte, para escolher a data, e convence o rei a decretar o extermínio dos judeus em 13 de adar. As cartas são enviadas, e a cidade de Susã fica confusa.",
+      "avatars": [
+        "hama",
+        "mordecai",
+        "xerxes"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "et_03": [
+      {
+        "id": "st-et03-1",
+        "characterId": "hama",
+        "time": "Porta do Palácio · Mês de Nisã",
+        "image": "assets/media/et_03/et03_sorte_de_hama_post.jpg",
+        "mediaHint": "Hamã, vestido com roupas luxuosas, passando pela porta do palácio entre oficiais curvados, enquanto Mordecai permanece de pé olhando para frente.",
+        "ref": "Et 3.1–15 · ONBV",
+        "caption": "Todos os oficiais do rei se curvavam diante de mim quando eu passava. Todos, menos um judeu chamado Mordecai."
+      }
+    ]
+  },
+  "postsByEra": {
+    "et_03": [
+      {
+        "id": "post-et03-sorte-de-hama",
+        "type": "image",
+        "characterId": "hama",
+        "time": "Porta do Palácio · Mês de Nisã",
+        "ref": "Et 3.1–15 · ONBV",
+        "badge": "Ester 3 · Susã · O Decreto contra os Judeus",
+        "image": "assets/media/et_03/et03_sorte_de_hama_post.jpg",
+        "mediaHint": "Hamã, vestido com roupas luxuosas, passando pela porta do palácio entre oficiais curvados, enquanto Mordecai permanece de pé olhando para frente.",
+        "featuredCharacters": [
+          "hama",
+          "mordecai",
+          "xerxes"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "mordecai",
+            "value": "@mordecai.susa"
+          },
+          {
+            "type": "text",
+            "value": " não se curvava nem se prostrava diante de mim. Não bastava castigar só ele: decidi acabar com todo o povo dele. Lancei "
+          },
+          {
+            "type": "term",
+            "key": "pur",
+            "value": "o pur, a sorte,"
+          },
+          {
+            "type": "text",
+            "value": " para escolher o dia: saiu o décimo terceiro dia de adar. Disse ao rei que um povo espalhado não obedecia às suas leis, e ele me deu o seu anel."
+          }
+        ],
+        "verse": {
+          "id": "et-03-1-15",
+          "ref": "Ester 3.1–15",
+          "book": "et",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EST.3.NVI"
+        },
+        "contextNote": "O rei e Hamã se sentaram para beber, mas a cidade de Susã ficou confusa (Et 3.15).",
+        "comments": [
+          {
+            "characterId": "xerxes",
+            "role": "Rei da Pérsia",
+            "text": "Guarde a prata, mas continue com o seu plano e faça com esse povo o que bem quiser."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-et03-1",
+      "eraId": "et_03",
+      "seriesTitle": "Ester · O Decreto",
+      "nextLabel": "Ir para Et 4",
+      "nextReelId": "reel-et04-1",
+      "characterId": "hama",
+      "videoAsset": "assets/media/et_03/videos/et03_sorte_de_hama_reel.mp4",
+      "posterAsset": "assets/media/et_03/et03_sorte_de_hama_post.jpg",
+      "mediaHint": "Hamã, vestido com roupas luxuosas, passando pela porta do palácio entre oficiais curvados, enquanto Mordecai permanece de pé olhando para frente.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Um judeu não se curvou diante de mim. Então decidi acabar com todo o povo dele.",
+      "subtitle": "“Mordecai não se curvava nem se prostrava diante dele” — Et 3.5",
+      "ref": "Et 3.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

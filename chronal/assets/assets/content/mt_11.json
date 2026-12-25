@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "mateus11": {
+      "word": "O Senhor é realmente aquele que nós estamos esperando, ou devemos continuar esperando algum outro?",
+      "characterId": "joao_batista",
+      "question": "João duvidou?",
+      "characterAnswer": "Eu estava preso e esperava outro tipo de Messias. Mandei perguntar com honestidade. Ele não me repreendeu: me mostrou as obras que os profetas tinham anunciado.",
+      "appNote": "A resposta de Jesus ecoa Is 35.5–6 e 61.1. Corazim, Betsaida e Cafarnaum, as cidades repreendidas, ficavam à beira do mar da Galileia.",
+      "ref": "Mt 11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_11",
+      "title": "Venham a Mim",
+      "ref": "Mt 11.1–30",
+      "state": "playable",
+      "description": "João Batista, na prisão, manda perguntar a Jesus se ele é aquele que havia de vir. Jesus responde: cegos veem, coxos andam, mortos ressuscitam e os pobres ouvem as boas-novas. Ele diz que, entre os nascidos de mulher, ninguém foi maior que João. Lamenta as cidades que viram milagres e não se arrependeram. Depois convida: venham a mim, todos os cansados, e eu darei descanso.",
+      "avatars": [
+        "joao_batista",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_11": [
+      {
+        "id": "st-mt11-1",
+        "characterId": "joao_batista",
+        "time": "Na Prisão de Herodes",
+        "image": "assets/media/mt_11/mt11_mateus_11_post.jpg",
+        "mediaHint": "Um prisioneiro magro numa cela escura, ouvindo atento dois discípulos que voltam com notícias.",
+        "ref": "Mt 11.1–30 · ONBV",
+        "caption": "Eu perguntei da prisão se ele era mesmo o esperado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_11": [
+      {
+        "id": "post-mt11-mateus-11",
+        "type": "image",
+        "characterId": "joao_batista",
+        "time": "Na Prisão de Herodes",
+        "ref": "Mt 11.1–30 · ONBV",
+        "badge": "Mateus 11 · Prisão · A Dúvida de João",
+        "image": "assets/media/mt_11/mt11_mateus_11_post.jpg",
+        "mediaHint": "Um prisioneiro magro numa cela escura, ouvindo atento dois discípulos que voltam com notícias.",
+        "featuredCharacters": [
+          "joao_batista"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na prisão, eu mandei perguntar: "
+          },
+          {
+            "type": "term",
+            "key": "mateus11",
+            "value": "O Senhor é realmente aquele que nós estamos esperando, ou devemos continuar esperando algum outro?"
+          },
+          {
+            "type": "text",
+            "value": " A resposta foram cegos vendo e pobres ouvindo boas-novas."
+          }
+        ],
+        "verse": {
+          "id": "mt-11-1-30",
+          "ref": "Mateus 11.1–30",
+          "book": "mt",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.11.NVI"
+        },
+        "contextNote": "11.28–30 é um dos convites mais conhecidos dos Evangelhos.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt11-1",
+      "eraId": "mt_11",
+      "seriesTitle": "Mateus · O Reino na Galileia",
+      "nextLabel": "Ir para Mt 12",
+      "nextReelId": "reel-mt12-1",
+      "characterId": "joao_batista",
+      "videoAsset": "assets/media/mt_11/videos/mt11_mateus_11_reel.mp4",
+      "posterAsset": "assets/media/mt_11/mt11_mateus_11_post.jpg",
+      "mediaHint": "Um prisioneiro magro numa cela escura, ouvindo atento dois discípulos que voltam com notícias.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Eu mandei perguntar da prisão, e ele me respondeu com as suas obras.",
+      "subtitle": "“Venham a mim, todos vocês que estão cansados e sobrecarregados, e eu lhes darei descanso” — Mt 11.28",
+      "ref": "Mt 11.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

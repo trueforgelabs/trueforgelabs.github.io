@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo4": {
+      "word": "meu coração está em perfeita paz",
+      "characterId": "davi",
+      "question": "De onde vinha essa paz?",
+      "characterAnswer": "Não das circunstâncias. Eu tinha inimigos e preocupações. A minha paz vinha de saber que o Senhor me guardava enquanto eu dormia.",
+      "appNote": "Os Sl 3 e 4 formam um par: um cântico da manhã (3.5) e outro da noite (4.8). Paulo ecoa 4.4 em Ef 4.26: 'Quando estiverem irados, não pequem'.",
+      "ref": "Sl 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_04",
+      "title": "Um Sono Tranquilo",
+      "ref": "Sl 4.1–8",
+      "state": "playable",
+      "description": "Davi pede que Deus responda à sua oração e repreende os que amam a mentira. Muitos perguntam quem lhes fará ver o bem, mas Davi tem no coração uma alegria maior que a das colheitas fartas. Ele se deita e dorme em paz.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_04": [
+      {
+        "id": "st-sl04-1",
+        "characterId": "davi",
+        "time": "Uma Oração da Noite",
+        "image": "assets/media/sl_04/sl04_salmo_4_post.jpg",
+        "mediaHint": "Davi deitado numa cama simples à luz de uma lamparina, de olhos fechados e rosto sereno, com uma harpa encostada na parede.",
+        "ref": "Sl 4.1–8 · ONBV",
+        "caption": "Quando eu clamei, o Senhor me deu alívio na aflição."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_04": [
+      {
+        "id": "post-sl04-salmo-4",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Uma Oração da Noite",
+        "ref": "Sl 4.1–8 · ONBV",
+        "badge": "Salmos 4 · Salmo de Davi · A Paz da Noite",
+        "image": "assets/media/sl_04/sl04_salmo_4_post.jpg",
+        "mediaHint": "Davi deitado numa cama simples à luz de uma lamparina, de olhos fechados e rosto sereno, com uma harpa encostada na parede.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Muitos perguntam: quem nos fará ver o bem? O Senhor encheu o meu coração de mais alegria do que a de quem tem fartura de trigo e vinho. Quando vou dormir, "
+          },
+          {
+            "type": "term",
+            "key": "salmo4",
+            "value": "meu coração está em perfeita paz"
+          },
+          {
+            "type": "text",
+            "value": ", porque o Senhor me dá segurança."
+          }
+        ],
+        "verse": {
+          "id": "sl-04-1-8",
+          "ref": "Salmos 4.1–8",
+          "book": "sl",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.4.NVI"
+        },
+        "contextNote": "O título indica que o salmo era cantado com instrumentos de cordas.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl04-1",
+      "eraId": "sl_04",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 5",
+      "nextReelId": "reel-sl05-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_04/videos/sl04_salmo_4_reel.mp4",
+      "posterAsset": "assets/media/sl_04/sl04_salmo_4_post.jpg",
+      "mediaHint": "Davi deitado numa cama simples à luz de uma lamparina, de olhos fechados e rosto sereno, com uma harpa encostada na parede.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Eu me deito e durmo em paz, porque o Senhor me guarda.",
+      "subtitle": "“meu coração está em perfeita paz” — Sl 4.8",
+      "ref": "Sl 4.1–8 · ONBV",
+      "comments": []
+    }
+  ]
+}

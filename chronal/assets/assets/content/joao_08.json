@@ -1,0 +1,118 @@
+{
+  "characters": {
+    "mulher_adultera": {
+      "id": "mulher_adultera",
+      "name": "Mulher apanhada em adultério",
+      "handle": "@mulher.diante.do.templo",
+      "avatar": "assets/characters/mulher_adultera/avatar.jpg",
+      "sheetAsset": "assets/characters/mulher_adultera/sheet.jpg",
+      "status": "Ninguém me condenou",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "joao_08",
+      "bio": "Fui arrastada diante da multidão no templo para ser apedrejada. Os acusadores saíram um a um, e Jesus me disse: Eu também não a condeno. Vá embora e não peque mais.",
+      "lineage": "Jerusalém"
+    }
+  },
+  "terms": {
+    "joao8": {
+      "word": "Quem de vocês estiver sem pecado, que seja o primeiro a atirar uma pedra nela!",
+      "characterId": "mulher_adultera",
+      "question": "Jesus aprovou o pecado dela?",
+      "characterAnswer": "Não. Ele me disse para não pecar mais. Mas antes disse que não me condenava. Eu ouvi primeiro o perdão e depois o chamado para uma vida nova.",
+      "appNote": "Os manuscritos mais antigos não trazem o relato de 7.53–8.11, mas ele é conhecido desde os primeiros séculos.",
+      "ref": "Jo 8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_08",
+      "title": "Ninguém Condenou Você?",
+      "ref": "Jo 8.1–59",
+      "state": "playable",
+      "description": "No templo, mestres da lei e fariseus trazem uma mulher apanhada em adultério e perguntam se ela deve ser apedrejada. Jesus escreve no chão e diz: quem estiver sem pecado, que atire a primeira pedra. Todos saem, a começar pelos mais velhos. Ele diz a ela: eu também não a condeno; vá embora e não peque mais. Depois declara: eu sou a luz do mundo; a verdade os libertará; antes de Abraão nascer, Eu Sou. Pegam pedras, e ele sai do templo.",
+      "avatars": [
+        "mulher_adultera",
+        "jesus",
+        "abraao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_08": [
+      {
+        "id": "st-joao08-1",
+        "characterId": "mulher_adultera",
+        "time": "No Pátio do Templo",
+        "image": "assets/media/joao_08/joao08_joao_8_post.jpg",
+        "mediaHint": "Pedras caídas no chão de um pátio do templo, uma mulher de pé com a cabeça baixa e homens se afastando de costas.",
+        "ref": "Jo 8.1–59 · ONBV",
+        "caption": "Eu vi as pedras caírem no chão."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_08": [
+      {
+        "id": "post-joao08-joao-8",
+        "type": "image",
+        "characterId": "mulher_adultera",
+        "time": "No Pátio do Templo",
+        "ref": "Jo 8.1–59 · ONBV",
+        "badge": "João 8 · Templo · Os Acusadores",
+        "image": "assets/media/joao_08/joao08_joao_8_post.jpg",
+        "mediaHint": "Pedras caídas no chão de um pátio do templo, uma mulher de pé com a cabeça baixa e homens se afastando de costas.",
+        "featuredCharacters": [
+          "mulher_adultera"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles me arrastaram diante de todos. Ele escreveu no chão e disse: "
+          },
+          {
+            "type": "term",
+            "key": "joao8",
+            "value": "Quem de vocês estiver sem pecado, que seja o primeiro a atirar uma pedra nela!"
+          },
+          {
+            "type": "text",
+            "value": " Um a um, eles foram embora."
+          }
+        ],
+        "verse": {
+          "id": "joao-08-1-59",
+          "ref": "João 8.1–59",
+          "book": "joao",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 59,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.8.NVI"
+        },
+        "contextNote": "Em 8.58, Jesus diz: antes de Abraão nascer, Eu Sou, e os líderes pegam pedras para matá-lo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao08-1",
+      "eraId": "joao_08",
+      "seriesTitle": "João · A Luz do Mundo",
+      "nextLabel": "Ir para Jo 9",
+      "nextReelId": "reel-joao09-1",
+      "characterId": "mulher_adultera",
+      "videoAsset": "assets/media/joao_08/videos/joao08_joao_8_reel.mp4",
+      "posterAsset": "assets/media/joao_08/joao08_joao_8_post.jpg",
+      "mediaHint": "Pedras caídas no chão de um pátio do templo, uma mulher de pé com a cabeça baixa e homens se afastando de costas.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Eu ouvi: Eu também não a condeno. Vá embora e não peque mais.",
+      "subtitle": "“Eu sou a luz do mundo” — Jo 8.12",
+      "ref": "Jo 8.1–59 · ONBV",
+      "comments": []
+    }
+  ]
+}

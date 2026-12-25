@@ -1,0 +1,126 @@
+{
+  "characters": {
+    "jotao_rei": {
+      "id": "jotao_rei",
+      "name": "Jotão",
+      "handle": "@jotao.juda",
+      "avatar": "assets/characters/jotao_rei/avatar.jpg",
+      "sheetAsset": "assets/characters/jotao_rei/sheet.jpg",
+      "status": "Rei de Judá · 2 Rs 15; 2 Cr 27",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2cr_27",
+      "bio": "Filho de Uzias, rei de Judá. Assumiu o governo quando o pai ficou leproso, fortaleceu Jerusalém e o templo e manteve o coração firme diante do Senhor durante dezesseis anos.",
+      "lineage": "Filho de Uzias · Pai de Acaz · Rei de Judá (2 Rs 15.32–38; 2 Cr 27; Mt 1.9)"
+    }
+  },
+  "terms": {
+    "jotaoPoderoso": {
+      "word": "Jotão se tornou cada vez mais poderoso",
+      "characterId": "criacao",
+      "question": "O que marcou o reinado de Jotão?",
+      "characterAnswer": "Porque o que importa nele cabe numa frase: foi firme diante do Senhor. Mas o povo continuou a se corromper, e o filho dele, Acaz, seria um dos piores reis de Judá.",
+      "appNote": "O povo, porém, continuava a praticar o mal (2 Cr 27.2). Os profetas Isaías, Oseias e Miqueias atuaram nesse período (Is 1.1; Os 1.1; Mq 1.1).",
+      "ref": "2 Cr 27.1–6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_27",
+      "title": "Jotão e Acaz",
+      "ref": "2 Cr 27.1–9",
+      "state": "playable",
+      "description": "Jotão, filho de Uzias, faz o que é certo, mas sem entrar no templo como o pai. Constrói a porta superior do templo e vence os amonitas. Ele se torna poderoso porque anda firme diante do Senhor. Reina dezesseis anos, e Acaz, seu filho, reina em seu lugar.",
+      "avatars": [
+        "uzias",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_27": [
+      {
+        "id": "st-2cr27-1",
+        "characterId": "criacao",
+        "time": "Porta Superior do Templo · Reinado de Jotão",
+        "image": "assets/media/2cr_27/2cr27_jotao_e_acaz_post.jpg",
+        "mediaHint": "O rei Jotão supervisionando a construção da porta superior do templo de Jerusalém, com pedreiros e o muro do monte Ofel ao fundo.",
+        "ref": "2 Cr 27.1–9 · ONBV",
+        "caption": "Jotão tinha vinte e cinco anos quando começou a reinar. Fez o que era certo, como o pai, mas não entrou no templo do Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_27": [
+      {
+        "id": "post-2cr27-jotao-e-acaz",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Porta Superior do Templo · Reinado de Jotão",
+        "ref": "2 Cr 27.1–9 · ONBV",
+        "badge": "2 Crônicas 27 · Judá · Um Rei Firme",
+        "image": "assets/media/2cr_27/2cr27_jotao_e_acaz_post.jpg",
+        "mediaHint": "O rei Jotão supervisionando a construção da porta superior do templo de Jerusalém, com pedreiros e o muro do monte Ofel ao fundo.",
+        "featuredCharacters": [
+          "uzias"
+        ],
+        "likes": 1099,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Jotão, filho de "
+          },
+          {
+            "type": "mention",
+            "characterId": "uzias",
+            "value": "@uzias.juda"
+          },
+          {
+            "type": "text",
+            "value": ", aprendeu com o erro do pai: fez o que era certo sem invadir o lugar dos sacerdotes. Construiu a porta superior do templo e o muro do monte Ofel. "
+          },
+          {
+            "type": "term",
+            "key": "jotaoPoderoso",
+            "value": "Jotão se tornou cada vez mais poderoso"
+          },
+          {
+            "type": "text",
+            "value": ", porque seguiu cuidadosamente o caminho do Senhor."
+          }
+        ],
+        "verse": {
+          "id": "2cr-27-1-9",
+          "ref": "2 Crônicas 27.1–9",
+          "book": "2cr",
+          "chapter": 27,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.27.NVI"
+        },
+        "contextNote": "Acaz, filho de Jotão, sobe ao trono quando o pai morre (2 Cr 27.9).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr27-1",
+      "eraId": "2cr_27",
+      "seriesTitle": "2 Crônicas · Reis de Judá",
+      "nextLabel": "Ir para 2 Cr 28",
+      "nextReelId": "reel-2cr28-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/2cr_27/videos/2cr27_jotao_e_acaz_reel.mp4",
+      "posterAsset": "assets/media/2cr_27/2cr27_jotao_e_acaz_post.jpg",
+      "mediaHint": "O rei Jotão supervisionando a construção da porta superior do templo de Jerusalém, com pedreiros e o muro do monte Ofel ao fundo.",
+      "durationLabel": "0:33",
+      "likes": 1197,
+      "caption": "Jotão aprendeu com o erro do pai e andou firme diante do Senhor.",
+      "subtitle": "“seguiu cuidadosamente o caminho de Senhor” — 2 Cr 27.6",
+      "ref": "2 Cr 27.1–9 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "naum3": {
+      "word": "Não há cura para a sua ferida, ela é profunda demais",
+      "characterId": "naum",
+      "question": "Por que todos bateriam palmas?",
+      "characterAnswer": "Porque não havia povo que não tivesse sofrido com a crueldade de Nínive. Eu não anunciei vingança humana, mas o fim de quem nunca parou de ferir.",
+      "appNote": "Tebas, a grande cidade do Egito junto ao Nilo, foi saqueada pelos assírios em 663 a.C. Depois de 612 a.C., Nínive ficou tão arruinada que só foi redescoberta no século 19.",
+      "ref": "Na 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "na_03",
+      "title": "Ninguém Chorará por Você",
+      "ref": "Na 3.1–19",
+      "state": "playable",
+      "description": "Ai da cidade sanguinária, cheia de mentiras e roubo. Chicotes estalam, cavalos galopam, os mortos se amontoam. Nínive seduziu as nações com feitiçarias e agora será exposta. Ela não é melhor que Tebas, que também caiu. As suas fortalezas cairão como figos maduros, e os seus comerciantes vão sumir como gafanhotos. A ferida não tem cura, e todos vão bater palmas.",
+      "avatars": [
+        "naum"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "na_03": [
+      {
+        "id": "st-na03-1",
+        "characterId": "naum",
+        "time": "As Ruínas de Nínive",
+        "image": "assets/media/na_03/na03_naum_3_post.jpg",
+        "mediaHint": "As ruínas fumegantes de Nínive à beira do rio, com povos de várias nações olhando de longe e batendo palmas.",
+        "ref": "Na 3.1–19 · ONBV",
+        "caption": "Eu anunciei uma ferida sem cura."
+      }
+    ]
+  },
+  "postsByEra": {
+    "na_03": [
+      {
+        "id": "post-na03-naum-3",
+        "type": "image",
+        "characterId": "naum",
+        "time": "As Ruínas de Nínive",
+        "ref": "Na 3.1–19 · ONBV",
+        "badge": "Naum 3 · Nínive · O Fim da Crueldade",
+        "image": "assets/media/na_03/na03_naum_3_post.jpg",
+        "mediaHint": "As ruínas fumegantes de Nínive à beira do rio, com povos de várias nações olhando de longe e batendo palmas.",
+        "featuredCharacters": [
+          "naum"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nínive feriu tantos povos que ninguém vai chorar por ela. Eu disse ao rei da Assíria: "
+          },
+          {
+            "type": "term",
+            "key": "naum3",
+            "value": "Não há cura para a sua ferida, ela é profunda demais"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "na-03-1-19",
+          "ref": "Naum 3.1–19",
+          "book": "na",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NAM.3.NVI"
+        },
+        "contextNote": "O livro termina com uma pergunta (3.19), como Jonas termina com outra sobre a mesma cidade.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-na03-1",
+      "eraId": "na_03",
+      "seriesTitle": "Naum · A Queda de Nínive",
+      "nextLabel": "Voltar a Na 1",
+      "nextReelId": "reel-na01-1",
+      "characterId": "naum",
+      "videoAsset": "assets/media/na_03/videos/na03_naum_3_reel.mp4",
+      "posterAsset": "assets/media/na_03/na03_naum_3_post.jpg",
+      "mediaHint": "As ruínas fumegantes de Nínive à beira do rio, com povos de várias nações olhando de longe e batendo palmas.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu disse a Nínive: não há cura para a sua ferida.",
+      "subtitle": "“Não há cura para a sua ferida, ela é profunda demais” — Na 3.19",
+      "ref": "Na 3.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

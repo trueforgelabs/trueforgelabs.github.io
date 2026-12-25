@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo64": {
+      "word": "Os justos se alegrarão no Senhor e nele buscarão refúgio",
+      "characterId": "davi",
+      "question": "Como lutar contra quem ataca com palavras?",
+      "characterAnswer": "Eu não respondi com as mesmas flechas. Entreguei a minha defesa a Deus. As palavras deles acabaram ferindo eles mesmos.",
+      "appNote": "O salmo descreve a calúnia como guerra escondida (64.3–6) e mostra o mal voltando sobre quem o planeja, como em 7.15–16.",
+      "ref": "Sl 64 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_64",
+      "title": "Flechas Escondidas",
+      "ref": "Sl 64.1–10",
+      "state": "playable",
+      "description": "Davi pede proteção contra os que conspiram em segredo e atiram palavras como flechas. Eles pensam que ninguém os vê. Mas Deus atira as suas flechas contra eles, e a língua deles se volta contra eles mesmos. Os justos se alegrarão no Senhor.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_64": [
+      {
+        "id": "st-sl64-1",
+        "characterId": "davi",
+        "time": "Conspiração Secreta",
+        "image": "assets/media/sl_64/sl64_salmo_64_post.jpg",
+        "mediaHint": "Homens escondidos atrás de um muro preparando arcos e flechas, enquanto do céu desce uma flecha de luz em direção a eles.",
+        "ref": "Sl 64.1–10 · ONBV",
+        "caption": "Ouça-me, ó Deus, quando eu contar os meus problemas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_64": [
+      {
+        "id": "post-sl64-salmo-64",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Conspiração Secreta",
+        "ref": "Sl 64.1–10 · ONBV",
+        "badge": "Salmos 64 · Salmo de Davi · A Flecha de Deus",
+        "image": "assets/media/sl_64/sl64_salmo_64_post.jpg",
+        "mediaHint": "Homens escondidos atrás de um muro preparando arcos e flechas, enquanto do céu desce uma flecha de luz em direção a eles.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1268,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles afiam a língua como espada e atiram palavras como flechas, escondidos. Dizem: quem nos verá? Mas Deus atira contra eles. "
+          },
+          {
+            "type": "term",
+            "key": "salmo64",
+            "value": "Os justos se alegrarão no Senhor e nele buscarão refúgio"
+          },
+          {
+            "type": "text",
+            "value": ". Eu me alegrarei no Senhor."
+          }
+        ],
+        "verse": {
+          "id": "sl-64-1-10",
+          "ref": "Salmos 64.1–10",
+          "book": "sl",
+          "chapter": 64,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.64.NVI"
+        },
+        "contextNote": "Todos verão a obra de Deus e temerão (Sl 64.9).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl64-1",
+      "eraId": "sl_64",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 65",
+      "nextReelId": "reel-sl65-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_64/videos/sl64_salmo_64_reel.mp4",
+      "posterAsset": "assets/media/sl_64/sl64_salmo_64_post.jpg",
+      "mediaHint": "Homens escondidos atrás de um muro preparando arcos e flechas, enquanto do céu desce uma flecha de luz em direção a eles.",
+      "durationLabel": "0:30",
+      "likes": 914,
+      "caption": "Atiraram palavras como flechas. Eu me refugiei no Senhor.",
+      "subtitle": "“Os justos se alegrarão no Senhor e nele buscarão refúgio” — Sl 64.10",
+      "ref": "Sl 64.1–10 · ONBV",
+      "comments": []
+    }
+  ]
+}

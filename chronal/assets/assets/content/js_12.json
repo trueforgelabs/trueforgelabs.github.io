@@ -1,0 +1,121 @@
+{
+  "characters": {},
+  "terms": {
+    "trintaEUmReis": {
+      "word": "trinta e um reis ao todo",
+      "characterId": "josue",
+      "question": "Por que a história faz questão de enumerar um por um os reis derrotados dos dois lados do Jordão?",
+      "characterAnswer": "Porque cada cidade daquela lista representava uma barreira que parecia impossível quarenta anos atrás em Cades-Barneia! Ao lado de Moisés no leste e agora comigo no oeste, o Senhor mostrou que a promessa feita aos nossos pais se cumpre nos mínimos detalhes.",
+      "appNote": "Josué 12 une intencionalmente as conquistas sob Moisés (leste do Jordão) e sob Josué (oeste do Jordão), destacando a continuidade da promessa divina.",
+      "ref": "Js 12.1–24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_12",
+      "title": "Os Trinta e Um Reis Vencidos",
+      "ref": "Js 12.1–24",
+      "state": "playable",
+      "description": "Registro solene das vitórias de Israel tanto a leste do Jordão, sob Moisés, quanto a oeste do Jordão, sob Josué, totalizando trinta e um reis derrotados em Canaã.",
+      "avatars": [
+        "criacao",
+        "josue",
+        "anciaos_israel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_12": [
+      {
+        "id": "st-js12-1",
+        "characterId": "criacao",
+        "time": "Canaã · Do Vale do Arnom ao Monte Hermom",
+        "image": "assets/media/js_12/js12_balanco_conquista_post.jpg",
+        "mediaHint": "Panorama épico das colinas, vales e planícies de Canaã iluminados pelo sol dourado, do rio Jordão ao Mediterrâneo, simbolizando a terra prometida conquistada.",
+        "ref": "Js 12.1–24 · ONBV",
+        "caption": "Do ribeiro de Arnom ao monte Hermom, e de Jericó até Hazor: a história guarda o nome de cada reino vencido — não para glória humana, mas como testemunho da fidelidade de Deus a Abraão, Isaque e Jacó."
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_12": [
+      {
+        "id": "post-js12-balanco-conquista",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Canaã · Do Vale do Arnom ao Monte Hermom",
+        "ref": "Js 12.1–24 · ONBV",
+        "badge": "Josué 12 · Balanço da Conquista · 31 Reis",
+        "image": "assets/media/js_12/js12_balanco_conquista_post.jpg",
+        "mediaHint": "Panorama épico das colinas, vales e planícies de Canaã iluminados pelo sol dourado, do rio Jordão ao Mediterrâneo, simbolizando a terra prometida conquistada.",
+        "featuredCharacters": [
+          "josue",
+          "anciaos_israel"
+        ],
+        "likes": 1024,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A leste do Jordão sob Moisés e a oeste sob "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": ", a conquista se completa: foram "
+          },
+          {
+            "type": "term",
+            "key": "trintaEUmReis",
+            "value": "trinta e um reis ao todo"
+          },
+          {
+            "type": "text",
+            "value": " derrotados em Canaã, abrindo caminho para que cada tribo receba sua herança prometida."
+          }
+        ],
+        "verse": {
+          "id": "js-12-1-24",
+          "ref": "Josué 12.1–24",
+          "book": "js",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.12.NVI"
+        },
+        "contextNote": "O inventário de Josué 12 encerra a primeira metade do livro (conquista, Js 1–12) e prepara a segunda metade (distribuição da terra, Js 13–24).",
+        "comments": [
+          {
+            "characterId": "anciaos_israel",
+            "role": "Líderes das tribos",
+            "text": "Olhar para toda essa terra hoje nos faz lembrar daquela promessa antiga feita a Abraão. Agora é hora de repartir a herança com justiça!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js12-1",
+      "eraId": "js_12",
+      "seriesTitle": "Conquista da Promessa · Canaã",
+      "nextLabel": "Ir para Js 13",
+      "nextReelId": "reel-js13-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/js_12/videos/js12_balanco_conquista_reel.mp4",
+      "posterAsset": "assets/media/js_12/js12_balanco_conquista_post.jpg",
+      "mediaHint": "Panorama épico das colinas, vales e planícies de Canaã iluminados pelo sol dourado, do rio Jordão ao Mediterrâneo, simbolizando a terra prometida conquistada.",
+      "durationLabel": "0:32",
+      "likes": 1008,
+      "caption": "Do Arnom ao Hermom, trinta e um reis vencidos — testemunho vivo de que o Deus da aliança cumpre tudo o que promete!",
+      "subtitle": "“Ao todo foram trinta e um reis.” — Js 12.24",
+      "ref": "Js 12.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

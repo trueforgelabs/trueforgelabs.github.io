@@ -1,0 +1,140 @@
+{
+  "characters": {},
+  "terms": {
+    "bracosEternos": {
+      "word": "o Deus eterno é a tua habitação, e por baixo estão os braços eternos",
+      "characterId": "moises",
+      "question": "Qual é a última certeza que você quis deixar gravada sobre as doze tribos antes de se despedir?",
+      "characterAnswer": "Que nenhum filho de Israel jamais cai no vazio! Eu abençoei cada tribo segundo a sua vocação — o zelo de Levi com o Urim e o Tumim, Benjamim repousando seguro como amado do Senhor, a fartura das montanhas antigas sobre José, a força de Aser para cada dia. E acima de tudo: mesmo quando eu partir, por baixo de vocês permanecem os braços eternos do Deus vivo!",
+      "appNote": "A bênção de Moisés em Dt 33 espelha e completa a bênção de Jacó em Gn 49 — agora com um povo liberto e pronto para herdar a Terra Prometida, culminando em Dt 33.25–29.",
+      "ref": "Dt 33.12, 25–29 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_33",
+      "title": "A Bênção Final sobre as Doze Tribos",
+      "ref": "Dt 33.1–29",
+      "state": "playable",
+      "description": "Antes de subir ao Monte Nebo, Moisés abençoa carinhosamente tribo por tribo — de Rúben, Judá, Levi, Benjamim e José até Aser — encerrando com o hino inesquecível sobre os braços eternos de Deus.",
+      "avatars": [
+        "moises",
+        "levitas_arca",
+        "filhas_zelofeade",
+        "nova_geracao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_33": [
+      {
+        "id": "st-dt33-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Bênção das Doze Tribos",
+        "image": "assets/media/dt_33/dt33_bencao_tribos_post.jpg",
+        "mediaHint": "Moisés de braços estendidos sob o sol dourado da manhã abençoando as doze bandeiras tribais reunidas em círculo ao redor dele nas campinas de Moabe.",
+        "ref": "Dt 33.1–29 · ONBV",
+        "caption": "Como os teus dias será a tua força! O Deus eterno é a tua habitação, e por baixo estão os braços eternos! Bem-aventurado és tu, ó Israel!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_33": [
+      {
+        "id": "post-dt33-bencao-tribos",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Última Bênção",
+        "ref": "Dt 33.1–29 · ONBV",
+        "badge": "Deuteronômio 33 · As Doze Tribos & Braços Eternos",
+        "image": "assets/media/dt_33/dt33_bencao_tribos_post.jpg",
+        "mediaHint": "Cena luminosa e comovente: representantes das doze tribos inclinando a cabeça em emoção enquanto Moisés estende as mãos em bênção final sob raios solares dourados.",
+        "featuredCharacters": [
+          "moises",
+          "levitas_arca",
+          "filhas_zelofeade",
+          "nova_geracao"
+        ],
+        "likes": 1184,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes de subir o monte, abençoo cada família pelo nome: viva Rúben; ouve, Senhor, a voz de Judá; resplandeçam o Urim e o Tumim sobre "
+          },
+          {
+            "type": "mention",
+            "characterId": "levitas_arca",
+            "value": "@levitas.arca"
+          },
+          {
+            "type": "text",
+            "value": " que ensinam a Tua Lei; habite seguro Benjamim, amado do Senhor; transbordem as bênçãos das montanhas antigas sobre a casa de José — incluindo vocês, "
+          },
+          {
+            "type": "mention",
+            "characterId": "filhas_zelofeade",
+            "value": "@filhas.zelofeade"
+          },
+          {
+            "type": "text",
+            "value": "! Alegrem-se Zebulom e Issacar; coragem a Gade, Dã e Naftali; e a Aser: como os teus dias será a tua força! Pois "
+          },
+          {
+            "type": "term",
+            "key": "bracosEternos",
+            "value": "o Deus eterno é a tua habitação, e por baixo estão os braços eternos"
+          },
+          {
+            "type": "text",
+            "value": ". Bem-aventurado és tu, ó Israel!"
+          }
+        ],
+        "verse": {
+          "id": "dt-33-1-29",
+          "ref": "Deuteronômio 33.1–29",
+          "book": "dt",
+          "chapter": 33,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.33.NVI"
+        },
+        "contextNote": "Dt 33.1 chama Moisés pela primeira vez de 'homem de Deus' — título de intimidade e autoridade que depois marcaria profetas como Samuel, Elias e Davi.",
+        "comments": [
+          {
+            "characterId": "filhas_zelofeade",
+            "role": "Marco de justiça e coragem",
+            "text": "Ouvir a bênção sobre a casa de José — Efraim e Manassés — enche nossos olhos de lágrimas. Levamos essa palavra conosco para a nossa herança!",
+            "replies": []
+          },
+          {
+            "characterId": "levitas_arca",
+            "role": "Guardiões do Santuário",
+            "text": "'Por baixo estão os braços eternos' — não existe despedida mais cheia de paz do que essa!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt33-1",
+      "eraId": "dt_33",
+      "seriesTitle": "Os Braços Eternos · Bênção das Tribos",
+      "nextLabel": "Ir para Dt 34",
+      "nextReelId": "reel-dt34-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_33/videos/dt33_bencao_reel.mp4",
+      "posterAsset": "assets/media/dt_33/dt33_bencao_tribos_post.jpg",
+      "mediaHint": "Moisés com as mãos erguidas abençoando as doze tribos reunidas sob a luz dourada do amanhecer nas campinas de Moabe.",
+      "durationLabel": "0:37",
+      "likes": 1160,
+      "caption": "Como os teus dias será a tua força — o Deus eterno é a tua habitação, e por baixo estão os braços eternos!",
+      "subtitle": "“O Deus eterno é a tua habitação, e por baixo estão os braços eternos.” — Dt 33.27",
+      "ref": "Dt 33.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

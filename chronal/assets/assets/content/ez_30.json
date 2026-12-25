@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel30": {
+      "word": "Tornarei cada vez mais fortes os braços do rei da Babilônia",
+      "characterId": "ezequiel",
+      "question": "O braço quebrado já tinha acontecido?",
+      "characterAnswer": "Sim. Eu falei depois que o exército do faraó tentou salvar Jerusalém e foi derrotado. Deus avisou que o outro braço também ia quebrar.",
+      "appNote": "Jr 37.5–7 conta que o exército egípcio veio e depois voltou. Os nomes de cidades em 30.13–18, como Mênfis e Tebas, cobrem todo o Egito.",
+      "ref": "Ez 30 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_30",
+      "title": "Os Braços Quebrados",
+      "ref": "Ez 30.1–26",
+      "state": "playable",
+      "description": "O dia do Senhor está perto para o Egito. A espada vai cair sobre ele e sobre a Etiópia, a Líbia e os aliados. Os ídolos de Mênfis serão destruídos. Deus quebrou um braço do faraó e vai quebrar o outro, mas vai fortalecer os braços do rei da Babilônia e pôr a sua espada na mão dele.",
+      "avatars": [
+        "ezequiel",
+        "nabucodonosor"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_30": [
+      {
+        "id": "st-ez30-1",
+        "characterId": "ezequiel",
+        "time": "O Dia do Egito",
+        "image": "assets/media/ez_30/ez30_ezequiel_30_post.jpg",
+        "mediaHint": "Um faraó com o braço quebrado sem conseguir segurar a espada, enquanto o rei da Babilônia ergue a sua com força.",
+        "ref": "Ez 30.1–26 · ONBV",
+        "caption": "Eu anunciei que os braços do faraó seriam quebrados."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_30": [
+      {
+        "id": "post-ez30-ezequiel-30",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "O Dia do Egito",
+        "ref": "Ez 30.1–26 · ONBV",
+        "badge": "Ezequiel 30 · Egito · A Espada na Mão da Babilônia",
+        "image": "assets/media/ez_30/ez30_ezequiel_30_post.jpg",
+        "mediaHint": "Um faraó com o braço quebrado sem conseguir segurar a espada, enquanto o rei da Babilônia ergue a sua com força.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 1210,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus quebrou o braço do faraó. Eu anunciei: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel30",
+            "value": "Tornarei cada vez mais fortes os braços do rei da Babilônia"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ez-30-1-26",
+          "ref": "Ezequiel 30.1–26",
+          "book": "ez",
+          "chapter": 30,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.30.NVI"
+        },
+        "contextNote": "O braço era símbolo de força militar; o faraó era retratado com o braço erguido.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez30-1",
+      "eraId": "ez_30",
+      "seriesTitle": "Ezequiel · Mensagens às Nações",
+      "nextLabel": "Ir para Ez 31",
+      "nextReelId": "reel-ez31-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_30/videos/ez30_ezequiel_30_reel.mp4",
+      "posterAsset": "assets/media/ez_30/ez30_ezequiel_30_post.jpg",
+      "mediaHint": "Um faraó com o braço quebrado sem conseguir segurar a espada, enquanto o rei da Babilônia ergue a sua com força.",
+      "durationLabel": "0:36",
+      "likes": 720,
+      "caption": "Eu anunciei: os braços da Babilônia ficarão fortes.",
+      "subtitle": "“Tornarei cada vez mais fortes os braços do rei da Babilônia” — Ez 30.25",
+      "ref": "Ez 30.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

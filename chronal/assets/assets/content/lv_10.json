@@ -1,0 +1,251 @@
+{
+  "characters": {},
+  "terms": {
+    "fogoEstranho": {
+      "word": "fogo estranho que o Senhor não lhes havia ordenado",
+      "characterId": "moises",
+      "question": "Por que a reação de Deus contra Nadabe e Abiú foi tão severa no primeiro dia do culto?",
+      "characterAnswer": "O mesmo fogo santo que acabara de abençoar Israel sobre o altar consumiu os dois filhos mais velhos de Arão porque eles trataram a presença de Deus com presunção e descuido — trazendo incenso não ordenado por conta própria. O Senhor declarou com solenidade: “Mostrarei a minha santidade entre os que se aproximam de mim!”",
+      "appNote": "A reação curta e dilacerante de Arão no versículo 3 (“Mas Arão permaneceu em silêncio”) é uma das frases mais pesadas e respeitosas do Antigo Testamento.",
+      "ref": "Lv 10.1–7 · ONBV"
+    },
+    "discernirSantoComum": {
+      "word": "fazer separação entre o santo e o comum",
+      "characterId": "arao",
+      "question": "Por que Moisés mudou de ideia e concordou com Arão no fim do capítulo 10?",
+      "characterAnswer": "No choque terrível de perder dois filhos num só dia, eu, Eleazar e Itamar não conseguimos comer a oferta pelo pecado. Moisés a princípio se indignou conosco — mas quando abri meu coração de pai ferido perguntando se comer naquele dia de luto agradaria ao Senhor, Moisés me ouviu com compaixão e ficou satisfeito! Deus entende a dor humana!",
+      "appNote": "Esse diálogo final entre Moisés e Arão (Lv 10.16–20) equilibra perfeitamente o capítulo: a santidade de Deus é real e solene (v. 1–3), mas jamais é fria nem insensível ao sofrimento sincero de um pai (v. 19–20)!",
+      "ref": "Lv 10.8–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_10",
+      "title": "Fogo Estranho · Nadabe, Abiú e o Silêncio de Arão",
+      "ref": "Lv 10.1–20",
+      "state": "playable",
+      "description": "Em contraste solene com o oitavo dia, Nadabe e Abiú trazem fogo não ordenado e perecem diante do santuário; em meio ao luto silencioso de Arão, Deus ensina reverência e compaixão.",
+      "avatars": [
+        "arao",
+        "moises",
+        "nadabe_abiu",
+        "abiu",
+        "eleazar",
+        "itamar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_10": [
+      {
+        "id": "st-lv10-1",
+        "characterId": "arao",
+        "time": "Entrada do Tabernáculo · Silêncio de dor",
+        "image": "assets/media/lv_10/lv10_silencio_arao_post.jpg",
+        "mediaHint": "Cena sóbria e comovente à entrada do Tabernáculo sob céu cinza-dourado: Arão (aparência canônica) de pé em silêncio solene e dor profunda ao lado de Moisés (aparência canônica) enquanto os incensários caídos de Nadabe e Abiú permanecem ao longe.",
+        "ref": "Lv 10.1–7 · ONBV",
+        "caption": "No mesmo dia da maior alegria, meus dois filhos mais velhos ofereceram fogo estranho diante do Senhor e tombaram. Ouvi Moisés repetir a palavra de Deus — e permaneci em silêncio."
+      },
+      {
+        "id": "st-lv10-2",
+        "characterId": "eleazar",
+        "time": "Pátio do Tabernáculo · Compaixão no luto",
+        "image": "assets/media/lv_10/lv10_dialogo_compaixao_post.jpg",
+        "mediaHint": "Arão abraçando protetoramente os dois filhos sobreviventes Eleazar e Itamar (aparências canônicas) enquanto conversa com Moisés (aparência canônica, expressão mudando de rigor para compaixão terna).",
+        "ref": "Lv 10.12–20 · ONBV",
+        "caption": "No dia em que perdemos nossos dois irmãos, Moisés compreendeu a dor do nosso pai Arão — mostrando que a santidade de Deus caminha sempre com misericórdia!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_10": [
+      {
+        "id": "post-lv10-fogo-estranho",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Tabernáculo · Advertência solene",
+        "ref": "Lv 10.1–11 · ONBV",
+        "badge": "Levítico 10 · Parte 1/2 · Nadabe e Abiú",
+        "image": "assets/media/lv_10/lv10_silencio_arao_post.jpg",
+        "mediaHint": "Cena austera e reverente diante da Tenda do Encontro: Moisés consolando solenemente Arão em silêncio após o juízo do fogo estranho, sem violência explícita, destacando o peso da santidade.",
+        "featuredCharacters": [
+          "nadabe_abiu",
+          "abiu",
+          "arao",
+          "moises"
+        ],
+        "likes": 896,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": ""
+          },
+          {
+            "type": "mention",
+            "characterId": "nadabe_abiu",
+            "value": "@nadabe.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "abiu",
+            "value": "@abiu.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " pegaram seus incensários por conta própria e ofereceram "
+          },
+          {
+            "type": "term",
+            "key": "fogoEstranho",
+            "value": "fogo estranho que o Senhor não lhes havia ordenado"
+          },
+          {
+            "type": "text",
+            "value": " — e o fogo de Deus os consumiu. "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " lembrou a "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " a santidade de Deus, e Arão ficou em silêncio. Logo depois Deus falou diretamente a Arão ordenando sobriedade total no serviço para "
+          },
+          {
+            "type": "term",
+            "key": "discernirSantoComum",
+            "value": "fazer separação entre o santo e o comum"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "lv-10-1-11",
+          "ref": "Levítico 10.1–11",
+          "book": "lv",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.10.NVI"
+        },
+        "contextNote": "Repare na honra que Deus dá a Arão logo após a tragédia (v. 8): pela única vez em Levítico, Deus fala DIRETAMENTE a Arão sem intermediário — restaurando sua dignidade e confiando-lhe o ensino do discernimento (que abre diretamente os capítulos 11–15)!",
+        "comments": []
+      },
+      {
+        "id": "post-lv10-compaixao-eleazar-itamar",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Átrio · Dor de pai e humildade de líder",
+        "ref": "Lv 10.12–20 · ONBV",
+        "badge": "Diálogo · Parte 2/2 · Misericórdia acima da rigidez",
+        "image": "assets/media/lv_10/lv10_dialogo_compaixao_post.jpg",
+        "mediaHint": "Pátio silencioso do Tabernáculo ao entardecer: Moisés ouvindo com profunda empatia Arão enquanto Eleazar e Itamar (aparências canônicas) estão ao lado do pai em luto contido.",
+        "featuredCharacters": [
+          "arao",
+          "moises",
+          "eleazar",
+          "itamar"
+        ],
+        "likes": 918,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " cobrou com temor "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "itamar",
+            "value": "@itamar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ", eu abri minha dor de pai — e Moisés teve a grandeza espiritual de reconhecer que eu tinha razão!"
+          }
+        ],
+        "verse": {
+          "id": "lv-10-12-20",
+          "ref": "Levítico 10.12–20",
+          "book": "lv",
+          "chapter": 10,
+          "fromVerse": 12,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.10.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Este capítulo inteiro é uma joia de equilíbrio espiritual: ensina temor reverente (v. 1–3), sobriedade e discernimento (v. 9–11) e sensibilidade pastoral diante da dor humana (v. 19–20)!",
+        "comments": [
+          {
+            "characterId": "moises",
+            "role": "Rigor temeroso de Moisés (Lv 10.16–18)",
+            "text": "Eleazar e Itamar! Por que vocês queimaram o bode da oferta pelo pecado em vez de comê-lo no lugar santo como eu ordenei?! Temi que outra tragédia atingisse vocês dois!",
+            "replies": [
+              {
+                "characterId": "arao",
+                "role": "O coração partido de Arão (Lv 10.19)",
+                "text": "Hoje eles apresentaram sua oferta pelo pecado e o seu holocausto diante do Senhor — e aconteceu comigo esta tragédia terrível de perder dois filhos! Se hoje eu tivesse comido da oferta pelo pecado em meio a tamanha dor, teria isso agradado ao Senhor?!"
+              },
+              {
+                "characterId": "moises",
+                "role": "Humildade para compreender (Lv 10.20)",
+                "text": "Quando ouvi a resposta do meu irmão Arão, meu coração se dobrou em compaixão — e concordei com ele! A obediência que Deus procura nunca esmaga um coração quebrantado."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv10-1",
+      "eraId": "lv_10",
+      "seriesTitle": "Levítico 10 · Reverência e Compaixão no Luto",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv10-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/lv_10/videos/lv10_silencio_arao.mp4",
+      "posterAsset": "assets/media/lv_10/lv10_silencio_arao_post.jpg",
+      "mediaHint": "Vídeo animado: o silêncio solene de Arão diante da santidade de Deus seguido pelo abraço compassivo junto a Moisés, Eleazar e Itamar ao entardecer.",
+      "durationLabel": "0:12",
+      "likes": 850,
+      "caption": "Entre o juízo solene do fogo estranho e a compaixão de Moisés no meu luto silencioso, todo o Israel aprende o verdadeiro temor do Senhor.",
+      "subtitle": "“Mostrarei a minha santidade entre os que se aproximam de mim.” — Lv 10.3",
+      "ref": "Lv 10.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

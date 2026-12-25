@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse5": {
+      "word": "Pare de chorar!",
+      "characterId": "joao_apostolo",
+      "question": "Por que um Cordeiro, se anunciaram um Leão?",
+      "characterAnswer": "Eu esperava ver um leão e vi um Cordeiro que parecia ter sido sacrificado. A vitória dele veio pela morte: com o seu sangue, ele comprou para Deus pessoas de toda tribo, língua, povo e nação.",
+      "appNote": "As taças de ouro cheias de incenso que os anciãos seguram são as orações do povo de Deus (5.8).",
+      "ref": "Ap 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_05",
+      "title": "O Cordeiro É Digno",
+      "ref": "Ap 5.1–14",
+      "state": "playable",
+      "description": "Na mão daquele que está no trono há um rolo escrito por dentro e por fora, fechado com sete selos. Ninguém é digno de abri-lo, e João chora muito. Um ancião diz: o Leão da tribo de Judá venceu. João olha e vê um Cordeiro de pé, que parecia ter sido sacrificado. Ele recebe o rolo, e os anciãos, os anjos e todas as criaturas cantam um cântico novo: o Cordeiro que foi morto é digno.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_05": [
+      {
+        "id": "st-ap05-1",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Trono",
+        "image": "assets/media/ap_05/ap05_apocalipse_5_post.jpg",
+        "mediaHint": "Um rolo de pergaminho lacrado com sete selos na mão direita de alguém no trono, e um cordeiro de pé no centro, cercado de anciãos com harpas.",
+        "ref": "Ap 5.1–14 · ONBV",
+        "caption": "Eu chorei porque ninguém era digno."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_05": [
+      {
+        "id": "post-ap05-apocalipse-5",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Diante do Trono",
+        "ref": "Ap 5.1–14 · ONBV",
+        "badge": "Apocalipse 5 · O Céu · O Rolo Selado",
+        "image": "assets/media/ap_05/ap05_apocalipse_5_post.jpg",
+        "mediaHint": "Um rolo de pergaminho lacrado com sete selos na mão direita de alguém no trono, e um cordeiro de pé no centro, cercado de anciãos com harpas.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ninguém podia abrir o rolo, e eu chorei muito. Um ancião me disse: "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse5",
+            "value": "Pare de chorar!"
+          },
+          {
+            "type": "text",
+            "value": " O Leão da tribo de Judá venceu. Eu olhei e vi um Cordeiro."
+          }
+        ],
+        "verse": {
+          "id": "ap-05-1-14",
+          "ref": "Apocalipse 5.1–14",
+          "book": "ap",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.5.NVI"
+        },
+        "contextNote": "O canto cresce até todas as criaturas do céu, da terra, de debaixo da terra e do mar louvarem o Cordeiro (5.13).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap05-1",
+      "eraId": "ap_05",
+      "seriesTitle": "Apocalipse · O Trono e os Selos",
+      "nextLabel": "Ir para Ap 6",
+      "nextReelId": "reel-ap06-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_05/videos/ap05_apocalipse_5_reel.mp4",
+      "posterAsset": "assets/media/ap_05/ap05_apocalipse_5_post.jpg",
+      "mediaHint": "Um rolo de pergaminho lacrado com sete selos na mão direita de alguém no trono, e um cordeiro de pé no centro, cercado de anciãos com harpas.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu ouvi: O Cordeiro que foi morto é digno de receber o poder.",
+      "subtitle": "“com o seu sangue comprou para Deus pessoas de toda tribo, língua, povo e nação” — Ap 5.9",
+      "ref": "Ap 5.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "characters": {
+    "jesus": {
+      "id": "jesus",
+      "name": "Jesus de Nazaré",
+      "handle": "@jesus.de.nazare",
+      "avatar": "assets/characters/jesus/avatar.jpg",
+      "sheetAsset": "assets/characters/jesus/sheet.jpg",
+      "status": "Venham a mim, todos vocês que estão cansados e sobrecarregados, e eu lhes darei descanso.",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_01",
+      "bio": "E ela dará à luz um filho, que será chamado Jesus, porque ele salvará o seu povo dos pecados deles.",
+      "lineage": "Filho de Davi, filho de Abraão"
+    },
+    "jose_nazare": {
+      "id": "jose_nazare",
+      "name": "José, marido de Maria",
+      "handle": "@jose.carpinteiro",
+      "avatar": "assets/characters/jose_nazare/avatar.jpg",
+      "sheetAsset": "assets/characters/jose_nazare/sheet.jpg",
+      "status": "Fiz como o anjo mandou",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_01",
+      "bio": "Carpinteiro, descendente de Davi, noivo de Maria. Pensei em deixá-la em segredo, mas um anjo me falou em sonho. Recebi Maria como esposa, dei ao menino o nome de Jesus e fugi com eles para o Egito.",
+      "lineage": "Descendente de Davi · Esposo de Maria"
+    },
+    "maria_mae": {
+      "id": "maria_mae",
+      "name": "Maria, mãe de Jesus",
+      "handle": "@maria.de.nazare",
+      "avatar": "assets/characters/maria_mae/avatar.jpg",
+      "sheetAsset": "assets/characters/maria_mae/sheet.jpg",
+      "status": "Guardando tudo no coração",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_01",
+      "bio": "Moça de Nazaré, prometida em casamento a José. Fiquei grávida pelo Espírito Santo e dei à luz Jesus em Belém. Vi sábios do Oriente se ajoelharem diante do meu filho.",
+      "lineage": "Mãe de Jesus · Esposa de José"
+    },
+    "abiude": {
+      "id": "abiude",
+      "name": "Abiúde",
+      "handle": "@abiude.davi",
+      "avatar": "assets/characters/abiude/avatar.jpg",
+      "sheetAsset": "assets/characters/abiude/sheet.jpg",
+      "status": "Casa de Davi pós-exílio · Mt 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_01",
+      "bio": "Filho de Zorobabel na geração seguinte ao retorno do exílio na Babilônia. Preservou a descendência de Davi em Judá.",
+      "lineage": "Filho de Zorobabel · Pai de Eliaquim · Casa de Davi (Mt 1.13)"
+    },
+    "eliaquim_juda": {
+      "id": "eliaquim_juda",
+      "name": "Eliaquim",
+      "handle": "@eliaquim.davi",
+      "avatar": "assets/characters/eliaquim_juda/avatar.jpg",
+      "sheetAsset": "assets/characters/eliaquim_juda/sheet.jpg",
+      "status": "Casa de Davi pós-exílio · Mt 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_01",
+      "bio": "Filho de Abiúde e pai de Azor na linhagem davídica após o retorno do exílio.",
+      "lineage": "Filho de Abiúde · Pai de Azor · Casa de Davi (Mt 1.13)"
+    },
+    "azor": {
+      "id": "azor",
+      "name": "Azor",
+      "handle": "@azor.davi",
+      "avatar": "assets/characters/azor/avatar.jpg",
+      "sheetAsset": "assets/characters/azor/sheet.jpg",
+      "status": "Casa de Davi pós-exílio · Mt 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_01",
+      "bio": "Filho de Eliaquim e pai de Sadoque na linhagem de Davi entre o exílio e o nascimento de Jesus.",
+      "lineage": "Filho de Eliaquim · Pai de Sadoque · Casa de Davi (Mt 1.13–14)"
+    },
+    "zadoque_juda": {
+      "id": "zadoque_juda",
+      "name": "Sadoque",
+      "handle": "@sadoque.davi",
+      "avatar": "assets/characters/zadoque_juda/avatar.jpg",
+      "sheetAsset": "assets/characters/zadoque_juda/sheet.jpg",
+      "status": "Casa de Davi pós-exílio · Mt 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_01",
+      "bio": "Filho de Azor e pai de Aquim na linhagem real de Davi.",
+      "lineage": "Filho de Azor · Pai de Aquim · Casa de Davi (Mt 1.14)"
+    },
+    "aquim": {
+      "id": "aquim",
+      "name": "Aquim",
+      "handle": "@aquim.davi",
+      "avatar": "assets/characters/aquim/avatar.jpg",
+      "sheetAsset": "assets/characters/aquim/sheet.jpg",
+      "status": "Casa de Davi pós-exílio · Mt 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_01",
+      "bio": "Filho de Sadoque e pai de Eliúde na linhagem de Davi durante os séculos silenciosos antes do Messias.",
+      "lineage": "Filho de Sadoque · Pai de Eliúde · Casa de Davi (Mt 1.14)"
+    },
+    "eliude": {
+      "id": "eliude",
+      "name": "Eliúde",
+      "handle": "@eliude.davi",
+      "avatar": "assets/characters/eliude/avatar.jpg",
+      "sheetAsset": "assets/characters/eliude/sheet.jpg",
+      "status": "Casa de Davi pós-exílio · Mt 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_01",
+      "bio": "Filho de Aquim e pai de Eleazar na linhagem de Davi.",
+      "lineage": "Filho de Aquim · Pai de Eleazar · Casa de Davi (Mt 1.14–15)"
+    },
+    "eleazar_juda": {
+      "id": "eleazar_juda",
+      "name": "Eleazar",
+      "handle": "@eleazar.davi",
+      "avatar": "assets/characters/eleazar_juda/avatar.jpg",
+      "sheetAsset": "assets/characters/eleazar_juda/sheet.jpg",
+      "status": "Casa de Davi pós-exílio · Mt 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_01",
+      "bio": "Filho de Eliúde e pai de Matã, bisavô de José de Nazaré na linhagem de Davi.",
+      "lineage": "Filho de Eliúde · Pai de Matã · Casa de Davi (Mt 1.15)"
+    },
+    "mata": {
+      "id": "mata",
+      "name": "Matã",
+      "handle": "@mata.davi",
+      "avatar": "assets/characters/mata/avatar.jpg",
+      "sheetAsset": "assets/characters/mata/sheet.jpg",
+      "status": "Avô de José de Nazaré · Mt 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_01",
+      "bio": "Filho de Eleazar e pai de Jacó, avô de José, marido de Maria.",
+      "lineage": "Filho de Eleazar · Pai de Jacó · Casa de Davi (Mt 1.15)"
+    },
+    "jaco_jose": {
+      "id": "jaco_jose",
+      "name": "Jacó (pai de José)",
+      "handle": "@jaco.nazare",
+      "avatar": "assets/characters/jaco_jose/avatar.jpg",
+      "sheetAsset": "assets/characters/jaco_jose/sheet.jpg",
+      "status": "Pai de José de Nazaré · Mt 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mt_01",
+      "bio": "Filho de Matã e pai de José, o carpinteiro de Nazaré que recebeu Maria como esposa e deu o nome a Jesus.",
+      "lineage": "Filho de Matã · Pai de José, marido de Maria · Casa de Davi (Mt 1.15–16)"
+    }
+  },
+  "terms": {
+    "mateus1": {
+      "word": "Emanuel",
+      "characterId": "jose_nazare",
+      "question": "Por que José aceitou?",
+      "characterAnswer": "Porque o anjo me disse para não ter medo. Eu acordei e fiz o que ele mandou. Recebi Maria em casa e dei ao menino o nome de Jesus.",
+      "appNote": "A genealogia é dividida em três grupos de catorze gerações (1.17). Emanuel vem da profecia de Is 7.14. Na genealogia aparecem Tamar, Raabe, Rute e a mulher de Urias.",
+      "ref": "Mt 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_01",
+      "title": "Deus Conosco",
+      "ref": "Mt 1.1–25",
+      "state": "playable",
+      "description": "Mateus abre com os antepassados de Jesus, de Abraão a Davi, do exílio até José, marido de Maria. Maria está prometida a José e fica grávida pelo Espírito Santo. José, homem justo, pensa em deixá-la em segredo, mas um anjo lhe diz em sonho que não tenha medo: o filho se chamará Jesus, porque salvará o seu povo dos pecados. Assim se cumpre a promessa do Emanuel, Deus conosco.",
+      "avatars": [
+        "jose_nazare",
+        "maria_mae",
+        "jesus",
+        "davi",
+        "abraao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_01": [
+      {
+        "id": "st-mt01-1",
+        "characterId": "jose_nazare",
+        "time": "Em Nazaré",
+        "image": "assets/media/mt_01/mt01_mateus_1_post.jpg",
+        "mediaHint": "Um carpinteiro acordando de madrugada numa casa simples, com a luz de um anjo se apagando no canto do quarto.",
+        "ref": "Mt 1.1–25 · ONBV",
+        "caption": "Eu ia deixá-la em segredo, até o sonho."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_01": [
+      {
+        "id": "post-mt01-mateus-1",
+        "type": "image",
+        "characterId": "jose_nazare",
+        "time": "Em Nazaré",
+        "ref": "Mt 1.1–25 · ONBV",
+        "badge": "Mateus 1 · Nazaré · O Sonho de José",
+        "image": "assets/media/mt_01/mt01_mateus_1_post.jpg",
+        "mediaHint": "Um carpinteiro acordando de madrugada numa casa simples, com a luz de um anjo se apagando no canto do quarto.",
+        "featuredCharacters": [
+          "jose_nazare"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu estava decidido a romper o noivado sem expor Maria. Então o anjo me disse em sonho que o menino seria "
+          },
+          {
+            "type": "term",
+            "key": "mateus1",
+            "value": "Emanuel"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "mt-01-1-25",
+          "ref": "Mateus 1.1–25",
+          "book": "mt",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.1.NVI"
+        },
+        "contextNote": "Mateus escreve para mostrar Jesus como o Messias prometido, filho de Davi e filho de Abraão (1.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt01-1",
+      "eraId": "mt_01",
+      "seriesTitle": "Mateus · O Rei que Nasceu",
+      "nextLabel": "Ir para Mt 2",
+      "nextReelId": "reel-mt02-1",
+      "characterId": "jose_nazare",
+      "videoAsset": "assets/media/mt_01/videos/mt01_mateus_1_reel.mp4",
+      "posterAsset": "assets/media/mt_01/mt01_mateus_1_post.jpg",
+      "mediaHint": "Um carpinteiro acordando de madrugada numa casa simples, com a luz de um anjo se apagando no canto do quarto.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu fiz o que o anjo mandou e dei ao menino o nome de Jesus.",
+      "subtitle": "“ele salvará o seu povo dos pecados deles” — Mt 1.21",
+      "ref": "Mt 1.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

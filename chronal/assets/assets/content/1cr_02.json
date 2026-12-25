@@ -1,0 +1,145 @@
+{
+  "characters": {},
+  "terms": {
+    "setimoFilho": {
+      "word": "o sétimo foi Davi",
+      "characterId": "criacao",
+      "question": "Davi era o sétimo ou o oitavo filho de Jessé?",
+      "characterAnswer": "Samuel conta oito filhos passando diante dele em Belém. Aqui só sete são nomeados, provavelmente porque um morreu sem descendência. O que importa ao registro é que o menor foi o escolhido.",
+      "appNote": "Em 1 Sm 16.10–11 e 17.12, Jessé tem oito filhos. A genealogia de Rt 4.18–22 também vai de Perez a Davi.",
+      "ref": "1 Cr 2.13–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_02",
+      "title": "Judá e a Família de Jessé",
+      "ref": "1 Cr 2.1–55",
+      "state": "playable",
+      "description": "Os filhos de Israel são listados, e a atenção vai para Judá: seus filhos com a cananeia e com Tamar, a linhagem de Perez até Boaz, Obede e Jessé, e os filhos de Jessé até Davi, o sétimo. Seguem os descendentes de Calebe e de Hezrom.",
+      "avatars": [
+        "juda",
+        "boaz",
+        "jesse",
+        "davi",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_02": [
+      {
+        "id": "st-1cr02-1",
+        "characterId": "criacao",
+        "time": "Registros das Famílias · Tribo de Judá",
+        "image": "assets/media/1cr_02/1cr02_tribo_de_juda_post.jpg",
+        "mediaHint": "Um rolo de genealogia aberto mostrando um ramo que sai de Judá, passa por Boaz e Jessé e termina numa pequena coroa ao lado do nome de Davi.",
+        "ref": "1 Cr 2.1–55 · ONBV",
+        "caption": "Os filhos de Israel foram doze. Mas o registro começa por Judá, a tribo dos reis."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_02": [
+      {
+        "id": "post-1cr02-tribo-de-juda",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Registros das Famílias · Tribo de Judá",
+        "ref": "1 Cr 2.1–55 · ONBV",
+        "badge": "1 Crônicas 2 · Genealogias · A Linhagem de Davi",
+        "image": "assets/media/1cr_02/1cr02_tribo_de_juda_post.jpg",
+        "mediaHint": "Um rolo de genealogia aberto mostrando um ramo que sai de Judá, passa por Boaz e Jessé e termina numa pequena coroa ao lado do nome de Davi.",
+        "featuredCharacters": [
+          "juda",
+          "perez",
+          "jesse",
+          "davi"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "De "
+          },
+          {
+            "type": "mention",
+            "characterId": "juda",
+            "value": "@juda"
+          },
+          {
+            "type": "text",
+            "value": " veio "
+          },
+          {
+            "type": "mention",
+            "characterId": "perez",
+            "value": "@perez.juda"
+          },
+          {
+            "type": "text",
+            "value": "; de Perez, Hezrom e Rão, até Naassom, Salmom e "
+          },
+          {
+            "type": "mention",
+            "characterId": "boaz",
+            "value": "@boaz.belem"
+          },
+          {
+            "type": "text",
+            "value": ". Boaz foi pai de Obede, e Obede, de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jesse",
+            "value": "@jesse.belem"
+          },
+          {
+            "type": "text",
+            "value": ". O primeiro filho de Jessé foi Eliabe, e "
+          },
+          {
+            "type": "term",
+            "key": "setimoFilho",
+            "value": "o sétimo foi Davi"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1cr-02-1-55",
+          "ref": "1 Crônicas 2.1–55",
+          "book": "1cr",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 55,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.2.NVI"
+        },
+        "contextNote": "Judá recebe a maior atenção nas genealogias (1 Cr 2–4), porque dela vieram os reis da casa de Davi.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr02-1",
+      "eraId": "1cr_02",
+      "seriesTitle": "1 Crônicas · As Genealogias",
+      "nextLabel": "Ir para 1 Cr 3",
+      "nextReelId": "reel-1cr03-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1cr_02/videos/1cr02_tribo_de_juda_reel.mp4",
+      "posterAsset": "assets/media/1cr_02/1cr02_tribo_de_juda_post.jpg",
+      "mediaHint": "Um rolo de genealogia aberto mostrando um ramo que sai de Judá, passa por Boaz e Jessé e termina numa pequena coroa ao lado do nome de Davi.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "De Judá a Jessé, e de Jessé ao sétimo filho: Davi.",
+      "subtitle": "“o sétimo foi Davi” — 1 Cr 2.15",
+      "ref": "1 Cr 2.1–55 · ONBV",
+      "comments": []
+    }
+  ]
+}

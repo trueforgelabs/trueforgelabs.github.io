@@ -1,0 +1,168 @@
+{
+  "characters": {
+    "aitofel": {
+      "id": "aitofel",
+      "name": "Aitofel",
+      "handle": "@aitofel.conselheiro",
+      "avatar": "assets/characters/aitofel/avatar.jpg",
+      "sheetAsset": "assets/characters/aitofel/sheet.jpg",
+      "status": "Conselho como palavra de Deus",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2sm_15",
+      "bio": "De Gilo. Meu conselho era recebido como se viesse do próprio Deus, primeiro por Davi e depois por Absalão. Quando preferiram outro conselho ao meu, selei meu jumento e voltei para casa.",
+      "lineage": "Gilo de Judá · Conselheiro real"
+    },
+    "husai": {
+      "id": "husai",
+      "name": "Husai",
+      "handle": "@husai.arquita",
+      "avatar": "assets/characters/husai/avatar.jpg",
+      "sheetAsset": "assets/characters/husai/sheet.jpg",
+      "status": "Amigo do rei infiltrado",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2sm_15",
+      "bio": "Arquita, amigo de Davi. Cheguei com a roupa rasgada e terra na cabeça para fugir com o rei, mas ele me mandou de volta a Jerusalém para desfazer o conselho de Aitofel.",
+      "lineage": "Clã dos arquitas · Amigo do rei"
+    }
+  },
+  "terms": {
+    "roubandoOCoracao": {
+      "word": "conquistando o coração",
+      "characterId": "davi",
+      "question": "Como Absalão conseguiu virar o povo contra você?",
+      "characterAnswer": "Ele se levantava cedo, ficava na porta da cidade e dizia a cada um que vinha pedir justiça: se eu fosse juiz, você teria razão! Beijava as pessoas em vez de deixar que se curvassem. Enquanto eu me afastava do povo depois do meu pecado, meu filho se aproximava.",
+      "appNote": "Aitofel era avô de Bate-Seba, segundo a comparação de 2 Sm 11.3 e 23.34, o que pode explicar sua adesão a Absalão. O Salmo 3 é atribuído a Davi 'quando fugia de seu filho Absalão'.",
+      "ref": "2 Sm 15.1–6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_15",
+      "title": "A Fuga de Davi pelo Monte das Oliveiras",
+      "ref": "2 Sm 15.1–37",
+      "state": "playable",
+      "description": "Absalão conquista o coração do povo na porta da cidade e se proclama rei em Hebrom, com o conselheiro Aitofel ao seu lado. Davi foge de Jerusalém descalço e chorando pelo monte das Oliveiras, manda a arca de volta com Zadoque e envia Husai para frustrar o conselho de Aitofel.",
+      "avatars": [
+        "davi",
+        "absalao",
+        "aitofel",
+        "husai"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_15": [
+      {
+        "id": "st-2sm15-1",
+        "characterId": "davi",
+        "time": "Subida do Monte das Oliveiras",
+        "image": "assets/media/2sm_15/2sm15_revolta_absalao_post.jpg",
+        "mediaHint": "Davi subindo o monte das Oliveiras descalço, com a cabeça coberta e chorando, seguido por seus servos e pela guarda estrangeira, enquanto Jerusalém fica para trás no vale.",
+        "ref": "2 Sm 15.1–37 · ONBV",
+        "caption": "Meu próprio filho se fez rei em Hebrom. Saí de Jerusalém com toda a minha casa antes que ele chegasse. Subi o monte das Oliveiras chorando, de cabeça coberta e descalço."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_15": [
+      {
+        "id": "post-2sm15-revolta-absalao",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Subida do Monte das Oliveiras",
+        "ref": "2 Sm 15.1–37 · ONBV",
+        "badge": "2 Samuel 15 · Fuga de Jerusalém · A Arca Fica",
+        "image": "assets/media/2sm_15/2sm15_revolta_absalao_post.jpg",
+        "mediaHint": "Davi subindo o monte das Oliveiras descalço, com a cabeça coberta e chorando, seguido por seus servos e pela guarda estrangeira, enquanto Jerusalém fica para trás no vale.",
+        "featuredCharacters": [
+          "davi",
+          "husai",
+          "absalao"
+        ],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "absalao",
+            "value": "@absalao.principe"
+          },
+          {
+            "type": "text",
+            "value": " passava as manhãs na porta da cidade e foi "
+          },
+          {
+            "type": "term",
+            "key": "roubandoOCoracao",
+            "value": "conquistando o coração"
+          },
+          {
+            "type": "text",
+            "value": " de Israel. Mandei Zadoque levar a arca de volta: se o Senhor quiser, Ele me fará voltar. Quando soube que "
+          },
+          {
+            "type": "mention",
+            "characterId": "aitofel",
+            "value": "@aitofel.conselheiro"
+          },
+          {
+            "type": "text",
+            "value": " estava com Absalão, orei: Senhor, transforma em loucura o conselho dele. E "
+          },
+          {
+            "type": "mention",
+            "characterId": "husai",
+            "value": "@husai.arquita"
+          },
+          {
+            "type": "text",
+            "value": " apareceu no alto do monte."
+          }
+        ],
+        "verse": {
+          "id": "2sm-15-1-37",
+          "ref": "2 Samuel 15.1–37",
+          "book": "2sm",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.15.NVI"
+        },
+        "contextNote": "Itai, um estrangeiro de Gate, insiste em seguir Davi na fuga: 'onde o rei estiver, ali estará o seu servo' (2 Sm 15.21), eco da lealdade de Rute.",
+        "comments": [
+          {
+            "characterId": "husai",
+            "role": "Amigo do rei",
+            "text": "Voltarei a Jerusalém e direi a Absalão: serei seu servo, como fui de seu pai. Assim desfarei o conselho de Aitofel."
+          },
+          {
+            "characterId": "aitofel",
+            "role": "Conselheiro de Absalão",
+            "text": "Fiz a minha escolha: o futuro está com o filho, não com o pai."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm15-1",
+      "eraId": "2sm_15",
+      "seriesTitle": "2 Samuel · A Revolta de Absalão",
+      "nextLabel": "Ir para 2 Sm 16",
+      "nextReelId": "reel-2sm16-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/2sm_15/videos/2sm15_revolta_absalao_reel.mp4",
+      "posterAsset": "assets/media/2sm_15/2sm15_revolta_absalao_post.jpg",
+      "mediaHint": "Davi subindo o monte das Oliveiras descalço, com a cabeça coberta e chorando, seguido por seus servos e pela guarda estrangeira, enquanto Jerusalém fica para trás no vale.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Subi o monte das Oliveiras chorando, fugindo do meu próprio filho.",
+      "subtitle": "“Se for da vontade de Deus, ele me fará voltar à cidade” — 2 Sm 15.25",
+      "ref": "2 Sm 15.1–37 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo92": {
+      "word": "Como é bom dar graças ao Senhor",
+      "characterId": "criacao",
+      "question": "Por que um salmo para o sábado?",
+      "characterAnswer": "Porque o descanso é o dia de lembrar quem é Deus. Ao parar o trabalho, o povo canta o que Deus fez e descobre que até na velhice pode continuar dando fruto.",
+      "appNote": "O título diz que o Sl 92 é um cântico para o dia de sábado, o único salmo com essa indicação. O sábado foi dado como descanso e memória da criação (Êx 20.8–11).",
+      "ref": "Sl 92 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_92",
+      "title": "Um Cântico para o Sábado",
+      "ref": "Sl 92.1–15",
+      "state": "playable",
+      "description": "Um cântico para o dia de descanso: é bom louvar a Deus de manhã e de noite, com instrumentos. Os maus brotam como erva e logo desaparecem, mas os justos florescem como palmeira e cedro, e dão fruto até na velhice.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_92": [
+      {
+        "id": "st-sl92-1",
+        "characterId": "criacao",
+        "time": "Dia de Sábado",
+        "image": "assets/media/sl_92/sl92_salmo_92_post.jpg",
+        "mediaHint": "Uma palmeira alta e um cedro do Líbano no pátio do templo, com idosos cantando ao som de uma lira de dez cordas.",
+        "ref": "Sl 92.1–15 · ONBV",
+        "caption": "O salmista canta: como é bom dar graças ao Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_92": [
+      {
+        "id": "post-sl92-salmo-92",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Dia de Sábado",
+        "ref": "Sl 92.1–15 · ONBV",
+        "badge": "Salmos 92 · Salmo · Palmeira e Cedro",
+        "image": "assets/media/sl_92/sl92_salmo_92_post.jpg",
+        "mediaHint": "Uma palmeira alta e um cedro do Líbano no pátio do templo, com idosos cantando ao som de uma lira de dez cordas.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 1104,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo92",
+            "value": "Como é bom dar graças ao Senhor"
+          },
+          {
+            "type": "text",
+            "value": ", anunciar de manhã o seu amor e de noite a sua fidelidade. Os maus brotam como a erva, mas os justos florescerão como a palmeira e crescerão como o cedro do Líbano. Mesmo na velhice darão fruto."
+          }
+        ],
+        "verse": {
+          "id": "sl-92-1-15",
+          "ref": "Salmos 92.1–15",
+          "book": "sl",
+          "chapter": 92,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.92.NVI"
+        },
+        "contextNote": "O salmista compara o justo a uma palmeira e a um cedro plantados na casa do Senhor (Sl 92.12–13).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl92-1",
+      "eraId": "sl_92",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 93",
+      "nextReelId": "reel-sl93-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_92/videos/sl92_salmo_92_reel.mp4",
+      "posterAsset": "assets/media/sl_92/sl92_salmo_92_post.jpg",
+      "mediaHint": "Uma palmeira alta e um cedro do Líbano no pátio do templo, com idosos cantando ao som de uma lira de dez cordas.",
+      "durationLabel": "0:34",
+      "likes": 862,
+      "caption": "No sábado, o povo canta: os justos florescem como palmeira, até na velhice.",
+      "subtitle": "“Como é bom dar graças ao Senhor” — Sl 92.1",
+      "ref": "Sl 92.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

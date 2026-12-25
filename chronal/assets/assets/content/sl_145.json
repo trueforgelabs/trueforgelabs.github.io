@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo145": {
+      "word": "Grande é o Senhor e por isso merece todo o nosso louvor",
+      "characterId": "davi",
+      "question": "Por que terminar com um louvor tão amplo?",
+      "characterAnswer": "Porque, no fim, eu queria que todo ser vivo louvasse a Deus. Comecei falando de mim e terminei chamando todas as criaturas.",
+      "appNote": "O Sl 145 é o último salmo de Davi e o último acróstico dos Salmos. Na tradição judaica, é recitado três vezes ao dia.",
+      "ref": "Sl 145 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_145",
+      "title": "Grande é o Senhor",
+      "ref": "Sl 145.1–21",
+      "state": "playable",
+      "description": "O último salmo de Davi é um acróstico de louvor. Ele vai bendizer o nome de Deus todos os dias, e cada geração contará as suas obras à seguinte. O Senhor é bondoso, compassivo e paciente; sustenta os que caem e está perto de todos os que o invocam.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_145": [
+      {
+        "id": "st-sl145-1",
+        "characterId": "davi",
+        "time": "Louvor de Geração em Geração",
+        "image": "assets/media/sl_145/sl145_salmo_145_post.jpg",
+        "mediaHint": "Pais contando aos filhos as obras de Deus, com cenas da criação ao fundo, enquanto um rei idoso canta com a harpa.",
+        "ref": "Sl 145.1–21 · ONBV",
+        "caption": "Eu cantarei a sua grandeza, ó meu Deus e meu Rei!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_145": [
+      {
+        "id": "post-sl145-salmo-145",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Louvor de Geração em Geração",
+        "ref": "Sl 145.1–21 · ONBV",
+        "badge": "Salmos 145 · Salmo de Davi · Perto de Quem Clama",
+        "image": "assets/media/sl_145/sl145_salmo_145_post.jpg",
+        "mediaHint": "Pais contando aos filhos as obras de Deus, com cenas da criação ao fundo, enquanto um rei idoso canta com a harpa.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1265,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo145",
+            "value": "Grande é o Senhor e por isso merece todo o nosso louvor"
+          },
+          {
+            "type": "text",
+            "value": ". Uma geração contará à outra as suas obras. O Senhor é cheio de graça e misericórdia. Ele sustenta os que caem e levanta os abatidos. O Senhor está perto de todos os que o invocam."
+          }
+        ],
+        "verse": {
+          "id": "sl-145-1-21",
+          "ref": "Salmos 145.1–21",
+          "book": "sl",
+          "chapter": 145,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.145.NVI"
+        },
+        "contextNote": "Davi diz que todo ser vivo louvará o santo nome de Deus para sempre (Sl 145.21).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl145-1",
+      "eraId": "sl_145",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 146",
+      "nextReelId": "reel-sl146-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_145/videos/sl145_salmo_145_reel.mp4",
+      "posterAsset": "assets/media/sl_145/sl145_salmo_145_post.jpg",
+      "mediaHint": "Pais contando aos filhos as obras de Deus, com cenas da criação ao fundo, enquanto um rei idoso canta com a harpa.",
+      "durationLabel": "0:31",
+      "likes": 1235,
+      "caption": "Grande é o Senhor! Eu canto, e uma geração conta à outra as suas obras.",
+      "subtitle": "“Grande é o Senhor e por isso merece todo o nosso louvor” — Sl 145.3",
+      "ref": "Sl 145.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "characters": {
+    "nabucodonosor": {
+      "id": "nabucodonosor",
+      "name": "Nabucodonosor",
+      "handle": "@nabucodonosor.babilonia",
+      "avatar": "assets/characters/nabucodonosor/avatar.jpg",
+      "sheetAsset": "assets/characters/nabucodonosor/sheet.jpg",
+      "status": "Rei da Babilônia",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2rs_24",
+      "bio": "Rei da Babilônia. Fiz de Judá um reino servo, levei o rei Joaquim e os tesouros do templo para a Babilônia e pus Zedequias no trono de Jerusalém.",
+      "lineage": "Rei da Babilônia"
+    },
+    "zedequias": {
+      "id": "zedequias",
+      "name": "Zedequias",
+      "handle": "@zedequias.juda",
+      "avatar": "assets/characters/zedequias/avatar.jpg",
+      "sheetAsset": "assets/characters/zedequias/sheet.jpg",
+      "status": "O último rei de Judá",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2rs_24",
+      "bio": "Filho de Josias, chamado Matanias antes de o rei da Babilônia mudar o meu nome. Reinei onze anos em Jerusalém e me rebelei contra Nabucodonosor.",
+      "lineage": "Filho de Josias · Rei de Judá"
+    },
+    "joaquim_rei": {
+      "id": "joaquim_rei",
+      "name": "Joaquim (Jeconias)",
+      "handle": "@joaquim.juda",
+      "avatar": "assets/characters/joaquim_rei/avatar.jpg",
+      "sheetAsset": "assets/characters/joaquim_rei/sheet.jpg",
+      "status": "Rei exilado na Babilônia · 2 Rs 24–25",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2rs_24",
+      "bio": "Filho de Jeoaquim, também chamado Jeconias. Reinou três meses em Jerusalém antes de ser levado cativo por Nabucodonosor; após trinta e sete anos de prisão, foi libertado na Babilônia e manteve viva a casa de Davi.",
+      "lineage": "Filho de Jeoaquim · Pai de Sealtiel · Casa de Davi (2 Rs 24.8–15; 25.27–30; Mt 1.11–12)"
+    }
+  },
+  "terms": {
+    "zedequiasNome": {
+      "word": "mudei o nome dele para Zedequias",
+      "characterId": "nabucodonosor",
+      "question": "Por que mudar o nome do novo rei de Judá?",
+      "characterAnswer": "Porque um rei que recebe o nome do seu senhor sabe a quem pertence. O faraó tinha feito o mesmo com Jeoaquim. Dar um nome é mostrar quem manda.",
+      "appNote": "Entre os exilados desse período estavam o profeta Ezequiel (Ez 1.1–3); Daniel e seus amigos foram levados um pouco antes (Dn 1.1–6). Jeremias profetizava em Jerusalém nessa época.",
+      "ref": "2 Rs 24.12–17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_24",
+      "title": "Os Primeiros Exilados",
+      "ref": "2 Rs 24.1–20",
+      "state": "playable",
+      "description": "Nabucodonosor, rei da Babilônia, submete Jeoaquim, que se rebela depois de três anos. Bandos inimigos atacam Judá, como os profetas anunciaram. Joaquim reina três meses; Nabucodonosor cerca Jerusalém e leva para a Babilônia o rei, sua mãe, os tesouros do templo e dez mil prisioneiros, entre eles artesãos e ferreiros. Matanias é posto no trono com o nome de Zedequias.",
+      "avatars": [
+        "nabucodonosor",
+        "zedequias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_24": [
+      {
+        "id": "st-2rs24-1",
+        "characterId": "nabucodonosor",
+        "time": "Portas de Jerusalém · Oitavo Ano de Nabucodonosor",
+        "image": "assets/media/2rs_24/2rs24_primeiro_exilio_post.jpg",
+        "mediaHint": "Nabucodonosor a cavalo diante das portas de Jerusalém observando a longa fila de exilados — o jovem rei Joaquim, oficiais e artesãos — e carroças com os utensílios de ouro do templo.",
+        "ref": "2 Rs 24.1–20 · ONBV",
+        "caption": "O rei Joaquim, sua mãe e seus oficiais saíram da cidade e se entregaram a mim. Era o oitavo ano do meu reinado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_24": [
+      {
+        "id": "post-2rs24-primeiro-exilio",
+        "type": "image",
+        "characterId": "nabucodonosor",
+        "time": "Portas de Jerusalém · Oitavo Ano de Nabucodonosor",
+        "ref": "2 Rs 24.1–20 · ONBV",
+        "badge": "2 Reis 24 · Jerusalém · O Rei Levado para a Babilônia",
+        "image": "assets/media/2rs_24/2rs24_primeiro_exilio_post.jpg",
+        "mediaHint": "Nabucodonosor a cavalo diante das portas de Jerusalém observando a longa fila de exilados — o jovem rei Joaquim, oficiais e artesãos — e carroças com os utensílios de ouro do templo.",
+        "featuredCharacters": [
+          "nabucodonosor",
+          "zedequias"
+        ],
+        "likes": 988,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Levei de Jerusalém o rei Joaquim, os príncipes, os melhores soldados, os artesãos e os ferreiros: dez mil prisioneiros. Só ficaram na terra os pobres. Pus no trono Matanias, tio do rei, e "
+          },
+          {
+            "type": "term",
+            "key": "zedequiasNome",
+            "value": "mudei o nome dele para Zedequias"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2rs-24-1-20",
+          "ref": "2 Reis 24.1–20",
+          "book": "2rs",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.24.NVI"
+        },
+        "contextNote": "O texto atribui a queda aos pecados de Manassés e ao sangue inocente que ele derramou, que o Senhor não quis perdoar (2 Rs 24.3–4).",
+        "comments": [
+          {
+            "characterId": "zedequias",
+            "role": "Rei de Judá",
+            "text": "O rei da Babilônia me pôs no trono. Mas Jerusalém ainda é a cidade de Davi."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs24-1",
+      "eraId": "2rs_24",
+      "seriesTitle": "2 Reis · O Exílio",
+      "nextLabel": "Ir para 2 Rs 25",
+      "nextReelId": "reel-2rs25-1",
+      "characterId": "nabucodonosor",
+      "videoAsset": "assets/media/2rs_24/videos/2rs24_primeiro_exilio_reel.mp4",
+      "posterAsset": "assets/media/2rs_24/2rs24_primeiro_exilio_post.jpg",
+      "mediaHint": "Nabucodonosor a cavalo diante das portas de Jerusalém observando a longa fila de exilados — o jovem rei Joaquim, oficiais e artesãos — e carroças com os utensílios de ouro do templo.",
+      "durationLabel": "0:30",
+      "likes": 1074,
+      "caption": "Levei dez mil prisioneiros de Jerusalém para a Babilônia.",
+      "subtitle": "“só ficaram na terra as pessoas pobres e sem profissão” — 2 Rs 24.14",
+      "ref": "2 Rs 24.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

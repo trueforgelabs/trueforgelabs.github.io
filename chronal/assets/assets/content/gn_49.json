@@ -1,0 +1,268 @@
+{
+  "characters": {},
+  "terms": {
+    "cetroDeJuda": {
+      "word": "o cetro não se apartará de Judá",
+      "characterId": "juda",
+      "question": "Por que a profecia sobre o “Leão e o Cetro de Judá” é uma das mais famosas da Bíblia?",
+      "characterAnswer": "Quando meu pai pronunciou essas palavras sobre mim — logo depois de corrigir a impulsividade de Rúben, Simeão e Levi — ele anunciou uma promessa que me fez tremer: de Judá viria a liderança real e um Rei eterno a quem todos os povos obedecerão!",
+      "appNote": "Gênesis 49.8–12 conecta diretamente a promessa do descendente vencedor de Gn 3.15 e a bênção das nações de Gn 12.3 à linhagem real da tribo de Judá — cumprida em Davi, Salomão e em Jesus, “o Leão da tribo de Judá” (Ap 5.5)!",
+      "ref": "Gn 49.8–12 · ONBV"
+    },
+    "ramoFrutifero": {
+      "word": "ramo frutífero junto a uma fonte",
+      "characterId": "jose",
+      "question": "Por que Jacó comparou José a uma árvore cujos galhos ultrapassam o muro?",
+      "characterAnswer": "Porque minha vida inteira foi marcada por flechas de hostilidade — a cisterna, a escravidão, a calúnia, a prisão — mas as mãos do Poderoso de Jacó mantiveram meu arco firme, e as raízes profundas junto à fonte de Deus fizeram meus frutos transbordarem por cima do muro até abençoar o Egito e o mundo inteiro!",
+      "appNote": "A bênção de José (Gn 49.22–26) é a mais longa e poética de todas, invocando cinco títulos grandiosos de Deus: o Poderoso de Jacó, o Pastor, a Rocha de Israel, o Deus de teu pai e o Todo-Poderoso.",
+      "ref": "Gn 49.22–26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_49",
+      "title": "As Bênçãos de Jacó · As Doze Tribos de Israel",
+      "ref": "Gn 49.1–33",
+      "state": "playable",
+      "description": "Reunindo seus doze filhos ao redor do leito, Israel pronuncia bênçãos proféticas sobre cada tribo — destacando o cetro real de Judá e a fecundidade de José — e parte em paz.",
+      "avatars": [
+        "jaco",
+        "juda",
+        "jose",
+        "ruben",
+        "simeao",
+        "levi",
+        "benjamim"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_49": [
+      {
+        "id": "st-gn49-1",
+        "characterId": "jaco",
+        "time": "Gósen · Os doze filhos reunidos",
+        "image": "assets/media/gn_49/gn49_doze_filhos_post.jpg",
+        "mediaHint": "Interior solene e luminoso da casa de Jacó em Gósen: o patriarca Israel de cabelos brancos (aparência canônica) cercado em semicírculo pelos seus doze filhos (Rúben, Simeão, Levi, Judá, José, Benjamim e irmãos) ouvindo em silêncio reverente suas últimas palavras proféticas.",
+        "ref": "Gn 49.1–12 · ONBV",
+        "caption": "Reuni todos os meus doze filhos ao redor do meu leito para anunciar o futuro de cada tribo. Sobre Judá repousa o cetro real — e a ele obedecerão os povos!"
+      },
+      {
+        "id": "st-gn49-2",
+        "characterId": "jose",
+        "time": "Leito de Israel · Bênção sobre José",
+        "image": "assets/media/gn_49/gn49_bencao_jose_post.jpg",
+        "mediaHint": "Jacó idoso (aparência canônica) abençoando José (aparência canônica, de cabeça inclinada com lágrimas de gratidão) sob luz cálida dourada que entra pela janela, enquanto ao fundo os demais irmãos acompanham em paz.",
+        "ref": "Gn 49.22–33 · ONBV",
+        "caption": "Meu pai me chamou de ramo frutífero junto a uma fonte e pediu para ser sepultado junto a Lia, Abraão, Sara, Isaque e Rebeca em Macpela. Então recolheu os pés na cama e partiu em paz."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_49": [
+      {
+        "id": "post-gn49-leao-cetro-juda",
+        "type": "image",
+        "characterId": "juda",
+        "time": "Gósen · O Leão e o Cetro",
+        "ref": "Gn 49.1–12 · ONBV",
+        "badge": "Gênesis 49 · Parte 1/3 · Profecia sobre Judá",
+        "image": "assets/media/gn_49/gn49_doze_filhos_post.jpg",
+        "mediaHint": "Cena majestosa ao redor do leito de Israel em Gósen: Jacó idoso (aparência canônica) com a mão erguida em profecia sobre Judá (aparência canônica, humilde e atento) diante de Rúben, Simeão, Levi e todos os irmãos.",
+        "featuredCharacters": [
+          "jaco",
+          "juda",
+          "ruben",
+          "simeao",
+          "levi"
+        ],
+        "likes": 1045,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nosso pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " falou com total honestidade sobre a instabilidade de "
+          },
+          {
+            "type": "mention",
+            "characterId": "ruben",
+            "value": "@ruben"
+          },
+          {
+            "type": "text",
+            "value": " e a violência passada de "
+          },
+          {
+            "type": "mention",
+            "characterId": "simeao",
+            "value": "@simeao"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "levi",
+            "value": "@levi"
+          },
+          {
+            "type": "text",
+            "value": " — e então pronunciou sobre mim a bênção real: “Seus irmãos o louvarão; "
+          },
+          {
+            "type": "term",
+            "key": "cetroDeJuda",
+            "value": "o cetro não se apartará de Judá"
+          },
+          {
+            "type": "text",
+            "value": ", até que venha Aquele a quem pertence, e a Ele obedecerão as nações!”"
+          }
+        ],
+        "verse": {
+          "id": "gn-49-1-12",
+          "ref": "Gênesis 49.1–12",
+          "book": "gn",
+          "chapter": 49,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.49.NVI"
+        },
+        "contextNote": "Repare na graça redentora da Escritura: Levi seria disperso entre as tribos como disciplina — mas em Êxodo e Números essa mesma dispersão se transforma em bênção, colocando sacerdotes levitas em todo Israel!",
+        "comments": []
+      },
+      {
+        "id": "post-gn49-tribos-bencao-jose",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Gósen · O Poderoso de Jacó",
+        "ref": "Gn 49.13–27 · ONBV",
+        "badge": "Gênesis 49 · Parte 2/3 · As demais tribos e José",
+        "image": "assets/media/gn_49/gn49_bencao_jose_post.jpg",
+        "mediaHint": "Luz dourada entrando sobre o leito de Jacó em Gósen enquanto ele derrama palavras de bênção sobre José (aparência canônica) e sobre o jovem Benjamim (aparência canônica) com os demais irmãos em círculo.",
+        "featuredCharacters": [
+          "jaco",
+          "jose",
+          "benjamim"
+        ],
+        "likes": 978,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de abençoar Zebulom, Issacar, Dã, Gade, Aser e Naftali — interrompendo no meio para suspirar “A tua salvação aguardo, ó Senhor!” — meu pai derramou sobre mim a bênção do "
+          },
+          {
+            "type": "term",
+            "key": "ramoFrutifero",
+            "value": "ramo frutífero junto a uma fonte"
+          },
+          {
+            "type": "text",
+            "value": ", guardado pelo Pastor e Rocha de Israel, e encerrou abençoando o corajoso "
+          },
+          {
+            "type": "mention",
+            "characterId": "benjamim",
+            "value": "@benjamim"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-49-13-27",
+          "ref": "Gênesis 49.13–27",
+          "book": "gn",
+          "chapter": 49,
+          "fromVerse": 13,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.49.NVI"
+        },
+        "contextNote": "Gênesis 49.18 (“A tua salvação aguardo, ó Senhor!”) é a primeira vez em toda a Bíblia em que aparece a palavra hebraica *yeshuah* — “salvação”!",
+        "comments": []
+      },
+      {
+        "id": "post-gn49-morte-israel",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Gósen · O último suspiro de Israel",
+        "ref": "Gn 49.28–33 · ONBV",
+        "badge": "Gênesis 49 · Parte 3/3 · Reunido ao seu povo",
+        "image": "assets/media/gn_49/gn49_partida_israel_post.jpg",
+        "mediaHint": "Cena serena e poética ao crepúsculo em Gósen: Jacó/Israel repousando em paz completa sobre seu leito com os doze filhos unidos ao redor em respeito silencioso e José segurando suavemente a mão do pai.",
+        "featuredCharacters": [
+          "jaco",
+          "jose",
+          "juda",
+          "benjamim"
+        ],
+        "likes": 912,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Abençoei cada um dos meus doze filhos segundo a sua vocação e dei minha última ordem: sepultem-me com meus pais na "
+          },
+          {
+            "type": "term",
+            "key": "cavernaMacpela",
+            "value": "caverna de Macpela"
+          },
+          {
+            "type": "text",
+            "value": ", onde descansam Abraão, Sara, Isaque, Rebeca — e onde eu mesmo sepultei "
+          },
+          {
+            "type": "mention",
+            "characterId": "lia",
+            "value": "@lia"
+          },
+          {
+            "type": "text",
+            "value": ". Recolhi meus pés na cama, expirei em paz e fui reunido ao meu povo."
+          }
+        ],
+        "verse": {
+          "id": "gn-49-28-33",
+          "ref": "Gênesis 49.28–33",
+          "book": "gn",
+          "chapter": 49,
+          "fromVerse": 28,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.49.NVI"
+        },
+        "contextNote": "Repare na ternura tardia de Jacó no v. 31: no fim da vida, o patriarca que antes desprezara Lia escolhe expressamente descansar ao lado dela — mãe de Judá e de metade das tribos de Israel — na caverna de Macpela!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn49-1",
+      "eraId": "gn_49",
+      "seriesTitle": "As Doze Tribos · O Cetro de Judá e a Paz de Israel",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn49-1",
+      "characterId": "jaco",
+      "videoAsset": "assets/media/gn_49/videos/gn49_doze_filhos.mp4",
+      "posterAsset": "assets/media/gn_49/gn49_doze_filhos_post.jpg",
+      "mediaHint": "Vídeo animado: luz dourada envolvendo os doze filhos unidos ao redor do leito de Israel enquanto ecoa a profecia do cetro de Judá e a despedida serena do patriarca.",
+      "durationLabel": "0:12",
+      "likes": 960,
+      "caption": "Em seu último fôlego, Israel abençoa as doze tribos, anuncia o Rei que virá de Judá e parte em paz.",
+      "subtitle": "“O cetro não se apartará de Judá até que venha Aquele a quem pertence.” — Gn 49.10",
+      "ref": "Gn 49.8–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

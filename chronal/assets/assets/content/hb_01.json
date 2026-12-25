@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "irmaos_fe": {
+      "id": "irmaos_fe",
+      "name": "Irmãos na fé",
+      "handle": "@irmaos.na.fe",
+      "avatar": "assets/characters/irmaos_fe/avatar.jpg",
+      "sheetAsset": "assets/characters/irmaos_fe/sheet.jpg",
+      "status": "Hoje, se ouvirem a sua voz",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "hb_01",
+      "bio": "Nós somos os irmãos que receberam esta palavra de exortação. Nos primeiros dias, fomos escarnecidos, sofremos com os presos e perdemos os nossos bens com alegria. Com o tempo, alguns de nós começaram a se cansar.",
+      "lineage": "Destinatários da exortação"
+    }
+  },
+  "terms": {
+    "hebreus1": {
+      "word": "ele nos falou por intermédio do seu Filho",
+      "characterId": "irmaos_fe",
+      "question": "Por que comparar o Filho aos anjos?",
+      "characterAnswer": "Porque nós respeitávamos muito as mensagens trazidas pelos anjos. Mas Deus nunca disse a nenhum anjo: Você é meu Filho. O Filho está acima de todos eles.",
+      "appNote": "O texto não diz quem escreveu esta exortação. Ela cita os Salmos várias vezes para mostrar quem é o Filho (1.5–13).",
+      "ref": "Hb 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "hb_01",
+      "title": "Deus Nos Falou pelo Filho",
+      "ref": "Hb 1.1–14",
+      "state": "playable",
+      "description": "Deus falou muitas vezes aos antepassados por meio dos profetas; agora falou pelo seu Filho, por meio de quem fez o universo. O Filho resplandece a glória de Deus, purificou os pecados e se assentou à direita da Majestade. As Escrituras mostram que ele é muito superior aos anjos: a nenhum anjo Deus disse você é meu Filho.",
+      "avatars": [
+        "irmaos_fe",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "hb_01": [
+      {
+        "id": "st-hb01-1",
+        "characterId": "irmaos_fe",
+        "time": "Reunidos em Casa",
+        "image": "assets/media/hb_01/hb01_hebreus_1_post.jpg",
+        "mediaHint": "Uma pequena reunião de cristãos à luz de lamparinas numa casa simples, ouvindo alguém ler um rolo em voz alta.",
+        "ref": "Hb 1.1–14 · ONBV",
+        "caption": "Nós ouvimos que Deus falou pelo Filho."
+      }
+    ]
+  },
+  "postsByEra": {
+    "hb_01": [
+      {
+        "id": "post-hb01-hebreus-1",
+        "type": "image",
+        "characterId": "irmaos_fe",
+        "time": "Reunidos em Casa",
+        "ref": "Hb 1.1–14 · ONBV",
+        "badge": "Hebreus 1 · A Comunidade · Superior aos Anjos",
+        "image": "assets/media/hb_01/hb01_hebreus_1_post.jpg",
+        "mediaHint": "Uma pequena reunião de cristãos à luz de lamparinas numa casa simples, ouvindo alguém ler um rolo em voz alta.",
+        "featuredCharacters": [
+          "irmaos_fe"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nós conhecíamos os profetas desde crianças. Então ouvimos: nestes dias, "
+          },
+          {
+            "type": "term",
+            "key": "hebreus1",
+            "value": "ele nos falou por intermédio do seu Filho"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "hb-01-1-14",
+          "ref": "Hebreus 1.1–14",
+          "book": "hb",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/HEB.1.NVI"
+        },
+        "contextNote": "1.3 diz que o Filho resplandece a glória de Deus e se assentou à direita da Majestade nas alturas.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-hb01-1",
+      "eraId": "hb_01",
+      "seriesTitle": "Hebreus · O Filho Superior",
+      "nextLabel": "Ir para Hb 2",
+      "nextReelId": "reel-hb02-1",
+      "characterId": "irmaos_fe",
+      "videoAsset": "assets/media/hb_01/videos/hb01_hebreus_1_reel.mp4",
+      "posterAsset": "assets/media/hb_01/hb01_hebreus_1_post.jpg",
+      "mediaHint": "Uma pequena reunião de cristãos à luz de lamparinas numa casa simples, ouvindo alguém ler um rolo em voz alta.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Nós ouvimos: o Filho resplandece a glória de Deus.",
+      "subtitle": "“Há muito tempo Deus falou de muitas maneiras diferentes aos nossos pais por intermédio dos profetas” — Hb 1.1",
+      "ref": "Hb 1.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

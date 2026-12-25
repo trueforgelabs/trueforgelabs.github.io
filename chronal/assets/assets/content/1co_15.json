@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "1corintios15": {
+      "word": "ele apareceu também a mim",
+      "characterId": "paulo",
+      "question": "E se Cristo não tivesse ressuscitado?",
+      "characterAnswer": "Então a nossa pregação seria inútil e a fé de vocês também. Eu seria uma falsa testemunha de Deus. Mas Cristo ressuscitou, e eu o vi.",
+      "appNote": "Paulo cita testemunhas vivas: mais de quinhentos irmãos viram Jesus de uma só vez, e muitos ainda estavam vivos (15.6).",
+      "ref": "1Co 15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1co_15",
+      "title": "Ó Morte, Onde Está a Sua Vitória?",
+      "ref": "1Co 15.1–58",
+      "state": "playable",
+      "description": "Paulo lembra o evangelho que recebeu: Cristo morreu pelos pecados, foi sepultado e ressuscitou, segundo as Escrituras. Apareceu a Pedro, aos Doze, a mais de quinhentos irmãos e, por último, a Paulo. Se Cristo não ressuscitou, a fé é inútil. Mas ele ressuscitou, o primeiro entre muitos. Assim como todos morrem em Adão, todos serão vivificados em Cristo, e todos serão transformados.",
+      "avatars": [
+        "paulo",
+        "jesus",
+        "pedro",
+        "adao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1co_15": [
+      {
+        "id": "st-1co15-1",
+        "characterId": "paulo",
+        "time": "Diante da Morte",
+        "image": "assets/media/1co_15/1co15_1corintios_15_post.jpg",
+        "mediaHint": "Um túmulo aberto na rocha ao nascer do sol, com a pedra rolada para o lado.",
+        "ref": "1Co 15.1–58 · ONBV",
+        "caption": "Eu também o vi, por último."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1co_15": [
+      {
+        "id": "post-1co15-1corintios-15",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Diante da Morte",
+        "ref": "1Co 15.1–58 · ONBV",
+        "badge": "1 Coríntios 15 · Corinto · A Ressurreição",
+        "image": "assets/media/1co_15/1co15_1corintios_15_post.jpg",
+        "mediaHint": "Um túmulo aberto na rocha ao nascer do sol, com a pedra rolada para o lado.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Alguns em Corinto diziam que os mortos não ressuscitam. Eu respondi com o que vi: por último, "
+          },
+          {
+            "type": "term",
+            "key": "1corintios15",
+            "value": "ele apareceu também a mim"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1co-15-1-58",
+          "ref": "1 Coríntios 15.1–58",
+          "book": "1co",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 58,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CO.15.NVI"
+        },
+        "contextNote": "15.55 cita Os 13.14: ó morte, onde está a sua vitória?",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1co15-1",
+      "eraId": "1co_15",
+      "seriesTitle": "1 Coríntios · A Ressurreição",
+      "nextLabel": "Ir para 1Co 16",
+      "nextReelId": "reel-1co16-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/1co_15/videos/1co15_1corintios_15_reel.mp4",
+      "posterAsset": "assets/media/1co_15/1co15_1corintios_15_post.jpg",
+      "mediaHint": "Um túmulo aberto na rocha ao nascer do sol, com a pedra rolada para o lado.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Eu pergunto: Ó morte, onde está a sua vitória?",
+      "subtitle": "“Cristo realmente ressuscitou dentre os mortos” — 1Co 15.20",
+      "ref": "1Co 15.1–58 · ONBV",
+      "comments": []
+    }
+  ]
+}

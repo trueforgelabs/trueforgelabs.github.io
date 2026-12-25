@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "proverbios11": {
+      "word": "A pessoa generosa terá sempre mais e mais",
+      "characterId": "salomao",
+      "question": "Como dar e ficar mais rico?",
+      "characterAnswer": "Não é uma regra de mercado. É o jeito de Deus: quem abre a mão recebe de volta de muitas formas. Eu vi isso acontecer com quem repartia.",
+      "appNote": "Paulo ecoa a ideia em 2 Co 9.6: quem semeia com fartura colhe com fartura. A balança justa era exigida pela Lei (Lv 19.35–36).",
+      "ref": "Pv 11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_11",
+      "title": "A Alma Generosa",
+      "ref": "Pv 11.1–31",
+      "state": "playable",
+      "description": "O Senhor detesta a balança falsa e se agrada do peso justo. Com o orgulho vem a desgraça; com os humildes está a sabedoria. Onde não há conselho o povo cai. A pessoa generosa prospera, e quem dá de beber também recebe.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_11": [
+      {
+        "id": "st-pv11-1",
+        "characterId": "salomao",
+        "time": "No Mercado",
+        "image": "assets/media/pv_11/pv11_proverbios_11_post.jpg",
+        "mediaHint": "Uma balança justa num mercado de Jerusalém, com um comerciante honesto pesando grãos e outro, ao lado, escondendo um peso falso.",
+        "ref": "Pv 11.1–31 · ONBV",
+        "caption": "Eu vi no mercado: o Senhor detesta a balança desonesta."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_11": [
+      {
+        "id": "post-pv11-proverbios-11",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "No Mercado",
+        "ref": "Pv 11.1–31 · ONBV",
+        "badge": "Provérbios 11 · Provérbios de Salomão · A Balança Justa",
+        "image": "assets/media/pv_11/pv11_proverbios_11_post.jpg",
+        "mediaHint": "Uma balança justa num mercado de Jerusalém, com um comerciante honesto pesando grãos e outro, ao lado, escondendo um peso falso.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor repudia a balança desonesta. Quando chega o orgulho, vem a desgraça. Há quem dê muito e fique mais rico. "
+          },
+          {
+            "type": "term",
+            "key": "proverbios11",
+            "value": "A pessoa generosa terá sempre mais e mais"
+          },
+          {
+            "type": "text",
+            "value": ". Quem dá de beber também receberá água. Eu aprendi isso governando."
+          }
+        ],
+        "verse": {
+          "id": "pv-11-1-31",
+          "ref": "Provérbios 11.1–31",
+          "book": "pv",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.11.NVI"
+        },
+        "contextNote": "Onde não há conselho o povo cai, mas na multidão de conselheiros há segurança (Pv 11.14).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv11-1",
+      "eraId": "pv_11",
+      "seriesTitle": "Provérbios · Os Ditados de Salomão",
+      "nextLabel": "Ir para Pv 12",
+      "nextReelId": "reel-pv12-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/pv_11/videos/pv11_proverbios_11_reel.mp4",
+      "posterAsset": "assets/media/pv_11/pv11_proverbios_11_post.jpg",
+      "mediaHint": "Uma balança justa num mercado de Jerusalém, com um comerciante honesto pesando grãos e outro, ao lado, escondendo um peso falso.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "A alma generosa prospera. Eu vi quem abre a mão receber mais.",
+      "subtitle": "“A pessoa generosa terá sempre mais e mais” — Pv 11.25",
+      "ref": "Pv 11.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

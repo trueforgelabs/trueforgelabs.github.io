@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse21": {
+      "word": "Ele enxugará todas as lágrimas dos olhos deles",
+      "characterId": "joao_apostolo",
+      "question": "Por que não há templo na cidade?",
+      "characterAnswer": "Eu procurei e não vi templo, porque o Senhor Deus Todo-poderoso e o Cordeiro são o seu templo. A cidade não precisa de sol, porque a glória de Deus a ilumina.",
+      "appNote": "Nos portões estão os nomes das doze tribos de Israel e, nos alicerces, os dos doze apóstolos do Cordeiro (21.12–14).",
+      "ref": "Ap 21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_21",
+      "title": "Todas as Coisas Novas",
+      "ref": "Ap 21.1–27",
+      "state": "playable",
+      "description": "João vê um novo céu e uma nova terra, e a cidade santa, a nova Jerusalém, descendo de Deus como uma noiva. Uma voz anuncia que Deus morará com os homens e enxugará todas as lágrimas: não haverá mais morte, nem choro, nem dor. Aquele que está no trono diz: estou fazendo novas todas as coisas. A cidade é de ouro puro, com muros de jaspe e portões de pérola; não tem templo, porque Deus e o Cordeiro são o seu templo.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_21": [
+      {
+        "id": "st-ap21-1",
+        "characterId": "joao_apostolo",
+        "time": "Num Monte Muito Alto",
+        "image": "assets/media/ap_21/ap21_apocalipse_21_post.jpg",
+        "mediaHint": "Uma cidade de ouro transparente com muros de pedras preciosas descendo do céu, com doze portões de pérola brilhando.",
+        "ref": "Ap 21.1–27 · ONBV",
+        "caption": "Eu vi a nova Jerusalém descer do céu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_21": [
+      {
+        "id": "post-ap21-apocalipse-21",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Num Monte Muito Alto",
+        "ref": "Ap 21.1–27 · ONBV",
+        "badge": "Apocalipse 21 · A Nova Jerusalém · Portões de Pérola",
+        "image": "assets/media/ap_21/ap21_apocalipse_21_post.jpg",
+        "mediaHint": "Uma cidade de ouro transparente com muros de pedras preciosas descendo do céu, com doze portões de pérola brilhando.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu, João, vi a cidade santa descer do céu. Uma voz do trono anunciou que Deus moraria com os homens: "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse21",
+            "value": "Ele enxugará todas as lágrimas dos olhos deles"
+          },
+          {
+            "type": "text",
+            "value": ", e não haverá mais morte."
+          }
+        ],
+        "verse": {
+          "id": "ap-21-1-27",
+          "ref": "Apocalipse 21.1–27",
+          "book": "ap",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.21.NVI"
+        },
+        "contextNote": "Na nova criação, o mar já não existia mais (21.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap21-1",
+      "eraId": "ap_21",
+      "seriesTitle": "Apocalipse · A Nova Jerusalém",
+      "nextLabel": "Ir para Ap 22",
+      "nextReelId": "reel-ap22-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_21/videos/ap21_apocalipse_21_reel.mp4",
+      "posterAsset": "assets/media/ap_21/ap21_apocalipse_21_post.jpg",
+      "mediaHint": "Uma cidade de ouro transparente com muros de pedras preciosas descendo do céu, com doze portões de pérola brilhando.",
+      "durationLabel": "0:35",
+      "likes": 951,
+      "caption": "Eu ouvi: Veja, eu estou fazendo novas todas as coisas!",
+      "subtitle": "“a morada de Deus agora está entre os homens” — Ap 21.3",
+      "ref": "Ap 21.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

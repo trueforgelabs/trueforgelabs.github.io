@@ -1,0 +1,145 @@
+{
+  "characters": {
+    "calebe": {
+      "id": "calebe",
+      "name": "Calebe",
+      "handle": "@calebe.juda",
+      "avatar": "assets/characters/calebe/avatar.jpg",
+      "sheetAsset": "assets/characters/calebe/sheet.jpg",
+      "status": "Fiel de coração inteiro",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "nm_01",
+      "bio": "Filho de Jefoné, da tribo de Judá. Homem de espírito inabalável que não mediu a promessa pelo tamanho dos gigantes, mas pela grandeza do Deus vivo.",
+      "lineage": "Filho de Jefoné · Tribo de Judá"
+    }
+  },
+  "terms": {
+    "censoSinai": {
+      "word": "recenseamento das doze tribos no Sinai",
+      "characterId": "moises",
+      "question": "Por que Deus mandou contar cada homem pelo próprio nome antes de deixar o Sinai?",
+      "characterAnswer": "Porque diante do Senhor ninguém é apenas um número numa multidão! Cada família, cada clã e cada nome foi chamado individualmente para saber que pertencemos a um povo organizado e pronto para caminhar sob a proteção do Deus vivo.",
+      "appNote": "O nome hebraico do livro de Números é “Bemidbar” (“No Deserto”). O censo de Nm 1 soma 603.550 homens acima de 20 anos (sem contar os levitas), confirmando o cumprimento visível da promessa de multiplicação feita a Abraão.",
+      "ref": "Nm 1.1–46 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_01",
+      "title": "O Primeiro Censo no Deserto do Sinai",
+      "ref": "Nm 1.1–54",
+      "state": "playable",
+      "description": "No primeiro dia do segundo mês do segundo ano após a saída do Egito, o Senhor ordena o recenseamento das doze tribos aptas para a marcha e separa os levitas para zelar pelo Tabernáculo.",
+      "avatars": [
+        "moises",
+        "arao",
+        "josue",
+        "calebe",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_01": [
+      {
+        "id": "st-nm01-1",
+        "characterId": "moises",
+        "time": "Deserto do Sinai · 2º Ano",
+        "image": "assets/media/nm_01/nm01_censo_tribos_post.jpg",
+        "mediaHint": "Moisés e Arão com doze chefes tribais diante da Tenda do Encontro contando os clãs de Israel ao sol da manhã no deserto do Sinai.",
+        "ref": "Nm 1.1–46 · ONBV",
+        "caption": "Mais de seiscentos mil homens alistados nome por nome diante da Tenda do Encontro — a família que desceu pequena ao Egito agora é uma nação inteira pronta para marchar!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_01": [
+      {
+        "id": "post-nm01-censo-doze-tribos",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Tenda do Encontro · Deserto do Sinai",
+        "ref": "Nm 1.1–54 · ONBV",
+        "badge": "Números 1 · Capítulo completo · Preparação para a marcha",
+        "image": "assets/media/nm_01/nm01_censo_tribos_post.jpg",
+        "mediaHint": "Grande vista do acampamento no deserto do Sinai: Moisés, Arão e os doze líderes tribais registrando as famílias de Israel enquanto os levitas cercam o Tabernáculo.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "calebe",
+          "eleazar"
+        ],
+        "likes": 794,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No primeiro dia do segundo mês do segundo ano depois da nossa saída do Egito, o Senhor me falou na Tenda do Encontro e ordenou o "
+          },
+          {
+            "type": "term",
+            "key": "censoSinai",
+            "value": "recenseamento das doze tribos no Sinai"
+          },
+          {
+            "type": "text",
+            "value": " junto com "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e um líder de cada tribo. Contamos 603.550 homens prontos para defender o povo — enquanto os levitas foram separados para guardar, desmontar e conduzir o Tabernáculo no coração do acampamento!"
+          }
+        ],
+        "verse": {
+          "id": "nm-1-1-54",
+          "ref": "Números 1.1–54",
+          "book": "nm",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 54,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.1.NVI"
+        },
+        "contextNote": "A tribo de José aparece dividida em duas tribos completas (Efraim e Manassés), mantendo doze tribos militares enquanto Levi fica dedicado ao cuidado integral do Tabernáculo.",
+        "comments": [
+          {
+            "characterId": "calebe",
+            "role": "Tribo de Judá",
+            "text": "Nossa tribo de Judá respondeu em peso: mais de setenta e quatro mil homens prontos! Onde o Senhor mandar marchar, iremos juntos.",
+            "replies": []
+          },
+          {
+            "characterId": "arao",
+            "role": "Sumo Sacerdote",
+            "text": "Cada levita conhece seu posto ao redor da Tenda — o acampamento inteiro repousa guardado pela presença do Senhor.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm01-1",
+      "eraId": "nm_01",
+      "seriesTitle": "Números 1 · O Censo no Deserto do Sinai",
+      "nextLabel": "Próximo: As Quatro Bandeiras ao Redor da Tenda",
+      "nextReelId": "reel-nm02-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/nm_01/videos/nm01_censo_reel.mp4",
+      "posterAsset": "assets/media/nm_01/nm01_censo_tribos_post.jpg",
+      "mediaHint": "Animação 2D aérea revelando o acampamento das doze tribos tomando forma ao redor do Tabernáculo iluminado no deserto do Sinai.",
+      "durationLabel": "0:32",
+      "likes": 710,
+      "caption": "Contamos cada família pelo nome diante da Tenda: já não somos escravos dispersos, mas um povo livre pronto para caminhar com o Senhor!",
+      "subtitle": "“Fizeram tudo exatamente como o Senhor havia ordenado.” — Nm 1.54",
+      "ref": "Nm 1.1–54 · ONBV",
+      "comments": []
+    }
+  ]
+}

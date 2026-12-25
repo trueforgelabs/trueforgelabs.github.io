@@ -1,0 +1,133 @@
+{
+  "characters": {},
+  "terms": {
+    "harmoniaHeranca": {
+      "word": "casar-se livremente com quem desejarem dentro do clã de seu pai",
+      "characterId": "filhas_zelofeade",
+      "question": "A orientação final tirou de vocês cinco o direito que haviam conquistado?",
+      "characterAnswer": "De jeito nenhum! A nossa herança continuou 100% garantida! O Senhor apenas uniu o nosso direito com a preocupação justa dos anciãos da nossa tribo: podemos escolher livremente com quem nos casar dentro dos clãs de Manassés — e assim fizemos com alegria, garantindo que a terra do nosso pai nunca se perca nem no Ano do Jubileu!",
+      "appNote": "O encerramento de Números (Nm 36.13) fecha o ciclo completo da travessia do deserto nas campinas de Moabe, diante do Jordão e de Jericó — preparando diretamente os grandes discursos finais de Moisés em Deuteronômio!",
+      "ref": "Nm 36.1–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_36",
+      "title": "Herança Preservada nas Campinas de Moabe",
+      "ref": "Nm 36.1–13",
+      "state": "playable",
+      "description": "Os chefes de Manassés apresentam uma preocupação legítima sobre a permanência das terras tribais. Com sabedoria, Deus harmoniza o direito das filhas de Zelofeade com a unidade de cada tribo — e Israel encerra a longa marcha acampado diante de Jericó.",
+      "avatars": [
+        "filhas_zelofeade",
+        "moises",
+        "josue",
+        "eleazar",
+        "calebe",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_36": [
+      {
+        "id": "st-nm36-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Diante de Jericó",
+        "image": "assets/media/nm_36/nm36_campinas_moabe_post.jpg",
+        "mediaHint": "Vista majestosa ao pôr do sol nas campinas de Moabe: Moisés, Josué, Eleazar, Calebe e as filhas de Zelofeade contemplando o rio Jordão brilhando diante das palmeiras de Jericó.",
+        "ref": "Nm 36.1–13 · ONBV",
+        "caption": "Da partida no Monte Sinai até as margens do Jordão: quarenta anos depois, a nova geração está de pé diante de Jericó, com justiça firmada e pronta para ouvir minhas últimas palavras antes de atravessar!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_36": [
+      {
+        "id": "post-nm36-heranca-fronteira",
+        "type": "image",
+        "characterId": "filhas_zelofeade",
+        "time": "Campinas de Moabe · Margens do Jordão",
+        "ref": "Nm 36.1–13 · ONBV",
+        "badge": "Números 36 · Capítulo completo · Chegada ao Jordão",
+        "image": "assets/media/nm_36/nm36_campinas_moabe_post.jpg",
+        "mediaHint": "Cena luminosa de celebração e expectativa junto ao rio Jordão: Macla, Tirza, Hogla, Milca e Noa com suas famílias de Manassés enquanto Moisés, Josué, Eleazar e Calebe contemplam Canaã do outro lado.",
+        "featuredCharacters": [
+          "filhas_zelofeade",
+          "moises",
+          "josue",
+          "eleazar",
+          "calebe"
+        ],
+        "likes": 926,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando os chefes de Gileade procuraram "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " temendo que a herança da tribo de Manassés mudasse de tribo caso nos casássemos fora dela, o Senhor confirmou o nosso direito com equilíbrio: podemos "
+          },
+          {
+            "type": "term",
+            "key": "harmoniaHeranca",
+            "value": "casar-se livremente com quem desejarem dentro do clã de seu pai"
+          },
+          {
+            "type": "text",
+            "value": ". Nós cinco — Macla, Tirza, Hogla, Milca e Noa — obedecemos com alegria, preservando intacta a terra da nossa família às portas de Canaã!"
+          }
+        ],
+        "verse": {
+          "id": "nm-36-1-13",
+          "ref": "Números 36.1–13",
+          "book": "nm",
+          "chapter": 36,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.36.NVI"
+        },
+        "contextNote": "Números termina com uma imagem de estabilidade jurídica, justiça familiar e expectativa serena nas margens do Jordão — abrindo diretamente o cenário de Deuteronômio.",
+        "comments": [
+          {
+            "characterId": "moises",
+            "role": "Líder de Israel",
+            "text": "Chegamos enfim às margens do Jordão, diante de Jericó. Antes de subir o monte para me despedir, quero reunir esta nova geração para relembrar toda a aliança do Senhor.",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "Do censo ao pé do Sinai às campinas de Moabe diante de Jericó: entre murmurações e milagres, uma nova geração amadureceu no deserto e está pronta para ouvir a despedida de Moisés às portas da Terra Prometida.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm36-1",
+      "eraId": "nm_36",
+      "seriesTitle": "Fim de Números · Diante do Jordão",
+      "nextLabel": "Ir para Deuteronômio · Dt 1",
+      "nextReelId": "reel-dt01-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/nm_36/videos/nm36_jordao_reel.mp4",
+      "posterAsset": "assets/media/nm_36/nm36_campinas_moabe_post.jpg",
+      "mediaHint": "Panorama dourado das campinas de Moabe às margens do Jordão: toda a nova geração de Israel olhando para a Terra Prometida ao pôr do sol.",
+      "durationLabel": "0:34",
+      "likes": 908,
+      "caption": "Quarenta anos de travessia chegam enfim às margens do Jordão: uma nova geração está pronta, e o meu coração se prepara para deixar minhas últimas palavras a Israel!",
+      "subtitle": "“Nas campinas de Moabe, junto ao Jordão, em frente a Jericó.” — Nm 36.13",
+      "ref": "Nm 36.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "characters": {},
+  "terms": {
+    "tacaDePrata": {
+      "word": "taça de prata",
+      "characterId": "jose",
+      "question": "Por que José mandou esconder a taça de prata justo no saco de Benjamim?",
+      "characterAnswer": "Foi o teste final e definitivo do coração dos meus irmãos! Eu lhes dei a chance perfeita de irem embora livres para Canaã abandonando o filho favorito de Raquel como escravo no Egito — exatamente como fizeram comigo vinte anos atrás. Precisava saber se eles tinham mudado de verdade.",
+      "appNote": "A resposta dos irmãos em Gn 44.13–14 emociona: nenhum deles fugiu! Todos rasgaram suas vestes, carregaram os jumentos e voltaram unidos à cidade ao lado de Benjamim.",
+      "ref": "Gn 44.1–14 · ONBV"
+    },
+    "sacrificioJuda": {
+      "word": "“Fique este teu servo como escravo no lugar do rapaz”",
+      "characterId": "juda",
+      "question": "Qual o peso histórico desse discurso de Judá diante de José?",
+      "characterAnswer": "Há vinte anos fui eu quem sugeriu vender José como escravo sem me importar com a dor do nosso pai. Hoje me ofereci para ficar escravo para sempre no Egito no lugar de Benjamim para que o nosso pai não morresse de tristeza. Foi o dia em que a redenção completou sua obra no meu coração.",
+      "appNote": "O discurso de Judá em Gn 44.18–34 é o discurso mais longo e comovente de todo o livro de Gênesis — e o gesto de sacrifício substitutivo de Judá derrete completamente a máscara de José no versículo seguinte (Gn 45.1)!",
+      "ref": "Gn 44.18–34 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_44",
+      "title": "A Taça de Prata · O Sacrifício de Judá",
+      "ref": "Gn 44.1–34",
+      "state": "playable",
+      "description": "O teste definitivo: a taça de prata é achada no saco de Benjamim, mas os irmãos se recusam a abandoná-lo — e Judá se oferece como escravo no lugar do caçula.",
+      "avatars": [
+        "jose",
+        "juda",
+        "benjamim",
+        "jaco"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_44": [
+      {
+        "id": "st-gn44-1",
+        "characterId": "benjamim",
+        "time": "Estrada fora da cidade · Taça descoberta",
+        "image": "assets/media/gn_44/gn44_taca_prata_post.jpg",
+        "mediaHint": "Estrada poeirenta sob o sol da manhã saindo do Egito: o mordomo de José erguendo a reluzente taça de prata retirada do saco de Benjamim (aparência canônica, assustado) enquanto os dez irmãos rasgam suas vestes solidários ao seu lado.",
+        "ref": "Gn 44.1–13 · ONBV",
+        "caption": "Fomos alcançados na estrada acusados de roubo! O mordomo abriu do saco mais velho ao mais novo — e a taça de prata apareceu no meu saco. Mas nenhum irmão me abandonou!"
+      },
+      {
+        "id": "st-gn44-2",
+        "characterId": "juda",
+        "time": "Palácio de José · Súplica de redenção",
+        "image": "assets/media/gn_44/gn44_discurso_juda_post.jpg",
+        "mediaHint": "Salão de José no Egito: Judá (aparência canônica) ajoelhado com o coração aberto e lágrimas sinceras diante do governador José (aparência canônica, profundamente comovido e quase sem conseguir conter as lágrimas), protegendo Benjamim atrás de si.",
+        "ref": "Gn 44.18–34 · ONBV",
+        "caption": "A alma do nosso pai está ligada à alma deste menino. Peço-te, meu senhor: deixa-me ficar como escravo no lugar de Benjamim, e permite que o rapaz volte para o pai!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_44": [
+      {
+        "id": "post-gn44-taca-no-saco",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Saída do Egito · O teste final",
+        "ref": "Gn 44.1–17 · ONBV",
+        "badge": "Gênesis 44 · Parte 1/3 · O teste da lealdade",
+        "image": "assets/media/gn_44/gn44_taca_prata_post.jpg",
+        "mediaHint": "Estrada do deserto na saída do Egito: sacos de cereal abertos em fila diante do mordomo egípcio segurando a taça de prata retirada do saco de Benjamim, enquanto Judá e os irmãos permanecem unidos ao lado do caçula.",
+        "featuredCharacters": [
+          "jose",
+          "benjamim",
+          "juda"
+        ],
+        "likes": 864,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ordenei ao meu mordomo que colocasse a minha "
+          },
+          {
+            "type": "term",
+            "key": "tacaDePrata",
+            "value": "taça de prata"
+          },
+          {
+            "type": "text",
+            "value": " na boca do saco de "
+          },
+          {
+            "type": "mention",
+            "characterId": "benjamim",
+            "value": "@benjamim"
+          },
+          {
+            "type": "text",
+            "value": " e os alcançasse na estrada. Quando a taça foi achada, ofereci aos outros dez liberdade total para voltar em paz ao nosso pai — deixando apenas Benjamim como meu escravo. Eu precisava ver o que fariam agora!"
+          }
+        ],
+        "verse": {
+          "id": "gn-44-1-17",
+          "ref": "Gênesis 44.1–17",
+          "book": "gn",
+          "chapter": 44,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.44.NVI"
+        },
+        "contextNote": "Repare na frase de Judá no v. 16: “Deus descobriu a culpa de teus servos.” Ele não se refere à taça (ele sabia que Benjamim era inocente), mas ao pecado antigo de vinte anos atrás contra José!",
+        "comments": []
+      },
+      {
+        "id": "post-gn44-discurso-juda",
+        "type": "image",
+        "characterId": "juda",
+        "time": "Palácio de José · O maior discurso de Gênesis",
+        "ref": "Gn 44.18–34 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · Em lugar do irmão",
+        "image": "assets/media/gn_44/gn44_discurso_juda_post.jpg",
+        "mediaHint": "Cena de grande intensidade emocional no salão egípcio: Judá (aparência canônica) dando um passo à frente para suplicar com paixão e integridade diante de José (aparência canônica) enquanto os demais irmãos acompanham emocionados.",
+        "featuredCharacters": [
+          "juda",
+          "jose",
+          "benjamim",
+          "jaco"
+        ],
+        "likes": 1280,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Aproximei-me do governador e abri o coração inteiro pelo nosso pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " e por "
+          },
+          {
+            "type": "mention",
+            "characterId": "benjamim",
+            "value": "@benjamim"
+          },
+          {
+            "type": "text",
+            "value": ": "
+          },
+          {
+            "type": "term",
+            "key": "sacrificioJuda",
+            "value": "“Fique este teu servo como escravo no lugar do rapaz”"
+          },
+          {
+            "type": "text",
+            "value": ". Nunca mais venderíamos um irmão — eu prefiro a escravidão a partir o coração do meu pai outra vez!"
+          }
+        ],
+        "verse": {
+          "id": "gn-44-18-34",
+          "ref": "Gênesis 44.18–34",
+          "book": "gn",
+          "chapter": 44,
+          "fromVerse": 18,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.44.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Este é o ápice da transformação moral de Judá (de Gn 37 → Gn 38 → Gn 44): o filho que propôs vender um irmão como escravo agora se oferece como escravo voluntário para salvar o outro — antecipando séculos depois o sacrifício substitutivo do maior descendente da tribo de Judá!",
+        "comments": [
+          {
+            "characterId": "juda",
+            "role": "O coração do pai idoso (Gn 44.18–29)",
+            "text": "Por favor, meu senhor, permita que este seu servo lhe diga uma palavra sem que se acenda a sua ira! Nosso pai já é idoso e tem um filho nascido em sua velhice: o irmão dele morreu, só restou este de sua mãe, e nosso pai o ama de toda a alma.",
+            "replies": []
+          },
+          {
+            "characterId": "juda",
+            "role": "Ligados pela alma (Gn 44.30–32)",
+            "text": "A vida do nosso pai está ligada à vida deste menino! Se eu voltar para casa sem Benjamim, assim que ele vir que o rapaz não está conosco, morrerá de desgosto — e faremos os cabelos brancos dele descerem de tristeza à sepultura. Eu mesmo me tornei fiador dele!",
+            "replies": []
+          },
+          {
+            "characterId": "juda",
+            "role": "A oferta substitutiva (Gn 44.33–34)",
+            "text": "Por isso, peço-te agora: deixe que eu, teu servo, fique aqui como escravo do meu senhor no lugar do rapaz, e deixe que ele volte com os irmãos! Como poderia eu voltar para o meu pai sem o menino? Não suportaria ver a desgraça que cairia sobre o meu pai!",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn44-coracao-provado",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Palácio de José · A máscara não aguenta mais",
+        "ref": "Gn 44.33–34 · ONBV",
+        "badge": "Gênesis 44 · Parte 3/3 · Corações transformados",
+        "image": "assets/media/gn_44/gn44_jose_comovido_post.jpg",
+        "mediaHint": "Close emotivo de José (aparência canônica) erguendo-se de sua cadeira de governador com os olhos transbordando de lágrimas diante da oferta nobre de Judá e dos irmãos unidos ao redor de Benjamim.",
+        "featuredCharacters": [
+          "jose",
+          "juda",
+          "benjamim"
+        ],
+        "likes": 1120,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Acabou o teste! Ao ouvir "
+          },
+          {
+            "type": "mention",
+            "characterId": "juda",
+            "value": "@juda"
+          },
+          {
+            "type": "text",
+            "value": " — o mesmo que um dia sugeriu me vender — oferecer a própria liberdade para proteger "
+          },
+          {
+            "type": "mention",
+            "characterId": "benjamim",
+            "value": "@benjamim"
+          },
+          {
+            "type": "text",
+            "value": " e poupar o coração de nosso pai, minhas forças para fingir desapareceram por completo. Chegou a hora de revelar quem eu sou!"
+          }
+        ],
+        "verse": {
+          "id": "gn-44-33-34-eco",
+          "ref": "Gênesis 44.33–34",
+          "book": "gn",
+          "chapter": 44,
+          "fromVerse": 33,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.44.NVI"
+        },
+        "contextNote": "A transição entre o fim de Gn 44 e Gn 45.1 é imediata: mal Judá termina de pronunciar “meu pai”, José manda sair todos os egípcios da sala e se revela em lágrimas!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn44-1",
+      "eraId": "gn_44",
+      "seriesTitle": "A Taça de Prata · O Sacrifício de Judá",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn44-1",
+      "characterId": "juda",
+      "videoAsset": "assets/media/gn_44/videos/gn44_discurso_juda.mp4",
+      "posterAsset": "assets/media/gn_44/gn44_discurso_juda_post.jpg",
+      "mediaHint": "Vídeo animado: o momento arrebatador em que Judá se ajoelha diante de José oferecendo-se como escravo no lugar de Benjamim, encerrando vinte anos de culpa.",
+      "durationLabel": "0:12",
+      "likes": 1140,
+      "caption": "O irmão que sugeriu vender José agora oferece a própria liberdade para salvar Benjamim — derretendo o coração do governador.",
+      "subtitle": "“Deixa-me ficar como escravo no lugar do rapaz.” — Gn 44.33",
+      "ref": "Gn 44.18–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

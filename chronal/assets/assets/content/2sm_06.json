@@ -1,0 +1,133 @@
+{
+  "characters": {
+    "abinadabe_uza": {
+      "id": "abinadabe_uza",
+      "name": "Abinadabe",
+      "handle": "@abinadabe.arca",
+      "avatar": "assets/characters/abinadabe_uza/avatar.jpg",
+      "sheetAsset": "assets/characters/abinadabe_uza/sheet.jpg",
+      "status": "Guardião da arca · 1 Sm 7; 2 Sm 6",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2sm_06",
+      "bio": "Morador de Quiriate-Jearim cuja casa na colina abrigou a arca da aliança por décadas até Davi buscá-la; pai de Uzá e Aiô.",
+      "lineage": "Pai de Uzá e Aiô · Casa de Abinadabe em Quiriate-Jearim (1 Sm 7.1; 2 Sm 6.3)"
+    }
+  },
+  "terms": {
+    "coleteDeLinho": {
+      "word": "colete sacerdotal de linho",
+      "characterId": "davi",
+      "question": "Por que o rei dançou vestido como um sacerdote, sem o manto real?",
+      "characterAnswer": "Porque naquele dia eu não queria ser visto como rei, e sim como servo diante do Rei verdadeiro. Deixei o manto de lado e dancei como qualquer israelita alegre. A glória era da arca, não minha.",
+      "appNote": "A morte de Uzá (2 Sm 6.6–7) relembra que a arca devia ser carregada por levitas com varas (Nm 4.15; 1 Cr 15.13–15). O Salmo 24 é tradicionalmente ligado a esta procissão.",
+      "ref": "2 Sm 6.14–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_06",
+      "title": "Davi Dança diante da Arca",
+      "ref": "2 Sm 6.1–23",
+      "state": "playable",
+      "description": "Davi leva a arca de Quiriate-Jearim num carro novo; Uzá toca nela e morre. A arca fica três meses na casa de Obede-Edom, que é abençoada. Depois, Davi a conduz a Jerusalém dançando com todas as forças, e Mical o despreza.",
+      "avatars": [
+        "davi",
+        "mical"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_06": [
+      {
+        "id": "st-2sm06-1",
+        "characterId": "davi",
+        "time": "Cidade de Davi · Entrada da Arca",
+        "image": "assets/media/2sm_06/2sm06_arca_danca_post.jpg",
+        "mediaHint": "Davi vestindo um colete sacerdotal de linho, dançando de braços abertos à frente da arca da aliança levada nos ombros pelos levitas, enquanto Mical observa da janela do palácio.",
+        "ref": "2 Sm 6.1–23 · ONBV",
+        "caption": "Da primeira vez, pusemos a arca num carro novo, e Uzá morreu ao tocá-la. Fiquei com medo e irritado. Agora, os levitas a carregam nos ombros, como o Senhor mandou."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_06": [
+      {
+        "id": "post-2sm06-arca-danca",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Cidade de Davi · Entrada da Arca",
+        "ref": "2 Sm 6.1–23 · ONBV",
+        "badge": "2 Samuel 6 · Jerusalém · Alegria diante do Senhor",
+        "image": "assets/media/2sm_06/2sm06_arca_danca_post.jpg",
+        "mediaHint": "Davi vestindo um colete sacerdotal de linho, dançando de braços abertos à frente da arca da aliança levada nos ombros pelos levitas, enquanto Mical observa da janela do palácio.",
+        "featuredCharacters": [
+          "davi",
+          "mical"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Dancei diante do Senhor com todas as minhas forças, vestindo um "
+          },
+          {
+            "type": "term",
+            "key": "coleteDeLinho",
+            "value": "colete sacerdotal de linho"
+          },
+          {
+            "type": "text",
+            "value": ", ao som de trombetas e gritos de alegria. "
+          },
+          {
+            "type": "mention",
+            "characterId": "mical",
+            "value": "@mical.princesa"
+          },
+          {
+            "type": "text",
+            "value": " me desprezou e disse que eu me exibi como um qualquer. Respondi: foi diante do Senhor que eu dancei, e vou me tornar ainda mais humilde aos meus próprios olhos!"
+          }
+        ],
+        "verse": {
+          "id": "2sm-06-1-23",
+          "ref": "2 Samuel 6.1–23",
+          "book": "2sm",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.6.NVI"
+        },
+        "contextNote": "Mical não teve filhos até o dia da sua morte (2 Sm 6.23), encerrando qualquer possibilidade de herdeiro que unisse as casas de Saul e de Davi.",
+        "comments": [
+          {
+            "characterId": "mical",
+            "role": "Filha de Saul",
+            "text": "Que bela figura fez hoje o rei de Israel, tirando a roupa diante das servas, como um homem qualquer!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm06-1",
+      "eraId": "2sm_06",
+      "seriesTitle": "2 Samuel · Davi Rei",
+      "nextLabel": "Ir para 2 Sm 7",
+      "nextReelId": "reel-2sm07-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/2sm_06/videos/2sm06_arca_danca_reel.mp4",
+      "posterAsset": "assets/media/2sm_06/2sm06_arca_danca_post.jpg",
+      "mediaHint": "Davi vestindo um colete sacerdotal de linho, dançando de braços abertos à frente da arca da aliança levada nos ombros pelos levitas, enquanto Mical observa da janela do palácio.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Dancei com todas as forças diante do Senhor quando a arca entrou em Jerusalém.",
+      "subtitle": "“dançava diante do Senhor com todas as suas forças” — 2 Sm 6.14",
+      "ref": "2 Sm 6.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

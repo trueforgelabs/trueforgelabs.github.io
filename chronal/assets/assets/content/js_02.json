@@ -1,0 +1,135 @@
+{
+  "characters": {
+    "raabe": {
+      "id": "raabe",
+      "name": "Raabe",
+      "handle": "@raabe.jerico",
+      "avatar": "assets/characters/raabe/avatar.jpg",
+      "sheetAsset": "assets/characters/raabe/sheet.jpg",
+      "status": "Fé corajosa nas muralhas de Jericó",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "js_02",
+      "bio": "Moradora de Jericó que reconheceu o Deus de Israel antes mesmo de as águas do Jordão se abrirem, protegeu os espias no terraço e pendurou o cordão escarlate em sua janela.",
+      "lineage": "Resgatada de Jericó · Integrada ao povo de Israel"
+    }
+  },
+  "terms": {
+    "cordaoEscarlate": {
+      "word": "cordão vermelho na janela",
+      "characterId": "raabe",
+      "question": "Por que você arriscou a própria vida escondendo os espias de Israel dentro da muralha de Jericó?",
+      "characterAnswer": "Porque o coração de todos aqui já derreteu de medo, mas no meu peito nasceu uma certeza: o Senhor, o Deus de Israel, entregou esta terra a eles. Eu só pedi misericórdia para a minha casa — e agora este cordão vermelho na janela é o sinal de vida para toda a minha família!",
+      "appNote": "O cordão escarlate (Js 2.18) ecoa o sangue do cordeiro nos umbrais da Páscoa (Êx 12) como sinal de livramento pela fé. Raabe entra na genealogia de Davi e de Jesus (Mt 1.5).",
+      "ref": "Js 2.18–21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_02",
+      "title": "Raabe e o Cordão Escarlate",
+      "ref": "Js 2.1–24",
+      "state": "playable",
+      "description": "Josué envia dois espias secretamente a Jericó. Eles se abrigam na casa de Raabe, que declara sua fé no Deus de Israel e recebe o sinal do cordão escarlate na janela.",
+      "avatars": [
+        "raabe",
+        "josue",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_02": [
+      {
+        "id": "st-js02-1",
+        "characterId": "raabe",
+        "time": "Muralhas de Jericó · Noite",
+        "image": "assets/media/js_02/js02_raabe_cordao_post.jpg",
+        "mediaHint": "Raabe no terraço de sua casa embutida na muralha de Jericó à noite, ajudando dois espias israelitas a descerem por uma corda vermelha escarlate sob o luar.",
+        "ref": "Js 2.1–24 · ONBV",
+        "caption": "Toda Jericó está paralisada de terror desde que ouvimos falar do Mar Vermelho! Eu escondi os dois mensageiros debaixo do linho no meu terraço, porque sei que o Deus deles é Deus em cima nos céus e embaixo na terra."
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_02": [
+      {
+        "id": "post-js02-raabe-cordao",
+        "type": "image",
+        "characterId": "raabe",
+        "time": "Muralhas de Jericó · Noite",
+        "ref": "Js 2.1–24 · ONBV",
+        "badge": "Josué 2 · Espias em Jericó · Cordão Escarlate",
+        "image": "assets/media/js_02/js02_raabe_cordao_post.jpg",
+        "mediaHint": "Raabe no terraço de sua casa embutida na muralha de Jericó à noite, ajudando dois espias israelitas a descerem por uma corda vermelha escarlate sob o luar.",
+        "featuredCharacters": [
+          "raabe",
+          "josue"
+        ],
+        "likes": 854,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os soldados do rei bateram à minha porta procurando os dois homens enviados por "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": ", mas eu os escondi no terraço e os ajudei a escapar pela muralha. Antes de partirem, fizeram juramento comigo: vou amarrar este "
+          },
+          {
+            "type": "term",
+            "key": "cordaoEscarlate",
+            "value": "cordão vermelho na janela"
+          },
+          {
+            "type": "text",
+            "value": " e reunir meu pai, minha mãe e meus irmãos aqui dentro!"
+          }
+        ],
+        "verse": {
+          "id": "js-02-1-24",
+          "ref": "Josué 2.1–24",
+          "book": "js",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.2.NVI"
+        },
+        "contextNote": "Antes de qualquer batalha, a primeira pessoa salva em Canaã é uma estrangeira de Jericó que crê no testemunho das obras de Deus.",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "Líder de Israel",
+            "text": "Os dois homens voltaram cheios de ânimo com o que você fez e com o que declarou. Nossa palavra está empenhada: sua casa será poupada!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js02-1",
+      "eraId": "js_02",
+      "seriesTitle": "Conquista da Promessa · Jericó",
+      "nextLabel": "Ir para Js 3",
+      "nextReelId": "reel-js03-1",
+      "characterId": "raabe",
+      "videoAsset": "assets/media/js_02/videos/js02_raabe_cordao_reel.mp4",
+      "posterAsset": "assets/media/js_02/js02_raabe_cordao_post.jpg",
+      "mediaHint": "Raabe no terraço de sua casa embutida na muralha de Jericó à noite, ajudando dois espias israelitas a descerem por uma corda vermelha escarlate sob o luar.",
+      "durationLabel": "0:32",
+      "likes": 818,
+      "caption": "O coração de toda a cidade derreteu, mas eu confiei no Deus dos céus e da terra. O cordão escarlate já está na minha janela!",
+      "subtitle": "“O Senhor, o Deus de vocês, é Deus lá em cima nos céus e aqui embaixo na terra.” — Js 2.11",
+      "ref": "Js 2.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

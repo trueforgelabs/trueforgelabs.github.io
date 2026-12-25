@@ -1,0 +1,162 @@
+{
+  "characters": {
+    "isaias": {
+      "id": "isaias",
+      "name": "Isaías",
+      "handle": "@isaias.profeta",
+      "avatar": "assets/characters/isaias/avatar.jpg",
+      "sheetAsset": "assets/characters/isaias/sheet.jpg",
+      "status": "Profeta em Jerusalém",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2rs_19",
+      "bio": "Filho de Amoz, profeta do Senhor nos dias do rei Ezequias. Levei ao rei a resposta do Senhor contra a Assíria, anunciei a cura dele e vi a sombra voltar dez pontos no relógio de sol de Acaz.",
+      "lineage": "Filho de Amoz · Profeta"
+    },
+    "amoz": {
+      "id": "amoz",
+      "name": "Amoz",
+      "handle": "@amoz.jerusalem",
+      "avatar": "assets/characters/amoz/avatar.jpg",
+      "sheetAsset": "assets/characters/amoz/sheet.jpg",
+      "status": "Pai do profeta Isaías · 2 Rs 19; Is 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2rs_19",
+      "bio": "Pai do profeta Isaías em Jerusalém, no reino de Judá.",
+      "lineage": "Pai do profeta Isaías (2 Rs 19.2; Is 1.1)"
+    }
+  },
+  "terms": {
+    "filhaDeSiao": {
+      "word": "a virgem, a filha de Sião, não tem medo de você",
+      "characterId": "isaias",
+      "question": "Por que chamar Jerusalém de 'virgem, filha de Sião'?",
+      "characterAnswer": "Porque o inimigo achava que ela seria tomada como qualquer cidade. Mas ela pertence ao Senhor, e Ele a guarda. Quem zomba de Jerusalém zomba do Santo de Israel.",
+      "appNote": "O mesmo relato aparece em Is 36–37 e 2 Cr 32. Senaqueribe é morto pelos filhos Adrameleque e Sarezer no templo de Nisroque, em Nínive (2 Rs 19.37).",
+      "ref": "2 Rs 19.20–34 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_19",
+      "title": "A Carta Estendida diante do Senhor",
+      "ref": "2 Rs 19.1–37",
+      "state": "playable",
+      "description": "Ezequias rasga as vestes e manda consultar o profeta Isaías, que responde: não tenha medo. Senaqueribe envia uma carta ameaçadora; Ezequias a estende diante do Senhor no templo e ora. Isaías anuncia que o rei da Assíria não entrará em Jerusalém. Naquela noite, o anjo do Senhor mata 185 mil soldados assírios. Senaqueribe volta a Nínive e é assassinado pelos filhos.",
+      "avatars": [
+        "isaias",
+        "ezequias",
+        "senaqueribe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_19": [
+      {
+        "id": "st-2rs19-1",
+        "characterId": "isaias",
+        "time": "Templo e Acampamento Assírio",
+        "image": "assets/media/2rs_19/2rs19_carta_diante_do_senhor_post.jpg",
+        "mediaHint": "O rei Ezequias ajoelhado no templo com uma carta aberta estendida diante do altar, enquanto ao longe, sob o luar, o acampamento assírio jaz em silêncio.",
+        "ref": "2 Rs 19.1–37 · ONBV",
+        "caption": "Os oficiais do rei chegaram à minha casa cobertos de pano de saco. O rei pedia: ore pelo remanescente que ainda sobrevive."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_19": [
+      {
+        "id": "post-2rs19-carta-diante-do-senhor",
+        "type": "image",
+        "characterId": "isaias",
+        "time": "Templo e Acampamento Assírio",
+        "ref": "2 Rs 19.1–37 · ONBV",
+        "badge": "2 Reis 19 · Jerusalém · Só o Senhor é Deus",
+        "image": "assets/media/2rs_19/2rs19_carta_diante_do_senhor_post.jpg",
+        "mediaHint": "O rei Ezequias ajoelhado no templo com uma carta aberta estendida diante do altar, enquanto ao longe, sob o luar, o acampamento assírio jaz em silêncio.",
+        "featuredCharacters": [
+          "isaias",
+          "ezequias",
+          "senaqueribe"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei "
+          },
+          {
+            "type": "mention",
+            "characterId": "ezequias",
+            "value": "@ezequias.juda"
+          },
+          {
+            "type": "text",
+            "value": " subiu ao templo e estendeu a carta de "
+          },
+          {
+            "type": "mention",
+            "characterId": "senaqueribe",
+            "value": "@senaqueribe.assiria"
+          },
+          {
+            "type": "text",
+            "value": " diante do Senhor. Mandei dizer: "
+          },
+          {
+            "type": "term",
+            "key": "filhaDeSiao",
+            "value": "a virgem, a filha de Sião, não tem medo de você"
+          },
+          {
+            "type": "text",
+            "value": ". O rei da Assíria não entrará nesta cidade nem atirará uma flecha contra ela. Naquela mesma noite, o anjo do Senhor passou pelo acampamento assírio."
+          }
+        ],
+        "verse": {
+          "id": "2rs-19-1-37",
+          "ref": "2 Reis 19.1–37",
+          "book": "2rs",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.19.NVI"
+        },
+        "contextNote": "O anjo do Senhor mata 185 mil soldados naquela noite, e Senaqueribe volta para Nínive (2 Rs 19.35–36).",
+        "comments": [
+          {
+            "characterId": "ezequias",
+            "role": "Rei de Judá",
+            "text": "Agora, Senhor, nosso Deus, salva-nos do poder desse rei, para que todos os reinos da terra saibam que só o Senhor é Deus."
+          },
+          {
+            "characterId": "senaqueribe",
+            "role": "Rei da Assíria",
+            "text": "Não deixe que o seu Deus, em quem você confia, engane você."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs19-1",
+      "eraId": "2rs_19",
+      "seriesTitle": "2 Reis · Ezequias e a Assíria",
+      "nextLabel": "Ir para 2 Rs 20",
+      "nextReelId": "reel-2rs20-1",
+      "characterId": "isaias",
+      "videoAsset": "assets/media/2rs_19/videos/2rs19_carta_diante_do_senhor_reel.mp4",
+      "posterAsset": "assets/media/2rs_19/2rs19_carta_diante_do_senhor_post.jpg",
+      "mediaHint": "O rei Ezequias ajoelhado no templo com uma carta aberta estendida diante do altar, enquanto ao longe, sob o luar, o acampamento assírio jaz em silêncio.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "O rei estendeu a carta diante do Senhor, e eu levei a resposta: naquela noite o anjo passou.",
+      "subtitle": "“para que todos os reinos da terra saibam que só o Senhor é Deus” — 2 Rs 19.19",
+      "ref": "2 Rs 19.1–37 · ONBV",
+      "comments": []
+    }
+  ]
+}

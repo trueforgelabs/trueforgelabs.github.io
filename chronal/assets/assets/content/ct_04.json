@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "canticos4": {
+      "word": "Você é linda demais, minha querida; em você não há o menor defeito",
+      "characterId": "salomao",
+      "question": "Por que comparar a noiva a um jardim fechado?",
+      "characterAnswer": "Porque eu queria dizer que ela se guardou para mim. Um jardim fechado não é para qualquer um. O amor fiel é exclusivo.",
+      "appNote": "Ef 5.27 usa a mesma ideia de uma noiva sem defeito ao falar da Igreja. Amaná, Senir e Hermom (4.8) são picos ao norte de Israel.",
+      "ref": "Ct 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ct_04",
+      "title": "Minha Noiva, um Jardim",
+      "ref": "Ct 4.1–16",
+      "state": "playable",
+      "description": "O rei descreve a beleza da noiva da cabeça aos pés: olhos de pomba, cabelos como rebanho de cabras, pescoço como a torre de Davi. Ela não tem nenhum defeito. Ele a chama a vir do Líbano. Ela conquistou o seu coração com um só olhar. A noiva é como um jardim fechado, uma fonte só dele.",
+      "avatars": [
+        "sulamita",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ct_04": [
+      {
+        "id": "st-ct04-1",
+        "characterId": "salomao",
+        "time": "No Dia do Casamento",
+        "image": "assets/media/ct_04/ct04_canticos_4_post.jpg",
+        "mediaHint": "Salomão olhando para a noiva coberta por um véu, num jardim cheio de romãzeiras e flores perfumadas, com os montes do Líbano ao fundo.",
+        "ref": "Ct 4.1–16 · ONBV",
+        "caption": "Eu olhei para a minha noiva e vi que ela não tem defeito nenhum."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ct_04": [
+      {
+        "id": "post-ct04-canticos-4",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "No Dia do Casamento",
+        "ref": "Ct 4.1–16 · ONBV",
+        "badge": "Cânticos 4 · Jerusalém · Um Jardim Fechado",
+        "image": "assets/media/ct_04/ct04_canticos_4_post.jpg",
+        "mediaHint": "Salomão olhando para a noiva coberta por um véu, num jardim cheio de romãzeiras e flores perfumadas, com os montes do Líbano ao fundo.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "canticos4",
+            "value": "Você é linda demais, minha querida; em você não há o menor defeito"
+          },
+          {
+            "type": "text",
+            "value": ". Você conquistou o meu coração com um simples olhar, minha noiva. Eu digo: você é como um jardim particular, uma fonte só minha e de mais ninguém."
+          }
+        ],
+        "verse": {
+          "id": "ct-04-1-16",
+          "ref": "Cânticos 4.1–16",
+          "book": "ct",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/SNG.4.NVI"
+        },
+        "contextNote": "O tratamento 'minha irmã, minha noiva' era uma forma carinhosa comum nos poemas de amor do antigo Oriente.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ct04-1",
+      "eraId": "ct_04",
+      "seriesTitle": "Cânticos · O Dia do Casamento",
+      "nextLabel": "Ir para Ct 5",
+      "nextReelId": "reel-ct05-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/ct_04/videos/ct04_canticos_4_reel.mp4",
+      "posterAsset": "assets/media/ct_04/ct04_canticos_4_post.jpg",
+      "mediaHint": "Salomão olhando para a noiva coberta por um véu, num jardim cheio de romãzeiras e flores perfumadas, com os montes do Líbano ao fundo.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Eu digo à minha noiva: em você não há o menor defeito.",
+      "subtitle": "“Você é linda demais, minha querida; em você não há o menor defeito” — Ct 4.7",
+      "ref": "Ct 4.1–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

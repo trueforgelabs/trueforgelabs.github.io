@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "aindaQueMeMate": {
+      "word": "Deus pode me matar, mas mesmo assim esperarei nele",
+      "characterId": "jo",
+      "question": "Como você podia esperar em Deus se achava que ele estava contra você?",
+      "characterAnswer": "Porque, mesmo sem respostas, ele era o único a quem eu podia recorrer. Eu não ia abandonar Deus para ter razão. Prefiro esperar nele, morrendo, a me afastar dele.",
+      "appNote": "Jó 13.15 é uma das declarações de fé mais lembradas do Antigo Testamento. Jó também acusa os amigos de mentirem em favor de Deus (13.7–8).",
+      "ref": "Jó 13.4–24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_13",
+      "title": "Ainda que Ele me Mate",
+      "ref": "Jó 13.1–28",
+      "state": "playable",
+      "description": "Jó chama os amigos de médicos que não sabem curar e diz que seria sábio se ficassem calados. Ele quer apresentar a sua causa diretamente a Deus. Mesmo que Deus o mate, continuará esperando nele. Pergunta quais são os seus pecados e por que Deus esconde o rosto.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_13": [
+      {
+        "id": "st-jo13-1",
+        "characterId": "jo",
+        "time": "Diante do Tribunal de Deus",
+        "image": "assets/media/jo_13/jo13_ainda_que_me_mate_post.jpg",
+        "mediaHint": "Jó de pé, segurando um pergaminho com a sua defesa, olhando para o céu com coragem, enquanto os amigos recuam.",
+        "ref": "Jó 13.1–28 · ONBV",
+        "caption": "Eu quero falar com o Todo-poderoso e defender a minha causa diante de Deus."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_13": [
+      {
+        "id": "post-jo13-ainda-que-me-mate",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Diante do Tribunal de Deus",
+        "ref": "Jó 13.1–28 · ONBV",
+        "badge": "Jó 13 · Uz · Esperança no Escuro",
+        "image": "assets/media/jo_13/jo13_ainda_que_me_mate_post.jpg",
+        "mediaHint": "Jó de pé, segurando um pergaminho com a sua defesa, olhando para o céu com coragem, enquanto os amigos recuam.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Vocês são médicos que não sabem descobrir doenças. Seria sábio se ficassem calados! "
+          },
+          {
+            "type": "term",
+            "key": "aindaQueMeMate",
+            "value": "Deus pode me matar, mas mesmo assim esperarei nele"
+          },
+          {
+            "type": "text",
+            "value": "; assim mesmo defenderei a minha causa diante dele. Quantas faltas e pecados eu cometi? Por que o Senhor se esconde de mim?"
+          }
+        ],
+        "verse": {
+          "id": "jo-13-1-28",
+          "ref": "Jó 13.1–28",
+          "book": "jo",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.13.NVI"
+        },
+        "contextNote": "Jó insiste em levar a sua causa diretamente a Deus, e não aos amigos (Jó 13.3).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo13-1",
+      "eraId": "jo_13",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 14",
+      "nextReelId": "reel-jo14-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_13/videos/jo13_ainda_que_me_mate_reel.mp4",
+      "posterAsset": "assets/media/jo_13/jo13_ainda_que_me_mate_post.jpg",
+      "mediaHint": "Jó de pé, segurando um pergaminho com a sua defesa, olhando para o céu com coragem, enquanto os amigos recuam.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Deus pode me matar, mas mesmo assim vou esperar nele.",
+      "subtitle": "“Deus pode me matar, mas mesmo assim esperarei nele” — Jó 13.15",
+      "ref": "Jó 13.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

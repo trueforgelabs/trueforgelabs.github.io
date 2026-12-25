@@ -1,0 +1,174 @@
+{
+  "characters": {
+    "ester": {
+      "id": "ester",
+      "name": "Ester",
+      "handle": "@ester.rainha",
+      "avatar": "assets/characters/ester/avatar.jpg",
+      "sheetAsset": "assets/characters/ester/sheet.jpg",
+      "status": "Se eu tiver de morrer, morrerei",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "et_02",
+      "bio": "Judia da tribo de Benjamim, também chamada Hadassa. Perdi meu pai e minha mãe e fui criada por meu primo Mordecai. Fui escolhida rainha da Pérsia e entrei sem ser chamada na presença do rei para salvar o meu povo.",
+      "lineage": "Filha de Abiail · Tribo de Benjamim"
+    },
+    "mordecai": {
+      "id": "mordecai",
+      "name": "Mordecai",
+      "handle": "@mordecai.susa",
+      "avatar": "assets/characters/mordecai/avatar.jpg",
+      "sheetAsset": "assets/characters/mordecai/sheet.jpg",
+      "status": "Não me curvo diante de Hamã",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "et_02",
+      "bio": "Judeu da tribo de Benjamim, filho de Jair, morador de Susã. Criei minha prima Ester como filha. Servia na porta do palácio e descobri um plano para matar o rei.",
+      "lineage": "Filho de Jair · Tribo de Benjamim"
+    },
+    "abiail": {
+      "id": "abiail",
+      "name": "Abiail",
+      "handle": "@abiail.benjamim",
+      "avatar": "assets/characters/abiail/avatar.jpg",
+      "sheetAsset": "assets/characters/abiail/sheet.jpg",
+      "status": "Pai da rainha Ester · Et 2",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "et_02",
+      "bio": "Judeu da tribo de Benjamim, tio de Mordecai e pai de Hadassa (Ester), adotada por Mordecai após ficar órfã.",
+      "lineage": "Pai de Ester · Tio de Mordecai · Tribo de Benjamim (Et 2.15; 9.29)"
+    },
+    "jair_mordecai": {
+      "id": "jair_mordecai",
+      "name": "Jair",
+      "handle": "@jair.benjamim",
+      "avatar": "assets/characters/jair_mordecai/avatar.jpg",
+      "sheetAsset": "assets/characters/jair_mordecai/sheet.jpg",
+      "status": "Pai de Mordecai · Et 2",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "et_02",
+      "bio": "Descendente de Simei e Quis na tribo de Benjamim, pai de Mordecai em Susã.",
+      "lineage": "Pai de Mordecai · Tribo de Benjamim (Et 2.5)"
+    }
+  },
+  "terms": {
+    "coroaReal": {
+      "word": "pôs a coroa real na minha cabeça",
+      "characterId": "ester",
+      "question": "Por que Mordecai pediu que você escondesse que era judia?",
+      "characterAnswer": "Ele não explicou, e eu obedeci. Talvez quisesse me proteger num palácio estrangeiro. Mal sabíamos que esse segredo seria guardado até o dia em que eu precisaria revelá-lo para salvar o meu povo.",
+      "appNote": "O nome hebraico de Ester era Hadassa, 'murta' (Et 2.7). O plano de Bigtã e Teres registrado nos anais (2.21–23) será lido ao rei numa noite de insônia (6.1–3).",
+      "ref": "Et 2.15–18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "et_02",
+      "title": "Ester se Torna Rainha",
+      "ref": "Et 2.1–23",
+      "state": "playable",
+      "description": "Jovens são reunidas em Susã para que o rei escolha uma nova rainha. Entre elas está Ester, órfã criada pelo primo Mordecai, que lhe pede para não revelar que é judia. Ela conquista a simpatia de todos e do rei, que a coroa rainha. Mordecai descobre um plano de dois guardas para matar o rei, avisa Ester, e o fato é registrado nos anais.",
+      "avatars": [
+        "ester",
+        "mordecai",
+        "xerxes"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "et_02": [
+      {
+        "id": "st-et02-1",
+        "characterId": "ester",
+        "time": "Casa das Mulheres · Sétimo Ano de Xerxes",
+        "image": "assets/media/et_02/et02_ester_rainha_post.jpg",
+        "mediaHint": "A jovem Ester recebendo a coroa real das mãos do rei Xerxes no salão do palácio de Susã, enquanto Mordecai observa discretamente da porta do palácio.",
+        "ref": "Et 2.1–23 · ONBV",
+        "caption": "Meu primo Mordecai me criou como filha depois que meus pais morreram. Ele me pediu: não conte a ninguém de que povo você é."
+      }
+    ]
+  },
+  "postsByEra": {
+    "et_02": [
+      {
+        "id": "post-et02-ester-rainha",
+        "type": "image",
+        "characterId": "ester",
+        "time": "Casa das Mulheres · Sétimo Ano de Xerxes",
+        "ref": "Et 2.1–23 · ONBV",
+        "badge": "Ester 2 · Susã · Uma Órfã Coroada",
+        "image": "assets/media/et_02/et02_ester_rainha_post.jpg",
+        "mediaHint": "A jovem Ester recebendo a coroa real das mãos do rei Xerxes no salão do palácio de Susã, enquanto Mordecai observa discretamente da porta do palácio.",
+        "featuredCharacters": [
+          "ester",
+          "mordecai",
+          "xerxes"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Passei um ano de tratamentos de beleza na casa das mulheres. Quando chegou a minha vez, não pedi nada além do que Hegai aconselhou. O rei me amou mais do que todas e "
+          },
+          {
+            "type": "term",
+            "key": "coroaReal",
+            "value": "pôs a coroa real na minha cabeça"
+          },
+          {
+            "type": "text",
+            "value": ". Depois, "
+          },
+          {
+            "type": "mention",
+            "characterId": "mordecai",
+            "value": "@mordecai.susa"
+          },
+          {
+            "type": "text",
+            "value": " descobriu que dois guardas queriam matar o rei; contei ao rei em nome dele, e tudo foi registrado."
+          }
+        ],
+        "verse": {
+          "id": "et-02-1-23",
+          "ref": "Ester 2.1–23",
+          "book": "et",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EST.2.NVI"
+        },
+        "contextNote": "Mordecai era da tribo de Benjamim, descendente de Quis, e sua família foi levada ao exílio com o rei Joaquim (Et 2.5–6).",
+        "comments": [
+          {
+            "characterId": "mordecai",
+            "role": "Primo de Ester",
+            "text": "Todos os dias eu passava diante do pátio da casa das mulheres para saber como Ester estava."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-et02-1",
+      "eraId": "et_02",
+      "seriesTitle": "Ester · No Palácio de Susã",
+      "nextLabel": "Ir para Et 3",
+      "nextReelId": "reel-et03-1",
+      "characterId": "ester",
+      "videoAsset": "assets/media/et_02/videos/et02_ester_rainha_reel.mp4",
+      "posterAsset": "assets/media/et_02/et02_ester_rainha_post.jpg",
+      "mediaHint": "A jovem Ester recebendo a coroa real das mãos do rei Xerxes no salão do palácio de Susã, enquanto Mordecai observa discretamente da porta do palácio.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Uma órfã judia, criada pelo primo, recebeu a coroa da Pérsia.",
+      "subtitle": "“declarou que Ester era rainha em lugar de Vasti” — Et 2.17",
+      "ref": "Et 2.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

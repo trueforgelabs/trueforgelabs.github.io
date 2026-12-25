@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "marcos13": {
+      "word": "fiquem atentos. Estejam vigilantes!",
+      "characterId": "pedro",
+      "question": "Por que não dizer o dia?",
+      "characterAnswer": "Porque o que importa é estar pronto todos os dias. Eu queria uma data para me preparar; ele queria que eu vivesse sempre preparado.",
+      "appNote": "Marcos 13 é o maior discurso de Jesus em Marcos. O templo foi destruído pelos romanos em 70 d.C.",
+      "ref": "Mc 13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_13",
+      "title": "Fiquem Atentos",
+      "ref": "Mc 13.1–37",
+      "state": "playable",
+      "description": "Saindo do templo, um discípulo admira as grandes construções, e Jesus diz que não ficará pedra sobre pedra. No monte das Oliveiras, Pedro, Tiago, João e André perguntam em particular quando será. Ele fala de guerras, terremotos, perseguições e falsos cristos, e da vinda do Filho do Homem nas nuvens. O céu e a terra passarão, mas as suas palavras não. Ninguém sabe o dia: vigiem.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_13": [
+      {
+        "id": "st-mc13-1",
+        "characterId": "pedro",
+        "time": "No Monte das Oliveiras",
+        "image": "assets/media/mc_13/mc13_marcos_13_post.jpg",
+        "mediaHint": "Quatro discípulos sentados com Jesus no monte das Oliveiras ao entardecer, olhando para o templo do outro lado do vale.",
+        "ref": "Mc 13.1–37 · ONBV",
+        "caption": "Eu perguntei em particular quando seria."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_13": [
+      {
+        "id": "post-mc13-marcos-13",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Monte das Oliveiras",
+        "ref": "Mc 13.1–37 · ONBV",
+        "badge": "Marcos 13 · Monte das Oliveiras · Vigiem",
+        "image": "assets/media/mc_13/mc13_marcos_13_post.jpg",
+        "mediaHint": "Quatro discípulos sentados com Jesus no monte das Oliveiras ao entardecer, olhando para o templo do outro lado do vale.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nós quatro fomos perguntar em segredo quando aquilo aconteceria. Ele não deu a data. Disse: "
+          },
+          {
+            "type": "term",
+            "key": "marcos13",
+            "value": "fiquem atentos. Estejam vigilantes!"
+          }
+        ],
+        "verse": {
+          "id": "mc-13-1-37",
+          "ref": "Marcos 13.1–37",
+          "book": "mc",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.13.NVI"
+        },
+        "contextNote": "13.31 promete que as palavras de Jesus permanecem para sempre.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc13-1",
+      "eraId": "mc_13",
+      "seriesTitle": "Marcos · Jerusalém",
+      "nextLabel": "Ir para Mc 14",
+      "nextReelId": "reel-mc14-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mc_13/videos/mc13_marcos_13_reel.mp4",
+      "posterAsset": "assets/media/mc_13/mc13_marcos_13_post.jpg",
+      "mediaHint": "Quatro discípulos sentados com Jesus no monte das Oliveiras ao entardecer, olhando para o templo do outro lado do vale.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Eu ouvi: fiquem atentos. Estejam vigilantes!",
+      "subtitle": "“Os céus e a terra desaparecerão, mas as minhas palavras permanecem para sempre” — Mc 13.31",
+      "ref": "Mc 13.1–37 · ONBV",
+      "comments": []
+    }
+  ]
+}

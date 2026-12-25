@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "marcos3": {
+      "word": "Simão, a quem ele deu o nome de Pedro",
+      "characterId": "pedro",
+      "question": "Para que os doze foram escolhidos?",
+      "characterAnswer": "Primeiro para estar com ele, depois para pregar. Eu achei que a parte importante era a missão, mas aprendi que tudo começava com estar perto dele.",
+      "appNote": "Pedro quer dizer pedra. Boanerges, filhos do trovão (3.17), era o apelido de Tiago e João. Doze lembra as doze tribos de Israel.",
+      "ref": "Mc 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_03",
+      "title": "Os Doze",
+      "ref": "Mc 3.1–35",
+      "state": "playable",
+      "description": "Num sábado, Jesus cura um homem de mão atrofiada, e os fariseus começam a planejar matá-lo. Multidões vêm de toda parte. No monte, ele escolhe os doze para estarem com ele e para pregar: Simão, a quem chama Pedro, Tiago e João, os filhos do trovão, e os outros. A família acha que ele está fora de si, e os mestres da lei dizem que expulsa demônios por Belzebu.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_03": [
+      {
+        "id": "st-mc03-1",
+        "characterId": "pedro",
+        "time": "No Monte",
+        "image": "assets/media/mc_03/mc03_marcos_3_post.jpg",
+        "mediaHint": "Doze homens simples de pé ao redor de Jesus no alto de uma colina, enquanto uma multidão espera lá embaixo.",
+        "ref": "Mc 3.1–35 · ONBV",
+        "caption": "Eu ganhei um nome novo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_03": [
+      {
+        "id": "post-mc03-marcos-3",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Monte",
+        "ref": "Mc 3.1–35 · ONBV",
+        "badge": "Marcos 3 · Galileia · Filhos do Trovão",
+        "image": "assets/media/mc_03/mc03_marcos_3_post.jpg",
+        "mediaHint": "Doze homens simples de pé ao redor de Jesus no alto de uma colina, enquanto uma multidão espera lá embaixo.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele subiu o monte e convidou alguns de nós. Primeiro foi o meu nome: "
+          },
+          {
+            "type": "term",
+            "key": "marcos3",
+            "value": "Simão, a quem ele deu o nome de Pedro"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "mc-03-1-35",
+          "ref": "Marcos 3.1–35",
+          "book": "mc",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.3.NVI"
+        },
+        "contextNote": "3.35 mostra a nova família: quem faz a vontade de Deus é irmão, irmã e mãe de Jesus.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc03-1",
+      "eraId": "mc_03",
+      "seriesTitle": "Marcos · O Servo na Galileia",
+      "nextLabel": "Ir para Mc 4",
+      "nextReelId": "reel-mc04-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mc_03/videos/mc03_marcos_3_reel.mp4",
+      "posterAsset": "assets/media/mc_03/mc03_marcos_3_post.jpg",
+      "mediaHint": "Doze homens simples de pé ao redor de Jesus no alto de uma colina, enquanto uma multidão espera lá embaixo.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu fui chamado para estar com ele.",
+      "subtitle": "“para estarem com ele” — Mc 3.14",
+      "ref": "Mc 3.1–35 · ONBV",
+      "comments": []
+    }
+  ]
+}

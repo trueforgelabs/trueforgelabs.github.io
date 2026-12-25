@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "cheioDeGraca": {
+      "word": "é cheio de graça e misericórdia",
+      "characterId": "ezequias",
+      "question": "Por que você orou por quem não estava purificado?",
+      "characterAnswer": "Porque eles vieram com o coração voltado para Deus, mesmo sem cumprir todas as regras. Pedi ao Senhor que olhasse o coração. E ele ouviu e curou o povo.",
+      "appNote": "A Páscoa foi celebrada no segundo mês, como a Lei permitia a quem estivesse impuro ou longe (Nm 9.10–11; 2 Cr 30.2–3). O Senhor atendeu a oração e sarou o povo (30.20).",
+      "ref": "2 Cr 30.6–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_30",
+      "title": "A Páscoa de Todo Israel",
+      "ref": "2 Cr 30.1–27",
+      "state": "playable",
+      "description": "Ezequias envia cartas a todo Israel e Judá, de Dã a Berseba, convidando para a Páscoa em Jerusalém. Muitos zombam dos mensageiros, mas alguns de Aser, Manassés e Zebulom se humilham e vêm. Muitos não estão purificados, e Ezequias ora por eles. A festa dura catorze dias, com alegria como não se via desde Salomão.",
+      "avatars": [
+        "ezequias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_30": [
+      {
+        "id": "st-2cr30-1",
+        "characterId": "ezequias",
+        "time": "Jerusalém · Páscoa no Segundo Mês",
+        "image": "assets/media/2cr_30/2cr30_pascoa_de_ezequias_post.jpg",
+        "mediaHint": "Mensageiros a cavalo levando cartas do rei Ezequias pelas cidades do antigo reino do norte, enquanto em Jerusalém uma multidão celebra a Páscoa com cânticos.",
+        "ref": "2 Cr 30.1–27 · ONBV",
+        "caption": "Mandei mensageiros de Dã a Berseba com cartas: povo de Israel, voltem para o Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_30": [
+      {
+        "id": "post-2cr30-pascoa-de-ezequias",
+        "type": "image",
+        "characterId": "ezequias",
+        "time": "Jerusalém · Páscoa no Segundo Mês",
+        "ref": "2 Cr 30.1–27 · ONBV",
+        "badge": "2 Crônicas 30 · Jerusalém · Voltem para o Senhor",
+        "image": "assets/media/2cr_30/2cr30_pascoa_de_ezequias_post.jpg",
+        "mediaHint": "Mensageiros a cavalo levando cartas do rei Ezequias pelas cidades do antigo reino do norte, enquanto em Jerusalém uma multidão celebra a Páscoa com cânticos.",
+        "featuredCharacters": [
+          "ezequias"
+        ],
+        "likes": 1210,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Escrevi às tribos do norte: se vocês se voltarem para o Senhor, os seus irmãos cativos serão tratados com bondade, porque o Senhor "
+          },
+          {
+            "type": "term",
+            "key": "cheioDeGraca",
+            "value": "é cheio de graça e misericórdia"
+          },
+          {
+            "type": "text",
+            "value": ". Muitos riram dos meus mensageiros, mas alguns vieram. Vários não estavam purificados, e orei: que o Senhor, que é bom, perdoe todo aquele que busca a Deus de coração."
+          }
+        ],
+        "verse": {
+          "id": "2cr-30-1-27",
+          "ref": "2 Crônicas 30.1–27",
+          "book": "2cr",
+          "chapter": 30,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.30.NVI"
+        },
+        "contextNote": "Houve grande alegria em Jerusalém, como não se via desde os dias de Salomão (2 Cr 30.26).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr30-1",
+      "eraId": "2cr_30",
+      "seriesTitle": "2 Crônicas · Ezequias",
+      "nextLabel": "Ir para 2 Cr 31",
+      "nextReelId": "reel-2cr31-1",
+      "characterId": "ezequias",
+      "videoAsset": "assets/media/2cr_30/videos/2cr30_pascoa_de_ezequias_reel.mp4",
+      "posterAsset": "assets/media/2cr_30/2cr30_pascoa_de_ezequias_post.jpg",
+      "mediaHint": "Mensageiros a cavalo levando cartas do rei Ezequias pelas cidades do antigo reino do norte, enquanto em Jerusalém uma multidão celebra a Páscoa com cânticos.",
+      "durationLabel": "0:36",
+      "likes": 720,
+      "caption": "Convidei o povo dividido a voltar ao Senhor, e celebramos juntos a Páscoa.",
+      "subtitle": "“é cheio de graça e misericórdia” — 2 Cr 30.9",
+      "ref": "2 Cr 30.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

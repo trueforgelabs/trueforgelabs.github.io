@@ -1,0 +1,152 @@
+{
+  "characters": {
+    "barzilai": {
+      "id": "barzilai",
+      "name": "Barzilai",
+      "handle": "@barzilai.gileade",
+      "avatar": "assets/characters/barzilai/avatar.jpg",
+      "sheetAsset": "assets/characters/barzilai/sheet.jpg",
+      "status": "Sustentou o rei em Maanaim",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2sm_19",
+      "bio": "Gileadita de Rogelim, homem muito rico e já com oitenta anos. Levei camas, bacias, trigo, mel e queijo para o rei e seus homens no deserto, e não quis outra recompensa senão morrer na minha cidade.",
+      "lineage": "Rogelim de Gileade"
+    }
+  },
+  "terms": {
+    "quantosAnos": {
+      "word": "Quantos serão os dias dos anos da minha vida",
+      "characterId": "barzilai",
+      "question": "Por que você recusou o convite do rei para viver em Jerusalém?",
+      "characterAnswer": "Porque eu não sustentei o rei em Maanaim esperando recompensa. Ajudei porque ele precisava. Aos oitenta anos, o melhor presente era voltar para casa em paz e ser sepultado junto aos meus pais.",
+      "appNote": "Davi lembra de Barzilai no leito de morte e pede a Salomão bondade para seus filhos (1 Rs 2.7). Mefibosete diz ter sido enganado por Ziba (2 Sm 19.24–30).",
+      "ref": "2 Sm 19.31–39 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_19",
+      "title": "A Volta do Rei pelo Jordão",
+      "ref": "2 Sm 19.1–43",
+      "state": "playable",
+      "description": "Joabe repreende Davi por envergonhar os soldados com seu luto. O rei se senta à porta, e as tribos discutem quem o trará de volta. No Jordão, Simei pede perdão, Mefibosete se apresenta sem ter cuidado dos pés nem da barba, e o idoso Barzilai se despede. Judá e Israel discutem sobre o rei.",
+      "avatars": [
+        "davi",
+        "barzilai",
+        "simei",
+        "mefibosete",
+        "joabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_19": [
+      {
+        "id": "st-2sm19-1",
+        "characterId": "barzilai",
+        "time": "Vau do Jordão · Retorno do Rei",
+        "image": "assets/media/2sm_19/2sm19_volta_rei_post.jpg",
+        "mediaHint": "O idoso Barzilai se despedindo de Davi com um abraço na margem do Jordão, enquanto Mefibosete, com barba por fazer, e Simei, prostrado, esperam sua vez de falar com o rei.",
+        "ref": "2 Sm 19.1–43 · ONBV",
+        "caption": "Acompanhei o rei até o Jordão. Ele quis me levar para Jerusalém e me sustentar no palácio. Tenho oitenta anos; para que eu seria mais um peso para o rei?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_19": [
+      {
+        "id": "post-2sm19-volta-rei",
+        "type": "image",
+        "characterId": "barzilai",
+        "time": "Vau do Jordão · Retorno do Rei",
+        "ref": "2 Sm 19.1–43 · ONBV",
+        "badge": "2 Samuel 19 · Jordão · Despedida de Barzilai",
+        "image": "assets/media/2sm_19/2sm19_volta_rei_post.jpg",
+        "mediaHint": "O idoso Barzilai se despedindo de Davi com um abraço na margem do Jordão, enquanto Mefibosete, com barba por fazer, e Simei, prostrado, esperam sua vez de falar com o rei.",
+        "featuredCharacters": [
+          "barzilai",
+          "davi",
+          "mefibosete",
+          "simei"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei me convidou para morar com ele em Jerusalém. Respondi: "
+          },
+          {
+            "type": "term",
+            "key": "quantosAnos",
+            "value": "Quantos serão os dias dos anos da minha vida"
+          },
+          {
+            "type": "text",
+            "value": " Já não distingo o bom do ruim nem sinto o gosto da comida. Pedi que levasse meu servo Quimã e me deixasse morrer na minha cidade, perto do túmulo dos meus pais. Vi "
+          },
+          {
+            "type": "mention",
+            "characterId": "mefibosete",
+            "value": "@mefibosete"
+          },
+          {
+            "type": "text",
+            "value": " com os pés e a barba sem cuidado desde o dia em que o rei saiu — e "
+          },
+          {
+            "type": "mention",
+            "characterId": "simei",
+            "value": "@simei.benjamita"
+          },
+          {
+            "type": "text",
+            "value": " implorando perdão."
+          }
+        ],
+        "verse": {
+          "id": "2sm-19-1-43",
+          "ref": "2 Samuel 19.1–43",
+          "book": "2sm",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.19.NVI"
+        },
+        "contextNote": "A disputa entre os homens de Judá e de Israel sobre quem tem mais direito ao rei (2 Sm 19.41–43) prepara a revolta de Seba e, mais tarde, a divisão do reino.",
+        "comments": [
+          {
+            "characterId": "mefibosete",
+            "role": "Neto de Saul",
+            "text": "O rei é como um anjo de Deus. Fique Ziba com tudo; basta-me ver o rei voltar em paz para casa."
+          },
+          {
+            "characterId": "simei",
+            "role": "Benjamita de Baurim",
+            "text": "Que o meu senhor não leve em conta o meu crime! Sou o primeiro da casa de José a descer para receber o rei."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm19-1",
+      "eraId": "2sm_19",
+      "seriesTitle": "2 Samuel · A Revolta de Absalão",
+      "nextLabel": "Ir para 2 Sm 20",
+      "nextReelId": "reel-2sm20-1",
+      "characterId": "barzilai",
+      "videoAsset": "assets/media/2sm_19/videos/2sm19_volta_rei_reel.mp4",
+      "posterAsset": "assets/media/2sm_19/2sm19_volta_rei_post.jpg",
+      "mediaHint": "O idoso Barzilai se despedindo de Davi com um abraço na margem do Jordão, enquanto Mefibosete, com barba por fazer, e Simei, prostrado, esperam sua vez de falar com o rei.",
+      "durationLabel": "0:33",
+      "likes": 869,
+      "caption": "Aos oitenta anos, só pedi ao rei para morrer em paz na minha cidade.",
+      "subtitle": "“Quantos serão os dias dos anos da minha vida” — 2 Sm 19.34",
+      "ref": "2 Sm 19.1–43 · ONBV",
+      "comments": []
+    }
+  ]
+}

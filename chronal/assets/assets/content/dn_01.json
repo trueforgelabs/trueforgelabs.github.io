@@ -1,0 +1,159 @@
+{
+  "characters": {
+    "daniel": {
+      "id": "daniel",
+      "name": "Daniel",
+      "handle": "@daniel.beltessazar",
+      "avatar": "assets/characters/daniel/avatar.jpg",
+      "sheetAsset": "assets/characters/daniel/sheet.jpg",
+      "status": "Orando três vezes por dia, de janela aberta",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "dn_01",
+      "bio": "Jovem de Judá levado para a Babilônia por Nabucodonosor. Lá me chamaram de Beltessazar. Decidi não me contaminar com a comida do rei. Deus me deu sabedoria para interpretar sonhos e me guardou na cova dos leões.",
+      "lineage": "Tribo de Judá · Exilado na Babilônia"
+    },
+    "sadraque": {
+      "id": "sadraque",
+      "name": "Sadraque",
+      "handle": "@sadraque",
+      "avatar": "assets/characters/sadraque/avatar.jpg",
+      "sheetAsset": "assets/characters/sadraque/sheet.jpg",
+      "status": "Mesmo que ele não nos livre",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "dn_01",
+      "bio": "Meu nome hebraico é Hananias. Fui levado para a Babilônia com Daniel, Misael e Azarias. Quando o rei mandou adorar a estátua de ouro, eu e os meus amigos dissemos não, e Deus andou conosco dentro da fornalha.",
+      "lineage": "Hananias · Tribo de Judá"
+    },
+    "mesaque": {
+      "id": "mesaque",
+      "name": "Mesaque",
+      "handle": "@mesaque",
+      "avatar": "assets/characters/mesaque/avatar.jpg",
+      "sheetAsset": "assets/characters/mesaque/sheet.jpg",
+      "status": "Não nos curvamos",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "dn_01",
+      "bio": "Meu nome hebraico é Misael. Cresci com Daniel, Sadraque e Abede-Nego na corte da Babilônia. Fui jogado na fornalha por não adorar a estátua do rei e saí sem cheiro de fumaça.",
+      "lineage": "Misael · Tribo de Judá"
+    },
+    "abede_nego": {
+      "id": "abede_nego",
+      "name": "Abede-Nego",
+      "handle": "@abede.nego",
+      "avatar": "assets/characters/abede_nego/avatar.jpg",
+      "sheetAsset": "assets/characters/abede_nego/sheet.jpg",
+      "status": "Andando no fogo com o quarto homem",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "dn_01",
+      "bio": "Meu nome hebraico é Azarias. Fui escolhido com Daniel para servir na corte de Nabucodonosor. Na fornalha, as cordas queimaram, mas eu e os meus amigos não, e um quarto homem andava conosco.",
+      "lineage": "Azarias · Tribo de Judá"
+    }
+  },
+  "terms": {
+    "daniel1": {
+      "word": "Daniel decidiu firmemente que nunca iria comer a comida ou beber os vinhos que o rei tinha dado a eles",
+      "characterId": "daniel",
+      "question": "Por que recusar a comida do rei?",
+      "characterAnswer": "Porque aquela comida era oferecida aos ídolos e não seguia a lei de Deus. Eu podia mudar de nome, mas não de Deus. Comecei sendo fiel nas coisas pequenas.",
+      "appNote": "A primeira deportação para a Babilônia aconteceu em 605 a.C. (2 Rs 24.1; 2 Cr 36.6–7). Os nomes babilônicos de 1.7 homenageavam deuses babilônicos, como Bel em Beltessazar.",
+      "ref": "Dn 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dn_01",
+      "title": "A Comida do Rei",
+      "ref": "Dn 1.1–21",
+      "state": "playable",
+      "description": "No terceiro ano de Jeoaquim, Nabucodonosor cerca Jerusalém e leva jovens nobres para servir no palácio. Entre eles estão Daniel, Hananias, Misael e Azarias, que recebem nomes babilônicos. Daniel decide não se contaminar com a comida do rei e pede um teste de dez dias com legumes e água. Eles ficam mais saudáveis, e Deus lhes dá sabedoria dez vezes maior.",
+      "avatars": [
+        "daniel",
+        "sadraque",
+        "mesaque",
+        "abede_nego",
+        "nabucodonosor"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dn_01": [
+      {
+        "id": "st-dn01-1",
+        "characterId": "daniel",
+        "time": "No Palácio da Babilônia",
+        "image": "assets/media/dn_01/dn01_daniel_1_post.jpg",
+        "mediaHint": "Quatro jovens judeus diante de uma mesa farta do rei, escolhendo pratos simples de legumes e jarros de água.",
+        "ref": "Dn 1.1–21 · ONBV",
+        "caption": "Eu decidi não me contaminar com a comida do rei."
+      }
+    ]
+  },
+  "postsByEra": {
+    "dn_01": [
+      {
+        "id": "post-dn01-daniel-1",
+        "type": "image",
+        "characterId": "daniel",
+        "time": "No Palácio da Babilônia",
+        "ref": "Dn 1.1–21 · ONBV",
+        "badge": "Daniel 1 · Babilônia · Um Teste de Dez Dias",
+        "image": "assets/media/dn_01/dn01_daniel_1_post.jpg",
+        "mediaHint": "Quatro jovens judeus diante de uma mesa farta do rei, escolhendo pratos simples de legumes e jarros de água.",
+        "featuredCharacters": [
+          "daniel"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mudaram o meu nome, a minha língua e a minha casa. Mas "
+          },
+          {
+            "type": "term",
+            "key": "daniel1",
+            "value": "Daniel decidiu firmemente que nunca iria comer a comida ou beber os vinhos que o rei tinha dado a eles"
+          },
+          {
+            "type": "text",
+            "value": ". Eu pedi dez dias de legumes e água, e Deus fez o resto."
+          }
+        ],
+        "verse": {
+          "id": "dn-01-1-21",
+          "ref": "Daniel 1.1–21",
+          "book": "dn",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DAN.1.NVI"
+        },
+        "contextNote": "Daniel viveu da corte de Nabucodonosor até o primeiro ano de Ciro (1.21), cerca de setenta anos.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dn01-1",
+      "eraId": "dn_01",
+      "seriesTitle": "Daniel · Fiéis na Babilônia",
+      "nextLabel": "Ir para Dn 2",
+      "nextReelId": "reel-dn02-1",
+      "characterId": "daniel",
+      "videoAsset": "assets/media/dn_01/videos/dn01_daniel_1_reel.mp4",
+      "posterAsset": "assets/media/dn_01/dn01_daniel_1_post.jpg",
+      "mediaHint": "Quatro jovens judeus diante de uma mesa farta do rei, escolhendo pratos simples de legumes e jarros de água.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu decidi: não vou me contaminar com a comida do rei.",
+      "subtitle": "“Daniel decidiu firmemente que nunca iria comer a comida ou beber os vinhos que o rei tinha dado a eles” — Dn 1.8",
+      "ref": "Dn 1.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "canticos2": {
+      "word": "O meu amado é meu, e eu sou dele",
+      "characterId": "sulamita",
+      "question": "O que significa não despertar o amor antes da hora?",
+      "characterAnswer": "Significa que o amor tem o seu tempo. Eu aprendi que forçar o amor antes da hora traz dor. É melhor esperar o tempo certo do que colher o fruto verde.",
+      "appNote": "Sarom é a planície fértil da costa de Israel, famosa pelas flores. O pedido às moças de Jerusalém se repete como refrão em 2.7, 3.5 e 8.4.",
+      "ref": "Ct 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ct_02",
+      "title": "A Rosa de Sarom",
+      "ref": "Ct 2.1–17",
+      "state": "playable",
+      "description": "A moça se compara à rosa de Sarom e ao lírio dos vales. O amado é como uma macieira entre as árvores do bosque. Ela pede às moças de Jerusalém que não despertem o amor antes do tempo. O amado chega saltando pelos montes e a chama: o inverno passou, as flores apareceram. Ela diz: o meu amado é meu, e eu sou dele.",
+      "avatars": [
+        "sulamita",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ct_02": [
+      {
+        "id": "st-ct02-1",
+        "characterId": "sulamita",
+        "time": "A Primavera Chega",
+        "image": "assets/media/ct_02/ct02_canticos_2_post.jpg",
+        "mediaHint": "Um jovem saltando pelas colinas floridas como uma gazela, enquanto a moça olha pela janela de uma casa de pedra.",
+        "ref": "Ct 2.1–17 · ONBV",
+        "caption": "Eu ouvi a voz do meu amado chegando pelos montes."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ct_02": [
+      {
+        "id": "post-ct02-canticos-2",
+        "type": "image",
+        "characterId": "sulamita",
+        "time": "A Primavera Chega",
+        "ref": "Ct 2.1–17 · ONBV",
+        "badge": "Cânticos 2 · Campos de Israel · O Inverno Passou",
+        "image": "assets/media/ct_02/ct02_canticos_2_post.jpg",
+        "mediaHint": "Um jovem saltando pelas colinas floridas como uma gazela, enquanto a moça olha pela janela de uma casa de pedra.",
+        "featuredCharacters": [
+          "sulamita"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele me chamou: levante-se, minha querida, o inverno já acabou. Moças de Jerusalém, não acordem o amor antes da hora. Eu sei uma coisa: "
+          },
+          {
+            "type": "term",
+            "key": "canticos2",
+            "value": "O meu amado é meu, e eu sou dele"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ct-02-1-17",
+          "ref": "Cânticos 2.1–17",
+          "book": "ct",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/SNG.2.NVI"
+        },
+        "contextNote": "As raposinhas que destroem as vinhas (2.15) viraram imagem dos pequenos problemas que estragam um relacionamento.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ct02-1",
+      "eraId": "ct_02",
+      "seriesTitle": "Cânticos · Primeiro Amor",
+      "nextLabel": "Ir para Ct 3",
+      "nextReelId": "reel-ct03-1",
+      "characterId": "sulamita",
+      "videoAsset": "assets/media/ct_02/videos/ct02_canticos_2_reel.mp4",
+      "posterAsset": "assets/media/ct_02/ct02_canticos_2_post.jpg",
+      "mediaHint": "Um jovem saltando pelas colinas floridas como uma gazela, enquanto a moça olha pela janela de uma casa de pedra.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu digo: o meu amado é meu, e eu sou dele.",
+      "subtitle": "“O meu amado é meu, e eu sou dele” — Ct 2.16",
+      "ref": "Ct 2.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

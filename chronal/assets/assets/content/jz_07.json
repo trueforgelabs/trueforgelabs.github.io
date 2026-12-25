@@ -1,0 +1,109 @@
+{
+  "characters": {},
+  "terms": {
+    "espadaPeloSenhor": {
+      "word": "À espada pelo Senhor e por Gideão!",
+      "characterId": "gideao",
+      "question": "Por que reduzir o exército para trezentos homens antes da batalha?",
+      "characterAnswer": "O Senhor me explicou: se fôssemos muitos, Israel diria que venceu sozinho. Primeiro voltaram os medrosos, depois separei quem bebeu água levando as mãos à boca. Com trezentos, ninguém poderia se orgulhar — a vitória só podia ser do Senhor.",
+      "appNote": "O grito de guerra (Jz 7.18,20) coloca o Senhor em primeiro lugar. A tática de luzes e cornetas fazia parecer que cada tocha liderava uma companhia inteira.",
+      "ref": "Jz 7.2–7, 20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_07",
+      "title": "Os Trezentos de Gideão",
+      "ref": "Jz 7.1–25",
+      "state": "playable",
+      "description": "O Senhor reduz o exército de 32 mil para trezentos homens que bebem água levando as mãos à boca. Gideão ouve o sonho do pão de cevada no acampamento midianita e, à meia-noite, cornetas, vasos quebrados e tochas lançam Midiã em pânico.",
+      "avatars": [
+        "gideao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_07": [
+      {
+        "id": "st-jz07-1",
+        "characterId": "gideao",
+        "time": "Fonte de Harode · Vale de Jezreel",
+        "image": "assets/media/jz_07/jz07_trezentos_tochas_post.jpg",
+        "mediaHint": "Trezentos guerreiros israelitas cercando à meia-noite um imenso acampamento midianita no vale, segurando tochas acesas e cornetas, com vasos de barro quebrados aos seus pés.",
+        "ref": "Jz 7.1–25 · ONBV",
+        "caption": "O Senhor disse que eu tinha gente demais! De trinta e dois mil, fiquei com trezentos. Esta noite desci escondido ao acampamento inimigo e ouvi um soldado contar o sonho de um pão de cevada derrubando a tenda."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_07": [
+      {
+        "id": "post-jz07-trezentos-tochas",
+        "type": "image",
+        "characterId": "gideao",
+        "time": "Fonte de Harode · Vale de Jezreel",
+        "ref": "Jz 7.1–25 · ONBV",
+        "badge": "Juízes 7 · Trezentos · Cornetas, Vasos e Tochas",
+        "image": "assets/media/jz_07/jz07_trezentos_tochas_post.jpg",
+        "mediaHint": "Trezentos guerreiros israelitas cercando à meia-noite um imenso acampamento midianita no vale, segurando tochas acesas e cornetas, com vasos de barro quebrados aos seus pés.",
+        "featuredCharacters": [
+          "gideao"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Trezentos homens, cada um com uma corneta, um vaso vazio e uma tocha dentro. Depois da meia-noite, quebramos os vasos e gritamos: "
+          },
+          {
+            "type": "term",
+            "key": "espadaPeloSenhor",
+            "value": "À espada pelo Senhor e por Gideão!"
+          },
+          {
+            "type": "text",
+            "value": " Ninguém de nós precisou atacar: o Senhor fez os midianitas se voltarem uns contra os outros."
+          }
+        ],
+        "verse": {
+          "id": "jz-07-1-25",
+          "ref": "Juízes 7.1–25",
+          "book": "jz",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.7.NVI"
+        },
+        "contextNote": "O sonho do pão de cevada (Jz 7.13–14), alimento dos pobres, derrubando a tenda dos nômades, simboliza o pequeno Israel agrícola vencendo o poderoso Midiã.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "Os midianitas fugiram até Bete-Sita, e os homens de Efraim capturaram Orebe e Zeebe, os dois comandantes de Midiã."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz07-1",
+      "eraId": "jz_07",
+      "seriesTitle": "Tempo dos Juízes · A Saga de Gideão",
+      "nextLabel": "Ir para Jz 8",
+      "nextReelId": "reel-jz08-1",
+      "characterId": "gideao",
+      "videoAsset": "assets/media/jz_07/videos/jz07_trezentos_tochas_reel.mp4",
+      "posterAsset": "assets/media/jz_07/jz07_trezentos_tochas_post.jpg",
+      "mediaHint": "Trezentos guerreiros israelitas cercando à meia-noite um imenso acampamento midianita no vale, segurando tochas acesas e cornetas, com vasos de barro quebrados aos seus pés.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Quebramos os vasos, erguemos as tochas e tocamos as cornetas no escuro: nós éramos só trezentos, e o nosso Deus não divide a glória.",
+      "subtitle": "“À espada pelo Senhor e por Gideão!” — Jz 7.20",
+      "ref": "Jz 7.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

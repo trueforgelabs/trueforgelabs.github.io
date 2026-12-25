@@ -1,0 +1,138 @@
+{
+  "characters": {},
+  "terms": {
+    "quarentenaPrudente": {
+      "word": "exame cuidadoso e observação por sete dias",
+      "characterId": "eleazar",
+      "question": "Por que Levítico 13 dedica 59 versículos tão detalhados a exames de pele e mofo em roupas?",
+      "characterAnswer": "Imagine centenas de milhares de pessoas morando em tendas coladas umas às outras no deserto! Sem hospitais nem microscópios, o sacerdote atuava como agente de saúde pública: examinava cuidadosamente, dava 7 dias de observação para NÃO excluir ninguém por uma simples alergia ou calvície — e só isolava temporariamente quando havia infecção ativa que ameaçasse toda a comunidade!",
+      "appNote": "A palavra hebraica *tzara'at* abrangia diversas doenças graves de pele e fungos/mofo agressivo em tecidos e paredes — não apenas a hanseníase moderna. A quarentena preventiva de Levítico 13 salvou gerações inteiras de surtos epidêmicos!",
+      "ref": "Lv 13.1–59 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_13",
+      "title": "Saúde no Acampamento · Exame e Proteção",
+      "ref": "Lv 13.1–59",
+      "state": "playable",
+      "description": "Os sacerdotes atuam como guardiões da saúde comunitária: exames pacientes de sete em sete dias para proteger o acampamento de pragas de pele e mofo sem condenar ninguém apressadamente.",
+      "avatars": [
+        "arao",
+        "eleazar",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_13": [
+      {
+        "id": "st-lv13-1",
+        "characterId": "eleazar",
+        "time": "Acampamento · Cuidado sanitário",
+        "image": "assets/media/lv_13/lv13_exame_cuidado_post.jpg",
+        "mediaHint": "Cena sóbria e acolhedora sob a luz natural do dia fora da tenda: o sacerdote Eleazar (aparência canônica) examinando com serenidade e respeito o antebraço de um israelita para discernir com justiça se há infecção ou apenas uma marca benigna.",
+        "ref": "Lv 13.1–59 · ONBV",
+        "caption": "Antes de declarar alguém impuro, o sacerdote examina com paciência a cada sete dias — protegendo tanto a dignidade da pessoa quanto a saúde de todo o acampamento!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_13": [
+      {
+        "id": "post-lv13-diagnostico-saude",
+        "type": "image",
+        "characterId": "eleazar",
+        "time": "Sinai · Prudência antes de isolar",
+        "ref": "Lv 13.1–46 · ONBV",
+        "badge": "Levítico 13 · Parte 1/2 · Cuidado com a saúde",
+        "image": "assets/media/lv_13/lv13_exame_cuidado_post.jpg",
+        "mediaHint": "Eleazar e Arão (aparências canônicas) avaliando criteriosamente um caso de pele sob luz solar plena para garantir diagnóstico justo e proteção comunitária.",
+        "featuredCharacters": [
+          "eleazar",
+          "arao",
+          "moises"
+        ],
+        "likes": 612,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No deserto, a saúde de cada família dependia do cuidado de todos. Deus treinou os sacerdotes a realizar "
+          },
+          {
+            "type": "term",
+            "key": "quarentenaPrudente",
+            "value": "exame cuidadoso e observação por sete dias"
+          },
+          {
+            "type": "text",
+            "value": " (repetida mais sete dias se houvesse dúvida!) — deixando claro que manchas inofensivas ou calvície natural eram puras, e reservando o isolamento fora do acampamento apenas para infecções ativas até a cura!"
+          }
+        ],
+        "verse": {
+          "id": "lv-13-1-46",
+          "ref": "Levítico 13.1–46",
+          "book": "lv",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 46,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.13.NVI"
+        },
+        "contextNote": "Repare na ênfase de justiça do capítulo: mais de dez vezes Levítico 13 ordena ao sacerdote “o declarará puro!” — o objetivo era sempre restaurar e devolver a pessoa à convivência assim que fosse seguro!",
+        "comments": []
+      },
+      {
+        "id": "post-lv13-mofo-tecidos",
+        "type": "image",
+        "characterId": "itamar",
+        "time": "Tendas · Controle de mofo em vestes",
+        "ref": "Lv 13.47–59 · ONBV",
+        "badge": "Levítico 13 · Parte 2/2 · Tecidos e couros",
+        "image": "assets/media/lv_13/lv13_mofo_tecidos_post.jpg",
+        "mediaHint": "Itamar (aparência canônica) inspecionando peças de lã, linho e couro estendidas ao sol para verificar se manchas de mofo esverdeado desapareceram após lavagem e quarentena de sete dias.",
+        "featuredCharacters": [
+          "itamar",
+          "arao"
+        ],
+        "likes": 524,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O mesmo critério cuidadoso se aplicava a fungos e mofo corrosivo em roupas de lã, linho ou couro: lavar, observar por sete dias, remover a parte afetada ou destruir a peça se o mofo se espalhasse — preservando as famílias no deserto!"
+          }
+        ],
+        "verse": {
+          "id": "lv-13-47-59",
+          "ref": "Levítico 13.47–59",
+          "book": "lv",
+          "chapter": 13,
+          "fromVerse": 47,
+          "toVerse": 59,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.13.NVI"
+        },
+        "contextNote": "No próximo capítulo (Lv 14), o foco se volta inteiro para a festa da cura e da volta para casa — com a comovente cerimônia das duas aves!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv13-1",
+      "eraId": "lv_13",
+      "seriesTitle": "Levítico 13 · Cuidado Sanitário e Prudência",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv13-1",
+      "characterId": "eleazar",
+      "videoAsset": "assets/media/lv_13/videos/lv13_exame_cuidado.mp4",
+      "posterAsset": "assets/media/lv_13/lv13_exame_cuidado_post.jpg",
+      "mediaHint": "Vídeo animado: o cuidado paciente dos sacerdotes examinando e protegendo a saúde das famílias no acampamento do deserto.",
+      "durationLabel": "0:12",
+      "likes": 560,
+      "caption": "Com observação paciente, higiene e cuidado comunitário, os sacerdotes protegem todo o acampamento sem nunca abandonar quem precisa ser restaurado.",
+      "subtitle": "“O sacerdote o examinará… e o declarará puro.” — Lv 13.6",
+      "ref": "Lv 13.1–59 · ONBV",
+      "comments": []
+    }
+  ]
+}

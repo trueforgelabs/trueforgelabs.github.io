@@ -1,0 +1,173 @@
+{
+  "characters": {
+    "acabe": {
+      "id": "acabe",
+      "name": "Acabe",
+      "handle": "@acabe.samaria",
+      "avatar": "assets/characters/acabe/avatar.jpg",
+      "sheetAsset": "assets/characters/acabe/sheet.jpg",
+      "status": "Rei de Israel em Samaria",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "1rs_16",
+      "bio": "Filho de Onri, rei de Israel em Samaria. Casei com Jezabel, filha do rei de Sidom, e construí um templo para Baal. Chamei Elias de perturbador de Israel e cobicei a vinha de Nabote.",
+      "lineage": "Filho de Onri · Rei de Israel"
+    },
+    "jezabel": {
+      "id": "jezabel",
+      "name": "Jezabel",
+      "handle": "@jezabel.sidom",
+      "avatar": "assets/characters/jezabel/avatar.jpg",
+      "sheetAsset": "assets/characters/jezabel/sheet.jpg",
+      "status": "Rainha que perseguiu os profetas",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "1rs_16",
+      "bio": "Filha de Etbaal, rei de Sidom, e mulher de Acabe. Sustentei à minha mesa os profetas de Baal e de Aserá e jurei tirar a vida de Elias.",
+      "lineage": "Filha de Etbaal, rei de Sidom"
+    },
+    "onri": {
+      "id": "onri",
+      "name": "Onri",
+      "handle": "@onri.israel",
+      "avatar": "assets/characters/onri/avatar.jpg",
+      "sheetAsset": "assets/characters/onri/sheet.jpg",
+      "status": "Rei de Israel · 1 Rs 16",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "1rs_16",
+      "bio": "Comandante do exército que se tornou rei de Israel, comprou o monte de Samaria para erguer a nova capital e fundou a dinastia de Acabe.",
+      "lineage": "Pai do rei Acabe · Fundador de Samaria · Rei de Israel (1 Rs 16.16–28)"
+    },
+    "etbaal": {
+      "id": "etbaal",
+      "name": "Etbaal",
+      "handle": "@etbaal.sidom",
+      "avatar": "assets/characters/etbaal/avatar.jpg",
+      "sheetAsset": "assets/characters/etbaal/sheet.jpg",
+      "status": "Rei dos sidônios · 1 Rs 16",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "1rs_16",
+      "bio": "Rei de Sidom e Tiro, pai de Jezabel. A aliança de casamento com Acabe trouxe o culto a Baal para dentro da corte de Israel.",
+      "lineage": "Pai de Jezabel · Rei dos sidônios (1 Rs 16.31)"
+    }
+  },
+  "terms": {
+    "baal": {
+      "word": "Baal",
+      "characterId": "acabe",
+      "question": "Quem era Baal, e por que você o adorava?",
+      "characterAnswer": "Baal era o deus da tempestade e da chuva que os povos de Canaã e Sidom adoravam. Minha mulher o trouxe com ela. Numa terra que depende da chuva, eu achava prudente servir também ao deus que dizem mandar as nuvens.",
+      "appNote": "Onri é mencionado na Pedra Moabita e em registros assírios ('casa de Onri'). A morte de Elá e o reinado de sete dias de Zinri ilustram a instabilidade do Norte (1 Rs 16.8–20).",
+      "ref": "1 Rs 16.31–33 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_16",
+      "title": "Onri, Acabe e Jezabel",
+      "ref": "1 Rs 16.1–34",
+      "state": "playable",
+      "description": "Israel vive golpes sucessivos: Baasa, Elá, Zinri (que reina sete dias) e Onri, que compra o monte de Samaria e funda a capital. Seu filho Acabe faz mais mal do que todos: casa-se com Jezabel, filha do rei de Sidom, e constrói um templo a Baal em Samaria.",
+      "avatars": [
+        "acabe",
+        "jezabel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_16": [
+      {
+        "id": "st-1rs16-1",
+        "characterId": "acabe",
+        "time": "Palácio de Samaria",
+        "image": "assets/media/1rs_16/1rs16_onri_acabe_post.jpg",
+        "mediaHint": "Acabe e Jezabel no palácio de marfim em Samaria, diante de um novo templo de Baal com uma coluna sagrada, enquanto sacerdotes de Baal carregam incenso.",
+        "ref": "1 Rs 16.1–34 · ONBV",
+        "caption": "Meu pai Onri comprou o monte de Samaria e construiu ali a nossa capital. Agora o trono é meu — e eu quero um reino forte como os vizinhos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_16": [
+      {
+        "id": "post-1rs16-onri-acabe",
+        "type": "image",
+        "characterId": "acabe",
+        "time": "Palácio de Samaria",
+        "ref": "1 Rs 16.1–34 · ONBV",
+        "badge": "1 Reis 16 · Samaria · Um Templo para Baal",
+        "image": "assets/media/1rs_16/1rs16_onri_acabe_post.jpg",
+        "mediaHint": "Acabe e Jezabel no palácio de marfim em Samaria, diante de um novo templo de Baal com uma coluna sagrada, enquanto sacerdotes de Baal carregam incenso.",
+        "featuredCharacters": [
+          "acabe",
+          "jezabel"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fiz aliança com Sidom casando com "
+          },
+          {
+            "type": "mention",
+            "characterId": "jezabel",
+            "value": "@jezabel.sidom"
+          },
+          {
+            "type": "text",
+            "value": ", filha do rei Etbaal. Construí em Samaria um templo e um altar para "
+          },
+          {
+            "type": "term",
+            "key": "baal",
+            "value": "Baal"
+          },
+          {
+            "type": "text",
+            "value": " e levantei um poste de Aserá. Dizem que fiz mais para provocar o Senhor do que todos os reis antes de mim. Eu só queria um reino próspero."
+          }
+        ],
+        "verse": {
+          "id": "1rs-16-1-34",
+          "ref": "1 Reis 16.1–34",
+          "book": "1rs",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.16.NVI"
+        },
+        "contextNote": "Hiel reconstrói Jericó à custa dos filhos, cumprindo a maldição de Josué (1 Rs 16.34; Js 6.26).",
+        "comments": [
+          {
+            "characterId": "jezabel",
+            "role": "Rainha de Israel",
+            "text": "Em Sidom, Baal é honrado em todo canto. Aqui também será."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs16-1",
+      "eraId": "1rs_16",
+      "seriesTitle": "1 Reis · Elias e Acabe",
+      "nextLabel": "Ir para 1 Rs 17",
+      "nextReelId": "reel-1rs17-1",
+      "characterId": "acabe",
+      "videoAsset": "assets/media/1rs_16/videos/1rs16_onri_acabe_reel.mp4",
+      "posterAsset": "assets/media/1rs_16/1rs16_onri_acabe_post.jpg",
+      "mediaHint": "Acabe e Jezabel no palácio de marfim em Samaria, diante de um novo templo de Baal com uma coluna sagrada, enquanto sacerdotes de Baal carregam incenso.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Um palácio em Samaria, uma rainha de Sidom e um templo para Baal.",
+      "subtitle": "“começou a adorar e servir a Baal” — 1 Rs 16.31",
+      "ref": "1 Rs 16.1–34 · ONBV",
+      "comments": []
+    }
+  ]
+}

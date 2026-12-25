@@ -1,0 +1,168 @@
+{
+  "characters": {
+    "joabe": {
+      "id": "joabe",
+      "name": "Joabe",
+      "handle": "@joabe.comandante",
+      "avatar": "assets/characters/joabe/avatar.jpg",
+      "sheetAsset": "assets/characters/joabe/sheet.jpg",
+      "status": "Comandante do exército de Davi",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2sm_02",
+      "bio": "Filho de Zeruia, irmã de Davi. Subi primeiro pelo canal de água de Jebus e me tornei comandante do exército. Sou leal ao rei, mas resolvo do meu jeito o que ele não tem coragem de resolver.",
+      "lineage": "Tribo de Judá · Filho de Zeruia"
+    },
+    "abisai": {
+      "id": "abisai",
+      "name": "Abisai",
+      "handle": "@abisai.valente",
+      "avatar": "assets/characters/abisai/avatar.jpg",
+      "sheetAsset": "assets/characters/abisai/sheet.jpg",
+      "status": "Sempre pronto a erguer a lança",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2sm_02",
+      "bio": "Irmão de Joabe e de Asael, sobrinho de Davi. Entrei com ele no acampamento de Saul de noite e, mais tarde, salvei a sua vida diante de um gigante filisteu.",
+      "lineage": "Tribo de Judá · Filho de Zeruia"
+    },
+    "zeruia": {
+      "id": "zeruia",
+      "name": "Zeruia",
+      "handle": "@zeruia.belem",
+      "avatar": "assets/characters/zeruia/avatar.jpg",
+      "sheetAsset": "assets/characters/zeruia/sheet.jpg",
+      "status": "Irmã de Davi · 2 Sm 2; 1 Cr 2",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2sm_02",
+      "bio": "Filha de Jessé e irmã do rei Davi. Mãe de três dos maiores guerreiros de Israel: Joabe, Abisai e Asael.",
+      "lineage": "Filha de Jessé · Irmã de Davi · Mãe de Joabe, Abisai e Asael (1 Cr 2.16; 2 Sm 2.18)"
+    }
+  },
+  "terms": {
+    "espadaParaSempre": {
+      "word": "a espada vai devorar para sempre?",
+      "characterId": "joabe",
+      "question": "Por que você aceitou parar a perseguição naquele dia?",
+      "characterAnswer": "Porque Abner tinha razão: estávamos matando nossos próprios irmãos. Eu toquei a trombeta e voltamos para Hebrom. Mas carreguei o corpo do meu irmão até Belém, e jurei que aquele sangue ainda teria resposta.",
+      "appNote": "Davi reina sete anos e seis meses em Hebrom antes de unificar Israel (2 Sm 2.11; 5.5). Joabe, Abisai e Asael eram filhos de Zeruia, irmã de Davi (1 Cr 2.16).",
+      "ref": "2 Sm 2.26–28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_02",
+      "title": "Rei em Hebrom",
+      "ref": "2 Sm 2.1–32",
+      "state": "playable",
+      "description": "Davi pergunta ao Senhor e sobe a Hebrom, onde Judá o unge rei. Abner faz Is-Bosete rei sobre Israel. No tanque de Gibeom, os jovens dos dois lados lutam; Asael persegue Abner e é morto por ele, e começa a longa guerra entre as casas de Saul e de Davi.",
+      "avatars": [
+        "davi",
+        "joabe",
+        "abisai",
+        "abner"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_02": [
+      {
+        "id": "st-2sm02-1",
+        "characterId": "joabe",
+        "time": "Tanque de Gibeom",
+        "image": "assets/media/2sm_02/2sm02_hebrom_rei_post.jpg",
+        "mediaHint": "Dois grupos de jovens guerreiros frente a frente nos lados opostos de um tanque de pedra em Gibeom, com Joabe e Abner observando dos extremos.",
+        "ref": "2 Sm 2.1–32 · ONBV",
+        "caption": "Meu tio Davi foi ungido rei sobre Judá em Hebrom. Do outro lado, Abner colocou o filho de Saul no trono em Maanaim. Encontramo-nos no tanque de Gibeom."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_02": [
+      {
+        "id": "post-2sm02-hebrom-rei",
+        "type": "image",
+        "characterId": "joabe",
+        "time": "Tanque de Gibeom",
+        "ref": "2 Sm 2.1–32 · ONBV",
+        "badge": "2 Samuel 2 · Hebrom e Gibeom · A Guerra entre as Casas",
+        "image": "assets/media/2sm_02/2sm02_hebrom_rei_post.jpg",
+        "mediaHint": "Dois grupos de jovens guerreiros frente a frente nos lados opostos de um tanque de pedra em Gibeom, com Joabe e Abner observando dos extremos.",
+        "featuredCharacters": [
+          "joabe",
+          "abisai",
+          "abner",
+          "davi"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Meu irmão Asael corria como uma gazela e perseguiu "
+          },
+          {
+            "type": "mention",
+            "characterId": "abner",
+            "value": "@abner.comandante"
+          },
+          {
+            "type": "text",
+            "value": " sem desviar. Abner pediu que ele parasse — e o matou com a ponta de trás da lança. Ao entardecer, Abner gritou: "
+          },
+          {
+            "type": "term",
+            "key": "espadaParaSempre",
+            "value": "a espada vai devorar para sempre?"
+          },
+          {
+            "type": "text",
+            "value": " Toquei a trombeta e paramos. Mas eu não esqueci Asael."
+          }
+        ],
+        "verse": {
+          "id": "2sm-02-1-32",
+          "ref": "2 Samuel 2.1–32",
+          "book": "2sm",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.2.NVI"
+        },
+        "contextNote": "Davi elogia os homens de Jabes-Gileade por sepultarem Saul (2 Sm 2.4–7), estendendo a mão às tribos ainda leais à casa de Saul.",
+        "comments": [
+          {
+            "characterId": "abner",
+            "role": "Comandante de Is-Bosete",
+            "text": "Até quando a espada vai devorar? Não vê que isso termina em amargura? Mande seus homens pararem de perseguir os próprios irmãos!"
+          },
+          {
+            "characterId": "abisai",
+            "role": "Irmão de Joabe",
+            "text": "Asael era o mais rápido de nós três. Não descansarei enquanto houver dívida de sangue."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm02-1",
+      "eraId": "2sm_02",
+      "seriesTitle": "2 Samuel · Davi Rei",
+      "nextLabel": "Ir para 2 Sm 3",
+      "nextReelId": "reel-2sm03-1",
+      "characterId": "joabe",
+      "videoAsset": "assets/media/2sm_02/videos/2sm02_hebrom_rei_reel.mp4",
+      "posterAsset": "assets/media/2sm_02/2sm02_hebrom_rei_post.jpg",
+      "mediaHint": "Dois grupos de jovens guerreiros frente a frente nos lados opostos de um tanque de pedra em Gibeom, com Joabe e Abner observando dos extremos.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "No tanque de Gibeom, irmãos lutaram contra irmãos. E eu perdi Asael.",
+      "subtitle": "“É justo que nossas espadas continuem a matar uns aos outros?” — 2 Sm 2.26",
+      "ref": "2 Sm 2.1–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

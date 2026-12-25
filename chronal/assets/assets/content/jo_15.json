@@ -1,0 +1,109 @@
+{
+  "characters": {},
+  "terms": {
+    "quemNasceDeMulher": {
+      "word": "Como pode ser justo quem nasce de mulher",
+      "characterId": "elifaz",
+      "question": "Por que você ficou mais duro com Jó?",
+      "characterAnswer": "Porque achei que ele estava desafiando Deus. Eu me ofendi por Deus e perdi a compaixão pelo meu amigo. Acabei falando do perverso como se estivesse descrevendo Jó.",
+      "appNote": "Na segunda rodada (Jó 15–21), os três amigos falam quase só sobre o destino do perverso, insinuando que Jó é um deles.",
+      "ref": "Jó 15.1–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_15",
+      "title": "Quem Nasce de Mulher",
+      "ref": "Jó 15.1–35",
+      "state": "playable",
+      "description": "Elifaz abre a segunda rodada de forma mais dura: as palavras de Jó são vento e desrespeitam a Deus. Ninguém nascido de mulher é puro. Ele descreve a angústia do perverso, que vive com medo e se volta contra o Todo-poderoso.",
+      "avatars": [
+        "elifaz",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_15": [
+      {
+        "id": "st-jo15-1",
+        "characterId": "elifaz",
+        "time": "Segunda Rodada · Elifaz Fala",
+        "image": "assets/media/jo_15/jo15_quem_nasce_de_mulher_post.jpg",
+        "mediaHint": "Elifaz de braços erguidos, falando em voz alta e com o rosto severo, enquanto Jó baixa a cabeça.",
+        "ref": "Jó 15.1–35 · ONBV",
+        "caption": "Um sábio não responderia com conversa vazia, Jó. Eu vejo que você não respeita a Deus."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_15": [
+      {
+        "id": "post-jo15-quem-nasce-de-mulher",
+        "type": "image",
+        "characterId": "elifaz",
+        "time": "Segunda Rodada · Elifaz Fala",
+        "ref": "Jó 15.1–35 · ONBV",
+        "badge": "Jó 15 · Temã · O Segundo Discurso",
+        "image": "assets/media/jo_15/jo15_quem_nasce_de_mulher_post.jpg",
+        "mediaHint": "Elifaz de braços erguidos, falando em voz alta e com o rosto severo, enquanto Jó baixa a cabeça.",
+        "featuredCharacters": [
+          "elifaz"
+        ],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Você foi o primeiro homem a nascer? Ouviu o conselho de Deus? "
+          },
+          {
+            "type": "term",
+            "key": "quemNasceDeMulher",
+            "value": "Como pode ser justo quem nasce de mulher"
+          },
+          {
+            "type": "text",
+            "value": "? Nem os céus são puros aos olhos dele. Eu vou lhe contar o que os sábios ensinaram: o perverso vive com medo todos os dias."
+          }
+        ],
+        "verse": {
+          "id": "jo-15-1-35",
+          "ref": "Jó 15.1–35",
+          "book": "jo",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.15.NVI"
+        },
+        "contextNote": "Elifaz repete a ideia da sua visão: nenhum ser humano é puro diante de Deus (Jó 4.17; 15.14).",
+        "comments": [
+          {
+            "characterId": "jo",
+            "role": "Morador de Uz",
+            "text": "Já estou cansado de ouvir isso. Que espécie de amigos vocês são para mim?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo15-1",
+      "eraId": "jo_15",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 16",
+      "nextReelId": "reel-jo16-1",
+      "characterId": "elifaz",
+      "videoAsset": "assets/media/jo_15/videos/jo15_quem_nasce_de_mulher_reel.mp4",
+      "posterAsset": "assets/media/jo_15/jo15_quem_nasce_de_mulher_post.jpg",
+      "mediaHint": "Elifaz de braços erguidos, falando em voz alta e com o rosto severo, enquanto Jó baixa a cabeça.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Eu perguntei a Jó: como pode ser justo quem nasce de mulher?",
+      "subtitle": "“Como pode ser justo quem nasce de mulher?” — Jó 15.14",
+      "ref": "Jó 15.1–35 · ONBV",
+      "comments": []
+    }
+  ]
+}

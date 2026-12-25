@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "diasSeApagam": {
+      "word": "os meus dias vão se apagando",
+      "characterId": "jo",
+      "question": "Você chegou a desistir?",
+      "characterAnswer": "Eu me senti no fim. Mas, mesmo nesse momento, pedi a Deus que fosse o meu fiador. Eu nunca deixei de falar com ele.",
+      "appNote": "Jó pede que Deus mesmo dê a garantia por ele (Jó 17.3): a mesma tensão de buscar em Deus a defesa contra o próprio Deus.",
+      "ref": "Jó 17.1–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_17",
+      "title": "Meus Dias se Apagam",
+      "ref": "Jó 17.1–16",
+      "state": "playable",
+      "description": "Com o espírito quebrantado, Jó sente que a sepultura é o seu destino. Pede a Deus que seja o seu fiador, pois os amigos zombam dele. Os seus planos acabaram, e ele pergunta onde está a sua esperança.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_17": [
+      {
+        "id": "st-jo17-1",
+        "characterId": "jo",
+        "time": "À Beira da Sepultura",
+        "image": "assets/media/jo_17/jo17_dias_se_apagam_post.jpg",
+        "mediaHint": "Uma lamparina quase apagada ao lado de Jó deitado no chão, com o rosto cansado e os olhos fundos.",
+        "ref": "Jó 17.1–16 · ONBV",
+        "caption": "O meu espírito vai se quebrantando. Bem sei que o meu destino é a sepultura."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_17": [
+      {
+        "id": "post-jo17-dias-se-apagam",
+        "type": "image",
+        "characterId": "jo",
+        "time": "À Beira da Sepultura",
+        "ref": "Jó 17.1–16 · ONBV",
+        "badge": "Jó 17 · Uz · Onde Está a Minha Esperança?",
+        "image": "assets/media/jo_17/jo17_dias_se_apagam_post.jpg",
+        "mediaHint": "Uma lamparina quase apagada ao lado de Jó deitado no chão, com o rosto cansado e os olhos fundos.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "diasSeApagam",
+            "value": "os meus dias vão se apagando"
+          },
+          {
+            "type": "text",
+            "value": ". Os zombadores me cercam. Tornei-me um provérbio para o povo, alguém em quem cospem no rosto. Os meus planos não se realizaram. Onde está, então, a minha esperança? Quem a poderá ver?"
+          }
+        ],
+        "verse": {
+          "id": "jo-17-1-16",
+          "ref": "Jó 17.1–16",
+          "book": "jo",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.17.NVI"
+        },
+        "contextNote": "O ponto mais baixo de Jó vem logo antes da declaração do Redentor (Jó 17–19).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo17-1",
+      "eraId": "jo_17",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 18",
+      "nextReelId": "reel-jo18-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_17/videos/jo17_dias_se_apagam_reel.mp4",
+      "posterAsset": "assets/media/jo_17/jo17_dias_se_apagam_post.jpg",
+      "mediaHint": "Uma lamparina quase apagada ao lado de Jó deitado no chão, com o rosto cansado e os olhos fundos.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "Os meus dias se apagam. Onde está a minha esperança?",
+      "subtitle": "“os meus dias vão se apagando” — Jó 17.1",
+      "ref": "Jó 17.1–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

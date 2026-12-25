@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "forcasDoSenhor": {
+      "word": "recebi forças do Senhor, o meu Deus",
+      "characterId": "davi",
+      "question": "Como você encontrou forças quando até os seus homens se voltaram contra você?",
+      "characterAnswer": "Eu não tinha mais ninguém a quem recorrer — e foi exatamente aí que voltei para o Senhor. Pedi o colete sacerdotal a Abiatar e perguntei o que fazer. Depois de mais de um ano agindo por conta própria em Ziclague, voltei a consultar a Deus.",
+      "appNote": "A regra da partilha igual (1 Sm 30.24–25) tornou-se lei em Israel. Davi também envia parte do despojo aos anciãos de Judá, preparando seu reinado em Hebrom.",
+      "ref": "1 Sm 30.6–8, 24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_30",
+      "title": "Davi se Fortalece no Senhor",
+      "ref": "1 Sm 30.1–31",
+      "state": "playable",
+      "description": "Ao voltar, Davi encontra Ziclague queimada e as famílias levadas pelos amalequitas. Os homens falam em apedrejá-lo, mas Davi se fortalece no Senhor, consulta-o e persegue os invasores. Resgata tudo e estabelece que quem guarda a bagagem recebe a mesma parte de quem vai à batalha.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_30": [
+      {
+        "id": "st-1sm30-1",
+        "characterId": "davi",
+        "time": "Ruínas de Ziclague · Ribeiro de Besor",
+        "image": "assets/media/1sm_30/1sm30_ziclague_resgate_post.jpg",
+        "mediaHint": "Davi ajoelhado em oração diante das ruínas fumegantes de Ziclague, enquanto seus homens choram e alguns apanham pedras.",
+        "ref": "1 Sm 30.1–31 · ONBV",
+        "caption": "Voltamos para casa e encontramos Ziclague em cinzas. Nossas mulheres e filhos tinham sido levados. Choramos até não termos mais forças para chorar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_30": [
+      {
+        "id": "post-1sm30-ziclague-resgate",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Ruínas de Ziclague · Ribeiro de Besor",
+        "ref": "1 Sm 30.1–31 · ONBV",
+        "badge": "1 Samuel 30 · Ziclague · Parte Igual para Todos",
+        "image": "assets/media/1sm_30/1sm30_ziclague_resgate_post.jpg",
+        "mediaHint": "Davi ajoelhado em oração diante das ruínas fumegantes de Ziclague, enquanto seus homens choram e alguns apanham pedras.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1210,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Meus próprios homens queriam me apedrejar. Mas "
+          },
+          {
+            "type": "term",
+            "key": "forcasDoSenhor",
+            "value": "recebi forças do Senhor, o meu Deus"
+          },
+          {
+            "type": "text",
+            "value": ", consultei o Senhor e Ele disse: persiga-os, você vai recuperar tudo! Recuperamos cada pessoa e cada ovelha. E decidi: quem ficou guardando a bagagem recebe a mesma parte de quem lutou."
+          }
+        ],
+        "verse": {
+          "id": "1sm-30-1-31",
+          "ref": "1 Samuel 30.1–31",
+          "book": "1sm",
+          "chapter": 30,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.30.NVI"
+        },
+        "contextNote": "Enquanto Davi recupera sua família no sul, Saul enfrenta sua última batalha no norte, no monte Gilboa.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm30-1",
+      "eraId": "1sm_30",
+      "seriesTitle": "1 Samuel · En-Dor e Gilboa",
+      "nextLabel": "Ir para 1 Sm 31",
+      "nextReelId": "reel-1sm31-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1sm_30/videos/1sm30_ziclague_resgate_reel.mp4",
+      "posterAsset": "assets/media/1sm_30/1sm30_ziclague_resgate_post.jpg",
+      "mediaHint": "Davi ajoelhado em oração diante das ruínas fumegantes de Ziclague, enquanto seus homens choram e alguns apanham pedras.",
+      "durationLabel": "0:36",
+      "likes": 720,
+      "caption": "Quando todos se voltaram contra mim, encontrei forças no Senhor, o meu Deus.",
+      "subtitle": "“Mas Davi recebeu forças do Senhor, o seu Deus.” — 1 Sm 30.6",
+      "ref": "1 Sm 30.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "characters": {
+    "naum": {
+      "id": "naum",
+      "name": "Naum",
+      "handle": "@naum.de.elcos",
+      "avatar": "assets/characters/naum/avatar.jpg",
+      "sheetAsset": "assets/characters/naum/sheet.jpg",
+      "status": "O Senhor é bom, um refúgio na aflição",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "na_01",
+      "bio": "Profeta de Elcós. Recebi a visão da queda de Nínive, a capital da Assíria que espalhou medo e crueldade pelas nações. Para Judá, a minha mensagem foi consolo: o opressor vai cair.",
+      "lineage": "De Elcós · Profeta em Judá"
+    }
+  },
+  "terms": {
+    "naum1": {
+      "word": "O Senhor é bom. Quando chega a aflição, ele é o lugar em que nós podemos nos esconder",
+      "characterId": "naum",
+      "question": "Como um Deus bom pode castigar?",
+      "characterAnswer": "Porque ser bom também é defender quem sofre. Eu vi a Assíria esmagar povos por séculos. O mesmo Deus que é refúgio para os seus não deixa a crueldade sem resposta.",
+      "appNote": "Naum profetizou depois da queda de Tebas, em 663 a.C., e antes da queda de Nínive, em 612 a.C. 1.15 se parece com Is 52.7: como são bonitos os pés daqueles que trazem boas notícias.",
+      "ref": "Na 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "na_01",
+      "title": "O Senhor É Bom",
+      "ref": "Na 1.1–15",
+      "state": "playable",
+      "description": "Naum, de Elcós, recebe a visão do julgamento de Nínive. O Senhor é zeloso e paciente, mas não deixa o culpado sem castigo; diante dele os montes tremem e o mar seca. Ele é bom, um refúgio no dia da aflição, e conhece os que confiam nele. Nínive vai ser arrasada, e Judá será liberto das suas cadeias. Os mensageiros descem os montes com boas notícias.",
+      "avatars": [
+        "naum"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "na_01": [
+      {
+        "id": "st-na01-1",
+        "characterId": "naum",
+        "time": "Sobre os Montes de Judá",
+        "image": "assets/media/na_01/na01_naum_1_post.jpg",
+        "mediaHint": "Um mensageiro correndo montanha abaixo ao amanhecer, com os braços erguidos, enquanto ao longe nuvens de tempestade cobrem a Assíria.",
+        "ref": "Na 1.1–15 · ONBV",
+        "caption": "Eu anunciei boas notícias para Judá."
+      }
+    ]
+  },
+  "postsByEra": {
+    "na_01": [
+      {
+        "id": "post-na01-naum-1",
+        "type": "image",
+        "characterId": "naum",
+        "time": "Sobre os Montes de Judá",
+        "ref": "Na 1.1–15 · ONBV",
+        "badge": "Naum 1 · Judá · O Fim das Cadeias",
+        "image": "assets/media/na_01/na01_naum_1_post.jpg",
+        "mediaHint": "Um mensageiro correndo montanha abaixo ao amanhecer, com os braços erguidos, enquanto ao longe nuvens de tempestade cobrem a Assíria.",
+        "featuredCharacters": [
+          "naum"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nínive parecia invencível. Mas eu anunciei: "
+          },
+          {
+            "type": "term",
+            "key": "naum1",
+            "value": "O Senhor é bom. Quando chega a aflição, ele é o lugar em que nós podemos nos esconder"
+          },
+          {
+            "type": "text",
+            "value": ". E vi mensageiros descendo os montes com boas notícias."
+          }
+        ],
+        "verse": {
+          "id": "na-01-1-15",
+          "ref": "Naum 1.1–15",
+          "book": "na",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NAM.1.NVI"
+        },
+        "contextNote": "Mais de um século antes, Nínive tinha se arrependido com a pregação de Jonas; agora o juízo chega.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-na01-1",
+      "eraId": "na_01",
+      "seriesTitle": "Naum · A Queda de Nínive",
+      "nextLabel": "Ir para Na 2",
+      "nextReelId": "reel-na02-1",
+      "characterId": "naum",
+      "videoAsset": "assets/media/na_01/videos/na01_naum_1_reel.mp4",
+      "posterAsset": "assets/media/na_01/na01_naum_1_post.jpg",
+      "mediaHint": "Um mensageiro correndo montanha abaixo ao amanhecer, com os braços erguidos, enquanto ao longe nuvens de tempestade cobrem a Assíria.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu anunciei: o Senhor é bom, um refúgio na aflição.",
+      "subtitle": "“O Senhor é bom. Quando chega a aflição, ele é o lugar em que nós podemos nos esconder” — Na 1.7",
+      "ref": "Na 1.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

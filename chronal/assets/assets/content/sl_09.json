@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo9": {
+      "word": "Ele é uma torre segura na hora da dificuldade!",
+      "characterId": "davi",
+      "question": "Por que uma torre?",
+      "characterAnswer": "Porque, na guerra, a torre era o lugar mais seguro da cidade. Quando eu estava cercado, corria para ela. O Senhor é essa torre para todo aflito.",
+      "appNote": "Os Sl 9 e 10 formam um acróstico: as estrofes começam com letras seguidas do alfabeto hebraico. A Septuaginta os une num só salmo.",
+      "ref": "Sl 9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_09",
+      "title": "Uma Torre Segura",
+      "ref": "Sl 9.1–20",
+      "state": "playable",
+      "description": "Davi louva a Deus de todo o coração pelas vitórias sobre os inimigos. O Senhor reina para sempre e julga o mundo com justiça. Ele é refúgio para os oprimidos e não esquece o clamor dos aflitos.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_09": [
+      {
+        "id": "st-sl09-1",
+        "characterId": "davi",
+        "time": "Louvor pela Vitória",
+        "image": "assets/media/sl_09/sl09_salmo_9_post.jpg",
+        "mediaHint": "Uma torre forte de pedra no alto de um monte, com pessoas pobres e aflitas subindo para se abrigar dentro dela.",
+        "ref": "Sl 9.1–20 · ONBV",
+        "caption": "Senhor, eu o louvarei de todo o meu coração e contarei as suas maravilhas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_09": [
+      {
+        "id": "post-sl09-salmo-9",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Louvor pela Vitória",
+        "ref": "Sl 9.1–20 · ONBV",
+        "badge": "Salmos 9 · Salmo de Davi · Refúgio dos Oprimidos",
+        "image": "assets/media/sl_09/sl09_salmo_9_post.jpg",
+        "mediaHint": "Uma torre forte de pedra no alto de um monte, com pessoas pobres e aflitas subindo para se abrigar dentro dela.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor reina para sempre e julga o mundo com justiça. Nele os perseguidos encontram alívio. "
+          },
+          {
+            "type": "term",
+            "key": "salmo9",
+            "value": "Ele é uma torre segura na hora da dificuldade!"
+          },
+          {
+            "type": "text",
+            "value": " Os que conhecem o seu nome confiam nele, porque ele nunca abandona quem o busca. Eu canto isso."
+          }
+        ],
+        "verse": {
+          "id": "sl-09-1-20",
+          "ref": "Salmos 9.1–20",
+          "book": "sl",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.9.NVI"
+        },
+        "contextNote": "Davi celebra que o Senhor não se esquece do clamor dos aflitos (Sl 9.12).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl09-1",
+      "eraId": "sl_09",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 10",
+      "nextReelId": "reel-sl10-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_09/videos/sl09_salmo_9_reel.mp4",
+      "posterAsset": "assets/media/sl_09/sl09_salmo_9_post.jpg",
+      "mediaHint": "Uma torre forte de pedra no alto de um monte, com pessoas pobres e aflitas subindo para se abrigar dentro dela.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "O Senhor é uma torre segura na hora da aflição. Eu corro para ele.",
+      "subtitle": "“Ele é uma torre segura na hora da dificuldade!” — Sl 9.9",
+      "ref": "Sl 9.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

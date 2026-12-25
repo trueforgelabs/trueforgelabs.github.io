@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "daniel10": {
+      "word": "Os seus pedidos foram ouvidos no céu e respondidos no primeiro dia",
+      "characterId": "daniel",
+      "question": "Por que a resposta demorou se foi ouvida no primeiro dia?",
+      "characterAnswer": "O mensageiro me contou que houve uma batalha que eu não via: o príncipe da Pérsia o segurou por vinte e um dias. Eu aprendi que a demora não é silêncio de Deus.",
+      "appNote": "Ef 6.12 fala de uma luta contra poderes espirituais. Miguel aparece também em Jd 9 e Ap 12.7. A descrição do homem de linho lembra Ap 1.13–16.",
+      "ref": "Dn 10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dn_10",
+      "title": "Muito Amado",
+      "ref": "Dn 10.1–21",
+      "state": "playable",
+      "description": "No terceiro ano de Ciro, Daniel jejua por três semanas. Junto ao rio Tigre, ele vê um homem vestido de linho, com rosto como relâmpago e voz como uma multidão. Daniel perde as forças e cai. O mensageiro diz: Daniel, muito amado, desde o primeiro dia a sua oração foi ouvida, mas o príncipe da Pérsia me resistiu vinte e um dias, até Miguel vir ajudar.",
+      "avatars": [
+        "daniel",
+        "ciro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dn_10": [
+      {
+        "id": "st-dn10-1",
+        "characterId": "daniel",
+        "time": "Junto ao Rio Tigre",
+        "image": "assets/media/dn_10/dn10_daniel_10_post.jpg",
+        "mediaHint": "Daniel caído à beira do rio Tigre diante de um homem de linho com rosto como relâmpago, enquanto os companheiros fogem.",
+        "ref": "Dn 10.1–21 · ONBV",
+        "caption": "Eu jejuei três semanas, e no fim um mensageiro me tocou."
+      }
+    ]
+  },
+  "postsByEra": {
+    "dn_10": [
+      {
+        "id": "post-dn10-daniel-10",
+        "type": "image",
+        "characterId": "daniel",
+        "time": "Junto ao Rio Tigre",
+        "ref": "Dn 10.1–21 · ONBV",
+        "badge": "Daniel 10 · Tigre · Uma Batalha Invisível",
+        "image": "assets/media/dn_10/dn10_daniel_10_post.jpg",
+        "mediaHint": "Daniel caído à beira do rio Tigre diante de um homem de linho com rosto como relâmpago, enquanto os companheiros fogem.",
+        "featuredCharacters": [
+          "daniel"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu caí sem forças diante dele. Então ele me tocou e disse: "
+          },
+          {
+            "type": "term",
+            "key": "daniel10",
+            "value": "Os seus pedidos foram ouvidos no céu e respondidos no primeiro dia"
+          },
+          {
+            "type": "text",
+            "value": ". A minha oração foi ouvida no primeiro dia."
+          }
+        ],
+        "verse": {
+          "id": "dn-10-1-21",
+          "ref": "Daniel 10.1–21",
+          "book": "dn",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DAN.10.NVI"
+        },
+        "contextNote": "O terceiro ano de Ciro foi por volta de 536 a.C.; alguns exilados já tinham voltado a Jerusalém.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dn10-1",
+      "eraId": "dn_10",
+      "seriesTitle": "Daniel · As Visões dos Reinos",
+      "nextLabel": "Ir para Dn 11",
+      "nextReelId": "reel-dn11-1",
+      "characterId": "daniel",
+      "videoAsset": "assets/media/dn_10/videos/dn10_daniel_10_reel.mp4",
+      "posterAsset": "assets/media/dn_10/dn10_daniel_10_post.jpg",
+      "mediaHint": "Daniel caído à beira do rio Tigre diante de um homem de linho com rosto como relâmpago, enquanto os companheiros fogem.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Eu ouvi: a sua oração foi ouvida desde o primeiro dia.",
+      "subtitle": "“Os seus pedidos foram ouvidos no céu e respondidos no primeiro dia” — Dn 10.12",
+      "ref": "Dn 10.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

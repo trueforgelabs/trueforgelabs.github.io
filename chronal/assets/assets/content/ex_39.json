@@ -1,0 +1,159 @@
+{
+  "characters": {},
+  "terms": {
+    "comoOSenhorOrdenara": {
+      "word": "“exatamente como o Senhor havia ordenado a Moisés”",
+      "characterId": "moises",
+      "question": "Por que essa frase aparece repetida tantas vezes em Êxodo 39?",
+      "characterAnswer": "Cada peça concluída ecoava o mesmo cuidado fiel: tudo feito exatamente como o Senhor ordenara! Quando inspecionei toda a obra pronta e vi o zelo dos artesãos, meu coração se encheu de alegria e eu abençoei toda a equipe — assim como Deus contemplou toda a Criação concluída e a abençoou!",
+      "appNote": "O paralelo entre Gênesis 1–2 e Êxodo 39–40 é proposital e maravilhoso: “Moisés viu toda a obra… e Moisés os abençoou” (Êx 39.43) espelha diretamente “Deus viu tudo o que havia feito… e Deus abençoou” (Gn 1.31; 2.3)!",
+      "ref": "Êx 39.32–43 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_39",
+      "title": "Vestes Prontas e Inspeção Final · Obra Abençoada",
+      "ref": "Êx 39.1–43",
+      "state": "playable",
+      "description": "Os artesãos concluem as vestes esplêndidas de Arão e seus filhos; toda a obra do Tabernáculo é entregue a Moisés, que inspeciona cada peça fielmente concluída e abençoa o povo.",
+      "avatars": [
+        "moises",
+        "arao",
+        "bezalel",
+        "aoliabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_39": [
+      {
+        "id": "st-ex39-1",
+        "characterId": "moises",
+        "time": "Acampamento do Sinai · Inspeção final",
+        "image": "assets/media/ex_39/ex39_inspecao_bencao_post.jpg",
+        "mediaHint": "Cena festiva e reverente ao ar livre no Sinai: todas as peças concluídas do Tabernáculo e as vestes sacerdotais brilhando sob o sol enquanto Moisés (aparência canônica) ergue as mãos abençoando Bezalel, Aoliabe, Arão e os artesãos alegres.",
+        "ref": "Êx 39.1–43 · ONBV",
+        "caption": "Inspecionei cada peça — da Arca às doze pedras do Peitoral e à placa “Santidade ao Senhor” — e tudo foi feito exatamente como o Senhor ordenara! Com o coração grato, abençoei toda a equipe!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_39": [
+      {
+        "id": "post-ex39-vestes-concluidas",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Oficina de tecelagem · Fios de ouro batido",
+        "ref": "Êx 39.1–31 · ONBV",
+        "badge": "Êxodo 39 · Parte 1/2 · Vestes Sacerdotais Prontas",
+        "image": "assets/media/ex_39/ex39_vestes_prontas_post.jpg",
+        "mediaHint": "Exposição luminosa na tenda dos artesãos: fios de ouro fino cortados e tecidos no Éfode, o Peitoral cravejado com as doze pedras preciosas, o manto azul com romãs e sinos e a coroa de ouro “Santidade ao Senhor” prontos para consagração.",
+        "featuredCharacters": [
+          "arao",
+          "bezalel",
+          "aoliabe"
+        ],
+        "likes": 768,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Com ouro batido em lâminas finíssimas cortadas em fios, "
+          },
+          {
+            "type": "mention",
+            "characterId": "bezalel",
+            "value": "@bezalel.artesao"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "aoliabe",
+            "value": "@aoliabe.artesao"
+          },
+          {
+            "type": "text",
+            "value": " e toda a equipe concluíram o Éfode, o Peitoral com as doze pedras gravadas com os nomes das tribos, o manto azul com romãs e sinos, as túnicas de linho fino e o diadema “Santidade ao Senhor”!"
+          }
+        ],
+        "verse": {
+          "id": "ex-39-1-31",
+          "ref": "Êxodo 39.1–31",
+          "book": "ex",
+          "chapter": 39,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.39.NVI"
+        },
+        "contextNote": "A técnica de bater ouro em lâminas finíssimas e cortá-las em fios têxteis (v. 3) mostra o nível extraordinário de sofisticação artesanal que o Espírito de Deus deu à equipe no deserto!",
+        "comments": []
+      },
+      {
+        "id": "post-ex39-inspecao-bencao",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Eco da Criação",
+        "ref": "Êx 39.32–43 · ONBV",
+        "badge": "Êxodo 39 · Parte 2/2 · Moisés abençoa a obra",
+        "image": "assets/media/ex_39/ex39_inspecao_bencao_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) erguendo as mãos em bênção solene diante de Bezalel, Aoliabe e todos os artesãos sorridentes ao lado de todas as peças prontas do Tabernáculo brilhando sob o céu limpo do Sinai.",
+        "featuredCharacters": [
+          "moises",
+          "bezalel",
+          "aoliabe",
+          "arao"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Toda a obra do Tabernáculo foi trazida diante de mim: cortinas, tábuas, Arca, Mesa, Candelabro, Altares, Bacia, Átrio e vestes sagradas. Inspecionei cada detalhe — haviam feito tudo "
+          },
+          {
+            "type": "term",
+            "key": "comoOSenhorOrdenara",
+            "value": "exatamente como o Senhor me havia ordenado"
+          },
+          {
+            "type": "text",
+            "value": "! E então eu os abençoei! Amanhã ergueremos a casa do Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "ex-39-32-43",
+          "ref": "Êxodo 39.32–43",
+          "book": "ex",
+          "chapter": 39,
+          "fromVerse": 32,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.39.NVI"
+        },
+        "contextNote": "Tudo está pronto para o momento mais glorioso do livro de Êxodo: no capítulo 40, no primeiro dia do segundo ano, o Tabernáculo é montado e a própria Glória de Deus desce para habitar nele!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex39-1",
+      "eraId": "ex_39",
+      "seriesTitle": "Obra Concluída · Moisés Abençoa os Artesãos",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex39-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_39/videos/ex39_inspecao_bencao.mp4",
+      "posterAsset": "assets/media/ex_39/ex39_inspecao_bencao_post.jpg",
+      "mediaHint": "Vídeo animado: a entrega alegre de toda a obra concluída do Tabernáculo e das vestes sacerdotais a Moisés enquanto ele abençoa Bezalel, Aoliabe e todo o povo.",
+      "durationLabel": "0:12",
+      "likes": 850,
+      "caption": "Contemplei toda a obra concluída em obediência fiel, peça por peça — e abençoei com alegria todo o povo de Israel!",
+      "subtitle": "“Moisés viu toda a obra exatamente como o Senhor ordenara, e os abençoou.” — Êx 39.43",
+      "ref": "Êx 39.32–43 · ONBV",
+      "comments": []
+    }
+  ]
+}

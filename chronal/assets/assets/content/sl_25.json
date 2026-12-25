@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo25": {
+      "word": "mostre-me quais são os seus caminhos",
+      "characterId": "davi",
+      "question": "Por que lembrar os pecados da juventude?",
+      "characterAnswer": "Porque eu sabia que eles existiam. Não pedi que Deus esquecesse a minha vida, mas que se lembrasse de mim segundo o seu amor. É assim que ele guia os pecadores.",
+      "appNote": "O Sl 25 é um acróstico: cada versículo começa com uma letra do alfabeto hebraico, em ordem.",
+      "ref": "Sl 25 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_25",
+      "title": "Ensina-me os Teus Caminhos",
+      "ref": "Sl 25.1–22",
+      "state": "playable",
+      "description": "Davi eleva a alma a Deus, pede que não seja envergonhado e que o Senhor lhe ensine os seus caminhos. Pede perdão pelos pecados da juventude. O Senhor guia os humildes e revela a sua aliança aos que o temem.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_25": [
+      {
+        "id": "st-sl25-1",
+        "characterId": "davi",
+        "time": "Uma Oração por Direção",
+        "image": "assets/media/sl_25/sl25_salmo_25_post.jpg",
+        "mediaHint": "Davi caminhando numa encruzilhada de trilhas no deserto, com um raio de luz iluminando um dos caminhos.",
+        "ref": "Sl 25.1–22 · ONBV",
+        "caption": "Senhor, nesta oração eu elevo a minha alma à sua presença."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_25": [
+      {
+        "id": "post-sl25-salmo-25",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Uma Oração por Direção",
+        "ref": "Sl 25.1–22 · ONBV",
+        "badge": "Salmos 25 · Salmo de Davi · Guia-me na Verdade",
+        "image": "assets/media/sl_25/sl25_salmo_25_post.jpg",
+        "mediaHint": "Davi caminhando numa encruzilhada de trilhas no deserto, com um raio de luz iluminando um dos caminhos.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1025,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Senhor, "
+          },
+          {
+            "type": "term",
+            "key": "salmo25",
+            "value": "mostre-me quais são os seus caminhos"
+          },
+          {
+            "type": "text",
+            "value": "; ensine-me por onde devo andar. Lembre-se da sua compaixão e não dos pecados da minha juventude. O Senhor é bom e mostra o caminho aos pecadores."
+          }
+        ],
+        "verse": {
+          "id": "sl-25-1-22",
+          "ref": "Salmos 25.1–22",
+          "book": "sl",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.25.NVI"
+        },
+        "contextNote": "Davi pede perdão porque a sua culpa é grande (Sl 25.11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl25-1",
+      "eraId": "sl_25",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 26",
+      "nextReelId": "reel-sl26-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_25/videos/sl25_salmo_25_reel.mp4",
+      "posterAsset": "assets/media/sl_25/sl25_salmo_25_post.jpg",
+      "mediaHint": "Davi caminhando numa encruzilhada de trilhas no deserto, com um raio de luz iluminando um dos caminhos.",
+      "durationLabel": "0:31",
+      "likes": 1115,
+      "caption": "Senhor, mostre-me os seus caminhos. Eu não sei andar sozinho.",
+      "subtitle": "“mostre-me quais são os seus caminhos” — Sl 25.4",
+      "ref": "Sl 25.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

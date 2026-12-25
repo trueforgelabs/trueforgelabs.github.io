@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "proverbios9": {
+      "word": "O temor do Senhor é a chave da sabedoria",
+      "characterId": "sabedoria",
+      "question": "Por que dois banquetes?",
+      "characterAnswer": "Porque cada pessoa escolhe a mesa em que se senta. Eu convido para a vida; a Insensatez convida para o prazer escondido que termina na morte. Os dois chamam com voz alta.",
+      "appNote": "O capítulo 9 fecha a primeira coleção (1–9) repetindo o lema de 1.7. Jesus conta uma parábola de banquete com convites às ruas e praças (Lc 14.16–23).",
+      "ref": "Pv 9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_09",
+      "title": "Dois Banquetes",
+      "ref": "Pv 9.1–18",
+      "state": "playable",
+      "description": "A Sabedoria constrói a sua casa com sete colunas, prepara um banquete e envia as servas para convidar os simples. A Insensatez também chama da porta da sua casa, oferecendo água roubada e pão comido às escondidas, mas os seus convidados acabam no mundo dos mortos.",
+      "avatars": [
+        "sabedoria"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_09": [
+      {
+        "id": "st-pv09-1",
+        "characterId": "sabedoria",
+        "time": "Dois Convites",
+        "image": "assets/media/pv_09/pv09_proverbios_9_post.jpg",
+        "mediaHint": "Duas casas lado a lado: uma iluminada com sete colunas e uma mesa farta; outra escura, com uma mulher sentada à porta chamando quem passa.",
+        "ref": "Pv 9.1–18 · ONBV",
+        "caption": "Eu construí a minha casa sobre sete colunas e preparei a mesa."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_09": [
+      {
+        "id": "post-pv09-proverbios-9",
+        "type": "image",
+        "characterId": "sabedoria",
+        "time": "Dois Convites",
+        "ref": "Pv 9.1–18 · ONBV",
+        "badge": "Provérbios 9 · A Sabedoria · O Meu Banquete",
+        "image": "assets/media/pv_09/pv09_proverbios_9_post.jpg",
+        "mediaHint": "Duas casas lado a lado: uma iluminada com sete colunas e uma mesa farta; outra escura, com uma mulher sentada à porta chamando quem passa.",
+        "featuredCharacters": [
+          "sabedoria"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Venham e comam do meu banquete e bebam do vinho que preparei! Deixem a ingenuidade e vivam. "
+          },
+          {
+            "type": "term",
+            "key": "proverbios9",
+            "value": "O temor do Senhor é a chave da sabedoria"
+          },
+          {
+            "type": "text",
+            "value": ". A Insensatez também chama da porta, mas quem entra na casa dela não sai."
+          }
+        ],
+        "verse": {
+          "id": "pv-09-1-18",
+          "ref": "Provérbios 9.1–18",
+          "book": "pv",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.9.NVI"
+        },
+        "contextNote": "A Insensatez promete que a água roubada é doce (Pv 9.17).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv09-1",
+      "eraId": "pv_09",
+      "seriesTitle": "Provérbios · O Pai e a Sabedoria",
+      "nextLabel": "Ir para Pv 10",
+      "nextReelId": "reel-pv10-1",
+      "characterId": "sabedoria",
+      "videoAsset": "assets/media/pv_09/videos/pv09_proverbios_9_reel.mp4",
+      "posterAsset": "assets/media/pv_09/pv09_proverbios_9_post.jpg",
+      "mediaHint": "Duas casas lado a lado: uma iluminada com sete colunas e uma mesa farta; outra escura, com uma mulher sentada à porta chamando quem passa.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Eu preparei um banquete para a vida. Qual mesa você vai escolher?",
+      "subtitle": "“O temor do Senhor é a chave da sabedoria” — Pv 9.10",
+      "ref": "Pv 9.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "characters": {},
+  "terms": {
+    "bencaoAronica": {
+      "word": "“O Senhor te abençoe e te guarde”",
+      "characterId": "arao",
+      "question": "O que significa o Senhor “fazer resplandecer o seu rosto” sobre alguém?",
+      "characterAnswer": "É o sorriso de favor e alegria de um Pai olhando para o seu filho! Quando erguemos as mãos sobre a congregação pronunciando essas três frases, colocamos o próprio Nome do Senhor sobre o povo — e é Ele mesmo quem derrama paz inteira sobre cada casa!",
+      "appNote": "A Bênção Sacerdotal (Nm 6.24–26) é o texto bíblico mais antigo já encontrado em arqueologia: descoberta gravada nos rolos de prata de Ketef Hinnom, em Jerusalém (séc. VII a.C.)!",
+      "ref": "Nm 6.22–27 · ONBV"
+    },
+    "votoNazireu": {
+      "word": "voto voluntário de nazireu",
+      "characterId": "moises",
+      "question": "Mulheres também podiam fazer o voto de consagração como nazireias?",
+      "characterAnswer": "Sim! O Senhor disse expressamente “homem ou mulher”: quem desejar dedicar um período inteiro de foco ao Senhor abstém-se de vinho e uvas, deixa o cabelo crescer como sinal visível do voto e evita contato com a morte — uma consagração acessível a qualquer israelita, não só aos sacerdotes!",
+      "appNote": "Mais tarde na história de Israel, Sansão, Samuel e João Batista viveram marcas desse voto especial de consagração.",
+      "ref": "Nm 6.1–21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_06",
+      "title": "O Voto de Nazireu e a Bênção Sacerdotal",
+      "ref": "Nm 6.1–27",
+      "state": "playable",
+      "description": "Qualquer homem ou mulher pode consagrar um tempo especial como nazireu ao Senhor — e Deus entrega a Arão a bênção mais amada da história de Israel.",
+      "avatars": [
+        "arao",
+        "moises",
+        "eleazar",
+        "itamar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_06": [
+      {
+        "id": "st-nm06-1",
+        "characterId": "arao",
+        "time": "Entrada da Tenda · Bênção sobre Israel",
+        "image": "assets/media/nm_06/nm06_bencao_sacerdotal_post.jpg",
+        "mediaHint": "Arão de braços erguidos com vestes sacerdotais abençoando a multidão de Israel ao pôr do sol enquanto raios dourados descem do céu sobre o acampamento.",
+        "ref": "Nm 6.24–26 · ONBV",
+        "caption": "O Senhor te abençoe e te guarde; faça resplandecer o seu rosto sobre ti e tenha misericórdia de ti; sobre ti levante o seu rosto e te dê a paz!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_06": [
+      {
+        "id": "post-nm06-nazireu-bencao",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Átrio do Tabernáculo · O Nome do Senhor",
+        "ref": "Nm 6.1–27 · ONBV",
+        "badge": "Números 6 · Capítulo completo · A Bênção Sacerdotal",
+        "image": "assets/media/nm_06/nm06_bencao_sacerdotal_post.jpg",
+        "mediaHint": "Cena luminosa e emocionante: Arão, Eleazar e Itamar abençoando famílias inteiras diante do Tabernáculo sob luz dourada serena.",
+        "featuredCharacters": [
+          "arao",
+          "moises",
+          "eleazar",
+          "itamar"
+        ],
+        "likes": 946,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Além de abrir a qualquer homem ou mulher o "
+          },
+          {
+            "type": "term",
+            "key": "votoNazireu",
+            "value": "voto voluntário de nazireu"
+          },
+          {
+            "type": "text",
+            "value": " para consagração especial, hoje o Senhor confiou a mim e aos meus filhos as palavras que mais aquecem o meu coração: "
+          },
+          {
+            "type": "term",
+            "key": "bencaoAronica",
+            "value": "“O Senhor te abençoe e te guarde”"
+          },
+          {
+            "type": "text",
+            "value": "! Nós pronunciamos as palavras, mas é o próprio Deus quem coloca o seu Nome sobre Israel e derrama shalom sobre o seu povo!"
+          }
+        ],
+        "verse": {
+          "id": "nm-6-1-27",
+          "ref": "Números 6.1–27",
+          "book": "nm",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.6.NVI"
+        },
+        "contextNote": "Na poesia hebraica, a Bênção Sacerdotal cresce em ritmo de 3, 5 e 7 palavras — culminando em “shalom” (paz plena, integridade e bem-estar).",
+        "comments": [
+          {
+            "characterId": "moises",
+            "role": "Líder de Israel",
+            "text": "Nenhuma nação da terra tem um Deus que se inclina para colocar o próprio Nome em bênção sobre cada família!",
+            "replies": []
+          },
+          {
+            "characterId": "miria",
+            "role": "Profetisa de Israel",
+            "text": "Guardar essas palavras no coração dá coragem para atravessar qualquer deserto que vier pela frente.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm06-1",
+      "eraId": "nm_06",
+      "seriesTitle": "Números 6 · A Bênção Sacerdotal",
+      "nextLabel": "Próximo: As Ofertas dos Doze Líderes",
+      "nextReelId": "reel-nm07-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/nm_06/videos/nm06_bencao_reel.mp4",
+      "posterAsset": "assets/media/nm_06/nm06_bencao_sacerdotal_post.jpg",
+      "mediaHint": "Raios dourados atravessando a nuvem sobre o acampamento enquanto Arão ergue as mãos em bênção sobre o povo.",
+      "durationLabel": "0:34",
+      "likes": 892,
+      "caption": "Ergo as mãos diante de todo o Israel para pronunciar o desejo do coração de Deus: proteção, graça e paz sobre cada um de vocês!",
+      "subtitle": "“O Senhor te abençoe e te guarde… e te dê a paz.” — Nm 6.24–26",
+      "ref": "Nm 6.22–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

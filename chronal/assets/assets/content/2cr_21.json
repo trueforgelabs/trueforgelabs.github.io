@@ -1,0 +1,126 @@
+{
+  "characters": {
+    "jeorao_juda": {
+      "id": "jeorao_juda",
+      "name": "Jeorão",
+      "handle": "@jeorao.juda",
+      "avatar": "assets/characters/jeorao_juda/avatar.jpg",
+      "sheetAsset": "assets/characters/jeorao_juda/sheet.jpg",
+      "status": "Rei de Judá · 2 Rs 8; 2 Cr 21",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "2cr_21",
+      "bio": "Filho de Josafá e marido de Atalia, filha de Acabe. Afastou-se dos caminhos do pai, matou os próprios irmãos para firmar o trono e recebeu uma carta severa do profeta Elias.",
+      "lineage": "Filho de Josafá · Marido de Atalia · Pai de Acazias (2 Rs 8.16–24; 2 Cr 21; Mt 1.8)"
+    }
+  },
+  "terms": {
+    "ninguemLamentou": {
+      "word": "ninguém lamentou a sua morte",
+      "characterId": "criacao",
+      "question": "Por que o registro diz que ninguém lamentou Jeorão?",
+      "characterAnswer": "Porque ele governou para si mesmo, com sangue e idolatria. O povo nem acendeu a fogueira de honra que fazia pelos reis. Foi sepultado na Cidade de Davi, mas não no túmulo dos reis.",
+      "appNote": "Mesmo assim, o Senhor não destrói a casa de Davi por causa da aliança (2 Cr 21.7). A carta de Elias é o único registro de Elias em Crônicas.",
+      "ref": "2 Cr 21.12–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_21",
+      "title": "A Carta de Elias",
+      "ref": "2 Cr 21.1–20",
+      "state": "playable",
+      "description": "Jeorão, filho de Josafá, mata todos os irmãos e segue os reis de Israel, porque se casou com uma filha de Acabe. Edom e Libna se revoltam. O profeta Elias lhe envia uma carta anunciando juízo. Filisteus e árabes invadem e levam a família do rei. Jeorão morre de uma doença terrível, e ninguém lamenta.",
+      "avatars": [
+        "elias",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_21": [
+      {
+        "id": "st-2cr21-1",
+        "characterId": "criacao",
+        "time": "Jerusalém · Uma Carta do Profeta",
+        "image": "assets/media/2cr_21/2cr21_carta_de_elias_post.jpg",
+        "mediaHint": "Um mensageiro entregando um rolo selado ao rei Jeorão de Judá, que lê com o rosto pálido, enquanto no fundo os retratos dos seus irmãos mortos lembram o crime.",
+        "ref": "2 Cr 21.1–20 · ONBV",
+        "caption": "Jeorão tinha trinta e dois anos quando começou a reinar. Assim que se fortaleceu, matou à espada todos os seus irmãos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_21": [
+      {
+        "id": "post-2cr21-carta-de-elias",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Jerusalém · Uma Carta do Profeta",
+        "ref": "2 Cr 21.1–20 · ONBV",
+        "badge": "2 Crônicas 21 · Judá · Um Rei sem Lamento",
+        "image": "assets/media/2cr_21/2cr21_carta_de_elias_post.jpg",
+        "mediaHint": "Um mensageiro entregando um rolo selado ao rei Jeorão de Judá, que lê com o rosto pálido, enquanto no fundo os retratos dos seus irmãos mortos lembram o crime.",
+        "featuredCharacters": [
+          "elias"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Uma carta do profeta "
+          },
+          {
+            "type": "mention",
+            "characterId": "elias",
+            "value": "@elias.tesbita"
+          },
+          {
+            "type": "text",
+            "value": " chegou ao rei Jeorão: você não andou nos caminhos de Josafá, seu pai, mas nos dos reis de Israel, e matou seus irmãos, que eram melhores do que você. O Senhor o ferirá. Oito anos depois, Jeorão morreu, e "
+          },
+          {
+            "type": "term",
+            "key": "ninguemLamentou",
+            "value": "ninguém lamentou a sua morte"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2cr-21-1-20",
+          "ref": "2 Crônicas 21.1–20",
+          "book": "2cr",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.21.NVI"
+        },
+        "contextNote": "Jeorão se casou com uma filha de Acabe e andou nos caminhos da casa de Acabe (2 Cr 21.6).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr21-1",
+      "eraId": "2cr_21",
+      "seriesTitle": "2 Crônicas · Reis de Judá",
+      "nextLabel": "Ir para 2 Cr 22",
+      "nextReelId": "reel-2cr22-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/2cr_21/videos/2cr21_carta_de_elias_reel.mp4",
+      "posterAsset": "assets/media/2cr_21/2cr21_carta_de_elias_post.jpg",
+      "mediaHint": "Um mensageiro entregando um rolo selado ao rei Jeorão de Judá, que lê com o rosto pálido, enquanto no fundo os retratos dos seus irmãos mortos lembram o crime.",
+      "durationLabel": "0:35",
+      "likes": 951,
+      "caption": "Uma carta do profeta Elias anunciou o fim de um rei cruel.",
+      "subtitle": "“ninguém lamentou a sua morte” — 2 Cr 21.20",
+      "ref": "2 Cr 21.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

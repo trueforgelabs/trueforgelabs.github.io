@@ -1,0 +1,117 @@
+{
+  "characters": {},
+  "terms": {
+    "poderHumano": {
+      "word": "Com ele está apenas o poder humano",
+      "characterId": "ezequias",
+      "question": "Você fortificou os muros e também confiou em Deus. Isso não é contraditório?",
+      "characterAnswer": "Não. Fiz tudo o que estava ao meu alcance: tapei as fontes, consertei os muros e preparei armas. Mas sabia que a vitória não viria disso. Preparar é responsabilidade; confiar é entregar o resultado.",
+      "appNote": "O túnel de Ezequias (2 Cr 32.30), com cerca de 533 metros, ainda pode ser percorrido em Jerusalém. A doença e o orgulho do rei são resumidos em 32.24–26.",
+      "ref": "2 Cr 32.1–8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_32",
+      "title": "Conosco Está o Senhor",
+      "ref": "2 Cr 32.1–33",
+      "state": "playable",
+      "description": "Senaqueribe invade Judá. Ezequias tapa as fontes fora da cidade, reforça os muros e encoraja o povo: com ele está só o poder humano; conosco está o Senhor. Os oficiais assírios zombam do Deus de Jerusalém. Ezequias e Isaías oram, e o anjo do Senhor destrói o exército assírio. Ezequias adoece, se orgulha e depois se humilha.",
+      "avatars": [
+        "ezequias",
+        "isaias",
+        "senaqueribe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_32": [
+      {
+        "id": "st-2cr32-1",
+        "characterId": "ezequias",
+        "time": "Muros de Jerusalém · Fonte de Giom",
+        "image": "assets/media/2cr_32/2cr32_braco_de_carne_post.jpg",
+        "mediaHint": "O rei Ezequias falando aos comandantes reunidos na praça da porta de Jerusalém, enquanto trabalhadores fecham a fonte de Giom e redirecionam a água por um túnel.",
+        "ref": "2 Cr 32.1–33 · ONBV",
+        "caption": "Quando vi que Senaqueribe vinha atacar Jerusalém, reuni meus oficiais. Tapamos todas as fontes fora da cidade: por que os reis da Assíria encontrariam água à vontade?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_32": [
+      {
+        "id": "post-2cr32-braco-de-carne",
+        "type": "image",
+        "characterId": "ezequias",
+        "time": "Muros de Jerusalém · Fonte de Giom",
+        "ref": "2 Cr 32.1–33 · ONBV",
+        "badge": "2 Crônicas 32 · Jerusalém · O Poder Humano e o Senhor",
+        "image": "assets/media/2cr_32/2cr32_braco_de_carne_post.jpg",
+        "mediaHint": "O rei Ezequias falando aos comandantes reunidos na praça da porta de Jerusalém, enquanto trabalhadores fecham a fonte de Giom e redirecionam a água por um túnel.",
+        "featuredCharacters": [
+          "ezequias",
+          "isaias",
+          "senaqueribe"
+        ],
+        "likes": 1284,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Reuni os comandantes na praça e disse: sejam fortes e valentes! Não tenham medo do rei da Assíria. "
+          },
+          {
+            "type": "term",
+            "key": "poderHumano",
+            "value": "Com ele está apenas o poder humano"
+          },
+          {
+            "type": "text",
+            "value": ", mas conosco está o Senhor, o nosso Deus, para lutar as nossas batalhas! O povo se encorajou. Isaías e eu clamamos ao céu, e o Senhor enviou um anjo."
+          }
+        ],
+        "verse": {
+          "id": "2cr-32-1-33",
+          "ref": "2 Crônicas 32.1–33",
+          "book": "2cr",
+          "chapter": 32,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.32.NVI"
+        },
+        "contextNote": "Quando enviados da Babilônia vieram, Deus deixou Ezequias à própria sorte para prová-lo e conhecer o seu coração (2 Cr 32.31).",
+        "comments": [
+          {
+            "characterId": "senaqueribe",
+            "role": "Rei da Assíria",
+            "text": "Nenhum deus de nação alguma conseguiu livrar o seu povo da minha mão."
+          },
+          {
+            "characterId": "isaias",
+            "role": "Profeta do Senhor",
+            "text": "O rei e eu clamamos ao céu, e o Senhor respondeu."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr32-1",
+      "eraId": "2cr_32",
+      "seriesTitle": "2 Crônicas · Ezequias",
+      "nextLabel": "Ir para 2 Cr 33",
+      "nextReelId": "reel-2cr33-1",
+      "characterId": "ezequias",
+      "videoAsset": "assets/media/2cr_32/videos/2cr32_braco_de_carne_reel.mp4",
+      "posterAsset": "assets/media/2cr_32/2cr32_braco_de_carne_post.jpg",
+      "mediaHint": "O rei Ezequias falando aos comandantes reunidos na praça da porta de Jerusalém, enquanto trabalhadores fecham a fonte de Giom e redirecionam a água por um túnel.",
+      "durationLabel": "0:30",
+      "likes": 802,
+      "caption": "Com ele está só o poder humano; conosco está o Senhor!",
+      "subtitle": "“conosco está o Senhor, o nosso Deus, para lutar as nossas batalhas!” — 2 Cr 32.8",
+      "ref": "2 Cr 32.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

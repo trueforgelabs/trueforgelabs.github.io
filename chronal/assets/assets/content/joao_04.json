@@ -1,0 +1,113 @@
+{
+  "characters": {
+    "mulher_samaritana": {
+      "id": "mulher_samaritana",
+      "name": "Mulher samaritana",
+      "handle": "@mulher.de.sicar",
+      "avatar": "assets/characters/mulher_samaritana/avatar.jpg",
+      "sheetAsset": "assets/characters/mulher_samaritana/sheet.jpg",
+      "status": "Deixei o cântaro no poço",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "joao_04",
+      "bio": "Moradora de Sicar, em Samaria. Ao meio-dia, um judeu me pediu água no poço de Jacó e me contou tudo o que eu já tinha feito. Larguei o cântaro e chamei a cidade inteira para vê-lo.",
+      "lineage": "Sicar · Samaria"
+    }
+  },
+  "terms": {
+    "joao4": {
+      "word": "Venham conhecer um homem que me disse tudo quanto eu já fiz na vida!",
+      "characterId": "mulher_samaritana",
+      "question": "Por que ela foi ao poço ao meio-dia?",
+      "characterAnswer": "Eu ia quando ninguém estava lá. Eu tinha tido cinco maridos e evitava os olhares. Ele sabia de tudo e mesmo assim conversou comigo e me ofereceu a água da vida.",
+      "appNote": "Os judeus não se davam com os samaritanos (4.9), e um mestre judeu não costumava conversar a sós com uma mulher (4.27).",
+      "ref": "Jo 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_04",
+      "title": "Água da Vida",
+      "ref": "Jo 4.1–54",
+      "state": "playable",
+      "description": "Cansado, ao meio-dia, Jesus se senta junto ao poço de Jacó em Sicar, Samaria, e pede água a uma mulher samaritana. Ele fala da água que mata a sede para sempre, conta a vida dela e diz: eu sou o Messias. Ela deixa o cântaro e chama a cidade, e muitos samaritanos creem: ele é o Salvador do mundo. De volta a Caná, Jesus cura à distância o filho de um oficial do rei.",
+      "avatars": [
+        "mulher_samaritana",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_04": [
+      {
+        "id": "st-joao04-1",
+        "characterId": "mulher_samaritana",
+        "time": "Ao Meio-Dia no Poço",
+        "image": "assets/media/joao_04/joao04_joao_4_post.jpg",
+        "mediaHint": "Uma mulher com um cântaro de barro parada junto a um poço de pedra ao meio-dia, olhando surpresa para um viajante judeu sentado na borda.",
+        "ref": "Jo 4.1–54 · ONBV",
+        "caption": "Eu deixei o meu cântaro no poço."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_04": [
+      {
+        "id": "post-joao04-joao-4",
+        "type": "image",
+        "characterId": "mulher_samaritana",
+        "time": "Ao Meio-Dia no Poço",
+        "ref": "Jo 4.1–54 · ONBV",
+        "badge": "João 4 · Sicar · O Poço de Jacó",
+        "image": "assets/media/joao_04/joao04_joao_4_post.jpg",
+        "mediaHint": "Uma mulher com um cântaro de barro parada junto a um poço de pedra ao meio-dia, olhando surpresa para um viajante judeu sentado na borda.",
+        "featuredCharacters": [
+          "mulher_samaritana"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu fui buscar água sozinha, no calor. Ele me contou a minha vida inteira. Eu corri para a cidade e disse: "
+          },
+          {
+            "type": "term",
+            "key": "joao4",
+            "value": "Venham conhecer um homem que me disse tudo quanto eu já fiz na vida!"
+          }
+        ],
+        "verse": {
+          "id": "joao-04-1-54",
+          "ref": "João 4.1–54",
+          "book": "joao",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 54,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.4.NVI"
+        },
+        "contextNote": "No fim, os samaritanos dizem que creem porque ouviram Jesus por eles mesmos (4.42).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao04-1",
+      "eraId": "joao_04",
+      "seriesTitle": "João · Os Primeiros Sinais",
+      "nextLabel": "Ir para Jo 5",
+      "nextReelId": "reel-joao05-1",
+      "characterId": "mulher_samaritana",
+      "videoAsset": "assets/media/joao_04/videos/joao04_joao_4_reel.mp4",
+      "posterAsset": "assets/media/joao_04/joao04_joao_4_post.jpg",
+      "mediaHint": "Uma mulher com um cântaro de barro parada junto a um poço de pedra ao meio-dia, olhando surpresa para um viajante judeu sentado na borda.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Eu deixei o cântaro e chamei a cidade inteira.",
+      "subtitle": "“quem beber da água que eu dou nunca mais terá sede” — Jo 4.14",
+      "ref": "Jo 4.1–54 · ONBV",
+      "comments": []
+    }
+  ]
+}

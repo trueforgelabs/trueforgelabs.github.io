@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "umJuiz": {
+      "word": "não há um juiz capaz de decidir nossas questões com Deus",
+      "characterId": "jo",
+      "question": "Por que você sentia falta de um árbitro?",
+      "characterAnswer": "Porque a distância entre mim e Deus era grande demais. Eu precisava de alguém que pudesse tocar os dois lados. Eu não via ninguém assim.",
+      "appNote": "O desejo de Jó por um mediador (Jó 9.33) aparece de novo como 'testemunha nos céus' (16.19) e 'Redentor' (19.25). O Novo Testamento fala de 'um só mediador entre Deus e os homens' (1 Tm 2.5).",
+      "ref": "Jó 9.2–33 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_09",
+      "title": "Não Há um Juiz entre Nós",
+      "ref": "Jó 9.1–35",
+      "state": "playable",
+      "description": "Jó concorda que Deus é justo, mas pergunta como um mortal poderia discutir com ele. Deus move montanhas, estende os céus e faz as constelações. Jó se sente pequeno e indefeso e lamenta não haver um árbitro entre ele e Deus.",
+      "avatars": [
+        "jo",
+        "bildade"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_09": [
+      {
+        "id": "st-jo09-1",
+        "characterId": "jo",
+        "time": "Primeira Rodada · Jó Responde",
+        "image": "assets/media/jo_09/jo09_nao_ha_um_juiz_post.jpg",
+        "mediaHint": "Jó olhando para um céu noturno com as constelações da Ursa, do Órion e do Sete-estrelo, pequeno diante das montanhas ao redor.",
+        "ref": "Jó 9.1–35 · ONBV",
+        "caption": "Deus estende os céus sozinho e anda sobre as ondas do mar. Quem sou eu para discutir com ele?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_09": [
+      {
+        "id": "post-jo09-nao-ha-um-juiz",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Primeira Rodada · Jó Responde",
+        "ref": "Jó 9.1–35 · ONBV",
+        "badge": "Jó 9 · Uz · O Desejo de um Árbitro",
+        "image": "assets/media/jo_09/jo09_nao_ha_um_juiz_post.jpg",
+        "mediaHint": "Jó olhando para um céu noturno com as constelações da Ursa, do Órion e do Sete-estrelo, pequeno diante das montanhas ao redor.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele fez a Ursa Maior, o Órion e as Plêiades. Se ele passa perto de mim, não o vejo. Mesmo que eu fosse inocente, não conseguiria responder. Ele não é homem como eu, para irmos juntos ao tribunal. Mas "
+          },
+          {
+            "type": "term",
+            "key": "umJuiz",
+            "value": "não há um juiz capaz de decidir nossas questões com Deus"
+          },
+          {
+            "type": "text",
+            "value": ", que ponha a mão sobre nós dois."
+          }
+        ],
+        "verse": {
+          "id": "jo-09-1-35",
+          "ref": "Jó 9.1–35",
+          "book": "jo",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.9.NVI"
+        },
+        "contextNote": "O Sete-estrelo (as Plêiades) e o Órion voltam a aparecer quando Deus fala a Jó (Jó 9.9; 38.31).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo09-1",
+      "eraId": "jo_09",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 10",
+      "nextReelId": "reel-jo10-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_09/videos/jo09_nao_ha_um_juiz_reel.mp4",
+      "posterAsset": "assets/media/jo_09/jo09_nao_ha_um_juiz_post.jpg",
+      "mediaHint": "Jó olhando para um céu noturno com as constelações da Ursa, do Órion e do Sete-estrelo, pequeno diante das montanhas ao redor.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Eu queria um juiz que pusesse a mão sobre mim e sobre Deus.",
+      "subtitle": "“não há um juiz capaz de decidir nossas questões com Deus” — Jó 9.33",
+      "ref": "Jó 9.1–35 · ONBV",
+      "comments": []
+    }
+  ]
+}

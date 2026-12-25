@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "joao12": {
+      "word": "A casa encheu-se com a fragrância do perfume",
+      "characterId": "maria_betania",
+      "question": "Por que Judas reclamou?",
+      "characterAnswer": "Ele disse que o perfume valia trezentos denários e podia ir para os pobres. Mas ele cuidava da bolsa e era ladrão. Jesus me defendeu: eu tinha feito aquilo para o sepultamento dele.",
+      "appNote": "O nardo vinha de longe e era muito caro; trezentos denários eram quase o salário de um ano (12.5).",
+      "ref": "Jo 12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_12",
+      "title": "Perfume de Nardo",
+      "ref": "Jo 12.1–50",
+      "state": "playable",
+      "description": "Seis dias antes da Páscoa, em Betânia, há um banquete para Jesus. Marta serve, Lázaro está à mesa, e Maria derrama nardo caro nos pés dele e os enxuga com os cabelos. Judas reclama do desperdício. No dia seguinte, a multidão recebe Jesus com folhas de palmeira: Hosana! Ele entra num jumentinho. Alguns gregos querem ver Jesus. Ele fala do grão de trigo que morre para dar fruto.",
+      "avatars": [
+        "maria_betania",
+        "jesus",
+        "marta",
+        "lazaro",
+        "judas_iscariotes"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_12": [
+      {
+        "id": "st-joao12-1",
+        "characterId": "maria_betania",
+        "time": "No Banquete em Betânia",
+        "image": "assets/media/joao_12/joao12_joao_12_post.jpg",
+        "mediaHint": "Uma mulher ajoelhada enxugando com os cabelos os pés de Jesus à mesa, com um frasco de alabastro aberto ao lado.",
+        "ref": "Jo 12.1–50 · ONBV",
+        "caption": "Eu enchi a casa de perfume."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_12": [
+      {
+        "id": "post-joao12-joao-12",
+        "type": "image",
+        "characterId": "maria_betania",
+        "time": "No Banquete em Betânia",
+        "ref": "Jo 12.1–50 · ONBV",
+        "badge": "João 12 · Betânia · Seis Dias Antes da Páscoa",
+        "image": "assets/media/joao_12/joao12_joao_12_post.jpg",
+        "mediaHint": "Uma mulher ajoelhada enxugando com os cabelos os pés de Jesus à mesa, com um frasco de alabastro aberto ao lado.",
+        "featuredCharacters": [
+          "maria_betania"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu peguei o perfume mais caro da casa, derramei sobre os pés dele e enxuguei com os meus cabelos. "
+          },
+          {
+            "type": "term",
+            "key": "joao12",
+            "value": "A casa encheu-se com a fragrância do perfume"
+          }
+        ],
+        "verse": {
+          "id": "joao-12-1-50",
+          "ref": "João 12.1–50",
+          "book": "joao",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 50,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.12.NVI"
+        },
+        "contextNote": "Os sacerdotes principais resolveram matar também a Lázaro, porque muitos criam em Jesus por causa dele (12.10–11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao12-1",
+      "eraId": "joao_12",
+      "seriesTitle": "João · A Ressurreição e a Vida",
+      "nextLabel": "Ir para Jo 13",
+      "nextReelId": "reel-joao13-1",
+      "characterId": "maria_betania",
+      "videoAsset": "assets/media/joao_12/videos/joao12_joao_12_reel.mp4",
+      "posterAsset": "assets/media/joao_12/joao12_joao_12_post.jpg",
+      "mediaHint": "Uma mulher ajoelhada enxugando com os cabelos os pés de Jesus à mesa, com um frasco de alabastro aberto ao lado.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Eu derramei o nardo nos pés de Jesus.",
+      "subtitle": "“se um grão de trigo não cair na terra e não morrer ficará ele uma semente isolada” — Jo 12.24",
+      "ref": "Jo 12.1–50 · ONBV",
+      "comments": []
+    }
+  ]
+}

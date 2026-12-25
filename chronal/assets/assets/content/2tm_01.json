@@ -1,0 +1,130 @@
+{
+  "characters": {
+    "eunice": {
+      "id": "eunice",
+      "name": "Eunice",
+      "handle": "@eunice.listra",
+      "avatar": "assets/characters/eunice/avatar.jpg",
+      "sheetAsset": "assets/characters/eunice/sheet.jpg",
+      "status": "Mãe de Timóteo · At 16; 2 Tm 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2tm_01",
+      "bio": "Judia crente de Listra, filha de Loide e mãe de Timóteo. Criou o filho no conhecimento das Escrituras com fé sincera.",
+      "lineage": "Filha de Loide · Mãe de Timóteo · Listra (At 16.1; 2 Tm 1.5; 3.15)"
+    },
+    "loide": {
+      "id": "loide",
+      "name": "Loide",
+      "handle": "@loide.listra",
+      "avatar": "assets/characters/loide/avatar.jpg",
+      "sheetAsset": "assets/characters/loide/sheet.jpg",
+      "status": "Avó de Timóteo · 2 Tm 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2tm_01",
+      "bio": "Avó materna de Timóteo e mãe de Eunice, lembrada por Paulo pela fé sincera que atravessou três gerações em Listra.",
+      "lineage": "Mãe de Eunice · Avó de Timóteo · Listra (2 Tm 1.5)"
+    }
+  },
+  "terms": {
+    "segundaTimoteo1": {
+      "word": "o Espírito que Deus nos deu não é de covardia, mas de poder, de amor e de equilíbrio",
+      "characterId": "timoteo",
+      "question": "De onde veio a fé de Timóteo?",
+      "characterAnswer": "Começou em casa. Eu aprendi as Escrituras desde pequeno, e a fé sincera já estava na minha avó e na minha mãe. Paulo viu essa fé continuar em mim.",
+      "appNote": "Em Atos, a mãe de Timóteo é descrita como judia cristã e o pai como grego (At 16.1).",
+      "ref": "2Tm 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2tm_01",
+      "title": "Reavive a Chama",
+      "ref": "2Tm 1.1–18",
+      "state": "playable",
+      "description": "Preso, Paulo escreve a Timóteo, seu filho amado. Ele lembra as lágrimas da despedida e a fé sincera que já havia na avó Lóide e na mãe Eunice. Timóteo deve conservar viva a chama do dom recebido pela imposição de mãos, porque Deus não deu espírito de covardia, mas de poder, de amor e de equilíbrio. Muitos da Ásia abandonaram Paulo, mas Onesíforo o procurou em Roma e não se envergonhou da sua prisão.",
+      "avatars": [
+        "timoteo",
+        "paulo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2tm_01": [
+      {
+        "id": "st-2tm01-1",
+        "characterId": "timoteo",
+        "time": "Longe de Paulo",
+        "image": "assets/media/2tm_01/2tm01_segunda_timoteo_1_post.jpg",
+        "mediaHint": "Um jovem pastor relendo uma carta com lágrimas nos olhos, numa casa com a mãe e a avó ao fundo.",
+        "ref": "2Tm 1.1–18 · ONBV",
+        "caption": "Eu chorei na despedida."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2tm_01": [
+      {
+        "id": "post-2tm01-segunda-timoteo-1",
+        "type": "image",
+        "characterId": "timoteo",
+        "time": "Longe de Paulo",
+        "ref": "2Tm 1.1–18 · ONBV",
+        "badge": "2 Timóteo 1 · Roma · Fé sem Fingimento",
+        "image": "assets/media/2tm_01/2tm01_segunda_timoteo_1_post.jpg",
+        "mediaHint": "Um jovem pastor relendo uma carta com lágrimas nos olhos, numa casa com a mãe e a avó ao fundo.",
+        "featuredCharacters": [
+          "timoteo"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Paulo lembrou as minhas lágrimas e a fé da minha avó Lóide e da minha mãe Eunice. Depois escreveu: "
+          },
+          {
+            "type": "term",
+            "key": "segundaTimoteo1",
+            "value": "o Espírito que Deus nos deu não é de covardia, mas de poder, de amor e de equilíbrio"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2tm-01-1-18",
+          "ref": "2 Timóteo 1.1–18",
+          "book": "2tm",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2TI.1.NVI"
+        },
+        "contextNote": "1.12: conheço aquele em quem confio.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2tm01-1",
+      "eraId": "2tm_01",
+      "seriesTitle": "2 Timóteo · Antes do Inverno",
+      "nextLabel": "Ir para 2Tm 2",
+      "nextReelId": "reel-2tm02-1",
+      "characterId": "timoteo",
+      "videoAsset": "assets/media/2tm_01/videos/2tm01_segunda_timoteo_1_reel.mp4",
+      "posterAsset": "assets/media/2tm_01/2tm01_segunda_timoteo_1_post.jpg",
+      "mediaHint": "Um jovem pastor relendo uma carta com lágrimas nos olhos, numa casa com a mãe e a avó ao fundo.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu li: conserve viva a chama do dom de Deus.",
+      "subtitle": "“conheço aquele em quem confio” — 2Tm 1.12",
+      "ref": "2Tm 1.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

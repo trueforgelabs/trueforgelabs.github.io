@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "miqueias7": {
+      "word": "Mesmo que caia, eu me levantarei novamente",
+      "characterId": "miqueias",
+      "question": "Como termina o livro de Miqueias?",
+      "characterAnswer": "Com uma pergunta de louvor. O meu nome quer dizer quem é como o Senhor. Eu terminei perguntando isso de novo: onde haverá outro Deus que perdoa e esquece?",
+      "appNote": "Jesus cita 7.6 ao falar das divisões dentro da família (Mt 10.35–36). 7.20 lembra as promessas a Abraão e Jacó.",
+      "ref": "Mq 7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mq_07",
+      "title": "Quem É como Deus?",
+      "ref": "Mq 7.1–20",
+      "state": "playable",
+      "description": "Miqueias lamenta: é difícil achar um homem honesto, como achar figos depois da colheita. Nem os amigos nem a família são confiáveis. Mas ele espera no Senhor: mesmo que eu caia, vou me levantar; se viver nas trevas, o Senhor será a minha luz. O livro termina com um louvor: quem é Deus como o Senhor, que perdoa e joga os nossos pecados no fundo do mar?",
+      "avatars": [
+        "miqueias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mq_07": [
+      {
+        "id": "st-mq07-1",
+        "characterId": "miqueias",
+        "time": "Na Vigia",
+        "image": "assets/media/mq_07/mq07_miqueias_7_post.jpg",
+        "mediaHint": "Um profeta de pé numa torre de vigia ao amanhecer, olhando para o mar onde a luz começa a brilhar.",
+        "ref": "Mq 7.1–20 · ONBV",
+        "caption": "Eu esperei pelo Senhor mesmo no escuro."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mq_07": [
+      {
+        "id": "post-mq07-miqueias-7",
+        "type": "image",
+        "characterId": "miqueias",
+        "time": "Na Vigia",
+        "ref": "Mq 7.1–20 · ONBV",
+        "badge": "Miqueias 7 · Judá · Pecados no Fundo do Mar",
+        "image": "assets/media/mq_07/mq07_miqueias_7_post.jpg",
+        "mediaHint": "Um profeta de pé numa torre de vigia ao amanhecer, olhando para o mar onde a luz começa a brilhar.",
+        "featuredCharacters": [
+          "miqueias"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu não confiava mais em ninguém. Mas eu disse: "
+          },
+          {
+            "type": "term",
+            "key": "miqueias7",
+            "value": "Mesmo que caia, eu me levantarei novamente"
+          },
+          {
+            "type": "text",
+            "value": ". E no fim louvei o Deus que joga os pecados no mar."
+          }
+        ],
+        "verse": {
+          "id": "mq-07-1-20",
+          "ref": "Miqueias 7.1–20",
+          "book": "mq",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MIC.7.NVI"
+        },
+        "contextNote": "O nome Miqueias significa quem é como o Senhor, e o livro termina com essa pergunta (7.18).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mq07-1",
+      "eraId": "mq_07",
+      "seriesTitle": "Miqueias · O Rei que Vem de Belém",
+      "nextLabel": "Voltar a Mq 1",
+      "nextReelId": "reel-mq01-1",
+      "characterId": "miqueias",
+      "videoAsset": "assets/media/mq_07/videos/mq07_miqueias_7_reel.mp4",
+      "posterAsset": "assets/media/mq_07/mq07_miqueias_7_post.jpg",
+      "mediaHint": "Um profeta de pé numa torre de vigia ao amanhecer, olhando para o mar onde a luz começa a brilhar.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Eu disse: mesmo que eu caia, vou me levantar.",
+      "subtitle": "“Mesmo que caia, eu me levantarei novamente” — Mq 7.8",
+      "ref": "Mq 7.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

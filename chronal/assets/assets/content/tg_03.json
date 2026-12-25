@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "tiago3": {
+      "word": "Uma grande floresta pode incendiar-se por meio de uma fagulha pequenina",
+      "characterId": "tiago_irmao",
+      "question": "Por que a língua é tão perigosa?",
+      "characterAnswer": "Porque com ela nós louvamos ao Senhor e amaldiçoamos as pessoas feitas à semelhança de Deus. Da mesma boca saem bênção e maldição, e isso não está certo.",
+      "appNote": "3.1 adverte que os mestres serão julgados com maior rigor do que os outros.",
+      "ref": "Tg 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "tg_03",
+      "title": "A Língua",
+      "ref": "Tg 3.1–18",
+      "state": "playable",
+      "description": "Nem todos devem querer ser mestres, porque os mestres serão julgados com mais rigor. O freio vira o cavalo, o leme vira o navio, e uma fagulha incendeia uma floresta: assim é a língua. Ninguém consegue domá-la; da mesma boca saem bênção e maldição. A sabedoria que vem do céu é pura, pacífica, amável e cheia de misericórdia.",
+      "avatars": [
+        "tiago_irmao",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "tg_03": [
+      {
+        "id": "st-tg03-1",
+        "characterId": "tiago_irmao",
+        "time": "Entre os Mestres",
+        "image": "assets/media/tg_03/tg03_tiago_3_post.jpg",
+        "mediaHint": "Uma pequena fagulha caindo sobre mato seco na encosta de um monte, com uma floresta inteira ao fundo.",
+        "ref": "Tg 3.1–18 · ONBV",
+        "caption": "Eu comparei a língua a uma fagulha."
+      }
+    ]
+  },
+  "postsByEra": {
+    "tg_03": [
+      {
+        "id": "post-tg03-tiago-3",
+        "type": "image",
+        "characterId": "tiago_irmao",
+        "time": "Entre os Mestres",
+        "ref": "Tg 3.1–18 · ONBV",
+        "badge": "Tiago 3 · Os Mestres · O Leme",
+        "image": "assets/media/tg_03/tg03_tiago_3_post.jpg",
+        "mediaHint": "Uma pequena fagulha caindo sobre mato seco na encosta de um monte, com uma floresta inteira ao fundo.",
+        "featuredCharacters": [
+          "tiago_irmao"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um freio vira o cavalo, e um leme vira o navio. Eu escrevi que a língua é assim: "
+          },
+          {
+            "type": "term",
+            "key": "tiago3",
+            "value": "Uma grande floresta pode incendiar-se por meio de uma fagulha pequenina"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "tg-03-1-18",
+          "ref": "Tiago 3.1–18",
+          "book": "tg",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JAS.3.NVI"
+        },
+        "contextNote": "3.17 descreve a sabedoria que vem do céu: pura, calma, amável e cheia de misericórdia.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-tg03-1",
+      "eraId": "tg_03",
+      "seriesTitle": "Tiago · A Língua e a Paciência",
+      "nextLabel": "Ir para Tg 4",
+      "nextReelId": "reel-tg04-1",
+      "characterId": "tiago_irmao",
+      "videoAsset": "assets/media/tg_03/videos/tg03_tiago_3_reel.mp4",
+      "posterAsset": "assets/media/tg_03/tg03_tiago_3_post.jpg",
+      "mediaHint": "Uma pequena fagulha caindo sobre mato seco na encosta de um monte, com uma floresta inteira ao fundo.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu escrevi: nenhum ser humano consegue domar a língua.",
+      "subtitle": "“todos aqueles que são pacificadores plantarão sementes de paz” — Tg 3.18",
+      "ref": "Tg 3.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "mateus23": {
+      "word": "Jerusalém, Jerusalém, cidade que mata os profetas",
+      "characterId": "mateus",
+      "question": "Por que tanta dureza?",
+      "characterAnswer": "Porque eles fechavam a porta do Reino para os outros. Eu ouvi ele chamar de hipócritas os líderes que pareciam tão bons. Mas terminou chorando pela cidade.",
+      "appNote": "As franjas e caixinhas com textos da lei, os filactérios, eram usadas na oração (Dt 6.8; Nm 15.38). Os túmulos eram pintados de branco para que ninguém tocasse neles sem querer.",
+      "ref": "Mt 23 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_23",
+      "title": "Ai de Vocês, Hipócritas",
+      "ref": "Mt 23.1–39",
+      "state": "playable",
+      "description": "Jesus fala à multidão e aos discípulos sobre os mestres da lei e os fariseus: façam o que eles ensinam, mas não o que fazem. Eles amam os primeiros lugares, mas o maior deve ser servo. Sete ais caem sobre eles: fecham o Reino, limpam o copo por fora e são como túmulos pintados. Por fim, Jesus chora por Jerusalém, que mata os profetas, e queria juntar os seus filhos como a galinha junta os pintinhos.",
+      "avatars": [
+        "mateus",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_23": [
+      {
+        "id": "st-mt23-1",
+        "characterId": "mateus",
+        "time": "No Templo",
+        "image": "assets/media/mt_23/mt23_mateus_23_post.jpg",
+        "mediaHint": "Fariseus de roupas longas e franjas enormes nos primeiros lugares, enquanto um homem olha para a cidade de Jerusalém com tristeza.",
+        "ref": "Mt 23.1–39 · ONBV",
+        "caption": "Eu ouvi palavras duras e um lamento."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_23": [
+      {
+        "id": "post-mt23-mateus-23",
+        "type": "image",
+        "characterId": "mateus",
+        "time": "No Templo",
+        "ref": "Mt 23.1–39 · ONBV",
+        "badge": "Mateus 23 · Jerusalém · A Galinha e os Pintinhos",
+        "image": "assets/media/mt_23/mt23_mateus_23_post.jpg",
+        "mediaHint": "Fariseus de roupas longas e franjas enormes nos primeiros lugares, enquanto um homem olha para a cidade de Jerusalém com tristeza.",
+        "featuredCharacters": [
+          "mateus"
+        ],
+        "likes": 951,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu ouvi os ais contra os fariseus, e depois a voz dele mudou. Ele olhou para a cidade e disse: "
+          },
+          {
+            "type": "term",
+            "key": "mateus23",
+            "value": "Jerusalém, Jerusalém, cidade que mata os profetas"
+          }
+        ],
+        "verse": {
+          "id": "mt-23-1-39",
+          "ref": "Mateus 23.1–39",
+          "book": "mt",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 39,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.23.NVI"
+        },
+        "contextNote": "23.11 repete o ensino: para ser o maior de todos, é preciso ser servo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt23-1",
+      "eraId": "mt_23",
+      "seriesTitle": "Mateus · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Mt 24",
+      "nextReelId": "reel-mt24-1",
+      "characterId": "mateus",
+      "videoAsset": "assets/media/mt_23/videos/mt23_mateus_23_reel.mp4",
+      "posterAsset": "assets/media/mt_23/mt23_mateus_23_post.jpg",
+      "mediaHint": "Fariseus de roupas longas e franjas enormes nos primeiros lugares, enquanto um homem olha para a cidade de Jerusalém com tristeza.",
+      "durationLabel": "0:37",
+      "likes": 1033,
+      "caption": "Eu ouvi ele lamentar: quantas vezes eu quis juntar os seus filhos.",
+      "subtitle": "“Quantas vezes eu quis juntar os seus filhos como uma galinha junta seus pintinhos debaixo das asas” — Mt 23.37",
+      "ref": "Mt 23.1–39 · ONBV",
+      "comments": []
+    }
+  ]
+}

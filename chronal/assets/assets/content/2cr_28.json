@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "devolveramEmJerico": {
+      "word": "os levaram de volta às suas famílias em Jericó",
+      "characterId": "criacao",
+      "question": "Por que essa história aparece no meio do reinado de Acaz?",
+      "characterAnswer": "Porque, enquanto o rei de Judá fechava as portas do templo, homens de Israel ouviam um profeta e mostravam misericórdia. A fidelidade às vezes aparece onde menos se espera.",
+      "appNote": "A cena lembra a parábola do bom samaritano (Lc 10.30–35): homens de Samaria vestem, alimentam e levam feridos de Judá a Jericó em jumentos.",
+      "ref": "2 Cr 28.8–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_28",
+      "title": "Os Cativos Devolvidos",
+      "ref": "2 Cr 28.1–27",
+      "state": "playable",
+      "description": "Acaz pratica a idolatria e queima os próprios filhos. A Síria e Israel derrotam Judá, e Israel leva duzentos mil cativos. Em Samaria, o profeta Obede repreende o exército, e líderes de Efraim vestem, alimentam e devolvem os prisioneiros em Jericó. Acaz busca a Assíria, fecha as portas do templo e enche Jerusalém de altares.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_28": [
+      {
+        "id": "st-2cr28-1",
+        "characterId": "criacao",
+        "time": "Estrada de Jericó · Prisioneiros Libertados",
+        "image": "assets/media/2cr_28/2cr28_cativos_devolvidos_post.jpg",
+        "mediaHint": "Soldados de Efraim colocando prisioneiros de Judá idosos e doentes sobre jumentos e dando-lhes roupas, sandálias e pão, a caminho de Jericó, a cidade das palmeiras.",
+        "ref": "2 Cr 28.1–27 · ONBV",
+        "caption": "O exército de Israel voltava a Samaria com duzentos mil prisioneiros de Judá, mulheres e crianças."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_28": [
+      {
+        "id": "post-2cr28-cativos-devolvidos",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Estrada de Jericó · Prisioneiros Libertados",
+        "ref": "2 Cr 28.1–27 · ONBV",
+        "badge": "2 Crônicas 28 · Samaria e Jericó · Misericórdia entre Irmãos",
+        "image": "assets/media/2cr_28/2cr28_cativos_devolvidos_post.jpg",
+        "mediaHint": "Soldados de Efraim colocando prisioneiros de Judá idosos e doentes sobre jumentos e dando-lhes roupas, sandálias e pão, a caminho de Jericó, a cidade das palmeiras.",
+        "featuredCharacters": [],
+        "likes": 1136,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um profeta do Senhor saiu ao encontro do exército de Israel em Samaria: vocês querem escravizar seus irmãos? Os líderes de Efraim ouviram. Deram roupas, sandálias, comida e bebida aos presos, puseram os fracos sobre jumentos e "
+          },
+          {
+            "type": "term",
+            "key": "devolveramEmJerico",
+            "value": "os levaram de volta às suas famílias em Jericó"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2cr-28-1-27",
+          "ref": "2 Crônicas 28.1–27",
+          "book": "2cr",
+          "chapter": 28,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.28.NVI"
+        },
+        "contextNote": "Acaz despedaça os utensílios do templo, tranca as portas da casa do Senhor e faz altares em cada canto de Jerusalém (2 Cr 28.24).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr28-1",
+      "eraId": "2cr_28",
+      "seriesTitle": "2 Crônicas · Reis de Judá",
+      "nextLabel": "Ir para 2 Cr 29",
+      "nextReelId": "reel-2cr29-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/2cr_28/videos/2cr28_cativos_devolvidos_reel.mp4",
+      "posterAsset": "assets/media/2cr_28/2cr28_cativos_devolvidos_post.jpg",
+      "mediaHint": "Soldados de Efraim colocando prisioneiros de Judá idosos e doentes sobre jumentos e dando-lhes roupas, sandálias e pão, a caminho de Jericó, a cidade das palmeiras.",
+      "durationLabel": "0:34",
+      "likes": 1238,
+      "caption": "Soldados de Samaria vestiram os cativos e os levaram de volta a Jericó.",
+      "subtitle": "“levados de volta para suas famílias em Jericó” — 2 Cr 28.15",
+      "ref": "2 Cr 28.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

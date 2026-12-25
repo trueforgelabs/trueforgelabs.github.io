@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo97": {
+      "word": "Ele está cercado de nuvens escuras",
+      "characterId": "criacao",
+      "question": "Por que nuvens escuras?",
+      "characterAnswer": "Porque Deus é santo demais para ser visto por inteiro. No Sinai ele se mostrou numa nuvem espessa. Mas o seu trono não é mistério: é feito de justiça e retidão.",
+      "appNote": "As nuvens e o fogo lembram o Sinai (Êx 19.16–18). Hb 1.6 cita a versão grega de 97.7 sobre os anjos adorando o Filho.",
+      "ref": "Sl 97 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_97",
+      "title": "Nuvens ao Redor do Trono",
+      "ref": "Sl 97.1–12",
+      "state": "playable",
+      "description": "O Senhor reina, e a terra e as ilhas se alegram. Nuvens escuras o cercam; justiça e direito são a base do seu trono. Fogo vai à sua frente, os montes derretem como cera. Os que adoram ídolos são envergonhados, e a luz brilha para o justo.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_97": [
+      {
+        "id": "st-sl97-1",
+        "characterId": "criacao",
+        "time": "O Rei Aparece",
+        "image": "assets/media/sl_97/sl97_salmo_97_post.jpg",
+        "mediaHint": "Um trono cercado de nuvens escuras e relâmpagos, com montes derretendo como cera e uma luz suave caindo sobre pessoas que se alegram.",
+        "ref": "Sl 97.1–12 · ONBV",
+        "caption": "O salmista proclama: o Senhor reina! Que a terra se alegre!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_97": [
+      {
+        "id": "post-sl97-salmo-97",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "O Rei Aparece",
+        "ref": "Sl 97.1–12 · ONBV",
+        "badge": "Salmos 97 · Salmo · Luz para o Justo",
+        "image": "assets/media/sl_97/sl97_salmo_97_post.jpg",
+        "mediaHint": "Um trono cercado de nuvens escuras e relâmpagos, com montes derretendo como cera e uma luz suave caindo sobre pessoas que se alegram.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 1289,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor reina! Que as ilhas se alegrem. "
+          },
+          {
+            "type": "term",
+            "key": "salmo97",
+            "value": "Ele está cercado de nuvens escuras"
+          },
+          {
+            "type": "text",
+            "value": "; a justiça e a retidão são a base do seu trono. Os montes derretem como cera diante dele. A luz brilha sobre o justo."
+          }
+        ],
+        "verse": {
+          "id": "sl-97-1-12",
+          "ref": "Salmos 97.1–12",
+          "book": "sl",
+          "chapter": 97,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.97.NVI"
+        },
+        "contextNote": "O salmo termina chamando os justos a se alegrarem no Senhor (Sl 97.12).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl97-1",
+      "eraId": "sl_97",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 98",
+      "nextReelId": "reel-sl98-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_97/videos/sl97_salmo_97_reel.mp4",
+      "posterAsset": "assets/media/sl_97/sl97_salmo_97_post.jpg",
+      "mediaHint": "Um trono cercado de nuvens escuras e relâmpagos, com montes derretendo como cera e uma luz suave caindo sobre pessoas que se alegram.",
+      "durationLabel": "0:31",
+      "likes": 1067,
+      "caption": "Nuvens cercam o trono, mas a sua base é justiça.",
+      "subtitle": "“Ele está cercado de nuvens escuras” — Sl 97.2",
+      "ref": "Sl 97.1–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo118": {
+      "word": "A pedra que os construtores rejeitaram acabou se tornando a pedra mais importante",
+      "characterId": "criacao",
+      "question": "Quem é a pedra rejeitada?",
+      "characterAnswer": "No salmo, é o rei que os inimigos desprezaram e Deus exaltou. Jesus aplicou essas palavras a si mesmo, e a multidão gritou 'Bendito o que vem' quando ele entrou em Jerusalém.",
+      "appNote": "Jesus cita 118.22–23 em Mt 21.42; Pedro em At 4.11 e 1 Pe 2.7. A multidão grita 118.26 na entrada de Jesus em Jerusalém (Mt 21.9). É o último salmo do Hallel.",
+      "ref": "Sl 118 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_118",
+      "title": "A Pedra Rejeitada",
+      "ref": "Sl 118.1–29",
+      "state": "playable",
+      "description": "Uma procissão de vitória. O refrão diz que o amor do Senhor dura para sempre. Cercado pelas nações, o rei foi socorrido pelo Senhor. Ele chega às portas do templo e pede para entrar. A pedra que os construtores rejeitaram virou a principal. Este é o dia que o Senhor fez.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_118": [
+      {
+        "id": "st-sl118-1",
+        "characterId": "criacao",
+        "time": "Procissão às Portas do Templo",
+        "image": "assets/media/sl_118/sl118_salmo_118_post.jpg",
+        "mediaHint": "Uma procissão festiva com ramos chegando às portas do templo, e acima delas uma grande pedra angular brilhando.",
+        "ref": "Sl 118.1–29 · ONBV",
+        "caption": "O salmista canta: deem graças ao Senhor, porque ele é bom!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_118": [
+      {
+        "id": "post-sl118-salmo-118",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Procissão às Portas do Templo",
+        "ref": "Sl 118.1–29 · ONBV",
+        "badge": "Salmos 118 · Salmo · Bendito o que Vem",
+        "image": "assets/media/sl_118/sl118_salmo_118_post.jpg",
+        "mediaHint": "Uma procissão festiva com ramos chegando às portas do templo, e acima delas uma grande pedra angular brilhando.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 866,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na angústia ele clamou, e o Senhor respondeu. Abram as portas da justiça! "
+          },
+          {
+            "type": "term",
+            "key": "salmo118",
+            "value": "A pedra que os construtores rejeitaram acabou se tornando a pedra mais importante"
+          },
+          {
+            "type": "text",
+            "value": ". Isso vem do Senhor. Este é o dia que o Senhor fez. Bendito o que vem em nome do Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "sl-118-1-29",
+          "ref": "Salmos 118.1–29",
+          "book": "sl",
+          "chapter": 118,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.118.NVI"
+        },
+        "contextNote": "O salmista declara: não serei destruído; viverei para anunciar as maravilhas do Senhor (Sl 118.17).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl118-1",
+      "eraId": "sl_118",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 119",
+      "nextReelId": "reel-sl119-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_118/videos/sl118_salmo_118_reel.mp4",
+      "posterAsset": "assets/media/sl_118/sl118_salmo_118_post.jpg",
+      "mediaHint": "Uma procissão festiva com ramos chegando às portas do templo, e acima delas uma grande pedra angular brilhando.",
+      "durationLabel": "0:36",
+      "likes": 728,
+      "caption": "A pedra rejeitada se tornou a principal. Este é o dia que o Senhor fez.",
+      "subtitle": "“A pedra que os construtores rejeitaram acabou se tornando a pedra mais importante” — Sl 118.22",
+      "ref": "Sl 118.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

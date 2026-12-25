@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo143": {
+      "word": "Ensine-me a fazer a sua vontade",
+      "characterId": "davi",
+      "question": "Por que pedir para aprender a vontade de Deus?",
+      "characterAnswer": "Porque eu não queria só ser livrado; queria viver do jeito certo. Pedi um mestre e um guia, não só um escudo.",
+      "appNote": "É o último dos sete salmos penitenciais. Paulo ecoa 143.2 em Rm 3.20 e Gl 2.16: ninguém é justificado diante de Deus pelas próprias obras.",
+      "ref": "Sl 143 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_143",
+      "title": "Ensina-me a Fazer a Tua Vontade",
+      "ref": "Sl 143.1–12",
+      "state": "playable",
+      "description": "Davi pede que Deus não o leve a julgamento, porque ninguém é justo diante dele. O inimigo o persegue, e o seu espírito desfalece. Ele se lembra dos dias antigos e estende as mãos como terra seca. Pede que Deus lhe mostre o caminho e o guie pelo seu bom Espírito.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_143": [
+      {
+        "id": "st-sl143-1",
+        "characterId": "davi",
+        "time": "Uma Alma como Terra Seca",
+        "image": "assets/media/sl_143/sl143_salmo_143_post.jpg",
+        "mediaHint": "Davi de joelhos com as mãos estendidas sobre a terra rachada pela seca, olhando para o céu da manhã.",
+        "ref": "Sl 143.1–12 · ONBV",
+        "caption": "Senhor, ouça a minha oração. Não me leve a julgamento."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_143": [
+      {
+        "id": "post-sl143-salmo-143",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Uma Alma como Terra Seca",
+        "ref": "Sl 143.1–12 · ONBV",
+        "badge": "Salmos 143 · Salmo de Davi · Terra Seca",
+        "image": "assets/media/sl_143/sl143_salmo_143_post.jpg",
+        "mediaHint": "Davi de joelhos com as mãos estendidas sobre a terra rachada pela seca, olhando para o céu da manhã.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1191,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Estendo as mãos para o Senhor; tenho sede como terra seca. Mostre-me o seu amor já pela manhã. "
+          },
+          {
+            "type": "term",
+            "key": "salmo143",
+            "value": "Ensine-me a fazer a sua vontade"
+          },
+          {
+            "type": "text",
+            "value": ", pois o Senhor é o meu Deus. Que o seu bom Espírito me guie."
+          }
+        ],
+        "verse": {
+          "id": "sl-143-1-12",
+          "ref": "Salmos 143.1–12",
+          "book": "sl",
+          "chapter": 143,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.143.NVI"
+        },
+        "contextNote": "Davi se lembra dos dias antigos e medita nas obras de Deus (Sl 143.5).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl143-1",
+      "eraId": "sl_143",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 144",
+      "nextReelId": "reel-sl144-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_143/videos/sl143_salmo_143_reel.mp4",
+      "posterAsset": "assets/media/sl_143/sl143_salmo_143_post.jpg",
+      "mediaHint": "Davi de joelhos com as mãos estendidas sobre a terra rachada pela seca, olhando para o céu da manhã.",
+      "durationLabel": "0:37",
+      "likes": 1153,
+      "caption": "Ensine-me a fazer a sua vontade; que o seu bom Espírito me guie.",
+      "subtitle": "“Ensine-me a fazer a sua vontade” — Sl 143.10",
+      "ref": "Sl 143.1–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

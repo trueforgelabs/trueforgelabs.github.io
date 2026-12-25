@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "marcos14": {
+      "word": "todos os seus discípulos o abandonaram e fugiram",
+      "characterId": "pedro",
+      "question": "Por que Marcos conta a fuga do jovem?",
+      "characterAnswer": "Porque mostra que ninguém ficou. Eu jurei fidelidade e neguei três vezes. Quando o galo cantou pela segunda vez, lembrei do que ele tinha dito e comecei a chorar.",
+      "appNote": "O nardo vinha da Índia e custava cerca de um ano de salário (14.5). Muitos acham que o jovem do lençol (14.51–52) é o próprio Marcos.",
+      "ref": "Mc 14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_14",
+      "title": "O Galo Cantou Duas Vezes",
+      "ref": "Mc 14.1–72",
+      "state": "playable",
+      "description": "Em Betânia, uma mulher quebra um frasco de nardo puro sobre a cabeça de Jesus, e ele diz que o seu gesto será lembrado. Judas Iscariotes combina a entrega. Na ceia, Jesus parte o pão: isto é o meu corpo. No Getsêmani, ora: Pai, tudo é possível; seja feita a sua vontade. Judas o entrega com um beijo, todos fogem, e um jovem escapa nu. Pedro nega três vezes, e o galo canta pela segunda vez.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "judas_iscariotes"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_14": [
+      {
+        "id": "st-mc14-1",
+        "characterId": "pedro",
+        "time": "No Pátio do Sumo Sacerdote",
+        "image": "assets/media/mc_14/mc14_marcos_14_post.jpg",
+        "mediaHint": "Um pescador chorando sozinho na madrugada fora do pátio do sumo sacerdote, enquanto um galo canta no muro.",
+        "ref": "Mc 14.1–72 · ONBV",
+        "caption": "Eu chorei quando o galo cantou."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_14": [
+      {
+        "id": "post-mc14-marcos-14",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Pátio do Sumo Sacerdote",
+        "ref": "Mc 14.1–72 · ONBV",
+        "badge": "Marcos 14 · Jerusalém · A Noite",
+        "image": "assets/media/mc_14/mc14_marcos_14_post.jpg",
+        "mediaHint": "Um pescador chorando sozinho na madrugada fora do pátio do sumo sacerdote, enquanto um galo canta no muro.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu disse que nunca o abandonaria. Naquela noite, "
+          },
+          {
+            "type": "term",
+            "key": "marcos14",
+            "value": "todos os seus discípulos o abandonaram e fugiram"
+          },
+          {
+            "type": "text",
+            "value": ". Eu também."
+          }
+        ],
+        "verse": {
+          "id": "mc-14-1-72",
+          "ref": "Marcos 14.1–72",
+          "book": "mc",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 72,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.14.NVI"
+        },
+        "contextNote": "14.62 é a primeira vez em Marcos que Jesus diz abertamente quem é: Sou.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc14-1",
+      "eraId": "mc_14",
+      "seriesTitle": "Marcos · Jerusalém",
+      "nextLabel": "Ir para Mc 15",
+      "nextReelId": "reel-mc15-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mc_14/videos/mc14_marcos_14_reel.mp4",
+      "posterAsset": "assets/media/mc_14/mc14_marcos_14_post.jpg",
+      "mediaHint": "Um pescador chorando sozinho na madrugada fora do pátio do sumo sacerdote, enquanto um galo canta no muro.",
+      "durationLabel": "0:36",
+      "likes": 1264,
+      "caption": "Eu neguei três vezes antes que o galo cantasse duas vezes.",
+      "subtitle": "“seja feita a sua vontade, e não a minha” — Mc 14.36",
+      "ref": "Mc 14.1–72 · ONBV",
+      "comments": []
+    }
+  ]
+}

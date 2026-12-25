@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "isaias12": {
+      "word": "O Senhor é a minha força, o motivo da minha canção",
+      "characterId": "isaias",
+      "question": "Por que terminar com um cântico?",
+      "characterAnswer": "Porque depois de tanto juízo, eu queria lembrar onde a história termina: em louvor. A ira passa, a salvação fica.",
+      "appNote": "12.2 repete o cântico de Moisés em Êx 15.2. Jesus, na festa dos Tabernáculos, convidou os sedentos a vir a ele e beber (Jo 7.37–38), festa em que se tirava água do tanque de Siloé.",
+      "ref": "Is 12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "is_12",
+      "title": "Fontes da Salvação",
+      "ref": "Is 12.1–6",
+      "state": "playable",
+      "description": "Naquele dia o povo cantará: Senhor, tu estavas irado, mas a tua ira passou e agora me consolas. Deus é a minha salvação; não terei medo. Com alegria todos tirarão água das fontes da salvação. Contem às nações o que ele fez; cante, Sião, porque grande é o Santo de Israel.",
+      "avatars": [
+        "isaias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "is_12": [
+      {
+        "id": "st-is12-1",
+        "characterId": "isaias",
+        "time": "Um Cântico de Gratidão",
+        "image": "assets/media/is_12/is12_isaias_12_post.jpg",
+        "mediaHint": "Um povo alegre tirando água de fontes cristalinas com jarros, enquanto cantam de mãos levantadas.",
+        "ref": "Is 12.1–6 · ONBV",
+        "caption": "Eu ensinei ao povo um cântico para o dia da salvação."
+      }
+    ]
+  },
+  "postsByEra": {
+    "is_12": [
+      {
+        "id": "post-is12-isaias-12",
+        "type": "image",
+        "characterId": "isaias",
+        "time": "Um Cântico de Gratidão",
+        "ref": "Is 12.1–6 · ONBV",
+        "badge": "Isaías 12 · Sião · O Cântico dos Salvos",
+        "image": "assets/media/is_12/is12_isaias_12_post.jpg",
+        "mediaHint": "Um povo alegre tirando água de fontes cristalinas com jarros, enquanto cantam de mãos levantadas.",
+        "featuredCharacters": [
+          "isaias"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Naquele dia nós vamos cantar: "
+          },
+          {
+            "type": "term",
+            "key": "isaias12",
+            "value": "O Senhor é a minha força, o motivo da minha canção"
+          },
+          {
+            "type": "text",
+            "value": ". Eu não preciso ter medo. Com alegria vamos tirar água das fontes da salvação."
+          }
+        ],
+        "verse": {
+          "id": "is-12-1-6",
+          "ref": "Isaías 12.1–6",
+          "book": "is",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ISA.12.NVI"
+        },
+        "contextNote": "O capítulo 12 encerra a primeira grande seção de Isaías (1–12).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-is12-1",
+      "eraId": "is_12",
+      "seriesTitle": "Isaías · A Visão sobre Judá",
+      "nextLabel": "Ir para Is 13",
+      "nextReelId": "reel-is13-1",
+      "characterId": "isaias",
+      "videoAsset": "assets/media/is_12/videos/is12_isaias_12_reel.mp4",
+      "posterAsset": "assets/media/is_12/is12_isaias_12_post.jpg",
+      "mediaHint": "Um povo alegre tirando água de fontes cristalinas com jarros, enquanto cantam de mãos levantadas.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Eu canto: o Senhor é a minha força e a minha canção.",
+      "subtitle": "“O Senhor é a minha força, o motivo da minha canção” — Is 12.2",
+      "ref": "Is 12.1–6 · ONBV",
+      "comments": []
+    }
+  ]
+}

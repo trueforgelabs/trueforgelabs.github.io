@@ -1,0 +1,146 @@
+{
+  "characters": {
+    "xerxes": {
+      "id": "xerxes",
+      "name": "Xerxes",
+      "handle": "@xerxes.persia",
+      "avatar": "assets/characters/xerxes/avatar.jpg",
+      "sheetAsset": "assets/characters/xerxes/sheet.jpg",
+      "status": "Rei de 127 províncias",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "et_01",
+      "bio": "Rei da Pérsia, imperador de cento e vinte e sete províncias, da Índia até a Etiópia. Governo do palácio de Susã. Uma lei dos medos e dos persas, selada com o meu anel, não pode ser mudada.",
+      "lineage": "Rei da Pérsia e da Média"
+    },
+    "vasti": {
+      "id": "vasti",
+      "name": "Vasti",
+      "handle": "@vasti.rainha",
+      "avatar": "assets/characters/vasti/avatar.jpg",
+      "sheetAsset": "assets/characters/vasti/sheet.jpg",
+      "status": "Recusei a ordem do rei",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "et_01",
+      "bio": "Rainha da Pérsia. Enquanto o rei festejava com os seus convidados, eu dava um banquete para as mulheres no palácio. Quando ele mandou me buscar com a coroa para mostrar a minha beleza, eu não fui.",
+      "lineage": "Rainha da Pérsia"
+    }
+  },
+  "terms": {
+    "leiDosMedos": {
+      "word": "uma lei dos medos e dos persas que não pode ser mudada",
+      "characterId": "vasti",
+      "question": "O que significava uma lei dos medos e dos persas?",
+      "characterAnswer": "Uma vez escrita em nome do rei e selada com o seu anel, nem o próprio rei podia revogá-la. Foi assim que eu perdi a coroa num único dia, por uma decisão tomada no calor do vinho.",
+      "appNote": "Xerxes I (Assuero em outras traduções) reinou de 486 a 465 a.C. A irrevogabilidade das leis persas volta a ser decisiva em Et 8.8 e em Dn 6.8.",
+      "ref": "Et 1.10–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "et_01",
+      "title": "A Rainha que Não Foi",
+      "ref": "Et 1.1–22",
+      "state": "playable",
+      "description": "No terceiro ano do seu reinado, o rei Xerxes oferece um banquete de seis meses para mostrar as riquezas do império, seguido de sete dias de festa em Susã. No sétimo dia, alegre pelo vinho, manda buscar a rainha Vasti para exibir a sua beleza. Ela se recusa. Aconselhado por Memucã, o rei a destitui e decreta que os maridos sejam respeitados em todo o reino.",
+      "avatars": [
+        "vasti",
+        "xerxes"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "et_01": [
+      {
+        "id": "st-et01-1",
+        "characterId": "vasti",
+        "time": "Palácio de Susã · Sétimo Dia do Banquete",
+        "image": "assets/media/et_01/et01_rainha_vasti_post.jpg",
+        "mediaHint": "A rainha Vasti de costas para os mensageiros do rei, no salão das mulheres do palácio de Susã, enquanto no jardim ao longe o rei Xerxes festeja com taças de ouro.",
+        "ref": "Et 1.1–22 · ONBV",
+        "caption": "Eu oferecia um banquete às mulheres dentro do palácio real enquanto o rei festejava no jardim com os homens."
+      }
+    ]
+  },
+  "postsByEra": {
+    "et_01": [
+      {
+        "id": "post-et01-rainha-vasti",
+        "type": "image",
+        "characterId": "vasti",
+        "time": "Palácio de Susã · Sétimo Dia do Banquete",
+        "ref": "Et 1.1–22 · ONBV",
+        "badge": "Ester 1 · Susã · A Recusa de Vasti",
+        "image": "assets/media/et_01/et01_rainha_vasti_post.jpg",
+        "mediaHint": "A rainha Vasti de costas para os mensageiros do rei, no salão das mulheres do palácio de Susã, enquanto no jardim ao longe o rei Xerxes festeja com taças de ouro.",
+        "featuredCharacters": [
+          "vasti",
+          "xerxes"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No sétimo dia, os ajudantes do rei vieram me buscar: o rei quer mostrar a sua beleza a todos, com a coroa real. Eu me recusei a ir. "
+          },
+          {
+            "type": "mention",
+            "characterId": "xerxes",
+            "value": "@xerxes.persia"
+          },
+          {
+            "type": "text",
+            "value": " ficou furioso. Os conselheiros disseram que todas as mulheres do reino iam me imitar, e o rei assinou "
+          },
+          {
+            "type": "term",
+            "key": "leiDosMedos",
+            "value": "uma lei dos medos e dos persas que não pode ser mudada"
+          },
+          {
+            "type": "text",
+            "value": ": nunca mais eu voltaria à presença dele."
+          }
+        ],
+        "verse": {
+          "id": "et-01-1-22",
+          "ref": "Ester 1.1–22",
+          "book": "et",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EST.1.NVI"
+        },
+        "contextNote": "O império de Xerxes tinha 127 províncias, da Índia até a Etiópia (Et 1.1).",
+        "comments": [
+          {
+            "characterId": "xerxes",
+            "role": "Rei da Pérsia",
+            "text": "Deverá ser escolhida outra rainha que seja melhor do que ela."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-et01-1",
+      "eraId": "et_01",
+      "seriesTitle": "Ester · No Palácio de Susã",
+      "nextLabel": "Ir para Et 2",
+      "nextReelId": "reel-et02-1",
+      "characterId": "vasti",
+      "videoAsset": "assets/media/et_01/videos/et01_rainha_vasti_reel.mp4",
+      "posterAsset": "assets/media/et_01/et01_rainha_vasti_post.jpg",
+      "mediaHint": "A rainha Vasti de costas para os mensageiros do rei, no salão das mulheres do palácio de Susã, enquanto no jardim ao longe o rei Xerxes festeja com taças de ouro.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "O rei mandou me buscar para exibir a minha beleza. Eu não fui.",
+      "subtitle": "“ela se recusou a ir” — Et 1.12",
+      "ref": "Et 1.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

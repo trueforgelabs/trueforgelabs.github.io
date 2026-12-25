@@ -1,0 +1,113 @@
+{
+  "characters": {
+    "samaritano_leproso": {
+      "id": "samaritano_leproso",
+      "name": "Samaritano curado da lepra",
+      "handle": "@o.que.voltou",
+      "avatar": "assets/characters/samaritano_leproso/avatar.jpg",
+      "sheetAsset": "assets/characters/samaritano_leproso/sheet.jpg",
+      "status": "Voltei para agradecer",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lc_17",
+      "bio": "Eu era um dos dez leprosos na divisa entre a Galileia e Samaria. Fomos curados no caminho, mas só eu, um samaritano, voltei para me lançar aos pés de Jesus.",
+      "lineage": "Samaria"
+    }
+  },
+  "terms": {
+    "lucas17": {
+      "word": "Onde estão os outros nove?",
+      "characterId": "samaritano_leproso",
+      "question": "Por que voltar, se já estava curado?",
+      "characterAnswer": "Porque eu entendi que a cura tinha um rosto. Os outros seguiram para os sacerdotes. Eu era samaritano, estrangeiro, e caí aos pés dele para agradecer. Ele disse que a minha fé me salvou.",
+      "appNote": "Os leprosos viviam afastados e precisavam ser examinados por um sacerdote para voltar ao convívio (Lv 14.2–3).",
+      "ref": "Lc 17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_17",
+      "title": "Onde Estão os Outros Nove?",
+      "ref": "Lc 17.1–37",
+      "state": "playable",
+      "description": "Jesus ensina a perdoar sempre, e os apóstolos pedem: aumente a nossa fé! Na divisa entre a Galileia e Samaria, dez leprosos gritam de longe. Ele os manda se apresentarem aos sacerdotes, e no caminho ficam curados. Só um volta louvando a Deus e se lança aos pés de Jesus. Era samaritano. Jesus diz que o Reino de Deus está entre vocês e fala da sua volta.",
+      "avatars": [
+        "samaritano_leproso",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_17": [
+      {
+        "id": "st-lc17-1",
+        "characterId": "samaritano_leproso",
+        "time": "Na Divisa de Samaria",
+        "image": "assets/media/lc_17/lc17_lucas_17_post.jpg",
+        "mediaHint": "Um homem prostrado com o rosto no chão de uma estrada empoeirada aos pés de Jesus, enquanto nove figuras se afastam ao longe.",
+        "ref": "Lc 17.1–37 · ONBV",
+        "caption": "Eu fui o único que voltou."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_17": [
+      {
+        "id": "post-lc17-lucas-17",
+        "type": "image",
+        "characterId": "samaritano_leproso",
+        "time": "Na Divisa de Samaria",
+        "ref": "Lc 17.1–37 · ONBV",
+        "badge": "Lucas 17 · Galileia e Samaria · Os Dez",
+        "image": "assets/media/lc_17/lc17_lucas_17_post.jpg",
+        "mediaHint": "Um homem prostrado com o rosto no chão de uma estrada empoeirada aos pés de Jesus, enquanto nove figuras se afastam ao longe.",
+        "featuredCharacters": [
+          "samaritano_leproso"
+        ],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Éramos dez, gritando de longe. No caminho até os sacerdotes, a pele ficou limpa. Eu voltei louvando a Deus, e ele perguntou: "
+          },
+          {
+            "type": "term",
+            "key": "lucas17",
+            "value": "Onde estão os outros nove?"
+          }
+        ],
+        "verse": {
+          "id": "lc-17-1-37",
+          "ref": "Lucas 17.1–37",
+          "book": "lc",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.17.NVI"
+        },
+        "contextNote": "17.21: o Reino de Deus está entre vocês.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc17-1",
+      "eraId": "lc_17",
+      "seriesTitle": "Lucas · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Lc 18",
+      "nextReelId": "reel-lc18-1",
+      "characterId": "samaritano_leproso",
+      "videoAsset": "assets/media/lc_17/videos/lc17_lucas_17_reel.mp4",
+      "posterAsset": "assets/media/lc_17/lc17_lucas_17_post.jpg",
+      "mediaHint": "Um homem prostrado com o rosto no chão de uma estrada empoeirada aos pés de Jesus, enquanto nove figuras se afastam ao longe.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "Eu ouvi: Levante-se e vá embora; a sua fé o salvou.",
+      "subtitle": "“Aumente a nossa fé” — Lc 17.5",
+      "ref": "Lc 17.1–37 · ONBV",
+      "comments": []
+    }
+  ]
+}

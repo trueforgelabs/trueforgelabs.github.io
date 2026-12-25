@@ -1,0 +1,119 @@
+{
+  "characters": {},
+  "terms": {
+    "faleSeuServo": {
+      "word": "Fale, o seu servo está ouvindo!",
+      "characterId": "samuel",
+      "question": "Por que você não reconheceu a voz do Senhor nas primeiras vezes?",
+      "characterAnswer": "Eu ainda não conhecia o Senhor desse jeito; a palavra dEle não tinha sido revelada a mim. Naqueles dias quase ninguém recebia visões. Foi Eli, mesmo cansado e de olhos fracos, que percebeu e me ensinou a escutar.",
+      "appNote": "1 Sm 3.1 registra que 'a palavra do Senhor era rara' naqueles dias. A partir deste chamado, 'de Dã até Berseba' Israel reconhece Samuel como profeta (v. 20).",
+      "ref": "1 Sm 3.1–10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_03",
+      "title": "Fala, Senhor",
+      "ref": "1 Sm 3.1–21",
+      "state": "playable",
+      "description": "Numa época em que a palavra do Senhor era rara, Samuel ouve chamarem seu nome de noite e corre três vezes até Eli. Na quarta vez responde: 'Fale, o seu servo está ouvindo'. Deus anuncia o juízo sobre a casa de Eli, e todo Israel reconhece Samuel como profeta.",
+      "avatars": [
+        "samuel",
+        "eli"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_03": [
+      {
+        "id": "st-1sm03-1",
+        "characterId": "samuel",
+        "time": "Santuário de Siló · Antes do Amanhecer",
+        "image": "assets/media/1sm_03/1sm03_chamado_samuel_post.jpg",
+        "mediaHint": "O menino Samuel deitado perto da arca no santuário escuro de Siló, com a lâmpada de Deus ainda acesa, sentando-se surpreso ao ouvir uma voz.",
+        "ref": "1 Sm 3.1–21 · ONBV",
+        "caption": "Três vezes ouvi meu nome e corri até Eli dizendo: 'Aqui estou!'. Na terceira, ele entendeu que era o Senhor e me ensinou o que responder."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_03": [
+      {
+        "id": "post-1sm03-chamado-samuel",
+        "type": "image",
+        "characterId": "samuel",
+        "time": "Santuário de Siló · Antes do Amanhecer",
+        "ref": "1 Sm 3.1–21 · ONBV",
+        "badge": "1 Samuel 3 · Siló · O Chamado Noturno",
+        "image": "assets/media/1sm_03/1sm03_chamado_samuel_post.jpg",
+        "mediaHint": "O menino Samuel deitado perto da arca no santuário escuro de Siló, com a lâmpada de Deus ainda acesa, sentando-se surpreso ao ouvir uma voz.",
+        "featuredCharacters": [
+          "samuel",
+          "eli"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A lâmpada de Deus ainda não tinha se apagado quando ouvi pela quarta vez: Samuel! Samuel! Respondi como "
+          },
+          {
+            "type": "mention",
+            "characterId": "eli",
+            "value": "@eli.silo"
+          },
+          {
+            "type": "text",
+            "value": " me ensinou: "
+          },
+          {
+            "type": "term",
+            "key": "faleSeuServo",
+            "value": "Fale, o seu servo está ouvindo!"
+          },
+          {
+            "type": "text",
+            "value": " O que ouvi naquela noite sobre a casa de Eli me deixou com medo de contar."
+          }
+        ],
+        "verse": {
+          "id": "1sm-03-1-21",
+          "ref": "1 Samuel 3.1–21",
+          "book": "1sm",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.3.NVI"
+        },
+        "contextNote": "Eli aceita o juízo com resignação: 'Ele é o Senhor; que faça o que achar melhor' (1 Sm 3.18).",
+        "comments": [
+          {
+            "characterId": "eli",
+            "role": "Sacerdote de Siló",
+            "text": "Não esconda nada de mim, meu filho. Ele é o Senhor; que faça o que achar melhor."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm03-1",
+      "eraId": "1sm_03",
+      "seriesTitle": "1 Samuel · Ana e Samuel",
+      "nextLabel": "Ir para 1 Sm 4",
+      "nextReelId": "reel-1sm04-1",
+      "characterId": "samuel",
+      "videoAsset": "assets/media/1sm_03/videos/1sm03_chamado_samuel_reel.mp4",
+      "posterAsset": "assets/media/1sm_03/1sm03_chamado_samuel_post.jpg",
+      "mediaHint": "O menino Samuel deitado perto da arca no santuário escuro de Siló, com a lâmpada de Deus ainda acesa, sentando-se surpreso ao ouvir uma voz.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "De noite, no santuário, aprendi a responder: fale, Senhor, o seu servo está ouvindo.",
+      "subtitle": "“Fale, o seu servo está ouvindo!” — 1 Sm 3.10",
+      "ref": "1 Sm 3.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

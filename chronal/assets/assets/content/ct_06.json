@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "canticos6": {
+      "word": "ela é única",
+      "characterId": "salomao",
+      "question": "O que torna alguém único para quem ama?",
+      "characterAnswer": "O amor. Eu tinha muitas à minha volta, mas o amor de verdade escolhe uma e a vê como ninguém mais vê. Para quem ama, não há comparação.",
+      "appNote": "Tirza foi capital do reino do norte antes de Samaria (1 Rs 16.23–24). O nome 'sulamita' (6.13) pode ligar a moça a Suném ou ser a forma feminina de Salomão.",
+      "ref": "Ct 6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ct_06",
+      "title": "Única Entre Todas",
+      "ref": "Ct 6.1–13",
+      "state": "playable",
+      "description": "As moças perguntam aonde foi o amado, e ela responde que ele desceu ao seu jardim. Ela é do amado, e ele é dela. O rei elogia a amada: bela como Tirza, formidável como um exército com bandeiras. Pode haver sessenta rainhas e oitenta concubinas, mas ela é única. As moças a chamam: volte, volte, sulamita.",
+      "avatars": [
+        "sulamita",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ct_06": [
+      {
+        "id": "st-ct06-1",
+        "characterId": "salomao",
+        "time": "No Jardim das Castanheiras",
+        "image": "assets/media/ct_06/ct06_canticos_6_post.jpg",
+        "mediaHint": "Um jardim de castanheiras e romãzeiras ao amanhecer, com a moça radiante como a aurora entre as outras moças que a admiram.",
+        "ref": "Ct 6.1–13 · ONBV",
+        "caption": "Eu vi muitas rainhas, mas ela é única."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ct_06": [
+      {
+        "id": "post-ct06-canticos-6",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "No Jardim das Castanheiras",
+        "ref": "Ct 6.1–13 · ONBV",
+        "badge": "Cânticos 6 · Jerusalém · Como o Alvorecer",
+        "image": "assets/media/ct_06/ct06_canticos_6_post.jpg",
+        "mediaHint": "Um jardim de castanheiras e romãzeiras ao amanhecer, com a moça radiante como a aurora entre as outras moças que a admiram.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pode haver sessenta rainhas e oitenta concubinas, mas eu digo: "
+          },
+          {
+            "type": "term",
+            "key": "canticos6",
+            "value": "ela é única"
+          },
+          {
+            "type": "text",
+            "value": ", a minha pombinha. Quem é essa que aparece como o alvorecer, linda como a lua, brilhante como o sol?"
+          }
+        ],
+        "verse": {
+          "id": "ct-06-1-13",
+          "ref": "Cânticos 6.1–13",
+          "book": "ct",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/SNG.6.NVI"
+        },
+        "contextNote": "O contraste entre as muitas rainhas e a única amada lembra que Salomão teve muitas esposas (1 Rs 11.3), mas o poema celebra o amor de um só.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ct06-1",
+      "eraId": "ct_06",
+      "seriesTitle": "Cânticos · Forte como a Morte",
+      "nextLabel": "Ir para Ct 7",
+      "nextReelId": "reel-ct07-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/ct_06/videos/ct06_canticos_6_reel.mp4",
+      "posterAsset": "assets/media/ct_06/ct06_canticos_6_post.jpg",
+      "mediaHint": "Um jardim de castanheiras e romãzeiras ao amanhecer, com a moça radiante como a aurora entre as outras moças que a admiram.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Eu digo: entre todas as rainhas, ela é única.",
+      "subtitle": "“ela é única, a minha pombinha” — Ct 6.9",
+      "ref": "Ct 6.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

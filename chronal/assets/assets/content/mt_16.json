@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "mateus16": {
+      "word": "O Senhor é o Cristo, o Filho do Deus vivo",
+      "characterId": "pedro",
+      "question": "Como Pedro soube?",
+      "characterAnswer": "Ele mesmo disse que não foi carne nem sangue que me revelou, mas o Pai. Eu acertei a resposta e, logo depois, errei feio ao tentar impedir a cruz.",
+      "appNote": "Cesareia de Filipe ficava ao norte, junto às nascentes do Jordão. Pedro, em grego, quer dizer pedra.",
+      "ref": "Mt 16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_16",
+      "title": "Tu És o Cristo",
+      "ref": "Mt 16.1–28",
+      "state": "playable",
+      "description": "Fariseus e saduceus pedem um sinal do céu, e Jesus fala do sinal de Jonas e do fermento deles. Na região de Cesareia de Filipe, pergunta aos discípulos quem dizem que ele é. Pedro responde: o Senhor é o Cristo, o Filho do Deus vivo. Jesus o chama de feliz e diz que sobre esta rocha vai edificar a sua igreja. Depois anuncia que vai sofrer e morrer, e Pedro tenta impedir.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_16": [
+      {
+        "id": "st-mt16-1",
+        "characterId": "pedro",
+        "time": "Em Cesareia de Filipe",
+        "image": "assets/media/mt_16/mt16_mateus_16_post.jpg",
+        "mediaHint": "Discípulos reunidos ao pé de um grande paredão de rocha perto de nascentes de água, com Pedro falando com convicção.",
+        "ref": "Mt 16.1–28 · ONBV",
+        "caption": "Eu disse quem ele é."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_16": [
+      {
+        "id": "post-mt16-mateus-16",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Em Cesareia de Filipe",
+        "ref": "Mt 16.1–28 · ONBV",
+        "badge": "Mateus 16 · Cesareia de Filipe · Sobre Esta Rocha",
+        "image": "assets/media/mt_16/mt16_mateus_16_post.jpg",
+        "mediaHint": "Discípulos reunidos ao pé de um grande paredão de rocha perto de nascentes de água, com Pedro falando com convicção.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele perguntou quem dizíamos que ele era. Eu respondi antes de todos: "
+          },
+          {
+            "type": "term",
+            "key": "mateus16",
+            "value": "O Senhor é o Cristo, o Filho do Deus vivo"
+          }
+        ],
+        "verse": {
+          "id": "mt-16-1-28",
+          "ref": "Mateus 16.1–28",
+          "book": "mt",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.16.NVI"
+        },
+        "contextNote": "16.21 marca uma virada: daí em diante Jesus começa a anunciar a sua morte e ressurreição.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt16-1",
+      "eraId": "mt_16",
+      "seriesTitle": "Mateus · O Reino na Galileia",
+      "nextLabel": "Ir para Mt 17",
+      "nextReelId": "reel-mt17-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mt_16/videos/mt16_mateus_16_reel.mp4",
+      "posterAsset": "assets/media/mt_16/mt16_mateus_16_post.jpg",
+      "mediaHint": "Discípulos reunidos ao pé de um grande paredão de rocha perto de nascentes de água, com Pedro falando com convicção.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Eu disse a ele: o Senhor é o Cristo, o Filho do Deus vivo.",
+      "subtitle": "“O Senhor é o Cristo, o Filho do Deus vivo” — Mt 16.16",
+      "ref": "Mt 16.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

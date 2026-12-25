@@ -1,0 +1,123 @@
+{
+  "characters": {},
+  "terms": {
+    "varaFloresceu": {
+      "word": "brotou, floresceu e produziu amêndoas maduras",
+      "characterId": "arao",
+      "question": "Por que Deus usou uma vara seca florescendo para confirmar o sacerdócio?",
+      "characterAnswer": "Porque depois de tanta dor e juízo, Deus escolheu um sinal de VIDA, não de morte! Doze pedaços de madeira morta passaram a noite na presença do Senhor — e pela manhã só a vara escolhida por Ele exibia brotos verdes, flores brancas de amendoeira e amêndoas maduras ao mesmo tempo!",
+      "appNote": "A vara florescida de Arão foi guardada permanentemente diante da Arca da Aliança (Nm 17.10; Hb 9.4) como testemunho de que a verdadeira autoridade espiritual gera vida.",
+      "ref": "Nm 17.1–11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_17",
+      "title": "A Vara de Arão que Floresceu",
+      "ref": "Nm 17.1–13",
+      "state": "playable",
+      "description": "Para encerrar de vez as disputas sem mais derramamento de sangue, Deus coloca doze varas secas diante da Arca — e na manhã seguinte a vara de Arão brota, abre flores e produz amêndoas maduras!",
+      "avatars": [
+        "arao",
+        "moises",
+        "eleazar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_17": [
+      {
+        "id": "st-nm17-1",
+        "characterId": "arao",
+        "time": "Manhã na Tenda · Sinal de Vida",
+        "image": "assets/media/nm_17/nm17_vara_amendoas_post.jpg",
+        "mediaHint": "Close mágico em doze varas de madeira diante da Arca: onze permanecem secas e a vara de Arão está viva com folhas verdes, flores brancas rosadas e amêndoas maduras.",
+        "ref": "Nm 17.8 · ONBV",
+        "caption": "Numa única noite diante da Arca, madeira seca brotou, floresceu e deu amêndoas maduras — somente o Deus da vida pode fazer o morto florescer!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_17": [
+      {
+        "id": "post-nm17-vara-arao",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Tenda do Testemunho · Sinal de Vida",
+        "ref": "Nm 17.1–13 · ONBV",
+        "badge": "Números 17 · Capítulo completo · Vida que brota do seco",
+        "image": "assets/media/nm_17/nm17_vara_amendoas_post.jpg",
+        "mediaHint": "Moisés trazendo para fora da Tenda do Encontro as doze varas diante dos líderes das tribos, todos maravilhados com a vara de Arão coberta de flores e amêndoas.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "eleazar",
+          "calebe"
+        ],
+        "likes": 868,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pedi uma vara de cada líder tribal, escrevi o nome de cada um e o nome de "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " na vara de Levi, deixando todas diante da Arca. Ao entrar na Tenda na manhã seguinte, diante dos meus olhos a vara de Arão "
+          },
+          {
+            "type": "term",
+            "key": "varaFloresceu",
+            "value": "brotou, floresceu e produziu amêndoas maduras"
+          },
+          {
+            "type": "text",
+            "value": "! O Senhor mandou guardá-la diante da Arca para silenciar de vez as murmurações."
+          }
+        ],
+        "verse": {
+          "id": "nm-17-1-13",
+          "ref": "Números 17.1–13",
+          "book": "nm",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.17.NVI"
+        },
+        "contextNote": "O medo final do povo (“todo aquele que se aproximar do Tabernáculo morrerá?”, v. 13) é respondido diretamente no capítulo seguinte pelo serviço protetor dos levitas.",
+        "comments": [
+          {
+            "characterId": "arao",
+            "role": "Sumo Sacerdote",
+            "text": "Nenhuma glória é minha: eu era apenas uma vara seca como qualquer outra — toda vida vem somente da presença do Senhor!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm17-1",
+      "eraId": "nm_17",
+      "seriesTitle": "Números 17 · A Vara que Floresceu",
+      "nextLabel": "Próximo: O Senhor é a Nossa Herança",
+      "nextReelId": "reel-nm18-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/nm_17/videos/nm17_vara_reel.mp4",
+      "posterAsset": "assets/media/nm_17/nm17_vara_amendoas_post.jpg",
+      "mediaHint": "Time-lapse 2D delicado da vara seca de madeira brotando folhas verdes, desabrochando flores brancas e formando amêndoas sob luz dourada.",
+      "durationLabel": "0:30",
+      "likes": 810,
+      "caption": "De onze varas secas à madeira que floresce em uma única noite: quando Deus escolhe, Ele responde com vida!",
+      "subtitle": "“A vara de Arão havia brotado, florescido e produzido amêndoas.” — Nm 17.8",
+      "ref": "Nm 17.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

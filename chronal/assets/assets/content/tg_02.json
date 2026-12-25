@@ -1,0 +1,101 @@
+{
+  "characters": {},
+  "terms": {
+    "tiago2": {
+      "word": "que proveito há se alguém disser que tem fé, se não tiver obras?",
+      "characterId": "tiago_irmao",
+      "question": "Fé ou obras?",
+      "characterAnswer": "Eu nunca separei as duas. Abraão creu, e a fé dele agiu junto com as obras. Uma fé que não ajuda o irmão sem comida e sem roupa está morta.",
+      "appNote": "2.23 cita Gênesis 15.6: Abraão creu em Deus, e ele foi chamado amigo de Deus.",
+      "ref": "Tg 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "tg_02",
+      "title": "A Fé sem Obras",
+      "ref": "Tg 2.1–26",
+      "state": "playable",
+      "description": "Os irmãos não podem dar o melhor lugar ao rico de anéis de ouro e mandar o pobre ficar de pé, porque Deus escolheu os pobres para serem ricos na fé. A lei do Reino manda amar o próximo como a si mesmo. Uma fé que diz ao irmão sem comida que Deus o abençoe, e não o ajuda, está morta. Abraão e Raabe mostraram a fé pelo que fizeram.",
+      "avatars": [
+        "tiago_irmao",
+        "jesus",
+        "abraao",
+        "raabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "tg_02": [
+      {
+        "id": "st-tg02-1",
+        "characterId": "tiago_irmao",
+        "time": "Na Reunião",
+        "image": "assets/media/tg_02/tg02_tiago_2_post.jpg",
+        "mediaHint": "Um homem rico com anéis de ouro sendo levado ao melhor assento, enquanto um pobre de roupas gastas fica de pé no canto.",
+        "ref": "Tg 2.1–26 · ONBV",
+        "caption": "Eu vi o pobre ficar de pé no canto."
+      }
+    ]
+  },
+  "postsByEra": {
+    "tg_02": [
+      {
+        "id": "post-tg02-tiago-2",
+        "type": "image",
+        "characterId": "tiago_irmao",
+        "time": "Na Reunião",
+        "ref": "Tg 2.1–26 · ONBV",
+        "badge": "Tiago 2 · A Reunião · O Melhor Assento",
+        "image": "assets/media/tg_02/tg02_tiago_2_post.jpg",
+        "mediaHint": "Um homem rico com anéis de ouro sendo levado ao melhor assento, enquanto um pobre de roupas gastas fica de pé no canto.",
+        "featuredCharacters": [
+          "tiago_irmao"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Vocês dão o melhor lugar ao homem dos anéis de ouro e mandam o pobre ficar em pé. Eu pergunto: "
+          },
+          {
+            "type": "term",
+            "key": "tiago2",
+            "value": "que proveito há se alguém disser que tem fé, se não tiver obras?"
+          }
+        ],
+        "verse": {
+          "id": "tg-02-1-26",
+          "ref": "Tiago 2.1–26",
+          "book": "tg",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JAS.2.NVI"
+        },
+        "contextNote": "2.25 lembra Raabe, que escondeu os espias e os mandou embora por outro caminho.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-tg02-1",
+      "eraId": "tg_02",
+      "seriesTitle": "Tiago · Provações e Obras",
+      "nextLabel": "Ir para Tg 3",
+      "nextReelId": "reel-tg03-1",
+      "characterId": "tiago_irmao",
+      "videoAsset": "assets/media/tg_02/videos/tg02_tiago_2_reel.mp4",
+      "posterAsset": "assets/media/tg_02/tg02_tiago_2_post.jpg",
+      "mediaHint": "Um homem rico com anéis de ouro sendo levado ao melhor assento, enquanto um pobre de roupas gastas fica de pé no canto.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu escrevi: a fé sem obras é inútil.",
+      "subtitle": "“assim também a fé está morta se não for acompanhada de boas obras” — Tg 2.26",
+      "ref": "Tg 2.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

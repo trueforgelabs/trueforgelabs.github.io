@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "proverbios10": {
+      "word": "O ódio só produz brigas e confusão; mas o amor esquece e perdoa todas as ofensas",
+      "characterId": "salomao",
+      "question": "Por que provérbios tão curtos?",
+      "characterAnswer": "Porque o que é curto se decora fácil. Eu queria que o povo levasse a sabedoria nos lábios, no campo, na feira e em casa.",
+      "appNote": "O capítulo 10 começa com o título 'Provérbios de Salomão' e inicia a maior coleção (10.1–22.16). 1 Pe 4.8 e Tg 5.20 ecoam 10.12: o amor cobre muitos pecados.",
+      "ref": "Pv 10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_10",
+      "title": "O Filho Sábio",
+      "ref": "Pv 10.1–32",
+      "state": "playable",
+      "description": "Começa a coleção dos provérbios curtos de Salomão: o filho sábio alegra o pai; a mão diligente enriquece; a memória do justo é bendita. O ódio provoca brigas, mas o amor cobre todas as ofensas. Quem fala demais acaba pecando.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_10": [
+      {
+        "id": "st-pv10-1",
+        "characterId": "salomao",
+        "time": "Ditados de Cada Dia",
+        "image": "assets/media/pv_10/pv10_proverbios_10_post.jpg",
+        "mediaHint": "Um pai sorrindo para o filho que trabalha no campo na colheita, enquanto ao fundo dois homens discutem e um terceiro os separa.",
+        "ref": "Pv 10.1–32 · ONBV",
+        "caption": "Estes são os meus provérbios: frases curtas para guardar no coração."
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_10": [
+      {
+        "id": "post-pv10-proverbios-10",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Ditados de Cada Dia",
+        "ref": "Pv 10.1–32 · ONBV",
+        "badge": "Provérbios 10 · Provérbios de Salomão · O Amor Cobre",
+        "image": "assets/media/pv_10/pv10_proverbios_10_post.jpg",
+        "mediaHint": "Um pai sorrindo para o filho que trabalha no campo na colheita, enquanto ao fundo dois homens discutem e um terceiro os separa.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O filho sábio traz alegria ao pai; o filho sem juízo traz tristeza à mãe. A mão preguiçosa empobrece; a diligente enriquece. "
+          },
+          {
+            "type": "term",
+            "key": "proverbios10",
+            "value": "O ódio só produz brigas e confusão; mas o amor esquece e perdoa todas as ofensas"
+          },
+          {
+            "type": "text",
+            "value": ". Quem fala demais acaba pecando. Eu aprendi a pesar as palavras."
+          }
+        ],
+        "verse": {
+          "id": "pv-10-1-32",
+          "ref": "Provérbios 10.1–32",
+          "book": "pv",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.10.NVI"
+        },
+        "contextNote": "A memória do justo é abençoada, mas o nome do perverso apodrece (Pv 10.7).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv10-1",
+      "eraId": "pv_10",
+      "seriesTitle": "Provérbios · Os Ditados de Salomão",
+      "nextLabel": "Ir para Pv 11",
+      "nextReelId": "reel-pv11-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/pv_10/videos/pv10_proverbios_10_reel.mp4",
+      "posterAsset": "assets/media/pv_10/pv10_proverbios_10_post.jpg",
+      "mediaHint": "Um pai sorrindo para o filho que trabalha no campo na colheita, enquanto ao fundo dois homens discutem e um terceiro os separa.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "O ódio provoca brigas; o amor cobre todas as ofensas. Eu escrevi isso para ser lembrado.",
+      "subtitle": "“o amor esquece e perdoa todas as ofensas” — Pv 10.12",
+      "ref": "Pv 10.1–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

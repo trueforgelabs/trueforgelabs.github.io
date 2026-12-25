@@ -1,0 +1,118 @@
+{
+  "characters": {
+    "onesimo": {
+      "id": "onesimo",
+      "name": "Onésimo",
+      "handle": "@onesimo.irmao",
+      "avatar": "assets/characters/onesimo/avatar.jpg",
+      "sheetAsset": "assets/characters/onesimo/sheet.jpg",
+      "status": "Antes inútil, agora útil",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "cl_04",
+      "bio": "Escravo de Filemom, conterrâneo dos irmãos de Colossos. Fugi, encontrei Paulo na prisão e ali fui ganho para o Senhor. Voltei com uma carta que me chamava de irmão amado.",
+      "lineage": "Colossos · Irmão fiel e amado"
+    }
+  },
+  "terms": {
+    "colossenses4": {
+      "word": "um irmão fiel e muito amado",
+      "characterId": "onesimo",
+      "question": "Como Onésimo foi apresentado?",
+      "characterAnswer": "Não como fugitivo, mas como irmão fiel e amado. Eu voltei para a minha cidade com outra identidade, e Paulo fez questão de dizer que eu era um deles.",
+      "appNote": "Arquipo, citado em 4.17, também aparece na carta a Filemom (Fm 2).",
+      "ref": "Cl 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "cl_04",
+      "title": "Conterrâneo de Vocês",
+      "ref": "Cl 4.1–18",
+      "state": "playable",
+      "description": "Paulo pede que perseverem em oração e falem com sabedoria, numa conversa temperada com sal. Ele envia Tíquico com notícias e, junto com ele, Onésimo, irmão fiel e amado, conterrâneo dos colossenses. Aristarco, Marcos, Lucas e Demas mandam saudações, e Epafras ora fervorosamente por eles. Paulo assina de próprio punho: lembrem-se de mim na prisão.",
+      "avatars": [
+        "onesimo",
+        "paulo",
+        "epafras"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "cl_04": [
+      {
+        "id": "st-cl04-1",
+        "characterId": "onesimo",
+        "time": "Na Estrada de Volta",
+        "image": "assets/media/cl_04/cl04_colossenses_4_post.jpg",
+        "mediaHint": "Dois viajantes chegando à entrada de uma cidade entre colinas com uma carta selada, um deles hesitante.",
+        "ref": "Cl 4.1–18 · ONBV",
+        "caption": "Eu voltei para a cidade de onde fugi."
+      }
+    ]
+  },
+  "postsByEra": {
+    "cl_04": [
+      {
+        "id": "post-cl04-colossenses-4",
+        "type": "image",
+        "characterId": "onesimo",
+        "time": "Na Estrada de Volta",
+        "ref": "Cl 4.1–18 · ONBV",
+        "badge": "Colossenses 4 · Colossos · Temperada com Sal",
+        "image": "assets/media/cl_04/cl04_colossenses_4_post.jpg",
+        "mediaHint": "Dois viajantes chegando à entrada de uma cidade entre colinas com uma carta selada, um deles hesitante.",
+        "featuredCharacters": [
+          "onesimo"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu voltei a Colossos ao lado de Tíquico. Paulo me apresentou na carta como "
+          },
+          {
+            "type": "term",
+            "key": "colossenses4",
+            "value": "um irmão fiel e muito amado"
+          },
+          {
+            "type": "text",
+            "value": ", conterrâneo deles."
+          }
+        ],
+        "verse": {
+          "id": "cl-04-1-18",
+          "ref": "Colossenses 4.1–18",
+          "book": "cl",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/COL.4.NVI"
+        },
+        "contextNote": "Lucas, o médico amado, estava com Paulo (4.14).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-cl04-1",
+      "eraId": "cl_04",
+      "seriesTitle": "Colossenses · Cristo Acima de Tudo",
+      "nextLabel": "Voltar a Cl 1",
+      "nextReelId": "reel-cl01-1",
+      "characterId": "onesimo",
+      "videoAsset": "assets/media/cl_04/videos/cl04_colossenses_4_reel.mp4",
+      "posterAsset": "assets/media/cl_04/cl04_colossenses_4_post.jpg",
+      "mediaHint": "Dois viajantes chegando à entrada de uma cidade entre colinas com uma carta selada, um deles hesitante.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Eu ouvi a carta dizer: Lembrem-se de mim aqui na prisão.",
+      "subtitle": "“Tenham uma conversa agradável, temperada com sal” — Cl 4.6",
+      "ref": "Cl 4.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

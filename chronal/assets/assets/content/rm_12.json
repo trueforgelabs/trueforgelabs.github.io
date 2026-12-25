@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "romanos12": {
+      "word": "Que eles sejam um sacrifício vivo, santo e agradável a Deus",
+      "characterId": "paulo",
+      "question": "O que é um sacrifício vivo?",
+      "characterAnswer": "No templo, o animal morria no altar. Eu peço outra coisa: que a vida inteira, todos os dias, seja oferecida a Deus. Essa é a verdadeira adoração.",
+      "appNote": "12.5 apresenta a igreja como o corpo de Cristo, imagem que Paulo também usa em 1 Co 12.",
+      "ref": "Rm 12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_12",
+      "title": "Um Sacrifício Vivo",
+      "ref": "Rm 12.1–21",
+      "state": "playable",
+      "description": "Pelas misericórdias de Deus, os irmãos devem oferecer os corpos como sacrifício vivo. Não imitem os costumes deste mundo, mas sejam renovados. Somos um só corpo com muitos membros e dons diferentes. O amor é sincero: alegrar-se com os que se alegram, chorar com os que choram, abençoar quem persegue e vencer o mal com o bem.",
+      "avatars": [
+        "paulo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_12": [
+      {
+        "id": "st-rm12-1",
+        "characterId": "paulo",
+        "time": "No Culto Diário",
+        "image": "assets/media/rm_12/rm12_romanos_12_post.jpg",
+        "mediaHint": "Pessoas de diferentes origens partilhando pão numa casa simples de Roma, à luz de lamparinas.",
+        "ref": "Rm 12.1–21 · ONBV",
+        "caption": "Eu peço a vida inteira para Deus."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_12": [
+      {
+        "id": "post-rm12-romanos-12",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "No Culto Diário",
+        "ref": "Rm 12.1–21 · ONBV",
+        "badge": "Romanos 12 · Roma · O Corpo",
+        "image": "assets/media/rm_12/rm12_romanos_12_post.jpg",
+        "mediaHint": "Pessoas de diferentes origens partilhando pão numa casa simples de Roma, à luz de lamparinas.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu já expliquei a misericórdia de Deus. Agora eu peço a resposta: "
+          },
+          {
+            "type": "term",
+            "key": "romanos12",
+            "value": "Que eles sejam um sacrifício vivo, santo e agradável a Deus"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-12-1-21",
+          "ref": "Romanos 12.1–21",
+          "book": "rm",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.12.NVI"
+        },
+        "contextNote": "12.21: vençam o mal praticando o bem.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm12-1",
+      "eraId": "rm_12",
+      "seriesTitle": "Romanos · O Culto Vivo",
+      "nextLabel": "Ir para Rm 13",
+      "nextReelId": "reel-rm13-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/rm_12/videos/rm12_romanos_12_reel.mp4",
+      "posterAsset": "assets/media/rm_12/rm12_romanos_12_post.jpg",
+      "mediaHint": "Pessoas de diferentes origens partilhando pão numa casa simples de Roma, à luz de lamparinas.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Eu digo: Quando outros estiverem alegres, alegrem-se com eles.",
+      "subtitle": "“triunfem sobre o mal, praticando o bem” — Rm 12.21",
+      "ref": "Rm 12.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

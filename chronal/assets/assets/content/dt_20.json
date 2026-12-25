@@ -1,0 +1,112 @@
+{
+  "characters": {},
+  "terms": {
+    "arvoreDoCampo": {
+      "word": "acaso a árvore do campo é homem para ser sitiada por ti?",
+      "characterId": "moises",
+      "question": "Por que tantas dispensas antes da batalha e até uma lei protegendo árvores frutíferas durante um cerco?",
+      "characterAnswer": "Porque em Israel a vida, a família e a criação de Deus valem mais do que a fúria da guerra! Quem acabou de construir casa, plantar vinha, ficar noivo ou está com medo volta para casa em paz — não queremos ninguém forçado! E destruir pomares que alimentam gerações futuras seria crueldade sem sentido contra a terra de Deus.",
+      "appNote": "Dt 20.19 ('Bal Tashchit' — 'Não destruirás') tornou-se na tradição bíblica o fundamento ético da preservação ambiental e da rejeição de táticas de terra arrasada.",
+      "ref": "Dt 20.5–10, 19–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_20",
+      "title": "Coragem, Compaixão e as Árvores do Campo",
+      "ref": "Dt 20.1–20",
+      "state": "playable",
+      "description": "Moisés estabelece regras surpreendentemente humanas para tempos de conflito: encorajamento sacerdotal, dispensas para recém-casados e quem tem medo, oferta obrigatória de paz e proibição de derrubar árvores frutíferas.",
+      "avatars": [
+        "moises",
+        "josue",
+        "eleazar",
+        "nova_geracao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_20": [
+      {
+        "id": "st-dt20-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Ética na Batalha",
+        "image": "assets/media/dt_20/dt20_arvores_paz_post.jpg",
+        "mediaHint": "Pomar verdejante de oliveiras e figueiras preservado intacto ao redor de uma cidade antiga enquanto mensageiros avançam oferecendo paz antes de qualquer combate.",
+        "ref": "Dt 20.1–20 · ONBV",
+        "caption": "Mesmo no meio de um cerco prolongado, nunca levantem o machado contra as árvores frutíferas! Pois acaso a árvore do campo é um inimigo humano para ser sitiada por vocês?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_20": [
+      {
+        "id": "post-dt20-etica-guerra",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Limites da Guerra",
+        "ref": "Dt 20.1–20 · ONBV",
+        "badge": "Deuteronômio 20 · Coragem, Paz & Criação",
+        "image": "assets/media/dt_20/dt20_arvores_paz_post.jpg",
+        "mediaHint": "Sacerdote Eleazar encorajando os israelitas diante de oliveiras preservadas enquanto oficiais liberam com respeito um jovem noivo para voltar para casa.",
+        "featuredCharacters": [
+          "moises",
+          "josue",
+          "eleazar",
+          "nova_geracao"
+        ],
+        "likes": 918,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando virem cavalos e carros mais numerosos do que vocês, não desfaleça o coração: o Senhor que nos tirou do Egito vai conosco! Mas antes de qualquer combate, dispensem com honra quem construiu casa nova, plantou vinha, está noivo ou sente medo no coração. Ofereçam primeiro a paz às cidades distantes — e mesmo num cerco, jamais derrubem as árvores que dão fruto: "
+          },
+          {
+            "type": "term",
+            "key": "arvoreDoCampo",
+            "value": "acaso a árvore do campo é homem para ser sitiada por ti?"
+          }
+        ],
+        "verse": {
+          "id": "dt-20-1-20",
+          "ref": "Deuteronômio 20.1–20",
+          "book": "dt",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.20.NVI"
+        },
+        "contextNote": "As leis de Dt 20 humanizam drasticamente a conduta em conflito comparadas aos impérios antigos (como Assíria e Babilônia), que se gabavam de arrasar pomares e forçar conscritos.",
+        "comments": [
+          {
+            "characterId": "josue",
+            "role": "Sucessor de Moisés",
+            "text": "A vitória nunca depende do número de espadas — depende da presença do Senhor. E mesmo na guerra, vamos honrar a família, a paz e a criação dEle!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt20-1",
+      "eraId": "dt_20",
+      "seriesTitle": "Não Desfaleça o Coração · Preservar a Vida",
+      "nextLabel": "Ir para Dt 21",
+      "nextReelId": "reel-dt21-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_20/videos/dt20_arvores_reel.mp4",
+      "posterAsset": "assets/media/dt_20/dt20_arvores_paz_post.jpg",
+      "mediaHint": "Vento suave balançando oliveiras antigas carregadas de frutos sob luz dourada da manhã.",
+      "durationLabel": "0:29",
+      "likes": 884,
+      "caption": "Coragem porque o Senhor vai conosco, compaixão com quem constrói família e respeito até pelas árvores do campo!",
+      "subtitle": "“Pois o Senhor, vosso Deus, vai convosco para pelejar por vós.” — Dt 20.4",
+      "ref": "Dt 20.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

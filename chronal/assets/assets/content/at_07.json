@@ -1,0 +1,114 @@
+{
+  "characters": {
+    "paulo": {
+      "id": "paulo",
+      "name": "Saulo, também chamado Paulo",
+      "handle": "@paulo.de.tarso",
+      "avatar": "assets/characters/paulo/avatar.jpg",
+      "sheetAsset": "assets/characters/paulo/sheet.jpg",
+      "status": "Não dou valor à minha própria vida",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_07",
+      "bio": "Nasci em Tarso, na Cilícia, e fui educado em Jerusalém aos pés de Gamaliel. Persegui os que eram do Caminho até que, na estrada de Damasco, uma luz do céu me derrubou e ouvi a voz de Jesus. Desde então, levo o nome dele aos gentios.",
+      "lineage": "Judeu de Tarso · Cidadão romano"
+    }
+  },
+  "terms": {
+    "atos7": {
+      "word": "Senhor, não condene essa gente por causa deste pecado!",
+      "characterId": "paulo",
+      "question": "Por que Saulo nunca esqueceu Estêvão?",
+      "characterAnswer": "Porque eu concordei com a morte dele. Anos depois, eu mesmo lembrei ao Senhor que estava lá tomando conta das capas. Eu vi um homem morrer perdoando os que o matavam.",
+      "appNote": "Estêvão foi o primeiro seguidor de Jesus morto por causa da fé. Saulo, que aprovou a sua morte, é o futuro Paulo (8.1; 13.9).",
+      "ref": "At 7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_07",
+      "title": "Senhor Jesus, Receba Meu Espírito",
+      "ref": "At 7.1–60",
+      "state": "playable",
+      "description": "Diante do Sinédrio, Estêvão conta a história de Israel, de Abraão a José, Moisés e o templo, e acusa os líderes de resistirem ao Espírito como os seus antepassados. Furiosos, eles rangem os dentes. Estêvão olha para o céu e vê Jesus em pé à direita de Deus. Arrastado para fora da cidade, ele é apedrejado enquanto ora: Senhor Jesus, receba meu espírito; não condene essa gente por causa deste pecado. As testemunhas deixam os casacos aos pés de um jovem chamado Saulo.",
+      "avatars": [
+        "paulo",
+        "estevao",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_07": [
+      {
+        "id": "st-at07-1",
+        "characterId": "paulo",
+        "time": "Fora da Cidade",
+        "image": "assets/media/at_07/at07_atos_7_post.jpg",
+        "mediaHint": "Casacos empilhados aos pés de um jovem fariseu de braços cruzados, enquanto ao longe uma multidão atira pedras.",
+        "ref": "At 7.1–60 · ONBV",
+        "caption": "Eu tomei conta dos casacos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_07": [
+      {
+        "id": "post-at07-atos-7",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Fora da Cidade",
+        "ref": "At 7.1–60 · ONBV",
+        "badge": "Atos 7 · Jerusalém · A Primeira Testemunha",
+        "image": "assets/media/at_07/at07_atos_7_post.jpg",
+        "mediaHint": "Casacos empilhados aos pés de um jovem fariseu de braços cruzados, enquanto ao longe uma multidão atira pedras.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu era jovem e achava que aquilo era justiça. As testemunhas deixaram os casacos aos meus pés. Ele caiu de joelhos e gritou: "
+          },
+          {
+            "type": "term",
+            "key": "atos7",
+            "value": "Senhor, não condene essa gente por causa deste pecado!"
+          }
+        ],
+        "verse": {
+          "id": "at-07-1-60",
+          "ref": "Atos 7.1–60",
+          "book": "at",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 60,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.7.NVI"
+        },
+        "contextNote": "Estêvão viu os céus abertos e o Filho do Homem em pé, à direita de Deus (7.56).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at07-1",
+      "eraId": "at_07",
+      "seriesTitle": "Atos · Testemunhas em Jerusalém",
+      "nextLabel": "Ir para At 8",
+      "nextReelId": "reel-at08-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/at_07/videos/at07_atos_7_reel.mp4",
+      "posterAsset": "assets/media/at_07/at07_atos_7_post.jpg",
+      "mediaHint": "Casacos empilhados aos pés de um jovem fariseu de braços cruzados, enquanto ao longe uma multidão atira pedras.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Eu vi o rosto dele olhando para o céu.",
+      "subtitle": "“Senhor Jesus, receba meu espírito” — At 7.59",
+      "ref": "At 7.1–60 · ONBV",
+      "comments": []
+    }
+  ]
+}

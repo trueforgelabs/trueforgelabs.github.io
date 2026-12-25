@@ -1,0 +1,119 @@
+{
+  "characters": {
+    "zebedeu": {
+      "id": "zebedeu",
+      "name": "Zebedeu",
+      "handle": "@zebedeu.galileia",
+      "avatar": "assets/characters/zebedeu/avatar.jpg",
+      "sheetAsset": "assets/characters/zebedeu/sheet.jpg",
+      "status": "Pescador da Galileia · Mt 4; Lc 5",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lc_05",
+      "bio": "Pescador do mar da Galileia, marido de Salomé e pai dos apóstolos Tiago e João, que deixaram o barco e as redes para seguir Jesus.",
+      "lineage": "Pai dos apóstolos Tiago e João · Galileia (Mt 4.21; Mc 1.19–20; Lc 5.10)"
+    }
+  },
+  "terms": {
+    "lucas5": {
+      "word": "se o Senhor diz assim",
+      "characterId": "pedro",
+      "question": "Por que Pedro pediu para Jesus se afastar?",
+      "characterAnswer": "Porque eu vi quem ele era e vi quem eu era. Eu me senti sujo demais para ficar perto. Ele não se afastou: disse para eu não ter medo e me deu outra pesca.",
+      "appNote": "O lago de Genesaré é o mesmo mar da Galileia. Tiago e João, filhos de Zebedeu, eram sócios de Simão (5.10).",
+      "ref": "Lc 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_05",
+      "title": "Pescador de Homens",
+      "ref": "Lc 5.1–39",
+      "state": "playable",
+      "description": "No lago de Genesaré, Jesus ensina do barco de Simão e manda lançar as redes. A pesca é tão grande que as redes começam a rasgar. Simão cai de joelhos: sou pecador demais. Jesus responde: de agora em diante você será pescador de homens. Depois cura um leproso e um paralítico descido pelo telhado, chama Levi e come com cobradores de impostos.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "joao_apostolo",
+        "mateus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_05": [
+      {
+        "id": "st-lc05-1",
+        "characterId": "pedro",
+        "time": "No Lago de Genesaré",
+        "image": "assets/media/lc_05/lc05_lucas_5_post.jpg",
+        "mediaHint": "Dois barcos de pesca quase afundando de tão cheios de peixes no lago, com um pescador ajoelhado diante de Jesus.",
+        "ref": "Lc 5.1–39 · ONBV",
+        "caption": "Eu caí de joelhos no meio dos peixes."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_05": [
+      {
+        "id": "post-lc05-lucas-5",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Lago de Genesaré",
+        "ref": "Lc 5.1–39 · ONBV",
+        "badge": "Lucas 5 · Genesaré · As Redes Cheias",
+        "image": "assets/media/lc_05/lc05_lucas_5_post.jpg",
+        "mediaHint": "Dois barcos de pesca quase afundando de tão cheios de peixes no lago, com um pescador ajoelhado diante de Jesus.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nós pescamos a noite toda e nada. Eu disse: "
+          },
+          {
+            "type": "term",
+            "key": "lucas5",
+            "value": "se o Senhor diz assim"
+          },
+          {
+            "type": "text",
+            "value": ", vamos lançar as redes novamente. As redes começaram a rasgar."
+          }
+        ],
+        "verse": {
+          "id": "lc-05-1-39",
+          "ref": "Lucas 5.1–39",
+          "book": "lc",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 39,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.5.NVI"
+        },
+        "contextNote": "No mesmo capítulo, Levi deixa tudo para seguir Jesus e oferece um grande banquete (5.27–29).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc05-1",
+      "eraId": "lc_05",
+      "seriesTitle": "Lucas · Na Galileia",
+      "nextLabel": "Ir para Lc 6",
+      "nextReelId": "reel-lc06-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/lc_05/videos/lc05_lucas_5_reel.mp4",
+      "posterAsset": "assets/media/lc_05/lc05_lucas_5_post.jpg",
+      "mediaHint": "Dois barcos de pesca quase afundando de tão cheios de peixes no lago, com um pescador ajoelhado diante de Jesus.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu disse: Ó Senhor, deixe-me, porque sou pecador demais.",
+      "subtitle": "“De agora em diante você será pescador de homens” — Lc 5.10",
+      "ref": "Lc 5.1–39 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "zacarias11": {
+      "word": "eles me pagaram com trinta moedas de prata",
+      "characterId": "zacarias_profeta",
+      "question": "Por que trinta moedas?",
+      "characterAnswer": "Porque era o preço de um escravo ferido. Eu entendi o insulto: o povo avaliou o cuidado de Deus como algo sem valor. Por isso o Senhor chamou de preço fabuloso, com ironia.",
+      "appNote": "Trinta moedas de prata eram a indenização por um escravo (Êx 21.32). Mt 27.9–10 liga a profecia às moedas de Judas, usadas para comprar o campo do oleiro.",
+      "ref": "Zc 11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "zc_11",
+      "title": "Trinta Moedas de Prata",
+      "ref": "Zc 11.1–17",
+      "state": "playable",
+      "description": "Deus manda Zacarias ser pastor de um rebanho destinado à matança. Ele pega duas varas, Graça e União, e cuida das ovelhas, mas o rebanho o rejeita. Ele quebra a vara Graça e pede o seu salário: pagam trinta moedas de prata. Deus manda lançar ao oleiro esse preço magnífico pelo qual foi avaliado. Depois, Zacarias quebra a vara União e faz o papel de um pastor insensato.",
+      "avatars": [
+        "zacarias_profeta"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "zc_11": [
+      {
+        "id": "st-zc11-1",
+        "characterId": "zacarias_profeta",
+        "time": "No Templo do Senhor",
+        "image": "assets/media/zc_11/zc11_zacarias_11_post.jpg",
+        "mediaHint": "Um pastor jogando trinta moedas de prata no chão do templo, diante de um oleiro, com duas varas quebradas aos seus pés.",
+        "ref": "Zc 11.1–17 · ONBV",
+        "caption": "Eu recebi trinta moedas de prata como salário."
+      }
+    ]
+  },
+  "postsByEra": {
+    "zc_11": [
+      {
+        "id": "post-zc11-zacarias-11",
+        "type": "image",
+        "characterId": "zacarias_profeta",
+        "time": "No Templo do Senhor",
+        "ref": "Zc 11.1–17 · ONBV",
+        "badge": "Zacarias 11 · Jerusalém · O Preço do Pastor",
+        "image": "assets/media/zc_11/zc11_zacarias_11_post.jpg",
+        "mediaHint": "Um pastor jogando trinta moedas de prata no chão do templo, diante de um oleiro, com duas varas quebradas aos seus pés.",
+        "featuredCharacters": [
+          "zacarias_profeta"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu cuidei do rebanho e pedi o meu pagamento. Então "
+          },
+          {
+            "type": "term",
+            "key": "zacarias11",
+            "value": "eles me pagaram com trinta moedas de prata"
+          },
+          {
+            "type": "text",
+            "value": ", e Deus mandou jogá-las ao oleiro."
+          }
+        ],
+        "verse": {
+          "id": "zc-11-1-17",
+          "ref": "Zacarias 11.1–17",
+          "book": "zc",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ZEC.11.NVI"
+        },
+        "contextNote": "O capítulo 11 é uma profecia encenada: Zacarias faz o papel do bom pastor rejeitado e depois do mau pastor.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-zc11-1",
+      "eraId": "zc_11",
+      "seriesTitle": "Zacarias · O Rei que Vem",
+      "nextLabel": "Ir para Zc 12",
+      "nextReelId": "reel-zc12-1",
+      "characterId": "zacarias_profeta",
+      "videoAsset": "assets/media/zc_11/videos/zc11_zacarias_11_reel.mp4",
+      "posterAsset": "assets/media/zc_11/zc11_zacarias_11_post.jpg",
+      "mediaHint": "Um pastor jogando trinta moedas de prata no chão do templo, diante de um oleiro, com duas varas quebradas aos seus pés.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Eu fui avaliado em trinta moedas de prata.",
+      "subtitle": "“eles me pagaram com trinta moedas de prata” — Zc 11.12",
+      "ref": "Zc 11.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

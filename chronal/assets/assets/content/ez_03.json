@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel3": {
+      "word": "eu o escolhi para ser o vigia do povo de Israel",
+      "characterId": "ezequiel",
+      "question": "O que faz um vigia?",
+      "characterAnswer": "Ele fica no muro e grita quando vê o perigo. Eu não podia impedir o ataque, mas tinha de avisar. Calar seria trair o povo.",
+      "appNote": "Jr 15.16 e Ap 10.9–10 também falam de comer a palavra. 33.1–9 repete o chamado do vigia. Tel-Abibe significa monte da espiga.",
+      "ref": "Ez 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_03",
+      "title": "Doce como Mel",
+      "ref": "Ez 3.1–27",
+      "state": "playable",
+      "description": "Deus manda Ezequiel comer o rolo, e ele o acha doce como mel. Deus torna o rosto dele duro como diamante. O Espírito o leva aos exilados em Tel-Abibe, onde ele fica sete dias atordoado. Então Deus o faz vigia de Israel: se ele não avisar o ímpio, o sangue será cobrado dele. Por um tempo, Deus prende a sua língua.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_03": [
+      {
+        "id": "st-ez03-1",
+        "characterId": "ezequiel",
+        "time": "Em Tel-Abibe",
+        "image": "assets/media/ez_03/ez03_ezequiel_3_post.jpg",
+        "mediaHint": "Ezequiel sentado em silêncio entre os exilados de Tel-Abibe, com o rosto pálido, por sete dias.",
+        "ref": "Ez 3.1–27 · ONBV",
+        "caption": "Eu comi o rolo e ele era doce como mel."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_03": [
+      {
+        "id": "post-ez03-ezequiel-3",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "Em Tel-Abibe",
+        "ref": "Ez 3.1–27 · ONBV",
+        "badge": "Ezequiel 3 · Babilônia · O Vigia de Israel",
+        "image": "assets/media/ez_03/ez03_ezequiel_3_post.jpg",
+        "mediaHint": "Ezequiel sentado em silêncio entre os exilados de Tel-Abibe, com o rosto pálido, por sete dias.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu comi o rolo, e era doce. Depois Deus me disse: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel3",
+            "value": "eu o escolhi para ser o vigia do povo de Israel"
+          },
+          {
+            "type": "text",
+            "value": ". Se eu não avisar, o sangue deles fica sobre mim."
+          }
+        ],
+        "verse": {
+          "id": "ez-03-1-27",
+          "ref": "Ezequiel 3.1–27",
+          "book": "ez",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.3.NVI"
+        },
+        "contextNote": "O silêncio de Ezequiel (3.26) durou até a notícia da queda de Jerusalém (33.21–22).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez03-1",
+      "eraId": "ez_03",
+      "seriesTitle": "Ezequiel · A Glória e o Vigia",
+      "nextLabel": "Ir para Ez 4",
+      "nextReelId": "reel-ez04-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_03/videos/ez03_ezequiel_3_reel.mp4",
+      "posterAsset": "assets/media/ez_03/ez03_ezequiel_3_post.jpg",
+      "mediaHint": "Ezequiel sentado em silêncio entre os exilados de Tel-Abibe, com o rosto pálido, por sete dias.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu fui feito vigia do povo de Israel.",
+      "subtitle": "“eu o escolhi para ser o vigia do povo de Israel” — Ez 3.17",
+      "ref": "Ez 3.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

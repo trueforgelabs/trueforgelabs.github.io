@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo3": {
+      "word": "como cresceu o número dos meus inimigos",
+      "characterId": "davi",
+      "question": "Como você conseguiu dormir fugindo do seu filho?",
+      "characterAnswer": "Eu não tinha mais exército nem palácio, só a certeza de que o Senhor me guardava. A dor de ser traído pelo meu filho era enorme, mas eu entreguei a noite a Deus e dormi.",
+      "appNote": "É o primeiro salmo com título histórico. A revolta de Absalão está em 2 Sm 15–18; Davi saiu chorando pela subida do monte das Oliveiras (2 Sm 15.30).",
+      "ref": "Sl 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_03",
+      "title": "Fugindo de Absalão",
+      "ref": "Sl 3.1–8",
+      "state": "playable",
+      "description": "Davi foge de Jerusalém por causa da revolta do seu filho Absalão. Os inimigos se multiplicam e dizem que Deus não vai salvá-lo. Mas Davi clama ao Senhor, deita, dorme e acorda em segurança.",
+      "avatars": [
+        "davi",
+        "absalao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_03": [
+      {
+        "id": "st-sl03-1",
+        "characterId": "davi",
+        "time": "Fuga de Jerusalém · Noite no Deserto",
+        "image": "assets/media/sl_03/sl03_salmo_3_post.jpg",
+        "mediaHint": "Davi deitado no chão do deserto sob as estrelas, envolto num manto, dormindo em paz enquanto tochas de perseguidores brilham ao longe.",
+        "ref": "Sl 3.1–8 · ONBV",
+        "caption": "Eu fugia do meu próprio filho Absalão. Muita gente dizia que Deus não me salvaria."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_03": [
+      {
+        "id": "post-sl03-salmo-3",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Fuga de Jerusalém · Noite no Deserto",
+        "ref": "Sl 3.1–8 · ONBV",
+        "badge": "Salmos 3 · Salmo de Davi · Paz na Fuga",
+        "image": "assets/media/sl_03/sl03_salmo_3_post.jpg",
+        "mediaHint": "Davi deitado no chão do deserto sob as estrelas, envolto num manto, dormindo em paz enquanto tochas de perseguidores brilham ao longe.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Senhor, "
+          },
+          {
+            "type": "term",
+            "key": "salmo3",
+            "value": "como cresceu o número dos meus inimigos"
+          },
+          {
+            "type": "text",
+            "value": "! Muitos dizem que Deus não vai me salvar. Mas o Senhor é o meu escudo e levanta a minha cabeça. Eu me deitei e dormi, e acordei, porque o Senhor me sustenta."
+          }
+        ],
+        "verse": {
+          "id": "sl-03-1-8",
+          "ref": "Salmos 3.1–8",
+          "book": "sl",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.3.NVI"
+        },
+        "contextNote": "Davi fugiu de Jerusalém quando Absalão se proclamou rei em Hebrom (2 Sm 15.10–14).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl03-1",
+      "eraId": "sl_03",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 4",
+      "nextReelId": "reel-sl04-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_03/videos/sl03_salmo_3_reel.mp4",
+      "posterAsset": "assets/media/sl_03/sl03_salmo_3_post.jpg",
+      "mediaHint": "Davi deitado no chão do deserto sob as estrelas, envolto num manto, dormindo em paz enquanto tochas de perseguidores brilham ao longe.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu fugia do meu filho, e ainda assim me deitei e dormi em paz.",
+      "subtitle": "“como cresceu o número dos meus inimigos” — Sl 3.1",
+      "ref": "Sl 3.1–8 · ONBV",
+      "comments": []
+    }
+  ]
+}

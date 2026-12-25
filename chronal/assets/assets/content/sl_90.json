@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo90": {
+      "word": "Ensine-nos a contar os nossos dias",
+      "characterId": "moises",
+      "question": "Por que contar os dias?",
+      "characterAnswer": "Porque quem esquece que a vida é curta desperdiça os dias. Eu enterrei uma geração inteira no deserto. Aprendi a pedir que Deus desse sentido ao nosso trabalho breve.",
+      "appNote": "O Sl 90 abre o Quarto Livro dos Salmos (90–106) e é o único atribuído a Moisés. 2 Pe 3.8 ecoa 90.4: para o Senhor, mil anos são como um dia.",
+      "ref": "Sl 90 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_90",
+      "title": "Ensina-nos a Contar os Nossos Dias",
+      "ref": "Sl 90.1–17",
+      "state": "playable",
+      "description": "A oração mais antiga dos Salmos. Moisés contempla Deus, eterno antes dos montes, e a vida humana, breve como a grama que murcha à tarde. Setenta ou oitenta anos passam depressa. Ele pede sabedoria para contar os dias e que Deus confirme a obra das suas mãos.",
+      "avatars": [
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_90": [
+      {
+        "id": "st-sl90-1",
+        "characterId": "moises",
+        "time": "No Deserto · Uma Geração que Passa",
+        "image": "assets/media/sl_90/sl90_salmo_90_post.jpg",
+        "mediaHint": "Moisés idoso sentado numa rocha no deserto, olhando as montanhas antigas, com a grama seca ao redor e o povo acampado ao longe.",
+        "ref": "Sl 90.1–17 · ONBV",
+        "caption": "Eu vi uma geração inteira passar no deserto. A vida é curta diante de Deus."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_90": [
+      {
+        "id": "post-sl90-salmo-90",
+        "type": "image",
+        "characterId": "moises",
+        "time": "No Deserto · Uma Geração que Passa",
+        "ref": "Sl 90.1–17 · ONBV",
+        "badge": "Salmos 90 · Oração de Moisés · Os Nossos Dias",
+        "image": "assets/media/sl_90/sl90_salmo_90_post.jpg",
+        "mediaHint": "Moisés idoso sentado numa rocha no deserto, olhando as montanhas antigas, com a grama seca ao redor e o povo acampado ao longe.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 1030,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes de nascerem os montes, de eternidade a eternidade, o Senhor é Deus. Para ele, mil anos são como o dia de ontem. Os nossos anos passam depressa. "
+          },
+          {
+            "type": "term",
+            "key": "salmo90",
+            "value": "Ensine-nos a contar os nossos dias"
+          },
+          {
+            "type": "text",
+            "value": ", para que o nosso coração alcance sabedoria."
+          }
+        ],
+        "verse": {
+          "id": "sl-90-1-17",
+          "ref": "Salmos 90.1–17",
+          "book": "sl",
+          "chapter": 90,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.90.NVI"
+        },
+        "contextNote": "O título chama Moisés de 'homem de Deus', como em Dt 33.1.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl90-1",
+      "eraId": "sl_90",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 91",
+      "nextReelId": "reel-sl91-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/sl_90/videos/sl90_salmo_90_reel.mp4",
+      "posterAsset": "assets/media/sl_90/sl90_salmo_90_post.jpg",
+      "mediaHint": "Moisés idoso sentado numa rocha no deserto, olhando as montanhas antigas, com a grama seca ao redor e o povo acampado ao longe.",
+      "durationLabel": "0:32",
+      "likes": 780,
+      "caption": "Para Deus, mil anos são como ontem. Eu peço: ensine-nos a contar os nossos dias.",
+      "subtitle": "“Ensine-nos a contar os nossos dias” — Sl 90.12",
+      "ref": "Sl 90.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

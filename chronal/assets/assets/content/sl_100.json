@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo100": {
+      "word": "Entrem pelas portas do seu templo com ações de graças",
+      "characterId": "criacao",
+      "question": "Como entrar na presença de Deus?",
+      "characterAnswer": "Com gratidão. O salmo não pede perfeição, pede que se reconheça quem Deus é e o que ele fez. A ação de graças é a porta de entrada.",
+      "appNote": "O título diz que o salmo era para ação de graças, talvez ao trazer a oferta de gratidão (Lv 7.12). O hino 'Old Hundredth' é baseado nele.",
+      "ref": "Sl 100 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_100",
+      "title": "Entrem pelas Portas",
+      "ref": "Sl 100.1–5",
+      "state": "playable",
+      "description": "Um curto convite à adoração: toda a terra deve servir ao Senhor com alegria. Ele é Deus, ele nos fez e somos o seu rebanho. Entrem pelas portas com ação de graças, porque o Senhor é bom e o seu amor dura para sempre.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_100": [
+      {
+        "id": "st-sl100-1",
+        "characterId": "criacao",
+        "time": "Diante das Portas do Templo",
+        "image": "assets/media/sl_100/sl100_salmo_100_post.jpg",
+        "mediaHint": "Uma grande multidão de pessoas sorrindo entrando pelas portas do templo em Jerusalém, carregando ofertas de gratidão.",
+        "ref": "Sl 100.1–5 · ONBV",
+        "caption": "O salmista chama toda a terra: cantem alegremente ao Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_100": [
+      {
+        "id": "post-sl100-salmo-100",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Diante das Portas do Templo",
+        "ref": "Sl 100.1–5 · ONBV",
+        "badge": "Salmos 100 · Salmo · Ação de Graças",
+        "image": "assets/media/sl_100/sl100_salmo_100_post.jpg",
+        "mediaHint": "Uma grande multidão de pessoas sorrindo entrando pelas portas do templo em Jerusalém, carregando ofertas de gratidão.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 800,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Sirvam ao Senhor com alegria! Saibam que o Senhor é Deus: ele nos fez, e somos o seu povo e rebanho. "
+          },
+          {
+            "type": "term",
+            "key": "salmo100",
+            "value": "Entrem pelas portas do seu templo com ações de graças"
+          },
+          {
+            "type": "text",
+            "value": "! O Senhor é bom, e o seu amor dura para sempre."
+          }
+        ],
+        "verse": {
+          "id": "sl-100-1-5",
+          "ref": "Salmos 100.1–5",
+          "book": "sl",
+          "chapter": 100,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.100.NVI"
+        },
+        "contextNote": "O salmo termina dizendo que a fidelidade de Deus permanece por todas as gerações (Sl 100.5).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl100-1",
+      "eraId": "sl_100",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 101",
+      "nextReelId": "reel-sl101-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_100/videos/sl100_salmo_100_reel.mp4",
+      "posterAsset": "assets/media/sl_100/sl100_salmo_100_post.jpg",
+      "mediaHint": "Uma grande multidão de pessoas sorrindo entrando pelas portas do templo em Jerusalém, carregando ofertas de gratidão.",
+      "durationLabel": "0:34",
+      "likes": 1190,
+      "caption": "Entrem pelas portas com gratidão: ele nos fez, e somos o seu rebanho.",
+      "subtitle": "“Entrem pelas portas do seu templo com ações de graças” — Sl 100.4",
+      "ref": "Sl 100.1–5 · ONBV",
+      "comments": []
+    }
+  ]
+}

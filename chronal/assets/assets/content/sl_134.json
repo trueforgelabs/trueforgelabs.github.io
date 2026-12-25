@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo134": {
+      "word": "Levantem as mãos na direção do santuário e louvem o Senhor",
+      "characterId": "criacao",
+      "question": "Por que a peregrinação termina assim?",
+      "characterAnswer": "Os peregrinos chegaram e se despedem dos levitas que ficam de vigia. Eles pedem que continuem louvando durante a noite, e recebem de volta uma bênção para o caminho de casa.",
+      "appNote": "O Sl 134 fecha a coleção dos cânticos de peregrinação (120–134). Os levitas faziam turnos de guarda no templo dia e noite (1 Cr 9.33).",
+      "ref": "Sl 134 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_134",
+      "title": "Louvor na Noite",
+      "ref": "Sl 134.1–3",
+      "state": "playable",
+      "description": "O último cântico de peregrinação. Os servos do Senhor que trabalham de noite no templo são chamados a erguer as mãos e louvá-lo. Eles respondem com uma bênção: que o Senhor, que fez os céus e a terra, abençoe você de Sião.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_134": [
+      {
+        "id": "st-sl134-1",
+        "characterId": "criacao",
+        "time": "O Templo de Noite",
+        "image": "assets/media/sl_134/sl134_salmo_134_post.jpg",
+        "mediaHint": "Levitas de vigia no templo à noite, iluminados por tochas, erguendo as mãos em louvor sob um céu estrelado.",
+        "ref": "Sl 134.1–3 · ONBV",
+        "caption": "O salmista chama os servos que trabalham de noite no templo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_134": [
+      {
+        "id": "post-sl134-salmo-134",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "O Templo de Noite",
+        "ref": "Sl 134.1–3 · ONBV",
+        "badge": "Salmos 134 · Cântico de Peregrinação · A Última Bênção",
+        "image": "assets/media/sl_134/sl134_salmo_134_post.jpg",
+        "mediaHint": "Levitas de vigia no templo à noite, iluminados por tochas, erguendo as mãos em louvor sob um céu estrelado.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 858,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Louvem o Senhor, todos os seus servos que trabalham de noite no templo! "
+          },
+          {
+            "type": "term",
+            "key": "salmo134",
+            "value": "Levantem as mãos na direção do santuário e louvem o Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". Que o Senhor, que fez os céus e a terra, abençoe você de Sião."
+          }
+        ],
+        "verse": {
+          "id": "sl-134-1-3",
+          "ref": "Salmos 134.1–3",
+          "book": "sl",
+          "chapter": 134,
+          "fromVerse": 1,
+          "toVerse": 3,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.134.NVI"
+        },
+        "contextNote": "O salmo tem apenas três versículos (Sl 134.1–3).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl134-1",
+      "eraId": "sl_134",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 135",
+      "nextReelId": "reel-sl135-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_134/videos/sl134_salmo_134_reel.mp4",
+      "posterAsset": "assets/media/sl_134/sl134_salmo_134_post.jpg",
+      "mediaHint": "Levitas de vigia no templo à noite, iluminados por tochas, erguendo as mãos em louvor sob um céu estrelado.",
+      "durationLabel": "0:36",
+      "likes": 784,
+      "caption": "Ergam as mãos no santuário, mesmo de noite, e louvem o Senhor.",
+      "subtitle": "“Levantem as mãos na direção do santuário e louvem o Senhor” — Sl 134.2",
+      "ref": "Sl 134.1–3 · ONBV",
+      "comments": []
+    }
+  ]
+}

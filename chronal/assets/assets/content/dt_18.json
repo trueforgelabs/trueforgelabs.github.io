@@ -1,0 +1,125 @@
+{
+  "characters": {},
+  "terms": {
+    "profetaComoEu": {
+      "word": "um profeta do meio de ti, de teus irmãos, como eu, te levantará o Senhor",
+      "characterId": "moises",
+      "question": "Por que essa promessa de um Profeta semelhante a você trouxe tanto alívio para o povo que tinha medo de ficar órfão da sua liderança?",
+      "characterAnswer": "Porque Israel nunca ficaria sem a voz viva do Senhor! Em Horebe, quando o povo pediu um mediador para ouvir Deus sem morrer diante do fogo, o Senhor respondeu prometendo colocar as suas próprias palavras na boca de um Profeta levantado dentre nossos irmãos — e o teste do verdadeiro profeta será claro: aquilo que o Senhor fala de verdade se cumpre!",
+      "appNote": "A promessa de Dt 18.15–19 tornou-se uma das maiores expectativas messiânicas de Israel, cumprida plenamente em Jesus segundo o Novo Testamento (Jo 1.21, 6.14; At 3.22–23).",
+      "ref": "Dt 18.15–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_18",
+      "title": "O Profeta Semelhante a Moisés",
+      "ref": "Dt 18.1–22",
+      "state": "playable",
+      "description": "Moisés confirma a provisão dos levitas cuja herança é o próprio Senhor, rejeita adivinhações e ocultismo, e proclama a grande promessa do Profeta semelhante a ele que falará as palavras de Deus.",
+      "avatars": [
+        "moises",
+        "levitas_arca",
+        "eleazar",
+        "nova_geracao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_18": [
+      {
+        "id": "st-dt18-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Promessa Profética",
+        "image": "assets/media/dt_18/dt18_profeta_prometido_post.jpg",
+        "mediaHint": "Moisés erguendo o rosto para o horizonte luminoso além do Jordão enquanto anuncia à assembleia em silêncio reverente a promessa de um Profeta semelhante a ele que o Senhor levantará.",
+        "ref": "Dt 18.1–22 · ONBV",
+        "caption": "Vocês não precisam procurar adivinhos nem consultar os mortos para saber o futuro: o Senhor levantará do meio de vocês, dentre seus irmãos, um Profeta como eu — a Ele ouvirão!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_18": [
+      {
+        "id": "post-dt18-profeta-semelhante",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Palavra Viva",
+        "ref": "Dt 18.1–22 · ONBV",
+        "badge": "Deuteronômio 18 · Levitas & O Profeta Prometido",
+        "image": "assets/media/dt_18/dt18_profeta_prometido_post.jpg",
+        "mediaHint": "Moisés falando solenemente diante dos levitas e da nova geração sob raios de luz atravessando nuvens sobre Moabe, transmitindo esperança profética.",
+        "featuredCharacters": [
+          "moises",
+          "levitas_arca",
+          "eleazar",
+          "nova_geracao"
+        ],
+        "likes": 1044,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os sacerdotes e "
+          },
+          {
+            "type": "mention",
+            "characterId": "levitas_arca",
+            "value": "@levitas.arca"
+          },
+          {
+            "type": "text",
+            "value": " não têm quinhão de terra porque o próprio Senhor é a herança deles — e todo levita que vier servir ao santuário terá porção igual! Jamais imitem adivinhos, feiticeiros ou quem consulta mortos: vocês serão íntegros diante do Senhor! Pois "
+          },
+          {
+            "type": "term",
+            "key": "profetaComoEu",
+            "value": "um profeta do meio de ti, de teus irmãos, como eu, te levantará o Senhor"
+          },
+          {
+            "type": "text",
+            "value": ": Ele porá as suas palavras na boca dele, e a Ele vocês ouvirão!"
+          }
+        ],
+        "verse": {
+          "id": "dt-18-1-22",
+          "ref": "Deuteronômio 18.1–22",
+          "book": "dt",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.18.NVI"
+        },
+        "contextNote": "Dt 18.9–22 contrapõe a tentativa pagã de manipular o futuro pela magia à confiança na revelação livre de Deus por meio da palavra profética.",
+        "comments": [
+          {
+            "characterId": "levitas_arca",
+            "role": "Guardiões do Santuário",
+            "text": "Nenhuma terra se compara a ouvir que o próprio Senhor é a nossa herança — e que a sua voz profética continuará guiando Israel!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt18-1",
+      "eraId": "dt_18",
+      "seriesTitle": "A Voz que Permanece · O Profeta Prometido",
+      "nextLabel": "Ir para Dt 19",
+      "nextReelId": "reel-dt19-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_18/videos/dt18_profeta_reel.mp4",
+      "posterAsset": "assets/media/dt_18/dt18_profeta_prometido_post.jpg",
+      "mediaHint": "Raios dourados descendo sobre o vale do Jordão enquanto Moisés proclama a promessa do Profeta semelhante a ele.",
+      "durationLabel": "0:33",
+      "likes": 1012,
+      "caption": "Eu vou partir, mas o Senhor nunca deixará vocês sem a sua voz: Ele levantará dentre seus irmãos um Profeta como eu!",
+      "subtitle": "“Um profeta do meio de ti, como eu, te levantará o Senhor; a ele ouvirás.” — Dt 18.15",
+      "ref": "Dt 18.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

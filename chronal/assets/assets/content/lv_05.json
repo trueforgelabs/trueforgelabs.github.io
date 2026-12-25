@@ -1,0 +1,154 @@
+{
+  "characters": {},
+  "terms": {
+    "decimoEfaFarinha": {
+      "word": "um décimo de efa de flor de farinha",
+      "characterId": "arao",
+      "question": "Uma pessoa sem condições de comprar nem duas pombinhas podia alcançar perdão com farinha?",
+      "characterAnswer": "SIM! É comovente ver a ternura do Senhor pelos mais pobres: se alguém não tem recursos para uma ovelha nem para duas rolinhas, pode trazer apenas cerca de dois litros de farinha — sem nem precisar de azeite ou incenso caros — e recebe exatamente o mesmo perdão pleno!",
+      "appNote": "A confissão verbal específica (“confessará aquilo em que pecou”, v. 5) era parte indispensável da restauração — antes mesmo de entregar a oferta!",
+      "ref": "Lv 5.5–13 · ONBV"
+    },
+    "reparacaoUmQuinto": {
+      "word": "restituição integral acrescida de um quinto (20%)",
+      "characterId": "moises",
+      "question": "Qual a diferença entre a Oferta pelo Pecado (Lv 4) e a Oferta pela Culpa/Reparação (Lv 5)?",
+      "characterAnswer": "A Oferta pela Culpa (*Asham*) entra quando o erro causou prejuízo material ou violou algo sagrado! Não bastava pedir desculpas: quem causou dano tinha de devolver o valor integral do prejuízo MAIS 20% de compensação — provando que arrependimento verdadeiro gera reparação concreta!",
+      "appNote": "A palavra *asham* também seria usada em Isaías 53.10 para descrever o Servo Sofredor entregando sua vida como oferta de reparação por muitos.",
+      "ref": "Lv 5.14–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_05",
+      "title": "Confissão, Graça aos Pobres e Oferta de Reparação",
+      "ref": "Lv 5.1–19",
+      "state": "playable",
+      "description": "Deus exige confissão sincera, abre caminho de perdão até com um punhado de farinha para os mais pobres e institui a Oferta de Reparação com restituição mais vinte por cento.",
+      "avatars": [
+        "moises",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_05": [
+      {
+        "id": "st-lv05-1",
+        "characterId": "arao",
+        "time": "Tabernáculo · Confissão e reparação",
+        "image": "assets/media/lv_05/lv05_confissao_reparacao_post.jpg",
+        "mediaHint": "Pátio acolhedor do Tabernáculo: um israelita humilde confessando sinceramente seu erro diante de Arão (aparência canônica) enquanto apresenta uma pequena medida de flor de farinha como oferta de purificação.",
+        "ref": "Lv 5.1–19 · ONBV",
+        "caption": "Antes da oferta vem a confissão sincera — e quem não tem posses nem para duas aves pode trazer um pouco de farinha e sair igualmente perdoado!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_05": [
+      {
+        "id": "post-lv05-confissao-pobres",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Entrada da Tenda · Misericórdia graduada",
+        "ref": "Lv 5.1–13 · ONBV",
+        "badge": "Levítico 5 · Parte 1/2 · Perdão ao alcance de todos",
+        "image": "assets/media/lv_05/lv05_confissao_reparacao_post.jpg",
+        "mediaHint": "Cena compassiva diante do Altar de Bronze: Arão recebendo com respeito a simples oferta de farinha de um israelita pobre arrependido sob a luz quente da manhã.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 824,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quem se calou quando devia testemunhar a verdade, contaminou-se sem perceber ou fez um juramento precipitado deve confessar abertamente aquilo em que pecou. E se for pobre demais para trazer uma ovelha ou duas rolinhas, basta trazer "
+          },
+          {
+            "type": "term",
+            "key": "decimoEfaFarinha",
+            "value": "um décimo de efa de flor de farinha"
+          },
+          {
+            "type": "text",
+            "value": " — a graça de Deus jamais cobra mais do que alguém pode dar!"
+          }
+        ],
+        "verse": {
+          "id": "lv-5-1-13",
+          "ref": "Levítico 5.1–13",
+          "book": "lv",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.5.NVI"
+        },
+        "contextNote": "Repare no primeiro pecado citado em Levítico 5.1: omitir-se quando você foi testemunha da verdade! Na ética bíblica, o silêncio cúmplice diante da injustiça também precisa de confissão.",
+        "comments": []
+      },
+      {
+        "id": "post-lv05-oferta-culpa-reparacao",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Arrependimento com restituição",
+        "ref": "Lv 5.14–19 · ONBV",
+        "badge": "Levítico 5 · Parte 2/2 · Oferta pela Culpa",
+        "image": "assets/media/lv_05/lv05_reparacao_quinto_post.jpg",
+        "mediaHint": "Balança de bronze junto à tenda dos sacerdotes mostrando moedas de prata e um carneiro de reparação simbolizando a devolução integral acrescida de um quinto.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 672,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A quinta e última grande oferta — a Oferta pela Culpa (*Asham*) — trata de ofensas contra bens sagrados ou direitos alheios: além de um carneiro sem defeito, exige "
+          },
+          {
+            "type": "term",
+            "key": "reparacaoUmQuinto",
+            "value": "restituição integral acrescida de um quinto (20%)"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "lv-5-14-19",
+          "ref": "Levítico 5.14–19",
+          "book": "lv",
+          "chapter": 5,
+          "fromVerse": 14,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.5.NVI"
+        },
+        "contextNote": "No início do capítulo 6, Deus aplica exatamente essa mesma regra de restituição + 20% para crimes contra o próximo — ensinando que não há paz com Deus enquanto há dívida não reparada com o irmão!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv05-1",
+      "eraId": "lv_05",
+      "seriesTitle": "Levítico 5 · Confissão e Graça aos Pobres",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv05-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/lv_05/videos/lv05_confissao_reparacao.mp4",
+      "posterAsset": "assets/media/lv_05/lv05_confissao_reparacao_post.jpg",
+      "mediaHint": "Vídeo animado: um adorador humilde trazendo uma simples medida de farinha ao altar e recebendo o mesmo anúncio de perdão pleno dado aos ricos.",
+      "durationLabel": "0:12",
+      "likes": 745,
+      "caption": "Na misericórdia do Senhor, até um punhado de farinha basta para que o pobre arrependido alcance perdão pleno!",
+      "subtitle": "“Confessará aquilo em que pecou… e lhe será perdoado.” — Lv 5.5, 13",
+      "ref": "Lv 5.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "confiaramEmDeus": {
+      "word": "ele os ajudou, porque confiaram em Deus",
+      "characterId": "criacao",
+      "question": "O que a história dessas tribos ensina?",
+      "characterAnswer": "Que a mesma terra foi ganha pela confiança e perdida pela infidelidade. Quando clamaram, Deus os ajudou; quando o abandonaram, foram para o exílio.",
+      "appNote": "O pecado de Rúben está em Gn 35.22 e 49.4. A deportação por Tiglate-Pileser (1 Cr 5.26) corresponde a 2 Rs 15.29.",
+      "ref": "1 Cr 5.18–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_05",
+      "title": "As Tribos do Outro Lado do Jordão",
+      "ref": "1 Cr 5.1–26",
+      "state": "playable",
+      "description": "Rúben perde os direitos de primogênito por ter desonrado o leito do pai; eles passam aos filhos de José, mas é de Judá que vem o líder. As tribos de Rúben, Gade e a meia tribo de Manassés vencem os hagarenos porque clamam a Deus, mas depois se prostituem com os deuses da terra e são levados para a Assíria.",
+      "avatars": [
+        "ruben",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_05": [
+      {
+        "id": "st-1cr05-1",
+        "characterId": "criacao",
+        "time": "Leste do Jordão · Terras de Gileade",
+        "image": "assets/media/1cr_05/1cr05_tribos_do_oriente_post.jpg",
+        "mediaHint": "Guerreiros das tribos de Rúben e Gade erguendo os braços em oração no meio de uma batalha nos campos de Gileade, com rebanhos ao fundo.",
+        "ref": "1 Cr 5.1–26 · ONBV",
+        "caption": "Rúben era o filho mais velho de Israel. Mas o direito de primogênito foi dado aos filhos de José."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_05": [
+      {
+        "id": "post-1cr05-tribos-do-oriente",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Leste do Jordão · Terras de Gileade",
+        "ref": "1 Cr 5.1–26 · ONBV",
+        "badge": "1 Crônicas 5 · Rúben, Gade e Manassés · Clamaram a Deus",
+        "image": "assets/media/1cr_05/1cr05_tribos_do_oriente_post.jpg",
+        "mediaHint": "Guerreiros das tribos de Rúben e Gade erguendo os braços em oração no meio de uma batalha nos campos de Gileade, com rebanhos ao fundo.",
+        "featuredCharacters": [
+          "ruben"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na guerra contra os hagarenos, os guerreiros de Rúben, Gade e Manassés pediram a Deus que os ajudasse, e "
+          },
+          {
+            "type": "term",
+            "key": "confiaramEmDeus",
+            "value": "ele os ajudou, porque confiaram em Deus"
+          },
+          {
+            "type": "text",
+            "value": ". Mas os filhos deles abandonaram o Senhor e seguiram os deuses dos povos da terra. Por isso foram levados para a Assíria."
+          }
+        ],
+        "verse": {
+          "id": "1cr-05-1-26",
+          "ref": "1 Crônicas 5.1–26",
+          "book": "1cr",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.5.NVI"
+        },
+        "contextNote": "Judá foi a tribo mais poderosa e dela veio o líder, mas o direito de primogênito passou a José (1 Cr 5.1–2).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr05-1",
+      "eraId": "1cr_05",
+      "seriesTitle": "1 Crônicas · As Genealogias",
+      "nextLabel": "Ir para 1 Cr 6",
+      "nextReelId": "reel-1cr06-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1cr_05/videos/1cr05_tribos_do_oriente_reel.mp4",
+      "posterAsset": "assets/media/1cr_05/1cr05_tribos_do_oriente_post.jpg",
+      "mediaHint": "Guerreiros das tribos de Rúben e Gade erguendo os braços em oração no meio de uma batalha nos campos de Gileade, com rebanhos ao fundo.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Clamaram a Deus no meio da batalha, e ele os ajudou.",
+      "subtitle": "“ele os ajudou, porque confiaram em Deus” — 1 Cr 5.20",
+      "ref": "1 Cr 5.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

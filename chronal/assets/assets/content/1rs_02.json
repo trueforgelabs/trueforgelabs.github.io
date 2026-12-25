@@ -1,0 +1,134 @@
+{
+  "characters": {},
+  "terms": {
+    "firmadoNasMaos": {
+      "word": "firmado nas mãos",
+      "characterId": "salomao",
+      "question": "Por que pedir Abisague era tão grave?",
+      "characterAnswer": "Abisague tinha cuidado do meu pai na velhice. Pedir uma mulher da casa do rei era reivindicar o direito ao trono. Adonias já tinha tentado uma vez. Eu não podia deixar o reino dividido logo no começo.",
+      "appNote": "Davi reinou 7 anos em Hebrom e 33 em Jerusalém (1 Rs 2.11). Joabe é morto agarrado ao altar e Abiatar é afastado, cumprindo o juízo contra a casa de Eli (1 Sm 2.31–35; 1 Rs 2.27).",
+      "ref": "1 Rs 2.22–25, 46 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_02",
+      "title": "Seja Forte e Mostre que É Homem",
+      "ref": "1 Rs 2.1–46",
+      "state": "playable",
+      "description": "No leito de morte, Davi encarrega Salomão de guardar a Lei e acertar contas com Joabe e Simei. Davi morre após 40 anos de reinado. Adonias pede Abisague e é executado; Abiatar é exilado em Anatote; Joabe é morto junto ao altar; Simei quebra o juramento e morre.",
+      "avatars": [
+        "davi",
+        "salomao",
+        "benaia",
+        "joabe",
+        "simei",
+        "adonias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_02": [
+      {
+        "id": "st-1rs02-1",
+        "characterId": "salomao",
+        "time": "Palácio de Jerusalém · Morte de Davi",
+        "image": "assets/media/1rs_02/1rs02_trono_firmado_post.jpg",
+        "mediaHint": "O rei Davi idoso no leito, segurando a mão do jovem Salomão ajoelhado ao seu lado, num quarto do palácio iluminado por lâmpadas.",
+        "ref": "1 Rs 2.1–46 · ONBV",
+        "caption": "Meu pai me chamou antes de morrer: eu vou pelo caminho de todos os homens. Seja forte e mostre que é homem. Guarde os mandamentos do Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_02": [
+      {
+        "id": "post-1rs02-trono-firmado",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Palácio de Jerusalém · Morte de Davi",
+        "ref": "1 Rs 2.1–46 · ONBV",
+        "badge": "1 Reis 2 · Jerusalém · O Trono de Davi Firmado",
+        "image": "assets/media/1rs_02/1rs02_trono_firmado_post.jpg",
+        "mediaHint": "O rei Davi idoso no leito, segurando a mão do jovem Salomão ajoelhado ao seu lado, num quarto do palácio iluminado por lâmpadas.",
+        "featuredCharacters": [
+          "salomao",
+          "davi",
+          "benaia"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": ", meu pai, descansou depois de quarenta anos de reinado. Ele me deixou a Lei do Senhor e contas antigas para acertar. Adonias pediu Abisague, e entendi que ele ainda queria o trono. Mandei "
+          },
+          {
+            "type": "mention",
+            "characterId": "benaia",
+            "value": "@benaia.guarda"
+          },
+          {
+            "type": "text",
+            "value": " cumprir as ordens. O reino ficou "
+          },
+          {
+            "type": "term",
+            "key": "firmadoNasMaos",
+            "value": "firmado nas mãos"
+          },
+          {
+            "type": "text",
+            "value": " de Salomão."
+          }
+        ],
+        "verse": {
+          "id": "1rs-02-1-46",
+          "ref": "1 Reis 2.1–46",
+          "book": "1rs",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 46,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.2.NVI"
+        },
+        "contextNote": "As últimas instruções de Davi (1 Rs 2.2–9) misturam fidelidade à Lei e acerto de contas político, mostrando um rei realista no fim da vida.",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Últimas palavras",
+            "text": "Guarde os mandamentos do Senhor, como está escrito na Lei de Moisés, para que você prospere em tudo o que fizer."
+          },
+          {
+            "characterId": "benaia",
+            "role": "Chefe do exército",
+            "text": "Cumpri a ordem do rei. Agora eu comando o exército no lugar de Joabe."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs02-1",
+      "eraId": "1rs_02",
+      "seriesTitle": "1 Reis · O Reino de Salomão",
+      "nextLabel": "Ir para 1 Rs 3",
+      "nextReelId": "reel-1rs03-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/1rs_02/videos/1rs02_trono_firmado_reel.mp4",
+      "posterAsset": "assets/media/1rs_02/1rs02_trono_firmado_post.jpg",
+      "mediaHint": "O rei Davi idoso no leito, segurando a mão do jovem Salomão ajoelhado ao seu lado, num quarto do palácio iluminado por lâmpadas.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Meu pai foi pelo caminho de todos os homens. Agora o trono de Davi é meu.",
+      "subtitle": "“Espero que você seja um sucessor forte e merecedor de toda a confiança.” — 1 Rs 2.2",
+      "ref": "1 Rs 2.1–46 · ONBV",
+      "comments": []
+    }
+  ]
+}

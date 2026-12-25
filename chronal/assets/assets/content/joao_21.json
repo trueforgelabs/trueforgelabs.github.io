@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "joao21": {
+      "word": "O Senhor conhece todas as coisas",
+      "characterId": "pedro",
+      "question": "Por que três perguntas?",
+      "characterAnswer": "Eu fiquei triste com a terceira. Mas eram três negações, e ele me deu três chances de dizer que o amava. Cada resposta veio com uma missão: cuidar das ovelhas dele.",
+      "appNote": "O discípulo a quem Jesus amava diz que é testemunha destes acontecimentos e os registrou (21.24).",
+      "ref": "Jo 21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_21",
+      "title": "Você Me Ama?",
+      "ref": "Jo 21.1–25",
+      "state": "playable",
+      "description": "Junto ao mar da Galileia, Pedro e outros discípulos pescam a noite inteira e não pegam nada. De manhã, um homem na praia manda lançar a rede do lado direito, e ela se enche com 153 peixes grandes. O discípulo amado diz: é o Senhor! Pedro salta na água. Na praia há fogo, peixe e pão. Depois da refeição, Jesus pergunta três vezes a Pedro se ele o ama e diz: pastoreie as minhas ovelhas. Siga-me.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "joao_apostolo",
+        "tome",
+        "natanael"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_21": [
+      {
+        "id": "st-joao21-1",
+        "characterId": "pedro",
+        "time": "Na Praia ao Amanhecer",
+        "image": "assets/media/joao_21/joao21_joao_21_post.jpg",
+        "mediaHint": "Uma fogueira de brasas com peixes assando na areia ao amanhecer, um barco encostado e um pescador molhado chegando da água.",
+        "ref": "Jo 21.1–25 · ONBV",
+        "caption": "Eu ouvi a mesma pergunta três vezes."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_21": [
+      {
+        "id": "post-joao21-joao-21",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Na Praia ao Amanhecer",
+        "ref": "Jo 21.1–25 · ONBV",
+        "badge": "João 21 · Mar da Galileia · A Fogueira na Praia",
+        "image": "assets/media/joao_21/joao21_joao_21_post.jpg",
+        "mediaHint": "Uma fogueira de brasas com peixes assando na areia ao amanhecer, um barco encostado e um pescador molhado chegando da água.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu o neguei três vezes perto de uma fogueira. Perto de outra fogueira, ele me perguntou três vezes se eu o amava. Na terceira, eu disse: "
+          },
+          {
+            "type": "term",
+            "key": "joao21",
+            "value": "O Senhor conhece todas as coisas"
+          }
+        ],
+        "verse": {
+          "id": "joao-21-1-25",
+          "ref": "João 21.1–25",
+          "book": "joao",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.21.NVI"
+        },
+        "contextNote": "A rede com 153 peixes grandes não rebentou (21.11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao21-1",
+      "eraId": "joao_21",
+      "seriesTitle": "João · A Cruz e o Jardim",
+      "nextLabel": "Voltar a Jo 1",
+      "nextReelId": "reel-joao01-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/joao_21/videos/joao21_joao_21_reel.mp4",
+      "posterAsset": "assets/media/joao_21/joao21_joao_21_post.jpg",
+      "mediaHint": "Uma fogueira de brasas com peixes assando na areia ao amanhecer, um barco encostado e um pescador molhado chegando da água.",
+      "durationLabel": "0:35",
+      "likes": 951,
+      "caption": "Eu ouvi: Então pastoreie as minhas ovelhas.",
+      "subtitle": "“Siga-me” — Jo 21.19",
+      "ref": "Jo 21.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

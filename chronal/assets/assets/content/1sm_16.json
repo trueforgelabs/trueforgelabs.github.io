@@ -1,0 +1,155 @@
+{
+  "characters": {
+    "jesse": {
+      "id": "jesse",
+      "name": "Jessé",
+      "handle": "@jesse.belem",
+      "avatar": "assets/characters/jesse/avatar.jpg",
+      "sheetAsset": "assets/characters/jesse/sheet.jpg",
+      "status": "Pai de oito filhos em Belém",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1sm_16",
+      "bio": "Belemita, filho de Obede e neto de Boaz e Rute. Quando Samuel veio a Belém, apresentei sete dos meus filhos. Nem me lembrei do caçula, que estava cuidando das ovelhas.",
+      "lineage": "Tribo de Judá · Filho de Obede"
+    },
+    "davi": {
+      "id": "davi",
+      "name": "Davi",
+      "handle": "@davi.belem",
+      "avatar": "assets/characters/davi/avatar.jpg",
+      "sheetAsset": "assets/characters/davi/sheet.jpg",
+      "status": "Ungido em Belém, fugitivo no deserto",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1sm_16",
+      "bio": "Caçula de Jessé, pastor ruivo de Belém. Toquei harpa para o rei Saul, venci Golias em nome do Senhor dos Exércitos e fugi pelas cavernas do deserto sem jamais erguer a mão contra o ungido do Senhor.",
+      "lineage": "Tribo de Judá · Filho de Jessé"
+    }
+  },
+  "terms": {
+    "oSenhorVeOCoracao": {
+      "word": "o Senhor examina os pensamentos e as intenções do coração",
+      "characterId": "samuel",
+      "question": "Se Saul também foi escolhido por Deus, por que a aparência importava menos agora?",
+      "characterAnswer": "Porque eu mesmo quase errei outra vez! Vi Eliabe e pensei que a altura bastava, como pensamos com Saul. O Senhor me ensinou ali, em Belém, que Ele olha por dentro. O menor da casa, esquecido no pasto, era o rei.",
+      "appNote": "Davi é o oitavo filho de Jessé (1 Sm 16.10–11; 17.12). A partir da unção, 'o Espírito do Senhor apoderou-se de Davi' enquanto 'se retirou de Saul' (16.13–14).",
+      "ref": "1 Sm 16.7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_16",
+      "title": "O Senhor Vê o Coração",
+      "ref": "1 Sm 16.1–23",
+      "state": "playable",
+      "description": "Deus envia Samuel a Belém, à casa de Jessé. Sete filhos passam diante do profeta, mas nenhum é o escolhido. Chamam o caçula, que cuidava das ovelhas: Davi é ungido, e o Espírito do Senhor vem sobre ele. Depois, Davi toca harpa para acalmar Saul.",
+      "avatars": [
+        "samuel",
+        "jesse",
+        "davi",
+        "saul"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_16": [
+      {
+        "id": "st-1sm16-1",
+        "characterId": "samuel",
+        "time": "Belém · Casa de Jessé",
+        "image": "assets/media/1sm_16/1sm16_uncao_davi_post.jpg",
+        "mediaHint": "Samuel derramando óleo de um chifre sobre a cabeça do jovem Davi, ruivo, de túnica de pastor, enquanto Jessé e sete irmãos mais velhos observam surpresos.",
+        "ref": "1 Sm 16.1–23 · ONBV",
+        "caption": "Quando vi Eliabe, alto e bonito, pensei: com certeza é este o ungido do Senhor. Mas Deus me corrigiu: o homem vê a aparência, eu vejo o coração."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_16": [
+      {
+        "id": "post-1sm16-uncao-davi",
+        "type": "image",
+        "characterId": "samuel",
+        "time": "Belém · Casa de Jessé",
+        "ref": "1 Sm 16.1–23 · ONBV",
+        "badge": "1 Samuel 16 · Belém · A Unção do Pastor",
+        "image": "assets/media/1sm_16/1sm16_uncao_davi_post.jpg",
+        "mediaHint": "Samuel derramando óleo de um chifre sobre a cabeça do jovem Davi, ruivo, de túnica de pastor, enquanto Jessé e sete irmãos mais velhos observam surpresos.",
+        "featuredCharacters": [
+          "samuel",
+          "jesse",
+          "davi"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "jesse",
+            "value": "@jesse.belem"
+          },
+          {
+            "type": "text",
+            "value": " me apresentou sete filhos. Nenhum era o escolhido. Perguntei: são só esses? Faltava o caçula, que estava com as ovelhas. Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " entrou, ruivo e de olhos vivos, o Senhor disse: é este! Derramei o óleo sobre ele, porque "
+          },
+          {
+            "type": "term",
+            "key": "oSenhorVeOCoracao",
+            "value": "o Senhor examina os pensamentos e as intenções do coração"
+          }
+        ],
+        "verse": {
+          "id": "1sm-16-1-23",
+          "ref": "1 Samuel 16.1–23",
+          "book": "1sm",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.16.NVI"
+        },
+        "contextNote": "Saul é perturbado por um espírito maligno, e Davi entra no palácio como harpista e escudeiro do rei (1 Sm 16.14–23), sem que Saul saiba da unção.",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Pastor de Belém",
+            "text": "Eu estava cuidando das ovelhas quando me chamaram correndo. Voltei com cheiro de campo e saí com óleo na cabeça."
+          },
+          {
+            "characterId": "jesse",
+            "role": "Pai de Davi",
+            "text": "Nem me lembrei de chamar o meu caçula. O Senhor lembrou."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm16-1",
+      "eraId": "1sm_16",
+      "seriesTitle": "1 Samuel · Davi, Golias e Jônatas",
+      "nextLabel": "Ir para 1 Sm 17",
+      "nextReelId": "reel-1sm17-1",
+      "characterId": "samuel",
+      "videoAsset": "assets/media/1sm_16/videos/1sm16_uncao_davi_reel.mp4",
+      "posterAsset": "assets/media/1sm_16/1sm16_uncao_davi_post.jpg",
+      "mediaHint": "Samuel derramando óleo de um chifre sobre a cabeça do jovem Davi, ruivo, de túnica de pastor, enquanto Jessé e sete irmãos mais velhos observam surpresos.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "O homem vê a aparência; o Senhor vê o coração. O caçula esquecido no pasto era o rei.",
+      "subtitle": "“o homem vê a aparência exterior, mas o Senhor examina os pensamentos e as intenções do coração” — 1 Sm 16.7",
+      "ref": "1 Sm 16.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

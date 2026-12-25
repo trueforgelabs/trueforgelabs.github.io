@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "eleAtendeu": {
+      "word": "ele atendeu à nossa oração",
+      "characterId": "esdras",
+      "question": "Não teria sido mais prudente pedir escolta ao rei?",
+      "characterAnswer": "Talvez. Mas eu tinha falado ao rei sobre a mão protetora do meu Deus. Pedir soldados seria desmentir o que anunciei. Escolhi jejuar e confiar, e chegamos a Jerusalém sem ataques pelo caminho.",
+      "appNote": "Treze anos depois, Neemias aceita a escolta oferecida pelo rei (Ne 2.9). As duas atitudes mostram fé em contextos diferentes.",
+      "ref": "Ed 8.21–23 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ed_08",
+      "title": "Jejum junto ao Canal de Aava",
+      "ref": "Ed 8.1–36",
+      "state": "playable",
+      "description": "Esdras reúne os que vão voltar junto ao canal de Aava e percebe que não há levitas; manda buscá-los, e Deus envia Serebias e outros. Envergonhado de pedir escolta ao rei, proclama um jejum pedindo proteção. Entrega o ouro e a prata a doze sacerdotes. A viagem é segura, e eles oferecem sacrifícios em Jerusalém.",
+      "avatars": [
+        "esdras"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ed_08": [
+      {
+        "id": "st-ed08-1",
+        "characterId": "esdras",
+        "time": "Canal de Aava · Antes da Viagem",
+        "image": "assets/media/ed_08/ed08_jejum_em_aava_post.jpg",
+        "mediaHint": "Esdras e uma multidão de exilados prostrados em jejum à beira do canal de Aava, ao amanhecer, com sacos de ouro e prata guardados por doze sacerdotes.",
+        "ref": "Ed 8.1–36 · ONBV",
+        "caption": "Acampamos três dias junto ao canal de Aava. Examinei as listas e percebi: nenhum levita veio conosco."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ed_08": [
+      {
+        "id": "post-ed08-jejum-em-aava",
+        "type": "image",
+        "characterId": "esdras",
+        "time": "Canal de Aava · Antes da Viagem",
+        "ref": "Ed 8.1–36 · ONBV",
+        "badge": "Esdras 8 · Aava · Sem Escolta, com Oração",
+        "image": "assets/media/ed_08/ed08_jejum_em_aava_post.jpg",
+        "mediaHint": "Esdras e uma multidão de exilados prostrados em jejum à beira do canal de Aava, ao amanhecer, com sacos de ouro e prata guardados por doze sacerdotes.",
+        "featuredCharacters": [
+          "esdras"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Tive vergonha de pedir soldados ao rei, porque eu mesmo tinha dito a ele que a mão do nosso Deus protege os que o buscam. Então proclamei um jejum junto ao canal de Aava. Pedimos a Deus uma boa viagem para nós, nossos filhos e nossos bens, e "
+          },
+          {
+            "type": "term",
+            "key": "eleAtendeu",
+            "value": "ele atendeu à nossa oração"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ed-08-1-36",
+          "ref": "Esdras 8.1–36",
+          "book": "ed",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZR.8.NVI"
+        },
+        "contextNote": "O grupo leva toneladas de ouro e prata, pesadas na partida e de novo na chegada ao templo (Ed 8.24–34).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ed08-1",
+      "eraId": "ed_08",
+      "seriesTitle": "Esdras · O Escriba",
+      "nextLabel": "Ir para Ed 9",
+      "nextReelId": "reel-ed09-1",
+      "characterId": "esdras",
+      "videoAsset": "assets/media/ed_08/videos/ed08_jejum_em_aava_reel.mp4",
+      "posterAsset": "assets/media/ed_08/ed08_jejum_em_aava_post.jpg",
+      "mediaHint": "Esdras e uma multidão de exilados prostrados em jejum à beira do canal de Aava, ao amanhecer, com sacos de ouro e prata guardados por doze sacerdotes.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Tive vergonha de pedir soldados. Jejuamos, e Deus nos protegeu no caminho.",
+      "subtitle": "“ele atendeu à nossa oração” — Ed 8.23",
+      "ref": "Ed 8.1–36 · ONBV",
+      "comments": []
+    }
+  ]
+}

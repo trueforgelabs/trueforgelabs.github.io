@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "diarioEtapas": {
+      "word": "quarenta e duas etapas desde Ramessés até o Jordão",
+      "characterId": "moises",
+      "question": "Por que o Senhor pediu para você anotar o nome de cada lugar onde acamparam durante quarenta anos?",
+      "characterAnswer": "Para que os nossos filhos nunca se esqueçam da fidelidade de Deus em cada passo! Alguns nomes trazem lágrimas, outros trazem milagres — do Mar Vermelho e das doze fontes de Elim até o Sinai, o Monte Hor e estas campinas de Moabe. Escrever a estrada inteira prova que, mesmo quando erramos o rumo, o Senhor nunca soltou a nossa mão!",
+      "appNote": "Números 33.2 é um dos registros explícitos da escrita de Moisés no deserto (“Moisés escreveu os pontos de partida segundo a ordem do Senhor”), encerrando com o alerta para remover todos os ídolos de Canaã ao entrar na terra (v. 50–56).",
+      "ref": "Nm 33.1–56 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_33",
+      "title": "O Diário das Quarenta e Duas Etapas no Deserto",
+      "ref": "Nm 33.1–56",
+      "state": "playable",
+      "description": "Por ordem do Senhor, Moisés escreve o registro completo de cada parada desde a madrugada da saída de Ramessés até as margens do Jordão — memória viva de que Deus não perdeu o seu povo em nenhuma etapa do caminho.",
+      "avatars": [
+        "moises",
+        "calebe",
+        "josue",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_33": [
+      {
+        "id": "st-nm33-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Memória da Estrada",
+        "image": "assets/media/nm_33/nm33_diario_etapas_post.jpg",
+        "mediaHint": "Moisés sentado à entrada de sua tenda à luz de lamparina escrevendo em um pergaminho o mapa das quarenta e duas etapas desde o Egito até o Jordão.",
+        "ref": "Nm 33.1–49 · ONBV",
+        "caption": "De Ramessés a Elim, do Sinai ao Monte Hor e até as margens do Jordão — escrevi cada parada para que nunca esqueçamos quem nos carregou até aqui!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_33": [
+      {
+        "id": "post-nm33-quarenta-duas-etapas",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Diário de Bordo",
+        "ref": "Nm 33.1–56 · ONBV",
+        "badge": "Números 33 · Capítulo completo · Memória da fidelidade",
+        "image": "assets/media/nm_33/nm33_diario_etapas_post.jpg",
+        "mediaHint": "Pergaminho ilustrado aberto diante de Moisés sob o entardecer em Moabe evocando em cenas suaves o Mar Vermelho, as palmeiras de Elim, o Monte Sinai e o rio Jordão.",
+        "featuredCharacters": [
+          "moises",
+          "calebe",
+          "josue"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A pedido do próprio Senhor, registrei hoje por escrito todas as "
+          },
+          {
+            "type": "term",
+            "key": "diarioEtapas",
+            "value": "quarenta e duas etapas desde Ramessés até o Jordão"
+          },
+          {
+            "type": "text",
+            "value": ": saímos à vista de todo o Egito no dia seguinte à Páscoa, atravessamos o mar a pé enxuto, descansamos nas setenta palmeiras de Elim, ouvimos Deus no Sinai e chegamos enfim diante de Jericó! E recebi o alerta solene para a entrada em Canaã: não façam aliança com os ídolos da terra, mas repartam a herança em justiça!"
+          }
+        ],
+        "verse": {
+          "id": "nm-33-1-56",
+          "ref": "Números 33.1–56",
+          "book": "nm",
+          "chapter": 33,
+          "fromVerse": 1,
+          "toVerse": 56,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.33.NVI"
+        },
+        "contextNote": "O número 42 (quarenta e duas etapas) simboliza completude da travessia — exatamente o mesmo número de gerações usado depois por Mateus na genealogia de Jesus (Mt 1.17).",
+        "comments": [
+          {
+            "characterId": "calebe",
+            "role": "Tribo de Judá",
+            "text": "Ler cada um desses nomes faz passar um filme diante dos olhos: cada deserto que parecia o fim foi só mais um palco da fidelidade de Deus!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm33-1",
+      "eraId": "nm_33",
+      "seriesTitle": "Números 33 · Quarenta e Duas Etapas de Graça",
+      "nextLabel": "Próximo: As Fronteiras da Terra Prometida",
+      "nextReelId": "reel-nm34-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/nm_33/videos/nm33_etapas_reel.mp4",
+      "posterAsset": "assets/media/nm_33/nm33_diario_etapas_post.jpg",
+      "mediaHint": "Rota luminosa percorrendo um mapa antigo ilustrado do Egito, Mar Vermelho, Sinai e deserto até o vale verde do Jordão.",
+      "durationLabel": "0:32",
+      "likes": 738,
+      "caption": "Anotei cada acampamento dos últimos quarenta anos: entre vitórias e lágrimas, em nenhuma única etapa o Senhor nos abandonou.",
+      "subtitle": "“Por ordem do Senhor, Moisés registrou as etapas da sua jornada.” — Nm 33.2",
+      "ref": "Nm 33.1–56 · ONBV",
+      "comments": []
+    }
+  ]
+}

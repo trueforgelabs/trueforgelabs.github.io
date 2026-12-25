@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "marcos6": {
+      "word": "Deem-lhes vocês algo para comer",
+      "characterId": "pedro",
+      "question": "Como cinco pães bastaram?",
+      "characterAnswer": "Eu não sei explicar. Eu só sei que ele deu graças, partiu os pães, e eles não acabavam nas minhas mãos. No fim, recolhemos doze cestos.",
+      "appNote": "Herodes, aqui, é Herodes Antipas, que governava a Galileia. A grama verde (6.39) indica a primavera, perto da Páscoa.",
+      "ref": "Mc 6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_06",
+      "title": "Cinco Pães e Dois Peixes",
+      "ref": "Mc 6.1–56",
+      "state": "playable",
+      "description": "Em Nazaré, o povo se escandaliza: não é este o carpinteiro, o filho de Maria? Jesus envia os doze de dois em dois. O rei Herodes manda decapitar João Batista na prisão, a pedido da filha de Herodias. Jesus tem compaixão da multidão, ovelhas sem pastor, e alimenta cinco mil homens com cinco pães e dois peixes. De madrugada, anda sobre o mar até os discípulos.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "joao_batista",
+        "maria_mae"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_06": [
+      {
+        "id": "st-mc06-1",
+        "characterId": "pedro",
+        "time": "Num Lugar Deserto",
+        "image": "assets/media/mc_06/mc06_marcos_6_post.jpg",
+        "mediaHint": "Uma multidão sentada em grupos sobre a grama verde, enquanto discípulos passam com cestos de pão e peixe.",
+        "ref": "Mc 6.1–56 · ONBV",
+        "caption": "Eu distribuí pão que não acabava."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_06": [
+      {
+        "id": "post-mc06-marcos-6",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Num Lugar Deserto",
+        "ref": "Mc 6.1–56 · ONBV",
+        "badge": "Marcos 6 · Galileia · Ovelhas sem Pastor",
+        "image": "assets/media/mc_06/mc06_marcos_6_post.jpg",
+        "mediaHint": "Uma multidão sentada em grupos sobre a grama verde, enquanto discípulos passam com cestos de pão e peixe.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nós queríamos mandar o povo embora. Ele disse: "
+          },
+          {
+            "type": "term",
+            "key": "marcos6",
+            "value": "Deem-lhes vocês algo para comer"
+          },
+          {
+            "type": "text",
+            "value": " Nós só tínhamos cinco pães e dois peixes."
+          }
+        ],
+        "verse": {
+          "id": "mc-06-1-56",
+          "ref": "Marcos 6.1–56",
+          "book": "mc",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 56,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.6.NVI"
+        },
+        "contextNote": "6.34 mostra a compaixão de Jesus pela multidão sem pastor.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc06-1",
+      "eraId": "mc_06",
+      "seriesTitle": "Marcos · O Servo na Galileia",
+      "nextLabel": "Ir para Mc 7",
+      "nextReelId": "reel-mc07-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mc_06/videos/mc06_marcos_6_reel.mp4",
+      "posterAsset": "assets/media/mc_06/mc06_marcos_6_post.jpg",
+      "mediaHint": "Uma multidão sentada em grupos sobre a grama verde, enquanto discípulos passam com cestos de pão e peixe.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Eu vi cinco pães alimentarem cinco mil.",
+      "subtitle": "“teve compaixão deles, porque eram como ovelhas sem pastor” — Mc 6.34",
+      "ref": "Mc 6.1–56 · ONBV",
+      "comments": []
+    }
+  ]
+}

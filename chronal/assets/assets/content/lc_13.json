@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "mulher_encurvada": {
+      "id": "mulher_encurvada",
+      "name": "Mulher encurvada",
+      "handle": "@mulher.que.se.endireitou",
+      "avatar": "assets/characters/mulher_encurvada/avatar.jpg",
+      "sheetAsset": "assets/characters/mulher_encurvada/sheet.jpg",
+      "status": "Livre depois de dezoito anos",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lc_13",
+      "bio": "Por dezoito anos andei encurvada, sem conseguir me endireitar. Num sábado, na sinagoga, Jesus me chamou, pôs as mãos sobre mim, e eu me levantei louvando a Deus.",
+      "lineage": "Sinagoga da Galileia"
+    }
+  },
+  "terms": {
+    "lucas13": {
+      "word": "Mulher, você está curada da sua doença!",
+      "characterId": "mulher_encurvada",
+      "question": "Por que o dirigente da sinagoga ficou indignado?",
+      "characterAnswer": "Porque era sábado. Ele disse ao povo para vir buscar cura nos outros seis dias. Jesus lembrou que eles soltavam o boi no sábado para dar água. Eu valia mais do que um boi.",
+      "appNote": "A torre de Siloé ficava em Jerusalém; Jesus usa a sua queda para chamar todos ao arrependimento (13.4–5).",
+      "ref": "Lc 13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_13",
+      "title": "Mulher, Você Está Curada",
+      "ref": "Lc 13.1–35",
+      "state": "playable",
+      "description": "Jesus fala dos galileus mortos por Pilatos e da torre de Siloé: todos precisam se arrepender. Conta da figueira que recebe mais um ano. Num sábado, na sinagoga, cura uma mulher que andava encurvada havia dezoito anos, e o dirigente da sinagoga fica indignado. Ele compara o Reino ao grão de mostarda e ao fermento, fala da porta estreita e lamenta por Jerusalém.",
+      "avatars": [
+        "mulher_encurvada",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_13": [
+      {
+        "id": "st-lc13-1",
+        "characterId": "mulher_encurvada",
+        "time": "Na Sinagoga num Sábado",
+        "image": "assets/media/lc_13/lc13_lucas_13_post.jpg",
+        "mediaHint": "Uma mulher idosa endireitando as costas pela primeira vez em anos no meio da sinagoga, com as mãos erguidas.",
+        "ref": "Lc 13.1–35 · ONBV",
+        "caption": "Eu olhei para o céu depois de dezoito anos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_13": [
+      {
+        "id": "post-lc13-lucas-13",
+        "type": "image",
+        "characterId": "mulher_encurvada",
+        "time": "Na Sinagoga num Sábado",
+        "ref": "Lc 13.1–35 · ONBV",
+        "badge": "Lucas 13 · Sinagoga · Dezoito Anos",
+        "image": "assets/media/lc_13/lc13_lucas_13_post.jpg",
+        "mediaHint": "Uma mulher idosa endireitando as costas pela primeira vez em anos no meio da sinagoga, com as mãos erguidas.",
+        "featuredCharacters": [
+          "mulher_encurvada"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu andava encurvada havia 18 anos. Ele me chamou e disse: "
+          },
+          {
+            "type": "term",
+            "key": "lucas13",
+            "value": "Mulher, você está curada da sua doença!"
+          },
+          {
+            "type": "text",
+            "value": " Ele pôs as mãos sobre mim, e eu me endireitei."
+          }
+        ],
+        "verse": {
+          "id": "lc-13-1-35",
+          "ref": "Lucas 13.1–35",
+          "book": "lc",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.13.NVI"
+        },
+        "contextNote": "No fim, Jesus lamenta por Jerusalém: quantas vezes quis ajuntar os seus filhos como uma galinha protege a sua ninhada (13.34).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc13-1",
+      "eraId": "lc_13",
+      "seriesTitle": "Lucas · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Lc 14",
+      "nextReelId": "reel-lc14-1",
+      "characterId": "mulher_encurvada",
+      "videoAsset": "assets/media/lc_13/videos/lc13_lucas_13_reel.mp4",
+      "posterAsset": "assets/media/lc_13/lc13_lucas_13_post.jpg",
+      "mediaHint": "Uma mulher idosa endireitando as costas pela primeira vez em anos no meio da sinagoga, com as mãos erguidas.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Eu me endireitei e comecei a louvar a Deus.",
+      "subtitle": "“os últimos serão os primeiros, e os primeiros serão os últimos” — Lc 13.30",
+      "ref": "Lc 13.1–35 · ONBV",
+      "comments": []
+    }
+  ]
+}

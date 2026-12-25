@@ -1,0 +1,119 @@
+{
+  "characters": {},
+  "terms": {
+    "cincoMilObjetos": {
+      "word": "Cinco mil e quatrocentos objetos de ouro e de prata",
+      "characterId": "ciro",
+      "question": "Por que devolver os utensílios do templo?",
+      "characterAnswer": "Porque eles pertenciam ao Deus de Jerusalém. Um templo reconstruído precisava dos seus utensílios. Devolvê-los era reconhecer que eu não era dono do que tinha sido tirado da casa dele.",
+      "appNote": "Esdras começa com as mesmas palavras que encerram 2 Crônicas (2 Cr 36.22–23). Os setenta anos anunciados por Jeremias se cumprem (Jr 25.11–12; 29.10).",
+      "ref": "Ed 1.7–11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ed_01",
+      "title": "O Decreto de Ciro",
+      "ref": "Ed 1.1–11",
+      "state": "playable",
+      "description": "No primeiro ano de Ciro, rei da Pérsia, o Senhor desperta o seu coração, e ele proclama que o povo do Senhor volte a Jerusalém para reconstruir o templo. Os vizinhos ajudam com prata, ouro e animais. Ciro devolve os utensílios do templo levados por Nabucodonosor, que são entregues a Sesbazar.",
+      "avatars": [
+        "ciro",
+        "jeremias",
+        "nabucodonosor"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ed_01": [
+      {
+        "id": "st-ed01-1",
+        "characterId": "ciro",
+        "time": "Palácio da Pérsia · Primeiro Ano de Ciro",
+        "image": "assets/media/ed_01/ed01_decreto_de_ciro_post.jpg",
+        "mediaHint": "O rei Ciro da Pérsia diante de mesas com utensílios de ouro e prata do templo de Jerusalém, entregando-os a um líder judeu enquanto escribas contam cada peça.",
+        "ref": "Ed 1.1–11 · ONBV",
+        "caption": "Mandei proclamar por todo o meu reino, por escrito: quem pertence ao povo do Senhor, suba a Jerusalém e reconstrua o templo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ed_01": [
+      {
+        "id": "post-ed01-decreto-de-ciro",
+        "type": "image",
+        "characterId": "ciro",
+        "time": "Palácio da Pérsia · Primeiro Ano de Ciro",
+        "ref": "Ed 1.1–11 · ONBV",
+        "badge": "Esdras 1 · Pérsia · O Caminho de Volta",
+        "image": "assets/media/ed_01/ed01_decreto_de_ciro_post.jpg",
+        "mediaHint": "O rei Ciro da Pérsia diante de mesas com utensílios de ouro e prata do templo de Jerusalém, entregando-os a um líder judeu enquanto escribas contam cada peça.",
+        "featuredCharacters": [
+          "ciro"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor, o Deus dos céus, me deu todos os reinos e me mandou construir um templo em Jerusalém. Quem pertence ao povo dele, vá! Mandei tirar do templo dos meus deuses os utensílios de ouro que "
+          },
+          {
+            "type": "mention",
+            "characterId": "nabucodonosor",
+            "value": "@nabucodonosor.babilonia"
+          },
+          {
+            "type": "text",
+            "value": " levou. "
+          },
+          {
+            "type": "term",
+            "key": "cincoMilObjetos",
+            "value": "Cinco mil e quatrocentos objetos de ouro e de prata"
+          },
+          {
+            "type": "text",
+            "value": " voltaram para Jerusalém."
+          }
+        ],
+        "verse": {
+          "id": "ed-01-1-11",
+          "ref": "Esdras 1.1–11",
+          "book": "ed",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZR.1.NVI"
+        },
+        "contextNote": "O Senhor despertou também o coração dos chefes de Judá e Benjamim, dos sacerdotes e levitas, para subirem e reconstruírem o templo (Ed 1.5).",
+        "comments": [
+          {
+            "characterId": "jeremias",
+            "role": "Profeta do Senhor",
+            "text": "Setenta anos, como o Senhor disse. Nem um dia a mais."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ed01-1",
+      "eraId": "ed_01",
+      "seriesTitle": "Esdras · A Volta",
+      "nextLabel": "Ir para Ed 2",
+      "nextReelId": "reel-ed02-1",
+      "characterId": "ciro",
+      "videoAsset": "assets/media/ed_01/videos/ed01_decreto_de_ciro_reel.mp4",
+      "posterAsset": "assets/media/ed_01/ed01_decreto_de_ciro_post.jpg",
+      "mediaHint": "O rei Ciro da Pérsia diante de mesas com utensílios de ouro e prata do templo de Jerusalém, entregando-os a um líder judeu enquanto escribas contam cada peça.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Quem pertence ao povo do Senhor, suba a Jerusalém e reconstrua o templo!",
+      "subtitle": "“vá para Jerusalém de Judá para reconstruir esse templo do Senhor” — Ed 1.3",
+      "ref": "Ed 1.1–11 · ONBV",
+      "comments": []
+    }
+  ]
+}

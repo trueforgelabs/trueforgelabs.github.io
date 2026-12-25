@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo21": {
+      "word": "O rei se alegra com a sua força, ó Senhor!",
+      "characterId": "davi",
+      "question": "A quem pertence a vitória?",
+      "characterAnswer": "Ao Senhor. Eu era o rei, mas a força era dele. A coroa na minha cabeça só existia porque Deus me sustentava.",
+      "appNote": "A coroa de ouro (21.3) lembra a coroa tomada dos amonitas em Rabá (2 Sm 12.30). O Sl 21 responde ao pedido do Sl 20.",
+      "ref": "Sl 21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_21",
+      "title": "O Rei Se Alegra",
+      "ref": "Sl 21.1–13",
+      "state": "playable",
+      "description": "Depois da vitória, o povo celebra: o rei se alegra na força do Senhor. Deus lhe deu o desejo do coração, uma coroa de ouro e vida longa. Porque o rei confia no Senhor, não será abalado.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_21": [
+      {
+        "id": "st-sl21-1",
+        "characterId": "davi",
+        "time": "Depois da Vitória",
+        "image": "assets/media/sl_21/sl21_salmo_21_post.jpg",
+        "mediaHint": "O rei Davi recebendo uma coroa de ouro diante do povo em festa, com estandartes erguidos e música ao redor.",
+        "ref": "Sl 21.1–13 · ONBV",
+        "caption": "O Senhor me deu o que o meu coração desejava e não me negou o pedido dos meus lábios."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_21": [
+      {
+        "id": "post-sl21-salmo-21",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Depois da Vitória",
+        "ref": "Sl 21.1–13 · ONBV",
+        "badge": "Salmos 21 · Salmo de Davi · A Coroa de Ouro",
+        "image": "assets/media/sl_21/sl21_salmo_21_post.jpg",
+        "mediaHint": "O rei Davi recebendo uma coroa de ouro diante do povo em festa, com estandartes erguidos e música ao redor.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo21",
+            "value": "O rei se alegra com a sua força, ó Senhor!"
+          },
+          {
+            "type": "text",
+            "value": " Como é grande a minha alegria com as vitórias que ele dá! Ele pôs na minha cabeça uma coroa de ouro e me deu longa vida. Eu confio no Senhor e não serei abalado."
+          }
+        ],
+        "verse": {
+          "id": "sl-21-1-13",
+          "ref": "Salmos 21.1–13",
+          "book": "sl",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.21.NVI"
+        },
+        "contextNote": "O salmo termina com o povo cantando o poder do Senhor (Sl 21.13).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl21-1",
+      "eraId": "sl_21",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 22",
+      "nextReelId": "reel-sl22-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_21/videos/sl21_salmo_21_reel.mp4",
+      "posterAsset": "assets/media/sl_21/sl21_salmo_21_post.jpg",
+      "mediaHint": "O rei Davi recebendo uma coroa de ouro diante do povo em festa, com estandartes erguidos e música ao redor.",
+      "durationLabel": "0:35",
+      "likes": 951,
+      "caption": "A minha alegria não era a coroa. Era a força do Senhor.",
+      "subtitle": "“O rei se alegra com a sua força, ó Senhor!” — Sl 21.1",
+      "ref": "Sl 21.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

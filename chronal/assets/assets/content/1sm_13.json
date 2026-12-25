@@ -1,0 +1,144 @@
+{
+  "characters": {
+    "jonatas": {
+      "id": "jonatas",
+      "name": "Jônatas",
+      "handle": "@jonatas.principe",
+      "avatar": "assets/characters/jonatas/avatar.jpg",
+      "sheetAsset": "assets/characters/jonatas/sheet.jpg",
+      "status": "Amei Davi como a mim mesmo",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1sm_13",
+      "bio": "Filho mais velho do rei Saul. Escalei o penhasco de Micmás só com o meu escudeiro e entreguei a Davi minha capa, minha espada e meu arco. Fizemos uma aliança diante do Senhor que nada desfez.",
+      "lineage": "Tribo de Benjamim · Filho de Saul"
+    }
+  },
+  "terms": {
+    "homemSegundoCoracao": {
+      "word": "um homem segundo o seu coração",
+      "characterId": "saul",
+      "question": "O que Samuel quis dizer com 'um homem segundo o coração de Deus'?",
+      "characterAnswer": "Que o Senhor procura alguém que confie e obedeça, não alguém que se desespere ao ver o exército diminuindo. Eu olhei para os soldados fugindo; devia ter olhado para a ordem do Senhor e esperado.",
+      "appNote": "Os filisteus controlavam o trabalho com ferro: Israel precisava descer a eles até para afiar arados, e só Saul e Jônatas tinham espada ou lança (1 Sm 13.19–22).",
+      "ref": "1 Sm 13.13–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_13",
+      "title": "A Impaciência de Saul em Gilgal",
+      "ref": "1 Sm 13.1–23",
+      "state": "playable",
+      "description": "Jônatas ataca a guarnição filisteia de Geba, e os filisteus reúnem um exército imenso em Micmás. O povo se esconde em cavernas. Saul espera sete dias por Samuel em Gilgal e, impaciente, oferece ele mesmo o holocausto. Samuel chega e anuncia que o reino de Saul não continuará.",
+      "avatars": [
+        "saul",
+        "samuel",
+        "jonatas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_13": [
+      {
+        "id": "st-1sm13-1",
+        "characterId": "saul",
+        "time": "Gilgal · Sétimo Dia de Espera",
+        "image": "assets/media/1sm_13/1sm13_gilgal_impaciencia_post.jpg",
+        "mediaHint": "Saul de pé junto a um altar fumegante em Gilgal, com o acampamento esvaziando atrás dele, enquanto Samuel surge no alto da estrada com expressão severa.",
+        "ref": "1 Sm 13.1–23 · ONBV",
+        "caption": "O povo estava fugindo, os filisteus se reuniam em Micmás e Samuel não chegava. No sétimo dia, eu mesmo ofereci o holocausto. Assim que terminei, ele apareceu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_13": [
+      {
+        "id": "post-1sm13-gilgal-impaciencia",
+        "type": "image",
+        "characterId": "saul",
+        "time": "Gilgal · Sétimo Dia de Espera",
+        "ref": "1 Sm 13.1–23 · ONBV",
+        "badge": "1 Samuel 13 · Gilgal · Um Homem Segundo o Coração de Deus",
+        "image": "assets/media/1sm_13/1sm13_gilgal_impaciencia_post.jpg",
+        "mediaHint": "Saul de pé junto a um altar fumegante em Gilgal, com o acampamento esvaziando atrás dele, enquanto Samuel surge no alto da estrada com expressão severa.",
+        "featuredCharacters": [
+          "saul",
+          "samuel",
+          "jonatas"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu me senti obrigado a oferecer o sacrifício, porque o povo se espalhava e "
+          },
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": " não vinha. Mas ele me disse que eu agi como tolo e que o Senhor já procurou "
+          },
+          {
+            "type": "term",
+            "key": "homemSegundoCoracao",
+            "value": "um homem segundo o seu coração"
+          },
+          {
+            "type": "text",
+            "value": ". Enquanto isso, meu filho "
+          },
+          {
+            "type": "mention",
+            "characterId": "jonatas",
+            "value": "@jonatas.principe"
+          },
+          {
+            "type": "text",
+            "value": " ataca guarnições — e só nós dois temos espadas em todo o exército."
+          }
+        ],
+        "verse": {
+          "id": "1sm-13-1-23",
+          "ref": "1 Samuel 13.1–23",
+          "book": "1sm",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.13.NVI"
+        },
+        "contextNote": "Paulo cita 1 Sm 13.14 em Atos 13.22 ao apresentar Davi como 'homem segundo o coração de Deus'.",
+        "comments": [
+          {
+            "characterId": "jonatas",
+            "role": "Filho do rei",
+            "text": "Derrotei a guarnição filisteia de Geba. Agora o Senhor vai mostrar o que pode fazer!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm13-1",
+      "eraId": "1sm_13",
+      "seriesTitle": "1 Samuel · Saul, o Primeiro Rei",
+      "nextLabel": "Ir para 1 Sm 14",
+      "nextReelId": "reel-1sm14-1",
+      "characterId": "saul",
+      "videoAsset": "assets/media/1sm_13/videos/1sm13_gilgal_impaciencia_reel.mp4",
+      "posterAsset": "assets/media/1sm_13/1sm13_gilgal_impaciencia_post.jpg",
+      "mediaHint": "Saul de pé junto a um altar fumegante em Gilgal, com o acampamento esvaziando atrás dele, enquanto Samuel surge no alto da estrada com expressão severa.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Sete dias esperando. No último instante, eu não aguentei — e perdi o futuro do meu reino.",
+      "subtitle": "“O Senhor já encontrou um homem segundo o seu coração” — 1 Sm 13.14",
+      "ref": "1 Sm 13.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo111": {
+      "word": "Para ser sábios precisamos temer o Senhor",
+      "characterId": "criacao",
+      "question": "O que é temer o Senhor?",
+      "characterAnswer": "Não é ter pavor de Deus, mas reconhecer quem ele é e viver diante dele com reverência. Para o salmista, é o começo de toda sabedoria.",
+      "appNote": "Os Sl 111 e 112 são acrósticos gêmeos: 111 descreve o Senhor, e 112 descreve quem o teme. O versículo 10 ecoa Pv 1.7 e 9.10.",
+      "ref": "Sl 111 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_111",
+      "title": "O Princípio da Sabedoria",
+      "ref": "Sl 111.1–10",
+      "state": "playable",
+      "description": "Um louvor acróstico às obras do Senhor: são grandes, cheias de esplendor, lembradas para sempre. Ele dá alimento aos que o temem, lembra da aliança e enviou a redenção ao seu povo. O salmo termina dizendo que o temor do Senhor é o caminho da sabedoria.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_111": [
+      {
+        "id": "st-sl111-1",
+        "characterId": "criacao",
+        "time": "Na Assembleia dos Justos",
+        "image": "assets/media/sl_111/sl111_salmo_111_post.jpg",
+        "mediaHint": "Um homem louvando a Deus diante do povo reunido, com rolos da lei e imagens do maná e da terra prometida ao redor.",
+        "ref": "Sl 111.1–10 · ONBV",
+        "caption": "O salmista começa: Aleluia! Darei graças ao Senhor de todo o coração."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_111": [
+      {
+        "id": "post-sl111-salmo-111",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Na Assembleia dos Justos",
+        "ref": "Sl 111.1–10 · ONBV",
+        "badge": "Salmos 111 · Salmo · Obras Grandiosas",
+        "image": "assets/media/sl_111/sl111_salmo_111_post.jpg",
+        "mediaHint": "Um homem louvando a Deus diante do povo reunido, com rolos da lei e imagens do maná e da terra prometida ao redor.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 1207,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "As obras do Senhor são grandiosas e lembradas para sempre. Ele dá alimento aos que o temem e nunca esquece a sua aliança. Ele enviou a redenção ao seu povo. "
+          },
+          {
+            "type": "term",
+            "key": "salmo111",
+            "value": "Para ser sábios precisamos temer o Senhor"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "sl-111-1-10",
+          "ref": "Salmos 111.1–10",
+          "book": "sl",
+          "chapter": 111,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.111.NVI"
+        },
+        "contextNote": "O salmista louva a Deus diante do povo e dos que amam a Deus (Sl 111.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl111-1",
+      "eraId": "sl_111",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 112",
+      "nextReelId": "reel-sl112-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_111/videos/sl111_salmo_111_reel.mp4",
+      "posterAsset": "assets/media/sl_111/sl111_salmo_111_post.jpg",
+      "mediaHint": "Um homem louvando a Deus diante do povo reunido, com rolos da lei e imagens do maná e da terra prometida ao redor.",
+      "durationLabel": "0:37",
+      "likes": 1041,
+      "caption": "Para ser sábio, é preciso começar temendo o Senhor.",
+      "subtitle": "“Para ser sábios precisamos temer o Senhor” — Sl 111.10",
+      "ref": "Sl 111.1–10 · ONBV",
+      "comments": []
+    }
+  ]
+}

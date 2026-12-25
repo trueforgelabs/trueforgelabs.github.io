@@ -1,0 +1,157 @@
+{
+  "characters": {},
+  "terms": {
+    "coracaoDisposto": {
+      "word": "todos aqueles cujo coração os movia voluntariamente",
+      "characterId": "bezalel",
+      "question": "Qual o contraste entre as joias entregues em Êxodo 32 e as entregues em Êxodo 35?",
+      "characterAnswer": "Não faz muito tempo o povo entregou suas argolas de ouro movido pelo medo e pela impaciência para fazer um bezerro de ouro. Agora — perdoados e renovados — homens e mulheres trazem espontaneamente seus braceletes, anéis, tecidos fiados à mão e pedras preciosas movidos por pura gratidão!",
+      "appNote": "Repare no destaque especial dado às mulheres habilidosas em Êxodo 35.25–26: elas fiaram com as próprias mãos os fios de azul, púrpura, carmesim, linho fino e pelo de cabra!",
+      "ref": "Êx 35.20–29 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_35",
+      "title": "Ofertas do Coração · A Obra Começa",
+      "ref": "Êx 35.1–35",
+      "state": "playable",
+      "description": "Com a aliança restaurada, Israel responde com generosidade transbordante: homens, mulheres e líderes trazem ofertas voluntárias e talentos sob a liderança de Bezalel e Aoliabe.",
+      "avatars": [
+        "moises",
+        "bezalel",
+        "aoliabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_35": [
+      {
+        "id": "st-ex35-1",
+        "characterId": "bezalel",
+        "time": "Acampamento do Sinai · Ofertas alegres",
+        "image": "assets/media/ex_35/ex35_ofertas_voluntarias_post.jpg",
+        "mediaHint": "Oficina comunitária vibrante ao pé do Monte Sinai sob céu luminoso: famílias israelitas — homens, mulheres fiandeiras e líderes — trazendo alegremente joias de ouro, tecidos azuis e púrpura, madeira de acácia e pedras preciosas diante de Moisés, Bezalel e Aoliabe.",
+        "ref": "Êx 35.1–35 · ONBV",
+        "caption": "Depois de lembrar o sábado, Moisés apresentou o projeto — e todo o povo voltou com o coração transbordando de generosidade e disposição para trabalhar!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_35": [
+      {
+        "id": "post-ex35-sabado-ofertas",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Generosidade voluntária",
+        "ref": "Êx 35.1–29 · ONBV",
+        "badge": "Êxodo 35 · Parte 1/2 · Corações dispostos",
+        "image": "assets/media/ex_35/ex35_ofertas_voluntarias_post.jpg",
+        "mediaHint": "Assembleia alegre no acampamento do Sinai: mulheres tecendo linho fino e fios de púrpura e famílias depositando ofertas voluntárias de ouro, prata, bronze e madeira diante de Moisés.",
+        "featuredCharacters": [
+          "moises",
+          "bezalel",
+          "aoliabe"
+        ],
+        "likes": 864,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Reuni toda a congregação, lembrei antes de tudo o descanso do sábado e convidei "
+          },
+          {
+            "type": "term",
+            "key": "coracaoDisposto",
+            "value": "todos aqueles cujo coração os movia voluntariamente"
+          },
+          {
+            "type": "text",
+            "value": " a contribuírem para o Tabernáculo. Foi emocionante ver homens, mulheres habilidosas que fiavam linho fino e os líderes trazendo ofertas alegres — sem obrigação alguma!"
+          }
+        ],
+        "verse": {
+          "id": "ex-35-1-29",
+          "ref": "Êxodo 35.1–29",
+          "book": "ex",
+          "chapter": 35,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.35.NVI"
+        },
+        "contextNote": "A expressão “cujo coração estava disposto” repete-se cinco vezes neste capítulo: Deus não se agrada de doação forçada, mas de corações livres e gratos!",
+        "comments": []
+      },
+      {
+        "id": "post-ex35-comissionamento-artesaos",
+        "type": "image",
+        "characterId": "aoliabe",
+        "time": "Oficinas do Sinai · Ensinar e multiplicar dons",
+        "ref": "Êx 35.30–35 · ONBV",
+        "badge": "Êxodo 35 · Parte 2/2 · Mestres e aprendizes",
+        "image": "assets/media/ex_35/ex35_oficina_artesaos_post.jpg",
+        "mediaHint": "Bezalel e Aoliabe (aparências canônicas) ensinando e orientando com entusiasmo uma equipe diversa de artesãos e tecelãs numa grande tenda-oficina iluminada pelo sol do deserto.",
+        "featuredCharacters": [
+          "aoliabe",
+          "bezalel",
+          "moises"
+        ],
+        "likes": 742,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O mais bonito do chamado que "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " anunciou hoje sobre mim e "
+          },
+          {
+            "type": "mention",
+            "characterId": "bezalel",
+            "value": "@bezalel.artesao"
+          },
+          {
+            "type": "text",
+            "value": " me emocionou profundamente: Deus não nos deu apenas talento técnico, mas pôs em nosso coração o dom de ENSINAR e multiplicar habilidades em toda a equipe!"
+          }
+        ],
+        "verse": {
+          "id": "ex-35-30-35",
+          "ref": "Êxodo 35.30–35",
+          "book": "ex",
+          "chapter": 35,
+          "fromVerse": 30,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.35.NVI"
+        },
+        "contextNote": "Repare na visão comunitária da Bíblia: dons artísticos e técnicos não são para guardar ciumentamente, mas para ensinar e capacitar outros (v. 34)!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex35-1",
+      "eraId": "ex_35",
+      "seriesTitle": "A Obra Começa · Corações Dispostos no Sinai",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex35-1",
+      "characterId": "bezalel",
+      "videoAsset": "assets/media/ex_35/videos/ex35_ofertas_voluntarias.mp4",
+      "posterAsset": "assets/media/ex_35/ex35_ofertas_voluntarias_post.jpg",
+      "mediaHint": "Vídeo animado: mãos habilidosas fiando fios azuis e púrpura, famílias ofertando com alegria e Bezalel e Aoliabe inaugurando a oficina do Tabernáculo.",
+      "durationLabel": "0:12",
+      "likes": 790,
+      "caption": "Homens, mulheres e líderes trazem ofertas e talentos de coração disposto para erguer a morada de Deus!",
+      "subtitle": "“Todos aqueles cujo coração estava disposto trouxeram oferta voluntária.” — Êx 35.29",
+      "ref": "Êx 35.20–35 · ONBV",
+      "comments": []
+    }
+  ]
+}

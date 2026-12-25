@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias30": {
+      "word": "Eu farei cicatrizar e curar as suas feridas",
+      "characterId": "jeremias",
+      "question": "Como uma ferida incurável pode ser curada?",
+      "characterAnswer": "Eu vi que só por Deus. O povo não tinha remédio, mas o médico era o próprio Senhor. O que é impossível para nós não é para ele.",
+      "appNote": "Os capítulos 30–33 são chamados de Livro da Consolação. A promessa vocês serão o meu povo (30.22) é a fórmula da aliança (Êx 6.7; Ap 21.3).",
+      "ref": "Jr 30 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_30",
+      "title": "Curarei as Suas Feridas",
+      "ref": "Jr 30.1–24",
+      "state": "playable",
+      "description": "Deus manda Jeremias escrever num rolo todas as palavras de restauração. Virá um tempo de angústia para Jacó, mas ele será salvo. Deus vai quebrar a canga e trazer o povo de volta. A ferida parecia incurável, mas o Senhor vai curá-la. Eles serão o meu povo, e eu serei o seu Deus.",
+      "avatars": [
+        "jeremias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_30": [
+      {
+        "id": "st-jr30-1",
+        "characterId": "jeremias",
+        "time": "O Rolo da Esperança",
+        "image": "assets/media/jr_30/jr30_jeremias_30_post.jpg",
+        "mediaHint": "Jeremias escrevendo num rolo à luz de uma lamparina, com imagens de feridas curadas e cidades reconstruídas ao redor.",
+        "ref": "Jr 30.1–24 · ONBV",
+        "caption": "Eu escrevi num rolo a promessa de volta."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_30": [
+      {
+        "id": "post-jr30-jeremias-30",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "O Rolo da Esperança",
+        "ref": "Jr 30.1–24 · ONBV",
+        "badge": "Jeremias 30 · Israel · A Ferida Curada",
+        "image": "assets/media/jr_30/jr30_jeremias_30_post.jpg",
+        "mediaHint": "Jeremias escrevendo num rolo à luz de uma lamparina, com imagens de feridas curadas e cidades reconstruídas ao redor.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 1210,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Diziam que a ferida não tinha cura. Mas eu ouvi Deus: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias30",
+            "value": "Eu farei cicatrizar e curar as suas feridas"
+          },
+          {
+            "type": "text",
+            "value": ". Vocês serão o meu povo, e eu serei o seu Deus."
+          }
+        ],
+        "verse": {
+          "id": "jr-30-1-24",
+          "ref": "Jeremias 30.1–24",
+          "book": "jr",
+          "chapter": 30,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.30.NVI"
+        },
+        "contextNote": "O tempo de angústia de Jacó (30.7) é uma expressão para a crise do exílio.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr30-1",
+      "eraId": "jr_30",
+      "seriesTitle": "Jeremias · A Nova Aliança",
+      "nextLabel": "Ir para Jr 31",
+      "nextReelId": "reel-jr31-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_30/videos/jr30_jeremias_30_reel.mp4",
+      "posterAsset": "assets/media/jr_30/jr30_jeremias_30_post.jpg",
+      "mediaHint": "Jeremias escrevendo num rolo à luz de uma lamparina, com imagens de feridas curadas e cidades reconstruídas ao redor.",
+      "durationLabel": "0:36",
+      "likes": 720,
+      "caption": "Eu ouvi Deus: eu vou curar as suas feridas.",
+      "subtitle": "“Eu farei cicatrizar e curar as suas feridas” — Jr 30.17",
+      "ref": "Jr 30.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

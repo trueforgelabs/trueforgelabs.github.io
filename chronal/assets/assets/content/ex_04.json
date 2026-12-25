@@ -1,0 +1,266 @@
+{
+  "characters": {
+    "arao": {
+      "id": "arao",
+      "name": "Arão",
+      "handle": "@arao.sacerdote",
+      "avatar": "assets/characters/arao/avatar.jpg",
+      "sheetAsset": "assets/characters/arao/sheet.jpg",
+      "status": "Porta-voz e Sumo Sacerdote · Êx 4–40",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_04",
+      "bio": "Irmão mais velho de Moisés (três anos mais velho), da tribo de Levi. Eloquente porta-voz diante do Faraó e dos anciãos de Israel, e posteriormente consagrado como o primeiro Sumo Sacerdote no Tabernáculo.",
+      "lineage": "Filho de Anrão e Joquebede · Irmão de Miriã e Moisés · Pai de Nadabe, Abiú, Eleazar e Itamar (Êx 4–40)"
+    }
+  },
+  "terms": {
+    "cajadoDeDeus": {
+      "word": "cajado de Deus",
+      "characterId": "moises",
+      "question": "O que mudou quando o cajado comum de pastor virou “o cajado de Deus”?",
+      "characterAnswer": "Deus me perguntou: “O que você tem na mão?” Era só um pedaço de madeira usado há quarenta anos para tocar ovelhas! Quando eu o lancei no chão em obediência, virou serpente e depois voltou a ser cajado — a partir daquele dia, o ordinário nas mãos de Deus tornou-se instrumento de libertação!",
+      "appNote": "A serpente (cobra ureo) era o emblema real na coroa do Faraó. Ao segurar a serpente pela cauda e dominá-la, Deus já anunciava a vitória sobre o poder do trono egípcio.",
+      "ref": "Êx 4.2–5, 20 · ONBV"
+    },
+    "pesadoDeLingua": {
+      "word": "pesado de boca e de língua",
+      "characterId": "moises",
+      "question": "Como Deus respondeu às cinco desculpas de Moisés em Êxodo 3 e 4?",
+      "characterAnswer": "Tentei de tudo para escapar da missão — até alegar dificuldade para falar! Deus me lembrou que foi Ele quem fez a boca humana, e ainda assim, em misericórdia, enviou meu irmão Arão para caminhar ao meu lado como porta-voz!",
+      "appNote": "O reencontro de Moisés e Arão no monte de Deus (v. 27–28) após quarenta anos separados mostra a graça de Deus suprindo a fraqueza humana com parceria fraterna.",
+      "ref": "Êx 4.10–17, 27–28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_04",
+      "title": "Os Três Sinais e o Retorno ao Egito",
+      "ref": "Êx 4.1–31",
+      "state": "playable",
+      "description": "Deus dá três sinais milagrosos a Moisés, envia Arão como parceiro, Zípora age com firmeza na pousada e os anciãos de Israel se prostram em fé ao ouvir que Deus os visitou.",
+      "avatars": [
+        "moises",
+        "arao",
+        "zipora",
+        "jetro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_04": [
+      {
+        "id": "st-ex04-1",
+        "characterId": "moises",
+        "time": "Horebe · “O que tens na mão?”",
+        "image": "assets/media/ex_04/ex04_tres_sinais_post.jpg",
+        "mediaHint": "Encosta de Horebe sob luz dourada: Moisés (aparência canônica) recuando surpreso diante de seu cajado transformado em serpente sobre a pedra enquanto a chama da sarça brilha ao fundo.",
+        "ref": "Êx 4.1–17 · ONBV",
+        "caption": "Três sinais — o cajado, a mão e a água — e a promessa de que meu irmão Arão já estava a caminho para me ajudar a falar. Não havia mais desculpas."
+      },
+      {
+        "id": "st-ex04-2",
+        "characterId": "arao",
+        "time": "Gósen · O povo crê e adora",
+        "image": "assets/media/ex_04/ex04_anciaos_creem_post.jpg",
+        "mediaHint": "Reunião noturna iluminada por tochas em Gósen: Arão (aparência canônica) falando com entusiasmo ao lado de Moisés (aparência canônica) enquanto os anciãos de Israel se curvam em adoração emocionada.",
+        "ref": "Êx 4.27–31 · ONBV",
+        "caption": "Reencontrei meu irmão Moisés no monte de Deus depois de quarenta anos! Contamos tudo aos anciãos em Gósen, realizamos os sinais e todo o povo creu e adorou ao Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_04": [
+      {
+        "id": "post-ex04-sinais-parceria",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Monte Horebe · Sinais e objeções",
+        "ref": "Êx 4.1–17 · ONBV",
+        "badge": "Diálogo · Parte 1/3 · Quem fez a boca do homem?",
+        "image": "assets/media/ex_04/ex04_tres_sinais_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) segurando o cajado de Deus em Horebe após testemunhar os sinais do cajado transformado em serpente e da mão restaurada.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 824,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mesmo me sentindo "
+          },
+          {
+            "type": "term",
+            "key": "pesadoDeLingua",
+            "value": "pesado de boca e de língua"
+          },
+          {
+            "type": "text",
+            "value": ", Deus me equipou com o "
+          },
+          {
+            "type": "term",
+            "key": "cajadoDeDeus",
+            "value": "cajado de Deus"
+          },
+          {
+            "type": "text",
+            "value": " e me deu "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " como parceiro de missão."
+          }
+        ],
+        "verse": {
+          "id": "ex-4-1-17",
+          "ref": "Êxodo 4.1–17",
+          "book": "ex",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.4.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Deus não espera heróis autossuficientes — Ele capacita servos relutantes que escolhem obedecer com o pouco que têm nas mãos.",
+        "comments": [
+          {
+            "characterId": "moises",
+            "role": "Medo da descrença (Êx 4.1–9)",
+            "text": "E se eles não acreditarem em mim e disserem que o Senhor não me apareceu?! Então Deus transformou meu cajado em serpente, fez minha mão ficar leprosa e depois sã como antes, e prometeu transformar água do Nilo em sangue se precisasse de um terceiro sinal!",
+            "replies": []
+          },
+          {
+            "characterId": "moises",
+            "role": "Minha maior insegurança (Êx 4.10–13)",
+            "text": "Ah, Senhor, eu nunca tive facilidade para falar! Sou pesado de boca e de língua... Por favor, envia outra pessoa!",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "A resposta de Deus e o envio de Arão (Êx 4.11–17)",
+            "text": "O Senhor respondeu: “Quem fez a boca do homem? Não sou eu, o Senhor?” E mesmo com sua ira acesa diante da relutância, providenciou o irmão Arão, o levita, que já vinha ao encontro de Moisés com o coração alegre — para falar em nome dele enquanto Moisés levaria o cajado de Deus!",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-ex04-retorno-zipora",
+        "type": "image",
+        "characterId": "zipora",
+        "time": "Midiã → Estrada do Egito · Aliança levada a sério",
+        "ref": "Êx 4.18–26 · ONBV",
+        "badge": "Êxodo 4 · Parte 2/3 · Despedida e pousada",
+        "image": "assets/media/ex_04/ex04_estrada_zipora_post.jpg",
+        "mediaHint": "Amanhecer no deserto entre Midiã e o Egito: Moisés (aparência canônica, levando o cajado de Deus), Zípora (aparência canônica, firme e decidida) e os dois filhos viajando rumo ao Egito após se despedirem de Jetro.",
+        "featuredCharacters": [
+          "moises",
+          "zipora",
+          "jetro"
+        ],
+        "likes": 612,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jetro",
+            "value": "@jetro.midia"
+          },
+          {
+            "type": "text",
+            "value": " abençoar a viagem de "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": ", partimos para o Egito com nossos filhos. Numa pousada no caminho, um episódio solene mostrou que o libertador de Israel não podia negligenciar o sinal da aliança na própria casa — agi depressa circuncidando nosso filho e salvando a vida da minha família!"
+          }
+        ],
+        "verse": {
+          "id": "ex-4-18-26",
+          "ref": "Êxodo 4.18–26",
+          "book": "ex",
+          "chapter": 4,
+          "fromVerse": 18,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.4.NVI"
+        },
+        "contextNote": "O episódio da pousada (v. 24–26) ensina que liderança espiritual começa dentro de casa: Moisés não podia liderar o povo da aliança de Abraão (Gn 17) enquanto negligenciava o sinal dessa aliança em seu próprio filho — e mais uma vez uma mulher corajosa (Zípora) salva Moisés!",
+        "comments": []
+      },
+      {
+        "id": "post-ex04-anciaos-adoram",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Gósen · O povo crê",
+        "ref": "Êx 4.27–31 · ONBV",
+        "badge": "Êxodo 4 · Parte 3/3 · Reencontro e fé",
+        "image": "assets/media/ex_04/ex04_anciaos_creem_post.jpg",
+        "mediaHint": "Assembleia iluminada por lamparinas em Gósen: Moisés e Arão (aparências canônicas) lado a lado anunciando a visita de Deus enquanto os anciãos e famílias de Israel se curvam em gratidão.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 864,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus me falou para ir ao deserto encontrar "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " no monte Horebe — abracei meu irmão depois de quarenta anos! Juntos reunimos todos os anciãos em Gósen, anunciamos as palavras do Senhor e fizemos os sinais. Quando o povo ouviu que o Senhor os havia visitado e visto a sua aflição, todos creram, inclinaram-se e adoraram!"
+          }
+        ],
+        "verse": {
+          "id": "ex-4-27-31",
+          "ref": "Êxodo 4.27–31",
+          "book": "ex",
+          "chapter": 4,
+          "fromVerse": 27,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.4.NVI"
+        },
+        "contextNote": "Repare no verbo “visitou” (v. 31): é exatamente a mesma palavra da promessa final de José em Gênesis 50.24 (“Deus certamente vos visitará”)! A esperança de quatrocentos anos acaba de acender!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex04-1",
+      "eraId": "ex_04",
+      "seriesTitle": "Retorno ao Egito · O Cajado de Deus e a Fé do Povo",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex04-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_04/videos/ex04_anciaos_creem.mp4",
+      "posterAsset": "assets/media/ex_04/ex04_anciaos_creem_post.jpg",
+      "mediaHint": "Vídeo animado: Moisés e Arão reencontrando-se no deserto e chegando a Gósen à noite enquanto os anciãos se ajoelham em esperança ao saber que Deus os visitou.",
+      "durationLabel": "0:12",
+      "likes": 815,
+      "caption": "Com um cajado de pastor e meu irmão Arão ao lado, volto ao Egito — e Israel se inclina em adoração ao saber que Deus os visitou.",
+      "subtitle": "“Quando ouviram que o Senhor os havia visitado, inclinaram-se e adoraram.” — Êx 4.31",
+      "ref": "Êx 4.17–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

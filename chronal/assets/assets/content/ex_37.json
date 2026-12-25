@@ -1,0 +1,146 @@
+{
+  "characters": {},
+  "terms": {
+    "ouroBatido": {
+      "word": "esculpido em uma só peça de ouro puro batido",
+      "characterId": "bezalel",
+      "question": "Qual foi a peça mais desafiadora que Bezalel forjou em Êxodo 37?",
+      "characterAnswer": "Tanto os dois querubins sobre o propiciatório quanto o Candelabro de sete braços (Menorá) não podiam ser soldados ou colados em pedaços — tinham de ser moldados a martelo a partir de uma única peça maciça de ouro puro! Foi o ápice da sabedoria que o Espírito de Deus derramou sobre as minhas mãos!",
+      "appNote": "Êxodo 37 registra a fabricação completa dos cinco itens sagrados do interior do Tabernáculo: Arca e Propiciatório, Mesa dos Pães, Candelabro (Menorá), Altar de Incenso e o Óleo/Incenso aromáticos.",
+      "ref": "Êx 37.1–29 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_37",
+      "title": "A Obra de Bezalel · Arca, Mesa, Menorá e Incenso",
+      "ref": "Êx 37.1–29",
+      "state": "playable",
+      "description": "Das mãos habilidosas de Bezalel nascem as joias sagradas do interior do Tabernáculo: a Arca da Aliança com os querubins, a Mesa dos Pães, o Candelabro de ouro puro e o Altar de Incenso.",
+      "avatars": [
+        "bezalel",
+        "moises",
+        "arao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_37": [
+      {
+        "id": "st-ex37-1",
+        "characterId": "bezalel",
+        "time": "Oficina de ourives · Peças de ouro puro",
+        "image": "assets/media/ex_37/ex37_bezalel_arca_menora_post.jpg",
+        "mediaHint": "Bancada luminosa de ourives no deserto: Bezalel (aparência canônica) dando os últimos polimentos minuciosos nos querubins de ouro da Arca da Aliança enquanto ao lado brilham prontos a Mesa dos Pães, o Candelabro de sete braços e o Altar de Incenso.",
+        "ref": "Êx 37.1–29 · ONBV",
+        "caption": "Terminadas todas as peças de ouro do interior do Santuário: a Arca com os querubins batidos numa só peça, a Mesa dos Pães, o Candelabro de amendoeira florida e o Altar de Incenso!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_37": [
+      {
+        "id": "post-ex37-arca-mesa-menora",
+        "type": "image",
+        "characterId": "bezalel",
+        "time": "Oficina do Sinai · Ouro puro e madeira de acácia",
+        "ref": "Êx 37.1–29 · ONBV",
+        "badge": "Êxodo 37 · Parte 1/2 · As peças do Santuário",
+        "image": "assets/media/ex_37/ex37_bezalel_arca_menora_post.jpg",
+        "mediaHint": "Bezalel (aparência canônica) admirando com humilde gratidão as quatro peças de ouro concluídas na oficina: Arca da Aliança, Mesa dos Pães da Presença, Menorá de ouro batido e Altar de Incenso.",
+        "featuredCharacters": [
+          "bezalel",
+          "moises"
+        ],
+        "likes": 785,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Com a sabedoria que Deus colocou nas minhas mãos, forjei a Arca da Aliança revestida de ouro por dentro e por fora, o Propiciatório com os dois querubins de asas estendidas, a Mesa dos Pães com suas vasilhas, o Candelabro de sete lâmpadas "
+          },
+          {
+            "type": "term",
+            "key": "ouroBatido",
+            "value": "esculpido em uma só peça de ouro puro batido"
+          },
+          {
+            "type": "text",
+            "value": ", o Altar de Incenso e o óleo e perfume puros segundo a arte do perfumista!"
+          }
+        ],
+        "verse": {
+          "id": "ex-37-1-29",
+          "ref": "Êxodo 37.1–29",
+          "book": "ex",
+          "chapter": 37,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.37.NVI"
+        },
+        "contextNote": "Cada detalhe de Êxodo 37 celebra a excelência artesanal dedicada a Deus: o que antes fora ouro derretido para um ídolo agora se torna instrumento de adoração ao Deus vivo!",
+        "comments": []
+      },
+      {
+        "id": "post-ex37-perfume-sagrado",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Oficina · Óleo e incenso prontos",
+        "ref": "Êx 37.29 · ONBV",
+        "badge": "Êxodo 37 · Parte 2/2 · Arte do perfumista",
+        "image": "assets/media/ex_37/ex37_oleo_incenso_post.jpg",
+        "mediaHint": "Frascos translúcidos e taças douradas com óleo perfumado da unção e resinas aromáticas puras sobre mesa de acácia diante de Arão e Bezalel.",
+        "featuredCharacters": [
+          "arao",
+          "bezalel"
+        ],
+        "likes": 620,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O aroma de mirra, canela, cálamo e incenso puro já perfuma toda a oficina de "
+          },
+          {
+            "type": "mention",
+            "characterId": "bezalel",
+            "value": "@bezalel.artesao"
+          },
+          {
+            "type": "text",
+            "value": "! Faltam agora apenas o pátio de bronze e as vestes sagradas para o dia em que a Glória do Senhor virá habitar conosco!"
+          }
+        ],
+        "verse": {
+          "id": "ex-37-29-eco",
+          "ref": "Êxodo 37.29",
+          "book": "ex",
+          "chapter": 37,
+          "fromVerse": 29,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.37.NVI"
+        },
+        "contextNote": "No próximo capítulo (Êx 38), Bezalel conclui o Altar de Bronze, a Bacia feita com os espelhos das mulheres e o relatório financeiro transparente de toda a obra!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex37-1",
+      "eraId": "ex_37",
+      "seriesTitle": "A Obra de Bezalel · Ouro Batido no Deserto",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex37-1",
+      "characterId": "bezalel",
+      "videoAsset": "assets/media/ex_37/videos/ex37_bezalel_arca.mp4",
+      "posterAsset": "assets/media/ex_37/ex37_bezalel_arca_menora_post.jpg",
+      "mediaHint": "Vídeo animado: brilho dourado refletindo sobre os querubins da Arca e as sete flores de amendoeira da Menorá recém-forjadas por Bezalel.",
+      "durationLabel": "0:12",
+      "likes": 760,
+      "caption": "Arca, Mesa, Menorá e Altar de Incenso ganharam vida em ouro puro batido sob as minhas mãos capacitadas pelo Espírito de Deus.",
+      "subtitle": "“Fez o candelabro de ouro puro batido numa só peça.” — Êx 37.17, 22",
+      "ref": "Êx 37.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

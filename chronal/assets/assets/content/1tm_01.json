@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "primeiraTimoteo1": {
+      "word": "Cristo Jesus veio ao mundo para salvar os pecadores",
+      "characterId": "paulo",
+      "question": "Por que Paulo se chama o maior dos pecadores?",
+      "characterAnswer": "Porque eu zombava do nome de Cristo e perseguia o seu povo. Deus teve misericórdia de mim para mostrar que é paciente até com o pior. Se eu fui salvo, os outros também podem crer.",
+      "appNote": "Paulo pediu que Timóteo ficasse em Éfeso quando viajou para a Macedônia (1.3).",
+      "ref": "1Tm 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1tm_01",
+      "title": "O Maior dos Pecadores",
+      "ref": "1Tm 1.1–20",
+      "state": "playable",
+      "description": "Paulo escreve a Timóteo, seu verdadeiro filho na fé, que ficou em Éfeso para impedir falsos ensinos. O alvo é o amor que vem de um coração puro. Paulo agradece a Cristo por tê-lo escolhido, embora antes perseguisse o seu povo: Cristo Jesus veio ao mundo para salvar os pecadores, e ele se diz o maior de todos. Timóteo deve ser um bom combatente, com fé e consciência limpa.",
+      "avatars": [
+        "paulo",
+        "timoteo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1tm_01": [
+      {
+        "id": "st-1tm01-1",
+        "characterId": "paulo",
+        "time": "Da Macedônia",
+        "image": "assets/media/1tm_01/1tm01_primeira_timoteo_1_post.jpg",
+        "mediaHint": "Um apóstolo idoso escrevendo uma carta enquanto pensa num jovem pastor numa cidade portuária distante.",
+        "ref": "1Tm 1.1–20 · ONBV",
+        "caption": "Eu me chamei de o maior dos pecadores."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1tm_01": [
+      {
+        "id": "post-1tm01-primeira-timoteo-1",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Da Macedônia",
+        "ref": "1Tm 1.1–20 · ONBV",
+        "badge": "1 Timóteo 1 · Éfeso · Misericórdia",
+        "image": "assets/media/1tm_01/1tm01_primeira_timoteo_1_post.jpg",
+        "mediaHint": "Um apóstolo idoso escrevendo uma carta enquanto pensa num jovem pastor numa cidade portuária distante.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu persegui o povo de Cristo. Mesmo assim escrevi com certeza: "
+          },
+          {
+            "type": "term",
+            "key": "primeiraTimoteo1",
+            "value": "Cristo Jesus veio ao mundo para salvar os pecadores"
+          },
+          {
+            "type": "text",
+            "value": " E eu sou o maior deles."
+          }
+        ],
+        "verse": {
+          "id": "1tm-01-1-20",
+          "ref": "1 Timóteo 1.1–20",
+          "book": "1tm",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1TI.1.NVI"
+        },
+        "contextNote": "1.17 termina em louvor ao Rei eterno, imortal e invisível.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1tm01-1",
+      "eraId": "1tm_01",
+      "seriesTitle": "1 Timóteo · A Casa de Deus",
+      "nextLabel": "Ir para 1Tm 2",
+      "nextReelId": "reel-1tm02-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/1tm_01/videos/1tm01_primeira_timoteo_1_reel.mp4",
+      "posterAsset": "assets/media/1tm_01/1tm01_primeira_timoteo_1_post.jpg",
+      "mediaHint": "Um apóstolo idoso escrevendo uma carta enquanto pensa num jovem pastor numa cidade portuária distante.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu escrevi: Seja um bom combatente nas batalhas do Senhor.",
+      "subtitle": "“cheios do amor que provém de um coração puro” — 1Tm 1.5",
+      "ref": "1Tm 1.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

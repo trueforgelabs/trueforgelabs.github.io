@@ -1,0 +1,121 @@
+{
+  "characters": {},
+  "terms": {
+    "amarAoSenhor": {
+      "word": "tenham muito cuidado para amar o Senhor",
+      "characterId": "josue",
+      "question": "No fim da vida, depois de tantas vitórias militares, por que seu maior conselho aos líderes é simplesmente 'amar ao Senhor'?",
+      "characterAnswer": "Porque o maior perigo para Israel nunca foram os muros de Jericó nem os carros de ferro — é o coração se esfriar na paz e começar a flertar com outros deuses! Se vocês amarem o Senhor com fidelidade, ninguém os vencerá; mas se O abandonarem, perderão a própria terra!",
+      "appNote": "O discurso de despedida de Josué aos líderes (Js 23) espelha o tom pastoral e solene de Deuteronômio, fundando a permanência na terra no amor fiel a Deus.",
+      "ref": "Js 23.11–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_23",
+      "title": "O Aviso Final de Josué aos Líderes",
+      "ref": "Js 23.1–16",
+      "state": "playable",
+      "description": "Muito tempo depois, já bem idoso, Josué convoca os anciãos, juízes e líderes de Israel para relembrar que foi o Senhor quem lutou por eles e adverti-los a amar a Deus de coração inteiro sem se misturar aos ídolos.",
+      "avatars": [
+        "josue",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_23": [
+      {
+        "id": "st-js23-1",
+        "characterId": "josue",
+        "time": "Timnate-Sera · Reunião dos Líderes",
+        "image": "assets/media/js_23/js23_aviso_lideres_post.jpg",
+        "mediaHint": "Josué muito idoso, apoiado em seu cajado, falando com ternura e firmeza aos anciãos, juízes e chefes de Israel reunidos sob a sombra de uma grande árvore.",
+        "ref": "Js 23.1–16 · ONBV",
+        "caption": "Estou perto de partir pelo caminho de toda a terra. Reuni hoje os líderes de Israel para gravar um único alerta no coração deles: tomem muito cuidado para amar o Senhor, o Deus de vocês — porque nenhuma promessa dEle falhou!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_23": [
+      {
+        "id": "post-js23-aviso-lideres",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Timnate-Sera · Reunião dos Líderes",
+        "ref": "Js 23.1–16 · ONBV",
+        "badge": "Josué 23 · Despedida aos Líderes · Amar ao Senhor",
+        "image": "assets/media/js_23/js23_aviso_lideres_post.jpg",
+        "mediaHint": "Josué muito idoso, apoiado em seu cajado, falando com ternura e firmeza aos anciãos, juízes e chefes de Israel reunidos sob a sombra de uma grande árvore.",
+        "featuredCharacters": [
+          "josue",
+          "anciaos_israel"
+        ],
+        "likes": 1211,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Já estou perto de partir, e hoje chamei os "
+          },
+          {
+            "type": "mention",
+            "characterId": "anciaos_israel",
+            "value": "@anciaos.israel"
+          },
+          {
+            "type": "text",
+            "value": " para falar direto ao coração: vocês sabem de toda a alma que nenhuma boa promessa do Senhor falhou! Portanto, "
+          },
+          {
+            "type": "term",
+            "key": "amarAoSenhor",
+            "value": "tenham muito cuidado para amar o Senhor"
+          },
+          {
+            "type": "text",
+            "value": " e jamais se curvam aos ídolos das nações!"
+          }
+        ],
+        "verse": {
+          "id": "js-23-1-16",
+          "ref": "Josué 23.1–16",
+          "book": "js",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.23.NVI"
+        },
+        "contextNote": "Josué 23 prepara a grande assembleia nacional de renovação da aliança em Siquém no episódio final.",
+        "comments": [
+          {
+            "characterId": "anciaos_israel",
+            "role": "Juízes e oficiais",
+            "text": "Suas palavras ficam gravadas em nós, Josué. Nunca esqueceremos que foi o Senhor quem lutou por nós em cada batalha!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js23-1",
+      "eraId": "js_23",
+      "seriesTitle": "Aliança em Siquém · Despedida",
+      "nextLabel": "Ir para Js 24",
+      "nextReelId": "reel-js24-1",
+      "characterId": "josue",
+      "videoAsset": "assets/media/js_23/videos/js23_aviso_lideres_reel.mp4",
+      "posterAsset": "assets/media/js_23/js23_aviso_lideres_post.jpg",
+      "mediaHint": "Josué muito idoso, apoiado em seu cajado, falando com ternura e firmeza aos anciãos, juízes e chefes de Israel reunidos sob a sombra de uma grande árvore.",
+      "durationLabel": "0:32",
+      "likes": 1217,
+      "caption": "Estou perto de partir pelo caminho de toda a terra — guardem isto acima de tudo: amem o Senhor, o Deus de vocês!",
+      "subtitle": "“Portanto, tenham muito cuidado para amar o Senhor, o Deus de vocês.” — Js 23.11",
+      "ref": "Js 23.1–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "characters": {},
+  "terms": {
+    "deusTornouEmBem": {
+      "word": "“Vocês planejaram o mal contra mim, mas Deus o tornou em bem”",
+      "characterId": "jose",
+      "question": "Por que Gênesis 50.20 é considerado o versículo-chave de toda a história de José?",
+      "characterAnswer": "Porque ele resume tudo o que aprendi da cisterna ao palácio! O mal que meus irmãos fizeram foi real — eu não fingi que não doeu —, mas acima da maldade humana estava a mão soberana de Deus tecendo salvação para muita gente! Quando você entende isso, não precisa se vingar: pode perdoar de verdade e cuidar de quem o feriu.",
+      "appNote": "Gênesis 50.20 formula com clareza cristalina a doutrina bíblica da providência: responsabilidade humana real convivendo com a soberania redentora de Deus que transforma o mal em salvação.",
+      "ref": "Gn 50.19–21 · ONBV"
+    },
+    "ossosDeJose": {
+      "word": "“Levem os meus ossos daqui”",
+      "characterId": "jose",
+      "question": "Por que José pediu que seu caixão permanecesse insepulto no Egito esperando o retorno a Canaã?",
+      "characterAnswer": "Morri aos 110 anos honrado no Egito, mas nunca quis uma pirâmide egípcia! Meu caixão no Egito ficou como um lembrete visível para cada geração de israelitas: “Esta terra não é o fim da história — Deus certamente visitará vocês e os levará para a Terra Prometida!”",
+      "appNote": "Mais de quatrocentos anos depois, na noite do Êxodo, Moisés cumpriu literalmente este juramento levando consigo os ossos de José (Êxodo 13.19) — que foram sepultados em Siquém em Josué 24.32!",
+      "ref": "Gn 50.24–26 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_50",
+      "title": "O Perdão Definitivo e a Esperança de José",
+      "ref": "Gn 50.1–26",
+      "state": "playable",
+      "description": "O grandioso encerramento de Gênesis: o funeral real de Jacó em Macpela, o perdão que desarma o medo (“Deus tornou o mal em bem”) e o juramento profético sobre os ossos de José.",
+      "avatars": [
+        "jose",
+        "juda",
+        "benjamim",
+        "farao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_50": [
+      {
+        "id": "st-gn50-1",
+        "characterId": "jose",
+        "time": "Egito → Macpela · Cortejo de honra",
+        "image": "assets/media/gn_50/gn50_cortejo_macpela_post.jpg",
+        "mediaHint": "Procissão solene e grandiosa cruzando as colinas douradas de Canaã rumo a Hebrom: José (aparência canônica), seus onze irmãos, oficiais do Faraó, carruagens e cavaleiros acompanhando o cortejo fúnebre de Israel até a caverna de Macpela.",
+        "ref": "Gn 50.1–14 · ONBV",
+        "caption": "Fechei os olhos do meu pai com lágrimas, como Deus prometera em Berseba. O Faraó enviou toda a nobreza do Egito conosco para honrar Israel em Macpela!"
+      },
+      {
+        "id": "st-gn50-2",
+        "characterId": "jose",
+        "time": "Egito · “Não tenham medo”",
+        "image": "assets/media/gn_50/gn50_perdao_final_post.jpg",
+        "mediaHint": "Interior luminoso da casa de José: José (aparência canônica) chorando de compaixão ao erguer do chão seus irmãos ajoelhados (Judá, Rúben, Simeão e os demais) assegurando-lhes perdão definitivo e cuidado.",
+        "ref": "Gn 50.15–21 · ONBV",
+        "caption": "Quando nosso pai morreu, meus irmãos temeram que eu enfim me vingasse. Chorei ao ouvir isso: “Acaso estou eu no lugar de Deus? Vocês planejaram o mal, mas Deus o tornou em bem!”"
+      },
+      {
+        "id": "st-gn50-3",
+        "characterId": "jose",
+        "time": "Egito · 110 anos · Olhos em Canaã",
+        "image": "assets/media/gn_50/gn50_esperanca_jose_post.jpg",
+        "mediaHint": "Entardecer radiante sobre o rio Nilo: José idoso aos 110 anos (aparência canônica, sereno e luminoso) cercado por seus bisnetos e irmãos apontando com fé para o horizonte leste rumo à Terra Prometida.",
+        "ref": "Gn 50.22–26 · ONBV",
+        "caption": "Estou prestes a partir — mas Deus certamente visitará vocês e os levará de volta à terra prometida a Abraão, Isaque e Jacó. Quando esse dia chegar, levem os meus ossos daqui!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_50": [
+      {
+        "id": "post-gn50-funeral-macpela",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Egito → Hebrom · Honra de duas nações",
+        "ref": "Gn 50.1–14 · ONBV",
+        "badge": "Gênesis 50 · Parte 1/3 · Adeus a Israel",
+        "image": "assets/media/gn_50/gn50_cortejo_macpela_post.jpg",
+        "mediaHint": "Grande cortejo solene de carros egípcios, oficiais reais e os doze filhos de Israel atravessando o vale verde até a caverna de Macpela em Hebrom sob céu dourado.",
+        "featuredCharacters": [
+          "jose",
+          "juda",
+          "benjamim",
+          "farao"
+        ],
+        "likes": 918,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Lancei-me sobre o rosto de meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": ", chorei e o beijei. Todo o Egito guardou luto por setenta dias — honra digna de um rei! Com a permissão do "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao",
+            "value": "@farao.egito"
+          },
+          {
+            "type": "text",
+            "value": ", subimos a Canaã com carros, cavaleiros e todos os anciãos do Egito e sepultamos nosso pai na "
+          },
+          {
+            "type": "term",
+            "key": "cavernaMacpela",
+            "value": "caverna de Macpela"
+          },
+          {
+            "type": "text",
+            "value": ", exatamente como ele jurou."
+          }
+        ],
+        "verse": {
+          "id": "gn-50-1-14",
+          "ref": "Gênesis 50.1–14",
+          "book": "gn",
+          "chapter": 50,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.50.NVI"
+        },
+        "contextNote": "O cortejo de Gn 50.7–11 é impressionante: oficiais egípcios e filhos de Israel marchando juntos em respeito ao patriarca — um prenúncio luminoso da saída de Israel do Egito séculos mais tarde!",
+        "comments": []
+      },
+      {
+        "id": "post-gn50-mal-tornado-bem",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Egito · O coração de Gênesis",
+        "ref": "Gn 50.15–21 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · Perdão definitivo",
+        "image": "assets/media/gn_50/gn50_perdao_final_post.jpg",
+        "mediaHint": "Salão iluminado em Gósen/Egito: José (aparência canônica) com lágrimas de ternura erguendo seus irmãos ajoelhados (Judá, Rúben, Simeão e irmãos) e falando ao coração deles em plena reconciliação.",
+        "featuredCharacters": [
+          "jose",
+          "juda",
+          "benjamim"
+        ],
+        "likes": 1680,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois do sepultamento do nosso pai, "
+          },
+          {
+            "type": "mention",
+            "characterId": "juda",
+            "value": "@juda"
+          },
+          {
+            "type": "text",
+            "value": " e meus irmãos temeram que eu guardasse rancor secreto. Chorei ao ouvir o pedido deles e selei a paz para sempre: "
+          },
+          {
+            "type": "term",
+            "key": "deusTornouEmBem",
+            "value": "“Vocês planejaram o mal contra mim, mas Deus o tornou em bem”"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "gn-50-15-21",
+          "ref": "Gênesis 50.15–21",
+          "book": "gn",
+          "chapter": 50,
+          "fromVerse": 15,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.50.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Gênesis 50.20 responde ao drama inteiro que começou lá em Gênesis 3: o pecado humano fere profundamente o mundo, mas o Deus Criador jamais perde o controle da história e transforma o mal em redenção!",
+        "comments": [
+          {
+            "characterId": "juda",
+            "role": "O último temor dos irmãos (Gn 50.15–18)",
+            "text": "Agora que nosso pai morreu, será que José finalmente vai nos retribuir todo o mal que fizemos? Nós nos lançamos aos teus pés: perdoa a transgressão dos teus irmãos! Eis que somos teus escravos!",
+            "replies": [
+              {
+                "characterId": "jose",
+                "role": "“Estou eu no lugar de Deus?” (Gn 50.19–20)",
+                "text": "Chorei ao ouvi-los falar assim! Não tenham medo! Acaso estou eu no lugar de Deus? Vocês planejaram o mal contra mim, mas Deus o tornou em bem, para que hoje fosse preservada a vida de muita gente!"
+              },
+              {
+                "characterId": "jose",
+                "role": "Falando ao coração deles (Gn 50.21)",
+                "text": "Portanto, não tenham medo algum! Eu mesmo sustentarei vocês e os seus filhos. E assim os consolei e falei com ternura ao coração de cada um deles."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn50-esperanca-exodo",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Egito · 110 anos · A promessa continua",
+        "ref": "Gn 50.22–26 · ONBV",
+        "badge": "Gênesis 50 · Parte 3/3 · Fechamento de Gênesis",
+        "image": "assets/media/gn_50/gn50_esperanca_jose_post.jpg",
+        "mediaHint": "Pôr do sol épico e sereno sobre o Nilo olhando para leste em direção a Canaã: José idoso aos 110 anos (aparência canônica) cercado por seus irmãos, netos e bisnetos em paz, deixando a promessa viva de que Deus visitará Israel.",
+        "featuredCharacters": [
+          "jose",
+          "juda",
+          "benjamim"
+        ],
+        "likes": 1350,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Vivi cento e dez anos no Egito, vi os filhos da terceira geração de "
+          },
+          {
+            "type": "mention",
+            "characterId": "efraim",
+            "value": "@efraim"
+          },
+          {
+            "type": "text",
+            "value": " e recebi sobre meus joelhos os filhos de Maquir, filho de "
+          },
+          {
+            "type": "mention",
+            "characterId": "manasses",
+            "value": "@manasses"
+          },
+          {
+            "type": "text",
+            "value": ". Antes de fechar os olhos, fiz meus irmãos jurarem em fé: “Deus certamente visitará vocês e os fará subir para a terra jurada a Abraão, Isaque e Jacó — "
+          },
+          {
+            "type": "term",
+            "key": "ossosDeJose",
+            "value": "“Levem os meus ossos daqui”"
+          },
+          {
+            "type": "text",
+            "value": "!”"
+          }
+        ],
+        "verse": {
+          "id": "gn-50-22-26",
+          "ref": "Gênesis 50.22–26",
+          "book": "gn",
+          "chapter": 50,
+          "fromVerse": 22,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.50.NVI"
+        },
+        "contextNote": "O livro que começou com “No princípio, Deus criou os céus e a terra” (Gn 1.1) termina com “num caixão no Egito” (Gn 50.26) — mas um caixão cheio de esperança! A história está longe de acabar: a próxima página da Bíblia já se chama Êxodo!",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Transição · Gênesis → Êxodo",
+            "text": "Da primeira luz sobre as águas até o juramento de José no Egito, cada promessa continua de pé: Deus certamente visitará Israel e cumprirá o que jurou a Abraão, Isaque e Jacó.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn50-1",
+      "eraId": "gn_50",
+      "seriesTitle": "Fim de Gênesis · Parte 1/2 — Deus Tornou o Mal em Bem",
+      "nextLabel": "Parte 2/2 — A Promessa dos Ossos de José",
+      "nextReelId": "reel-gn50-2",
+      "characterId": "jose",
+      "videoAsset": "assets/media/gn_50/videos/gn50_perdao_final.mp4",
+      "posterAsset": "assets/media/gn_50/gn50_perdao_final_post.jpg",
+      "mediaHint": "Vídeo animado: luz quente de reconciliação envolvendo José enquanto ele ergue seus irmãos ajoelhados e sela o perdão definitivo da família de Israel.",
+      "durationLabel": "0:12",
+      "likes": 1540,
+      "caption": "As palavras que coroam toda a minha jornada: onde os homens planejaram o mal contra mim, Deus teceu salvação.",
+      "subtitle": "“Vocês planejaram o mal contra mim, mas Deus o tornou em bem.” — Gn 50.20",
+      "ref": "Gn 50.15–21 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn50-2",
+      "eraId": "gn_50",
+      "seriesTitle": "Fim de Gênesis · Parte 2/2 — Levem os Meus Ossos Daqui",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn50-1",
+      "characterId": "jose",
+      "videoAsset": "assets/media/gn_50/videos/gn50_esperanca_jose.mp4",
+      "posterAsset": "assets/media/gn_50/gn50_esperanca_jose_post.jpg",
+      "mediaHint": "Vídeo animado: pôr do sol grandioso sobre o Nilo apontando para a Terra Prometida enquanto ecoa a promessa final de José que abre o livro de Êxodo.",
+      "durationLabel": "0:12",
+      "likes": 1310,
+      "caption": "No meu último suspiro no Egito, deixo uma certeza viva aos meus irmãos: Deus certamente visitará o seu povo!",
+      "subtitle": "“Deus certamente visitará vocês; levem os meus ossos daqui.” — Gn 50.25",
+      "ref": "Gn 50.22–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

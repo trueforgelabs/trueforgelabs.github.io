@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "lucas21": {
+      "word": "as minhas palavras permanecerão para sempre",
+      "characterId": "joao_apostolo",
+      "question": "Como viver sem saber o dia?",
+      "characterAnswer": "Ele mandou vigiar e orar sempre. Eu entendi que a resposta não era fazer cálculos, mas não viver à toa nem afogado nos problemas desta vida.",
+      "appNote": "Lucas registra o aviso de que Jerusalém seria cercada de exércitos (21.20), o que aconteceu no cerco romano de 70 d.C.",
+      "ref": "Lc 21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_21",
+      "title": "As Minhas Palavras Permanecerão",
+      "ref": "Lc 21.1–38",
+      "state": "playable",
+      "description": "Jesus vê uma viúva pobre dar duas moedinhas: ela deu mais que todos. Enquanto alguns admiram o templo, ele diz que não ficará pedra sobre pedra. Fala de guerras, perseguições e de Jerusalém cercada por exércitos, e da vinda do Filho do Homem. O céu e a terra desaparecerão, mas as suas palavras permanecerão. De dia ensina no templo; à noite, fica no monte das Oliveiras.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_21": [
+      {
+        "id": "st-lc21-1",
+        "characterId": "joao_apostolo",
+        "time": "No Templo",
+        "image": "assets/media/lc_21/lc21_lucas_21_post.jpg",
+        "mediaHint": "Pedras enormes e brancas do templo brilhando ao sol, com Jesus apontando enquanto discípulos admiram a construção.",
+        "ref": "Lc 21.1–38 · ONBV",
+        "caption": "Eu admirei as pedras do templo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_21": [
+      {
+        "id": "post-lc21-lucas-21",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "No Templo",
+        "ref": "Lc 21.1–38 · ONBV",
+        "badge": "Lucas 21 · Jerusalém · Não Ficará Pedra",
+        "image": "assets/media/lc_21/lc21_lucas_21_post.jpg",
+        "mediaHint": "Pedras enormes e brancas do templo brilhando ao sol, com Jesus apontando enquanto discípulos admiram a construção.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nós admirávamos as belas pedras do templo. Ele disse que nada ficaria de pé e terminou: "
+          },
+          {
+            "type": "term",
+            "key": "lucas21",
+            "value": "as minhas palavras permanecerão para sempre"
+          }
+        ],
+        "verse": {
+          "id": "lc-21-1-38",
+          "ref": "Lucas 21.1–38",
+          "book": "lc",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.21.NVI"
+        },
+        "contextNote": "Antes do discurso, Jesus elogia a viúva pobre que deu tudo o que tinha para viver (21.1–4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc21-1",
+      "eraId": "lc_21",
+      "seriesTitle": "Lucas · A Cruz e Emaús",
+      "nextLabel": "Ir para Lc 22",
+      "nextReelId": "reel-lc22-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/lc_21/videos/lc21_lucas_21_reel.mp4",
+      "posterAsset": "assets/media/lc_21/lc21_lucas_21_post.jpg",
+      "mediaHint": "Pedras enormes e brancas do templo brilhando ao sol, com Jesus apontando enquanto discípulos admiram a construção.",
+      "durationLabel": "0:35",
+      "likes": 951,
+      "caption": "Eu ouvi: esta viúva pobre deu mais do que todos os outros.",
+      "subtitle": "“ela, na sua pobreza, deu tudo o que tinha para viver” — Lc 21.4",
+      "ref": "Lc 21.1–38 · ONBV",
+      "comments": []
+    }
+  ]
+}

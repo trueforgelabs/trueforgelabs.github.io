@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo93": {
+      "word": "O Senhor é rei",
+      "characterId": "criacao",
+      "question": "Por que o mar aparece tanto nesses salmos?",
+      "characterAnswer": "Para os antigos, o mar representava o caos e o perigo. O salmo mostra que, por mais que as águas rujam, o Senhor está acima delas. Jesus acalmou o mar com uma palavra.",
+      "appNote": "Os Sl 93 e 95–99 são chamados 'salmos do Reinado do Senhor', por proclamarem que o Senhor reina. Jesus acalma a tempestade em Mc 4.39.",
+      "ref": "Sl 93 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_93",
+      "title": "O Senhor Reina sobre as Águas",
+      "ref": "Sl 93.1–5",
+      "state": "playable",
+      "description": "O Senhor é rei, vestido de majestade e força. O mundo está firme, e o seu trono existe desde sempre. As águas levantam a voz com estrondo, mas o Senhor nas alturas é mais poderoso que o rugido do mar. Os seus decretos são firmes, e a santidade enfeita a sua casa.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_93": [
+      {
+        "id": "st-sl93-1",
+        "characterId": "criacao",
+        "time": "Mais Forte que o Mar",
+        "image": "assets/media/sl_93/sl93_salmo_93_post.jpg",
+        "mediaHint": "Ondas gigantescas se erguendo contra rochedos sob um céu de tempestade, e acima delas um trono de luz firme e sereno.",
+        "ref": "Sl 93.1–5 · ONBV",
+        "caption": "O salmista proclama: o Senhor é rei!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_93": [
+      {
+        "id": "post-sl93-salmo-93",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Mais Forte que o Mar",
+        "ref": "Sl 93.1–5 · ONBV",
+        "badge": "Salmos 93 · Salmo · Acima do Rugido",
+        "image": "assets/media/sl_93/sl93_salmo_93_post.jpg",
+        "mediaHint": "Ondas gigantescas se erguendo contra rochedos sob um céu de tempestade, e acima delas um trono de luz firme e sereno.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 1141,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo93",
+            "value": "O Senhor é rei"
+          },
+          {
+            "type": "text",
+            "value": "! Ele está vestido de majestade e força. O mundo está firme e não se abalará. As águas levantam a voz e as ondas rugem, mas o Senhor nas alturas é mais poderoso que o barulho do mar."
+          }
+        ],
+        "verse": {
+          "id": "sl-93-1-5",
+          "ref": "Salmos 93.1–5",
+          "book": "sl",
+          "chapter": 93,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.93.NVI"
+        },
+        "contextNote": "O salmo termina dizendo que a santidade enfeita a casa do Senhor para sempre (Sl 93.5).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl93-1",
+      "eraId": "sl_93",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 94",
+      "nextReelId": "reel-sl94-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_93/videos/sl93_salmo_93_reel.mp4",
+      "posterAsset": "assets/media/sl_93/sl93_salmo_93_post.jpg",
+      "mediaHint": "Ondas gigantescas se erguendo contra rochedos sob um céu de tempestade, e acima delas um trono de luz firme e sereno.",
+      "durationLabel": "0:35",
+      "likes": 903,
+      "caption": "As ondas rugem, mas o Senhor reina acima delas.",
+      "subtitle": "“O Senhor é rei” — Sl 93.1",
+      "ref": "Sl 93.1–5 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "characters": {},
+  "terms": {
+    "vozDeJaco": {
+      "word": "a voz é de Jacó, mas as mãos são de Esaú",
+      "characterId": "isaque",
+      "question": "Por que Isaque não desmascarou Jacó se estranhou a voz dele?",
+      "characterAnswer": "Meus olhos já estavam quase cegos pela velhice. Quando toquei as peles de cabrito sobre os braços dele e senti o cheiro do campo nas roupas de Esaú que ele vestia, confiei nos meus sentidos em vez de desconfiar da enganação.",
+      "appNote": "A cena é carregada de tensão irônica: Isaque testa quatro dos cinco sentidos (audição, tato, olfato e paladar), e justamente o sentido que o alertou — a voz — ele acabou ignorando.",
+      "ref": "Gn 27.21–27 · ONBV"
+    },
+    "bencaoPatriarcal": {
+      "word": "bênção irrevogável",
+      "characterId": "criacao",
+      "question": "Por que Isaque não pôde simplesmente cancelar a bênção depois de descobrir a fraude?",
+      "characterAnswer": "A bênção final proferida por um patriarca em nome de Deus era um decreto solene e irrevogável que se punha em marcha assim que pronunciado — e, no fundo, Isaque reconheceu tremendo que a palavra que Deus dera a Rebeca antes do nascimento dos gêmeos havia se cumprido apesar do engano humano.",
+      "appNote": "O tremor violento de Isaque (v. 33) mostra o choque de perceber que o oráculo de Gn 25.23 havia se cumprido apesar das tentativas humanas — enquanto Rebeca e Jacó tentaram “ajudar” Deus por meio da mentira e colheram dor por décadas.",
+      "ref": "Gn 27.33–38 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_27",
+      "title": "A Bênção Roubada · Jacó e Esaú",
+      "ref": "Gn 27.1–46",
+      "state": "playable",
+      "description": "Um dos dramas familiares mais intensos de Gênesis: o disfarce planejado por Rebeca, a bênção dada a Jacó, o choro amargo de Esaú e a fuga para Harã.",
+      "avatars": [
+        "isaque",
+        "rebeca",
+        "jaco",
+        "esau"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_27": [
+      {
+        "id": "st-gn27-1",
+        "characterId": "rebeca",
+        "time": "Tenda de Isaque · Plano arriscado",
+        "image": "assets/media/gn_27/gn27_plano_rebeca_post.jpg",
+        "mediaHint": "Interior à meia-luz da tenda: Rebeca (aparência canônica, apressada e decidida) ajustando as vestes de Esaú e peles de cabrito nos braços de Jacó (aparência canônica, hesitante e tenso).",
+        "ref": "Gn 27.5–17 · ONBV",
+        "caption": "Ouvi Isaque mandar Esaú caçar para receber a bênção. Não vou deixar a promessa que Deus me revelou se perder — mesmo que a maldição caia sobre mim!"
+      },
+      {
+        "id": "st-gn27-2",
+        "characterId": "jaco",
+        "time": "Leito de Isaque · Voz e tato",
+        "image": "assets/media/gn_27/gn27_bencao_disfarce_post.jpg",
+        "mediaHint": "Tenda penumbrosa iluminada por lamparina: Isaque idoso e de olhos cansados (aparência canônica) tocando desconfiado o braço coberto de pele de Jacó ajoelhado diante dele com uma bandeja de comida.",
+        "ref": "Gn 27.18–29 · ONBV",
+        "caption": "Meu coração disparou quando meu pai disse: “A voz é de Jacó, mas as mãos são de Esaú.” Recebi a bênção — mas a que preço?"
+      },
+      {
+        "id": "st-gn27-3",
+        "characterId": "esau",
+        "time": "Tenda de Isaque · Grito de dor",
+        "image": "assets/media/gn_27/gn27_choro_esau_post.jpg",
+        "mediaHint": "Cena dramática e comovente: Esaú (aparência canônica) ajoelhado em pranto amargo diante do pai Isaque trêmulo e arrasado na tenda, com a caça preparada caída de lado.",
+        "ref": "Gn 27.30–41 · ONBV",
+        "caption": "Mal Jacó saiu, eu entrei com a caça. Ele já me enganou duas vezes! “Não tens sequer uma bênção para mim, meu pai?”"
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_27": [
+      {
+        "id": "post-gn27-trama-rebeca",
+        "type": "image",
+        "characterId": "rebeca",
+        "time": "Berseba · A trama às escondidas",
+        "ref": "Gn 27.1–17 · ONBV",
+        "badge": "Gênesis 27 · Parte 1/4 · Família dividida",
+        "image": "assets/media/gn_27/gn27_plano_rebeca_post.jpg",
+        "mediaHint": "Cozinha ao lado da tenda: Rebeca (aparência canônica) preparando apressadamente o guisado de dois cabritos enquanto veste em Jacó (aparência canônica) as melhores roupas de Esaú e peles nos braços.",
+        "featuredCharacters": [
+          "rebeca",
+          "jaco",
+          "isaque",
+          "esau"
+        ],
+        "likes": 612,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": ""
+          },
+          {
+            "type": "mention",
+            "characterId": "isaque",
+            "value": "@isaque"
+          },
+          {
+            "type": "text",
+            "value": " envelheceu, perdeu a visão e mandou "
+          },
+          {
+            "type": "mention",
+            "characterId": "esau",
+            "value": "@esau.cacador"
+          },
+          {
+            "type": "text",
+            "value": " caçar para lhe dar a bênção final em segredo. Chamei "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " depressa: preparei o prato preferido do pai e cobri seus braços e pescoço com peles de cabrito. Ele temeu ser descoberto, mas eu assumi todo o risco."
+          }
+        ],
+        "verse": {
+          "id": "gn-27-1-17",
+          "ref": "Gênesis 27.1–17",
+          "book": "gn",
+          "chapter": 27,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.27.NVI"
+        },
+        "contextNote": "Cada membro da família age escondido do outro: Isaque tenta dar a bênção sem consultar Rebeca; Rebeca e Jacó recorrem à farsa; e nenhum deles ora a Deus durante o capítulo inteiro.",
+        "comments": []
+      },
+      {
+        "id": "post-gn27-bencao-enganosa",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Interior da tenda · O disfarce",
+        "ref": "Gn 27.18–29 · ONBV",
+        "badge": "Diálogo · Parte 2/4 · “A voz é de Jacó”",
+        "image": "assets/media/gn_27/gn27_bencao_disfarce_post.jpg",
+        "mediaHint": "Interior da tenda em luz suave de lamparina: Isaque idoso (aparência canônica) segurando o braço disfarçado de Jacó (aparência canônica) com expressão de dúvida antes de pronunciar a bênção solene.",
+        "featuredCharacters": [
+          "jaco",
+          "isaque"
+        ],
+        "likes": 745,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "isaque",
+            "value": "@isaque"
+          },
+          {
+            "type": "text",
+            "value": ", menti três vezes — usando até o nome de Deus. Meu pai hesitou ao ouvir que "
+          },
+          {
+            "type": "term",
+            "key": "vozDeJaco",
+            "value": "a voz é de Jacó, mas as mãos são de Esaú"
+          },
+          {
+            "type": "text",
+            "value": ", mas o cheiro das roupas o convenceu e ele derramou sobre mim a bênção do primogênito."
+          }
+        ],
+        "verse": {
+          "id": "gn-27-18-29",
+          "ref": "Gênesis 27.18–29",
+          "book": "gn",
+          "chapter": 27,
+          "fromVerse": 18,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.27.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. A ironia amarga: Jacó engana o pai usando peles de cabrito — e décadas depois seus próprios filhos o enganarão usando sangue de cabrito na túnica de José (Gn 37.31)!",
+        "comments": [
+          {
+            "characterId": "isaque",
+            "role": "Suspeita no escuro (Gn 27.18–22)",
+            "text": "Quem é você, meu filho? Como conseguiu achar a caça tão depressa? Chegue mais perto para que eu o apalpe... A voz é de Jacó, mas as mãos são de Esaú!",
+            "replies": [
+              {
+                "characterId": "jaco",
+                "role": "A mentira sustentada (Gn 27.19–24)",
+                "text": "Sou Esaú, seu primogênito; o Senhor, seu Deus, fez a caça aparecer depressa no meu caminho. Sim, meu pai, eu sou mesmo Esaú."
+              },
+              {
+                "characterId": "isaque",
+                "role": "A bênção proferida (Gn 27.27–29)",
+                "text": "Ah, o cheiro do meu filho é como o cheiro de um campo que o Senhor abençoou! Que Deus lhe dê do orvalho do céu, da riqueza da terra, fartura de trigo e vinho novo; que povos o sirvam e seja senhor sobre seus irmãos!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn27-pranto-esau",
+        "type": "image",
+        "characterId": "esau",
+        "time": "Tenda de Isaque · Tarde demais",
+        "ref": "Gn 27.30–40 · ONBV",
+        "badge": "Gênesis 27 · Parte 3/4 · O choro de Esaú",
+        "image": "assets/media/gn_27/gn27_choro_esau_post.jpg",
+        "mediaHint": "Cena dramática na tenda: Esaú (aparência canônica, com lágrimas escorrendo pelo rosto) segurando as mãos do pai Isaque trêmulo e angustiado, luz poética cortando a poeira no ar.",
+        "featuredCharacters": [
+          "esau",
+          "isaque"
+        ],
+        "likes": 854,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mal "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " saiu da tenda, eu entrei com a caça. "
+          },
+          {
+            "type": "mention",
+            "characterId": "isaque",
+            "value": "@isaque"
+          },
+          {
+            "type": "text",
+            "value": " começou a tremer violentamente: a "
+          },
+          {
+            "type": "term",
+            "key": "bencaoPatriarcal",
+            "value": "bênção irrevogável"
+          },
+          {
+            "type": "text",
+            "value": " já fora dada! Chorei em alta voz: “Não tens apenas uma bênção, meu pai? Abençoa-me também!” — e tudo o que restou foi viver longe da fartura, pela minha espada."
+          }
+        ],
+        "verse": {
+          "id": "gn-27-30-40",
+          "ref": "Gênesis 27.30–40",
+          "book": "gn",
+          "chapter": 27,
+          "fromVerse": 30,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.27.NVI"
+        },
+        "contextNote": "O grito de Esaú em Gn 27.34–38 é uma das cenas mais dolorosas de toda a Bíblia: embora ele mesmo houvesse desprezado a primogenitura em Gn 25, a dor da traição dentro da própria família é dilacerante.",
+        "comments": []
+      },
+      {
+        "id": "post-gn27-fuga-hara",
+        "type": "image",
+        "characterId": "rebeca",
+        "time": "Berseba · Adeus para nunca mais",
+        "ref": "Gn 27.41–46 · ONBV",
+        "badge": "Gênesis 27 · Parte 4/4 · Exílio de Jacó",
+        "image": "assets/media/gn_27/gn27_despedida_rebeca_post.jpg",
+        "mediaHint": "Entardecer tenso fora das tendas de Berseba: Rebeca (aparência canônica) abraçando Jacó (aparência canônica, com cajado e alforje pronto para fugir) enquanto ao longe a silhueta sombria de Esaú observa no horizonte.",
+        "featuredCharacters": [
+          "rebeca",
+          "jaco",
+          "esau"
+        ],
+        "likes": 672,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O ódio tomou conta de "
+          },
+          {
+            "type": "mention",
+            "characterId": "esau",
+            "value": "@esau.cacador"
+          },
+          {
+            "type": "text",
+            "value": ": ele jurou matar "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " assim que nosso pai falecesse. Mandei Jacó fugir para Harã, para a casa de meu irmão "
+          },
+          {
+            "type": "mention",
+            "characterId": "labao",
+            "value": "@labao.hara"
+          },
+          {
+            "type": "text",
+            "value": ", “apenas por alguns dias” até a fúria passar — sem imaginar que aqueles dias virariam vinte anos e que eu nunca mais voltaria a ver meu filho."
+          }
+        ],
+        "verse": {
+          "id": "gn-27-41-46",
+          "ref": "Gênesis 27.41–46",
+          "book": "gn",
+          "chapter": 27,
+          "fromVerse": 41,
+          "toVerse": 46,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.27.NVI"
+        },
+        "contextNote": "O preço humano do engano: Rebeca pensou que ficaria separada de Jacó por “alguns dias” (v. 44), mas ela faleceu antes do retorno dele vinte anos depois. A promessa de Deus não precisava da mentira humana.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn27-1",
+      "eraId": "gn_27",
+      "seriesTitle": "A Bênção Roubada · Parte 1/2 — Voz de Jacó, Mãos de Esaú",
+      "nextLabel": "Parte 2/2 — O Grito de Esaú",
+      "nextReelId": "reel-gn27-2",
+      "characterId": "jaco",
+      "videoAsset": "assets/media/gn_27/videos/gn27_bencao_disfarce.mp4",
+      "posterAsset": "assets/media/gn_27/gn27_bencao_disfarce_post.jpg",
+      "mediaHint": "Vídeo animado: luz trêmula de lamparina na tenda de Isaque enquanto Jacó disfarçado recebe a bênção com o coração acelerado.",
+      "durationLabel": "0:12",
+      "likes": 715,
+      "caption": "Na penumbra da tenda, o disfarce de peles de cabrito sela a bênção e rompe a família ao meio.",
+      "subtitle": "“A voz é de Jacó, mas as mãos são de Esaú.” — Gn 27.22",
+      "ref": "Gn 27.18–29 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn27-2",
+      "eraId": "gn_27",
+      "seriesTitle": "A Bênção Roubada · Parte 2/2 — O Choro e a Fuga",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn27-1",
+      "characterId": "esau",
+      "videoAsset": "assets/media/gn_27/videos/gn27_choro_esau.mp4",
+      "posterAsset": "assets/media/gn_27/gn27_choro_esau_post.jpg",
+      "mediaHint": "Vídeo animado: emoção intensa do choro de Esaú na tenda de Isaque seguida pela silhueta de Jacó partindo sozinho pelo horizonte ao entardecer.",
+      "durationLabel": "0:12",
+      "likes": 790,
+      "caption": "Meu grito de dor ecoou na tenda ao descobrir a traição — e empurrou meu irmão para vinte anos de exílio longe de casa.",
+      "subtitle": "“Não tens apenas uma bênção, meu pai? Abençoa-me também!” — Gn 27.38",
+      "ref": "Gn 27.30–46 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo38": {
+      "word": "o Senhor conhece o meu suspiro",
+      "characterId": "davi",
+      "question": "Por que você ligou a doença ao pecado?",
+      "characterAnswer": "Porque eu sabia que tinha pecado e sentia a mão de Deus pesada sobre mim. Nem toda doença é castigo, mas aquela eu reconheci como disciplina. Então corri para ele, e não para longe dele.",
+      "appNote": "Um dos sete salmos penitenciais. O título diz 'uma petição', literalmente 'para lembrar'. O próprio Jó mostra que nem todo sofrimento é castigo (Jó 42.7).",
+      "ref": "Sl 38 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_38",
+      "title": "O Peso da Culpa",
+      "ref": "Sl 38.1–22",
+      "state": "playable",
+      "description": "Davi sente a mão de Deus pesada sobre ele por causa do seu pecado. Está doente, com feridas e sem força. Amigos e parentes se afastam, e os inimigos se aproveitam. Ele confessa a culpa e pede que Deus não o abandone.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_38": [
+      {
+        "id": "st-sl38-1",
+        "characterId": "davi",
+        "time": "Doente e Sozinho",
+        "image": "assets/media/sl_38/sl38_salmo_38_post.jpg",
+        "mediaHint": "Davi curvado e fraco apoiado num bastão, enquanto amigos se afastam ao longe e ele olha para o céu.",
+        "ref": "Sl 38.1–22 · ONBV",
+        "caption": "As minhas culpas passaram por cima da minha cabeça; são um peso grande demais para mim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_38": [
+      {
+        "id": "post-sl38-salmo-38",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Doente e Sozinho",
+        "ref": "Sl 38.1–22 · ONBV",
+        "badge": "Salmos 38 · Salmo de Davi · Não Me Abandones",
+        "image": "assets/media/sl_38/sl38_salmo_38_post.jpg",
+        "mediaHint": "Davi curvado e fraco apoiado num bastão, enquanto amigos se afastam ao longe e ele olha para o céu.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 906,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os meus amigos se afastam por causa da minha doença. Eu confesso a minha culpa; o meu pecado me angustia. Mas Senhor, "
+          },
+          {
+            "type": "term",
+            "key": "salmo38",
+            "value": "o Senhor conhece o meu suspiro"
+          },
+          {
+            "type": "text",
+            "value": ". Não me abandone, meu Deus! Venha depressa me ajudar."
+          }
+        ],
+        "verse": {
+          "id": "sl-38-1-22",
+          "ref": "Salmos 38.1–22",
+          "book": "sl",
+          "chapter": 38,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.38.NVI"
+        },
+        "contextNote": "Davi se cala diante dos inimigos, como um surdo que não ouve (Sl 38.13).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl38-1",
+      "eraId": "sl_38",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 39",
+      "nextReelId": "reel-sl39-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_38/videos/sl38_salmo_38_reel.mp4",
+      "posterAsset": "assets/media/sl_38/sl38_salmo_38_post.jpg",
+      "mediaHint": "Davi curvado e fraco apoiado num bastão, enquanto amigos se afastam ao longe e ele olha para o céu.",
+      "durationLabel": "0:36",
+      "likes": 1048,
+      "caption": "O Senhor conhece até o meu suspiro. Por isso não me escondo dele.",
+      "subtitle": "“o Senhor conhece o meu suspiro” — Sl 38.9",
+      "ref": "Sl 38.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

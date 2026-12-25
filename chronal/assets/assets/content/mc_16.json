@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "marcos16": {
+      "word": "Ele não está aqui! Ele ressuscitou!",
+      "characterId": "maria_madalena",
+      "question": "Por que incluir e a Pedro?",
+      "characterAnswer": "Porque Pedro tinha negado e devia achar que estava fora. Eu ouvi o mensageiro mandar avisar os discípulos, e Pedro pelo nome. Ninguém ficava para trás.",
+      "appNote": "Os manuscritos mais antigos de Marcos terminam em 16.8; o trecho 16.9–20 foi acrescentado depois e resume aparições contadas nos outros Evangelhos.",
+      "ref": "Mc 16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_16",
+      "title": "Ele Ressuscitou!",
+      "ref": "Mc 16.1–20",
+      "state": "playable",
+      "description": "Passado o sábado, Maria Madalena, Salomé e Maria, mãe de Tiago, vão ao sepulcro com perfumes, pensando em quem vai rolar a pedra. A pedra já foi removida, e um jovem de branco diz: ele ressuscitou, não está aqui; vão dizer aos discípulos e a Pedro. Elas fogem assustadas. Jesus aparece primeiro a Maria Madalena e depois aos onze, envia-os ao mundo inteiro e é levado ao céu.",
+      "avatars": [
+        "maria_madalena",
+        "jesus",
+        "pedro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_16": [
+      {
+        "id": "st-mc16-1",
+        "characterId": "maria_madalena",
+        "time": "No Sepulcro ao Amanhecer",
+        "image": "assets/media/mc_16/mc16_marcos_16_post.jpg",
+        "mediaHint": "Três mulheres com frascos de perfume paradas diante de um sepulcro aberto, com a pedra enorme rolada para o lado.",
+        "ref": "Mc 16.1–20 · ONBV",
+        "caption": "Eu fui a primeira a vê-lo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_16": [
+      {
+        "id": "post-mc16-marcos-16",
+        "type": "image",
+        "characterId": "maria_madalena",
+        "time": "No Sepulcro ao Amanhecer",
+        "ref": "Mc 16.1–20 · ONBV",
+        "badge": "Marcos 16 · Jerusalém · A Pedra Removida",
+        "image": "assets/media/mc_16/mc16_marcos_16_post.jpg",
+        "mediaHint": "Três mulheres com frascos de perfume paradas diante de um sepulcro aberto, com a pedra enorme rolada para o lado.",
+        "featuredCharacters": [
+          "maria_madalena"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nós íamos discutindo quem rolaria a pedra. Ela já estava fora do lugar, e o jovem de branco disse: "
+          },
+          {
+            "type": "term",
+            "key": "marcos16",
+            "value": "Ele não está aqui! Ele ressuscitou!"
+          }
+        ],
+        "verse": {
+          "id": "mc-16-1-20",
+          "ref": "Marcos 16.1–20",
+          "book": "mc",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.16.NVI"
+        },
+        "contextNote": "16.15 envia os discípulos a pregar a boa-nova a todas as pessoas.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc16-1",
+      "eraId": "mc_16",
+      "seriesTitle": "Marcos · Jerusalém",
+      "nextLabel": "Voltar a Mc 1",
+      "nextReelId": "reel-mc01-1",
+      "characterId": "maria_madalena",
+      "videoAsset": "assets/media/mc_16/videos/mc16_marcos_16_reel.mp4",
+      "posterAsset": "assets/media/mc_16/mc16_marcos_16_post.jpg",
+      "mediaHint": "Três mulheres com frascos de perfume paradas diante de um sepulcro aberto, com a pedra enorme rolada para o lado.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Eu ouvi: Ele não está aqui! Ele ressuscitou!",
+      "subtitle": "“Vão ao mundo inteiro e preguem a boa-nova a todas as pessoas” — Mc 16.15",
+      "ref": "Mc 16.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

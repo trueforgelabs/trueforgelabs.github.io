@@ -1,0 +1,247 @@
+{
+  "characters": {
+    "farao_exodo": {
+      "id": "farao_exodo",
+      "name": "Faraó do Êxodo",
+      "handle": "@farao.exodo",
+      "avatar": "assets/characters/farao_exodo/avatar.jpg",
+      "sheetAsset": "assets/characters/farao_exodo/sheet.jpg",
+      "status": "Coração endurecido · Êx 5–14",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_05",
+      "bio": "Rei do Egito quando Moisés voltou de Midiã, depois da morte do Faraó que escravizou Israel. Recusou-se a deixar o povo partir e endureceu o coração diante das dez pragas, até o Mar Vermelho.",
+      "lineage": "Sucessor do Faraó da Opressão (Êx 2.23; 5.1–14.30)"
+    }
+  },
+  "terms": {
+    "quemEOSenhor": {
+      "word": "“Quem é o Senhor?”",
+      "characterId": "farao_exodo",
+      "question": "Por que a pergunta arrogante do Faraó em Êxodo 5.2 guia todo o restante dos capítulos 6 a 14?",
+      "characterAnswer": "Como soberano absoluto do Egito, eu me considerava representante vivo dos deuses do Nilo! Desprezei aquele Deus dos escravos perguntando: “Quem é o Senhor para que eu lhe obedeça?” — sem saber que as dez pragas e o Mar Vermelho existiriam justamente para responder essa pergunta diante do mundo inteiro!",
+      "appNote": "A resposta divina ecoará repetidamente ao longo das pragas: “Assim sabereis que eu sou o Senhor!” (Êx 7.5, 17; 8.10, 22; 9.14; 14.4, 18).",
+      "ref": "Êx 5.1–2 · ONBV"
+    },
+    "tijolosSemPalha": {
+      "word": "tijolos sem palha",
+      "characterId": "criacao",
+      "question": "Por que tirar a palha tornava a fabricação dos tijolos uma tortura quase impossível?",
+      "characterAnswer": "No Egito antigo, tijolos de barro seco ao sol precisavam de palha picada misturada à argila para dar liga e não rachar ao secar. Obrigar os escravos a catar restolho seco pelo campo inteiro e ainda entregar a MESMA cota diária de tijolos era uma punição brutal destinada a quebrar o ânimo do povo!",
+      "appNote": "A crise de Êxodo 5 mostra um princípio espiritual real: muitas vezes, logo após dar o primeiro passo de obediência, a situação parece piorar drasticamente antes que a libertação de Deus apareça.",
+      "ref": "Êx 5.6–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_05",
+      "title": "“Deixa Ir o Meu Povo” · Tijolos Sem Palha",
+      "ref": "Êx 5.1–23",
+      "state": "playable",
+      "description": "Moisés e Arão confrontam o Faraó pela primeira vez; o rei zomba do Senhor e dobra a carga de trabalho exigindo tijolos sem palha, mergulhando o povo e Moisés em crise.",
+      "avatars": [
+        "moises",
+        "arao",
+        "farao_exodo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_05": [
+      {
+        "id": "st-ex05-1",
+        "characterId": "moises",
+        "time": "Trono do Egito · Primeiro confronto",
+        "image": "assets/media/ex_05/ex05_confronto_farao_post.jpg",
+        "mediaHint": "Salão colossal do trono egípcio com pilares pintados: Moisés e Arão (aparências canônicas) de pé com coragem diante do trono elevado do Faraó do Êxodo (aparência canônica, expressão arrogante e hostil).",
+        "ref": "Êx 5.1–5 · ONBV",
+        "caption": "Entramos na corte real e declaramos: “Assim diz o Senhor, Deus de Israel: Deixa ir o meu povo!” O Faraó zombou: “Quem é o Senhor? Não conheço o Senhor e não deixarei Israel ir!”"
+      },
+      {
+        "id": "st-ex05-2",
+        "characterId": "moises",
+        "time": "Campos de barro · Crise e clamor",
+        "image": "assets/media/ex_05/ex05_tijolos_sem_palha_post.jpg",
+        "mediaHint": "Entardecer sombrio nos campos de barro do Egito: trabalhadores israelitas exaustos colhendo restolho seco sob o olhar dos capatazes, enquanto Moisés (aparência canônica) ajoelha-se angustiado clamando a Deus.",
+        "ref": "Êx 5.6–23 · ONBV",
+        "caption": "Em vez de libertar o povo, o Faraó cortou a palha e manteve a mesma cota de tijolos. Os capatazes israelitas me culparam — e eu fui direto clamar ao Senhor: “Por que trataste mal este povo?”"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_05": [
+      {
+        "id": "post-ex05-audiencia-farao",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Palácio Real · “Quem é o Senhor?”",
+        "ref": "Êx 5.1–5 · ONBV",
+        "badge": "Diálogo · Parte 1/3 · Primeiro embate",
+        "image": "assets/media/ex_05/ex05_confronto_farao_post.jpg",
+        "mediaHint": "Moisés (segurando o cajado de Deus) e Arão diante do Faraó do Êxodo (aparências canônicas) na sala monumental do trono egípcio.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "farao_exodo"
+        ],
+        "likes": 892,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu e "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " entregamos a palavra de Deus diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_exodo",
+            "value": "@farao.exodo"
+          },
+          {
+            "type": "text",
+            "value": " — e ele respondeu com arrogância: "
+          },
+          {
+            "type": "term",
+            "key": "quemEOSenhor",
+            "value": "“Quem é o Senhor?”"
+          },
+          {
+            "type": "text",
+            "value": " A partir de hoje, o Egito inteiro descobrirá a resposta!"
+          }
+        ],
+        "verse": {
+          "id": "ex-5-1-5",
+          "ref": "Êxodo 5.1–5",
+          "book": "ex",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.5.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare no grande tema teológico de Êxodo: o povo é liberto não apenas “da escravidão”, mas “para adorar a Deus” (servir ao Senhor em vez de servir ao Faraó).",
+        "comments": [
+          {
+            "characterId": "moises",
+            "role": "A mensagem do Senhor (Êx 5.1)",
+            "text": "Assim diz o Senhor, o Deus de Israel: “Deixa ir o meu povo, para que me celebre uma festa no deserto!”",
+            "replies": [
+              {
+                "characterId": "farao_exodo",
+                "role": "Desprezo real (Êx 5.2)",
+                "text": "Quem é o Senhor, para que eu ouça a sua voz e deixe ir Israel?! Eu não conheço esse Senhor, e muito menos deixarei Israel sair daqui!"
+              },
+              {
+                "characterId": "arao",
+                "role": "Insistência corajosa (Êx 5.3–5)",
+                "text": "O Deus dos hebreus veio ao nosso encontro! Pedimos que nos deixe caminhar três dias no deserto para oferecer sacrifícios ao Senhor, nosso Deus. Mas o rei nos expulsou dizendo que estávamos apenas distraindo os escravos do trabalho!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-ex05-tijolos-sem-palha",
+        "type": "image",
+        "characterId": "farao_exodo",
+        "time": "Canteiros do Egito · Retaliação cruel",
+        "ref": "Êx 5.6–19 · ONBV",
+        "badge": "Êxodo 5 · Parte 2/3 · Carga dobrada",
+        "image": "assets/media/ex_05/ex05_tijolos_sem_palha_post.jpg",
+        "mediaHint": "Campos poeirentos e olarias do Egito sob sol impiedoso: israelitas exaustos juntando palha seca pelo chão enquanto feitores egípcios cobram a cota intacta de tijolos.",
+        "featuredCharacters": [
+          "farao_exodo",
+          "moises",
+          "arao"
+        ],
+        "likes": 624,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ordenei hoje mesmo aos feitores que cortem a palha dos hebreus: que produzam "
+          },
+          {
+            "type": "term",
+            "key": "tijolosSemPalha",
+            "value": "tijolos sem palha"
+          },
+          {
+            "type": "text",
+            "value": " sem diminuir um único tijolo da cota diária! Quando os capatazes vieram reclamar ao meu trono, dei a única resposta que merecem: “Vocês são preguiçosos!”"
+          }
+        ],
+        "verse": {
+          "id": "ex-5-6-19",
+          "ref": "Êxodo 5.6–19",
+          "book": "ex",
+          "chapter": 5,
+          "fromVerse": 6,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.5.NVI"
+        },
+        "contextNote": "O Faraó usa uma tática clássica da tirania: aumentar o sofrimento para fazer o povo oprimido se voltar contra os próprios libertadores.",
+        "comments": []
+      },
+      {
+        "id": "post-ex05-desabafo-moises",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Noite em Gósen · Oração sincera na crise",
+        "ref": "Êx 5.20–23 · ONBV",
+        "badge": "Êxodo 5 · Parte 3/3 · “Por que me enviaste?”",
+        "image": "assets/media/ex_05/ex05_clamor_moises_post.jpg",
+        "mediaHint": "Noite silenciosa sob o céu estrelado em Gósen: Moisés (aparência canônica) ajoelhado sozinho com o coração abatido erguendo os olhos a Deus em oração honesta e dolorosa.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 845,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao saírem da presença do rei, os próprios líderes do nosso povo nos censuraram dizendo que pusemos uma espada nas mãos do Faraó contra eles! Levei toda a minha dor diretamente ao Senhor: “Por que me enviaste? Desde que falei em teu nome, tudo piorou para este povo, e ainda não os livraste!”"
+          }
+        ],
+        "verse": {
+          "id": "ex-5-20-23",
+          "ref": "Êxodo 5.20–23",
+          "book": "ex",
+          "chapter": 5,
+          "fromVerse": 20,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.5.NVI"
+        },
+        "contextNote": "A Bíblia acolhe o lamento honesto: Moisés não finge serenidade falsa nem abandona Deus — ele leva sua frustração crua direto à presença do Senhor, que responderá com majestade em Êxodo 6.1!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex05-1",
+      "eraId": "ex_05",
+      "seriesTitle": "Êxodo 5 · “Quem é o Senhor?”",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex05-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_05/videos/ex05_confronto_farao.mp4",
+      "posterAsset": "assets/media/ex_05/ex05_confronto_farao_post.jpg",
+      "mediaHint": "Vídeo animado: o primeiro embate tenso de Moisés e Arão diante do trono imponente do Faraó seguido pelo clamor sincero de Moisés na noite de Gósen.",
+      "durationLabel": "0:12",
+      "likes": 830,
+      "caption": "O Faraó desafia Deus e dobra o peso da escravidão — mas a hora do poder do Senhor está prestes a começar.",
+      "subtitle": "“Quem é o Senhor, para que eu lhe obedeça?” — Êx 5.2",
+      "ref": "Êx 5.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

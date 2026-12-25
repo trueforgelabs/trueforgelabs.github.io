@@ -1,0 +1,130 @@
+{
+  "characters": {},
+  "terms": {
+    "vaDepressa": {
+      "word": "vá depressa e faça isso ao judeu Mordecai",
+      "characterId": "xerxes",
+      "question": "O que aconteceu quando você mandou Hamã honrar Mordecai?",
+      "characterAnswer": "Hamã pensou que a honra era para ele. Teve de vestir Mordecai com o meu manto e conduzi-lo pelas ruas gritando: é assim que o rei honra quem deseja honrar! Voltou para casa humilhado.",
+      "appNote": "A insônia do rei acontece na mesma noite em que Hamã prepara a forca (Et 5.14–6.4). A mulher de Hamã prevê a sua queda: 'Você não terá condições de enfrentá-lo' (6.13).",
+      "ref": "Et 6.1–11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "et_06",
+      "title": "A Noite em que o Rei Não Dormiu",
+      "ref": "Et 6.1–14",
+      "state": "playable",
+      "description": "Naquela noite, o rei não consegue dormir e manda ler os registros do reino. Descobre que Mordecai salvou a sua vida e nunca foi recompensado. Hamã chega para pedir a forca de Mordecai, e o rei lhe pergunta como honrar um homem que lhe agrada. Pensando em si mesmo, Hamã sugere manto, cavalo e proclamação, e acaba conduzindo Mordecai pelas ruas.",
+      "avatars": [
+        "xerxes",
+        "hama",
+        "mordecai"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "et_06": [
+      {
+        "id": "st-et06-1",
+        "characterId": "xerxes",
+        "time": "Quarto do Rei · Madrugada",
+        "image": "assets/media/et_06/et06_noite_sem_sono_post.jpg",
+        "mediaHint": "O rei Xerxes sentado na cama à luz de lamparinas ouvindo um escriba ler um rolo dos registros do reino, enquanto pela janela Hamã chega ao pátio de madrugada.",
+        "ref": "Et 6.1–14 · ONBV",
+        "caption": "Naquela noite eu não conseguia dormir. Mandei trazer o livro dos registros do reino e pedi que o lessem para mim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "et_06": [
+      {
+        "id": "post-et06-noite-sem-sono",
+        "type": "image",
+        "characterId": "xerxes",
+        "time": "Quarto do Rei · Madrugada",
+        "ref": "Et 6.1–14 · ONBV",
+        "badge": "Ester 6 · Susã · Honrado pelo Rei",
+        "image": "assets/media/et_06/et06_noite_sem_sono_post.jpg",
+        "mediaHint": "O rei Xerxes sentado na cama à luz de lamparinas ouvindo um escriba ler um rolo dos registros do reino, enquanto pela janela Hamã chega ao pátio de madrugada.",
+        "featuredCharacters": [
+          "xerxes",
+          "hama",
+          "mordecai"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Leram que "
+          },
+          {
+            "type": "mention",
+            "characterId": "mordecai",
+            "value": "@mordecai.susa"
+          },
+          {
+            "type": "text",
+            "value": " tinha denunciado o plano de Bigtã e Teres para me matar. Perguntei: que honra ele recebeu? Nenhuma. "
+          },
+          {
+            "type": "mention",
+            "characterId": "hama",
+            "value": "@hama.agagita"
+          },
+          {
+            "type": "text",
+            "value": " estava no pátio, e perguntei a ele o que fazer por um homem que eu desejava honrar. Ele descreveu o meu manto e o meu cavalo. Respondi: "
+          },
+          {
+            "type": "term",
+            "key": "vaDepressa",
+            "value": "vá depressa e faça isso ao judeu Mordecai"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "et-06-1-14",
+          "ref": "Ester 6.1–14",
+          "book": "et",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EST.6.NVI"
+        },
+        "contextNote": "Enquanto Hamã ainda falava com a família, os oficiais do rei chegaram para levá-lo ao banquete de Ester (Et 6.14).",
+        "comments": [
+          {
+            "characterId": "hama",
+            "role": "Primeiro-ministro",
+            "text": "É assim que o rei honra as pessoas que verdadeiramente ele deseja honrar."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-et06-1",
+      "eraId": "et_06",
+      "seriesTitle": "Ester · Os Banquetes",
+      "nextLabel": "Ir para Et 7",
+      "nextReelId": "reel-et07-1",
+      "characterId": "xerxes",
+      "videoAsset": "assets/media/et_06/videos/et06_noite_sem_sono_reel.mp4",
+      "posterAsset": "assets/media/et_06/et06_noite_sem_sono_post.jpg",
+      "mediaHint": "O rei Xerxes sentado na cama à luz de lamparinas ouvindo um escriba ler um rolo dos registros do reino, enquanto pela janela Hamã chega ao pátio de madrugada.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Numa noite sem sono, descobri que nunca tinha honrado quem salvou a minha vida.",
+      "subtitle": "“Naquela noite o rei não conseguia dormir” — Et 6.1",
+      "ref": "Et 6.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

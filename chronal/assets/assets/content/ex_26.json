@@ -1,0 +1,134 @@
+{
+  "characters": {},
+  "terms": {
+    "cortinasQuerubins": {
+      "word": "cortinas de linho fino azul, púrpura e carmesim com querubins",
+      "characterId": "moises",
+      "question": "Por que havia querubins bordados nas cortinas e no Véu do Tabernáculo?",
+      "characterAnswer": "Lembra dos querubins colocados à entrada oriental do Jardim do Éden? Ao bordar querubins nas cortinas e no Véu interno que separa o Lugar Santo do Lugar Santíssimo, Deus nos lembra que entrar no santuário é caminhar de volta em direção à comunhão perdida no Éden!",
+      "appNote": "A estrutura desmontável com tábuas de acácia revestidas de ouro, encaixes de prata e quatro camadas de cobertas externas tornava o Tabernáculo leve, portátil e resistente às tempestades do deserto.",
+      "ref": "Êx 26.1–37 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_26",
+      "title": "A Tenda Sagrada · Cortinas, Tábuas e o Véu",
+      "ref": "Êx 26.1–37",
+      "state": "playable",
+      "description": "Os detalhes arquitetônicos da morada portátil de Deus: cortinas bordadas com querubins, quatro camadas de cobertas, tábuas douradas encaixadas em prata e o Véu do Lugar Santíssimo.",
+      "avatars": [
+        "moises",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_26": [
+      {
+        "id": "st-ex26-1",
+        "characterId": "moises",
+        "time": "Sinai · Arquitetura portátil",
+        "image": "assets/media/ex_26/ex26_tabernaculo_estrutura_post.jpg",
+        "mediaHint": "Ilustração arquitetônica editorial em corte luminoso do Tabernáculo desmontável: tábuas verticais de acácia revestidas de ouro sobre bases de prata, cortinas em azul, púrpura e escarlate com querubins e o Véu interno separando o Lugar Santíssimo.",
+        "ref": "Êx 26.1–37 · ONBV",
+        "caption": "Uma tenda real portátil no meio das nossas tendas: quatro camadas de cobertura por fora, ouro e cortinas bordadas com querubins por dentro — e o Véu diante da Arca."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_26": [
+      {
+        "id": "post-ex26-cortinas-cobertas",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Beleza interior e proteção externa",
+        "ref": "Êx 26.1–30 · ONBV",
+        "badge": "Êxodo 26 · Parte 1/2 · Cortinas e estrutura",
+        "image": "assets/media/ex_26/ex26_tabernaculo_estrutura_post.jpg",
+        "mediaHint": "Vista detalhada das cortinas tecidas em azul, púrpura e carmesim presas por colchetes de ouro sobre a armação de tábuas de acácia douradas apoiadas em bases sólidas de prata.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 674,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Por fora, o Tabernáculo tem cobertas simples e resistentes de pelo de cabra e peles de carneiro tingidas contra o sol e a areia; mas por dentro resplandece em "
+          },
+          {
+            "type": "term",
+            "key": "cortinasQuerubins",
+            "value": "cortinas de linho fino azul, púrpura e carmesim com querubins"
+          },
+          {
+            "type": "text",
+            "value": ", sustentadas por tábuas de acácia revestidas de ouro encaixadas sobre bases de prata!"
+          }
+        ],
+        "verse": {
+          "id": "ex-26-1-30",
+          "ref": "Êxodo 26.1–30",
+          "book": "ex",
+          "chapter": 26,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.26.NVI"
+        },
+        "contextNote": "Repare na genialidade de engenharia: cada peça do Tabernáculo (tábuas, travessas, bases, cortinas) foi projetada para ser montada e desmontada pelos levitas toda vez que a Coluna de Nuvem se movesse!",
+        "comments": []
+      },
+      {
+        "id": "post-ex26-veu-lugar-santissimo",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Sinai · Lugar Santo e Lugar Santíssimo",
+        "ref": "Êx 26.31–37 · ONBV",
+        "badge": "Êxodo 26 · Parte 2/2 · O Véu",
+        "image": "assets/media/ex_26/ex26_veu_santissimo_post.jpg",
+        "mediaHint": "Interior solene e dourado do Lugar Santo: o majestoso Véu tecido em azul, púrpura e escarlate com querubins suspenso sobre quatro colunas douradas diante da luminosidade suave do Lugar Santíssimo onde repousa a Arca.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 782,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No interior da tenda, um Véu precioso suspenso sobre quatro colunas revestidas de ouro separa o Lugar Santo (com o Candelabro ao sul e a Mesa dos Pães ao norte) do Lugar Santíssimo onde fica a Arca da Aliança — lembrando a santidade indizível de Deus!"
+          }
+        ],
+        "verse": {
+          "id": "ex-26-31-37",
+          "ref": "Êxodo 26.31–37",
+          "book": "ex",
+          "chapter": 26,
+          "fromVerse": 31,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.26.NVI"
+        },
+        "contextNote": "O Véu do santuário (v. 31–33) ensina que o acesso ao Deus santo não é trivial — mas séculos depois o Novo Testamento anunciaria o rasgar desse véu de alto a baixo abrindo o caminho vivo até Deus!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex26-1",
+      "eraId": "ex_26",
+      "seriesTitle": "A Tenda Sagrada · Do Pátio ao Véu do Santíssimo",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex26-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_26/videos/ex26_veu_santissimo.mp4",
+      "posterAsset": "assets/media/ex_26/ex26_veu_santissimo_post.jpg",
+      "mediaHint": "Vídeo animado: câmera atravessando suavemente a cortina de entrada do Lugar Santo até a luz dourada que brilha diante do Véu bordado com querubins.",
+      "durationLabel": "0:12",
+      "likes": 715,
+      "caption": "Simples por fora contra o deserto, resplandecente por dentro em ouro e querubins: a arquitetura da Tenda Sagrada.",
+      "subtitle": "“O véu separará o Lugar Santo do Lugar Santíssimo.” — Êx 26.33",
+      "ref": "Êx 26.1–37 · ONBV",
+      "comments": []
+    }
+  ]
+}

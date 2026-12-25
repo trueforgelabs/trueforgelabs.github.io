@@ -1,0 +1,109 @@
+{
+  "characters": {},
+  "terms": {
+    "chibolete": {
+      "word": "Chibolete",
+      "characterId": "jefte",
+      "question": "Por que uma simples palavra decidia quem vivia nas passagens do Jordão?",
+      "characterAnswer": "Os homens de Efraim não conseguiam pronunciar o som 'ch' do jeito que falamos em Gileade — diziam 'Sibolete'. Uma palavra que significa 'espiga' ou 'correnteza' virou senha entre irmãos. Nunca imaginei que o sotaque separaria Israel de Israel.",
+      "appNote": "'Xibolete' tornou-se, em várias línguas, sinônimo de senha ou marca de identidade de grupo, a partir deste episódio (Jz 12.5–6).",
+      "ref": "Jz 12.5–6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_12",
+      "title": "Chibolete",
+      "ref": "Jz 12.1–15",
+      "state": "playable",
+      "description": "Os efraimitas, ofendidos por não terem sido chamados, ameaçam Jefté. Os homens de Gileade tomam as passagens do Jordão e identificam os fugitivos pela pronúncia de 'Chibolete'. Depois, Ibsã, Elom e Abdom julgam Israel.",
+      "avatars": [
+        "jefte",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_12": [
+      {
+        "id": "st-jz12-1",
+        "characterId": "jefte",
+        "time": "Passagens do Jordão · Gileade",
+        "image": "assets/media/jz_12/jz12_chibolete_post.jpg",
+        "mediaHint": "Guardas de Gileade num vau raso do rio Jordão ao entardecer, interrogando um viajante efraimita enquanto outros esperam na margem oposta.",
+        "ref": "Jz 12.1–15 · ONBV",
+        "caption": "Os homens de Efraim vieram dizer que iam queimar a minha casa comigo dentro, porque não foram chamados para lutar contra Amom. Eu os chamei, e ninguém veio!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_12": [
+      {
+        "id": "post-jz12-chibolete",
+        "type": "image",
+        "characterId": "jefte",
+        "time": "Passagens do Jordão · Gileade",
+        "ref": "Jz 12.1–15 · ONBV",
+        "badge": "Juízes 12 · Guerra entre Irmãos · Chibolete",
+        "image": "assets/media/jz_12/jz12_chibolete_post.jpg",
+        "mediaHint": "Guardas de Gileade num vau raso do rio Jordão ao entardecer, interrogando um viajante efraimita enquanto outros esperam na margem oposta.",
+        "featuredCharacters": [
+          "jefte"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Arrisquei minha vida sozinho contra Amom, e agora meus irmãos de Efraim vêm me ameaçar. Tomamos as passagens do Jordão: quem dizia que não era efraimita precisava pronunciar "
+          },
+          {
+            "type": "term",
+            "key": "chibolete",
+            "value": "Chibolete"
+          },
+          {
+            "type": "text",
+            "value": ". Israel derramando sangue de Israel... foi o dia mais amargo desde que me tornei chefe de Gileade."
+          }
+        ],
+        "verse": {
+          "id": "jz-12-1-15",
+          "ref": "Juízes 12.1–15",
+          "book": "jz",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.12.NVI"
+        },
+        "contextNote": "Jz 12 mostra a escalada das rivalidades internas: Efraim já havia reclamado com Gideão (Jz 8.1–3), mas Jefté responde com espada em vez de diplomacia.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "Jefté julgou Israel durante seis anos e foi sepultado em uma das cidades de Gileade. Depois dele julgaram Ibsã de Belém, Elom de Zebulom e Abdom de Piratom."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz12-1",
+      "eraId": "jz_12",
+      "seriesTitle": "Tempo dos Juízes · Jefté de Gileade",
+      "nextLabel": "Ir para Jz 13",
+      "nextReelId": "reel-jz13-1",
+      "characterId": "jefte",
+      "videoAsset": "assets/media/jz_12/videos/jz12_chibolete_reel.mp4",
+      "posterAsset": "assets/media/jz_12/jz12_chibolete_post.jpg",
+      "mediaHint": "Guardas de Gileade num vau raso do rio Jordão ao entardecer, interrogando um viajante efraimita enquanto outros esperam na margem oposta.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Eu vi uma palavra no vau do Jordão separar irmão de irmão.",
+      "subtitle": "“os guardas exigiam que ele pronunciasse a palavra “Chibolete”” — Jz 12.6",
+      "ref": "Jz 12.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

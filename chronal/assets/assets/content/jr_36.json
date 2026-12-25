@@ -1,0 +1,131 @@
+{
+  "characters": {
+    "baruque": {
+      "id": "baruque",
+      "name": "Baruque",
+      "handle": "@baruque.escriba",
+      "avatar": "assets/characters/baruque/avatar.jpg",
+      "sheetAsset": "assets/characters/baruque/sheet.jpg",
+      "status": "Escrevendo de novo o que o fogo queimou",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jr_36",
+      "bio": "Filho de Nerias, escriba e amigo fiel de Jeremias. Escrevi no rolo as palavras que o profeta me ditou e as li no templo. Quando o rei queimou o rolo, eu escrevi tudo outra vez. O Senhor me prometeu a vida como recompensa.",
+      "lineage": "Filho de Nerias · Escriba"
+    },
+    "nerias": {
+      "id": "nerias",
+      "name": "Nerias",
+      "handle": "@nerias.juda",
+      "avatar": "assets/characters/nerias/avatar.jpg",
+      "sheetAsset": "assets/characters/nerias/sheet.jpg",
+      "status": "Pai de Baruque · Jr 36",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jr_36",
+      "bio": "Filho de Maaseias em Judá e pai de Baruque, o fiel escriba do profeta Jeremias, e de Seraías.",
+      "lineage": "Pai de Baruque e Seraías (Jr 32.12; 36.4; 51.59)"
+    }
+  },
+  "terms": {
+    "jeremias36": {
+      "word": "Então Jeremias pegou outro rolo",
+      "characterId": "baruque",
+      "question": "O que o rei ganhou queimando o rolo?",
+      "characterAnswer": "Nada. Eu vi que a palavra de Deus não queima. O rolo voltou maior do que antes, e o juízo sobre o rei ficou mais pesado.",
+      "appNote": "Um selo de argila com a inscrição Berequiahu filho de Neriahu, o escriba, foi publicado em 1975 e associado a Baruque; a sua autenticidade é discutida. 1 Pe 1.25 diz que a palavra do Senhor permanece para sempre.",
+      "ref": "Jr 36 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_36",
+      "title": "O Rolo Queimado",
+      "ref": "Jr 36.1–32",
+      "state": "playable",
+      "description": "No quarto ano de Jeoaquim, Deus manda escrever num rolo todas as suas palavras. Jeremias dita, e Baruque escreve e lê no templo num dia de jejum. Os oficiais levam o rolo ao rei. Jeoaquim, junto ao braseiro, corta cada pedaço lido com uma faca e o joga no fogo. Jeremias dita tudo de novo a Baruque, e mais ainda.",
+      "avatars": [
+        "baruque",
+        "jeremias",
+        "jeoaquim"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_36": [
+      {
+        "id": "st-jr36-1",
+        "characterId": "baruque",
+        "time": "Junto ao Braseiro",
+        "image": "assets/media/jr_36/jr36_jeremias_36_post.jpg",
+        "mediaHint": "O rei Jeoaquim sentado junto ao braseiro no palácio de inverno, cortando com uma faca um rolo e jogando os pedaços no fogo.",
+        "ref": "Jr 36.1–32 · ONBV",
+        "caption": "Eu escrevi o rolo, e o rei o queimou pedaço por pedaço."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_36": [
+      {
+        "id": "post-jr36-jeremias-36",
+        "type": "image",
+        "characterId": "baruque",
+        "time": "Junto ao Braseiro",
+        "ref": "Jr 36.1–32 · ONBV",
+        "badge": "Jeremias 36 · Jerusalém · A Palavra Não Queima",
+        "image": "assets/media/jr_36/jr36_jeremias_36_post.jpg",
+        "mediaHint": "O rei Jeoaquim sentado junto ao braseiro no palácio de inverno, cortando com uma faca um rolo e jogando os pedaços no fogo.",
+        "featuredCharacters": [
+          "baruque"
+        ],
+        "likes": 832,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu li o rolo no templo, e os oficiais tremeram. O rei cortou e queimou tudo. "
+          },
+          {
+            "type": "term",
+            "key": "jeremias36",
+            "value": "Então Jeremias pegou outro rolo"
+          },
+          {
+            "type": "text",
+            "value": ", e eu escrevi tudo outra vez."
+          }
+        ],
+        "verse": {
+          "id": "jr-36-1-32",
+          "ref": "Jeremias 36.1–32",
+          "book": "jr",
+          "chapter": 36,
+          "fromVerse": 1,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.36.NVI"
+        },
+        "contextNote": "O ano 605–604 a.C. foi o mesmo em que Nabucodonosor venceu em Carquemis e levou Daniel (Dn 1.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr36-1",
+      "eraId": "jr_36",
+      "seriesTitle": "Jeremias · A Queda de Jerusalém",
+      "nextLabel": "Ir para Jr 37",
+      "nextReelId": "reel-jr37-1",
+      "characterId": "baruque",
+      "videoAsset": "assets/media/jr_36/videos/jr36_jeremias_36_reel.mp4",
+      "posterAsset": "assets/media/jr_36/jr36_jeremias_36_post.jpg",
+      "mediaHint": "O rei Jeoaquim sentado junto ao braseiro no palácio de inverno, cortando com uma faca um rolo e jogando os pedaços no fogo.",
+      "durationLabel": "0:34",
+      "likes": 966,
+      "caption": "Eu escrevi de novo: a palavra de Deus não queima.",
+      "subtitle": "“Então Jeremias pegou outro rolo” — Jr 36.32",
+      "ref": "Jr 36.1–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

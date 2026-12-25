@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo33": {
+      "word": "Feliz é o povo que tem o Senhor como seu Deus",
+      "characterId": "criacao",
+      "question": "O que torna um povo feliz?",
+      "characterAnswer": "Não o tamanho do exército nem a força do cavalo, diz o salmo. O povo feliz é aquele que tem o Senhor como Deus e espera no seu amor.",
+      "appNote": "O Sl 33 ecoa Gn 1: o Senhor criou pela palavra (33.6, 9). O rei não se salva pelo tamanho do exército (33.16–17).",
+      "ref": "Sl 33 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_33",
+      "title": "Um Cântico Novo",
+      "ref": "Sl 33.1–22",
+      "state": "playable",
+      "description": "O salmista convida os justos a cantar um cântico novo com harpa e lira. A palavra do Senhor é reta, e por ela os céus foram feitos. Os planos das nações fracassam, mas os do Senhor permanecem. Feliz é o povo cujo Deus é o Senhor.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_33": [
+      {
+        "id": "st-sl33-1",
+        "characterId": "criacao",
+        "time": "Harpa de Dez Cordas",
+        "image": "assets/media/sl_33/sl33_salmo_33_post.jpg",
+        "mediaHint": "Músicos tocando harpas e liras ao ar livre sob um céu estrelado, com o mar ao fundo guardado entre montanhas.",
+        "ref": "Sl 33.1–22 · ONBV",
+        "caption": "O salmista convida: cantem ao Senhor um cântico novo, toquem bem e com alegria."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_33": [
+      {
+        "id": "post-sl33-salmo-33",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Harpa de Dez Cordas",
+        "ref": "Sl 33.1–22 · ONBV",
+        "badge": "Salmos 33 · Salmo · Pela Palavra Foram Feitos os Céus",
+        "image": "assets/media/sl_33/sl33_salmo_33_post.jpg",
+        "mediaHint": "Músicos tocando harpas e liras ao ar livre sob um céu estrelado, com o mar ao fundo guardado entre montanhas.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 721,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pela palavra do Senhor os céus foram feitos; ele juntou as águas do mar. Os planos das nações fracassam, mas os do Senhor permanecem para sempre. "
+          },
+          {
+            "type": "term",
+            "key": "salmo33",
+            "value": "Feliz é o povo que tem o Senhor como seu Deus"
+          },
+          {
+            "type": "text",
+            "value": ", o povo que ele escolheu."
+          }
+        ],
+        "verse": {
+          "id": "sl-33-1-22",
+          "ref": "Salmos 33.1–22",
+          "book": "sl",
+          "chapter": 33,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.33.NVI"
+        },
+        "contextNote": "O Sl 33 é um dos poucos salmos do Primeiro Livro sem título.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl33-1",
+      "eraId": "sl_33",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 34",
+      "nextReelId": "reel-sl34-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_33/videos/sl33_salmo_33_reel.mp4",
+      "posterAsset": "assets/media/sl_33/sl33_salmo_33_post.jpg",
+      "mediaHint": "Músicos tocando harpas e liras ao ar livre sob um céu estrelado, com o mar ao fundo guardado entre montanhas.",
+      "durationLabel": "0:31",
+      "likes": 843,
+      "caption": "Pela palavra do Senhor os céus foram feitos. Feliz o povo que o tem como Deus.",
+      "subtitle": "“Feliz é o povo que tem o Senhor como seu Deus” — Sl 33.12",
+      "ref": "Sl 33.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

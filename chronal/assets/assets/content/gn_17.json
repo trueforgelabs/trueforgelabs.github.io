@@ -1,0 +1,350 @@
+{
+  "terms": {
+    "elShaddai": {
+      "word": "Deus Todo-Poderoso",
+      "characterId": "abraao",
+      "question": "Por que Deus se apresenta pela primeira vez como “Deus Todo-Poderoso” aos meus 99 anos?",
+      "characterAnswer": "Porque humanamente minha idade e a de Sara já não ofereciam nenhuma esperança natural de filhos — era o instante exato de revelar que Ele é El Shaddai, o Todo-Poderoso que cumpre o impossível.",
+      "appNote": "Em hebraico, \"El Shaddai\" (tradicionalmente “Deus Todo-Poderoso”). Esta revelação marca o reaparecimento do Senhor treze anos após o nascimento de Ismael.",
+      "ref": "Gn 17.1 · ONBV"
+    },
+    "mudancaNomes": {
+      "word": "Abraão e Sara",
+      "characterId": "criacao",
+      "question": "O que mudou quando Deus trocou “Abrão” e “Sarai” para “Abraão” e “Sara”?",
+      "characterAnswer": "Abrão (“pai exaltado”) tornou-se Abraão (“pai de multidões/nações”), e Sarai tornou-se Sara (“princesa” — mãe de nações e reis). Deus inseriu a letra hebraica *he* (do Seu próprio nome YHWH) no nome de ambos!",
+      "appNote": "A troca de nomes na Bíblia indica uma nova identidade e missão dada por Deus. A partir de Gênesis 17, o texto passa a chamá-los definitivamente de Abraão e Sara.",
+      "ref": "Gn 17.5, 15 · ONBV"
+    },
+    "circuncisao": {
+      "word": "circuncisão",
+      "characterId": "criacao",
+      "question": "Qual o significado do sinal da circuncisão ao oitavo dia?",
+      "characterAnswer": "Assim como o arco-íris nas nuvens selou a aliança com Noé, a circuncisão tornou-se o sinal permanente na carne de que os descendentes de Abraão pertenciam à aliança de Deus.",
+      "appNote": "Realizada no oitavo dia de vida (Gn 17.12), a circuncisão simbolizava consagração total a Deus e a lembrança de que a descendência prometida viria pelo poder da graça, não apenas da força humana.",
+      "ref": "Gn 17.10–14 · ONBV"
+    },
+    "nomeIsaque": {
+      "word": "Isaque",
+      "characterId": "abraao",
+      "question": "Por que Deus mandou dar ao filho prometido o nome “Isaque”?",
+      "characterAnswer": "Porque quando ouvi que um homem de cem anos e uma mulher de noventa teriam um filho, caí com o rosto em terra e ri de assombro! Deus transformou nosso riso de espanto no próprio nome do menino: Isaque (“ele ri”).",
+      "appNote": "Em hebraico, \"Yitschaq\" (“ele ri”). O riso aparece três vezes nessa história: o riso assombrado de Abraão (Gn 17.17), o riso incrédulo de Sara (Gn 18.12) e o riso transbordante de alegria quando Isaque finalmente nasce (Gn 21.6)!",
+      "ref": "Gn 17.17–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_17",
+      "title": "Novo Nome e Aliança Perpétua",
+      "ref": "Gn 17.1–27",
+      "state": "playable",
+      "description": "Aos 99 anos, El Shaddai renomeia Abrão e Sarai como Abraão e Sara, institui o sinal da aliança e anuncia o nascimento de Isaque.",
+      "avatars": [
+        "abraao",
+        "sara",
+        "ismael"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_17": [
+      {
+        "id": "st-gn17-1",
+        "characterId": "abraao",
+        "time": "Aos 99 anos · Novo nome",
+        "image": "assets/media/gn_17/gn17_el_shaddai_post.jpg",
+        "mediaHint": "Abraão (aparência canônica, barba mais grisalha aos 99 anos) prostrado com o rosto em terra em reverência sob um feixe radiante de luz dourada em Manre.",
+        "ref": "Gn 17.1–5 · ONBV",
+        "caption": "Treze anos depois, o Deus Todo-Poderoso apareceu novamente e mudou meu nome: já não sou Abrão, mas Abraão — pai de muitas nações."
+      },
+      {
+        "id": "st-gn17-2",
+        "characterId": "sara",
+        "time": "Aos 90 anos · Chamada de Sara",
+        "image": "assets/media/gn_17/gn17_promessa_sara_post.jpg",
+        "mediaHint": "Abraão compartilhando emocionado com Sara (aparências canônicas maduras) a notícia do novo nome “Sara” e da promessa de um filho dentro de um ano.",
+        "ref": "Gn 17.15–19 · ONBV",
+        "caption": "Ele me chamou de Sara — princesa, mãe de reis e nações — e disse que dentro de um ano eu teria um filho chamado Isaque."
+      },
+      {
+        "id": "st-gn17-3",
+        "characterId": "ismael",
+        "time": "Aos 13 anos · Sinal da aliança",
+        "image": "assets/media/gn_17/gn17_bencao_ismael_post.jpg",
+        "mediaHint": "Abraão colocando a mão com carinho paterno sobre o ombro do adolescente Ismael (13 anos, aparência canônica) diante do acampamento sob o céu azul.",
+        "ref": "Gn 17.20, 25–26 · ONBV",
+        "caption": "Meu pai orou por mim diante do Senhor, e Deus prometeu me abençoar e fazer de mim também uma grande nação de doze príncipes."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_17": [
+      {
+        "id": "post-gn17-novo-nome",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Manre · 99 anos",
+        "ref": "Gn 17.1–8 · ONBV",
+        "badge": "Gênesis 17 · Parte 1/4 · El Shaddai",
+        "image": "assets/media/gn_17/gn17_el_shaddai_post.jpg",
+        "mediaHint": "Abraão (aparência canônica aos 99 anos) ajoelhado com o rosto em terra diante de uma luz celestial serena junto às tendas em Manre.",
+        "featuredCharacters": [
+          "abraao"
+        ],
+        "likes": 594,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Aos 99 anos, o Senhor apareceu como o "
+          },
+          {
+            "type": "term",
+            "key": "elShaddai",
+            "value": "Deus Todo-Poderoso"
+          },
+          {
+            "type": "text",
+            "value": " dizendo: “Ande na minha presença e seja íntegro.” Caí com o rosto em terra enquanto Ele confirmava Sua aliança eterna e nos dava novos nomes: "
+          },
+          {
+            "type": "term",
+            "key": "mudancaNomes",
+            "value": "Abraão e Sara"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-17-1-8",
+          "ref": "Gênesis 17.1–8",
+          "book": "gn",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.17.NVI"
+        },
+        "contextNote": "“Ande na minha presença” ecoa Enoque (Gn 5.24) e Noé (Gn 6.9). A aliança é recebida pela graça, mas chama o fiel a uma vida de integridade diante de Deus.",
+        "comments": []
+      },
+      {
+        "id": "post-gn17-sinal-alianca",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Manre · O sinal na carne",
+        "ref": "Gn 17.9–14 · ONBV",
+        "badge": "Gênesis 17 · Parte 2/4 · Sinal da aliança",
+        "image": "assets/media/gn_17/gn17_sinal_alianca_post.jpg",
+        "mediaHint": "Cena editorial solene: Abraão (aparência canônica) reunindo os homens de sua grande casa sob os carvalhos de Manre para explicar a aliança recebida de Deus.",
+        "featuredCharacters": [
+          "abraao",
+          "ismael"
+        ],
+        "likes": 418,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Como sinal visível e permanente de que a casa de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": " pertence à aliança perpétua do Senhor, Deus institui a "
+          },
+          {
+            "type": "term",
+            "key": "circuncisao",
+            "value": "circuncisão"
+          },
+          {
+            "type": "text",
+            "value": " ao oitavo dia para todos os meninos de sua descendência e de sua casa."
+          }
+        ],
+        "verse": {
+          "id": "gn-17-9-14",
+          "ref": "Gênesis 17.9–14",
+          "book": "gn",
+          "chapter": 17,
+          "fromVerse": 9,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.17.NVI"
+        },
+        "contextNote": "Note o caráter inclusivo desde a origem: não apenas os filhos biológicos, mas toda a casa — inclusive estrangeiros integrados à família de Abraão — participava do sinal da aliança.",
+        "comments": []
+      },
+      {
+        "id": "post-gn17-riso-isaque",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Manre · O riso de assombro e a bênção a Ismael",
+        "ref": "Gn 17.15–22 · ONBV",
+        "badge": "Diálogo · Parte 3/4 · Isaque e Ismael",
+        "image": "assets/media/gn_17/gn17_promessa_sara_post.jpg",
+        "mediaHint": "Abraão e Sara (aparências canônicas maduras) conversando diante da tenda sob luz quente do entardecer, misturando espanto sorridente e esperança renovada.",
+        "featuredCharacters": [
+          "abraao",
+          "sara",
+          "ismael"
+        ],
+        "likes": 628,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Entre o riso assombrado diante da idade de "
+          },
+          {
+            "type": "mention",
+            "characterId": "sara",
+            "value": "@sara"
+          },
+          {
+            "type": "text",
+            "value": " e o amor paterno por "
+          },
+          {
+            "type": "mention",
+            "characterId": "ismael",
+            "value": "@ismael"
+          },
+          {
+            "type": "text",
+            "value": ", Deus promete abençoar ambos — e anuncia o nome do filho que nascerá dentro de um ano: "
+          },
+          {
+            "type": "term",
+            "key": "nomeIsaque",
+            "value": "Isaque"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-17-15-22",
+          "ref": "Gênesis 17.15–22",
+          "book": "gn",
+          "chapter": 17,
+          "fromVerse": 15,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.17.NVI"
+        },
+        "contextNote": "A resposta de Deus mostra compaixão extraordinária: Ele mantém o plano da aliança por meio de Isaque sem rejeitar o clamor paterno de Abraão por Ismael.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Sarai torna-se Sara (Gn 17.15–16)",
+            "text": "Deus declarou que Sarai agora se chamaria Sara — abençoada para dar a Abraão um filho e tornar-se mãe de nações e reis.",
+            "replies": []
+          },
+          {
+            "characterId": "abraao",
+            "role": "O riso e a oração por Ismael (Gn 17.17–18)",
+            "text": "Caí com o rosto em terra e ri por dentro, pensando: um homem de cem anos terá um filho, e Sara, aos noventa, dará à luz? E roguei ao Senhor: “Quem dera Ismael vivesse diante da Tua presença!”",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "Graça dupla: Ismael e Isaque (Gn 17.19–22)",
+            "text": "Deus respondeu com ternura firme: Sara mesma dará à luz um filho chamado Isaque, com quem firmarei Minha aliança perpétua — e quanto a Ismael, Eu ouvi sua oração: o abençoarei e farei dele pai de doze príncipes e de uma grande nação!",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn17-obediencia-mesmo-dia",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Manre · Naquele exato dia",
+        "ref": "Gn 17.23–27 · ONBV",
+        "badge": "Gênesis 17 · Parte 4/4 · Obediência imediata",
+        "image": "assets/media/gn_17/gn17_bencao_ismael_post.jpg",
+        "mediaHint": "Abraão (99 anos) e o jovem Ismael (13 anos, aparências canônicas) caminhando juntos pelo acampamento sereno de Manre no fim do dia da aliança.",
+        "featuredCharacters": [
+          "abraao",
+          "ismael"
+        ],
+        "likes": 462,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Sem adiar para amanhã, naquele exato dia cumpri o sinal da aliança em mim aos 99 anos, em meu filho "
+          },
+          {
+            "type": "mention",
+            "characterId": "ismael",
+            "value": "@ismael"
+          },
+          {
+            "type": "text",
+            "value": " aos 13 anos e em todos os homens de minha casa — confiando que dentro de um ano o riso de "
+          },
+          {
+            "type": "term",
+            "key": "nomeIsaque",
+            "value": "Isaque"
+          },
+          {
+            "type": "text",
+            "value": " encherá nossa tenda."
+          }
+        ],
+        "verse": {
+          "id": "gn-17-23-27",
+          "ref": "Gênesis 17.23–27",
+          "book": "gn",
+          "chapter": 17,
+          "fromVerse": 23,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.17.NVI"
+        },
+        "contextNote": "“Naquele mesmo dia” (repetido duas vezes em Gn 17.23, 26) destaca a obediência imediata de Abraão — exatamente como em Noé (Gn 6.22).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn17-1",
+      "eraId": "gn_17",
+      "seriesTitle": "Novo Nome · Parte 1/2 — El Shaddai",
+      "nextLabel": "Parte 2/2 — A Promessa de Isaque",
+      "nextReelId": "reel-gn17-2",
+      "characterId": "abraao",
+      "videoAsset": "assets/media/gn_17/videos/gn17_novos_nomes.mp4",
+      "posterAsset": "assets/media/gn_17/gn17_el_shaddai_post.jpg",
+      "mediaHint": "Vídeo animado: luz dourada solene envolvendo o acampamento em Manre enquanto Abraão se prostra diante de El Shaddai.",
+      "durationLabel": "0:12",
+      "likes": 530,
+      "caption": "Aos 99 anos, recebi do Deus Todo-Poderoso um novo nome e uma aliança eterna — eu e minha esposa Sara.",
+      "subtitle": "“O seu nome será Abraão, porque eu o constituí pai de muitas nações.” — Gn 17.5",
+      "ref": "Gn 17.1–14 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn17-2",
+      "eraId": "gn_17",
+      "seriesTitle": "Novo Nome · Parte 2/2 — Isaque e Ismael",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn17-1",
+      "characterId": "sara",
+      "videoAsset": "assets/media/gn_17/videos/gn17_promessa_isaque.mp4",
+      "posterAsset": "assets/media/gn_17/gn17_promessa_sara_post.jpg",
+      "mediaHint": "Vídeo animado: o entardecer caloroso diante da tenda onde Abraão, Sara e Ismael contemplam a promessa para o próximo ano.",
+      "durationLabel": "0:12",
+      "likes": 512,
+      "caption": "O riso assombrado vira nome de promessa: dentro de um ano nascerá Isaque, e Ismael também recebe bênção.",
+      "subtitle": "“Sua mulher Sara lhe dará um filho, e você lhe porá o nome de Isaque.” — Gn 17.19",
+      "ref": "Gn 17.15–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

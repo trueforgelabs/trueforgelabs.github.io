@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel8": {
+      "word": "de costas para o templo do Senhor",
+      "characterId": "ezequiel",
+      "question": "O que o povo pensava ao fazer isso escondido?",
+      "characterAnswer": "Eles diziam: o Senhor não nos vê, ele abandonou a terra. Eu vi que, quando se perde a fé, a idolatria entra pelas portas dos fundos.",
+      "appNote": "Tamuz (8.14) era um deus babilônico da vegetação, chorado todo verão. Jaazanias, filho de Safã (8.11), seria irmão de Aicam, que protegeu Jeremias.",
+      "ref": "Ez 8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_08",
+      "title": "Abominações no Templo",
+      "ref": "Ez 8.1–18",
+      "state": "playable",
+      "description": "No sexto ano, com os anciãos sentados em sua casa, Ezequiel é levado em visão a Jerusalém, pelos cabelos. No templo, ele vê a imagem do ciúme, anciãos queimando incenso a figuras de animais num quarto escondido, mulheres chorando por Tamuz e vinte e cinco homens de costas para o templo, adorando o sol.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_08": [
+      {
+        "id": "st-ez08-1",
+        "characterId": "ezequiel",
+        "time": "Levado pelos Cabelos",
+        "image": "assets/media/ez_08/ez08_ezequiel_8_post.jpg",
+        "mediaHint": "Ezequiel numa visão olhando por um buraco na parede do templo, onde anciãos queimam incenso diante de pinturas de animais.",
+        "ref": "Ez 8.1–18 · ONBV",
+        "caption": "Eu fui levado pelos cabelos até o templo de Jerusalém."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_08": [
+      {
+        "id": "post-ez08-ezequiel-8",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "Levado pelos Cabelos",
+        "ref": "Ez 8.1–18 · ONBV",
+        "badge": "Ezequiel 8 · Jerusalém · O Que Fazem no Escuro",
+        "image": "assets/media/ez_08/ez08_ezequiel_8_post.jpg",
+        "mediaHint": "Ezequiel numa visão olhando por um buraco na parede do templo, onde anciãos queimam incenso diante de pinturas de animais.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu cavei a parede e vi o que os anciãos faziam no escuro. Depois vi homens de costas para o templo. "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel8",
+            "value": "de costas para o templo do Senhor"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ez-08-1-18",
+          "ref": "Ezequiel 8.1–18",
+          "book": "ez",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.8.NVI"
+        },
+        "contextNote": "A visão dos capítulos 8–11 mostra por que a glória de Deus deixa o templo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez08-1",
+      "eraId": "ez_08",
+      "seriesTitle": "Ezequiel · A Glória e o Vigia",
+      "nextLabel": "Ir para Ez 9",
+      "nextReelId": "reel-ez09-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_08/videos/ez08_ezequiel_8_reel.mp4",
+      "posterAsset": "assets/media/ez_08/ez08_ezequiel_8_post.jpg",
+      "mediaHint": "Ezequiel numa visão olhando por um buraco na parede do templo, onde anciãos queimam incenso diante de pinturas de animais.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Eu vi homens de costas para o templo, adorando o sol.",
+      "subtitle": "“de costas para o templo do Senhor” — Ez 8.16",
+      "ref": "Ez 8.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

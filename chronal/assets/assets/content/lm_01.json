@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "lamentacoes1": {
+      "word": "Será que o meu sofrimento não significa nada para vocês que passam por mim",
+      "characterId": "jeremias",
+      "question": "Por que Jerusalém fala como uma mulher?",
+      "characterAnswer": "Porque eu via a cidade como uma viúva sem consolo. Era mais fácil sentir a dor assim: não eram só pedras caídas, era alguém chorando.",
+      "appNote": "Os quatro primeiros poemas são acrósticos: cada estrofe começa com uma letra do alfabeto hebraico. A tradição judaica lê Lamentações no Tisha BeAv, dia que lembra a destruição do templo.",
+      "ref": "Lm 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lm_01",
+      "title": "A Cidade Viúva",
+      "ref": "Lm 1.1–22",
+      "state": "playable",
+      "description": "Jerusalém, antes cheia de gente, está sozinha como uma viúva. Ela chora de noite, e nenhum dos seus amantes a consola. Judá foi para o exílio, as estradas de Sião estão de luto. Os inimigos entraram no templo. A cidade fala: olhem, vocês que passam, existe dor como a minha? O Senhor é justo, porque eu me rebelei.",
+      "avatars": [
+        "jeremias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lm_01": [
+      {
+        "id": "st-lm01-1",
+        "characterId": "jeremias",
+        "time": "Jerusalém em Ruínas",
+        "image": "assets/media/lm_01/lm01_lamentacoes_1_post.jpg",
+        "mediaHint": "Uma mulher de luto sentada sobre as ruínas de Jerusalém, com o templo queimado ao fundo e estradas vazias ao redor.",
+        "ref": "Lm 1.1–22 · ONBV",
+        "caption": "Eu me sentei nas ruínas e chorei pela cidade."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lm_01": [
+      {
+        "id": "post-lm01-lamentacoes-1",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Jerusalém em Ruínas",
+        "ref": "Lm 1.1–22 · ONBV",
+        "badge": "Lamentações 1 · Jerusalém · Sem Consolo",
+        "image": "assets/media/lm_01/lm01_lamentacoes_1_post.jpg",
+        "mediaHint": "Uma mulher de luto sentada sobre as ruínas de Jerusalém, com o templo queimado ao fundo e estradas vazias ao redor.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A cidade que era rainha virou escrava. Eu ouvi Jerusalém gritar para quem passava: "
+          },
+          {
+            "type": "term",
+            "key": "lamentacoes1",
+            "value": "Será que o meu sofrimento não significa nada para vocês que passam por mim"
+          },
+          {
+            "type": "text",
+            "value": "?"
+          }
+        ],
+        "verse": {
+          "id": "lm-01-1-22",
+          "ref": "Lamentações 1.1–22",
+          "book": "lm",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LAM.1.NVI"
+        },
+        "contextNote": "2 Cr 35.25 diz que Jeremias compôs lamentos; por isso a tradição lhe atribui Lamentações.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lm01-1",
+      "eraId": "lm_01",
+      "seriesTitle": "Lamentações · A Cidade Viúva",
+      "nextLabel": "Ir para Lm 2",
+      "nextReelId": "reel-lm02-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/lm_01/videos/lm01_lamentacoes_1_reel.mp4",
+      "posterAsset": "assets/media/lm_01/lm01_lamentacoes_1_post.jpg",
+      "mediaHint": "Uma mulher de luto sentada sobre as ruínas de Jerusalém, com o templo queimado ao fundo e estradas vazias ao redor.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu ouvi a cidade: existe dor como a minha?",
+      "subtitle": "“Será que o meu sofrimento não significa nada para vocês que passam por mim” — Lm 1.12",
+      "ref": "Lm 1.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

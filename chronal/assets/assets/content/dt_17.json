@@ -1,0 +1,114 @@
+{
+  "characters": {},
+  "terms": {
+    "leiDoRei": {
+      "word": "escreverá para si uma cópia desta Lei e a lerá todos os dias da sua vida",
+      "characterId": "moises",
+      "question": "Por que Deus impôs limites tão severos ao futuro rei de Israel quando todos os reis antigos tinham poder absoluto?",
+      "characterAnswer": "No Egito nós vimos o que acontece quando um faraó se acha deus e escraviza o próprio povo! Em Israel o governante é um irmão entre irmãos, submetido à mesma Lei que todos: sem multiplicar cavalos de guerra, sem multiplicar esposas que desviem o coração, sem amontoar prata e ouro — lendo a Palavra todo dia para nunca se elevar acima dos seus irmãos!",
+      "appNote": "Dt 17.14–20 é um marco constitucional único no Antigo Oriente Próximo: limita o poder militar, econômico e político do monarca e o submete ao Estado de Direito divino.",
+      "ref": "Dt 17.14–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_17",
+      "title": "O Tribunal Central e a Lei do Rei Humilde",
+      "ref": "Dt 17.1–20",
+      "state": "playable",
+      "description": "Moisés estabelece a exigência de múltiplas testemunhas, a corte central de apelação e a notável constituição para o futuro rei: sem luxo excessivo, copiando à mão a Lei para lê-la todos os dias como irmão do povo.",
+      "avatars": [
+        "moises",
+        "anciaos_israel",
+        "levitas_arca",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_17": [
+      {
+        "id": "st-dt17-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · O Rei Debaixo da Lei",
+        "image": "assets/media/dt_17/dt17_rei_lei_post.jpg",
+        "mediaHint": "Visão profética de um rei simples e humilde sentado diante de um rolo da Lei copiando cuidadosamente as palavras com cálamo à luz de lamparina, sem coroa ostentosa.",
+        "ref": "Dt 17.1–20 · ONBV",
+        "caption": "Se um dia Israel pedir um rei, ele nunca estará acima da Lei! Nada de acumular cavalos, haréns ou ouro: seu primeiro dever será copiar à mão o livro da Lei e lê-lo todos os dias!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_17": [
+      {
+        "id": "post-dt17-tribunal-rei",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Limites do Poder",
+        "ref": "Dt 17.1–20 · ONBV",
+        "badge": "Deuteronômio 17 · Corte Central & Lei do Rei",
+        "image": "assets/media/dt_17/dt17_rei_lei_post.jpg",
+        "mediaHint": "Sacerdotes levitas e juízes deliberando em harmonia ao lado da imagem simbólica de um pergaminho da Lei aberto diante de um trono modesto.",
+        "featuredCharacters": [
+          "moises",
+          "anciaos_israel",
+          "levitas_arca"
+        ],
+        "likes": 924,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ninguém será condenado pelo depoimento de uma única testemunha — são necessárias duas ou três testemunhas verdadeiras após investigação cuidadosa! Causas difíceis subirão ao tribunal central dos sacerdotes levitas e do juiz em exercício. E se no futuro vocês disserem 'queremos um rei', lembrem-se: ele não acumulará cavalos, nem muitas mulheres, nem ouro; antes, "
+          },
+          {
+            "type": "term",
+            "key": "leiDoRei",
+            "value": "escreverá para si uma cópia desta Lei e a lerá todos os dias da sua vida"
+          },
+          {
+            "type": "text",
+            "value": ", para que seu coração não se eleve sobre os seus irmãos!"
+          }
+        ],
+        "verse": {
+          "id": "dt-17-1-20",
+          "ref": "Deuteronômio 17.1–20",
+          "book": "dt",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.17.NVI"
+        },
+        "contextNote": "Séculos mais tarde, o desrespeito de Salomão justamente às três proibições de Dt 17.16–17 (cavalos do Egito, muitas esposas e excesso de ouro) cumpriu tragicamente o alerta de Moisés.",
+        "comments": [
+          {
+            "characterId": "levitas_arca",
+            "role": "Guardiões do Santuário",
+            "text": "Será uma honra guardar o rolo oficial da Lei para que até o maior governante do futuro venha copiar cada palavra com humildade!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt17-1",
+      "eraId": "dt_17",
+      "seriesTitle": "O Rei Debaixo da Lei · Liderança Humilde",
+      "nextLabel": "Ir para Dt 18",
+      "nextReelId": "reel-dt18-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_17/videos/dt17_rei_lei_reel.mp4",
+      "posterAsset": "assets/media/dt_17/dt17_rei_lei_post.jpg",
+      "mediaHint": "Mão escrevendo cuidadosamente letras hebraicas em um pergaminho sob luz dourada de lamparina, simbolizando governança submetida à Palavra.",
+      "durationLabel": "0:32",
+      "likes": 890,
+      "caption": "Em Israel ninguém está acima da Lei: até o futuro rei deverá copiar a Palavra à mão e lê-la todos os dias como irmão do povo!",
+      "subtitle": "“Para que seu coração não se eleve sobre os seus irmãos.” — Dt 17.20",
+      "ref": "Dt 17.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

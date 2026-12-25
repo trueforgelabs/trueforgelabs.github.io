@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo101": {
+      "word": "Tomarei bastante cuidado para andar sempre pelo caminho certo",
+      "characterId": "davi",
+      "question": "Por que começar pela própria casa?",
+      "characterAnswer": "Porque é fácil parecer justo no trono e falhar em casa. Eu prometi que a minha integridade começaria onde ninguém mais via. Infelizmente, nem sempre cumpri.",
+      "appNote": "O Sl 101 é conhecido como o 'espelho dos príncipes', pelo ideal de governo justo. A história de Davi mostra quanto ele falhou dentro da própria casa (2 Sm 11–18).",
+      "ref": "Sl 101 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_101",
+      "title": "Na Minha Casa",
+      "ref": "Sl 101.1–8",
+      "state": "playable",
+      "description": "Davi promete cantar o amor e a justiça e viver com integridade, começando pela própria casa. Não terá diante dos olhos nada vil, afastará os falsos e os orgulhosos e escolherá como servos os fiéis da terra.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_101": [
+      {
+        "id": "st-sl101-1",
+        "characterId": "davi",
+        "time": "Um Compromisso do Rei",
+        "image": "assets/media/sl_101/sl101_salmo_101_post.jpg",
+        "mediaHint": "O rei Davi no seu palácio escolhendo servos, afastando um bajulador e acolhendo um homem simples e honesto.",
+        "ref": "Sl 101.1–8 · ONBV",
+        "caption": "Eu cantarei sobre o amor e a justiça. A ti, Senhor, cantarei."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_101": [
+      {
+        "id": "post-sl101-salmo-101",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Um Compromisso do Rei",
+        "ref": "Sl 101.1–8 · ONBV",
+        "badge": "Salmos 101 · Salmo de Davi · Um Coração Íntegro",
+        "image": "assets/media/sl_101/sl101_salmo_101_post.jpg",
+        "mediaHint": "O rei Davi no seu palácio escolhendo servos, afastando um bajulador e acolhendo um homem simples e honesto.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 837,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Vou viver com integridade dentro da minha casa. "
+          },
+          {
+            "type": "term",
+            "key": "salmo101",
+            "value": "Tomarei bastante cuidado para andar sempre pelo caminho certo"
+          },
+          {
+            "type": "text",
+            "value": ". Não porei diante dos meus olhos nada que seja vil. Os meus olhos procurarão os fiéis da terra; eles morarão comigo."
+          }
+        ],
+        "verse": {
+          "id": "sl-101-1-8",
+          "ref": "Salmos 101.1–8",
+          "book": "sl",
+          "chapter": 101,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.101.NVI"
+        },
+        "contextNote": "Davi promete afastar os caluniadores e os orgulhosos (Sl 101.5).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl101-1",
+      "eraId": "sl_101",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 102",
+      "nextReelId": "reel-sl102-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_101/videos/sl101_salmo_101_reel.mp4",
+      "posterAsset": "assets/media/sl_101/sl101_salmo_101_post.jpg",
+      "mediaHint": "O rei Davi no seu palácio escolhendo servos, afastando um bajulador e acolhendo um homem simples e honesto.",
+      "durationLabel": "0:35",
+      "likes": 1231,
+      "caption": "Eu prometi viver com integridade, começando pela minha casa.",
+      "subtitle": "“Tomarei bastante cuidado para andar sempre pelo caminho certo” — Sl 101.2",
+      "ref": "Sl 101.1–8 · ONBV",
+      "comments": []
+    }
+  ]
+}

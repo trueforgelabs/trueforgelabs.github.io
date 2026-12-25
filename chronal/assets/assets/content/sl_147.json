@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo147": {
+      "word": "Só ele devolve a alegria aos tristes de coração e cura as suas feridas",
+      "characterId": "criacao",
+      "question": "Por que juntar estrelas e corações feridos?",
+      "characterAnswer": "Porque o mesmo Deus que conhece bilhões de estrelas pelo nome se inclina para cuidar de um coração quebrado. A sua grandeza e a sua ternura andam juntas.",
+      "appNote": "O salmo celebra a volta do exílio e a reconstrução de Jerusalém (Ne 12.27). Is 40.26 também diz que Deus chama as estrelas pelo nome.",
+      "ref": "Sl 147 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_147",
+      "title": "Ele Conta as Estrelas",
+      "ref": "Sl 147.1–20",
+      "state": "playable",
+      "description": "O Senhor reconstrói Jerusalém e reúne os exilados. Ele cura os de coração quebrantado e conta as estrelas, chamando cada uma pelo nome. Ele cobre o céu de nuvens, alimenta os filhotes dos corvos e envia a neve. Ele dá a sua palavra a Israel.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_147": [
+      {
+        "id": "st-sl147-1",
+        "characterId": "criacao",
+        "time": "Jerusalém Reconstruída",
+        "image": "assets/media/sl_147/sl147_salmo_147_post.jpg",
+        "mediaHint": "Um céu cheio de estrelas sobre Jerusalém sendo reconstruída, com pessoas feridas sendo abraçadas e consoladas nas ruas.",
+        "ref": "Sl 147.1–20 · ONBV",
+        "caption": "O salmista diz: Aleluia! Como é bom cantar louvores ao nosso Deus!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_147": [
+      {
+        "id": "post-sl147-salmo-147",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Jerusalém Reconstruída",
+        "ref": "Sl 147.1–20 · ONBV",
+        "badge": "Salmos 147 · Salmo · O Médico das Estrelas",
+        "image": "assets/media/sl_147/sl147_salmo_147_post.jpg",
+        "mediaHint": "Um céu cheio de estrelas sobre Jerusalém sendo reconstruída, com pessoas feridas sendo abraçadas e consoladas nas ruas.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 739,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor reconstrói Jerusalém e reúne os exilados. "
+          },
+          {
+            "type": "term",
+            "key": "salmo147",
+            "value": "Só ele devolve a alegria aos tristes de coração e cura as suas feridas"
+          },
+          {
+            "type": "text",
+            "value": ". Ele conta as estrelas e chama cada uma pelo nome. Ele envia a neve como lã e dá a sua palavra a Jacó."
+          }
+        ],
+        "verse": {
+          "id": "sl-147-1-20",
+          "ref": "Salmos 147.1–20",
+          "book": "sl",
+          "chapter": 147,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.147.NVI"
+        },
+        "contextNote": "O Senhor não se agrada da força do cavalo, mas dos que o temem (Sl 147.10–11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl147-1",
+      "eraId": "sl_147",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 148",
+      "nextReelId": "reel-sl148-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_147/videos/sl147_salmo_147_reel.mp4",
+      "posterAsset": "assets/media/sl_147/sl147_salmo_147_post.jpg",
+      "mediaHint": "Um céu cheio de estrelas sobre Jerusalém sendo reconstruída, com pessoas feridas sendo abraçadas e consoladas nas ruas.",
+      "durationLabel": "0:33",
+      "likes": 717,
+      "caption": "Quem conta as estrelas também cura os corações quebrados.",
+      "subtitle": "“Só ele devolve a alegria aos tristes de coração e cura as suas feridas” — Sl 147.3",
+      "ref": "Sl 147.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

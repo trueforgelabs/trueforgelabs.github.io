@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias46": {
+      "word": "Não tenha medo, Jacó, meu servo, porque eu estou ao seu lado",
+      "characterId": "jeremias",
+      "question": "Por que consolar Jacó no meio de uma mensagem contra o Egito?",
+      "characterAnswer": "Porque eu queria que o meu povo soubesse que, quando os impérios caem, Deus continua com ele. As nações passam, a aliança fica.",
+      "appNote": "A batalha de Carquemis (605 a.C.) fez da Babilônia a maior potência do Oriente. O faraó Neco tinha matado Josias em Megido (2 Rs 23.29).",
+      "ref": "Jr 46 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_46",
+      "title": "Carquemis",
+      "ref": "Jr 46.1–28",
+      "state": "playable",
+      "description": "Começam as mensagens às nações. Contra o Egito: o exército do faraó Neco é derrotado por Nabucodonosor em Carquemis, junto ao Eufrates. O Egito se levantava como o Nilo, mas cai. Nabucodonosor vai invadir o Egito. Mas a Jacó Deus diz: não tenha medo, meu servo, eu estou com você.",
+      "avatars": [
+        "jeremias",
+        "nabucodonosor"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_46": [
+      {
+        "id": "st-jr46-1",
+        "characterId": "jeremias",
+        "time": "Às Margens do Eufrates",
+        "image": "assets/media/jr_46/jr46_jeremias_46_post.jpg",
+        "mediaHint": "Carros de guerra egípcios fugindo em pânico às margens do Eufrates diante do exército babilônico.",
+        "ref": "Jr 46.1–28 · ONBV",
+        "caption": "Eu anunciei a derrota do faraó em Carquemis."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_46": [
+      {
+        "id": "post-jr46-jeremias-46",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Às Margens do Eufrates",
+        "ref": "Jr 46.1–28 · ONBV",
+        "badge": "Jeremias 46 · Egito · O Dia do Senhor",
+        "image": "assets/media/jr_46/jr46_jeremias_46_post.jpg",
+        "mediaHint": "Carros de guerra egípcios fugindo em pânico às margens do Eufrates diante do exército babilônico.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 1202,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Egito subia como o Nilo, mas caiu em Carquemis. Eu anunciei também ao meu povo: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias46",
+            "value": "Não tenha medo, Jacó, meu servo, porque eu estou ao seu lado"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jr-46-1-28",
+          "ref": "Jeremias 46.1–28",
+          "book": "jr",
+          "chapter": 46,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.46.NVI"
+        },
+        "contextNote": "Os capítulos 46–51 reúnem as mensagens contra as nações, do Egito à Babilônia.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr46-1",
+      "eraId": "jr_46",
+      "seriesTitle": "Jeremias · Mensagens às Nações",
+      "nextLabel": "Ir para Jr 47",
+      "nextReelId": "reel-jr47-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_46/videos/jr46_jeremias_46_reel.mp4",
+      "posterAsset": "assets/media/jr_46/jr46_jeremias_46_post.jpg",
+      "mediaHint": "Carros de guerra egípcios fugindo em pânico às margens do Eufrates diante do exército babilônico.",
+      "durationLabel": "0:36",
+      "likes": 776,
+      "caption": "Eu anunciei a Jacó: não tenha medo, eu estou com você.",
+      "subtitle": "“Não tenha medo, Jacó, meu servo, porque eu estou ao seu lado” — Jr 46.28",
+      "ref": "Jr 46.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

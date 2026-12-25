@@ -1,0 +1,129 @@
+{
+  "characters": {},
+  "terms": {
+    "luzDaManha": {
+      "word": "é como a luz da manhã",
+      "characterId": "davi",
+      "question": "Por que você incluiu Urias na lista dos seus valentes?",
+      "characterAnswer": "Porque ele foi um dos meus melhores homens, e eu não posso apagar o seu nome nem o meu pecado. A lista termina com ele para que ninguém esqueça a lealdade de Urias e o preço da minha queda.",
+      "appNote": "A lista dos valentes (2 Sm 23.8–39) termina com 'Urias, o heteu' — um lembrete silencioso de 2 Sm 11. O episódio da água de Belém está em 23.13–17.",
+      "ref": "2 Sm 23.3–4, 39 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_23",
+      "title": "As Últimas Palavras de Davi",
+      "ref": "2 Sm 23.1–39",
+      "state": "playable",
+      "description": "Davi profere suas últimas palavras: quem governa com justiça é como a luz da manhã. Segue a lista dos valentes de Davi e o episódio dos três que romperam o acampamento filisteu para trazer água do poço de Belém, que Davi derrama como oferta ao Senhor.",
+      "avatars": [
+        "davi",
+        "abisai",
+        "urias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_23": [
+      {
+        "id": "st-2sm23-1",
+        "characterId": "davi",
+        "time": "Caverna de Adulão · Memórias dos Valentes",
+        "image": "assets/media/2sm_23/2sm23_ultimas_palavras_post.jpg",
+        "mediaHint": "Três guerreiros entregando a Davi, na caverna de Adulão, um cântaro de água do poço de Belém, enquanto o rei derrama a água no chão como oferta ao Senhor.",
+        "ref": "2 Sm 23.1–39 · ONBV",
+        "caption": "Um dia, cercado de filisteus, suspirei: quem me dera beber água do poço que fica junto à porta de Belém! Três dos meus valentes atravessaram o acampamento inimigo para me trazer."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_23": [
+      {
+        "id": "post-2sm23-ultimas-palavras",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Caverna de Adulão · Memórias dos Valentes",
+        "ref": "2 Sm 23.1–39 · ONBV",
+        "badge": "2 Samuel 23 · Os Valentes de Davi · Luz da Manhã",
+        "image": "assets/media/2sm_23/2sm23_ultimas_palavras_post.jpg",
+        "mediaHint": "Três guerreiros entregando a Davi, na caverna de Adulão, um cântaro de água do poço de Belém, enquanto o rei derrama a água no chão como oferta ao Senhor.",
+        "featuredCharacters": [
+          "davi",
+          "abisai"
+        ],
+        "likes": 951,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Não tive coragem de beber aquela água: era o sangue de homens que arriscaram a vida. Derramei-a ao Senhor. Hoje escrevo minhas últimas palavras: quem governa com justiça, no temor de Deus, "
+          },
+          {
+            "type": "term",
+            "key": "luzDaManha",
+            "value": "é como a luz da manhã"
+          },
+          {
+            "type": "text",
+            "value": " "
+          },
+          {
+            "type": "mention",
+            "characterId": "abisai",
+            "value": "@abisai.valente"
+          },
+          {
+            "type": "text",
+            "value": " está entre os meus valentes — e também "
+          },
+          {
+            "type": "mention",
+            "characterId": "urias",
+            "value": "@urias.heteu"
+          },
+          {
+            "type": "text",
+            "value": ", o heteu."
+          }
+        ],
+        "verse": {
+          "id": "2sm-23-1-39",
+          "ref": "2 Samuel 23.1–39",
+          "book": "2sm",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 39,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.23.NVI"
+        },
+        "contextNote": "As 'últimas palavras de Davi' (2 Sm 23.1–7) o apresentam como 'o amado salmista de Israel', a quem o Espírito do Senhor falou.",
+        "comments": [
+          {
+            "characterId": "abisai",
+            "role": "Chefe dos Trinta",
+            "text": "Derrubei trezentos com a minha lança, mas a maior honra foi lutar ao lado do rei."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm23-1",
+      "eraId": "2sm_23",
+      "seriesTitle": "2 Samuel · Últimos Anos de Davi",
+      "nextLabel": "Ir para 2 Sm 24",
+      "nextReelId": "reel-2sm24-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/2sm_23/videos/2sm23_ultimas_palavras_reel.mp4",
+      "posterAsset": "assets/media/2sm_23/2sm23_ultimas_palavras_post.jpg",
+      "mediaHint": "Três guerreiros entregando a Davi, na caverna de Adulão, um cântaro de água do poço de Belém, enquanto o rei derrama a água no chão como oferta ao Senhor.",
+      "durationLabel": "0:37",
+      "likes": 1033,
+      "caption": "Quem governa com justiça é como a luz da manhã sem nuvens.",
+      "subtitle": "“é como a luz da manhã” — 2 Sm 23.4",
+      "ref": "2 Sm 23.1–39 · ONBV",
+      "comments": []
+    }
+  ]
+}

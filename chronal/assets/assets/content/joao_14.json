@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "joao14": {
+      "word": "Senhor, mostre-nos o Pai, e ficaremos satisfeitos",
+      "characterId": "filipe",
+      "question": "O que Jesus respondeu a Filipe?",
+      "characterAnswer": "Ele disse que quem o vê, vê o Pai. Eu andava com ele havia tanto tempo e ainda procurava Deus em outro lugar. O Pai estava diante de mim.",
+      "appNote": "Tomé e Filipe fazem perguntas sinceras, e as respostas de Jesus estão entre as mais conhecidas (14.5–9).",
+      "ref": "Jo 14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_14",
+      "title": "Mostre-nos o Pai",
+      "ref": "Jo 14.1–31",
+      "state": "playable",
+      "description": "Na mesma noite, Jesus consola os discípulos: que o coração de vocês não fique aflito; na casa do meu Pai há muitas moradas. Tomé pergunta como saber o caminho, e ele diz: eu sou o Caminho, a Verdade e a Vida. Filipe pede: mostre-nos o Pai. Jesus responde que quem o vê, vê o Pai. Promete o Consolador, o Espírito Santo, e deixa a sua paz.",
+      "avatars": [
+        "filipe",
+        "jesus",
+        "tome"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_14": [
+      {
+        "id": "st-joao14-1",
+        "characterId": "filipe",
+        "time": "Na Mesma Noite",
+        "image": "assets/media/joao_14/joao14_joao_14_post.jpg",
+        "mediaHint": "Discípulos reclinados ao redor de uma mesa com lamparinas acesas, um deles erguendo a mão para perguntar algo a Jesus.",
+        "ref": "Jo 14.1–31 · ONBV",
+        "caption": "Eu pedi para ver o Pai."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_14": [
+      {
+        "id": "post-joao14-joao-14",
+        "type": "image",
+        "characterId": "filipe",
+        "time": "Na Mesma Noite",
+        "ref": "Jo 14.1–31 · ONBV",
+        "badge": "João 14 · Jerusalém · Muitas Moradas",
+        "image": "assets/media/joao_14/joao14_joao_14_post.jpg",
+        "mediaHint": "Discípulos reclinados ao redor de uma mesa com lamparinas acesas, um deles erguendo a mão para perguntar algo a Jesus.",
+        "featuredCharacters": [
+          "filipe"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele falava do Pai o tempo todo. Eu pedi: "
+          },
+          {
+            "type": "term",
+            "key": "joao14",
+            "value": "Senhor, mostre-nos o Pai, e ficaremos satisfeitos"
+          },
+          {
+            "type": "text",
+            "value": " Ele olhou para mim como quem diz: você ainda não me conhece?"
+          }
+        ],
+        "verse": {
+          "id": "joao-14-1-31",
+          "ref": "João 14.1–31",
+          "book": "joao",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.14.NVI"
+        },
+        "contextNote": "Jesus promete o Consolador, o Espírito Santo, que ensinaria todas as coisas (14.26).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao14-1",
+      "eraId": "joao_14",
+      "seriesTitle": "João · A Última Noite",
+      "nextLabel": "Ir para Jo 15",
+      "nextReelId": "reel-joao15-1",
+      "characterId": "filipe",
+      "videoAsset": "assets/media/joao_14/videos/joao14_joao_14_reel.mp4",
+      "posterAsset": "assets/media/joao_14/joao14_joao_14_post.jpg",
+      "mediaHint": "Discípulos reclinados ao redor de uma mesa com lamparinas acesas, um deles erguendo a mão para perguntar algo a Jesus.",
+      "durationLabel": "0:36",
+      "likes": 1264,
+      "caption": "Eu ouvi: Qualquer um que me vê, vê o Pai!",
+      "subtitle": "“Eu sou o Caminho, a Verdade e a Vida” — Jo 14.6",
+      "ref": "Jo 14.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

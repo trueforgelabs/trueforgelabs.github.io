@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "rode": {
+      "id": "rode",
+      "name": "Rode",
+      "handle": "@rode.serva",
+      "avatar": "assets/characters/rode/avatar.jpg",
+      "sheetAsset": "assets/characters/rode/sheet.jpg",
+      "status": "Pedro está lá fora!",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_12",
+      "bio": "Serva na casa de Maria, mãe de João Marcos, em Jerusalém. Na noite em que a igreja orava por Pedro, eu reconheci a voz dele na porta e corri para avisar.",
+      "lineage": "Serva · Jerusalém"
+    }
+  },
+  "terms": {
+    "atos12": {
+      "word": "Pedro está lá fora!",
+      "characterId": "rode",
+      "question": "Por que ninguém acreditou em Rode?",
+      "characterAnswer": "Eles estavam orando exatamente por isso e, mesmo assim, disseram que eu estava fora do juízo e que devia ser o anjo dele. Eu insisti, e Pedro continuava batendo, até que abriram.",
+      "appNote": "Herodes mandou matar Tiago, irmão de João, e prendeu Pedro porque viu que isso agradava os líderes judaicos (12.2–3).",
+      "ref": "At 12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_12",
+      "title": "Pedro Está Lá Fora!",
+      "ref": "At 12.1–25",
+      "state": "playable",
+      "description": "O rei Herodes manda matar à espada Tiago, irmão de João, e prende Pedro na festa dos pães sem fermento. A igreja ora sem parar. Na noite antes do julgamento, um anjo acorda Pedro, as correntes caem, e ele sai pensando que é uma visão. Ele bate à casa de Maria, mãe de João Marcos; a serva Rode reconhece a voz, corre para avisar e esquece de abrir. Depois, Herodes aceita a adoração do povo e morre ferido por um anjo, e a boa-nova continua se espalhando.",
+      "avatars": [
+        "rode",
+        "pedro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_12": [
+      {
+        "id": "st-at12-1",
+        "characterId": "rode",
+        "time": "De Madrugada",
+        "image": "assets/media/at_12/at12_atos_12_post.jpg",
+        "mediaHint": "Uma jovem serva parada atrás de uma porta trancada de madeira, com as mãos na boca de alegria, enquanto alguém bate do lado de fora.",
+        "ref": "At 12.1–25 · ONBV",
+        "caption": "Eu deixei Pedro batendo na porta."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_12": [
+      {
+        "id": "post-at12-atos-12",
+        "type": "image",
+        "characterId": "rode",
+        "time": "De Madrugada",
+        "ref": "At 12.1–25 · ONBV",
+        "badge": "Atos 12 · Jerusalém · A Casa de Maria",
+        "image": "assets/media/at_12/at12_atos_12_post.jpg",
+        "mediaHint": "Uma jovem serva parada atrás de uma porta trancada de madeira, com as mãos na boca de alegria, enquanto alguém bate do lado de fora.",
+        "featuredCharacters": [
+          "rode"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A casa estava cheia de gente orando por Pedro. Alguém bateu. Eu reconheci a voz e corri gritando: "
+          },
+          {
+            "type": "term",
+            "key": "atos12",
+            "value": "Pedro está lá fora!"
+          },
+          {
+            "type": "text",
+            "value": " Ninguém acreditou."
+          }
+        ],
+        "verse": {
+          "id": "at-12-1-25",
+          "ref": "Atos 12.1–25",
+          "book": "at",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.12.NVI"
+        },
+        "contextNote": "Pedro pediu que contassem a Tiago e aos outros o que tinha acontecido (12.17).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at12-1",
+      "eraId": "at_12",
+      "seriesTitle": "Atos · Judeia, Samaria e os Gentios",
+      "nextLabel": "Ir para At 13",
+      "nextReelId": "reel-at13-1",
+      "characterId": "rode",
+      "videoAsset": "assets/media/at_12/videos/at12_atos_12_reel.mp4",
+      "posterAsset": "assets/media/at_12/at12_atos_12_post.jpg",
+      "mediaHint": "Uma jovem serva parada atrás de uma porta trancada de madeira, com as mãos na boca de alegria, enquanto alguém bate do lado de fora.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Eu corri gritando: Pedro está lá fora!",
+      "subtitle": "“a igreja orava fervorosamente a Deus” — At 12.5",
+      "ref": "At 12.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "sabedoria": {
+      "id": "sabedoria",
+      "name": "A Sabedoria",
+      "handle": "@sabedoria",
+      "avatar": "assets/characters/sabedoria/avatar.jpg",
+      "sheetAsset": "assets/characters/sabedoria/sheet.jpg",
+      "status": "Eu estava junto com o Senhor na criação",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "pv_08",
+      "bio": "Eu ando pelas ruas e praças chamando os simples. Estava junto com o Senhor quando ele criou o universo. Construí a minha casa sobre sete colunas e convido todos para o meu banquete.",
+      "lineage": "Junto com o Senhor antes da criação"
+    }
+  },
+  "terms": {
+    "proverbios8": {
+      "word": "Eu estava junto com o Senhor quando ele criou o universo",
+      "characterId": "sabedoria",
+      "question": "Quem é você?",
+      "characterAnswer": "Eu sou a sabedoria de Deus, que estava com ele quando fez o mundo. Eu chamo todos, nas ruas e praças. Quem me encontra encontra a vida e recebe o favor do Senhor.",
+      "appNote": "A Sabedoria personificada de Pv 8 é ecoada no Novo Testamento quando Cristo é chamado sabedoria de Deus (1 Co 1.24, 30) e o Verbo presente na criação (Jo 1.1–3; Cl 1.15–17).",
+      "ref": "Pv 8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "pv_08",
+      "title": "Eu Estava com Ele na Criação",
+      "ref": "Pv 8.1–36",
+      "state": "playable",
+      "description": "A Sabedoria fala na porta da cidade e chama todos os homens. As suas palavras são retas e valem mais que joias. Por ela os reis governam. Ela estava com o Senhor antes da criação, quando ele firmou os céus e marcou os limites do mar, alegrando-se com a humanidade. Quem a encontra, encontra a vida.",
+      "avatars": [
+        "sabedoria",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "pv_08": [
+      {
+        "id": "st-pv08-1",
+        "characterId": "sabedoria",
+        "time": "Às Portas da Cidade",
+        "image": "assets/media/pv_08/pv08_proverbios_8_post.jpg",
+        "mediaHint": "Uma figura feminina de luz de pé na porta da cidade chamando as pessoas, enquanto acima dela se veem os céus sendo estendidos e o mar recebendo limites.",
+        "ref": "Pv 8.1–36 · ONBV",
+        "caption": "Eu chamo nas alturas, nos caminhos e nas portas da cidade: ouçam!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "pv_08": [
+      {
+        "id": "post-pv08-proverbios-8",
+        "type": "image",
+        "characterId": "sabedoria",
+        "time": "Às Portas da Cidade",
+        "ref": "Pv 8.1–36 · ONBV",
+        "badge": "Provérbios 8 · A Sabedoria · Antes do Mundo",
+        "image": "assets/media/pv_08/pv08_proverbios_8_post.jpg",
+        "mediaHint": "Uma figura feminina de luz de pé na porta da cidade chamando as pessoas, enquanto acima dela se veem os céus sendo estendidos e o mar recebendo limites.",
+        "featuredCharacters": [
+          "sabedoria"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu valho mais que pedras preciosas. Por mim os reis governam. Amo os que me amam; quem me procura me encontra. "
+          },
+          {
+            "type": "term",
+            "key": "proverbios8",
+            "value": "Eu estava junto com o Senhor quando ele criou o universo"
+          },
+          {
+            "type": "text",
+            "value": ". Eu estava ao lado dele como arquiteto e me alegrava com a humanidade."
+          }
+        ],
+        "verse": {
+          "id": "pv-08-1-36",
+          "ref": "Provérbios 8.1–36",
+          "book": "pv",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PRO.8.NVI"
+        },
+        "contextNote": "A Sabedoria diz: quem me encontra encontra a vida (Pv 8.35).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-pv08-1",
+      "eraId": "pv_08",
+      "seriesTitle": "Provérbios · O Pai e a Sabedoria",
+      "nextLabel": "Ir para Pv 9",
+      "nextReelId": "reel-pv09-1",
+      "characterId": "sabedoria",
+      "videoAsset": "assets/media/pv_08/videos/pv08_proverbios_8_reel.mp4",
+      "posterAsset": "assets/media/pv_08/pv08_proverbios_8_post.jpg",
+      "mediaHint": "Uma figura feminina de luz de pé na porta da cidade chamando as pessoas, enquanto acima dela se veem os céus sendo estendidos e o mar recebendo limites.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Eu estava com o Senhor quando ele criou o mundo. Quem me encontra encontra a vida.",
+      "subtitle": "“Eu estava junto com o Senhor quando ele criou o universo” — Pv 8.22",
+      "ref": "Pv 8.1–36 · ONBV",
+      "comments": []
+    }
+  ]
+}

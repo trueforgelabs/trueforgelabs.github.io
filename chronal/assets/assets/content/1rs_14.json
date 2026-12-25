@@ -1,0 +1,121 @@
+{
+  "characters": {},
+  "terms": {
+    "oMeninoMorrera": {
+      "word": "o menino morrerá",
+      "characterId": "aias",
+      "question": "Por que o filho de Jeroboão seria o único sepultado com honra?",
+      "characterAnswer": "Porque nele havia alguma coisa boa diante do Senhor, o Deus de Israel. Ele seria poupado de ver o juízo que viria sobre a casa do pai. Todo Israel choraria por ele.",
+      "appNote": "Sisaque (Sheshonq I) do Egito invade Judá no quinto ano de Roboão (1 Rs 14.25–26), evento registrado também em inscrições egípcias em Karnak. Os escudos de ouro são trocados por bronze.",
+      "ref": "1 Rs 14.6–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_14",
+      "title": "A Mulher de Jeroboão Disfarçada",
+      "ref": "1 Rs 14.1–31",
+      "state": "playable",
+      "description": "O filho de Jeroboão adoece. Jeroboão manda a esposa disfarçada consultar Aías em Siló. O profeta, já cego, a reconhece e anuncia o fim da casa de Jeroboão; o menino morre quando ela entra em casa. Em Judá, Roboão também faz o mal, e o faraó Sisaque saqueia o templo.",
+      "avatars": [
+        "aias",
+        "jeroboao",
+        "roboao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_14": [
+      {
+        "id": "st-1rs14-1",
+        "characterId": "aias",
+        "time": "Casa de Aías · Siló",
+        "image": "assets/media/1rs_14/1rs14_mulher_disfarcada_post.jpg",
+        "mediaHint": "O profeta Aías, idoso e cego, sentado em sua casa em Siló, apontando para a porta onde uma mulher disfarçada com presentes de pão e mel acaba de entrar.",
+        "ref": "1 Rs 14.1–31 · ONBV",
+        "caption": "Meus olhos já não enxergavam por causa da velhice. Mas o Senhor me avisou: a mulher de Jeroboão vem disfarçada perguntar sobre o filho."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_14": [
+      {
+        "id": "post-1rs14-mulher-disfarcada",
+        "type": "image",
+        "characterId": "aias",
+        "time": "Casa de Aías · Siló",
+        "ref": "1 Rs 14.1–31 · ONBV",
+        "badge": "1 Reis 14 · Siló · Nenhum Disfarce Esconde",
+        "image": "assets/media/1rs_14/1rs14_mulher_disfarcada_post.jpg",
+        "mediaHint": "O profeta Aías, idoso e cego, sentado em sua casa em Siló, apontando para a porta onde uma mulher disfarçada com presentes de pão e mel acaba de entrar.",
+        "featuredCharacters": [
+          "aias",
+          "jeroboao",
+          "roboao"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ouvi os passos dela e gritei: entre, esposa de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jeroboao",
+            "value": "@jeroboao.nebate"
+          },
+          {
+            "type": "text",
+            "value": "! Por que finge ser outra pessoa? Tenho notícias duras: o Senhor vai varrer a casa de Jeroboão como se varre o lixo. "
+          },
+          {
+            "type": "term",
+            "key": "oMeninoMorrera",
+            "value": "o menino morrerá"
+          },
+          {
+            "type": "text",
+            "value": " quando você puser os pés na cidade — e será o único da família sepultado com honra."
+          }
+        ],
+        "verse": {
+          "id": "1rs-14-1-31",
+          "ref": "1 Reis 14.1–31",
+          "book": "1rs",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.14.NVI"
+        },
+        "contextNote": "Roboão permite altares idólatras, colunas e postes de Aserá em Judá (1 Rs 14.22–24), mostrando que os dois reinos se afastaram do Senhor.",
+        "comments": [
+          {
+            "characterId": "roboao",
+            "role": "Rei de Judá",
+            "text": "Sisaque levou todos os escudos de ouro que meu pai fez. Mandei fazer escudos de bronze no lugar deles."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs14-1",
+      "eraId": "1rs_14",
+      "seriesTitle": "1 Reis · Reis de Judá e de Israel",
+      "nextLabel": "Ir para 1 Rs 15",
+      "nextReelId": "reel-1rs15-1",
+      "characterId": "aias",
+      "videoAsset": "assets/media/1rs_14/videos/1rs14_mulher_disfarcada_reel.mp4",
+      "posterAsset": "assets/media/1rs_14/1rs14_mulher_disfarcada_post.jpg",
+      "mediaHint": "O profeta Aías, idoso e cego, sentado em sua casa em Siló, apontando para a porta onde uma mulher disfarçada com presentes de pão e mel acaba de entrar.",
+      "durationLabel": "0:36",
+      "likes": 1264,
+      "caption": "Um profeta cego viu através do disfarce da rainha.",
+      "subtitle": "“Por que está fingindo ser outra pessoa?” — 1 Rs 14.6",
+      "ref": "1 Rs 14.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

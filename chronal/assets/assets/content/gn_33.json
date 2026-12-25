@@ -1,0 +1,262 @@
+{
+  "characters": {},
+  "terms": {
+    "faceDeDeus": {
+      "word": "como quem vê a face de Deus",
+      "characterId": "jaco",
+      "question": "Por que Jacó comparou o sorriso de perdão de Esaú a ver a face de Deus?",
+      "characterAnswer": "Durante vinte anos eu vivi esperando a espada da vingança dele. Quando vi meu irmão correr para me abraçar e chorar comigo — justo na manhã seguinte a Peniel — entendi que o perdão inesperado do meu irmão era o próprio rosto da graça de Deus!",
+      "appNote": "A palavra hebraica “panim” (face) aparece repetidamente em Gn 32–33: Jacó temia a “face” de Esaú, viu a “face” de Deus em Peniel, e finalmente contemplou a graça na “face” reconciliada do irmão (33.10).",
+      "ref": "Gn 33.8–11 · ONBV"
+    },
+    "elEloheIsrael": {
+      "word": "El-Elohe-Israel",
+      "characterId": "jaco",
+      "question": "O que significa o nome do altar “El-Elohe-Israel” em Siquém?",
+      "characterAnswer": "Significa “Deus, o Deus de Israel”! Lá atrás em Betel eu chamava o Senhor de “o Deus de Abraão e de Isaque”; agora, de volta a Canaã com paz e perdão, Ele é pessoalmente o meu Deus!",
+      "appNote": "Jacó compra um pedaço de terra em Siquém (o mesmo local onde Abraão erguera o primeiro altar em Gn 12.6–7) e professa publicamente sua nova identidade: Israel.",
+      "ref": "Gn 33.18–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_33",
+      "title": "O Abraço de Jacó e Esaú · Reconciliação",
+      "ref": "Gn 33.1–20",
+      "state": "playable",
+      "description": "Em vez da guerra temida, acontece uma das reconciliações mais belas da Escritura: Esaú corre ao encontro de Jacó, o abraça e ambos choram juntos sob o sol de Canaã.",
+      "avatars": [
+        "jaco",
+        "esau",
+        "raquel",
+        "lia",
+        "jose"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_33": [
+      {
+        "id": "st-gn33-1",
+        "characterId": "esau",
+        "time": "Vale além do Jaboque · Perdão inesperado",
+        "image": "assets/media/gn_33/gn33_abraco_irmaos_post.jpg",
+        "mediaHint": "Planície iluminada pelo sol da manhã: Esaú (aparência canônica, ruivo e forte) correndo e envolvendo em um abraço emocionado o irmão Jacó (aparência canônica, mancando com seu cajado), ambos chorando de alívio diante das famílias.",
+        "ref": "Gn 33.1–4 · ONBV",
+        "caption": "Quando vi meu irmão se aproximando mancando e se curvando sete vezes até o chão, todo o rancor de vinte anos se desfez. Corri, abracei-o e choramos juntos."
+      },
+      {
+        "id": "st-gn33-2",
+        "characterId": "jaco",
+        "time": "Siquém · De volta à Terra Prometida",
+        "image": "assets/media/gn_33/gn33_altar_siquem_post.jpg",
+        "mediaHint": "Acampamento pacífico de tendas diante da cidade de Siquém com montanhas verdes ao fundo: Jacó (aparência canônica) erguendo o altar de pedra El-Elohe-Israel cercado por Lia, Raquel e os filhos.",
+        "ref": "Gn 33.18–20 · ONBV",
+        "caption": "Cheguei em paz a Siquém, em Canaã, comprei um campo e ergui um altar chamado El-Elohe-Israel: Deus, o Deus de Israel!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_33": [
+      {
+        "id": "post-gn33-abraco-reconciliacao",
+        "type": "image",
+        "characterId": "esau",
+        "time": "Vale do Jordão · Vinte anos depois",
+        "ref": "Gn 33.1–7 · ONBV",
+        "badge": "Gênesis 33 · Parte 1/3 · O abraço dos irmãos",
+        "image": "assets/media/gn_33/gn33_abraco_irmaos_post.jpg",
+        "mediaHint": "Cena luminosa e comovente no campo aberto: Esaú (aparência canônica) e Jacó (aparência canônica) abraçados forte em pranto de reconciliação enquanto os 400 homens de Esaú abaixam as lanças e Lia, Raquel e o pequeno José observam maravilhados.",
+        "featuredCharacters": [
+          "esau",
+          "jaco",
+          "raquel",
+          "lia",
+          "jose"
+        ],
+        "likes": 1240,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Lá vinha "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " — não mais escondido atrás da família, mas caminhando à frente de todos, mancando e se inclinando sete vezes em humildade! Corri ao encontro dele, lancei-me ao seu pescoço, o beijei e choramos juntos. Depois conheci "
+          },
+          {
+            "type": "mention",
+            "characterId": "lia",
+            "value": "@lia"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "raquel",
+            "value": "@raquel"
+          },
+          {
+            "type": "text",
+            "value": " e o pequeno "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-33-1-7",
+          "ref": "Gênesis 33.1–7",
+          "book": "gn",
+          "chapter": 33,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.33.NVI"
+        },
+        "contextNote": "Repare na transformação de Jacó em Gn 33.3: antes ele mandava tudo à frente por medo, mas agora passa à frente da família para assumir o risco sozinho — e encontra um perdão que jamais ousou imaginar.",
+        "comments": []
+      },
+      {
+        "id": "post-gn33-dialogo-presente",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Campo do reencontro · Restituição da bênção",
+        "ref": "Gn 33.8–17 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · “Aceite a minha bênção”",
+        "image": "assets/media/gn_33/gn33_dialogo_presente_post.jpg",
+        "mediaHint": "Jacó e Esaú (aparências canônicas) conversando com sorrisos calorosos e aliviados no vale, rodeados pelos rebanhos de presente e pelas crianças acompanhando de perto.",
+        "featuredCharacters": [
+          "jaco",
+          "esau"
+        ],
+        "likes": 890,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Insisti para que "
+          },
+          {
+            "type": "mention",
+            "characterId": "esau",
+            "value": "@esau.cacador"
+          },
+          {
+            "type": "text",
+            "value": " que aceitasse a minha “bênção” — restituindo com generosidade o que um dia roubei! Ver a sua face perdoadora foi "
+          },
+          {
+            "type": "term",
+            "key": "faceDeDeus",
+            "value": "como quem vê a face de Deus"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-33-8-17",
+          "ref": "Gênesis 33.8–17",
+          "book": "gn",
+          "chapter": 33,
+          "fromVerse": 8,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.33.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare no detalhe emocionante de Gn 33.11: a palavra que Jacó usa para “presente” é literalmente *berakhah* — “bênção”! Ele devolve uma bênção generosa ao irmão de quem havia tomado a bênção em Gn 27.",
+        "comments": [
+          {
+            "characterId": "esau",
+            "role": "“Já tenho muito, meu irmão” (Gn 33.8–9)",
+            "text": "Que significam todas essas manadas que encontrei no caminho? Já tenho muito, meu irmão! Fique com o que é seu.",
+            "replies": [
+              {
+                "characterId": "jaco",
+                "role": "Ver o teu rosto (Gn 33.10–11)",
+                "text": "Não, por favor! Se encontrei favor aos seus olhos, aceite o meu presente — porque ver o seu rosto acolhedor foi para mim como quem vê a face de Deus! Por favor, aceite a minha bênção que lhe trouxe, pois Deus tem sido bondoso comigo e eu tenho de tudo."
+              },
+              {
+                "characterId": "esau",
+                "role": "Cada um no seu ritmo (Gn 33.12–16)",
+                "text": "Está bem, aceito o presente. Venha, vamos viajar juntos! Mas entendo que as crianças são pequenas e as ovelhas têm crias — vou adiante para Seir em paz, e você segue no passo lento da sua família."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn33-chegada-siquem",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Siquém · Em paz na terra de Canaã",
+        "ref": "Gn 33.18–20 · ONBV",
+        "badge": "Gênesis 33 · Parte 3/3 · El-Elohe-Israel",
+        "image": "assets/media/gn_33/gn33_altar_siquem_post.jpg",
+        "mediaHint": "Vale fértil de Siquém com muralhas da cidade ao longe: Jacó/Israel (aparência canônica) erguendo um altar de pedras simples sob céu límpido e consagrando o lugar ao Deus de Israel.",
+        "featuredCharacters": [
+          "jaco"
+        ],
+        "likes": 625,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Cheguei são e salvo a Siquém, em Canaã, comprei dos filhos de Hamor o terreno onde armei minha tenda e levantei ali um altar chamado "
+          },
+          {
+            "type": "term",
+            "key": "elEloheIsrael",
+            "value": "El-Elohe-Israel"
+          },
+          {
+            "type": "text",
+            "value": " — o Deus de Israel!"
+          }
+        ],
+        "verse": {
+          "id": "gn-33-18-20",
+          "ref": "Gênesis 33.18–20",
+          "book": "gn",
+          "chapter": 33,
+          "fromVerse": 18,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.33.NVI"
+        },
+        "contextNote": "Mesmo chegando em paz a Siquém, Jacó parou antes de subir até Betel para cumprir o voto feito em Gn 28 — e essa permanência às portas de Siquém logo abrirá espaço para a tragédia de Diná no capítulo 34.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn33-1",
+      "eraId": "gn_33",
+      "seriesTitle": "Reconciliação · O Abraço de Esaú e Jacó",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn33-1",
+      "characterId": "esau",
+      "videoAsset": "assets/media/gn_33/videos/gn33_abraco_irmaos.mp4",
+      "posterAsset": "assets/media/gn_33/gn33_abraco_irmaos_post.jpg",
+      "mediaHint": "Vídeo animado: Esaú correndo pelo vale iluminado para abraçar Jacó em pranto de reconciliação após vinte anos de distância e rancor.",
+      "durationLabel": "0:12",
+      "likes": 1180,
+      "caption": "Onde todos temiam vingança, o perdão venceu: corri ao encontro do meu irmão Jacó e choramos abraçados.",
+      "subtitle": "“Ver o teu rosto é como quem vê a face de Deus.” — Gn 33.10",
+      "ref": "Gn 33.1–11 · ONBV",
+      "comments": []
+    }
+  ]
+}

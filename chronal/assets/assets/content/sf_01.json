@@ -1,0 +1,130 @@
+{
+  "characters": {
+    "sofonias": {
+      "id": "sofonias",
+      "name": "Sofonias",
+      "handle": "@profeta.sofonias",
+      "avatar": "assets/characters/sofonias/avatar.jpg",
+      "sheetAsset": "assets/characters/sofonias/sheet.jpg",
+      "status": "O Senhor se alegra com cânticos",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "sf_01",
+      "bio": "Filho de Cuchi, profeta em Judá nos dias do rei Josias. Anunciei o grande dia do Senhor contra a idolatria de Jerusalém e das nações, e também o Deus que se alegra com o seu povo cantando.",
+      "lineage": "Filho de Cuchi · Profeta em Judá"
+    },
+    "cuchi": {
+      "id": "cuchi",
+      "name": "Cuchi",
+      "handle": "@cuchi.juda",
+      "avatar": "assets/characters/cuchi/avatar.jpg",
+      "sheetAsset": "assets/characters/cuchi/sheet.jpg",
+      "status": "Pai do profeta Sofonias · Sf 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "sf_01",
+      "bio": "Descendente do rei Ezequias e pai do profeta Sofonias, que ministrou nos dias do rei Josias.",
+      "lineage": "Pai do profeta Sofonias · Descendente de Ezequias (Sf 1.1)"
+    }
+  },
+  "terms": {
+    "sofonias1": {
+      "word": "Esse grande dia do Senhor está muito perto!",
+      "characterId": "sofonias",
+      "question": "Por que procurar com lanternas?",
+      "characterAnswer": "Porque o pecado deles estava escondido na indiferença. Eu falei de gente que nem negava a Deus, só achava que ele não ia agir. Deus ia acender a luz em cada canto.",
+      "appNote": "Sofonias profetizou antes ou durante as reformas de Josias, que tirou os altares de Baal e das estrelas (2 Rs 23.4–5, 12). 1.15 inspirou o hino medieval Dies Irae, o dia da ira.",
+      "ref": "Sf 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sf_01",
+      "title": "O Grande Dia do Senhor",
+      "ref": "Sf 1.1–18",
+      "state": "playable",
+      "description": "Nos dias do rei Josias, Sofonias, filho de Cuchi, anuncia que Deus vai varrer a terra. Judá e Jerusalém serão castigados por adorarem Baal e o sol, a lua e as estrelas nos terraços. Deus vai procurar com lanternas os acomodados que dizem que o Senhor não faz nada. O grande dia do Senhor está perto: dia de ira, angústia, trevas e nuvens, em que prata e ouro não vão salvar ninguém.",
+      "avatars": [
+        "sofonias",
+        "josias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sf_01": [
+      {
+        "id": "st-sf01-1",
+        "characterId": "sofonias",
+        "time": "Nos Becos de Jerusalém",
+        "image": "assets/media/sf_01/sf01_sofonias_1_post.jpg",
+        "mediaHint": "Uma lanterna iluminando um beco escuro de Jerusalém, onde homens indiferentes dormem ao lado de altares nos telhados.",
+        "ref": "Sf 1.1–18 · ONBV",
+        "caption": "Eu anunciei o dia do Senhor a Jerusalém."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sf_01": [
+      {
+        "id": "post-sf01-sofonias-1",
+        "type": "image",
+        "characterId": "sofonias",
+        "time": "Nos Becos de Jerusalém",
+        "ref": "Sf 1.1–18 · ONBV",
+        "badge": "Sofonias 1 · Jerusalém · As Lanternas de Deus",
+        "image": "assets/media/sf_01/sf01_sofonias_1_post.jpg",
+        "mediaHint": "Uma lanterna iluminando um beco escuro de Jerusalém, onde homens indiferentes dormem ao lado de altares nos telhados.",
+        "featuredCharacters": [
+          "sofonias"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Jerusalém achava que Deus não fazia nada. Eu avisei: "
+          },
+          {
+            "type": "term",
+            "key": "sofonias1",
+            "value": "Esse grande dia do Senhor está muito perto!"
+          },
+          {
+            "type": "text",
+            "value": " Ninguém vai se esconder dele."
+          }
+        ],
+        "verse": {
+          "id": "sf-01-1-18",
+          "ref": "Sofonias 1.1–18",
+          "book": "sf",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ZEP.1.NVI"
+        },
+        "contextNote": "A genealogia de 1.1 volta quatro gerações até um Ezequias, o que é raro entre os profetas.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sf01-1",
+      "eraId": "sf_01",
+      "seriesTitle": "Sofonias · O Grande Dia do Senhor",
+      "nextLabel": "Ir para Sf 2",
+      "nextReelId": "reel-sf02-1",
+      "characterId": "sofonias",
+      "videoAsset": "assets/media/sf_01/videos/sf01_sofonias_1_reel.mp4",
+      "posterAsset": "assets/media/sf_01/sf01_sofonias_1_post.jpg",
+      "mediaHint": "Uma lanterna iluminando um beco escuro de Jerusalém, onde homens indiferentes dormem ao lado de altares nos telhados.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu avisei: o grande dia do Senhor está muito perto.",
+      "subtitle": "“Esse grande dia do Senhor está muito perto!” — Sf 1.14",
+      "ref": "Sf 1.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

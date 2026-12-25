@@ -1,0 +1,101 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo105": {
+      "word": "Deem graças ao Senhor, proclamem o seu nome",
+      "characterId": "criacao",
+      "question": "Por que o salmo não fala dos pecados do povo?",
+      "characterAnswer": "Porque aqui o foco é a fidelidade de Deus. O salmo seguinte, 106, conta a mesma história pelo lado das falhas do povo. Juntos, mostram um Deus fiel e um povo que precisa dele.",
+      "appNote": "Os versículos 1–15 aparecem no cântico de 1 Cr 16.8–22, na chegada da arca a Jerusalém. A história de José (105.16–22) resume Gn 37–41.",
+      "ref": "Sl 105 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_105",
+      "title": "Ele Se Lembra da Aliança",
+      "ref": "Sl 105.1–45",
+      "state": "playable",
+      "description": "Um cântico de gratidão pela fidelidade de Deus na história: a aliança com Abraão, Isaque e Jacó; José vendido como escravo e elevado no Egito; Moisés e as pragas; o mar, o maná, a água da rocha; e a terra dada ao povo para que guardasse as suas leis.",
+      "avatars": [
+        "criacao",
+        "abraao",
+        "jose",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_105": [
+      {
+        "id": "st-sl105-1",
+        "characterId": "criacao",
+        "time": "Memória da Fidelidade",
+        "image": "assets/media/sl_105/sl105_salmo_105_post.jpg",
+        "mediaHint": "Uma tapeçaria com cenas da história: Abraão sob as estrelas, José acorrentado, as pragas do Egito, o povo recolhendo o maná.",
+        "ref": "Sl 105.1–45 · ONBV",
+        "caption": "O salmista convida: deem graças ao Senhor e contem as suas maravilhas!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_105": [
+      {
+        "id": "post-sl105-salmo-105",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Memória da Fidelidade",
+        "ref": "Sl 105.1–45 · ONBV",
+        "badge": "Salmos 105 · Salmo · De Abraão à Terra",
+        "image": "assets/media/sl_105/sl105_salmo_105_post.jpg",
+        "mediaHint": "Uma tapeçaria com cenas da história: Abraão sob as estrelas, José acorrentado, as pragas do Egito, o povo recolhendo o maná.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 985,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo105",
+            "value": "Deem graças ao Senhor, proclamem o seu nome"
+          },
+          {
+            "type": "text",
+            "value": ". Ele se lembra para sempre da aliança feita com Abraão. Mandou José à frente, vendido como escravo. Enviou Moisés e Arão e tirou o povo com prata e ouro. Deu pão do céu e água da rocha."
+          }
+        ],
+        "verse": {
+          "id": "sl-105-1-45",
+          "ref": "Salmos 105.1–45",
+          "book": "sl",
+          "chapter": 105,
+          "fromVerse": 1,
+          "toVerse": 45,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.105.NVI"
+        },
+        "contextNote": "Deus mandou José à frente, vendido como escravo, para preservar o povo (Sl 105.17).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl105-1",
+      "eraId": "sl_105",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 106",
+      "nextReelId": "reel-sl106-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_105/videos/sl105_salmo_105_reel.mp4",
+      "posterAsset": "assets/media/sl_105/sl105_salmo_105_post.jpg",
+      "mediaHint": "Uma tapeçaria com cenas da história: Abraão sob as estrelas, José acorrentado, as pragas do Egito, o povo recolhendo o maná.",
+      "durationLabel": "0:31",
+      "likes": 795,
+      "caption": "Deus se lembrou da aliança com Abraão por mil gerações.",
+      "subtitle": "“Deem graças ao Senhor, proclamem o seu nome” — Sl 105.1",
+      "ref": "Sl 105.1–45 · ONBV",
+      "comments": []
+    }
+  ]
+}

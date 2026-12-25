@@ -1,0 +1,118 @@
+{
+  "characters": {
+    "belsazar": {
+      "id": "belsazar",
+      "name": "Belsazar",
+      "handle": "@rei.belsazar",
+      "avatar": "assets/characters/belsazar/avatar.jpg",
+      "sheetAsset": "assets/characters/belsazar/sheet.jpg",
+      "status": "Mais vinho nas taças de ouro",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "dn_05",
+      "bio": "Rei da Babilônia. Na noite da minha grande festa, mandei trazer as taças do templo de Jerusalém para beber. Então uma mão apareceu e escreveu na parede. Naquela mesma noite, o meu reino acabou.",
+      "lineage": "Rei da Babilônia"
+    }
+  },
+  "terms": {
+    "daniel5": {
+      "word": "o senhor foi pesado na balança de Deus e não atingiu o peso necessário",
+      "characterId": "daniel",
+      "question": "Por que Belsazar foi julgado tão rápido?",
+      "characterAnswer": "Porque ele sabia o que tinha acontecido a Nabucodonosor e mesmo assim zombou de Deus com as taças do templo. Eu disse a ele: você não se humilhou.",
+      "appNote": "Inscrições babilônicas mostram Belsazar governando como corregente de seu pai, Nabonido; por isso ele oferece a Daniel o terceiro lugar no reino (5.16). A Babilônia caiu diante dos medos e persas em 539 a.C.",
+      "ref": "Dn 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dn_05",
+      "title": "A Escrita na Parede",
+      "ref": "Dn 5.1–31",
+      "state": "playable",
+      "description": "O rei Belsazar dá uma festa para mil nobres e manda trazer as taças de ouro do templo de Jerusalém para beber e louvar os ídolos. De repente, dedos de mão humana escrevem na parede. Ninguém sabe ler. A rainha lembra de Daniel. Ele lê: MENE, MENE, TEQUEL, PARSIM. O reino foi pesado e achado em falta. Naquela noite Belsazar morre, e Dario, o medo, assume.",
+      "avatars": [
+        "daniel",
+        "belsazar",
+        "dario_medo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dn_05": [
+      {
+        "id": "st-dn05-1",
+        "characterId": "daniel",
+        "time": "Uma Festa no Palácio",
+        "image": "assets/media/dn_05/dn05_daniel_5_post.jpg",
+        "mediaHint": "Uma mão misteriosa escrevendo em letras de fogo na parede de um salão de festas, enquanto o rei Belsazar derruba a taça de ouro.",
+        "ref": "Dn 5.1–31 · ONBV",
+        "caption": "Eu li a escrita que ninguém conseguia ler."
+      }
+    ]
+  },
+  "postsByEra": {
+    "dn_05": [
+      {
+        "id": "post-dn05-daniel-5",
+        "type": "image",
+        "characterId": "daniel",
+        "time": "Uma Festa no Palácio",
+        "ref": "Dn 5.1–31 · ONBV",
+        "badge": "Daniel 5 · Babilônia · Pesado na Balança",
+        "image": "assets/media/dn_05/dn05_daniel_5_post.jpg",
+        "mediaHint": "Uma mão misteriosa escrevendo em letras de fogo na parede de um salão de festas, enquanto o rei Belsazar derruba a taça de ouro.",
+        "featuredCharacters": [
+          "daniel"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles bebiam nas taças do templo. Uma mão escreveu na parede, e eu li para o rei: "
+          },
+          {
+            "type": "term",
+            "key": "daniel5",
+            "value": "o senhor foi pesado na balança de Deus e não atingiu o peso necessário"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "dn-05-1-31",
+          "ref": "Daniel 5.1–31",
+          "book": "dn",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DAN.5.NVI"
+        },
+        "contextNote": "MENE significa contado, TEQUEL pesado e PARSIM dividido, um jogo com a palavra persas.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dn05-1",
+      "eraId": "dn_05",
+      "seriesTitle": "Daniel · Fiéis na Babilônia",
+      "nextLabel": "Ir para Dn 6",
+      "nextReelId": "reel-dn06-1",
+      "characterId": "daniel",
+      "videoAsset": "assets/media/dn_05/videos/dn05_daniel_5_reel.mp4",
+      "posterAsset": "assets/media/dn_05/dn05_daniel_5_post.jpg",
+      "mediaHint": "Uma mão misteriosa escrevendo em letras de fogo na parede de um salão de festas, enquanto o rei Belsazar derruba a taça de ouro.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu li na parede: o rei foi pesado e achado em falta.",
+      "subtitle": "“o senhor foi pesado na balança de Deus e não atingiu o peso necessário” — Dn 5.27",
+      "ref": "Dn 5.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

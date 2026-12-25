@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "romanos1": {
+      "word": "Não estou envergonhado do evangelho",
+      "characterId": "paulo",
+      "question": "Por que escrever a quem nunca viu?",
+      "characterAnswer": "Porque eu quero muito vê-los e repartir com eles algum dom espiritual. Por onde eu vou, ouço falar da fé deles. Enquanto não chego, envio o evangelho que prego.",
+      "appNote": "Paulo ainda não conhecia a igreja de Roma quando escreveu (1.13); anos depois, ele chegaria à cidade sob a custódia de um soldado (At 28.16).",
+      "ref": "Rm 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_01",
+      "title": "Não Me Envergonho",
+      "ref": "Rm 1.1–32",
+      "state": "playable",
+      "description": "Paulo, servo de Jesus Cristo, escreve aos que estão em Roma, uma igreja que ele ainda não visitou. Quer muito vê-los para repartir algum dom espiritual. Declara que não se envergonha do evangelho, poder de Deus para a salvação de todo aquele que crê: o justo viverá por fé. Depois mostra que a humanidade conheceu Deus pela criação, mas não o honrou.",
+      "avatars": [
+        "paulo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_01": [
+      {
+        "id": "st-rm01-1",
+        "characterId": "paulo",
+        "time": "Antes da Viagem a Roma",
+        "image": "assets/media/rm_01/rm01_romanos_1_post.jpg",
+        "mediaHint": "Um homem de meia-idade ditando à luz de lamparina numa casa simples, enquanto um escriba escreve num rolo de papiro.",
+        "ref": "Rm 1.1–32 · ONBV",
+        "caption": "Eu escrevo para uma igreja que nunca vi."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_01": [
+      {
+        "id": "post-rm01-romanos-1",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Antes da Viagem a Roma",
+        "ref": "Rm 1.1–32 · ONBV",
+        "badge": "Romanos 1 · Roma · O Evangelho",
+        "image": "assets/media/rm_01/rm01_romanos_1_post.jpg",
+        "mediaHint": "Um homem de meia-idade ditando à luz de lamparina numa casa simples, enquanto um escriba escreve num rolo de papiro.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu planejei visitar Roma muitas vezes e fui impedido. Por isso escrevo antes de ir: "
+          },
+          {
+            "type": "term",
+            "key": "romanos1",
+            "value": "Não estou envergonhado do evangelho"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-01-1-32",
+          "ref": "Romanos 1.1–32",
+          "book": "rm",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.1.NVI"
+        },
+        "contextNote": "1.17 cita Hc 2.4: o justo viverá por fé.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm01-1",
+      "eraId": "rm_01",
+      "seriesTitle": "Romanos · A Justiça pela Fé",
+      "nextLabel": "Ir para Rm 2",
+      "nextReelId": "reel-rm02-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/rm_01/videos/rm01_romanos_1_reel.mp4",
+      "posterAsset": "assets/media/rm_01/rm01_romanos_1_post.jpg",
+      "mediaHint": "Um homem de meia-idade ditando à luz de lamparina numa casa simples, enquanto um escriba escreve num rolo de papiro.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu não me envergonho do evangelho: é poder de Deus para a salvação.",
+      "subtitle": "“O justo viverá por fé” — Rm 1.17",
+      "ref": "Rm 1.1–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

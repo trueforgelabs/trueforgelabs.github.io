@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "naoSeGabe": {
+      "word": "O guerreiro que está preparado para a batalha não deveria se orgulhar como um guerreiro que já venceu a batalha!",
+      "characterId": "acabe",
+      "question": "Por que poupar Ben-Hadade depois de vencê-lo?",
+      "characterAnswer": "Pensei como político: um rei vencido e grato poderia me servir de aliado e me devolver cidades. Mas um profeta me disse que eu soltei o homem que o Senhor tinha condenado. Voltei para casa aborrecido e com raiva.",
+      "appNote": "Os sírios disseram que o Deus de Israel era 'deus dos montes', não das planícies (1 Rs 20.23, 28); por isso a segunda vitória acontece na planície de Afeque.",
+      "ref": "1 Rs 20.11, 42 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_20",
+      "title": "Acabe contra Ben-Hadade",
+      "ref": "1 Rs 20.1–43",
+      "state": "playable",
+      "description": "Ben-Hadade, rei da Síria, cerca Samaria com 32 reis aliados e faz exigências humilhantes. Um profeta anuncia vitória, e Israel vence duas vezes, a segunda em Afeque. Mas Acabe poupa Ben-Hadade e faz aliança com ele; um profeta o repreende com uma parábola.",
+      "avatars": [
+        "acabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_20": [
+      {
+        "id": "st-1rs20-1",
+        "characterId": "acabe",
+        "time": "Muralhas de Samaria · Cerco Sírio",
+        "image": "assets/media/1rs_20/1rs20_ben_hadade_post.jpg",
+        "mediaHint": "Acabe nas muralhas de Samaria olhando o enorme acampamento sírio com tendas de 32 reis, enquanto os jovens oficiais das províncias saem pelo portão para atacar ao meio-dia.",
+        "ref": "1 Rs 20.1–43 · ONBV",
+        "caption": "Ben-Hadade mandou dizer que a minha prata, o meu ouro e as minhas mulheres eram dele. Concordei com a primeira exigência. A segunda, não."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_20": [
+      {
+        "id": "post-1rs20-ben-hadade",
+        "type": "image",
+        "characterId": "acabe",
+        "time": "Muralhas de Samaria · Cerco Sírio",
+        "ref": "1 Rs 20.1–43 · ONBV",
+        "badge": "1 Reis 20 · Samaria e Afeque · Vitória Desperdiçada",
+        "image": "assets/media/1rs_20/1rs20_ben_hadade_post.jpg",
+        "mediaHint": "Acabe nas muralhas de Samaria olhando o enorme acampamento sírio com tendas de 32 reis, enquanto os jovens oficiais das províncias saem pelo portão para atacar ao meio-dia.",
+        "featuredCharacters": [
+          "acabe"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ben-Hadade jurou que nem o pó de Samaria daria um punhado para cada soldado dele. Respondi: "
+          },
+          {
+            "type": "term",
+            "key": "naoSeGabe",
+            "value": "O guerreiro que está preparado para a batalha não deveria se orgulhar como um guerreiro que já venceu a batalha!"
+          },
+          {
+            "type": "text",
+            "value": " Um profeta me garantiu vitória, e o Senhor nos deu duas. Mas quando Ben-Hadade apareceu com corda no pescoço pedindo a vida, chamei-o de irmão e fiz aliança com ele."
+          }
+        ],
+        "verse": {
+          "id": "1rs-20-1-43",
+          "ref": "1 Reis 20.1–43",
+          "book": "1rs",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.20.NVI"
+        },
+        "contextNote": "A parábola do profeta ferido (1 Rs 20.35–43) usa o mesmo método de Natã com Davi: levar o rei a pronunciar a própria sentença.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs20-1",
+      "eraId": "1rs_20",
+      "seriesTitle": "1 Reis · Elias e Acabe",
+      "nextLabel": "Ir para 1 Rs 21",
+      "nextReelId": "reel-1rs21-1",
+      "characterId": "acabe",
+      "videoAsset": "assets/media/1rs_20/videos/1rs20_ben_hadade_reel.mp4",
+      "posterAsset": "assets/media/1rs_20/1rs20_ben_hadade_post.jpg",
+      "mediaHint": "Acabe nas muralhas de Samaria olhando o enorme acampamento sírio com tendas de 32 reis, enquanto os jovens oficiais das províncias saem pelo portão para atacar ao meio-dia.",
+      "durationLabel": "0:34",
+      "likes": 910,
+      "caption": "O Senhor me deu duas vitórias, e eu soltei o inimigo que Ele tinha condenado.",
+      "subtitle": "“não deveria se orgulhar como um guerreiro que já venceu a batalha” — 1 Rs 20.11",
+      "ref": "1 Rs 20.1–43 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "characters": {},
+  "terms": {
+    "euSouJose": {
+      "word": "“Eu sou José!”",
+      "characterId": "jose",
+      "question": "Por que os irmãos ficaram paralisados de espanto quando José se revelou?",
+      "characterAnswer": "Imagine o choque deles: o governador poderoso do Egito dispensa o intérprete, começa a chorar alto e fala na nossa língua materna: “Eu sou José! Meu pai ainda vive?” Eles tremeram achando que enfim viria a vingança — mas eu só queria abraçá-los e dizer que Deus transformou tudo em salvação!",
+      "appNote": "A revelação de Gn 45.1–8 é o coração teológico de toda a história de José: em vez de acusação, José interpreta toda a sua vida pela lente da providência soberana de Deus.",
+      "ref": "Gn 45.1–8 · ONBV"
+    },
+    "deusMeEnviou": {
+      "word": "foi Deus quem me enviou adiante de vocês para preservar vidas",
+      "characterId": "jose",
+      "question": "Isso significa que os irmãos não tiveram culpa de vender José?",
+      "characterAnswer": "Eles pecaram gravemente — e o arrependimento deles foi real e necessário! Mas a grandeza de Deus é tão imensa que Ele pegou até a maldade daquela cisterna e a usou como ponte para salvar milhões de pessoas e preservar nossa família inteira da fome!",
+      "appNote": "Três vezes seguidas nos versículos 5, 7 e 8 José repete “foi Deus quem me enviou” — desarmando o terror dos irmãos e fundando o perdão sobre a soberania de Deus.",
+      "ref": "Gn 45.5–8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_45",
+      "title": "“Eu Sou José!” · Perdão e Restauração",
+      "ref": "Gn 45.1–28",
+      "state": "playable",
+      "description": "O ápice emocional de Gênesis: José manda sair todos os egípcios, revela-se em lágrimas aos irmãos, perdoa completamente e envia carros reais para buscar o pai Jacó.",
+      "avatars": [
+        "jose",
+        "juda",
+        "benjamim",
+        "jaco",
+        "farao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_45": [
+      {
+        "id": "st-gn45-1",
+        "characterId": "jose",
+        "time": "Palácio de José · Lágrimas ouvidas na corte",
+        "image": "assets/media/gn_45/gn45_eu_sou_jose_post.jpg",
+        "mediaHint": "Salão vazio de guardas no Egito banhado por luz dourada: José (aparência canônica) chorando intensamente e abraçando forte o irmão caçula Benjamim enquanto Judá e os outros irmãos se aproximam entre espanto e lágrimas de alívio.",
+        "ref": "Gn 45.1–15 · ONBV",
+        "caption": "Não consegui mais me conter! Mandei sair todos os egípcios e chorei alto: “Eu sou José! Não tenham medo: foi Deus quem me enviou adiante de vocês para salvar vidas!”"
+      },
+      {
+        "id": "st-gn45-2",
+        "characterId": "jaco",
+        "time": "Canaã · O espírito revive",
+        "image": "assets/media/gn_45/gn45_jaco_revive_post.jpg",
+        "mediaHint": "Acampamento de Canaã iluminado pelo pôr do sol: Jacó idoso (aparência canônica) erguendo-se radiante com lágrimas de alegria ao ver as carruagens reais egípcias cheias de presentes chegando com a notícia de que José está vivo.",
+        "ref": "Gn 45.25–28 · ONBV",
+        "caption": "A princípio meu coração ficou atordoado e não acreditei — mas quando vi os carros enviados por José, meu espírito reviveu! Basta! Meu filho José ainda vive; irei vê-lo antes de morrer!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_45": [
+      {
+        "id": "post-gn45-revelacao-perdao",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Salão de José · A portas fechadas",
+        "ref": "Gn 45.1–15 · ONBV",
+        "badge": "Diálogo · Parte 1/3 · “Eu sou José!”",
+        "image": "assets/media/gn_45/gn45_eu_sou_jose_post.jpg",
+        "mediaHint": "Cena inesquecível de perdão no palácio egípcio: José (aparência canônica) abraçando em pranto o pescoço de Benjamim (aparência canônica) e beijando todos os seus irmãos (incluindo Judá e Rúben) sob um raio de sol dourado.",
+        "featuredCharacters": [
+          "jose",
+          "benjamim",
+          "juda"
+        ],
+        "likes": 1490,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Chorei tão alto que os egípcios e até o palácio do "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao",
+            "value": "@farao.egito"
+          },
+          {
+            "type": "text",
+            "value": " ouviram: "
+          },
+          {
+            "type": "term",
+            "key": "euSouJose",
+            "value": "“Eu sou José!”"
+          },
+          {
+            "type": "text",
+            "value": " Abracei "
+          },
+          {
+            "type": "mention",
+            "characterId": "benjamim",
+            "value": "@benjamim"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "juda",
+            "value": "@juda"
+          },
+          {
+            "type": "text",
+            "value": " e todos os meus irmãos: "
+          },
+          {
+            "type": "term",
+            "key": "deusMeEnviou",
+            "value": "foi Deus quem me enviou adiante de vocês para preservar vidas"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "gn-45-1-15",
+          "ref": "Gênesis 45.1–15",
+          "book": "gn",
+          "chapter": 45,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.45.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare no contraste perfeito com Gn 37.4: lá, por ódio, os irmãos “não conseguiam falar amigavelmente com José”; aqui em Gn 45.15, após o perdão, “seus irmãos conversaram com ele”!",
+        "comments": [
+          {
+            "characterId": "jose",
+            "role": "A revelação em hebraico (Gn 45.1–4)",
+            "text": "Saiam todos daqui! ... Eu sou José! Meu pai ainda vive?! Cheguem mais perto de mim, por favor! Eu sou José, o irmão que vocês venderam para o Egito!",
+            "replies": []
+          },
+          {
+            "characterId": "jose",
+            "role": "A grandeza da providência (Gn 45.5–8)",
+            "text": "Mas agora não se entristeçam nem se recriminem por terem me vendido para cá — porque foi Deus quem me enviou adiante de vocês para preservar vidas! Já se passaram dois anos de fome e ainda restam cinco sem plantio nem colheita. Portanto, não foram vocês que me mandaram para cá, mas Deus!",
+            "replies": [
+              {
+                "characterId": "benjamim",
+                "role": "Abraços, beijos e conversa enfim livre (Gn 45.14–15)",
+                "text": "José lançou-se ao meu pescoço chorando, e eu chorei no pescoço dele! Depois beijou cada um de nossos irmãos chorando sobre eles — e pela primeira vez em mais de vinte anos todos nós conversamos como irmãos em paz!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn45-convite-farao",
+        "type": "image",
+        "characterId": "farao",
+        "time": "Palácio Real · O melhor do Egito",
+        "ref": "Gn 45.16–24 · ONBV",
+        "badge": "Gênesis 45 · Parte 2/3 · Carruagens reais",
+        "image": "assets/media/gn_45/gn45_carros_egito_post.jpg",
+        "mediaHint": "Pátio real egípcio ensolarado: carros de madeira ornamentada, jumentos carregados com mantimentos e roupas novas partindo sob as bênçãos de José e do Faraó (aparências canônicas) junto aos irmãos vestidos de roupas festivas.",
+        "featuredCharacters": [
+          "farao",
+          "jose",
+          "benjamim",
+          "juda"
+        ],
+        "likes": 782,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A notícia de que os irmãos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " haviam chegado alegrou a mim e a toda a minha corte! Enviei carros reais do Egito para trazer o pai deles e toda a família: “Não se preocupem com suas bagagens, porque o melhor de toda a terra do Egito será de vocês!” José ainda presenteou todos com vestes novas — e deu a "
+          },
+          {
+            "type": "mention",
+            "characterId": "benjamim",
+            "value": "@benjamim"
+          },
+          {
+            "type": "text",
+            "value": " trezentas peças de prata e cinco mudas de roupas."
+          }
+        ],
+        "verse": {
+          "id": "gn-45-16-24",
+          "ref": "Gênesis 45.16–24",
+          "book": "gn",
+          "chapter": 45,
+          "fromVerse": 16,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.45.NVI"
+        },
+        "contextNote": "O toque realista e terno de Gn 45.24 (“Não briguem pelo caminho!”): José conhecia bem os irmãos e sabia que na volta poderiam começar a jogar a culpa um no outro antes de encarar Jacó!",
+        "comments": []
+      },
+      {
+        "id": "post-gn45-jaco-revive",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Canaã · “José ainda vive!”",
+        "ref": "Gn 45.25–28 · ONBV",
+        "badge": "Gênesis 45 · Parte 3/3 · Milagre em Hebrom",
+        "image": "assets/media/gn_45/gn45_jaco_revive_post.jpg",
+        "mediaHint": "Acampamento de Hebrom ao pôr do sol dourado: Jacó idoso (aparência canônica) erguendo os braços emocionado e revigorado ao contemplar os carros reais do Egito estacionados diante das tendas, cercado pelos filhos sorridentes.",
+        "featuredCharacters": [
+          "jaco",
+          "juda",
+          "benjamim"
+        ],
+        "likes": 1165,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Meus filhos voltaram gritando: “"
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " ainda está vivo e é o governador de todo o Egito!” A princípio meu coração quase parou e não acreditei — mas quando contaram tudo o que ele disse e vi os carros egípcios diante das minhas tendas, meu espírito reviveu! Basta! Meu filho José ainda vive; irei vê-lo antes de morrer!"
+          }
+        ],
+        "verse": {
+          "id": "gn-45-25-28",
+          "ref": "Gênesis 45.25–28",
+          "book": "gn",
+          "chapter": 45,
+          "fromVerse": 25,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.45.NVI"
+        },
+        "contextNote": "Repare na mudança de nome nos dois versículos finais: no v. 27 o coração atordoado é de “Jacó”, mas no v. 28 quem se levanta cheio de fé e esperança é “Israel”!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn45-1",
+      "eraId": "gn_45",
+      "seriesTitle": "Eu Sou José · Parte 1/2 — Perdão no Palácio",
+      "nextLabel": "Parte 2/2 — O Espírito de Jacó Revive",
+      "nextReelId": "reel-gn45-2",
+      "characterId": "jose",
+      "videoAsset": "assets/media/gn_45/videos/gn45_eu_sou_jose.mp4",
+      "posterAsset": "assets/media/gn_45/gn45_eu_sou_jose_post.jpg",
+      "mediaHint": "Vídeo animado: luz dourada no salão do Egito enquanto José se revela em lágrimas e abraça Benjamim e todos os irmãos em reconciliação absoluta.",
+      "durationLabel": "0:12",
+      "likes": 1420,
+      "caption": "“Eu sou José!” — vinte anos de dor se dissolvem num abraço de perdão que revela a soberania de Deus.",
+      "subtitle": "“Não foram vocês que me enviaram para cá, mas Deus.” — Gn 45.8",
+      "ref": "Gn 45.1–15 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn45-2",
+      "eraId": "gn_45",
+      "seriesTitle": "Eu Sou José · Parte 2/2 — “Irei Vê-lo Antes de Morrer”",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn45-1",
+      "characterId": "jaco",
+      "videoAsset": "assets/media/gn_45/videos/gn45_jaco_revive.mp4",
+      "posterAsset": "assets/media/gn_45/gn45_jaco_revive_post.jpg",
+      "mediaHint": "Vídeo animado: carruagens egípcias chegando sob o sol dourado de Hebrom enquanto o rosto cansado de Jacó se ilumina ao saber que José está vivo.",
+      "durationLabel": "0:12",
+      "likes": 1110,
+      "caption": "Ao ver os carros reais enviados do Egito, o luto de vinte anos acaba e o espírito de Israel revive!",
+      "subtitle": "“Basta! Meu filho José ainda vive; irei vê-lo antes de morrer!” — Gn 45.28",
+      "ref": "Gn 45.25–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

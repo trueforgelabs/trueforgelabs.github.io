@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo128": {
+      "word": "Seus filhos serão fortes e cheios de saúde como brotos de uma oliveira, reunidos à volta da mesa",
+      "characterId": "criacao",
+      "question": "Por que brotos de oliveira?",
+      "characterAnswer": "Porque a oliveira vive muito tempo e os brotos nascem ao redor do tronco antigo. A família de quem teme a Deus cresce assim, geração após geração.",
+      "appNote": "O Sl 128 completa o Sl 127: depois de dizer que os filhos são presente de Deus, mostra a família reunida. Era usado em bênçãos de casamento.",
+      "ref": "Sl 128 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_128",
+      "title": "À Volta da Mesa",
+      "ref": "Sl 128.1–6",
+      "state": "playable",
+      "description": "Feliz quem teme o Senhor e anda nos seus caminhos: comerá do fruto do seu trabalho. A esposa será como videira fecunda, e os filhos como brotos de oliveira ao redor da mesa. Que o Senhor o abençoe de Sião, e que veja os filhos dos seus filhos. Paz sobre Israel!",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_128": [
+      {
+        "id": "st-sl128-1",
+        "characterId": "criacao",
+        "time": "Uma Família Abençoada",
+        "image": "assets/media/sl_128/sl128_salmo_128_post.jpg",
+        "mediaHint": "Uma família reunida ao redor de uma mesa simples ao ar livre, com uma videira na parede da casa e brotos de oliveira no quintal.",
+        "ref": "Sl 128.1–6 · ONBV",
+        "caption": "O salmista canta a bênção sobre o lar de quem teme o Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_128": [
+      {
+        "id": "post-sl128-salmo-128",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Uma Família Abençoada",
+        "ref": "Sl 128.1–6 · ONBV",
+        "badge": "Salmos 128 · Cântico de Peregrinação · Brotos de Oliveira",
+        "image": "assets/media/sl_128/sl128_salmo_128_post.jpg",
+        "mediaHint": "Uma família reunida ao redor de uma mesa simples ao ar livre, com uma videira na parede da casa e brotos de oliveira no quintal.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 1236,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Feliz quem teme o Senhor: comerá do fruto do seu trabalho. "
+          },
+          {
+            "type": "term",
+            "key": "salmo128",
+            "value": "Seus filhos serão fortes e cheios de saúde como brotos de uma oliveira, reunidos à volta da mesa"
+          },
+          {
+            "type": "text",
+            "value": ". Que o Senhor o abençoe de Sião, e que você veja os filhos dos seus filhos. Paz sobre Israel!"
+          }
+        ],
+        "verse": {
+          "id": "sl-128-1-6",
+          "ref": "Salmos 128.1–6",
+          "book": "sl",
+          "chapter": 128,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.128.NVI"
+        },
+        "contextNote": "O salmo termina com a bênção: paz sobre Israel (Sl 128.6).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl128-1",
+      "eraId": "sl_128",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Ir para Sl 129",
+      "nextReelId": "reel-sl129-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_128/videos/sl128_salmo_128_reel.mp4",
+      "posterAsset": "assets/media/sl_128/sl128_salmo_128_post.jpg",
+      "mediaHint": "Uma família reunida ao redor de uma mesa simples ao ar livre, com uma videira na parede da casa e brotos de oliveira no quintal.",
+      "durationLabel": "0:30",
+      "likes": 1138,
+      "caption": "Feliz a casa de quem teme o Senhor: filhos como brotos de oliveira ao redor da mesa.",
+      "subtitle": "“Seus filhos serão fortes e cheios de saúde como brotos de uma oliveira” — Sl 128.3",
+      "ref": "Sl 128.1–6 · ONBV",
+      "comments": []
+    }
+  ]
+}

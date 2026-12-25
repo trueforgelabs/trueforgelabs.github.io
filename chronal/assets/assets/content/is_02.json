@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "isaias2": {
+      "word": "todas as armas das nações serão transformadas em ferramentas úteis",
+      "characterId": "isaias",
+      "question": "Isso já aconteceu?",
+      "characterAnswer": "Ainda não por completo. Eu vi o fim da história, quando o Senhor julgar entre as nações. Até lá, quem anda na luz dele já vive um pouco dessa paz.",
+      "appNote": "Mq 4.1–3 traz quase as mesmas palavras de Is 2.2–4: Miqueias e Isaías foram contemporâneos. Jl 3.10 inverte a imagem, mandando transformar arados em espadas.",
+      "ref": "Is 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "is_02",
+      "title": "Espadas em Arados",
+      "ref": "Is 2.1–22",
+      "state": "playable",
+      "description": "Isaías vê o futuro: nos últimos dias o monte do templo será o mais alto, e todas as nações irão até ele aprender os caminhos de Deus. As armas virarão ferramentas e não haverá mais guerra. Mas antes virá o dia do Senhor contra o orgulho humano e os ídolos.",
+      "avatars": [
+        "isaias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "is_02": [
+      {
+        "id": "st-is02-1",
+        "characterId": "isaias",
+        "time": "O Monte do Senhor",
+        "image": "assets/media/is_02/is02_isaias_2_post.jpg",
+        "mediaHint": "Povos de todas as cores subindo um monte iluminado, enquanto ferreiros transformam espadas em arados na encosta.",
+        "ref": "Is 2.1–22 · ONBV",
+        "caption": "Eu vi as nações subindo ao monte do Senhor."
+      }
+    ]
+  },
+  "postsByEra": {
+    "is_02": [
+      {
+        "id": "post-is02-isaias-2",
+        "type": "image",
+        "characterId": "isaias",
+        "time": "O Monte do Senhor",
+        "ref": "Is 2.1–22 · ONBV",
+        "badge": "Isaías 2 · Jerusalém · Os Últimos Dias",
+        "image": "assets/media/is_02/is02_isaias_2_post.jpg",
+        "mediaHint": "Povos de todas as cores subindo um monte iluminado, enquanto ferreiros transformam espadas em arados na encosta.",
+        "featuredCharacters": [
+          "isaias"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi o dia em que todas as nações vão subir ao monte do Senhor. "
+          },
+          {
+            "type": "term",
+            "key": "isaias2",
+            "value": "todas as armas das nações serão transformadas em ferramentas úteis"
+          },
+          {
+            "type": "text",
+            "value": ". Venham, vamos andar na luz do Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "is-02-1-22",
+          "ref": "Isaías 2.1–22",
+          "book": "is",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ISA.2.NVI"
+        },
+        "contextNote": "Uma escultura com o tema de transformar espadas em arados está nos jardins da sede da ONU, em Nova York.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-is02-1",
+      "eraId": "is_02",
+      "seriesTitle": "Isaías · A Visão sobre Judá",
+      "nextLabel": "Ir para Is 3",
+      "nextReelId": "reel-is03-1",
+      "characterId": "isaias",
+      "videoAsset": "assets/media/is_02/videos/is02_isaias_2_reel.mp4",
+      "posterAsset": "assets/media/is_02/is02_isaias_2_post.jpg",
+      "mediaHint": "Povos de todas as cores subindo um monte iluminado, enquanto ferreiros transformam espadas em arados na encosta.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu vi: as armas das nações viram ferramentas.",
+      "subtitle": "“todas as armas das nações serão transformadas em ferramentas úteis” — Is 2.4",
+      "ref": "Is 2.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

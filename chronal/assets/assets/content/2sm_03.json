@@ -1,0 +1,127 @@
+{
+  "characters": {},
+  "terms": {
+    "grandeHomemCaiu": {
+      "word": "um grande homem e um grande líder caiu hoje em Israel",
+      "characterId": "davi",
+      "question": "Por que você honrou publicamente Abner, que lutou contra você por anos?",
+      "characterAnswer": "Porque ele vinha em paz para unir Israel, e foi morto à traição dentro da minha cidade. Jejuei o dia inteiro diante de todos. O povo viu que eu não tinha mandado matá-lo — e isso agradou a todo Israel.",
+      "appNote": "Hebrom era cidade de refúgio (Js 20.7), onde a vingança de sangue não podia ser praticada. Joabe mata Abner justamente na porta da cidade (2 Sm 3.27).",
+      "ref": "2 Sm 3.31–39 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_03",
+      "title": "A Morte de Abner",
+      "ref": "2 Sm 3.1–39",
+      "state": "playable",
+      "description": "A casa de Davi se fortalece. Abner rompe com Is-Bosete e negocia a união de Israel com Davi, devolvendo-lhe Mical. Joabe, para vingar Asael, mata Abner à traição na porta de Hebrom. Davi lamenta publicamente e amaldiçoa o crime.",
+      "avatars": [
+        "davi",
+        "abner",
+        "joabe",
+        "mical"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_03": [
+      {
+        "id": "st-2sm03-1",
+        "characterId": "davi",
+        "time": "Porta de Hebrom · Funeral de Abner",
+        "image": "assets/media/2sm_03/2sm03_morte_abner_post.jpg",
+        "mediaHint": "Davi caminhando atrás do caixão de Abner em Hebrom, de roupas rasgadas e pano de saco, enquanto Joabe observa de longe com o rosto fechado.",
+        "ref": "2 Sm 3.1–39 · ONBV",
+        "caption": "Abner veio a Hebrom com vinte homens para me entregar todo Israel. Fizemos um banquete e eu o despedi em paz. Joabe soube e foi atrás dele."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_03": [
+      {
+        "id": "post-2sm03-morte-abner",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Porta de Hebrom · Funeral de Abner",
+        "ref": "2 Sm 3.1–39 · ONBV",
+        "badge": "2 Samuel 3 · Hebrom · Um Grande Homem Caiu",
+        "image": "assets/media/2sm_03/2sm03_morte_abner_post.jpg",
+        "mediaHint": "Davi caminhando atrás do caixão de Abner em Hebrom, de roupas rasgadas e pano de saco, enquanto Joabe observa de longe com o rosto fechado.",
+        "featuredCharacters": [
+          "davi",
+          "abner",
+          "joabe"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Joabe chamou "
+          },
+          {
+            "type": "mention",
+            "characterId": "abner",
+            "value": "@abner.comandante"
+          },
+          {
+            "type": "text",
+            "value": " de volta para a porta da cidade e o feriu no ventre para vingar Asael. Eu sou inocente desse sangue! Segui o caixão chorando e disse aos meus oficiais: "
+          },
+          {
+            "type": "term",
+            "key": "grandeHomemCaiu",
+            "value": "um grande homem e um grande líder caiu hoje em Israel"
+          },
+          {
+            "type": "text",
+            "value": " Os filhos de Zeruia são duros demais para mim."
+          }
+        ],
+        "verse": {
+          "id": "2sm-03-1-39",
+          "ref": "2 Samuel 3.1–39",
+          "book": "2sm",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 39,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.3.NVI"
+        },
+        "contextNote": "Abner devolve Mical a Davi, tirando-a de Paltiel, que segue chorando atrás dela até Baurim (2 Sm 3.15–16).",
+        "comments": [
+          {
+            "characterId": "joabe",
+            "role": "Comandante de Davi",
+            "text": "Abner veio para enganar o senhor e espionar seus movimentos! O sangue do meu irmão Asael precisava de resposta."
+          },
+          {
+            "characterId": "mical",
+            "role": "Filha de Saul",
+            "text": "Tiraram-me de Paltiel, que me seguiu chorando até Baurim, e me devolveram a Davi como parte de um acordo."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm03-1",
+      "eraId": "2sm_03",
+      "seriesTitle": "2 Samuel · Davi Rei",
+      "nextLabel": "Ir para 2 Sm 4",
+      "nextReelId": "reel-2sm04-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/2sm_03/videos/2sm03_morte_abner_reel.mp4",
+      "posterAsset": "assets/media/2sm_03/2sm03_morte_abner_post.jpg",
+      "mediaHint": "Davi caminhando atrás do caixão de Abner em Hebrom, de roupas rasgadas e pano de saco, enquanto Joabe observa de longe com o rosto fechado.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Um grande homem caiu hoje em Israel — e eu não ergui a mão contra ele.",
+      "subtitle": "“um grande homem e um grande líder caiu hoje em Israel” — 2 Sm 3.38",
+      "ref": "2 Sm 3.1–39 · ONBV",
+      "comments": []
+    }
+  ]
+}

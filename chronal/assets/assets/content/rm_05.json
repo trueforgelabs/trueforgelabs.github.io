@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "romanos5": {
+      "word": "Deus, no entanto, mostrou seu grande amor por nós",
+      "characterId": "paulo",
+      "question": "O que Adão tem a ver com Cristo?",
+      "characterAnswer": "Pela desobediência de um homem, muitos foram feitos pecadores. Pela obediência de um só, Jesus Cristo, muitos serão feitos justos. Eu vejo nos dois o começo de duas histórias.",
+      "appNote": "5.12–21 compara Adão e Cristo: onde o pecado surgiu em excesso, a graça foi ainda mais abundante (5.20).",
+      "ref": "Rm 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_05",
+      "title": "Paz com Deus",
+      "ref": "Rm 5.1–21",
+      "state": "playable",
+      "description": "Declarados justos pela fé, temos paz com Deus. Os sofrimentos produzem paciência, e a esperança não decepciona, porque o amor de Deus foi derramado nos corações. Cristo morreu por nós quando ainda éramos pecadores. Assim como o pecado entrou no mundo por um homem e trouxe a morte, a graça veio por Jesus Cristo e trouxe a vida.",
+      "avatars": [
+        "paulo",
+        "jesus",
+        "adao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_05": [
+      {
+        "id": "st-rm05-1",
+        "characterId": "paulo",
+        "time": "Na Esperança",
+        "image": "assets/media/rm_05/rm05_romanos_5_post.jpg",
+        "mediaHint": "Um homem cansado sentado num banco de pedra ao amanhecer, com a luz dourada chegando sobre os telhados de uma cidade.",
+        "ref": "Rm 5.1–21 · ONBV",
+        "caption": "Eu fui amado quando ainda era inimigo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_05": [
+      {
+        "id": "post-rm05-romanos-5",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Na Esperança",
+        "ref": "Rm 5.1–21 · ONBV",
+        "badge": "Romanos 5 · Roma · O Amor Derramado",
+        "image": "assets/media/rm_05/rm05_romanos_5_post.jpg",
+        "mediaHint": "Um homem cansado sentado num banco de pedra ao amanhecer, com a luz dourada chegando sobre os telhados de uma cidade.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu persegui a igreja antes de conhecer Cristo. Por isso eu sei: "
+          },
+          {
+            "type": "term",
+            "key": "romanos5",
+            "value": "Deus, no entanto, mostrou seu grande amor por nós"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-05-1-21",
+          "ref": "Romanos 5.1–21",
+          "book": "rm",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.5.NVI"
+        },
+        "contextNote": "Os sofrimentos produzem paciência, a paciência produz caráter, e o caráter, esperança (5.3–4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm05-1",
+      "eraId": "rm_05",
+      "seriesTitle": "Romanos · A Justiça pela Fé",
+      "nextLabel": "Ir para Rm 6",
+      "nextReelId": "reel-rm06-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/rm_05/videos/rm05_romanos_5_reel.mp4",
+      "posterAsset": "assets/media/rm_05/rm05_romanos_5_post.jpg",
+      "mediaHint": "Um homem cansado sentado num banco de pedra ao amanhecer, com a luz dourada chegando sobre os telhados de uma cidade.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu sei: a esperança não nos decepciona.",
+      "subtitle": "“enviando Cristo para morrer por nós enquanto ainda éramos pecadores” — Rm 5.8",
+      "ref": "Rm 5.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

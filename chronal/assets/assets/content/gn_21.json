@@ -1,0 +1,394 @@
+{
+  "characters": {
+    "isaque": {
+      "id": "isaque",
+      "name": "Isaque",
+      "handle": "@isaque",
+      "avatar": "assets/characters/isaque/avatar.jpg",
+      "avatarsFrom": {
+        "gn_24": "assets/characters/isaque/avatar_40.jpg",
+        "gn_25": "assets/characters/isaque/avatar_60.jpg",
+        "gn_27": "assets/characters/isaque/avatar_137.jpg"
+      },
+      "diedIn": "gn_35",
+      "sheetAsset": "assets/characters/isaque/sheet.jpg",
+      "status": "Filho da promessa · Gn 21–35",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_21",
+      "bio": "Seu nome significa “ele ri”. Filho da promessa nascido na velhice de Abraão e Sara, homem manso, reflexivo e pacificador que cavou poços e guardou a aliança em Canaã.",
+      "lineage": "Filho de Abraão e Sara · Pai de Esaú e Jacó (Gn 21.1–35.29)"
+    }
+  },
+  "terms": {
+    "desertoBerseba": {
+      "word": "deserto de Berseba",
+      "characterId": "hagar",
+      "question": "Onde Hagar e Ismael ficaram sem água?",
+      "characterAnswer": "Nas terras áridas do extremo sul de Canaã, perto de Berseba — um deserto de pedras claras e calor seco onde o odre de água acabou rápido, até que Deus abriu meus olhos para uma fonte escondida.",
+      "appNote": "Berseba marca historicamente o limite sul da Terra Prometida (“de Dã a Berseba”). A provisão do poço ecoa o encontro anterior de Hagar com “El Roi” em Gn 16.",
+      "ref": "Gn 21.14–19 · ONBV"
+    },
+    "berseba": {
+      "word": "Berseba",
+      "characterId": "abraao",
+      "question": "O que significa o nome Berseba?",
+      "characterAnswer": "Significa tanto “Poço do Juramento” quanto “Poço das Sete” — porque separei sete cordeiras como testemunho diante de Abimeleque de que eu mesmo havia cavado aquele poço, e ali fizemos um pacto de paz.",
+      "appNote": "Em hebraico, “be'er” (poço) + “sheva” (sete / juramento). Ali Abraão plantou uma tamargueira e invocou o Senhor como “El Olam” — o Deus Eterno (v. 33).",
+      "ref": "Gn 21.31–33 · ONBV"
+    },
+    "elOlam": {
+      "word": "Deus Eterno",
+      "characterId": "abraao",
+      "question": "Por que Abraão chamou Deus de “El Olam” em Berseba?",
+      "characterAnswer": "Porque plantar uma tamargueira no deserto é ato de quem confia nas próximas gerações: nós somos peregrinos passageiros, mas a fidelidade do Deus Eterno permanece para sempre.",
+      "appNote": "“El Olam” (Deus Eterno / Deus dos séculos) aparece pela primeira vez aqui em Gn 21.33, selando o tempo de paz após o nascimento de Isaque e o tratado com Abimeleque.",
+      "ref": "Gn 21.33 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_21",
+      "title": "O Nascimento de Isaque",
+      "ref": "Gn 21.1–34",
+      "state": "playable",
+      "description": "Cumpre-se enfim a promessa de 25 anos: nasce Isaque entre risos de alegria, Hagar e Ismael são socorridos no deserto e Abraão sela paz em Berseba.",
+      "avatars": [
+        "abraao",
+        "sara",
+        "isaque",
+        "hagar",
+        "ismael",
+        "abimeleque"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_21": [
+      {
+        "id": "st-gn21-1",
+        "characterId": "sara",
+        "time": "Tenda no Neguebe · Riso de alegria",
+        "image": "assets/media/gn_21/gn21_nascimento_isaque_post.jpg",
+        "mediaHint": "Sara (aparência canônica) sorrindo emocionada com o bebê Isaque nos braços enquanto Abraão (aparência canônica) observa maravilhado sob luz dourada na tenda.",
+        "ref": "Gn 21.1–7 · ONBV",
+        "caption": "Vinte e cinco anos de espera se transformaram em choro de bebê e riso de gratidão. Quem diria que eu amamentaria um filho na velhice!"
+      },
+      {
+        "id": "st-gn21-2",
+        "characterId": "hagar",
+        "time": "Deserto de Berseba · O poço aberto",
+        "image": "assets/media/gn_21/gn21_hagar_poco_post.jpg",
+        "mediaHint": "Hagar (aparência canônica) no deserto luminoso de Berseba encontrando maravilhada um poço de água límpida enquanto corre com o odre para socorrer o jovem Ismael sob um arbusto.",
+        "ref": "Gn 21.14–21 · ONBV",
+        "caption": "Achei que não resistiríamos ao deserto, mas Deus ouviu a voz do menino e abriu meus olhos para uma fonte de água viva."
+      },
+      {
+        "id": "st-gn21-3",
+        "characterId": "abraao",
+        "time": "Berseba · Tamargueira plantada",
+        "image": "assets/media/gn_21/gn21_alianca_berseba_post.jpg",
+        "mediaHint": "Abraão e Abimeleque (aparências canônicas) selando aliança junto ao poço de Berseba com sete cordeiras brancas ao lado e uma jovem tamargueira plantada sob o céu azul.",
+        "ref": "Gn 21.22–34 · ONBV",
+        "caption": "Plantei uma tamargueira em Berseba e invoquei o Deus Eterno. Agora temos paz, água e um herdeiro correndo entre as tendas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_21": [
+      {
+        "id": "post-gn21-nascimento-isaque",
+        "type": "image",
+        "characterId": "sara",
+        "time": "Neguebe · O filho da promessa",
+        "ref": "Gn 21.1–7 · ONBV",
+        "badge": "Gênesis 21 · Parte 1/4 · Promessa cumprida",
+        "image": "assets/media/gn_21/gn21_nascimento_isaque_post.jpg",
+        "mediaHint": "Cena afetuosa na tenda aberta ao amanhecer: Sara (aparência canônica) embalando o recém-nascido Isaque com riso luminoso nos olhos, Abraão (aparência canônica) de joelhos ao lado com gratidão serena.",
+        "featuredCharacters": [
+          "sara",
+          "abraao",
+          "isaque"
+        ],
+        "likes": 912,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No tempo exato que Deus havia prometido, nasceu nosso filho! "
+          },
+          {
+            "type": "mention",
+            "characterId": "abraao",
+            "value": "@abraao"
+          },
+          {
+            "type": "text",
+            "value": ", aos cem anos, deu a ele o nome de "
+          },
+          {
+            "type": "term",
+            "key": "nomeIsaque",
+            "value": "Isaque"
+          },
+          {
+            "type": "text",
+            "value": " e o circuncidou ao oitavo dia. Deus me trouxe motivo de riso — e todos os que souberem disso vão rir de alegria comigo!"
+          }
+        ],
+        "verse": {
+          "id": "gn-21-1-7",
+          "ref": "Gênesis 21.1–7",
+          "book": "gn",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.21.NVI"
+        },
+        "contextNote": "O riso de incredulidade de Gn 18.12 agora se transforma em riso de pura adoração e surpresa: Deus não esqueceu a promessa feita 25 anos antes em Harã.",
+        "comments": [
+          {
+            "characterId": "abraao",
+            "role": "Pai · 100 anos",
+            "text": "Cada estrela que contei naquela noite sob o céu aberto agora tem um rosto e um sorriso nos nossos braços.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn21-despedida-hagar",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Festa do desmame · Tensão na família",
+        "ref": "Gn 21.8–14 · ONBV",
+        "badge": "Diálogo · Parte 2/4 · Partida dolorosa",
+        "image": "assets/media/gn_21/gn21_despedida_hagar_post.jpg",
+        "mediaHint": "Amanhecer silencioso fora das tendas: Abraão (aparência canônica) com olhar profundamente entristecido entregando pão e um odre de água nos ombros de Hagar (aparência canônica) ao lado do adolescente Ismael.",
+        "featuredCharacters": [
+          "abraao",
+          "sara",
+          "hagar",
+          "ismael",
+          "isaque"
+        ],
+        "likes": 624,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No dia do desmame de "
+          },
+          {
+            "type": "mention",
+            "characterId": "isaque",
+            "value": "@isaque"
+          },
+          {
+            "type": "text",
+            "value": ", o conflito antigo explodiu entre "
+          },
+          {
+            "type": "mention",
+            "characterId": "sara",
+            "value": "@sara"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "hagar",
+            "value": "@hagar"
+          },
+          {
+            "type": "text",
+            "value": ". Com o coração apertado por "
+          },
+          {
+            "type": "mention",
+            "characterId": "ismael",
+            "value": "@ismael"
+          },
+          {
+            "type": "text",
+            "value": ", confiei na promessa de que Deus mesmo cuidaria dele."
+          }
+        ],
+        "verse": {
+          "id": "gn-21-8-14",
+          "ref": "Gênesis 21.8–14",
+          "book": "gn",
+          "chapter": 21,
+          "fromVerse": 8,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.21.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. O relato não esconde a dor real de Abraão nem as feridas causadas pela decisão precipitada tomada lá atrás em Gn 16 — mas mostra Deus cuidando de ambos os filhos.",
+        "comments": [
+          {
+            "characterId": "sara",
+            "role": "O pedido de Sara (Gn 21.8–10)",
+            "text": "Fizemos um grande banquete pelo desmame de Isaque, mas vi Ismael zombando do meu filho. Abraão, mande embora essa serva e o filho dela, porque o filho dela não vai dividir a herança com o meu filho Isaque!",
+            "replies": [
+              {
+                "characterId": "abraao",
+                "role": "O coração partido de pai (Gn 21.11–13)",
+                "text": "Isso me feriu profundamente, porque Ismael também é meu filho. Mas Deus me consolou: disse para eu não me angustiar pelo menino nem por Hagar, pois a descendência da aliança virá por Isaque, e de Ismael Ele também fará uma grande nação."
+              },
+              {
+                "characterId": "hagar",
+                "role": "Alvorada de partida (Gn 21.14)",
+                "text": "De madrugada, Abraão colocou pão e um odre de água sobre os meus ombros e nos despediu. Saí com Ismael rumo ao deserto de Berseba sem saber para onde ir."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn21-hagar-poco-deserto",
+        "type": "image",
+        "characterId": "hagar",
+        "time": "Deserto de Berseba · “Deus ouviu o menino”",
+        "ref": "Gn 21.15–21 · ONBV",
+        "badge": "Gênesis 21 · Parte 3/4 · Misericórdia no deserto",
+        "image": "assets/media/gn_21/gn21_hagar_poco_post.jpg",
+        "mediaHint": "Deserto dourado de Berseba: Hagar (aparência canônica) ajoelhada emocionada junto a um poço de água cristalina recém-revelado, enchendo o odre enquanto o jovem Ismael (aparência canônica) descansa à sombra de um arbusto.",
+        "featuredCharacters": [
+          "hagar",
+          "ismael"
+        ],
+        "likes": 788,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A água acabou no "
+          },
+          {
+            "type": "term",
+            "key": "desertoBerseba",
+            "value": "deserto de Berseba"
+          },
+          {
+            "type": "text",
+            "value": ". Coloquei "
+          },
+          {
+            "type": "mention",
+            "characterId": "ismael",
+            "value": "@ismael"
+          },
+          {
+            "type": "text",
+            "value": " sob um arbusto e me afastei chorando, para não vê-lo morrer. Então o Anjo de Deus me chamou do céu: “Não tenha medo, Hagar; Deus ouviu a voz do menino onde ele está.” Ele abriu meus olhos, vi um poço de água e Deus permaneceu com meu filho enquanto crescia no deserto de Parã!"
+          }
+        ],
+        "verse": {
+          "id": "gn-21-15-21",
+          "ref": "Gênesis 21.15–21",
+          "book": "gn",
+          "chapter": 21,
+          "fromVerse": 15,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.21.NVI"
+        },
+        "contextNote": "O nome “Ismael” significa literalmente “Deus ouve” — e aqui o texto faz um jogo de palavras comovente: mesmo rejeitado pela tenda humana, Deus ouve o choro de Ismael no deserto e cumpre a promessa de sustentá-lo.",
+        "comments": []
+      },
+      {
+        "id": "post-gn21-alianca-berseba",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Berseba · Poço do juramento",
+        "ref": "Gn 21.22–34 · ONBV",
+        "badge": "Gênesis 21 · Parte 4/4 · Aliança de paz",
+        "image": "assets/media/gn_21/gn21_alianca_berseba_post.jpg",
+        "mediaHint": "Poço de pedras claras em Berseba: Abraão (aparência canônica) e Abimeleque (aparência canônica) firmando um pacto pacífico com sete cordeiras à frente e uma jovem tamargueira plantada no solo fértil ao redor.",
+        "featuredCharacters": [
+          "abraao",
+          "abimeleque"
+        ],
+        "likes": 530,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": ""
+          },
+          {
+            "type": "mention",
+            "characterId": "abimeleque",
+            "value": "@rei.abimeleque"
+          },
+          {
+            "type": "text",
+            "value": " e seu comandante Ficol vieram propor um pacto de lealdade: “Deus está com você em tudo o que faz.” Resolvi com ele a disputa pelo poço que meus servos haviam cavado, chamei o lugar de "
+          },
+          {
+            "type": "term",
+            "key": "berseba",
+            "value": "Berseba"
+          },
+          {
+            "type": "text",
+            "value": ", plantei uma tamargueira e invoquei o nome do Senhor, o "
+          },
+          {
+            "type": "term",
+            "key": "elOlam",
+            "value": "Deus Eterno"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-21-22-34",
+          "ref": "Gênesis 21.22–34",
+          "book": "gn",
+          "chapter": 21,
+          "fromVerse": 22,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.21.NVI"
+        },
+        "contextNote": "Em regiões semiáridas, um poço era o patrimônio mais valioso de uma família. O tratado de Berseba dá a Abraão e Isaque anos de estabilidade antes da maior provação de sua fé em Gn 22.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn21-1",
+      "eraId": "gn_21",
+      "seriesTitle": "O Nascimento de Isaque · Parte 1/2 — Riso de Sara",
+      "nextLabel": "Parte 2/2 — O Poço no Deserto",
+      "nextReelId": "reel-gn21-2",
+      "characterId": "sara",
+      "videoAsset": "assets/media/gn_21/videos/gn21_nascimento_isaque.mp4",
+      "posterAsset": "assets/media/gn_21/gn21_nascimento_isaque_post.jpg",
+      "mediaHint": "Vídeo animado: luz quente da manhã na tenda de Abraão e Sara enquanto o recém-nascido Isaque sorri no colo da mãe após 25 anos de espera.",
+      "durationLabel": "0:12",
+      "likes": 890,
+      "caption": "Depois de 25 anos de espera, o riso de incredulidade vira riso de pura alegria: nasceu Isaque!",
+      "subtitle": "“Deus me trouxe motivo de riso, e todos os que ouvirem isso rirão comigo.” — Gn 21.6",
+      "ref": "Gn 21.1–7 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn21-2",
+      "eraId": "gn_21",
+      "seriesTitle": "O Nascimento de Isaque · Parte 2/2 — A Fonte no Deserto",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn21-1",
+      "characterId": "hagar",
+      "videoAsset": "assets/media/gn_21/videos/gn21_hagar_poco.mp4",
+      "posterAsset": "assets/media/gn_21/gn21_hagar_poco_post.jpg",
+      "mediaHint": "Vídeo animado: vento suave sobre a areia dourada de Berseba e o brilho repentino da água no poço revelado a Hagar para salvar Ismael.",
+      "durationLabel": "0:12",
+      "likes": 745,
+      "caption": "No deserto onde o odre secou, Deus ouviu o choro do meu filho Ismael e abriu meus olhos para um poço de vida.",
+      "subtitle": "“Deus ouviu a voz do menino ali onde ele está.” — Gn 21.17",
+      "ref": "Gn 21.14–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

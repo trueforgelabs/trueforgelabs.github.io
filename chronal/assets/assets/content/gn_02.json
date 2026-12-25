@@ -1,0 +1,707 @@
+{
+  "defaultEraId": "gn_01",
+  "characters": {
+    "adao": {
+      "id": "adao",
+      "name": "Adão",
+      "handle": "@adao",
+      "avatar": "assets/characters/adao/avatar.jpg",
+      "diedIn": "gn_05",
+      "sheetAsset": "assets/characters/adao/sheet.jpg",
+      "status": "No Jardim do Éden · Gn 2",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_02",
+      "bio": "Formado do pó da terra e vivificado pelo sopro de Deus. Colocado no Jardim do Éden para cultivá-lo e guardá-lo, deu nome a cada criatura e celebrou a chegada de Eva.",
+      "lineage": "Primeiro ser humano · Guardião do Éden (Gn 1.26–2.25)",
+      "buildLog": {
+        "title": "Mapa & Diário do Jardim do Éden",
+        "ref": "Gn 2.4–25 · ONBV",
+        "specs": [
+          {
+            "label": "Localização",
+            "value": "Éden, a leste — irrigado por 1 rio"
+          },
+          {
+            "label": "Os 4 Rios",
+            "value": "Pisom, Giom, Tigre e Eufrates"
+          },
+          {
+            "label": "Centro do Jardim",
+            "value": "Árvore da Vida e do Conhecimento"
+          },
+          {
+            "label": "Vocação",
+            "value": "Cultivar, guardar e viver em unidade"
+          }
+        ],
+        "steps": [
+          {
+            "label": "1. Formação do pó da terra e fôlego de vida (Gn 2.4–7)",
+            "state": "done"
+          },
+          {
+            "label": "2. Plantio do Éden, duas árvores e quatro rios (Gn 2.8–14)",
+            "state": "done"
+          },
+          {
+            "label": "3. Chamado para cultivar, guardar e confiar no limite (Gn 2.15–17)",
+            "state": "done"
+          },
+          {
+            "label": "4. Nomeação de todas as aves e animais terrestres (Gn 2.18–20)",
+            "state": "done"
+          },
+          {
+            "label": "5. Sono profundo, criação de Eva e primeira aliança (Gn 2.21–25)",
+            "state": "active"
+          }
+        ]
+      }
+    },
+    "eva": {
+      "id": "eva",
+      "name": "Eva",
+      "handle": "@eva",
+      "avatar": "assets/characters/eva/avatar.jpg",
+      "diedIn": "gn_07",
+      "sheetAsset": "assets/characters/eva/sheet.jpg",
+      "status": "No Jardim do Éden · Gn 2",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_02",
+      "bio": "Formada pelo Senhor Deus a partir do lado de Adão como auxiliadora que lhe corresponde. Caminhando pelo Éden em plena unidade, transparência e paz.",
+      "lineage": "Primeira mulher · “Osso dos meus ossos” (Gn 2.21–25)"
+    }
+  },
+  "terms": {
+    "poDaTerra": {
+      "word": "pó da terra",
+      "characterId": "adao",
+      "question": "Por que Gênesis 2 destaca que o ser humano foi formado do “pó da terra”?",
+      "characterAnswer": "Para eu nunca esquecer minha origem humilde: pertenço à mesma terra que fui chamado para cuidar — frágil barro que só respira porque Deus se inclinou e soprou vida em mim.",
+      "appNote": "No hebraico há um belo jogo de palavras: \"adam\" (humano/Adão) vem de \"adamah\" (solo fértil/terra). Deus molda o homem como um oleiro cuidadoso (verbo \"yatsar\"), mostrando proximidade pessoal em contraste com a visão cósmica de Gênesis 1.",
+      "ref": "Gn 2.7 · ONBV"
+    },
+    "folegoDeVida": {
+      "word": "fôlego de vida",
+      "characterId": "adao",
+      "question": "O que tornou o barro moldado em um “ser vivente”?",
+      "characterAnswer": "O instante em que o próprio Criador soprou Seu fôlego nas minhas narinas. Antes daquele sopro eu era silêncio de argila; depois dele, abri os olhos e conheci Sua presença.",
+      "appNote": "Termo hebraico \"neshamah\" (sopro/fôlego divino). Enquanto os animais brotam da terra em Gn 1.24, somente no ser humano o texto descreve Deus soprando diretamente o fôlego de vida em suas narinas.",
+      "ref": "Gn 2.7 · ONBV"
+    },
+    "eden": {
+      "word": "Éden",
+      "characterId": "criacao",
+      "question": "O que significa a palavra “Éden”?",
+      "characterAnswer": "Significa deleite, abundância e jardim bem regado. Não era um lugar selvagem nem escasso — foi plantado pessoalmente por Deus para ser o primeiro santuário de encontro entre o Criador e a humanidade.",
+      "appNote": "Em hebraico, \"Eden\" está ligado a \"prazer/deleite\" e a terras bem irrigadas. Note que o texto diz \"um jardim no Éden, a leste\": o jardim ficava dentro da região mais ampla do Éden, de onde nascia um rio que se dividia em quatro braços.",
+      "ref": "Gn 2.8–10 · ONBV"
+    },
+    "arvoreDaVida": {
+      "word": "árvore da vida",
+      "characterId": "criacao",
+      "question": "Qual o papel da Árvore da Vida no centro do jardim?",
+      "characterAnswer": "Ela era o sinal visível da vida plena e contínua em comunhão com Deus — sempre aberta e acessível no coração do jardim, ao lado da única árvore que exigia confiança.",
+      "appNote": "A Árvore da Vida abre a Bíblia em Gênesis 2.9 e volta a fechá-la em Apocalipse 22.2 na Nova Jerusalém, formando um grande arco narrativo sobre comunhão restaurada com Deus.",
+      "ref": "Gn 2.9 · ONBV"
+    },
+    "bdelioOnix": {
+      "word": "bdélio e a pedra de ônix",
+      "characterId": "criacao",
+      "question": "O que são o “bdélio” e o “ônix” citados junto ao rio Pisom?",
+      "characterAnswer": "O bdélio é uma resina aromática preciosa, translúcida como âmbar; o ônix é uma pedra semipreciosa listrada de brilho profundo — mais tarde usada nas vestes do sumo sacerdote.",
+      "appNote": "Os leitores originais de Israel reconheceriam imediatamente ouro puro, bdélio aromático (também citado em Nm 11.7) e pedras de ônix (Êx 28.9–12) como materiais ligados ao Tabernáculo e ao Templo — sinalizando que o Éden era o primeiro templo de Deus na terra.",
+      "ref": "Gn 2.12 · ONBV"
+    },
+    "cultivarGuardar": {
+      "word": "cultivá-lo e guardá-lo",
+      "characterId": "adao",
+      "question": "Então o trabalho existia antes da queda em Gênesis 3?",
+      "characterAnswer": "Sim — e era pura alegria! Cuidar das árvores, podar os galhos e proteger o jardim não era fardo nem suor cansativo, mas parceria criativa com Deus.",
+      "appNote": "Os verbos hebraicos \"abad\" (trabalhar/servir) e \"shamar\" (guardar/proteger) são exatamente o mesmo par usado mais tarde no Pentateuco para o serviço dos levitas no Tabernáculo (Nm 3.7–8). O trabalho humano nasce com dignidade sacerdotal.",
+      "ref": "Gn 2.15 · ONBV"
+    },
+    "auxiliadora": {
+      "word": "alguém que o auxilie e lhe corresponda",
+      "characterId": "eva",
+      "question": "“Auxiliadora” significa ser inferior ou subalterna?",
+      "characterAnswer": "De jeito nenhum! Eu não vim para ficar atrás nem abaixo, mas diante de Adão, olho no olho — trazendo a força e a parceria sem as quais a vida no jardim estava incompleta.",
+      "appNote": "Expressão hebraica \"ezer kenegdo\": \"ezer\" (auxílio/socorro forte) é a mesma palavra usada no Antigo Testamento para o próprio Deus quando socorre Israel (Sl 33.20; 121.1–2). Já \"kenegdo\" significa \"correspondente, face a face, equivalente\".",
+      "ref": "Gn 2.18, 20 · ONBV"
+    },
+    "sonoProfundo": {
+      "word": "sono profundo",
+      "characterId": "adao",
+      "question": "Foi apenas um cochilo comum de Adão?",
+      "characterAnswer": "Não — foi um repouso sereno enviado diretamente pelo Senhor. Adormeci sentindo a solidão de não ter ninguém igual a mim e acordei diante do maior presente da minha vida.",
+      "appNote": "Termo hebraico \"tardemah\" (sono profundo de origem divina, usado também na aliança com Abraão em Gn 15.12). Adão não participa da obra como autor — ele acorda e recebe Eva inteiramente como graça de Deus.",
+      "ref": "Gn 2.21 · ONBV"
+    },
+    "umaSoCarne": {
+      "word": "uma só carne",
+      "characterId": "criacao",
+      "question": "O que significa “tornar-se uma só carne” em Gênesis 2.24?",
+      "characterAnswer": "É uma aliança de pertencimento total — física, emocional e espiritual — que forma uma nova família unida diante de Deus, sem máscaras e sem vergonha.",
+      "appNote": "Expressão hebraica \"basar echad\" (uma só carne / um só ser). Curiosamente, o narrador menciona “deixar pai e mãe” quando ainda não existiam pais humanos — uma nota editorial de Moisés explicando aos leitores futuros o fundamento permanente do casamento.",
+      "ref": "Gn 2.24–25 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_02",
+      "title": "O Jardim do Éden",
+      "ref": "Gn 2.4–25",
+      "state": "playable",
+      "description": "A câmera aproxima-se do sexto dia: o sopro de vida no pó da terra, os quatro rios do Éden, a nomeação dos animais e a formação de Eva.",
+      "avatars": [
+        "criacao",
+        "adao",
+        "eva"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_02": [
+      {
+        "id": "st-gn02-1",
+        "characterId": "criacao",
+        "time": "Éden · Neblina e Sopro",
+        "image": "assets/media/gn_02/gn02_sopro_vida_post.jpg",
+        "mediaHint": "O instante do sopro de vida despertando Adão em meio à luz dourada e neblina suave.",
+        "ref": "Gn 2.6–7 · ONBV",
+        "caption": "Antes da primeira chuva cair do céu, uma fonte brotava da terra — e do pó úmido o Senhor moldou o primeiro ser humano."
+      },
+      {
+        "id": "st-gn02-2",
+        "characterId": "criacao",
+        "time": "Éden · Os Quatro Rios",
+        "image": "assets/media/gn_02/gn02_quatro_rios_post.jpg",
+        "mediaHint": "Panorama aéreo ilustrado do rio do Éden se dividindo em Pisom, Giom, Tigre e Eufrates.",
+        "ref": "Gn 2.10–14 · ONBV",
+        "caption": "Um único rio nasce no Éden e se abre em quatro grandes braços: Pisom, Giom, Tigre e Eufrates."
+      },
+      {
+        "id": "st-gn02-3",
+        "characterId": "adao",
+        "time": "Éden · Nomeando os animais",
+        "image": "assets/media/gn_02/gn02_nomeando_animais_post.jpg",
+        "mediaHint": "Adão cercado por aves e animais tranquilos no jardim, escolhendo o nome de cada um.",
+        "ref": "Gn 2.19–20 · ONBV",
+        "caption": "Cada ave e cada animal passou diante de mim hoje. Dei um nome a todos — mas percebi que nenhum deles caminhava ao meu lado como igual."
+      },
+      {
+        "id": "st-gn02-4",
+        "characterId": "eva",
+        "time": "Éden · Primeiro encontro",
+        "image": "assets/media/gn_02/gn02_encontro_adao_eva_post.jpg",
+        "mediaHint": "Eva e Adão se olhando pela primeira vez sob a luz dourada do jardim do Éden.",
+        "ref": "Gn 2.22–23 · ONBV",
+        "caption": "Abri os olhos e vi o jardim inteiro brilhando — e Adão me recebeu com um cântico de alegria."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_02": [
+      {
+        "id": "post-gn02-formacao",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Éden · As origens de perto",
+        "ref": "Gn 2.4–7 · ONBV",
+        "badge": "Gênesis 2 · Parte 1/6",
+        "slides": [
+          {
+            "image": "assets/media/gn_02/gn02_neblina_terra_post.jpg",
+            "label": "1/2 · Uma fonte brotava da terra antes da chuva (Gn 2.5–6)",
+            "mediaHint": "Solo fértil e intocado sob névoa luminosa subindo de nascentes suaves antes da primeira chuva."
+          },
+          {
+            "image": "assets/media/gn_02/gn02_sopro_vida_post.jpg",
+            "label": "2/2 · Formado do pó e desperto pelo fôlego de vida (Gn 2.7)",
+            "mediaHint": "Adão (aparência canônica exata) despertando e respirando pela primeira vez cercado por partículas douradas de luz sobre solo fértil.",
+            "featuredCharacters": [
+              "adao"
+            ]
+          }
+        ],
+        "likes": 524,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes que houvesse chuva sobre a terra, uma fonte subia do solo e regava toda a superfície. Então o Senhor Deus modelou o homem com cuidado a partir do "
+          },
+          {
+            "type": "term",
+            "key": "poDaTerra",
+            "value": "pó da terra"
+          },
+          {
+            "type": "text",
+            "value": " e soprou em suas narinas o "
+          },
+          {
+            "type": "term",
+            "key": "folegoDeVida",
+            "value": "fôlego de vida"
+          },
+          {
+            "type": "text",
+            "value": " — e "
+          },
+          {
+            "type": "mention",
+            "characterId": "adao",
+            "value": "@adao"
+          },
+          {
+            "type": "text",
+            "value": " tornou-se um ser vivente."
+          }
+        ],
+        "verse": {
+          "id": "gn-2-4-7",
+          "ref": "Gênesis 2.4–7",
+          "book": "gn",
+          "chapter": 2,
+          "fromVerse": 4,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.2.NVI"
+        },
+        "contextNote": "A partir de Gn 2.4 surge pela primeira vez o nome pactual de Deus — “Senhor Deus” (YHWH Elohim). Enquanto Gênesis 1 mostra o Criador soberano do universo inteiro, Gênesis 2 revela o Deus íntimo que se inclina até o solo, molda o homem com cuidado de artesão e sopra vida diretamente nele.",
+        "comments": [
+          {
+            "characterId": "adao",
+            "role": "Lembrando o primeiro instante",
+            "text": "Minha primeira memória não é o som do vento nem o brilho das árvores — é o sopro quente enchendo meus pulmões pela primeira vez.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn02-jardim-rios",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Éden · A leste",
+        "ref": "Gn 2.8–14 · ONBV",
+        "badge": "Gênesis 2 · Parte 2/6 · Mapa",
+        "slides": [
+          {
+            "image": "assets/media/gn_02/gn02_eden_arvores_post.jpg",
+            "label": "1/2 · O jardim no Éden e as duas árvores no centro (Gn 2.8–9)",
+            "mediaHint": "Coração do Jardim do Éden com árvores frutíferas exuberantes e, ao centro junto às águas claras, a luminosa Árvore da Vida e a Árvore do Conhecimento do Bem e do Mal."
+          },
+          {
+            "image": "assets/media/gn_02/gn02_quatro_rios_post.jpg",
+            "label": "2/2 · O rio que se divide em Pisom, Giom, Tigre e Eufrates (Gn 2.10–14)",
+            "mediaHint": "Vista panorâmica ilustrada do grande rio nascendo no Éden e se abrindo em quatro braços luminosos cortando vales verdes e montanhas."
+          }
+        ],
+        "likes": 478,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor Deus plantou um jardim no "
+          },
+          {
+            "type": "term",
+            "key": "eden",
+            "value": "Éden"
+          },
+          {
+            "type": "text",
+            "value": ", a leste, cheio de árvores agradáveis aos olhos e boas para alimento. No coração do jardim estavam a "
+          },
+          {
+            "type": "term",
+            "key": "arvoreDaVida",
+            "value": "árvore da vida"
+          },
+          {
+            "type": "text",
+            "value": " e a árvore do conhecimento do bem e do mal. De lá nascia um rio que se dividia em quatro braços — Pisom (onde há ouro puro, "
+          },
+          {
+            "type": "term",
+            "key": "bdelioOnix",
+            "value": "bdélio e a pedra de ônix"
+          },
+          {
+            "type": "text",
+            "value": "), Giom, Tigre e Eufrates."
+          }
+        ],
+        "verse": {
+          "id": "gn-2-8-14",
+          "ref": "Gênesis 2.8–14",
+          "book": "gn",
+          "chapter": 2,
+          "fromVerse": 8,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.2.NVI"
+        },
+        "contextNote": "O Éden não é descrito como um mito fora do espaço, mas ancorado em geografia reconhecível do Antigo Oriente (Tigre e Eufrates). Ao mesmo tempo, ouro, bdélio e pedras de ônix apontam para a linguagem do futuro Tabernáculo — o jardim era o lugar onde céu e terra se encontravam.",
+        "comments": [
+          {
+            "characterId": "adao",
+            "role": "Caminhando pelas nascentes",
+            "text": "A água que nasce no centro do jardim é tão limpa que dá para ver o brilho das pedras no fundo do leito.",
+            "replies": [
+              {
+                "characterId": "eva",
+                "role": "Mais tarde no jardim",
+                "text": "E o perfume das árvores perto da nascente acompanha a gente o dia inteiro."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn02-vocacao-limite",
+        "type": "image",
+        "characterId": "adao",
+        "time": "Éden · Vocação e confiança",
+        "ref": "Gn 2.15–17 · ONBV",
+        "badge": "Gênesis 2 · Parte 3/6",
+        "image": "assets/media/gn_02/gn02_adao_cultivando_post.jpg",
+        "mediaHint": "Adão (aparência canônica exata) cuidando alegremente de árvores frutíferas no Éden, com duas árvores majestosas visíveis ao fundo no centro do jardim.",
+        "featuredCharacters": [
+          "adao"
+        ],
+        "likes": 436,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor me colocou neste jardim com um propósito claro: "
+          },
+          {
+            "type": "term",
+            "key": "cultivarGuardar",
+            "value": "cultivá-lo e guardá-lo"
+          },
+          {
+            "type": "text",
+            "value": ". A primeira palavra que Ele me disse não foi uma proibição — foi uma generosidade imensa: “Você pode comer livremente de qualquer árvore do jardim.” Apenas uma árvore no centro ficou como sinal de confiança e limite."
+          }
+        ],
+        "verse": {
+          "id": "gn-2-15-17",
+          "ref": "Gênesis 2.15–17",
+          "book": "gn",
+          "chapter": 2,
+          "fromVerse": 15,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.2.NVI"
+        },
+        "contextNote": "Repare na ordem das palavras em Gn 2.16–17: primeiro vem o grande “SIM” da liberdade (“pode comer livremente de qualquer árvore”), e só depois o único “NÃO”. Sem liberdade real de escolha, o amor e a confiança não seriam genuínos.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Nota da cena",
+            "text": "Um jardim inteiro de árvores livres e um único limite claro: a confiança no Criador se prova justamente onde há liberdade de escolha.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn02-nao-e-bom",
+        "type": "image",
+        "characterId": "adao",
+        "time": "Éden · O desfile dos animais",
+        "ref": "Gn 2.18–20 · ONBV",
+        "badge": "Gênesis 2 · Parte 4/6 · Primeiro “não é bom”",
+        "image": "assets/media/gn_02/gn02_nomeando_animais_post.jpg",
+        "mediaHint": "Adão (aparência canônica exata) em uma clareira ensolarada do Éden rodeado por pares de leões, cervos, cordeiros e águias enquanto dá nome a cada criatura.",
+        "featuredCharacters": [
+          "adao"
+        ],
+        "likes": 562,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes mesmo de qualquer sombra tocar o jardim, o Senhor viu que a minha solidão não era boa. Ao nomear cada criatura que vinha até mim, percebi que precisava de "
+          },
+          {
+            "type": "term",
+            "key": "auxiliadora",
+            "value": "alguém que me auxiliasse e correspondesse"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-2-18-20",
+          "ref": "Gênesis 2.18–20",
+          "book": "gn",
+          "chapter": 2,
+          "fromVerse": 18,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.2.NVI"
+        },
+        "contextNote": "Por que Deus trouxe os animais antes de formar Eva? Para que Adão exercesse sua vocação criativa (nomear é compreender e cuidar) e, ao mesmo tempo, descobrisse por si mesmo o valor insubstituível de uma companheira humana igual a ele.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "O primeiro “não é bom” (Gn 2.18)",
+            "text": "Depois de sete vezes em que tudo foi declarado “bom” e “muito bom”, o próprio Deus aponta algo que ainda falta: “Não é bom que o homem esteja só; farei para ele alguém que o auxilie e lhe corresponda.”",
+            "replies": []
+          },
+          {
+            "characterId": "adao",
+            "role": "Dando nome a cada criatura (Gn 2.19–20)",
+            "text": "Hoje o Senhor trouxe até a clareira todas as aves do céu e todos os animais do campo. Olhei nos olhos do leão, da gazela, da águia e do cordeiro — e cada um recebeu o nome que combinava com seu jeito de ser.",
+            "replies": []
+          },
+          {
+            "characterId": "adao",
+            "role": "Uma falta silenciosa",
+            "text": "Todos eles chegavam em pares e seguiam juntos pelo vale. Quando a tarde caiu e o último animal partiu entre as árvores, olhei para o espaço vazio ao meu lado e entendi: nenhum deles podia conversar comigo face a face.",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "Registro do Éden",
+            "text": "O desfile dos animais despertou em Adão o desejo pela comunhão humana — e Deus já tinha a resposta preparada.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn02-criacao-eva",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Éden · O primeiro poema da humanidade",
+        "ref": "Gn 2.21–23 · ONBV",
+        "badge": "Gênesis 2 · Parte 5/6 · Eva entra em cena",
+        "slides": [
+          {
+            "image": "assets/media/gn_02/gn02_sono_profundo_post.jpg",
+            "label": "1/2 · O sono profundo sobre Adão no jardim (Gn 2.21)",
+            "mediaHint": "Adão (aparência canônica exata) repousando serenamente em sono profundo sob as árvores do Éden, envolvido por névoa dourada suave.",
+            "featuredCharacters": [
+              "adao"
+            ]
+          },
+          {
+            "image": "assets/media/gn_02/gn02_encontro_adao_eva_post.jpg",
+            "label": "2/2 · “Esta, sim, é osso dos meus ossos!” (Gn 2.22–23)",
+            "mediaHint": "O primeiro encontro de Adão e Eva frente a frente no jardim iluminado do Éden, ambos com sorrisos de maravilhamento — aparência 100% fiel às fichas canônicas de Adão e Eva.",
+            "featuredCharacters": [
+              "adao",
+              "eva"
+            ]
+          }
+        ],
+        "likes": 742,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor fez cair um "
+          },
+          {
+            "type": "term",
+            "key": "sonoProfundo",
+            "value": "sono profundo"
+          },
+          {
+            "type": "text",
+            "value": " sobre "
+          },
+          {
+            "type": "mention",
+            "characterId": "adao",
+            "value": "@adao"
+          },
+          {
+            "type": "text",
+            "value": ", tomou uma parte do seu lado, fechou o lugar com carne e formou "
+          },
+          {
+            "type": "mention",
+            "characterId": "eva",
+            "value": "@eva"
+          },
+          {
+            "type": "text",
+            "value": ". Ao vê-la trazida pelo próprio Deus, as primeiras palavras humanas irrompem em poesia diante do jardim: “Esta, sim, é osso dos meus ossos e carne da minha carne!”"
+          }
+        ],
+        "verse": {
+          "id": "gn-2-21-23",
+          "ref": "Gênesis 2.21–23",
+          "book": "gn",
+          "chapter": 2,
+          "fromVerse": 21,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.2.NVI"
+        },
+        "contextNote": "Em hebraico, o termo traduzido como “costela” é \"tsela\" — usado no restante do Antigo Testamento para designar o “lado” ou “flanco” de uma estrutura (como o lado da Arca ou do Templo). E no poema de Adão há uma rima sonora: \"ishah\" (mulher) tirada de \"ish\" (homem) — celebrando igualdade de essência.",
+        "comments": [
+          {
+            "characterId": "adao",
+            "role": "Ao despertar",
+            "text": "Passei o dia inteiro encontrando nomes para cada criatura, mas quando te vi, @eva, a primeira coisa que saiu da minha boca foi um poema.",
+            "replies": [
+              {
+                "characterId": "eva",
+                "role": "No Éden",
+                "text": "E eu soube no mesmo segundo que este lugar era a nossa casa."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn02-dialogo-alianca",
+        "type": "image",
+        "characterId": "eva",
+        "time": "Éden · Unidade e inocência",
+        "ref": "Gn 2.24–25 · ONBV",
+        "badge": "Diálogo · Gênesis 2 · Conclusão (6/6)",
+        "image": "assets/media/gn_02/gn02_caminhada_eden_post.jpg",
+        "mediaHint": "Adão e Eva caminhando juntos lado a lado às margens de um rio cristalino no Éden ao entardecer, cercados por árvores frutíferas e animais mansos — 100% fiéis às fichas canônicas.",
+        "featuredCharacters": [
+          "adao",
+          "eva"
+        ],
+        "likes": 698,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Unidos como "
+          },
+          {
+            "type": "term",
+            "key": "umaSoCarne",
+            "value": "uma só carne"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "adao",
+            "value": "@adao"
+          },
+          {
+            "type": "text",
+            "value": " e eu vivemos no Éden em transparência total, sem medo nem vergonha."
+          }
+        ],
+        "verse": {
+          "id": "gn-2-24-25",
+          "ref": "Gênesis 2.24–25",
+          "book": "gn",
+          "chapter": 2,
+          "fromVerse": 24,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.2.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado visualmente do texto bíblico. Gênesis 2.25 prepara intencionalmente o contraste dramático do próximo capítulo: no hebraico, “nus” (\"arumim\") soa quase idêntico a “astuta” (\"arum\"), palavra usada logo na primeira linha de Gênesis 3.1 para apresentar a serpente. Nota visual: nas ilustrações do Éden, Adão e Eva são retratados com túnicas simples por convenção artística editorial, preservando o sentido bíblico de inocência e transparência plena.",
+        "comments": [
+          {
+            "characterId": "adao",
+            "role": "Apresentando o jardim",
+            "text": "Venha, deixe-me mostrar onde o rio se divide em quatro caminhos. Daquele lado estão as árvores de figos e romãs; lá no centro fica a Árvore da Vida... e ao lado dela, a única árvore que o Senhor nos pediu para não tocarmos.",
+            "replies": [
+              {
+                "characterId": "eva",
+                "role": "Resposta de Eva",
+                "text": "Com um jardim inteiro aberto para nós, não nos falta absolutamente nada, Adão. Olhe como o vento move os galhos sobre o rio... e como os animais vêm perto quando você chama pelo nome."
+              },
+              {
+                "characterId": "adao",
+                "role": "Caminhando juntos",
+                "text": "Agora o jardim parece completo de verdade. Antes eu o guardava sozinho; agora o guardamos lado a lado, sem nada a esconder um do outro nem do Criador."
+              }
+            ]
+          },
+          {
+            "characterId": "criacao",
+            "role": "Transparência sem vergonha (Gn 2.24–25)",
+            "text": "Uma só carne, sem medo, sem máscaras e sem vergonha — o retrato vivo de inocência plena no jardim, antes que qualquer sombra tocasse o Éden.",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "Fim do Arco · Gn 2",
+            "text": "Paz inteira entre o Criador, o homem, a mulher e o jardim — o instante perfeito de comunhão no Éden.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn02-1",
+      "eraId": "gn_02",
+      "seriesTitle": "Éden · Parte 1/3 — Sopro e Quatro Rios",
+      "nextLabel": "Parte 2/3 — O Desfile dos Animais",
+      "nextReelId": "reel-gn02-2",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/gn_02/videos/gn02_sopro_eden.mp4",
+      "posterAsset": "assets/media/gn_02/gn02_sopro_vida_post.jpg",
+      "mediaHint": "Vídeo animado: da neblina regando o solo fértil e o sopro de vida em Adão até o panorama dos quatro rios nascendo no Jardim do Éden.",
+      "durationLabel": "0:12",
+      "likes": 512,
+      "caption": "Do pó úmido animado pelo fôlego de vida até o jardim plantado a leste e irrigado pelos quatro rios.",
+      "subtitle": "“O Senhor Deus formou o homem do pó da terra e soprou em suas narinas o fôlego de vida.” — Gn 2.7",
+      "ref": "Gn 2.4–14 · ONBV",
+      "comments": [
+        {
+          "characterId": "adao",
+          "role": "No Éden",
+          "text": "Cada rio carrega a lembrança daquele primeiro amanhecer.",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": "reel-gn02-2",
+      "eraId": "gn_02",
+      "seriesTitle": "Éden · Parte 2/3 — O Desfile dos Animais",
+      "nextLabel": "Parte 3/3 — A Formação de Eva",
+      "nextReelId": "reel-gn02-3",
+      "characterId": "adao",
+      "videoAsset": "assets/media/gn_02/videos/gn02_nomeando_animais.mp4",
+      "posterAsset": "assets/media/gn_02/gn02_nomeando_animais_post.jpg",
+      "mediaHint": "Vídeo animado: Adão (aparência canônica exata) em uma clareira do Éden observando e nomeando aves e animais mansos em pares.",
+      "durationLabel": "0:12",
+      "likes": 489,
+      "caption": "Cada ave e cada criatura caminha até a clareira para receber seu nome — enquanto percebo no silêncio do jardim a falta de alguém igual a mim.",
+      "subtitle": "“Não é bom que o homem esteja só; farei para ele alguém que o auxilie e lhe corresponda.” — Gn 2.18",
+      "ref": "Gn 2.18–20 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn02-3",
+      "eraId": "gn_02",
+      "seriesTitle": "Éden · Parte 3/3 — Osso dos Meus Ossos",
+      "nextLabel": "Voltar ao início — Parte 1/3: Sopro e Quatro Rios",
+      "nextReelId": "reel-gn02-1",
+      "characterId": "eva",
+      "videoAsset": "assets/media/gn_02/videos/gn02_criacao_eva.mp4",
+      "posterAsset": "assets/media/gn_02/gn02_encontro_adao_eva_post.jpg",
+      "mediaHint": "Vídeo animado: o primeiro encontro de Adão e Eva no Éden e a caminhada juntos pelas margens dos rios (100% fiéis às fichas canônicas).",
+      "durationLabel": "0:14",
+      "likes": 674,
+      "caption": "Do sono profundo de Adão ao primeiro poema de amor da humanidade: juntos no Éden sem medo e sem vergonha.",
+      "subtitle": "“Esta, sim, é osso dos meus ossos e carne da minha carne!” — Gn 2.23",
+      "ref": "Gn 2.21–25 · ONBV",
+      "comments": [
+        {
+          "characterId": "adao",
+          "role": "No Éden",
+          "text": "O momento em que o jardim finalmente ficou completo.",
+          "replies": []
+        }
+      ]
+    }
+  ]
+}

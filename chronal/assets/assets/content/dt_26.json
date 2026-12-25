@@ -1,0 +1,116 @@
+{
+  "characters": {},
+  "terms": {
+    "arameuErrante": {
+      "word": "um arameu prestes a perecer foi meu pai",
+      "characterId": "nova_geracao",
+      "question": "Por que cada lavrador devia recitar a história da escravidão no Egito bem no momento mais feliz de entregar os primeiros frutos da colheita?",
+      "characterAnswer": "Para nunca esquecer que cada fruta dentro do cesto é presente da graça, não troféu da nossa arrogância! Contar que começamos como migrantes pequenos, sofremos no Egito e fomos ouvidos pelo Senhor faz a nossa festa transbordar em partilha com o levita e o estrangeiro!",
+      "appNote": "Dt 26.5–10 é considerado o credo histórico mais antigo de Israel (o 'Pequeno Credo Histórico'), recitado até hoje no Seder da Páscoa judaica.",
+      "ref": "Dt 26.1–11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_26",
+      "title": "O Cesto de Primícias e o Credo da Gratidão",
+      "ref": "Dt 26.1–19",
+      "state": "playable",
+      "description": "Encerrando o código de vida em Canaã, Moisés ensina a liturgia das primícias ('Arameu prestes a perecer foi meu pai'), a declaração de partilha do dízimo com os vulneráveis e o selo mútuo da aliança.",
+      "avatars": [
+        "moises",
+        "nova_geracao",
+        "levitas_arca",
+        "eleazar",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_26": [
+      {
+        "id": "st-dt26-1",
+        "characterId": "nova_geracao",
+        "time": "Campinas de Moabe · Cesto de Primícias",
+        "image": "assets/media/dt_26/dt26_cesto_primicias_post.jpg",
+        "mediaHint": "Um jovem lavrador israelita segurando com gratidão um cesto trançado transbordando de primeiros figos, uvas, romãs e trigo diante do sacerdote no santuário luminoso.",
+        "ref": "Dt 26.1–19 · ONBV",
+        "caption": "Quando trouxermos o primeiro cesto da colheita de Canaã, vamos contar a nossa história toda em voz alta: 'Um arameu errante foi meu pai... o Senhor ouviu o nosso clamor e nos deu esta terra!'"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_26": [
+      {
+        "id": "post-dt26-primicias-credo",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Selo do Código da Aliança",
+        "ref": "Dt 26.1–19 · ONBV",
+        "badge": "Deuteronômio 26 · Primícias & Povo Peculiar",
+        "image": "assets/media/dt_26/dt26_cesto_primicias_post.jpg",
+        "mediaHint": "Famílias da nova geração entregando cestos coloridos de primícias diante de Eleazar e dos levitas enquanto celebram juntos em gratidão.",
+        "featuredCharacters": [
+          "moises",
+          "nova_geracao",
+          "levitas_arca",
+          "eleazar"
+        ],
+        "likes": 946,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando colherem os primeiros frutos da terra que o Senhor lhes dá, coloquem-nos num cesto, tragam diante do altar e declarem em alta voz a confissão da nossa gratidão: '"
+          },
+          {
+            "type": "term",
+            "key": "arameuErrante",
+            "value": "um arameu prestes a perecer foi meu pai"
+          },
+          {
+            "type": "text",
+            "value": "; desceu ao Egito com poucos, clamamos ao Senhor na aflição, e Ele nos tirou com mão forte e nos trouxe a esta terra que mana leite e mel!' Depois, repartam o dízimo com o levita, o estrangeiro, o órfão e a viúva — e celebrem! Hoje vocês declararam que o Senhor é o seu Deus, e o Senhor declarou que vocês são o seu povo de propriedade peculiar!"
+          }
+        ],
+        "verse": {
+          "id": "dt-26-1-19",
+          "ref": "Deuteronômio 26.1–19",
+          "book": "dt",
+          "chapter": 26,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.26.NVI"
+        },
+        "contextNote": "Dt 26 fecha magistralmente o Código Deuteronômico (Dt 12–26) com gratidão litúrgica, transparência ética e a declaração bilateral da aliança (Dt 26.17–19).",
+        "comments": [
+          {
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
+            "text": "Receber esse cesto no altar ouvindo cada família agradecer pela libertação vai ser o momento mais bonito do nosso ano!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt26-1",
+      "eraId": "dt_26",
+      "seriesTitle": "O Cesto de Primícias · Gratidão Viva",
+      "nextLabel": "Ir para Dt 27",
+      "nextReelId": "reel-dt27-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_26/videos/dt26_primicias_reel.mp4",
+      "posterAsset": "assets/media/dt_26/dt26_cesto_primicias_post.jpg",
+      "mediaHint": "Cesto trançado repleto de trigo dourado, romãs, uvas e figos erguido diante do altar ao amanhecer em gratidão.",
+      "durationLabel": "0:31",
+      "likes": 918,
+      "caption": "Cada cesto de primícias conta a nossa história inteira: da escravidão no Egito até a mesa farta de Canaã!",
+      "subtitle": "“Eis que agora trago as primícias da terra que me deste, ó Senhor!” — Dt 26.10",
+      "ref": "Dt 26.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

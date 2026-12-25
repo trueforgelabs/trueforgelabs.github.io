@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo41": {
+      "word": "Até meu melhor amigo, em quem eu confiava, me traiu!",
+      "characterId": "davi",
+      "question": "Quem era esse amigo?",
+      "characterAnswer": "Alguém que se sentava à minha mesa. Muitos lembram de Aitofel, meu conselheiro, que se juntou a Absalão. A traição de quem está perto dói mais que mil inimigos.",
+      "appNote": "Jesus cita 41.9 ao anunciar a traição de Judas (Jo 13.18). Aitofel, conselheiro de Davi, apoiou Absalão (2 Sm 15.12, 31). O versículo 13 encerra o Primeiro Livro dos Salmos.",
+      "ref": "Sl 41 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_41",
+      "title": "Traído pelo Amigo",
+      "ref": "Sl 41.1–13",
+      "state": "playable",
+      "description": "Feliz quem cuida do fraco: o Senhor o livrará na doença. Davi, doente, ouve os inimigos desejarem a sua morte, e até o amigo que comia do seu pão se volta contra ele. Ele pede misericórdia, e o Primeiro Livro dos cânticos termina com um 'amém'.",
+      "avatars": [
+        "davi",
+        "aitofel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_41": [
+      {
+        "id": "st-sl41-1",
+        "characterId": "davi",
+        "time": "Doente e Traído",
+        "image": "assets/media/sl_41/sl41_salmo_41_post.jpg",
+        "mediaHint": "Davi doente na cama, enquanto à porta um amigo próximo cochicha com inimigos.",
+        "ref": "Sl 41.1–13 · ONBV",
+        "caption": "Até o amigo em quem eu confiava, que comia do meu pão, levantou o pé contra mim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_41": [
+      {
+        "id": "post-sl41-salmo-41",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Doente e Traído",
+        "ref": "Sl 41.1–13 · ONBV",
+        "badge": "Salmos 41 · Salmo de Davi · Amém e Amém",
+        "image": "assets/media/sl_41/sl41_salmo_41_post.jpg",
+        "mediaHint": "Davi doente na cama, enquanto à porta um amigo próximo cochicha com inimigos.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1017,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os meus inimigos perguntam: quando ele vai morrer? "
+          },
+          {
+            "type": "term",
+            "key": "salmo41",
+            "value": "Até meu melhor amigo, em quem eu confiava, me traiu!"
+          },
+          {
+            "type": "text",
+            "value": " Mas o Senhor me sustenta na minha integridade e me coloca na sua presença para sempre. Louvado seja o Senhor, o Deus de Israel! Amém! Amém!"
+          }
+        ],
+        "verse": {
+          "id": "sl-41-1-13",
+          "ref": "Salmos 41.1–13",
+          "book": "sl",
+          "chapter": 41,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.41.NVI"
+        },
+        "contextNote": "O Primeiro Livro dos Salmos (1–41) termina com uma doxologia: 'Amém! Amém!' (Sl 41.13).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl41-1",
+      "eraId": "sl_41",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 42",
+      "nextReelId": "reel-sl42-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_41/videos/sl41_salmo_41_reel.mp4",
+      "posterAsset": "assets/media/sl_41/sl41_salmo_41_post.jpg",
+      "mediaHint": "Davi doente na cama, enquanto à porta um amigo próximo cochicha com inimigos.",
+      "durationLabel": "0:31",
+      "likes": 1171,
+      "caption": "Até o amigo que comia do meu pão me traiu. Mas o Senhor me sustentou.",
+      "subtitle": "“Até meu melhor amigo, em quem eu confiava, me traiu!” — Sl 41.9",
+      "ref": "Sl 41.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "characters": {},
+  "terms": {
+    "montesDeSeir": {
+      "word": "montes de Seir",
+      "characterId": "esau",
+      "question": "Por que Esaú mudou-se definitivamente de Canaã para as montanhas de Seir?",
+      "characterAnswer": "Porque tanto os meus rebanhos quanto os de Jacó haviam crescido demais para dividirmos as mesmas pastagens! Desta vez não nos separamos por briga, mas em paz: deixei Canaã para o meu irmão e estabeleci o meu povo, Edom, nas montanhas avermelhadas de Seir.",
+      "appNote": "A região montanhosa de Seir (Edom), ao sul do Mar Morto, inclui os famosos desfiladeiros de arenito rosado da atual Jordânia (Petra). A separação pacífica ecoa Abraão e Ló em Gn 13.",
+      "ref": "Gn 36.6–8 · ONBV"
+    },
+    "reisDeEdom": {
+      "word": "antes que houvesse rei em Israel",
+      "characterId": "criacao",
+      "question": "Por que Edom já tinha reis enquanto Israel ainda era uma família de pastores?",
+      "characterAnswer": "Porque o crescimento dos reinos humanos muitas vezes parece mais rápido que o cumprimento paciente das promessas de Deus! Edom ergueu reis cedo nas montanhas de Seir, mas a aliança eterna continuava amadurecendo na tenda humilde de Jacó.",
+      "appNote": "O contraste entre Gn 36 (os grandes chefes e reis de Edom) e Gn 37.1 (“Jacó habitou na terra onde seu pai havia peregrinado”) mostra a diferença entre poder imediato e vocação de fé.",
+      "ref": "Gn 36.31–43 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_36",
+      "title": "Os Descendentes de Esaú · O Reino de Edom",
+      "ref": "Gn 36.1–43",
+      "state": "playable",
+      "description": "Em paz com Jacó, Esaú estabelece sua grande nação nos montes avermelhados de Seir, originando os chefes e reis de Edom antes de o foco se voltar inteiramente para a casa de Jacó.",
+      "avatars": [
+        "esau",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_36": [
+      {
+        "id": "st-gn36-1",
+        "characterId": "esau",
+        "time": "Montes de Seir · Edom",
+        "image": "assets/media/gn_36/gn36_edom_seir_post.jpg",
+        "mediaHint": "Cânions monumentais de arenito avermelhado nos montes de Seir sob sol dourado: Esaú (aparência canônica, maduro e majestoso) contemplando de um mirante rochoso o grande acampamento e as caravanas de seus descendentes.",
+        "ref": "Gn 36.1–8 · ONBV",
+        "caption": "Nossos bens cresceram demais para caber na mesma terra. Em paz com meu irmão Jacó, estabeleci minha família e meu reino nas montanhas de Seir — a terra de Edom."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_36": [
+      {
+        "id": "post-gn36-esau-seir",
+        "type": "image",
+        "characterId": "esau",
+        "time": "Seir (Edom) · Separação pacífica",
+        "ref": "Gn 36.1–19 · ONBV",
+        "badge": "Gênesis 36 · Parte 1/2 · Pai dos edomitas",
+        "image": "assets/media/gn_36/gn36_edom_seir_post.jpg",
+        "mediaHint": "Paisagem épica das montanhas avermelhadas de Seir ao entardecer: Esaú (aparência canônica) cercado por seus filhos e chefes de clã sobre um platô rochoso com grandes rebanhos no vale abaixo.",
+        "featuredCharacters": [
+          "esau"
+        ],
+        "likes": 456,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus não deixou de me prosperar: meus bens e os de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " cresceram tanto que as pastagens de Canaã já não suportavam ambos. Mudei-me em paz para os "
+          },
+          {
+            "type": "term",
+            "key": "montesDeSeir",
+            "value": "montes de Seir"
+          },
+          {
+            "type": "text",
+            "value": ", onde meus filhos Elifaz, Reuel, Jeús, Jalão e Corá formaram os grandes chefes de Edom."
+          }
+        ],
+        "verse": {
+          "id": "gn-36-1-19",
+          "ref": "Gênesis 36.1–19",
+          "book": "gn",
+          "chapter": 36,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.36.NVI"
+        },
+        "contextNote": "Assim como Gênesis registrou com honra os doze príncipes de Ismael antes de seguir com Isaque (Gn 25), agora registra a grandeza de Edom antes de iniciar o grande ato final do livro: a história de José e seus irmãos!",
+        "comments": []
+      },
+      {
+        "id": "post-gn36-reis-edom",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Seir · Chefes e reis de Edom",
+        "ref": "Gn 36.20–43 · ONBV",
+        "badge": "Gênesis 36 · Parte 2/2 · Panorama das nações",
+        "image": "assets/media/gn_36/gn36_reis_edom_post.jpg",
+        "mediaHint": "Mapa ilustrado editorial em estilo aquarela 2D mostrando as rotas das caravanas pelas montanhas avermelhadas de Seir e Edom ao lado das tendas humildes de Canaã ao norte, luz quente de pôr do sol.",
+        "featuredCharacters": [
+          "esau"
+        ],
+        "likes": 410,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os descendentes de "
+          },
+          {
+            "type": "mention",
+            "characterId": "esau",
+            "value": "@esau.cacador"
+          },
+          {
+            "type": "text",
+            "value": " se estabeleceram com clãs, cidades fortificadas e uma linhagem de oito reis "
+          },
+          {
+            "type": "term",
+            "key": "reisDeEdom",
+            "value": "antes que houvesse rei em Israel"
+          },
+          {
+            "type": "text",
+            "value": ". Enquanto Edom prospera nas montanhas de Seir, nas tendas de Jacó em Canaã um jovem de dezessete anos chamado José começa a ter sonhos que mudarão tudo."
+          }
+        ],
+        "verse": {
+          "id": "gn-36-20-43",
+          "ref": "Gênesis 36.20–43",
+          "book": "gn",
+          "chapter": 36,
+          "fromVerse": 20,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.36.NVI"
+        },
+        "contextNote": "Gênesis 36 fecha o ciclo de Esaú com dignidade e abre o último grande bloco do livro (Gn 37–50): a história da família de Jacó centrada em José.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn36-1",
+      "eraId": "gn_36",
+      "seriesTitle": "Edom · As Montanhas Vermelhas de Seir",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn36-1",
+      "characterId": "esau",
+      "videoAsset": "assets/media/gn_36/videos/gn36_edom_seir.mp4",
+      "posterAsset": "assets/media/gn_36/gn36_edom_seir_post.jpg",
+      "mediaHint": "Vídeo animado: luz dourada varrendo os cânions vermelhos de Seir enquanto o reino de Edom floresce em paz — preparando a transição para a saga de José em Gênesis 37.",
+      "durationLabel": "0:12",
+      "likes": 430,
+      "caption": "Nos cânions avermelhados de Seir nasce o reino de Edom — enquanto em Canaã desponta a história de José.",
+      "subtitle": "“Assim Esaú, que é Edom, passou a habitar nos montes de Seir.” — Gn 36.8",
+      "ref": "Gn 36.1–43 · ONBV",
+      "comments": []
+    }
+  ]
+}

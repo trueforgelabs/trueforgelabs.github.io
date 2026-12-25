@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo2": {
+      "word": "Você é meu filho! Hoje o gerei",
+      "characterId": "criacao",
+      "question": "Quem é esse rei chamado de filho?",
+      "characterAnswer": "Primeiro, o rei da linhagem de Davi, ungido em Sião. Mas a promessa é maior do que qualquer rei de Jerusalém: ele recebe as nações como herança e os confins da terra como propriedade.",
+      "appNote": "Os apóstolos citam o Sl 2 ao falar de Jesus (At 4.25–26; 13.33; Hb 1.5). 'Ungido' traduz o hebraico mashiach, de onde vem 'Messias'.",
+      "ref": "Sl 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_02",
+      "title": "O Rei Ungido",
+      "ref": "Sl 2.1–12",
+      "state": "playable",
+      "description": "As nações se revoltam contra o Senhor e o seu Ungido, mas Deus ri nos céus. Ele estabeleceu o seu rei em Sião e declarou: você é meu filho. Os reis da terra são chamados a servir o Senhor com temor e a se refugiar nele.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_02": [
+      {
+        "id": "st-sl02-1",
+        "characterId": "criacao",
+        "time": "Sião · A Coroação",
+        "image": "assets/media/sl_02/sl02_salmo_2_post.jpg",
+        "mediaHint": "Um jovem rei sendo coroado no monte Sião, enquanto exércitos de muitas nações se reúnem ao longe, pequenos diante da luz que desce do céu.",
+        "ref": "Sl 2.1–12 · ONBV",
+        "caption": "As nações conspiram contra o Senhor e contra o rei que ele escolheu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_02": [
+      {
+        "id": "post-sl02-salmo-2",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Sião · A Coroação",
+        "ref": "Sl 2.1–12 · ONBV",
+        "badge": "Salmos 2 · Salmo · O Ungido do Senhor",
+        "image": "assets/media/sl_02/sl02_salmo_2_post.jpg",
+        "mediaHint": "Um jovem rei sendo coroado no monte Sião, enquanto exércitos de muitas nações se reúnem ao longe, pequenos diante da luz que desce do céu.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Por que as nações se revoltam? O Senhor ri nos céus. Ele estabeleceu o seu rei em Sião e lhe disse: "
+          },
+          {
+            "type": "term",
+            "key": "salmo2",
+            "value": "Você é meu filho! Hoje o gerei"
+          },
+          {
+            "type": "text",
+            "value": ". Felizes todos os que nele se refugiam."
+          }
+        ],
+        "verse": {
+          "id": "sl-02-1-12",
+          "ref": "Salmos 2.1–12",
+          "book": "sl",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.2.NVI"
+        },
+        "contextNote": "O Sl 2 não tem título, mas At 4.25 o atribui a Davi.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl02-1",
+      "eraId": "sl_02",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 3",
+      "nextReelId": "reel-sl03-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_02/videos/sl02_salmo_2_reel.mp4",
+      "posterAsset": "assets/media/sl_02/sl02_salmo_2_post.jpg",
+      "mediaHint": "Um jovem rei sendo coroado no monte Sião, enquanto exércitos de muitas nações se reúnem ao longe, pequenos diante da luz que desce do céu.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "O Senhor ri das nações revoltadas e coroa o seu rei em Sião.",
+      "subtitle": "“Você é meu filho! Hoje o gerei” — Sl 2.7",
+      "ref": "Sl 2.1–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

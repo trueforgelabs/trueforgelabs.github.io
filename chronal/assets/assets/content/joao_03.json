@@ -1,0 +1,118 @@
+{
+  "characters": {
+    "nicodemos": {
+      "id": "nicodemos",
+      "name": "Nicodemos",
+      "handle": "@nicodemos.fariseu",
+      "avatar": "assets/characters/nicodemos/avatar.jpg",
+      "sheetAsset": "assets/characters/nicodemos/sheet.jpg",
+      "status": "Fui à noite",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "joao_03",
+      "bio": "Fariseu e autoridade entre os judeus. Fui procurar Jesus de noite e ouvi que é preciso nascer de novo. Depois defendi a lei diante do conselho e, no fim, levei mirra e aloés para o sepultamento dele.",
+      "lineage": "Fariseu · Autoridade dos judeus"
+    }
+  },
+  "terms": {
+    "joao3": {
+      "word": "Se alguém não nascer de novo, nunca poderá ver o Reino de Deus",
+      "characterId": "nicodemos",
+      "question": "Por que Nicodemos foi à noite?",
+      "characterAnswer": "Eu tinha posição e tinha medo do que os outros diriam. Mas eu precisava saber quem ele era. Ele não me mandou embora: falou comigo sobre o Espírito e sobre o amor de Deus pelo mundo.",
+      "appNote": "Na língua original, a mesma palavra quer dizer vento e espírito, e Jesus usa essa imagem em 3.8.",
+      "ref": "Jo 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_03",
+      "title": "Nascer de Novo",
+      "ref": "Jo 3.1–36",
+      "state": "playable",
+      "description": "Nicodemos, uma autoridade entre os judeus, vai a Jesus de noite. Jesus lhe diz que ninguém verá o Reino de Deus se não nascer de novo, do Espírito, como o vento que se ouve sem saber de onde vem. Deus amou tanto o mundo que deu o seu Filho único para que todo aquele que crer nele não pereça. Na Judeia, os discípulos de João se queixam, e João responde: ele deve crescer, e eu diminuir.",
+      "avatars": [
+        "nicodemos",
+        "jesus",
+        "joao_batista"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_03": [
+      {
+        "id": "st-joao03-1",
+        "characterId": "nicodemos",
+        "time": "À Noite",
+        "image": "assets/media/joao_03/joao03_joao_3_post.jpg",
+        "mediaHint": "Dois homens conversando num terraço à luz de uma lamparina, com o vento movendo as folhas de uma oliveira ao lado.",
+        "ref": "Jo 3.1–36 · ONBV",
+        "caption": "Eu fui procurar Jesus de noite."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_03": [
+      {
+        "id": "post-joao03-joao-3",
+        "type": "image",
+        "characterId": "nicodemos",
+        "time": "À Noite",
+        "ref": "Jo 3.1–36 · ONBV",
+        "badge": "João 3 · Jerusalém · O Vento",
+        "image": "assets/media/joao_03/joao03_joao_3_post.jpg",
+        "mediaHint": "Dois homens conversando num terraço à luz de uma lamparina, com o vento movendo as folhas de uma oliveira ao lado.",
+        "featuredCharacters": [
+          "nicodemos"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu era mestre em Israel e fui de noite, escondido. Ele me disse: "
+          },
+          {
+            "type": "term",
+            "key": "joao3",
+            "value": "Se alguém não nascer de novo, nunca poderá ver o Reino de Deus"
+          },
+          {
+            "type": "text",
+            "value": ". Eu perguntei como um velho poderia nascer outra vez."
+          }
+        ],
+        "verse": {
+          "id": "joao-03-1-36",
+          "ref": "João 3.1–36",
+          "book": "joao",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.3.NVI"
+        },
+        "contextNote": "3.16 é um dos resumos mais conhecidos da boa notícia: Deus amou tanto o mundo que deu o seu Filho único.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao03-1",
+      "eraId": "joao_03",
+      "seriesTitle": "João · Os Primeiros Sinais",
+      "nextLabel": "Ir para Jo 4",
+      "nextReelId": "reel-joao04-1",
+      "characterId": "nicodemos",
+      "videoAsset": "assets/media/joao_03/videos/joao03_joao_3_reel.mp4",
+      "posterAsset": "assets/media/joao_03/joao03_joao_3_post.jpg",
+      "mediaHint": "Dois homens conversando num terraço à luz de uma lamparina, com o vento movendo as folhas de uma oliveira ao lado.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu ouvi: Se alguém não nascer de novo, nunca poderá ver o Reino de Deus.",
+      "subtitle": "“Porque Deus amou tanto o mundo que deu o seu Filho único” — Jo 3.16",
+      "ref": "Jo 3.1–36 · ONBV",
+      "comments": []
+    }
+  ]
+}

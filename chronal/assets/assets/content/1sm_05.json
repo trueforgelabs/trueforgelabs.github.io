@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "soleiraDeDagom": {
+      "word": "soleira",
+      "characterId": "criacao",
+      "question": "Por que os sacerdotes de Dagom deixaram de pisar na soleira do templo?",
+      "characterAnswer": "Porque foi ali que a cabeça e as mãos do ídolo ficaram despedaçadas diante da arca do Senhor. Desde aquele dia, ninguém em Asdode pisa na soleira do templo de Dagom.",
+      "appNote": "Asdode, Gate e Ecrom eram três das cinco cidades da aliança filisteia (com Gaza e Ascalom). A mesma divindade aparece na morte de Sansão (Jz 16.23).",
+      "ref": "1 Sm 5.1–5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_05",
+      "title": "Dagom Caído diante da Arca",
+      "ref": "1 Sm 5.1–12",
+      "state": "playable",
+      "description": "Os filisteus colocam a arca no templo de Dagom em Asdode. Por duas manhãs a estátua amanhece caída diante da arca, na segunda com a cabeça e as mãos quebradas. Tumores atingem Asdode, Gate e Ecrom, que passam a arca de cidade em cidade.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_05": [
+      {
+        "id": "st-1sm05-1",
+        "characterId": "criacao",
+        "time": "Templo de Dagom · Asdode",
+        "image": "assets/media/1sm_05/1sm05_dagom_caido_post.jpg",
+        "mediaHint": "Sacerdotes filisteus assustados ao amanhecer diante da estátua de Dagom caída de bruços aos pés da arca da aliança, com a cabeça e as mãos quebradas na soleira do templo.",
+        "ref": "1 Sm 5.1–12 · ONBV",
+        "caption": "Os filisteus levaram a arca de Ebenézer para Asdode e a colocaram no templo de Dagom, ao lado do seu deus. Na manhã seguinte, Dagom estava de bruços no chão."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_05": [
+      {
+        "id": "post-1sm05-dagom-caido",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Templo de Dagom · Asdode",
+        "ref": "1 Sm 5.1–12 · ONBV",
+        "badge": "1 Samuel 5 · Asdode · O Ídolo Quebrado",
+        "image": "assets/media/1sm_05/1sm05_dagom_caido_post.jpg",
+        "mediaHint": "Sacerdotes filisteus assustados ao amanhecer diante da estátua de Dagom caída de bruços aos pés da arca da aliança, com a cabeça e as mãos quebradas na soleira do templo.",
+        "featuredCharacters": [],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na primeira manhã, os homens de Asdode puseram Dagom de pé outra vez. Na segunda, a estátua estava caída diante da arca, com a cabeça e as mãos quebradas na "
+          },
+          {
+            "type": "term",
+            "key": "soleiraDeDagom",
+            "value": "soleira"
+          },
+          {
+            "type": "text",
+            "value": ". A mão do Senhor pesou sobre Asdode, Gate e Ecrom — e ninguém queria a arca por perto."
+          }
+        ],
+        "verse": {
+          "id": "1sm-05-1-12",
+          "ref": "1 Samuel 5.1–12",
+          "book": "1sm",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.5.NVI"
+        },
+        "contextNote": "A narrativa da arca (1 Sm 4–6) mostra que, mesmo quando Israel perde a guerra, o Senhor não é derrotado: Ele vence sozinho no território inimigo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm05-1",
+      "eraId": "1sm_05",
+      "seriesTitle": "1 Samuel · A Arca entre os Filisteus",
+      "nextLabel": "Ir para 1 Sm 6",
+      "nextReelId": "reel-1sm06-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1sm_05/videos/1sm05_dagom_caido_reel.mp4",
+      "posterAsset": "assets/media/1sm_05/1sm05_dagom_caido_post.jpg",
+      "mediaHint": "Sacerdotes filisteus assustados ao amanhecer diante da estátua de Dagom caída de bruços aos pés da arca da aliança, com a cabeça e as mãos quebradas na soleira do templo.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Duas manhãs, um ídolo no chão: Dagom não ficou de pé diante da arca do Senhor.",
+      "subtitle": "“a estátua de Dagom estava caída, com o rosto voltado para o chão, diante da arca do Senhor!” — 1 Sm 5.3",
+      "ref": "1 Sm 5.1–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

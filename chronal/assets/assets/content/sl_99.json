@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo99": {
+      "word": "Ele é santo",
+      "characterId": "criacao",
+      "question": "Por que lembrar Moisés, Arão e Samuel?",
+      "characterAnswer": "Porque eles mostram que o Deus santo ouve quem clama a ele. A santidade de Deus não o afasta do seu povo; ele responde, perdoa e corrige.",
+      "appNote": "O refrão 'ele é santo' aparece três vezes (99.3, 5, 9), lembrando Is 6.3. Moisés e Samuel aparecem juntos como intercessores também em Jr 15.1.",
+      "ref": "Sl 99 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_99",
+      "title": "Santo é o Senhor",
+      "ref": "Sl 99.1–9",
+      "state": "playable",
+      "description": "O Senhor reina, sentado sobre os querubins, e as nações tremem. Três vezes se repete: ele é santo. Moisés, Arão e Samuel clamaram a ele, e ele respondeu da coluna de nuvem. Ele perdoou o povo, mas também corrigiu os seus erros.",
+      "avatars": [
+        "criacao",
+        "moises",
+        "arao",
+        "samuel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_99": [
+      {
+        "id": "st-sl99-1",
+        "characterId": "criacao",
+        "time": "Entre os Querubins",
+        "image": "assets/media/sl_99/sl99_salmo_99_post.jpg",
+        "mediaHint": "A arca da aliança com dois querubins de ouro, envolta numa coluna de nuvem, com Moisés, Arão e Samuel em oração diante dela.",
+        "ref": "Sl 99.1–9 · ONBV",
+        "caption": "O salmista proclama: o Senhor reina; que os povos tremam!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_99": [
+      {
+        "id": "post-sl99-salmo-99",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Entre os Querubins",
+        "ref": "Sl 99.1–9 · ONBV",
+        "badge": "Salmos 99 · Salmo · Três Vezes Santo",
+        "image": "assets/media/sl_99/sl99_salmo_99_post.jpg",
+        "mediaHint": "A arca da aliança com dois querubins de ouro, envolta numa coluna de nuvem, com Moisés, Arão e Samuel em oração diante dela.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 763,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O seu trono está sobre os querubins. "
+          },
+          {
+            "type": "term",
+            "key": "salmo99",
+            "value": "Ele é santo"
+          },
+          {
+            "type": "text",
+            "value": "! Moisés e Arão estavam entre os seus sacerdotes, e Samuel invocava o seu nome; eles clamavam, e ele respondia. Ele falava com eles da coluna de nuvem."
+          }
+        ],
+        "verse": {
+          "id": "sl-99-1-9",
+          "ref": "Salmos 99.1–9",
+          "book": "sl",
+          "chapter": 99,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.99.NVI"
+        },
+        "contextNote": "O salmo lembra Moisés, Arão e Samuel como servos que invocavam o nome de Deus (Sl 99.6).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl99-1",
+      "eraId": "sl_99",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 100",
+      "nextReelId": "reel-sl100-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_99/videos/sl99_salmo_99_reel.mp4",
+      "posterAsset": "assets/media/sl_99/sl99_salmo_99_post.jpg",
+      "mediaHint": "A arca da aliança com dois querubins de ouro, envolta numa coluna de nuvem, com Moisés, Arão e Samuel em oração diante dela.",
+      "durationLabel": "0:33",
+      "likes": 1149,
+      "caption": "O Senhor é santo, e mesmo assim ouve quem clama.",
+      "subtitle": "“Ele é santo” — Sl 99.5",
+      "ref": "Sl 99.1–9 · ONBV",
+      "comments": []
+    }
+  ]
+}

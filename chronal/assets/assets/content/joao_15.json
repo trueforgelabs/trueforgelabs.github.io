@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "joao15": {
+      "word": "agora vocês são meus amigos",
+      "characterId": "joao_apostolo",
+      "question": "O que é permanecer na videira?",
+      "characterAnswer": "É continuar ligado a ele, como o ramo ao tronco. Eu aprendi que eu não produzo nada sozinho. Quando permaneço nele, o fruto vem, e o fruto principal é o amor.",
+      "appNote": "A videira era um símbolo antigo de Israel (Sl 80.8; Is 5.1–7). Jesus diz que ele é a videira verdadeira.",
+      "ref": "Jo 15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_15",
+      "title": "A Videira e os Ramos",
+      "ref": "Jo 15.1–27",
+      "state": "playable",
+      "description": "Jesus diz: eu sou a videira verdadeira, e meu Pai é o lavrador. Os ramos que permanecem nele dão muito fruto; separados dele, nada podem fazer. O seu mandamento é que se amem como ele os amou; o maior amor é dar a vida pelos amigos. Ele não os chama mais de escravos, mas de amigos. Avisa que o mundo vai odiá-los como o odiou, e que o Consolador dará testemunho dele.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_15": [
+      {
+        "id": "st-joao15-1",
+        "characterId": "joao_apostolo",
+        "time": "A Caminho do Jardim",
+        "image": "assets/media/joao_15/joao15_joao_15_post.jpg",
+        "mediaHint": "Uma videira antiga com ramos carregados de uvas apoiada num muro de pedra, iluminada pela lua.",
+        "ref": "Jo 15.1–27 · ONBV",
+        "caption": "Eu fui chamado de amigo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_15": [
+      {
+        "id": "post-joao15-joao-15",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "A Caminho do Jardim",
+        "ref": "Jo 15.1–27 · ONBV",
+        "badge": "João 15 · Jerusalém · A Videira Verdadeira",
+        "image": "assets/media/joao_15/joao15_joao_15_post.jpg",
+        "mediaHint": "Uma videira antiga com ramos carregados de uvas apoiada num muro de pedra, iluminada pela lua.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Naquela noite, eu ouvi ele dizer que não nos chamava mais de escravos: "
+          },
+          {
+            "type": "term",
+            "key": "joao15",
+            "value": "agora vocês são meus amigos"
+          }
+        ],
+        "verse": {
+          "id": "joao-15-1-27",
+          "ref": "João 15.1–27",
+          "book": "joao",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.15.NVI"
+        },
+        "contextNote": "15.13 resume o amor que ele mostraria na cruz: dar a vida pelos amigos.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao15-1",
+      "eraId": "joao_15",
+      "seriesTitle": "João · A Última Noite",
+      "nextLabel": "Ir para Jo 16",
+      "nextReelId": "reel-joao16-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/joao_15/videos/joao15_joao_15_reel.mp4",
+      "posterAsset": "assets/media/joao_15/joao15_joao_15_post.jpg",
+      "mediaHint": "Uma videira antiga com ramos carregados de uvas apoiada num muro de pedra, iluminada pela lua.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Eu ouvi: Eu sou a videira; vocês são os ramos.",
+      "subtitle": "“o maior amor é demonstrado quando uma pessoa entrega a vida pelos seus amigos” — Jo 15.13",
+      "ref": "Jo 15.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

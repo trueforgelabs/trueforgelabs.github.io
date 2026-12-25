@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "daniel7": {
+      "word": "alguém semelhante a um filho do homem chegar vindo no meio das nuvens do céu",
+      "characterId": "daniel",
+      "question": "Quem é o filho do homem?",
+      "characterAnswer": "Eu vi alguém humano e, ao mesmo tempo, vindo do céu, recebendo o reino de todos os povos. Séculos depois, Jesus usou esse título para falar de si mesmo diante do sumo sacerdote.",
+      "appNote": "Jesus cita 7.13 em Mc 14.62 diante do sumo sacerdote. Ap 1.13–14 descreve Jesus com cabelos brancos como a lã, como o Ancião de 7.9. Os quatro animais correspondem aos quatro reinos do capítulo 2.",
+      "ref": "Dn 7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dn_07",
+      "title": "O Filho do Homem",
+      "ref": "Dn 7.1–28",
+      "state": "playable",
+      "description": "No primeiro ano de Belsazar, Daniel sonha com quatro animais saindo do mar agitado: um leão com asas de águia, um urso, um leopardo de quatro cabeças e um quarto animal terrível com dentes de ferro e dez chifres. Então vê o Ancião de Dias no trono de fogo e alguém como um filho do homem vindo nas nuvens, que recebe um reino eterno.",
+      "avatars": [
+        "daniel",
+        "belsazar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dn_07": [
+      {
+        "id": "st-dn07-1",
+        "characterId": "daniel",
+        "time": "Uma Visão Noturna",
+        "image": "assets/media/dn_07/dn07_daniel_7_post.jpg",
+        "mediaHint": "Quatro animais monstruosos saindo de um mar revolto, e acima, nas nuvens, uma figura humana luminosa diante de um trono de fogo.",
+        "ref": "Dn 7.1–28 · ONBV",
+        "caption": "Eu vi alguém como um filho do homem vindo nas nuvens."
+      }
+    ]
+  },
+  "postsByEra": {
+    "dn_07": [
+      {
+        "id": "post-dn07-daniel-7",
+        "type": "image",
+        "characterId": "daniel",
+        "time": "Uma Visão Noturna",
+        "ref": "Dn 7.1–28 · ONBV",
+        "badge": "Daniel 7 · Babilônia · O Reino Eterno",
+        "image": "assets/media/dn_07/dn07_daniel_7_post.jpg",
+        "mediaHint": "Quatro animais monstruosos saindo de um mar revolto, e acima, nas nuvens, uma figura humana luminosa diante de um trono de fogo.",
+        "featuredCharacters": [
+          "daniel"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi quatro animais saindo do mar e o Ancião sentado no trono. Então vi "
+          },
+          {
+            "type": "term",
+            "key": "daniel7",
+            "value": "alguém semelhante a um filho do homem chegar vindo no meio das nuvens do céu"
+          },
+          {
+            "type": "text",
+            "value": ". O reino dele nunca vai acabar."
+          }
+        ],
+        "verse": {
+          "id": "dn-07-1-28",
+          "ref": "Daniel 7.1–28",
+          "book": "dn",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DAN.7.NVI"
+        },
+        "contextNote": "O capítulo 7 inicia a parte das visões de Daniel, narradas em primeira pessoa.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dn07-1",
+      "eraId": "dn_07",
+      "seriesTitle": "Daniel · As Visões dos Reinos",
+      "nextLabel": "Ir para Dn 8",
+      "nextReelId": "reel-dn08-1",
+      "characterId": "daniel",
+      "videoAsset": "assets/media/dn_07/videos/dn07_daniel_7_reel.mp4",
+      "posterAsset": "assets/media/dn_07/dn07_daniel_7_post.jpg",
+      "mediaHint": "Quatro animais monstruosos saindo de um mar revolto, e acima, nas nuvens, uma figura humana luminosa diante de um trono de fogo.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Eu vi alguém como um filho do homem vindo nas nuvens.",
+      "subtitle": "“alguém semelhante a um filho do homem chegar vindo no meio das nuvens do céu” — Dn 7.13",
+      "ref": "Dn 7.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

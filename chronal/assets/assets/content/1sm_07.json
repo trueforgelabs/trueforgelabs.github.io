@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "ebenezer": {
+      "word": "Ebenézer",
+      "characterId": "samuel",
+      "question": "Por que dar à pedra o nome de Ebenézer?",
+      "characterAnswer": "Ebenézer significa 'pedra de ajuda'. Foi perto de um lugar com esse mesmo nome que perdemos a arca vinte anos antes. Agora, depois de nos voltarmos para o Senhor, ali mesmo Ele nos deu vitória. Quero que toda criança que passe por ali pergunte, e que alguém responda: até aqui o Senhor nos ajudou.",
+      "appNote": "Samuel atua como o último dos juízes, percorrendo anualmente Betel, Gilgal e Mispá e voltando à sua casa em Ramá (1 Sm 7.15–17).",
+      "ref": "1 Sm 7.12 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_07",
+      "title": "Até Aqui o Senhor nos Ajudou",
+      "ref": "1 Sm 7.1–17",
+      "state": "playable",
+      "description": "Vinte anos depois, Samuel chama Israel ao arrependimento em Mispá. O povo joga fora os baalins e as imagens de Astarote, jejua e confessa. Os filisteus atacam, mas o Senhor troveja e os põe em pânico. Samuel ergue a pedra Ebenézer e julga Israel em circuito.",
+      "avatars": [
+        "samuel",
+        "anciaos_israel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_07": [
+      {
+        "id": "st-1sm07-1",
+        "characterId": "samuel",
+        "time": "Mispá · Assembleia de Arrependimento",
+        "image": "assets/media/1sm_07/1sm07_ebenezer_post.jpg",
+        "mediaHint": "Samuel erguendo uma grande pedra memorial entre Mispá e Sem, com o céu ainda carregado de trovões sobre as colinas e o povo de Israel ao redor.",
+        "ref": "1 Sm 7.1–17 · ONBV",
+        "caption": "Reuni todo Israel em Mispá. Tiramos água e a derramamos diante do Senhor, jejuamos e confessamos: pecamos contra o Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_07": [
+      {
+        "id": "post-1sm07-ebenezer",
+        "type": "image",
+        "characterId": "samuel",
+        "time": "Mispá · Assembleia de Arrependimento",
+        "ref": "1 Sm 7.1–17 · ONBV",
+        "badge": "1 Samuel 7 · Mispá · A Pedra Ebenézer",
+        "image": "assets/media/1sm_07/1sm07_ebenezer_post.jpg",
+        "mediaHint": "Samuel erguendo uma grande pedra memorial entre Mispá e Sem, com o céu ainda carregado de trovões sobre as colinas e o povo de Israel ao redor.",
+        "featuredCharacters": [
+          "samuel",
+          "anciaos_israel"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Enquanto eu oferecia o cordeiro, os filisteus subiram contra nós. O Senhor trovejou forte sobre eles, e fugiram em pânico. Coloquei uma pedra entre Mispá e Sem e lhe dei o nome de "
+          },
+          {
+            "type": "term",
+            "key": "ebenezer",
+            "value": "Ebenézer"
+          },
+          {
+            "type": "text",
+            "value": ", porque até aqui o Senhor nos ajudou!"
+          }
+        ],
+        "verse": {
+          "id": "1sm-07-1-17",
+          "ref": "1 Samuel 7.1–17",
+          "book": "1sm",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.7.NVI"
+        },
+        "contextNote": "1 Sm 7 inverte 1 Sm 4: o mesmo inimigo, a mesma região, mas agora com arrependimento em vez de superstição.",
+        "comments": [
+          {
+            "characterId": "anciaos_israel",
+            "role": "Anciãos de Israel",
+            "text": "Não pare de clamar ao Senhor por nós, Samuel, para que Ele nos livre dos filisteus!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm07-1",
+      "eraId": "1sm_07",
+      "seriesTitle": "1 Samuel · Samuel, o Último Juiz",
+      "nextLabel": "Ir para 1 Sm 8",
+      "nextReelId": "reel-1sm08-1",
+      "characterId": "samuel",
+      "videoAsset": "assets/media/1sm_07/videos/1sm07_ebenezer_reel.mp4",
+      "posterAsset": "assets/media/1sm_07/1sm07_ebenezer_post.jpg",
+      "mediaHint": "Samuel erguendo uma grande pedra memorial entre Mispá e Sem, com o céu ainda carregado de trovões sobre as colinas e o povo de Israel ao redor.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Ergui uma pedra e a chamei Ebenézer: até aqui o Senhor nos ajudou!",
+      "subtitle": "“Até aqui o Senhor nos ajudou!” — 1 Sm 7.12",
+      "ref": "1 Sm 7.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

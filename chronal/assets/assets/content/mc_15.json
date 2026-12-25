@@ -1,0 +1,120 @@
+{
+  "characters": {
+    "jose_arimateia": {
+      "id": "jose_arimateia",
+      "name": "José de Arimateia",
+      "handle": "@jose.de.arimateia",
+      "avatar": "assets/characters/jose_arimateia/avatar.jpg",
+      "sheetAsset": "assets/characters/jose_arimateia/sheet.jpg",
+      "status": "Tomei coragem",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "mc_15",
+      "bio": "Membro respeitado do Sinédrio que esperava o Reino de Deus. Na tarde da crucificação, tomei coragem, pedi o corpo de Jesus a Pilatos e o coloquei num sepulcro aberto na rocha.",
+      "lineage": "Membro do Sinédrio · Arimateia"
+    }
+  },
+  "terms": {
+    "marcos15": {
+      "word": "tomou coragem e foi a Pilatos pedir o corpo de Jesus",
+      "characterId": "jose_arimateia",
+      "question": "Por que José arriscou tanto?",
+      "characterAnswer": "Porque eu já não podia ficar escondido. Eu fazia parte do conselho que o condenou. Pedir o corpo era mostrar a todos de que lado eu estava.",
+      "appNote": "O centurião romano é a primeira pessoa no relato de Marcos a chamar Jesus de Filho de Deus (15.39). As mulheres viram onde ele foi colocado (15.47).",
+      "ref": "Mc 15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_15",
+      "title": "O Corpo no Sepulcro",
+      "ref": "Mc 15.1–47",
+      "state": "playable",
+      "description": "De manhã, o Sinédrio leva Jesus a Pilatos. Pilatos solta Barrabás e entrega Jesus para ser açoitado e crucificado. Os soldados o vestem de púrpura com uma coroa de espinhos. Simão de Cirene carrega a cruz. Às nove da manhã o crucificam; ao meio-dia a terra escurece; às três ele clama e morre. O véu do templo se rasga, e o centurião diz: este homem era o Filho de Deus. José de Arimateia pede o corpo.",
+      "avatars": [
+        "jose_arimateia",
+        "jesus",
+        "pilatos",
+        "centuriao",
+        "maria_madalena"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_15": [
+      {
+        "id": "st-mc15-1",
+        "characterId": "jose_arimateia",
+        "time": "Ao Pôr do Sol",
+        "image": "assets/media/mc_15/mc15_marcos_15_post.jpg",
+        "mediaHint": "Um homem rico descendo com cuidado um corpo da cruz e envolvendo-o num lençol de linho, enquanto duas mulheres observam de longe.",
+        "ref": "Mc 15.1–47 · ONBV",
+        "caption": "Eu tomei coragem e pedi o corpo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_15": [
+      {
+        "id": "post-mc15-marcos-15",
+        "type": "image",
+        "characterId": "jose_arimateia",
+        "time": "Ao Pôr do Sol",
+        "ref": "Mc 15.1–47 · ONBV",
+        "badge": "Marcos 15 · Jerusalém · O Sepulcro na Rocha",
+        "image": "assets/media/mc_15/mc15_marcos_15_post.jpg",
+        "mediaHint": "Um homem rico descendo com cuidado um corpo da cruz e envolvendo-o num lençol de linho, enquanto duas mulheres observam de longe.",
+        "featuredCharacters": [
+          "jose_arimateia"
+        ],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu era do Sinédrio e esperava o Reino de Deus. Naquela tarde, "
+          },
+          {
+            "type": "term",
+            "key": "marcos15",
+            "value": "tomou coragem e foi a Pilatos pedir o corpo de Jesus"
+          },
+          {
+            "type": "text",
+            "value": ". Comprei um lençol e o coloquei no sepulcro."
+          }
+        ],
+        "verse": {
+          "id": "mc-15-1-47",
+          "ref": "Marcos 15.1–47",
+          "book": "mc",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 47,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.15.NVI"
+        },
+        "contextNote": "Simão de Cirene é identificado como pai de Alexandre e Rufo, pessoas conhecidas dos primeiros leitores (15.21).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc15-1",
+      "eraId": "mc_15",
+      "seriesTitle": "Marcos · Jerusalém",
+      "nextLabel": "Ir para Mc 16",
+      "nextReelId": "reel-mc16-1",
+      "characterId": "jose_arimateia",
+      "videoAsset": "assets/media/mc_15/videos/mc15_marcos_15_reel.mp4",
+      "posterAsset": "assets/media/mc_15/mc15_marcos_15_post.jpg",
+      "mediaHint": "Um homem rico descendo com cuidado um corpo da cruz e envolvendo-o num lençol de linho, enquanto duas mulheres observam de longe.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Eu tomei coragem e pedi a Pilatos o corpo de Jesus.",
+      "subtitle": "“Verdadeiramente, este homem era o Filho de Deus!” — Mc 15.39",
+      "ref": "Mc 15.1–47 · ONBV",
+      "comments": []
+    }
+  ]
+}

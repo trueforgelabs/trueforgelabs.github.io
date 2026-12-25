@@ -1,0 +1,111 @@
+{
+  "characters": {},
+  "terms": {
+    "todosDoSenhor": {
+      "word": "um acordo de que eu, o povo e o rei seríamos do Senhor",
+      "characterId": "joiada",
+      "question": "Por que você incluiu a si mesmo na aliança?",
+      "characterAnswer": "Porque não basta coroar um rei; é preciso que todos voltem para o Senhor. Sacerdote, rei e povo estavam debaixo da mesma aliança. Ninguém estava acima dela.",
+      "appNote": "Relato paralelo em 2 Rs 11. Crônicas destaca o papel dos levitas, que guardam o templo e o rei (2 Cr 23.6–7, 18).",
+      "ref": "2 Cr 23.11–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_23",
+      "title": "Todos Seriam do Senhor",
+      "ref": "2 Cr 23.1–21",
+      "state": "playable",
+      "description": "No sétimo ano, Joiada faz aliança com os comandantes, reúne os levitas de todo Judá e coroa Joás no templo, entregando-lhe uma cópia da Lei. Atalia grita traição e é morta fora do templo. Joiada faz uma aliança entre ele, o povo e o rei, o templo de Baal é derrubado, e o serviço do templo é restaurado como Davi ordenou.",
+      "avatars": [
+        "joiada",
+        "joas",
+        "atalia"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_23": [
+      {
+        "id": "st-2cr23-1",
+        "characterId": "joiada",
+        "time": "Templo de Jerusalém · Sétimo Ano",
+        "image": "assets/media/2cr_23/2cr23_alianca_de_joiada_post.jpg",
+        "mediaHint": "O sacerdote Joiada derramando óleo sobre a cabeça do menino Joás coroado junto à coluna do templo, cercado por levitas armados e uma multidão em festa.",
+        "ref": "2 Cr 23.1–21 · ONBV",
+        "caption": "No sétimo ano, chamei os comandantes e os levitas de todas as cidades de Judá. O filho do rei vai reinar, como o Senhor prometeu a Davi."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_23": [
+      {
+        "id": "post-2cr23-alianca-de-joiada",
+        "type": "image",
+        "characterId": "joiada",
+        "time": "Templo de Jerusalém · Sétimo Ano",
+        "ref": "2 Cr 23.1–21 · ONBV",
+        "badge": "2 Crônicas 23 · Jerusalém · Uma Aliança Renovada",
+        "image": "assets/media/2cr_23/2cr23_alianca_de_joiada_post.jpg",
+        "mediaHint": "O sacerdote Joiada derramando óleo sobre a cabeça do menino Joás coroado junto à coluna do templo, cercado por levitas armados e uma multidão em festa.",
+        "featuredCharacters": [
+          "joiada",
+          "joas"
+        ],
+        "likes": 951,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Coroamos o filho do rei, entregamos a ele uma cópia da Lei e o ungimos. O povo gritou: viva o rei! Depois, fiz "
+          },
+          {
+            "type": "term",
+            "key": "todosDoSenhor",
+            "value": "um acordo de que eu, o povo e o rei seríamos do Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". Derrubamos o templo de Baal e restauramos o serviço da casa do Senhor com alegria e cânticos, como Davi ordenou."
+          }
+        ],
+        "verse": {
+          "id": "2cr-23-1-21",
+          "ref": "2 Crônicas 23.1–21",
+          "book": "2cr",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.23.NVI"
+        },
+        "contextNote": "A cidade fica em paz depois da morte de Atalia (2 Cr 23.21).",
+        "comments": [
+          {
+            "characterId": "joas",
+            "role": "Rei de Judá",
+            "text": "Eu tinha sete anos. Joiada me tirou do esconderijo e me pôs no trono de Davi."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr23-1",
+      "eraId": "2cr_23",
+      "seriesTitle": "2 Crônicas · Reis de Judá",
+      "nextLabel": "Ir para 2 Cr 24",
+      "nextReelId": "reel-2cr24-1",
+      "characterId": "joiada",
+      "videoAsset": "assets/media/2cr_23/videos/2cr23_alianca_de_joiada_reel.mp4",
+      "posterAsset": "assets/media/2cr_23/2cr23_alianca_de_joiada_post.jpg",
+      "mediaHint": "O sacerdote Joiada derramando óleo sobre a cabeça do menino Joás coroado junto à coluna do templo, cercado por levitas armados e uma multidão em festa.",
+      "durationLabel": "0:37",
+      "likes": 1033,
+      "caption": "Sacerdote, rei e povo prometeram: todos seremos do Senhor.",
+      "subtitle": "“ele, o povo e o rei seriam todos do Senhor” — 2 Cr 23.16",
+      "ref": "2 Cr 23.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

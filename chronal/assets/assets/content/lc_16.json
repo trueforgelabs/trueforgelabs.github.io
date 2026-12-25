@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "lucas16": {
+      "word": "Vocês não podem servir a Deus e ao dinheiro",
+      "characterId": "mateus",
+      "question": "Por que o rico não podia avisar os irmãos?",
+      "characterAnswer": "Na história, Abraão diz que eles já tinham Moisés e os profetas. Eu entendi: quem fecha o coração para a palavra de Deus não se convence nem com alguém que volta dos mortos.",
+      "appNote": "Lázaro é o único personagem com nome numa parábola de Jesus.",
+      "ref": "Lc 16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_16",
+      "title": "Deus ou o Dinheiro",
+      "ref": "Lc 16.1–31",
+      "state": "playable",
+      "description": "Jesus conta do administrador esperto e ensina: quem é fiel no pouco é fiel no muito, e ninguém pode servir a Deus e ao dinheiro. Os fariseus, que amavam o dinheiro, zombam dele. Ele conta do rico que se banqueteava e do mendigo Lázaro no seu portão. Depois da morte, um abismo os separa, e Abraão diz: se não ouvem Moisés e os profetas, não ouvirão nem um ressuscitado.",
+      "avatars": [
+        "mateus",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_16": [
+      {
+        "id": "st-lc16-1",
+        "characterId": "mateus",
+        "time": "Diante dos Fariseus",
+        "image": "assets/media/lc_16/lc16_lucas_16_post.jpg",
+        "mediaHint": "Um mendigo coberto de feridas deitado no portão de uma mansão, enquanto cães lambem as suas feridas e um banquete acontece lá dentro.",
+        "ref": "Lc 16.1–31 · ONBV",
+        "caption": "Eu conhecia bem o amor ao dinheiro."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_16": [
+      {
+        "id": "post-lc16-lucas-16",
+        "type": "image",
+        "characterId": "mateus",
+        "time": "Diante dos Fariseus",
+        "ref": "Lc 16.1–31 · ONBV",
+        "badge": "Lucas 16 · Na Estrada · O Rico e Lázaro",
+        "image": "assets/media/lc_16/lc16_lucas_16_post.jpg",
+        "mediaHint": "Um mendigo coberto de feridas deitado no portão de uma mansão, enquanto cães lambem as suas feridas e um banquete acontece lá dentro.",
+        "featuredCharacters": [
+          "mateus"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vivi para o dinheiro e sei o que ele faz com o coração. Por isso nunca esqueci quando ele disse: "
+          },
+          {
+            "type": "term",
+            "key": "lucas16",
+            "value": "Vocês não podem servir a Deus e ao dinheiro"
+          }
+        ],
+        "verse": {
+          "id": "lc-16-1-31",
+          "ref": "Lucas 16.1–31",
+          "book": "lc",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.16.NVI"
+        },
+        "contextNote": "Os fariseus, que amavam profundamente o seu dinheiro, zombavam de Jesus (16.14).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc16-1",
+      "eraId": "lc_16",
+      "seriesTitle": "Lucas · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Lc 17",
+      "nextReelId": "reel-lc17-1",
+      "characterId": "mateus",
+      "videoAsset": "assets/media/lc_16/videos/lc16_lucas_16_reel.mp4",
+      "posterAsset": "assets/media/lc_16/lc16_lucas_16_post.jpg",
+      "mediaHint": "Um mendigo coberto de feridas deitado no portão de uma mansão, enquanto cães lambem as suas feridas e um banquete acontece lá dentro.",
+      "durationLabel": "0:30",
+      "likes": 746,
+      "caption": "Eu ouvi: Quem é fiel no pouco, também é fiel no muito.",
+      "subtitle": "“mesmo que alguém ressuscite dos mortos” — Lc 16.31",
+      "ref": "Lc 16.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "atos1": {
+      "word": "receberão poder para serem minhas testemunhas",
+      "characterId": "pedro",
+      "question": "O que os apóstolos fizeram enquanto esperavam?",
+      "characterAnswer": "Nós voltamos para Jerusalém e ficamos no andar de cima, orando juntos, com as mulheres, com Maria, mãe de Jesus, e com os irmãos dele. Eu também propus escolher alguém para o lugar de Judas.",
+      "appNote": "Lucas escreveu dois relatos para Teófilo: o primeiro sobre a vida de Jesus, e este (1.1). Matias foi escolhido por sorteio entre dois nomes (1.23–26).",
+      "ref": "At 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_01",
+      "title": "Até os Confins da Terra",
+      "ref": "At 1.1–26",
+      "state": "playable",
+      "description": "Lucas retoma o relato para Teófilo. Durante quarenta dias, Jesus ressuscitado aparece aos apóstolos e fala do Reino de Deus. Ele promete o Espírito Santo: vocês serão minhas testemunhas em Jerusalém, na Judeia, em Samaria e até os confins da terra. Ele é elevado ao céu numa nuvem, e dois homens vestidos de branco dizem que ele voltará. No andar superior, os discípulos oram com Maria, mãe de Jesus; Pedro propõe substituir Judas, e Matias é escolhido.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "maria_mae",
+        "joao_apostolo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_01": [
+      {
+        "id": "st-at01-1",
+        "characterId": "pedro",
+        "time": "No Monte das Oliveiras",
+        "image": "assets/media/at_01/at01_atos_1_post.jpg",
+        "mediaHint": "Um grupo de pescadores olhando para o céu num monte ao amanhecer, enquanto uma nuvem branca se afasta.",
+        "ref": "At 1.1–26 · ONBV",
+        "caption": "Eu fiquei olhando para o céu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_01": [
+      {
+        "id": "post-at01-atos-1",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Monte das Oliveiras",
+        "ref": "At 1.1–26 · ONBV",
+        "badge": "Atos 1 · Jerusalém · Os Quarenta Dias",
+        "image": "assets/media/at_01/at01_atos_1_post.jpg",
+        "mediaHint": "Um grupo de pescadores olhando para o céu num monte ao amanhecer, enquanto uma nuvem branca se afasta.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Durante quarenta dias, ele nos mostrou que estava vivo. Antes de subir, prometeu que nós "
+          },
+          {
+            "type": "term",
+            "key": "atos1",
+            "value": "receberão poder para serem minhas testemunhas"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "at-01-1-26",
+          "ref": "Atos 1.1–26",
+          "book": "at",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.1.NVI"
+        },
+        "contextNote": "A promessa de 1.8 traça o caminho de toda a história: Jerusalém, Judeia, Samaria e os confins da terra.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at01-1",
+      "eraId": "at_01",
+      "seriesTitle": "Atos · Testemunhas em Jerusalém",
+      "nextLabel": "Ir para At 2",
+      "nextReelId": "reel-at02-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/at_01/videos/at01_atos_1_reel.mp4",
+      "posterAsset": "assets/media/at_01/at01_atos_1_post.jpg",
+      "mediaHint": "Um grupo de pescadores olhando para o céu num monte ao amanhecer, enquanto uma nuvem branca se afasta.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu ouvi: esse Jesus voltará do mesmo modo que vocês o viram subir.",
+      "subtitle": "“voltará do mesmo modo que vocês o viram subir” — At 1.11",
+      "ref": "At 1.1–26 · ONBV",
+      "comments": []
+    }
+  ]
+}

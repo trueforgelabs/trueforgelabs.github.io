@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "santoDosSantos": {
+      "word": "Santo dos Santos",
+      "characterId": "salomao",
+      "question": "Para que servia o Santo dos Santos?",
+      "characterAnswer": "É a sala mais interior, um cubo perfeito de vinte côvados, onde ficará a arca da aliança debaixo das asas dos querubins. Só o sumo sacerdote entra ali, uma vez por ano. É o lugar onde o céu toca a terra.",
+      "appNote": "1 Rs 6.1 é uma das principais referências cronológicas da Bíblia (480 anos do Êxodo ao templo). O silêncio da obra (6.7) expressa reverência pelo lugar santo.",
+      "ref": "1 Rs 6.19–28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_06",
+      "title": "Um Templo sem Som de Martelo",
+      "ref": "1 Rs 6.1–38",
+      "state": "playable",
+      "description": "No quarto ano do seu reinado, 480 anos após o Êxodo, Salomão começa a construir o templo no monte Moriá. As pedras chegam prontas da pedreira, sem barulho de ferramentas no local. O Santo dos Santos é revestido de ouro, com dois querubins de madeira de oliveira. A obra dura sete anos.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_06": [
+      {
+        "id": "st-1rs06-1",
+        "characterId": "salomao",
+        "time": "Monte Moriá · Canteiro do Templo",
+        "image": "assets/media/1rs_06/1rs06_templo_construcao_post.jpg",
+        "mediaHint": "Timelapse ilustrado da construção do templo de Salomão em silêncio: pedras já talhadas sendo assentadas por cordas, paredes de cedro e o interior revestido de ouro com dois grandes querubins.",
+        "ref": "1 Rs 6.1–38 · ONBV",
+        "caption": "Quatrocentos e oitenta anos depois que Israel saiu do Egito, começamos a obra. As pedras vêm prontas da pedreira; aqui no monte não se ouve martelo nem machado."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_06": [
+      {
+        "id": "post-1rs06-templo-construcao",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Monte Moriá · Canteiro do Templo",
+        "ref": "1 Rs 6.1–38 · ONBV",
+        "badge": "1 Reis 6 · O Templo · Sete Anos de Obra",
+        "image": "assets/media/1rs_06/1rs06_templo_construcao_post.jpg",
+        "mediaHint": "Timelapse ilustrado da construção do templo de Salomão em silêncio: pedras já talhadas sendo assentadas por cordas, paredes de cedro e o interior revestido de ouro com dois grandes querubins.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Por dentro, as paredes são de cedro, e o "
+          },
+          {
+            "type": "term",
+            "key": "santoDosSantos",
+            "value": "Santo dos Santos"
+          },
+          {
+            "type": "text",
+            "value": " é revestido de ouro puro, com dois querubins de madeira de oliveira, de asas abertas de parede a parede. O Senhor me disse: se você andar nos meus caminhos, habitarei no meio de Israel."
+          }
+        ],
+        "verse": {
+          "id": "1rs-06-1-38",
+          "ref": "1 Reis 6.1–38",
+          "book": "1rs",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.6.NVI"
+        },
+        "contextNote": "O templo segue a planta do tabernáculo do deserto (Êx 26), em dimensões dobradas, com vestíbulo, Lugar Santo e Santo dos Santos.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs06-1",
+      "eraId": "1rs_06",
+      "seriesTitle": "1 Reis · O Templo",
+      "nextLabel": "Ir para 1 Rs 7",
+      "nextReelId": "reel-1rs07-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/1rs_06/videos/1rs06_templo_construcao_reel.mp4",
+      "posterAsset": "assets/media/1rs_06/1rs06_templo_construcao_post.jpg",
+      "mediaHint": "Timelapse ilustrado da construção do templo de Salomão em silêncio: pedras já talhadas sendo assentadas por cordas, paredes de cedro e o interior revestido de ouro com dois grandes querubins.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Sete anos construindo a casa do Senhor sem que se ouvisse um martelo no monte.",
+      "subtitle": "“sem que se ouvisse o som de martelo, de machado ou de qualquer outra ferramenta” — 1 Rs 6.7",
+      "ref": "1 Rs 6.1–38 · ONBV",
+      "comments": []
+    }
+  ]
+}

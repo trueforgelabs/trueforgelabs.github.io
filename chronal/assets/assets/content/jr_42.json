@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias42": {
+      "word": "Se vocês ficarem nesta terra, eu os protegerei",
+      "characterId": "jeremias",
+      "question": "Por que Deus demorou dez dias para responder?",
+      "characterAnswer": "Eu não sei todos os motivos. Mas eu vi que a espera mostrou o que estava no coração deles. Eles já tinham decidido antes de perguntar.",
+      "appNote": "Dt 17.16 proibia o povo de voltar ao Egito. Gerute-Quimã (41.17), perto de Belém, foi o lugar onde o grupo parou.",
+      "ref": "Jr 42 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_42",
+      "title": "Fiquem na Terra",
+      "ref": "Jr 42.1–22",
+      "state": "playable",
+      "description": "Joanã e o povo pedem a Jeremias que consulte o Senhor e prometem obedecer, seja bom ou ruim. Depois de dez dias, vem a resposta: se ficarem na terra, Deus os plantará e não os arrancará; ele os protegerá do rei da Babilônia. Mas se forem para o Egito, a espada e a fome que temem vão alcançá-los lá.",
+      "avatars": [
+        "jeremias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_42": [
+      {
+        "id": "st-jr42-1",
+        "characterId": "jeremias",
+        "time": "Dez Dias de Espera",
+        "image": "assets/media/jr_42/jr42_jeremias_42_post.jpg",
+        "mediaHint": "O povo reunido em volta de Jeremias perto de Belém, esperando enquanto ele ora por dez dias.",
+        "ref": "Jr 42.1–22 · ONBV",
+        "caption": "Eu orei dez dias e trouxe a resposta que eles não queriam."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_42": [
+      {
+        "id": "post-jr42-jeremias-42",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Dez Dias de Espera",
+        "ref": "Jr 42.1–22 · ONBV",
+        "badge": "Jeremias 42 · Judá · Uma Promessa Vazia",
+        "image": "assets/media/jr_42/jr42_jeremias_42_post.jpg",
+        "mediaHint": "O povo reunido em volta de Jeremias perto de Belém, esperando enquanto ele ora por dez dias.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 1054,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles juraram: obedeceremos, seja bom ou ruim. Depois de dez dias, eu trouxe a resposta: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias42",
+            "value": "Se vocês ficarem nesta terra, eu os protegerei"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jr-42-1-22",
+          "ref": "Jeremias 42.1–22",
+          "book": "jr",
+          "chapter": 42,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.42.NVI"
+        },
+        "contextNote": "O episódio mostra como pedir a vontade de Deus pode esconder uma decisão já tomada.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr42-1",
+      "eraId": "jr_42",
+      "seriesTitle": "Jeremias · A Queda de Jerusalém",
+      "nextLabel": "Ir para Jr 43",
+      "nextReelId": "reel-jr43-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_42/videos/jr42_jeremias_42_reel.mp4",
+      "posterAsset": "assets/media/jr_42/jr42_jeremias_42_post.jpg",
+      "mediaHint": "O povo reunido em volta de Jeremias perto de Belém, esperando enquanto ele ora por dez dias.",
+      "durationLabel": "0:32",
+      "likes": 1212,
+      "caption": "Eu disse ao povo: se vocês ficarem na terra, Deus vai protegê-los.",
+      "subtitle": "“Se vocês ficarem nesta terra, eu os protegerei” — Jr 42.10",
+      "ref": "Jr 42.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "tiglatePileser": {
+      "word": "Tiglate-Pileser, rei da Assíria,",
+      "characterId": "criacao",
+      "question": "Quem era Tiglate-Pileser?",
+      "characterAnswer": "O rei que transformou a Assíria num império. Ele cobrava tributos pesados e deportava os povos vencidos para outras terras, para quebrar qualquer revolta. Israel começou a ser desfeito aos pedaços.",
+      "appNote": "Tiglate-Pileser III também é chamado de Pul (2 Rs 15.19; 1 Cr 5.26). Menaém paga mil talentos de prata cobrando cinquenta peças de cada homem rico (15.20). A palavra a Jeú sobre quatro gerações está em 2 Rs 10.30 e se cumpre em 15.12.",
+      "ref": "2 Rs 15.19–20, 29 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_15",
+      "title": "Cinco Reis e o Avanço da Assíria",
+      "ref": "2 Rs 15.1–38",
+      "state": "playable",
+      "description": "Em Judá, Azarias reina 52 anos, mas fica leproso e vive isolado; seu filho Jotão governa e depois reina. Em Israel, os reis caem um após o outro: Zacarias reina seis meses, Salum um mês, Menaém paga mil talentos ao assírio Pul, Pecaías é morto por Peca, e Peca por Oseias. Tiglate-Pileser leva Galileia e Naftali para o cativeiro.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_15": [
+      {
+        "id": "st-2rs15-1",
+        "characterId": "criacao",
+        "time": "Samaria · Trono Instável",
+        "image": "assets/media/2rs_15/2rs15_reis_em_queda_post.jpg",
+        "mediaHint": "Uma sequência de coroas caindo de um trono de Samaria, enquanto ao fundo o exército assírio de Tiglate-Pileser leva colunas de cativos da Galileia.",
+        "ref": "2 Rs 15.1–38 · ONBV",
+        "caption": "Em Samaria, o trono mudou de mãos cinco vezes. Zacarias reinou seis meses; Salum, só um mês."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_15": [
+      {
+        "id": "post-2rs15-reis-em-queda",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Samaria · Trono Instável",
+        "ref": "2 Rs 15.1–38 · ONBV",
+        "badge": "2 Reis 15 · Israel · Assassinatos no Trono",
+        "image": "assets/media/2rs_15/2rs15_reis_em_queda_post.jpg",
+        "mediaHint": "Uma sequência de coroas caindo de um trono de Samaria, enquanto ao fundo o exército assírio de Tiglate-Pileser leva colunas de cativos da Galileia.",
+        "featuredCharacters": [],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A promessa a Jeú se cumpriu: seus descendentes ficaram no trono até a quarta geração, e Zacarias foi o último. Depois, Salum matou Zacarias, Menaém matou Salum, Peca matou Pecaías e Oseias matou Peca. Enquanto isso, "
+          },
+          {
+            "type": "term",
+            "key": "tiglatePileser",
+            "value": "Tiglate-Pileser, rei da Assíria,"
+          },
+          {
+            "type": "text",
+            "value": " levava cativos de Naftali e da Galileia."
+          }
+        ],
+        "verse": {
+          "id": "2rs-15-1-38",
+          "ref": "2 Reis 15.1–38",
+          "book": "2rs",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.15.NVI"
+        },
+        "contextNote": "Azarias (Uzias) fica leproso até morrer (2 Rs 15.5); Isaías recebe sua visão 'no ano em que morreu o rei Uzias' (Is 6.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs15-1",
+      "eraId": "2rs_15",
+      "seriesTitle": "2 Reis · Reis de Judá e de Israel",
+      "nextLabel": "Ir para 2 Rs 16",
+      "nextReelId": "reel-2rs16-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/2rs_15/videos/2rs15_reis_em_queda_reel.mp4",
+      "posterAsset": "assets/media/2rs_15/2rs15_reis_em_queda_post.jpg",
+      "mediaHint": "Uma sequência de coroas caindo de um trono de Samaria, enquanto ao fundo o exército assírio de Tiglate-Pileser leva colunas de cativos da Galileia.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Cinco reis em poucos anos — e a Assíria levando cativos da Galileia.",
+      "subtitle": "“levando o povo como cativo para a Assíria” — 2 Rs 15.29",
+      "ref": "2 Rs 15.1–38 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "lucas15": {
+      "word": "correu em direção ao seu filho",
+      "characterId": "mateus",
+      "question": "Quem é o irmão mais velho?",
+      "characterAnswer": "É quem sempre ficou em casa e não entende a festa. Os fariseus ouviam a história como uma pergunta para eles. Eu ouvi como um convite para mim, que tinha voltado.",
+      "appNote": "Pedir a herança com o pai vivo era uma grande ofensa, e cuidar de porcos era impuro para um judeu.",
+      "ref": "Lc 15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_15",
+      "title": "Estava Perdido e Foi Achado",
+      "ref": "Lc 15.1–32",
+      "state": "playable",
+      "description": "Cobradores de impostos e pessoas de má fama se reúnem para ouvir Jesus, e os fariseus reclamam. Ele conta três parábolas: a ovelha perdida, a moeda perdida e o filho que gasta a herança, cuida de porcos e volta para casa. O pai o vê de longe, corre, abraça e faz festa. O filho mais velho se recusa a entrar.",
+      "avatars": [
+        "mateus",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_15": [
+      {
+        "id": "st-lc15-1",
+        "characterId": "mateus",
+        "time": "Entre os Pecadores",
+        "image": "assets/media/lc_15/lc15_lucas_15_post.jpg",
+        "mediaHint": "Um pai idoso correndo pela estrada de terra para abraçar um filho maltrapilho que volta para casa.",
+        "ref": "Lc 15.1–32 · ONBV",
+        "caption": "Eu era um dos pecadores que ouviam."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_15": [
+      {
+        "id": "post-lc15-lucas-15",
+        "type": "image",
+        "characterId": "mateus",
+        "time": "Entre os Pecadores",
+        "ref": "Lc 15.1–32 · ONBV",
+        "badge": "Lucas 15 · Na Estrada · O Pai que Corre",
+        "image": "assets/media/lc_15/lc15_lucas_15_post.jpg",
+        "mediaHint": "Um pai idoso correndo pela estrada de terra para abraçar um filho maltrapilho que volta para casa.",
+        "featuredCharacters": [
+          "mateus"
+        ],
+        "likes": 1255,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os fariseus reclamavam que ele comia com gente como eu. Então ele contou de um pai que viu o filho de longe e "
+          },
+          {
+            "type": "term",
+            "key": "lucas15",
+            "value": "correu em direção ao seu filho"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "lc-15-1-32",
+          "ref": "Lucas 15.1–32",
+          "book": "lc",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.15.NVI"
+        },
+        "contextNote": "As três parábolas terminam em festa: há alegria no céu por um pecador que volta para Deus (15.7).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc15-1",
+      "eraId": "lc_15",
+      "seriesTitle": "Lucas · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Lc 16",
+      "nextReelId": "reel-lc16-1",
+      "characterId": "mateus",
+      "videoAsset": "assets/media/lc_15/videos/lc15_lucas_15_reel.mp4",
+      "posterAsset": "assets/media/lc_15/lc15_lucas_15_post.jpg",
+      "mediaHint": "Um pai idoso correndo pela estrada de terra para abraçar um filho maltrapilho que volta para casa.",
+      "durationLabel": "0:37",
+      "likes": 705,
+      "caption": "Eu ouvi: estava morto e voltou à vida. Estava perdido e foi achado.",
+      "subtitle": "“há muito mais alegria no céu por causa de um pecador que volta para Deus” — Lc 15.7",
+      "ref": "Lc 15.1–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

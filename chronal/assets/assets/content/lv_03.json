@@ -1,0 +1,137 @@
+{
+  "characters": {},
+  "terms": {
+    "sacrificioComunhao": {
+      "word": "sacrifício de comunhão (Shelamim)",
+      "characterId": "arao",
+      "question": "O que tornava o Sacrifício de Comunhão (Oferta Pacífica) o favorito das famílias israelitas?",
+      "characterAnswer": "O nome *Shelamim* vem da mesma raiz de *Shalom* — paz, plenitude e harmonia! Era a ÚNICA oferta em que a maior parte voltava para a família que ofertou, para que fizessem uma grande refeição alegre diante de Deus junto com parentes, amigos, pobres e sacerdotes!",
+      "appNote": "A gordura melhor (símbolo da riqueza) subia a Deus no altar, o sangue (símbolo da vida) era aspergido e nunca comido, e o banquete restante celebrava a paz restaurada entre Deus e o seu povo!",
+      "ref": "Lv 3.1–17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_03",
+      "title": "O Sacrifício de Comunhão · Paz à Mesa com Deus",
+      "ref": "Lv 3.1–17",
+      "state": "playable",
+      "description": "A oferta de Shalom: após a entrega do holocausto e a gratidão dos cereais, famílias inteiras celebram paz e amizade com Deus numa refeição comunitária alegre.",
+      "avatars": [
+        "arao",
+        "moises",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_03": [
+      {
+        "id": "st-lv03-1",
+        "characterId": "arao",
+        "time": "Átrio do Tabernáculo · Festa de Shalom",
+        "image": "assets/media/lv_03/lv03_comunhao_paz_post.jpg",
+        "mediaHint": "Entardecer caloroso junto às tendas perto do Tabernáculo: famílias israelitas, crianças e convidados partilhando alegremente uma refeição festiva de paz após apresentarem o sacrifício de comunhão no altar.",
+        "ref": "Lv 3.1–17 · ONBV",
+        "caption": "Shelamim vem de Shalom — paz! O melhor sobe ao Senhor no altar, e o restante vira banquete de alegria entre a família, os amigos e a comunidade diante de Deus!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_03": [
+      {
+        "id": "post-lv03-oferta-pacifica",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Tabernáculo · Banquete de paz",
+        "ref": "Lv 3.1–17 · ONBV",
+        "badge": "Levítico 3 · Parte 1/2 · Oferta de Shalom",
+        "image": "assets/media/lv_03/lv03_comunhao_paz_post.jpg",
+        "mediaHint": "Mesa comunitária alegre ao ar livre com o Tabernáculo iluminado ao fundo: famílias celebrando em paz a oferta de comunhão (Shelamim) diante do Senhor.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 768,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois da entrega total do holocausto e da gratidão do trabalho nos cereais, celebramos o "
+          },
+          {
+            "type": "term",
+            "key": "sacrificioComunhao",
+            "value": "sacrifício de comunhão (Shelamim)"
+          },
+          {
+            "type": "text",
+            "value": " — podia ser macho ou fêmea sem defeito, do gado, ovelhas ou cabras. Deus recebe o melhor no altar, os sacerdotes recebem sua porção e a família inteira senta-se em festa para celebrar a paz com Deus!"
+          }
+        ],
+        "verse": {
+          "id": "lv-3-1-17",
+          "ref": "Levítico 3.1–17",
+          "book": "lv",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.3.NVI"
+        },
+        "contextNote": "Repare na tríade voluntária de Levítico 1–3: consagração (Lv 1), gratidão (Lv 2) e comunhão alegre à mesa (Lv 3). Agora, nos capítulos 4–5, entram as ofertas obrigatórias para restaurar a comunhão quando o pecado acontece!",
+        "comments": []
+      },
+      {
+        "id": "post-lv03-reverencia-sangue",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · O melhor pertence a Deus",
+        "ref": "Lv 3.16–17 · ONBV",
+        "badge": "Levítico 3 · Parte 2/2 · Vida e reverência",
+        "image": "assets/media/lv_03/lv03_altar_aroma_post.jpg",
+        "mediaHint": "Fumaça luminosa e suave subindo do Altar de Bronze ao entardecer sob o céu sereno do Sinai, simbolizando a paz e o respeito sagrado à vida.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 625,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Reservar a gordura melhor para o altar e jamais consumir sangue lembrava Israel a cada refeição de duas verdades: o melhor pertence sempre ao Senhor, e toda vida pertence ao Criador!"
+          }
+        ],
+        "verse": {
+          "id": "lv-3-16-17-eco",
+          "ref": "Levítico 3.16–17",
+          "book": "lv",
+          "chapter": 3,
+          "fromVerse": 16,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.3.NVI"
+        },
+        "contextNote": "Essa reverência pelo sangue será explicada com total clareza teológica em Levítico 17.11: “a vida da carne está no sangue.”",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv03-1",
+      "eraId": "lv_03",
+      "seriesTitle": "Sacrifício de Comunhão · Paz à Mesa com Deus",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv03-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/lv_03/videos/lv03_comunhao_paz.mp4",
+      "posterAsset": "assets/media/lv_03/lv03_comunhao_paz_post.jpg",
+      "mediaHint": "Vídeo animado: luz aconchegante ao redor de uma mesa comunitária em Israel celebrando a paz da oferta de comunhão diante do Tabernáculo.",
+      "durationLabel": "0:12",
+      "likes": 715,
+      "caption": "Na oferta de Shalom, Deus, sacerdotes e famílias partilham juntos a alegria da comunhão restaurada.",
+      "subtitle": "“Oferta de comunhão de aroma agradável ao Senhor.” — Lv 3.5",
+      "ref": "Lv 3.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

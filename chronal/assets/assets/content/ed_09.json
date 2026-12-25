@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "envergonhado": {
+      "word": "estou envergonhado e humilhado",
+      "characterId": "esdras",
+      "question": "Por que você confessou os pecados como se fossem seus?",
+      "characterAnswer": "Porque eu sou parte do povo. Não orei dizendo 'eles pecaram', mas 'nós pecamos'. A culpa de Israel era minha também. Só quem se coloca junto do povo pode interceder por ele.",
+      "appNote": "O problema não era a origem das mulheres, mas a adoção das práticas idólatras dos povos de Canaã, o que a Lei proibia (Dt 7.3–4; Ed 9.1). Neemias e Daniel fazem orações de confissão parecidas (Ne 9; Dn 9).",
+      "ref": "Ed 9.5–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ed_09",
+      "title": "Envergonhado diante de Deus",
+      "ref": "Ed 9.1–15",
+      "state": "playable",
+      "description": "Os líderes contam a Esdras que muitos, inclusive sacerdotes e levitas, se casaram com mulheres dos povos vizinhos e se misturaram às suas práticas. Esdras rasga as roupas, arranca os cabelos e fica sentado em choque até o sacrifício da tarde. Então se ajoelha e confessa os pecados do povo diante de Deus.",
+      "avatars": [
+        "esdras"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ed_09": [
+      {
+        "id": "st-ed09-1",
+        "characterId": "esdras",
+        "time": "Pátio do Templo · Sacrifício da Tarde",
+        "image": "assets/media/ed_09/ed09_oracao_de_esdras_post.jpg",
+        "mediaHint": "Esdras de joelhos no pátio do templo ao entardecer, com as roupas rasgadas e as mãos erguidas, enquanto pessoas se aproximam em silêncio.",
+        "ref": "Ed 9.1–15 · ONBV",
+        "caption": "Quando ouvi o que os líderes disseram, rasguei a túnica e o manto, arranquei os cabelos e a barba e fiquei sentado sem saber o que fazer."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ed_09": [
+      {
+        "id": "post-ed09-oracao-de-esdras",
+        "type": "image",
+        "characterId": "esdras",
+        "time": "Pátio do Templo · Sacrifício da Tarde",
+        "ref": "Ed 9.1–15 · ONBV",
+        "badge": "Esdras 9 · Jerusalém · Uma Confissão",
+        "image": "assets/media/ed_09/ed09_oracao_de_esdras_post.jpg",
+        "mediaHint": "Esdras de joelhos no pátio do templo ao entardecer, com as roupas rasgadas e as mãos erguidas, enquanto pessoas se aproximam em silêncio.",
+        "featuredCharacters": [
+          "esdras"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na hora do sacrifício da tarde, me ajoelhei e ergui as mãos: ó meu Deus, "
+          },
+          {
+            "type": "term",
+            "key": "envergonhado",
+            "value": "estou envergonhado e humilhado"
+          },
+          {
+            "type": "text",
+            "value": ". Nossos pecados cobrem a nossa cabeça. Mesmo assim, o Senhor nos deixou um remanescente, nos trouxe de volta e fez os reis da Pérsia nos favorecerem. Como podemos voltar a quebrar os teus mandamentos?"
+          }
+        ],
+        "verse": {
+          "id": "ed-09-1-15",
+          "ref": "Esdras 9.1–15",
+          "book": "ed",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZR.9.NVI"
+        },
+        "contextNote": "Esdras reconhece que o Senhor deu ao povo 'um momento de paz' e 'um lugar seguro' depois do exílio (Ed 9.8–9).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ed09-1",
+      "eraId": "ed_09",
+      "seriesTitle": "Esdras · O Escriba",
+      "nextLabel": "Ir para Ed 10",
+      "nextReelId": "reel-ed10-1",
+      "characterId": "esdras",
+      "videoAsset": "assets/media/ed_09/videos/ed09_oracao_de_esdras_reel.mp4",
+      "posterAsset": "assets/media/ed_09/ed09_oracao_de_esdras_post.jpg",
+      "mediaHint": "Esdras de joelhos no pátio do templo ao entardecer, com as roupas rasgadas e as mãos erguidas, enquanto pessoas se aproximam em silêncio.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Envergonhado, me ajoelhei e confessei: nós pecamos.",
+      "subtitle": "“estou envergonhado e humilhado” — Ed 9.6",
+      "ref": "Ed 9.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

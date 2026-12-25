@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "romanos3": {
+      "word": "Deus nos declara agora justificados das ofensas que lhe fizemos",
+      "characterId": "paulo",
+      "question": "Se todos pecaram, quem tem esperança?",
+      "characterAnswer": "Todos os que creem. Eu não fui aceito pelas minhas boas obras, mas pela redenção que há em Jesus Cristo, de graça. Isso vale para o judeu e para o gentio.",
+      "appNote": "3.10–18 reúne citações dos Salmos e de Isaías para mostrar que ninguém é justo.",
+      "ref": "Rm 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_03",
+      "title": "Todos Pecaram",
+      "ref": "Rm 3.1–31",
+      "state": "playable",
+      "description": "Os judeus receberam as palavras de Deus, mas ninguém é justo, nenhum sequer. Pela Lei vem o conhecimento do pecado. Agora a justiça de Deus se manifestou pela fé em Jesus Cristo, para todos os que creem. Todos pecaram e são justificados gratuitamente pela graça, e ninguém pode se gabar.",
+      "avatars": [
+        "paulo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_03": [
+      {
+        "id": "st-rm03-1",
+        "characterId": "paulo",
+        "time": "Diante da Lei",
+        "image": "assets/media/rm_03/rm03_romanos_3_post.jpg",
+        "mediaHint": "Rolos da Lei empilhados numa sinagoga vazia, iluminados por um raio de luz que entra pela janela.",
+        "ref": "Rm 3.1–31 · ONBV",
+        "caption": "Eu não encontrei ninguém justo, nem eu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_03": [
+      {
+        "id": "post-rm03-romanos-3",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Diante da Lei",
+        "ref": "Rm 3.1–31 · ONBV",
+        "badge": "Romanos 3 · Roma · Justificados pela Graça",
+        "image": "assets/media/rm_03/rm03_romanos_3_post.jpg",
+        "mediaHint": "Rolos da Lei empilhados numa sinagoga vazia, iluminados por um raio de luz que entra pela janela.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu procurei na Lei uma saída e só encontrei a minha culpa. Então veio a resposta: "
+          },
+          {
+            "type": "term",
+            "key": "romanos3",
+            "value": "Deus nos declara agora justificados das ofensas que lhe fizemos"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-03-1-31",
+          "ref": "Romanos 3.1–31",
+          "book": "rm",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.3.NVI"
+        },
+        "contextNote": "3.28: somos salvos pela fé em Cristo, e não pelas obras da Lei.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm03-1",
+      "eraId": "rm_03",
+      "seriesTitle": "Romanos · A Justiça pela Fé",
+      "nextLabel": "Ir para Rm 4",
+      "nextReelId": "reel-rm04-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/rm_03/videos/rm03_romanos_3_reel.mp4",
+      "posterAsset": "assets/media/rm_03/rm03_romanos_3_post.jpg",
+      "mediaHint": "Rolos da Lei empilhados numa sinagoga vazia, iluminados por um raio de luz que entra pela janela.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu sei: todos pecaram, mas a graça é gratuita.",
+      "subtitle": "“Pois todos pecaram” — Rm 3.23",
+      "ref": "Rm 3.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

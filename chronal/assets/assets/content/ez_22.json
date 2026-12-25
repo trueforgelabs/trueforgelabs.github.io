@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel22": {
+      "word": "Procurei um homem, um único homem que consertasse o muro",
+      "characterId": "ezequiel",
+      "question": "O que significa ficar na brecha?",
+      "characterAnswer": "É interceder pelo povo diante de Deus, como Moisés fez no deserto. Eu vi que não havia ninguém disposto. A ausência de intercessores foi parte da tragédia.",
+      "appNote": "Sl 106.23 diz que Moisés se pôs na brecha para impedir a ira de Deus. Is 59.16 também fala de Deus procurando alguém para intervir.",
+      "ref": "Ez 22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_22",
+      "title": "Ninguém na Brecha",
+      "ref": "Ez 22.1–31",
+      "state": "playable",
+      "description": "Deus lista os pecados de Jerusalém: sangue derramado, pais desprezados, estrangeiros oprimidos, sábados profanados, suborno. A cidade é como escória de metal na fornalha. Profetas, sacerdotes, príncipes e povo, todos se corromperam. Deus procurou alguém que levantasse o muro e se pusesse na brecha diante dele, e não achou ninguém.",
+      "avatars": [
+        "ezequiel",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_22": [
+      {
+        "id": "st-ez22-1",
+        "characterId": "ezequiel",
+        "time": "A Fornalha de Deus",
+        "image": "assets/media/ez_22/ez22_ezequiel_22_post.jpg",
+        "mediaHint": "Uma fornalha de fundição com metal impuro derretendo, e ao lado um muro com uma brecha vazia onde ninguém está de pé.",
+        "ref": "Ez 22.1–31 · ONBV",
+        "caption": "Eu ouvi Deus dizer que procurou alguém na brecha e não achou."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_22": [
+      {
+        "id": "post-ez22-ezequiel-22",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "A Fornalha de Deus",
+        "ref": "Ez 22.1–31 · ONBV",
+        "badge": "Ezequiel 22 · Jerusalém · A Escória",
+        "image": "assets/media/ez_22/ez22_ezequiel_22_post.jpg",
+        "mediaHint": "Uma fornalha de fundição com metal impuro derretendo, e ao lado um muro com uma brecha vazia onde ninguém está de pé.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Todos se corromperam: profetas, sacerdotes, príncipes e povo. Eu ouvi a palavra mais triste: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel22",
+            "value": "Procurei um homem, um único homem que consertasse o muro"
+          },
+          {
+            "type": "text",
+            "value": ", e não achei ninguém."
+          }
+        ],
+        "verse": {
+          "id": "ez-22-1-31",
+          "ref": "Ezequiel 22.1–31",
+          "book": "ez",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.22.NVI"
+        },
+        "contextNote": "A imagem da escória (22.18–22) mostra a cidade como metal impuro que precisa do fogo para ser purificado.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez22-1",
+      "eraId": "ez_22",
+      "seriesTitle": "Ezequiel · Sinais para Jerusalém",
+      "nextLabel": "Ir para Ez 23",
+      "nextReelId": "reel-ez23-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_22/videos/ez22_ezequiel_22_reel.mp4",
+      "posterAsset": "assets/media/ez_22/ez22_ezequiel_22_post.jpg",
+      "mediaHint": "Uma fornalha de fundição com metal impuro derretendo, e ao lado um muro com uma brecha vazia onde ninguém está de pé.",
+      "durationLabel": "0:36",
+      "likes": 992,
+      "caption": "Eu ouvi Deus: procurei um homem para ficar na brecha.",
+      "subtitle": "“Procurei um homem, um único homem que consertasse o muro” — Ez 22.30",
+      "ref": "Ez 22.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

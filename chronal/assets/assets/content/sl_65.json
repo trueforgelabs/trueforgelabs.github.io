@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo65": {
+      "word": "O Senhor manda a chuva para regar a terra",
+      "characterId": "davi",
+      "question": "Por que um salmo de colheita?",
+      "characterAnswer": "Porque cada chuva no tempo certo era um presente de Deus. Nós dependíamos dele para comer. Quando os campos se enchiam, eu cantava que por onde ele passa há fartura.",
+      "appNote": "O Sl 65 pode ter sido cantado numa festa de colheita, como a das Semanas ou a das Tendas (Dt 16.9–15).",
+      "ref": "Sl 65 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_65",
+      "title": "Os Rios de Deus",
+      "ref": "Sl 65.1–13",
+      "state": "playable",
+      "description": "Em Sião, Davi louva o Deus que ouve a oração e perdoa os pecados. Ele acalma o mar e as nações. Ele rega a terra e enche os rios. Os campos se cobrem de rebanhos e os vales de trigo, e tudo grita e canta de alegria.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_65": [
+      {
+        "id": "st-sl65-1",
+        "characterId": "davi",
+        "time": "Ano de Colheita Farta",
+        "image": "assets/media/sl_65/sl65_salmo_65_post.jpg",
+        "mediaHint": "Campos dourados de trigo balançando ao vento, colinas cobertas de rebanhos e rios cheios sob um céu claro depois da chuva.",
+        "ref": "Sl 65.1–13 · ONBV",
+        "caption": "Ó Deus, aqui em Sião nós louvamos o Senhor e cumprimos as nossas promessas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_65": [
+      {
+        "id": "post-sl65-salmo-65",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Ano de Colheita Farta",
+        "ref": "Sl 65.1–13 · ONBV",
+        "badge": "Salmos 65 · Salmo de Davi · Colheitas Fartas",
+        "image": "assets/media/sl_65/sl65_salmo_65_post.jpg",
+        "mediaHint": "Campos dourados de trigo balançando ao vento, colinas cobertas de rebanhos e rios cheios sob um céu claro depois da chuva.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 705,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor ouve a oração e perdoa os nossos pecados. Ele acalma o rugido dos mares. "
+          },
+          {
+            "type": "term",
+            "key": "salmo65",
+            "value": "O Senhor manda a chuva para regar a terra"
+          },
+          {
+            "type": "text",
+            "value": "; os rios de Deus nunca secam. Os pastos se cobrem de rebanhos, e os vales gritam de alegria."
+          }
+        ],
+        "verse": {
+          "id": "sl-65-1-13",
+          "ref": "Salmos 65.1–13",
+          "book": "sl",
+          "chapter": 65,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.65.NVI"
+        },
+        "contextNote": "O Senhor mostra a sua bondade dando ótimas colheitas; por onde ele passa há fartura (Sl 65.11).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl65-1",
+      "eraId": "sl_65",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 66",
+      "nextReelId": "reel-sl66-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_65/videos/sl65_salmo_65_reel.mp4",
+      "posterAsset": "assets/media/sl_65/sl65_salmo_65_post.jpg",
+      "mediaHint": "Campos dourados de trigo balançando ao vento, colinas cobertas de rebanhos e rios cheios sob um céu claro depois da chuva.",
+      "durationLabel": "0:31",
+      "likes": 955,
+      "caption": "O Senhor rega a terra, e os vales gritam de alegria. Nós cantamos com eles.",
+      "subtitle": "“O Senhor manda a chuva para regar a terra” — Sl 65.9",
+      "ref": "Sl 65.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

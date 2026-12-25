@@ -1,0 +1,334 @@
+{
+  "characters": {
+    "dina": {
+      "id": "dina",
+      "name": "Diná",
+      "handle": "@dina",
+      "avatar": "assets/characters/dina/avatar.jpg",
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/dina/sheet.jpg",
+      "status": "Filha de Jacó e Lia · Gn 34",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_34",
+      "bio": "Filha de Jacó e Lia. Marcada pela violência sofrida em Siquém, sua dor expôs tanto o silêncio do pai quanto a vingança desmedida de seus irmãos.",
+      "lineage": "Filha de Jacó e Lia · Irmã de Simeão e Levi (Gn 30.21; 34.1–31; 46.15)"
+    },
+    "simeao": {
+      "id": "simeao",
+      "name": "Simeão",
+      "handle": "@simeao",
+      "avatar": "assets/characters/simeao/avatar.jpg",
+      "avatarsFrom": {
+        "gn_42": "assets/characters/simeao/avatar_45.jpg"
+      },
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/simeao/sheet.jpg",
+      "status": "Segundo filho de Jacó · Gn 34; 42",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_34",
+      "bio": "Segundo filho de Jacó e Lia. Impulsivo e feroz na defesa da irmã Diná, liderou ao lado de Levi a vingança enganosa contra Siquém — ato que Jacó censuraria até o fim da vida.",
+      "lineage": "Filho de Jacó e Lia · Patriarca da tribo de Simeão (Gn 29.33; 34; 42; 49.5–7)"
+    },
+    "levi": {
+      "id": "levi",
+      "name": "Levi",
+      "handle": "@levi",
+      "avatar": "assets/characters/levi/avatar.jpg",
+      "avatarsFrom": {
+        "gn_42": "assets/characters/levi/avatar_45.jpg"
+      },
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/levi/sheet.jpg",
+      "status": "Terceiro filho de Jacó · Gn 34",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_34",
+      "bio": "Terceiro filho de Jacó e Lia. Participou com Simeão da retaliação violenta em Siquém; ainda assim, séculos depois a graça de Deus redimiria sua tribo para o serviço sacerdotal no Tabernáculo.",
+      "lineage": "Filho de Jacó e Lia · Patriarca da tribo de Levi (Gn 29.34; 34; 49.5–7)"
+    }
+  },
+  "terms": {
+    "abusoSinalAlianca": {
+      "word": "usaram a circuncisão como armadilha",
+      "characterId": "criacao",
+      "question": "O que torna a vingança de Simeão e Levi ainda mais grave no relato bíblico?",
+      "characterAnswer": "A indignação deles pela violência sofrida por Diná era legítima, mas eles profanaram o sinal sagrado da aliança de Deus — a circuncisão — como isca de engano para massacrar uma cidade inteira, ferindo o coração de Jacó para o resto da vida.",
+      "appNote": "Gênesis 34 é um capítulo propositalmente sombrio, sem menção direta ao nome de Deus, mostrando o caos da violência (Siquém), passividade (Jacó) e vingança cruel (Simeão e Levi) — violência que Jacó condenaria até sua bênção final em Gênesis 49.5–7.",
+      "ref": "Gn 34.13–17, 25–30 · ONBV"
+    },
+    "omissaoJaco": {
+      "word": "Jacó permaneceu em silêncio",
+      "characterId": "simeao",
+      "question": "Por que Simeão e Levi reagiram de forma tão extrema contra o próprio pai no final do capítulo?",
+      "characterAnswer": "Porque quando nossa irmã Diná foi violada e retida na casa de Siquém, nosso pai ficou calado e temeu apenas a sua reputação entre os vizinhos — deixando para nós a sensação de que ninguém faria justiça por ela.",
+      "appNote": "A pergunta final de Gn 34.31 (“Deveria ele tratar nossa irmã como prostituta?”) fica suspensa sem resposta de Jacó — um espelho doloroso da fragilidade moral da família antes do chamado de Deus em Gn 35.",
+      "ref": "Gn 34.5, 30–31 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_34",
+      "title": "A Crise de Siquém · Dor e Vingança",
+      "ref": "Gn 34.1–31",
+      "state": "playable",
+      "description": "Em Siquém, Diná sofre uma grave violência; diante do silêncio de Jacó, Simeão e Levi tramam uma vingança cruel que mergulha toda a família em crise.",
+      "avatars": [
+        "dina",
+        "jaco",
+        "simeao",
+        "levi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_34": [
+      {
+        "id": "st-gn34-1",
+        "characterId": "dina",
+        "time": "Siquém · Uma ferida profunda",
+        "image": "assets/media/gn_34/gn34_siquem_crise_post.jpg",
+        "mediaHint": "Muralhas sombrias de Siquém sob céu nublado de fim de tarde: Diná (aparência canônica) em expressão digna e entristecida olhando para a janela de pedra rumo ao acampamento distante de sua família.",
+        "ref": "Gn 34.1–7 · ONBV",
+        "caption": "Saí apenas para visitar as jovens da região de Siquém, e o príncipe da cidade me violentou e me reteve em sua casa. A dor atingiu toda a nossa família."
+      },
+      {
+        "id": "st-gn34-2",
+        "characterId": "jaco",
+        "time": "Acampamento fora de Siquém · Alarme",
+        "image": "assets/media/gn_34/gn34_confronto_filhos_post.jpg",
+        "mediaHint": "Entardecer tenso no acampamento de Jacó com fumaça distante sobre Siquém: Jacó (aparência canônica, angustiado) repreendendo Simeão e Levi (aparências canônicas, de semblante duro e espadas embainhadas) após o resgate de Diná.",
+        "ref": "Gn 34.25–31 · ONBV",
+        "caption": "Simeão e Levi trouxeram Diná de volta, mas derramaram sangue inocente com engano e tornaram o nosso nome odioso em toda esta terra."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_34": [
+      {
+        "id": "post-gn34-violencia-siquem",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Siquém · Injustiça e indignação",
+        "ref": "Gn 34.1–12 · ONBV",
+        "badge": "Gênesis 34 · Parte 1/3 · A dor de Diná",
+        "image": "assets/media/gn_34/gn34_siquem_crise_post.jpg",
+        "mediaHint": "Pátio sombrio e austero de Siquém sob nuvens cinzentas: Hamor e Siquém negociando diante das tendas de Jacó enquanto os irmãos de Diná retornam do campo com expressão profundamente indignada.",
+        "featuredCharacters": [
+          "dina",
+          "jaco",
+          "simeao",
+          "levi"
+        ],
+        "likes": 412,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "dina",
+            "value": "@dina"
+          },
+          {
+            "type": "text",
+            "value": " saiu para visitar as mulheres de Siquém, o príncipe da cidade a violentou e depois pediu ao pai Hamor que negociasse um casamento. Ao saber do ocorrido, "
+          },
+          {
+            "type": "term",
+            "key": "omissaoJaco",
+            "value": "Jacó permaneceu em silêncio"
+          },
+          {
+            "type": "text",
+            "value": " — enquanto "
+          },
+          {
+            "type": "mention",
+            "characterId": "simeao",
+            "value": "@simeao"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "levi",
+            "value": "@levi"
+          },
+          {
+            "type": "text",
+            "value": " e os demais irmãos voltaram do campo tomados de tristeza e revolta."
+          }
+        ],
+        "verse": {
+          "id": "gn-34-1-12",
+          "ref": "Gênesis 34.1–12",
+          "book": "gn",
+          "chapter": 34,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.34.NVI"
+        },
+        "contextNote": "O narrador não minimiza o crime de Siquém (chama-o de “infâmia em Israel” no v. 7) nem aprova a passividade de Jacó. O silêncio do pai abriu espaço para que a raiva dos filhos explodisse sem freio.",
+        "comments": []
+      },
+      {
+        "id": "post-gn34-armadilha-vinganca",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Siquém · O terceiro dia",
+        "ref": "Gn 34.13–29 · ONBV",
+        "badge": "Gênesis 34 · Parte 2/3 · Engano e retaliação",
+        "image": "assets/media/gn_34/gn34_siquem_armadilha_post.jpg",
+        "mediaHint": "Porta de pedra de Siquém sob céu tempestuoso: Simeão e Levi (aparências canônicas) caminhando tensos com espadas à cintura, acompanhando o resgate de Diná em meio a um cenário sombrio e solene sem violência explícita.",
+        "featuredCharacters": [
+          "simeao",
+          "levi",
+          "dina"
+        ],
+        "likes": 388,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Respondendo com fingimento a Hamor e Siquém, os filhos de Jacó "
+          },
+          {
+            "type": "term",
+            "key": "abusoSinalAlianca",
+            "value": "usaram a circuncisão como armadilha"
+          },
+          {
+            "type": "text",
+            "value": ". No terceiro dia, quando os homens da cidade estavam debilitados pela dor, "
+          },
+          {
+            "type": "mention",
+            "characterId": "simeao",
+            "value": "@simeao"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "levi",
+            "value": "@levi"
+          },
+          {
+            "type": "text",
+            "value": " atacaram Siquém, tiraram "
+          },
+          {
+            "type": "mention",
+            "characterId": "dina",
+            "value": "@dina"
+          },
+          {
+            "type": "text",
+            "value": " de lá e os demais irmãos saquearam a cidade."
+          }
+        ],
+        "verse": {
+          "id": "gn-34-13-29",
+          "ref": "Gênesis 34.13–29",
+          "book": "gn",
+          "chapter": 34,
+          "fromVerse": 13,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.34.NVI"
+        },
+        "contextNote": "A narrativa bíblica descreve essa tragédia sem jamais abençoá-la: o ciclo do engano que começou em Jacó agora reaparece multiplicado em violência nos próprios filhos.",
+        "comments": []
+      },
+      {
+        "id": "post-gn34-confronto-pai-filhos",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Acampamento · Crise aberta na família",
+        "ref": "Gn 34.30–31 · ONBV",
+        "badge": "Diálogo · Parte 3/3 · Uma pergunta sem resposta",
+        "image": "assets/media/gn_34/gn34_confronto_filhos_post.jpg",
+        "mediaHint": "Interior tenso do acampamento de Jacó ao cair da noite: Jacó (aparência canônica, com o rosto abatido) diante de Simeão e Levi (aparências canônicas) em confronto duro sob a luz alaranjada da fogueira.",
+        "featuredCharacters": [
+          "jaco",
+          "simeao",
+          "levi"
+        ],
+        "likes": 465,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O dia termina em silêncio pesado entre mim, "
+          },
+          {
+            "type": "mention",
+            "characterId": "simeao",
+            "value": "@simeao"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "levi",
+            "value": "@levi"
+          },
+          {
+            "type": "text",
+            "value": ". Nossa casa precisa urgentemente de arrependimento e de voltar para Betel, onde Deus se revelou a mim."
+          }
+        ],
+        "verse": {
+          "id": "gn-34-30-31",
+          "ref": "Gênesis 34.30–31",
+          "book": "gn",
+          "chapter": 34,
+          "fromVerse": 30,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.34.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare como Deus não abandona essa família quebrada: logo no primeiro versículo de Gênesis 35, Ele intervém com graça e chama Jacó a subir a Betel e purificar sua casa.",
+        "comments": [
+          {
+            "characterId": "jaco",
+            "role": "Repreensão temerosa (Gn 34.30)",
+            "text": "Vocês me trouxeram uma desgraça enorme! Tornaram-me odioso aos moradores desta terra — aos cananeus e aos ferezeus! Somos poucos em número; se eles se unirem contra mim, seremos destruídos, eu e toda a minha casa!",
+            "replies": [
+              {
+                "characterId": "simeao",
+                "role": "A resposta dura dos irmãos (Gn 34.31)",
+                "text": "E o senhor acha que ele podia tratar a nossa irmã Diná como uma prostituta?!"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn34-1",
+      "eraId": "gn_34",
+      "seriesTitle": "Crise em Siquém · Dor, Silêncio e Vingança",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn34-1",
+      "characterId": "jaco",
+      "videoAsset": "assets/media/gn_34/videos/gn34_crise_siquem.mp4",
+      "posterAsset": "assets/media/gn_34/gn34_confronto_filhos_post.jpg",
+      "mediaHint": "Vídeo animado: nuvens escuras passando sobre o vale de Siquém e o semblante abatido de Jacó diante da crise familiar que exige urgente retorno a Betel.",
+      "durationLabel": "0:12",
+      "likes": 430,
+      "caption": "Em Siquém, a injustiça, o meu silêncio e a vingança cruel dos meus filhos colocaram toda a nossa casa à beira do colapso.",
+      "subtitle": "“Vocês me trouxeram grande aflição nesta terra.” — Gn 34.30",
+      "ref": "Gn 34.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

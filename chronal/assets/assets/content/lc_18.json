@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "lucas18": {
+      "word": "Nós deixamos nossas casas e famílias para segui-lo",
+      "characterId": "pedro",
+      "question": "Quem voltou perdoado do templo?",
+      "characterAnswer": "Não foi o fariseu que agradecia por ser melhor que os outros. Foi o cobrador que batia no peito. Eu aprendi que Deus ouve quem pede misericórdia.",
+      "appNote": "Lucas não dá o nome do cego de Jericó; ele chama Jesus de Filho de Davi, um título do Messias (18.38).",
+      "ref": "Lc 18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_18",
+      "title": "Tenha Misericórdia de Mim",
+      "ref": "Lc 18.1–43",
+      "state": "playable",
+      "description": "Jesus conta da viúva que insiste com o juiz e do fariseu e do cobrador de impostos que oram no templo. Ele recebe as crianças. Um homem rico vai embora triste, e Pedro diz: nós deixamos tudo. Jesus anuncia pela terceira vez a sua morte, e os doze não entendem. Perto de Jericó, um cego grita: Jesus, Filho de Davi, tenha misericórdia de mim! Ele volta a ver e segue Jesus.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_18": [
+      {
+        "id": "st-lc18-1",
+        "characterId": "pedro",
+        "time": "Na Estrada de Jericó",
+        "image": "assets/media/lc_18/lc18_lucas_18_post.jpg",
+        "mediaHint": "Um cego sentado à beira da estrada perto de Jericó gritando, enquanto a multidão tenta calá-lo.",
+        "ref": "Lc 18.1–43 · ONBV",
+        "caption": "Eu disse que tínhamos deixado tudo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_18": [
+      {
+        "id": "post-lc18-lucas-18",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Na Estrada de Jericó",
+        "ref": "Lc 18.1–43 · ONBV",
+        "badge": "Lucas 18 · Jericó · O Cego na Estrada",
+        "image": "assets/media/lc_18/lc18_lucas_18_post.jpg",
+        "mediaHint": "Um cego sentado à beira da estrada perto de Jericó gritando, enquanto a multidão tenta calá-lo.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O homem rico foi embora triste. Eu falei: "
+          },
+          {
+            "type": "term",
+            "key": "lucas18",
+            "value": "Nós deixamos nossas casas e famílias para segui-lo"
+          },
+          {
+            "type": "text",
+            "value": " Ele prometeu que ninguém perde nada por causa do Reino."
+          }
+        ],
+        "verse": {
+          "id": "lc-18-1-43",
+          "ref": "Lucas 18.1–43",
+          "book": "lc",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.18.NVI"
+        },
+        "contextNote": "Pela terceira vez, Jesus anuncia o que vai acontecer em Jerusalém, e os discípulos não entendem (18.31–34).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc18-1",
+      "eraId": "lc_18",
+      "seriesTitle": "Lucas · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Lc 19",
+      "nextReelId": "reel-lc19-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/lc_18/videos/lc18_lucas_18_reel.mp4",
+      "posterAsset": "assets/media/lc_18/lc18_lucas_18_post.jpg",
+      "mediaHint": "Um cego sentado à beira da estrada perto de Jericó gritando, enquanto a multidão tenta calá-lo.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "Eu ouvi: O que é impossível para os homens é possível para Deus!",
+      "subtitle": "“Ó Deus, tenha misericórdia de mim, um pecador” — Lc 18.13",
+      "ref": "Lc 18.1–43 · ONBV",
+      "comments": []
+    }
+  ]
+}

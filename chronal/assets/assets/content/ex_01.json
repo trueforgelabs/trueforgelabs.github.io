@@ -1,0 +1,285 @@
+{
+  "characters": {
+    "sifra": {
+      "id": "sifra",
+      "name": "Sifrá",
+      "handle": "@sifra.parteira",
+      "avatar": "assets/characters/sifra/avatar.jpg",
+      "sheetAsset": "assets/characters/sifra/sheet.jpg",
+      "status": "Parteira corajosa · Êx 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_01",
+      "bio": "Parteira dos hebreus no Egito, ao lado de Puá. Diante do decreto cruel do novo Faraó para matar os meninos recém-nascidos, temeu a Deus acima do trono e deixou os bebês viverem.",
+      "lineage": "Parteira temente a Deus no Egito (Êx 1.15–21)"
+    },
+    "pua": {
+      "id": "pua",
+      "name": "Puá",
+      "handle": "@pua.parteira",
+      "avatar": "assets/characters/pua/avatar.jpg",
+      "sheetAsset": "assets/characters/pua/sheet.jpg",
+      "status": "Parteira corajosa · Êx 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_01",
+      "bio": "Parteira dos hebreus no Egito, ao lado de Sifrá. Recusou-se a cumprir a ordem do Faraó de matar os meninos recém-nascidos, e Deus lhe deu a sua própria família.",
+      "lineage": "Parteira temente a Deus no Egito (Êx 1.15–21)"
+    },
+    "farao_opressor": {
+      "id": "farao_opressor",
+      "name": "Faraó da Opressão",
+      "handle": "@farao.opressao",
+      "avatar": "assets/characters/farao_opressor/avatar.jpg",
+      "sheetAsset": "assets/characters/farao_opressor/sheet.jpg",
+      "status": "Opressor no Egito · Êx 1–2",
+      "statusType": "active",
+      "lifecycle": "present",
+      "diedIn": "ex_02",
+      "era": "ex_01",
+      "bio": "Novo rei do Egito que não conheceu José nem sua obra de salvação. Movido por medo político, escravizou os israelitas e mandou lançar no Nilo os meninos hebreus. Morreu enquanto Moisés vivia em Midiã.",
+      "lineage": "Rei do Egito antes do Êxodo (Êx 1.8–2.23)"
+    }
+  },
+  "terms": {
+    "novoReiEgito": {
+      "word": "um novo rei que não conheceu José",
+      "characterId": "criacao",
+      "question": "Quanto tempo se passou entre o fim de Gênesis 50 e Êxodo 1?",
+      "characterAnswer": "Mais de três séculos! A família de setenta pessoas que entrou em Gósen cresceu até encher a terra — cumprindo exatamente a bênção da criação (“frutificai e multiplicai-vos”) — até que uma nova dinastia egípcia passou a enxergar Israel não como aliado, mas como ameaça.",
+      "appNote": "Êxodo começa com os nomes dos doze filhos de Jacó (v. 1–5), ligando diretamente o livro ao final de Gênesis, e usa os mesmos verbos da Criação (“fecundos, multiplicaram-se, encheram a terra”).",
+      "ref": "Êx 1.6–10 · ONBV"
+    },
+    "sifraEPua": {
+      "word": "Sifrá e Puá temeram a Deus",
+      "characterId": "sifra",
+      "question": "Por que a Bíblia guarda os nomes de duas parteiras humildes e nem sequer registra o nome próprio do Faraó?",
+      "characterAnswer": "O Faraó ergueu cidades-celeiro como Pitom e Ramessés para eternizar sua glória, mas seu poder não pôde calar a nossa consciência — Deus honrou a coragem de duas parteiras comuns que disseram não à injustiça e protegeram bebês indefesos!",
+      "appNote": "A desobediência civil pacífica de Sifrá e Puá (Êx 1.15–21) é o primeiro grande ato de resistência espiritual em Êxodo — e Deus abençoou as duas concedendo-lhes suas próprias famílias.",
+      "ref": "Êx 1.15–21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_01",
+      "title": "Opressão no Egito · A Coragem de Sifrá e Puá",
+      "ref": "Êx 1.1–22",
+      "state": "playable",
+      "description": "Séculos após José, Israel se multiplica em Gósen; um novo Faraó impõe escravidão cruel e ordena a morte dos meninos, mas duas parteiras tementes a Deus resistem com coragem.",
+      "avatars": [
+        "sifra",
+        "pua",
+        "farao_opressor",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_01": [
+      {
+        "id": "st-ex01-1",
+        "characterId": "criacao",
+        "time": "Gósen · Séculos após José",
+        "image": "assets/media/ex_01/ex01_escravidao_pitom_post.jpg",
+        "mediaHint": "Canteiro monumental sob sol escaldante no Egito: hebreus carregando tijolos de barro na construção das cidades-celeiro de Pitom e Ramessés enquanto feitores egípcios vigiam sob o olhar frio do novo Faraó.",
+        "ref": "Êx 1.1–14 · ONBV",
+        "caption": "Morreram José e toda aquela geração, e um novo rei que não conhecia José escravizou Israel — mas quanto mais os oprimiam, mais eles se multiplicavam!"
+      },
+      {
+        "id": "st-ex01-2",
+        "characterId": "sifra",
+        "time": "Palácio do Faraó · Temor a Deus",
+        "image": "assets/media/ex_01/ex01_parteiras_coragem_post.jpg",
+        "mediaHint": "Salão egípcio severo: as parteiras Sifrá e Puá (aparência canônica, serenas e destemidas) respondendo com calma e inteligência diante do Faraó da Opressão (aparência canônica) enquanto salvam os recém-nascidos hebreus.",
+        "ref": "Êx 1.15–22 · ONBV",
+        "caption": "O rei ordenou que tirássemos a vida de todo menino hebreu ao nascer. Nós tememos a Deus acima do Faraó — e deixamos os meninos viverem!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_01": [
+      {
+        "id": "post-ex01-multiplicacao-opressao",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Pitom e Ramessés · Trabalho forçado",
+        "ref": "Êx 1.1–14 · ONBV",
+        "badge": "Êxodo 1 · Parte 1/3 · De hóspedes a escravos",
+        "image": "assets/media/ex_01/ex01_escravidao_pitom_post.jpg",
+        "mediaHint": "Cena dramática nas obras de Pitom e Ramessés: famílias israelitas amassando barro e erguendo muralhas sob o sol do Egito, mas mantendo união e esperança apesar da opressão cruel.",
+        "featuredCharacters": [
+          "farao_opressor"
+        ],
+        "likes": 712,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "As setenta pessoas da casa de Jacó multiplicaram-se até encher a terra. Então levantou-se sobre o Egito "
+          },
+          {
+            "type": "term",
+            "key": "novoReiEgito",
+            "value": "um novo rei que não conheceu José"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_opressor",
+            "value": "@farao.opressao"
+          },
+          {
+            "type": "text",
+            "value": ", que impôs escravidão brutal na fabricação de tijolos em Pitom e Ramessés — mas quanto mais os oprimiam, mais o povo crescia!"
+          }
+        ],
+        "verse": {
+          "id": "ex-1-1-14",
+          "ref": "Êxodo 1.1–14",
+          "book": "ex",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.1.NVI"
+        },
+        "contextNote": "O verbo “multiplicar-se” ecoa diretamente a bênção de Deus na Criação (Gn 1.28) e a promessa feita a Abraão: nenhum decreto imperial consegue deter o propósito criador de Deus.",
+        "comments": []
+      },
+      {
+        "id": "post-ex01-parteiras-sifra-pua",
+        "type": "image",
+        "characterId": "sifra",
+        "time": "Palácio Real · Resistência pela vida",
+        "ref": "Êx 1.15–21 · ONBV",
+        "badge": "Diálogo · Parte 2/3 · Temor a Deus acima do rei",
+        "image": "assets/media/ex_01/ex01_parteiras_coragem_post.jpg",
+        "mediaHint": "Sifrá e Puá (aparência canônica) em pé com serenidade diante do trono severo do Faraó da Opressão (aparência canônica), protegendo a vida dos bebês hebreus com sabedoria.",
+        "featuredCharacters": [
+          "sifra",
+          "pua",
+          "farao_opressor"
+        ],
+        "likes": 948,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_opressor",
+            "value": "@farao.opressao"
+          },
+          {
+            "type": "text",
+            "value": " nos ordenou o extermínio secreto dos recém-nascidos, "
+          },
+          {
+            "type": "text",
+            "value": "eu e "
+          },
+          {
+            "type": "mention",
+            "characterId": "pua",
+            "value": "@pua.parteira"
+          },
+          {
+            "type": "text",
+            "value": " "
+          },
+          {
+            "type": "term",
+            "key": "sifraEPua",
+            "value": "tememos a Deus"
+          },
+          {
+            "type": "text",
+            "value": " acima do trono e preservamos os meninos — não deixaríamos a crueldade vencer as nossas mãos!"
+          }
+        ],
+        "verse": {
+          "id": "ex-1-15-21",
+          "ref": "Êxodo 1.15–21",
+          "book": "ex",
+          "chapter": 1,
+          "fromVerse": 15,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.1.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare como o livro de Êxodo destaca mulheres corajosas logo nos dois primeiros capítulos: Sifrá, Puá, a mãe de Moisés, Miriã e a própria filha do Faraó!",
+        "comments": [
+          {
+            "characterId": "farao_opressor",
+            "role": "A ordem cruel e o interrogatório (Êx 1.15–18)",
+            "text": "Eu ordenei claramente que, ao assistirem as mulheres hebreias no parto, matassem todo menino e deixassem viver apenas as meninas! Por que vocês me desobedeceram e deixaram os meninos viverem?!",
+            "replies": [
+              {
+                "characterId": "sifra",
+                "role": "Resposta serena e corajosa (Êx 1.19)",
+                "text": "As mulheres hebreias não são como as egípcias, majestade: elas são cheias de vigor e dão à luz antes mesmo que a parteira consiga chegar!"
+              },
+              {
+                "characterId": "pua",
+                "role": "A recompensa de Deus (Êx 1.20–21)",
+                "text": "Não tememos a fúria do Faraó porque temíamos o Deus vivo. E Deus abençoou o nosso povo, multiplicou-o ainda mais e construiu famílias prósperas para nós duas!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-ex01-decreto-nilo",
+        "type": "image",
+        "characterId": "farao_opressor",
+        "time": "Margens do Nilo · O decreto desesperado",
+        "ref": "Êx 1.22 · ONBV",
+        "badge": "Êxodo 1 · Parte 3/3 · Sombras sobre o Nilo",
+        "image": "assets/media/ex_01/ex01_decreto_nilo_post.jpg",
+        "mediaHint": "Águas escuras e imponentes do rio Nilo ao entardecer com silhuetas de arautos reais proclamando o decreto tirânico enquanto famílias hebreias rezam em silêncio ao longe.",
+        "featuredCharacters": [
+          "farao_opressor"
+        ],
+        "likes": 534,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Já que o plano secreto com as parteiras fracassou, decreto hoje a todo o Egito: “Lancem no rio Nilo todo menino hebreu que nascer!” Nenhum povo estrangeiro ameaçará o meu trono."
+          }
+        ],
+        "verse": {
+          "id": "ex-1-22",
+          "ref": "Êxodo 1.22",
+          "book": "ex",
+          "chapter": 1,
+          "fromVerse": 22,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.1.NVI"
+        },
+        "contextNote": "A ironia soberana da Bíblia: o Faraó deixou viver as meninas achando que elas não representavam ameaça — e foram justamente mulheres que salvaram e criaram Moisés em Êxodo 2!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex01-1",
+      "eraId": "ex_01",
+      "seriesTitle": "Êxodo 1 · A Coragem de Sifrá e Puá",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex01-1",
+      "characterId": "sifra",
+      "videoAsset": "assets/media/ex_01/videos/ex01_parteiras_coragem.mp4",
+      "posterAsset": "assets/media/ex_01/ex01_parteiras_coragem_post.jpg",
+      "mediaHint": "Vídeo animado: contraste entre as muralhas de Pitom sob sol intenso e a serenidade corajosa de Sifrá e Puá defendendo a vida dos bebês hebreus diante do Faraó.",
+      "durationLabel": "0:12",
+      "likes": 870,
+      "caption": "Antes mesmo de Moisés nascer, duas parteiras temeram a Deus acima do Faraó e preservaram a futura geração de Israel.",
+      "subtitle": "“As parteiras, porém, temeram a Deus e deixaram viver os meninos.” — Êx 1.17",
+      "ref": "Êx 1.15–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

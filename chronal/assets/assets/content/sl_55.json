@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo55": {
+      "word": "Entregue todas as suas preocupações ao Senhor",
+      "characterId": "davi",
+      "question": "Para onde você entregou o fardo?",
+      "characterAnswer": "Eu não podia voar para longe como a pomba. Então fiz o que podia: entreguei ao Senhor o peso que eu não aguentava. E ele me segurou.",
+      "appNote": "1 Pe 5.7 ecoa 55.22: 'Deixem com ele todas as suas preocupações e ansiedades'. Muitos associam o amigo traidor a Aitofel (2 Sm 15.12).",
+      "ref": "Sl 55 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_55",
+      "title": "Asas de Pomba",
+      "ref": "Sl 55.1–23",
+      "state": "playable",
+      "description": "Angustiado, Davi deseja ter asas de pomba para fugir. O que mais dói é que o traidor não é um inimigo, mas um amigo íntimo com quem ia ao templo. Mesmo assim, ele entrega o fardo ao Senhor, que nunca deixará o justo cair.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_55": [
+      {
+        "id": "st-sl55-1",
+        "characterId": "davi",
+        "time": "Traído por um Companheiro",
+        "image": "assets/media/sl_55/sl55_salmo_55_post.jpg",
+        "mediaHint": "Uma pomba voando para longe sobre o deserto ao entardecer, enquanto na cidade dois homens que eram amigos se separam.",
+        "ref": "Sl 55.1–23 · ONBV",
+        "caption": "O medo e o tremor tomaram conta de mim. O pavor me envolveu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_55": [
+      {
+        "id": "post-sl55-salmo-55",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Traído por um Companheiro",
+        "ref": "Sl 55.1–23 · ONBV",
+        "badge": "Salmos 55 · Salmo de Davi · O Fardo Entregue",
+        "image": "assets/media/sl_55/sl55_salmo_55_post.jpg",
+        "mediaHint": "Uma pomba voando para longe sobre o deserto ao entardecer, enquanto na cidade dois homens que eram amigos se separam.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 935,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quem dera eu tivesse asas como uma pomba! Voaria para longe. Quem me trai não é um inimigo; é você, meu amigo do peito, com quem eu ia ao templo. "
+          },
+          {
+            "type": "term",
+            "key": "salmo55",
+            "value": "Entregue todas as suas preocupações ao Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". Ele levará o peso."
+          }
+        ],
+        "verse": {
+          "id": "sl-55-1-23",
+          "ref": "Salmos 55.1–23",
+          "book": "sl",
+          "chapter": 55,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.55.NVI"
+        },
+        "contextNote": "Davi ora de tarde, de manhã e ao meio-dia (Sl 55.17).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl55-1",
+      "eraId": "sl_55",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 56",
+      "nextReelId": "reel-sl56-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_55/videos/sl55_salmo_55_reel.mp4",
+      "posterAsset": "assets/media/sl_55/sl55_salmo_55_post.jpg",
+      "mediaHint": "Uma pomba voando para longe sobre o deserto ao entardecer, enquanto na cidade dois homens que eram amigos se separam.",
+      "durationLabel": "0:37",
+      "likes": 1145,
+      "caption": "Eu queria asas de pomba para fugir. Em vez disso, entreguei o meu fardo ao Senhor.",
+      "subtitle": "“Entregue todas as suas preocupações ao Senhor” — Sl 55.22",
+      "ref": "Sl 55.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo17": {
+      "word": "Tome conta de mim como a menina dos seus olhos",
+      "characterId": "davi",
+      "question": "O que é a 'menina dos olhos'?",
+      "characterAnswer": "É a pupila, a parte mais sensível do olho, que a gente protege por instinto. Eu pedi a Deus que me guardasse com esse mesmo cuidado.",
+      "appNote": "A imagem aparece também em Dt 32.10 e Zc 2.8 ('quem faz mal a vocês toca na menina dos olhos do Senhor'). As asas lembram a águia de Dt 32.11.",
+      "ref": "Sl 17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_17",
+      "title": "A Menina dos Olhos",
+      "ref": "Sl 17.1–15",
+      "state": "playable",
+      "description": "Davi apela a Deus como inocente: Deus provou o seu coração à noite e não achou maldade. Cercado por inimigos como leões, ele pede que Deus o guarde como a menina dos olhos e o esconda à sombra das suas asas.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_17": [
+      {
+        "id": "st-sl17-1",
+        "characterId": "davi",
+        "time": "Cercado de Leões",
+        "image": "assets/media/sl_17/sl17_salmo_17_post.jpg",
+        "mediaHint": "Uma grande águia cobrindo com as asas um homem ajoelhado, enquanto leões espreitam ao redor nas rochas.",
+        "ref": "Sl 17.1–15 · ONBV",
+        "caption": "Senhor, ouça o meu clamor. A minha oração não sai de lábios falsos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_17": [
+      {
+        "id": "post-sl17-salmo-17",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Cercado de Leões",
+        "ref": "Sl 17.1–15 · ONBV",
+        "badge": "Salmos 17 · Salmo de Davi · À Sombra das Asas",
+        "image": "assets/media/sl_17/sl17_salmo_17_post.jpg",
+        "mediaHint": "Uma grande águia cobrindo com as asas um homem ajoelhado, enquanto leões espreitam ao redor nas rochas.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor provou o meu coração durante a noite e não achou maldade. Os meus inimigos me cercam como um leão faminto. "
+          },
+          {
+            "type": "term",
+            "key": "salmo17",
+            "value": "Tome conta de mim como a menina dos seus olhos"
+          },
+          {
+            "type": "text",
+            "value": "; proteja-me à sombra das suas asas. Quando eu acordar, ficarei satisfeito ao ver o seu rosto."
+          }
+        ],
+        "verse": {
+          "id": "sl-17-1-15",
+          "ref": "Salmos 17.1–15",
+          "book": "sl",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.17.NVI"
+        },
+        "contextNote": "O título chama o salmo de 'oração de Davi', como os Sl 86 e 142.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl17-1",
+      "eraId": "sl_17",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 18",
+      "nextReelId": "reel-sl18-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_17/videos/sl17_salmo_17_reel.mp4",
+      "posterAsset": "assets/media/sl_17/sl17_salmo_17_post.jpg",
+      "mediaHint": "Uma grande águia cobrindo com as asas um homem ajoelhado, enquanto leões espreitam ao redor nas rochas.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "Pedi a Deus que me guardasse como a menina dos seus olhos.",
+      "subtitle": "“Tome conta de mim como a menina dos seus olhos” — Sl 17.8",
+      "ref": "Sl 17.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

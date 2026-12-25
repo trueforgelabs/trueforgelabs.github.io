@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "romanos13": {
+      "word": "Não devam nada a ninguém, exceto a dívida do amor de uns para com os outros",
+      "characterId": "paulo",
+      "question": "Por que obedecer às autoridades?",
+      "characterAnswer": "Porque eu ensino que nenhum governo existe sem que Deus o permita. Os cristãos não devem viver como rebeldes, mas pagar impostos e honrar quem deve ser honrado.",
+      "appNote": "Os cristãos de Roma viviam sob o governo do imperador; Paulo pede que paguem impostos e tributos (13.6–7).",
+      "ref": "Rm 13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rm_13",
+      "title": "A Dívida do Amor",
+      "ref": "Rm 13.1–14",
+      "state": "playable",
+      "description": "Os cristãos devem obedecer às autoridades, que estão a serviço de Deus, e pagar impostos e respeito. Não devam nada a ninguém, a não ser o amor, porque quem ama cumpre a Lei. A noite está terminando e o dia vem: deixem as obras das trevas e vistam a armadura da luz.",
+      "avatars": [
+        "paulo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rm_13": [
+      {
+        "id": "st-rm13-1",
+        "characterId": "paulo",
+        "time": "Na Cidade do Império",
+        "image": "assets/media/rm_13/rm13_romanos_13_post.jpg",
+        "mediaHint": "Um cobrador de impostos romano numa banca de rua, enquanto um homem simples entrega moedas.",
+        "ref": "Rm 13.1–14 · ONBV",
+        "caption": "Eu escrevo à capital do império."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rm_13": [
+      {
+        "id": "post-rm13-romanos-13",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Na Cidade do Império",
+        "ref": "Rm 13.1–14 · ONBV",
+        "badge": "Romanos 13 · Roma · A Armadura da Luz",
+        "image": "assets/media/rm_13/rm13_romanos_13_post.jpg",
+        "mediaHint": "Um cobrador de impostos romano numa banca de rua, enquanto um homem simples entrega moedas.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu escrevo a quem vive na capital do império. Paguem o que devem, mas lembrem: "
+          },
+          {
+            "type": "term",
+            "key": "romanos13",
+            "value": "Não devam nada a ninguém, exceto a dívida do amor de uns para com os outros"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "rm-13-1-14",
+          "ref": "Romanos 13.1–14",
+          "book": "rm",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ROM.13.NVI"
+        },
+        "contextNote": "13.10: o amor não faz mal ao próximo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rm13-1",
+      "eraId": "rm_13",
+      "seriesTitle": "Romanos · O Culto Vivo",
+      "nextLabel": "Ir para Rm 14",
+      "nextReelId": "reel-rm14-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/rm_13/videos/rm13_romanos_13_reel.mp4",
+      "posterAsset": "assets/media/rm_13/rm13_romanos_13_post.jpg",
+      "mediaHint": "Um cobrador de impostos romano numa banca de rua, enquanto um homem simples entrega moedas.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Eu digo: A noite está quase terminando e o dia logo vem.",
+      "subtitle": "“O amor não faz mal ao próximo” — Rm 13.10",
+      "ref": "Rm 13.1–14 · ONBV",
+      "comments": []
+    }
+  ]
+}

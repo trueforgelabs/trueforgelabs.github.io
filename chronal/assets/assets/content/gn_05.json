@@ -1,0 +1,432 @@
+{
+  "characters": {
+    "enos": {
+      "id": "enos",
+      "name": "Enos",
+      "handle": "@enos",
+      "avatar": "assets/characters/enos/avatar.jpg",
+      "sheetAsset": "assets/characters/enos/sheet.jpg",
+      "status": "905 anos · Gn 5.11",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_05",
+      "bio": "Filho de Sete e neto de Adão. Em seus dias a humanidade começou a invocar publicamente o nome do Senhor.",
+      "lineage": "Filho de Sete · Pai de Cainã (Gn 4.26; 5.6–11)"
+    },
+    "caina": {
+      "id": "caina",
+      "name": "Cainã",
+      "handle": "@caina",
+      "avatar": "assets/characters/caina/avatar.jpg",
+      "sheetAsset": "assets/characters/caina/sheet.jpg",
+      "status": "910 anos · Gn 5.14",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_05",
+      "bio": "Filho de Enos e pai de Maalalel. Quarto na linhagem fiel de Sete entre Adão e Noé.",
+      "lineage": "Filho de Enos · Pai de Maalalel (Gn 5.9–14)"
+    },
+    "maalalel": {
+      "id": "maalalel",
+      "name": "Maalalel",
+      "handle": "@maalalel",
+      "avatar": "assets/characters/maalalel/avatar.jpg",
+      "sheetAsset": "assets/characters/maalalel/sheet.jpg",
+      "status": "895 anos · Gn 5.17",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_05",
+      "bio": "Filho de Cainã e pai de Jarede. Seu nome significa “louvor de Deus”, preservando a fé nas primeiras gerações.",
+      "lineage": "Filho de Cainã · Pai de Jarede (Gn 5.12–17)"
+    },
+    "jarede": {
+      "id": "jarede",
+      "name": "Jarede",
+      "handle": "@jarede",
+      "avatar": "assets/characters/jarede/avatar.jpg",
+      "sheetAsset": "assets/characters/jarede/sheet.jpg",
+      "status": "962 anos · Gn 5.20",
+      "statusType": "memorial",
+      "lifecycle": "memorial",
+      "era": "gn_05",
+      "bio": "Filho de Maalalel e pai de Enoque. Viveu 962 anos, acompanhando o crescimento da linhagem que chegaria até Noé.",
+      "lineage": "Filho de Maalalel · Pai de Enoque (Gn 5.15–20)"
+    },
+    "enoque": {
+      "id": "enoque",
+      "name": "Enoque",
+      "handle": "@enoque",
+      "avatar": "assets/characters/enoque/avatar.jpg",
+      "sheetAsset": "assets/characters/enoque/sheet.jpg",
+      "status": "Levado por Deus · Gn 5.24",
+      "statusType": "past",
+      "lifecycle": "past",
+      "era": "gn_05",
+      "bio": "Sétimo na linhagem de Adão. Andou com Deus durante trezentos anos após o nascimento de Matusalém. Regra especial: não morreu — Deus o tomou para junto de si.",
+      "lineage": "Filho de Jarede · Pai de Matusalém · Bisavô de Noé (Gn 5.18–24)"
+    },
+    "matusalem": {
+      "id": "matusalem",
+      "name": "Matusalém",
+      "handle": "@matusalem",
+      "avatar": "assets/characters/matusalem/avatar.jpg",
+      "diedIn": "gn_06",
+      "sheetAsset": "assets/characters/matusalem/sheet.jpg",
+      "status": "969 anos · Gn 5.27",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_05",
+      "bio": "Filho de Enoque e avô de Noé. O ser humano mais longevo da história — viveu 969 anos, atravessando gerações até o próprio ano do dilúvio.",
+      "lineage": "Filho de Enoque · Pai de Lameque · Avô de Noé (Gn 5.21–27)"
+    },
+    "lameque": {
+      "id": "lameque",
+      "name": "Lameque",
+      "handle": "@lameque.pai",
+      "avatar": "assets/characters/lameque/avatar.jpg",
+      "diedIn": "gn_06",
+      "sheetAsset": "assets/characters/lameque/sheet.jpg",
+      "status": "Pai de Noé · Gn 5.28",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_05",
+      "bio": "Filho de Matusalém na linhagem fiel de Sete. Ao segurar o recém-nascido Noé nos braços, profetizou que ele traria consolo e descanso do trabalho duro sobre a terra.",
+      "lineage": "Filho de Matusalém · Pai de Noé (Gn 5.25–31)"
+    }
+  },
+  "terms": {
+    "andouComDeus": {
+      "word": "andou com Deus",
+      "characterId": "enoque",
+      "question": "O que significou “andar com Deus” por trezentos anos?",
+      "characterAnswer": "Não foi fugir da vida comum — tive filhos, filhas e uma família grande. Foi caminhar lado a lado com o Senhor em cada dia simples, até o instante em que Ele me chamou para perto de vez.",
+      "appNote": "A expressão hebraica \"hithallekh et-ha'Elohim\" descreve intimidade contínua e fiel — a mesma frase só volta a aparecer para Noé (Gn 6.9). No meio do refrão fúnebre “e morreu” repetido oito vezes em Gn 5, Enoque é a grande exceção.",
+      "ref": "Gn 5.22–24 · ONBV"
+    },
+    "nomeNoe": {
+      "word": "Noé",
+      "characterId": "lameque",
+      "question": "Por que Lameque escolheu o nome “Noé” para o filho?",
+      "characterAnswer": "Nossas mãos doem trabalhando o solo endurecido desde o Éden. Ao olhar para esse menino, senti no coração que Deus nos enviava um sinal de consolo e alívio.",
+      "appNote": "Em hebraico, \"Noach\" (descanso) ecoa o verbo \"nacham\" (consolar/aliviar). O nome de Noé conecta diretamente a dor da terra amaldiçoada em Gn 3.17 com a esperança de renovação após o dilúvio.",
+      "ref": "Gn 5.29 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_05",
+      "title": "De Adão a Noé · Enoque",
+      "ref": "Gn 5.1–32",
+      "state": "playable",
+      "description": "Dez gerações atravessam séculos sob o refrão “e morreu” — até Enoque romper a morte andando com Deus e nascer Noé.",
+      "avatars": [
+        "criacao",
+        "sete",
+        "enoque",
+        "matusalem",
+        "lameque"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_05": [
+      {
+        "id": "st-gn05-1",
+        "characterId": "criacao",
+        "time": "Gênesis 5 · Dez gerações",
+        "image": "assets/media/gn_05/gn05_arvore_geracoes_post.jpg",
+        "mediaHint": "Ilustração editorial em estilo pergaminho vivo das dez gerações de Adão a Noé atravessando colinas antigas e gerações de tendas.",
+        "ref": "Gn 5.1–11 · ONBV",
+        "caption": "De Adão a Noé: cada geração nasce, forma famílias, caminha séculos sobre a terra — e sente o peso da mortalidade."
+      },
+      {
+        "id": "st-gn05-2",
+        "characterId": "enoque",
+        "time": "Antes de ser levado · Colina",
+        "image": "assets/media/gn_05/gn05_enoque_ceu_post.jpg",
+        "mediaHint": "Enoque (aparência canônica exata do avatar aprovado: cabelos prateados, manto azul-índigo) caminhando serenamente por uma colina iluminada por nuvens douradas que se abrem suavemente.",
+        "ref": "Gn 5.21–24 · ONBV",
+        "caption": "Há trezentos anos, desde que Matusalém nasceu, meu maior desejo é simplesmente caminhar no passo do Senhor."
+      },
+      {
+        "id": "st-gn05-3",
+        "characterId": "lameque",
+        "time": "Gênesis 5 · Nascimento de Noé",
+        "image": "assets/media/gn_05/gn05_nascimento_noe_post.jpg",
+        "mediaHint": "Lameque segurando o recém-nascido Noé sob a luz quente da manhã enquanto Matusalém sorri ao lado na tenda familiar.",
+        "ref": "Gn 5.28–29 · ONBV",
+        "caption": "Chamar-se-á Noé: este nos trará consolo do cansaço e do trabalho árduo das nossas mãos sobre esta terra."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_05": [
+      {
+        "id": "post-gn05-adao-sete",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 5 · O livro das gerações",
+        "ref": "Gn 5.1–11 · ONBV",
+        "badge": "Gênesis 5 · Parte 1/4 · Ciclo de Adão",
+        "image": "assets/media/gn_05/gn05_arvore_geracoes_post.jpg",
+        "mediaHint": "Cena serena e solene: Adão idoso rodeado por filhos e netos sob uma grande árvore ancestral enquanto a história humana avança para Sete e Enos.",
+        "featuredCharacters": [
+          "adao",
+          "sete"
+        ],
+        "likes": 410,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "As gerações da humanidade avançam levando adiante a semelhança do Criador. De "
+          },
+          {
+            "type": "mention",
+            "characterId": "adao",
+            "value": "@adao"
+          },
+          {
+            "type": "text",
+            "value": " vem "
+          },
+          {
+            "type": "mention",
+            "characterId": "sete",
+            "value": "@sete"
+          },
+          {
+            "type": "text",
+            "value": ", e de Sete vem Enos — até que, aos 930 anos, ecoa pela primeira vez o refrão solene que atravessa toda a linhagem: “e morreu”."
+          }
+        ],
+        "verse": {
+          "id": "gn-5-1-11",
+          "ref": "Gênesis 5.1–11",
+          "book": "gn",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.5.NVI"
+        },
+        "contextNote": "O ritmo repetitivo de Gênesis 5 (“viveu... gerou... e morreu”) não é uma lista seca: é um poema grave que confirma a palavra de Gn 2.17 e prepara o leitor para o choque luminoso quando Enoque quebra esse refrão no versículo 24.",
+        "comments": [
+          {
+            "characterId": "sete",
+            "role": "Memória de Adão",
+            "text": "Nosso pai viveu 930 anos lembrando até o último dia do perfume das árvores do Éden.",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn05-geracoes-meio",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gênesis 5 · Séculos antes do dilúvio",
+        "ref": "Gn 5.12–20 · ONBV",
+        "badge": "Gênesis 5 · Parte 2/4 · Cainã, Maalalel e Jarede",
+        "image": "assets/media/gn_05/gn05_seculos_terra_post.jpg",
+        "mediaHint": "Panorama editorial de aldeias antigas, rebanhos e campos cultivados sob o céu estrelado, retratando séculos de gerações sucessivas antes do dilúvio.",
+        "likes": 334,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Geração após geração, a linha fiel de "
+          },
+          {
+            "type": "mention",
+            "characterId": "sete",
+            "value": "@sete"
+          },
+          {
+            "type": "text",
+            "value": " atravessa séculos: Cainã (910 anos), Maalalel (895 anos) e Jarede (962 anos), pai de "
+          },
+          {
+            "type": "mention",
+            "characterId": "enoque",
+            "value": "@enoque"
+          },
+          {
+            "type": "text",
+            "value": ". A bênção de multiplicar-se continua viva — mas a sombra da morte ainda alcança cada nome."
+          }
+        ],
+        "verse": {
+          "id": "gn-5-12-20",
+          "ref": "Gênesis 5.12–20",
+          "book": "gn",
+          "chapter": 5,
+          "fromVerse": 12,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.5.NVI"
+        },
+        "contextNote": "Na genealogia de Gênesis 5, o número 7 ocupa lugar de honra simbólica: Enoque é o sétimo a partir de Adão — contrastando diretamente com o Lameque violento que também era o sétimo na linhagem de Caim (Gn 4.18–24).",
+        "comments": []
+      },
+      {
+        "id": "post-gn05-enoque",
+        "type": "image",
+        "characterId": "enoque",
+        "time": "Gênesis 5 · Regra especial — Levado por Deus",
+        "ref": "Gn 5.21–24 · ONBV",
+        "badge": "Gênesis 5 · Parte 3/4 · Enoque",
+        "image": "assets/media/gn_05/gn05_enoque_ceu_post.jpg",
+        "mediaHint": "Enoque (aparência canônica exata do avatar aprovado: cabelos grisalhos, manto azul-índigo) em uma colina banhada por luz celestial dourada enquanto nuvens suaves o acolhem no horizonte.",
+        "featuredCharacters": [
+          "enoque",
+          "matusalem"
+        ],
+        "likes": 672,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No meio de uma linhagem marcada pelo refrão “e morreu”, desde o nascimento do meu filho "
+          },
+          {
+            "type": "mention",
+            "characterId": "matusalem",
+            "value": "@matusalem"
+          },
+          {
+            "type": "text",
+            "value": " escolhi "
+          },
+          {
+            "type": "term",
+            "key": "andouComDeus",
+            "value": "andar com Deus"
+          },
+          {
+            "type": "text",
+            "value": " dia após dia por trezentos anos — em comunhão tão próxima que a morte já não tem a última palavra."
+          }
+        ],
+        "verse": {
+          "id": "gn-5-21-24",
+          "ref": "Gênesis 5.21–24",
+          "book": "gn",
+          "chapter": 5,
+          "fromVerse": 21,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.5.NVI"
+        },
+        "contextNote": "Regra especial de ciclo de vida: Enoque (e mais tarde Elias em 2 Rs 2) não morre. Sua história anuncia que a morte não tem a última palavra sobre quem caminha em comunhão com Deus.",
+        "comments": [
+          {
+            "characterId": "matusalem",
+            "role": "Filho",
+            "text": "Meu pai saiu para caminhar com o Senhor como fazia todas as tardes — e simplesmente foi levado para casa.",
+            "replies": [
+              {
+                "characterId": "criacao",
+                "role": "Registro",
+                "text": "No meio de tantas gerações marcadas pelo luto, Enoque caminhou tão perto de Deus que um dia simplesmente não foi mais encontrado — porque o próprio Deus o tomou para si."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn05-matusalem-noe",
+        "type": "image",
+        "characterId": "lameque",
+        "time": "Gênesis 5 · Nasce o consolo",
+        "ref": "Gn 5.25–32 · ONBV",
+        "badge": "Gênesis 5 · Parte 4/4 · Nascimento de Noé",
+        "image": "assets/media/gn_05/gn05_nascimento_noe_post.jpg",
+        "mediaHint": "Cena familiar acolhedora: Lameque segurando o pequeno Noé, com Matusalém ancião sorrindo ao lado sob luz dourada da manhã.",
+        "featuredCharacters": [
+          "lameque",
+          "matusalem"
+        ],
+        "likes": 519,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Sou filho de "
+          },
+          {
+            "type": "mention",
+            "characterId": "matusalem",
+            "value": "@matusalem"
+          },
+          {
+            "type": "text",
+            "value": ", e hoje seguro nos braços meu filho "
+          },
+          {
+            "type": "term",
+            "key": "nomeNoe",
+            "value": "Noé"
+          },
+          {
+            "type": "text",
+            "value": " — confiando que ele nos trará alívio e consolo no trabalho duro desta terra."
+          }
+        ],
+        "verse": {
+          "id": "gn-5-25-32",
+          "ref": "Gênesis 5.25–32",
+          "book": "gn",
+          "chapter": 5,
+          "fromVerse": 25,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.5.NVI"
+        },
+        "contextNote": "Curiosidade cronológica clássica: somando os anos de Gênesis 5, o ano da morte de Matusalém (aos 969 anos) coincide exatamente com o ano em que as águas do dilúvio chegaram em Gênesis 7 — mostrando a longa paciência de Deus antes do juízo.",
+        "comments": [
+          {
+            "characterId": "matusalem",
+            "role": "969 anos de espera (Gn 5.25–27)",
+            "text": "Vi gerações inteiras nascerem e partirem ao longo de quase um milênio. Meu filho Lameque carrega no coração a mesma sede de justiça que meu pai Enoque tinha.",
+            "replies": []
+          },
+          {
+            "characterId": "lameque",
+            "role": "A profecia sobre Noé (Gn 5.28–32)",
+            "text": "Quando segurei meu filho nos braços, dei a ele o nome de Noé — crendo que ele nos consolará do trabalho penoso das nossas mãos nesta terra cansada. Mais tarde, o próprio Noé tornou-se pai de Sem, Cam e Jafé.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn05-1",
+      "eraId": "gn_05",
+      "seriesTitle": "Gerações · Parte 1/2 — Enoque Andou com Deus",
+      "nextLabel": "Parte 2/2 — O Nascimento de Noé",
+      "nextReelId": "reel-gn05-2",
+      "characterId": "enoque",
+      "videoAsset": "assets/media/gn_05/videos/gn05_enoque_andou.mp4",
+      "posterAsset": "assets/media/gn_05/gn05_enoque_ceu_post.jpg",
+      "mediaHint": "Vídeo animado: Enoque (aparência canônica) caminhando serenamente por uma colina enquanto nuvens douradas se abrem no céu ao entardecer.",
+      "durationLabel": "0:12",
+      "likes": 598,
+      "caption": "Em meio a gerações marcadas pelo luto, caminhei em intimidade com Deus por trezentos anos — até que Ele me chamou para perto de si.",
+      "subtitle": "“Enoque andou com Deus e já não foi mais encontrado, pois Deus o levou.” — Gn 5.24",
+      "ref": "Gn 5.21–24 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn05-2",
+      "eraId": "gn_05",
+      "seriesTitle": "Gerações · Parte 2/2 — Consolo e Esperança",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn05-1",
+      "characterId": "lameque",
+      "videoAsset": "assets/media/gn_05/videos/gn05_nascimento_noe.mp4",
+      "posterAsset": "assets/media/gn_05/gn05_nascimento_noe_post.jpg",
+      "mediaHint": "Vídeo animado: o amanhecer sobre a tenda de Lameque ao segurar o pequeno Noé, abrindo a transição para a era da Arca.",
+      "durationLabel": "0:12",
+      "likes": 462,
+      "caption": "Da décima geração nasce Noé — o nome que significa consolo e descanso, preparando o cenário do dilúvio.",
+      "subtitle": "“Lameque deu-lhe o nome de Noé: este nos trará consolo do trabalho penoso.” — Gn 5.29",
+      "ref": "Gn 5.25–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

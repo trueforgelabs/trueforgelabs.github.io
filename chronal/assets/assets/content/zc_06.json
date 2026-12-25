@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "zacarias6": {
+      "word": "Ele será ao mesmo tempo Rei e Sacerdote",
+      "characterId": "zacarias_profeta",
+      "question": "Por que coroar um sacerdote?",
+      "characterAnswer": "Porque em Israel os reis vinham de Judá e os sacerdotes de Levi. Eu anunciei alguém que juntaria as duas coisas. A coroa em Josué era um sinal do que ainda viria.",
+      "appNote": "Hebreus apresenta Jesus como rei e sacerdote ao mesmo tempo, segundo a ordem de Melquisedeque (Hb 7.1–3; Sl 110.4). A coroa ficou no templo como lembrança (6.14).",
+      "ref": "Zc 6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "zc_06",
+      "title": "Rei e Sacerdote",
+      "ref": "Zc 6.1–15",
+      "state": "playable",
+      "description": "Zacarias vê quatro carros de guerra saindo entre dois montes de bronze, puxados por cavalos de cores diferentes: são os quatro espíritos do céu que percorrem a terra. Depois, Deus manda fazer uma coroa com a prata e o ouro trazidos pelos exilados e colocá-la na cabeça do sumo sacerdote Josué. Ele anuncia o homem chamado Renovo, que vai construir o templo e ser ao mesmo tempo rei e sacerdote.",
+      "avatars": [
+        "zacarias_profeta",
+        "jesua"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "zc_06": [
+      {
+        "id": "st-zc06-1",
+        "characterId": "zacarias_profeta",
+        "time": "A Coroa do Sacerdote",
+        "image": "assets/media/zc_06/zc06_zacarias_6_post.jpg",
+        "mediaHint": "Quatro carros de guerra saindo entre dois montes de bronze ao amanhecer, e numa casa de Jerusalém uma coroa de prata e ouro sendo posta na cabeça do sumo sacerdote.",
+        "ref": "Zc 6.1–15 · ONBV",
+        "caption": "Eu coloquei a coroa na cabeça do sumo sacerdote."
+      }
+    ]
+  },
+  "postsByEra": {
+    "zc_06": [
+      {
+        "id": "post-zc06-zacarias-6",
+        "type": "image",
+        "characterId": "zacarias_profeta",
+        "time": "A Coroa do Sacerdote",
+        "ref": "Zc 6.1–15 · ONBV",
+        "badge": "Zacarias 6 · Jerusalém · O Renovo",
+        "image": "assets/media/zc_06/zc06_zacarias_6_post.jpg",
+        "mediaHint": "Quatro carros de guerra saindo entre dois montes de bronze ao amanhecer, e numa casa de Jerusalém uma coroa de prata e ouro sendo posta na cabeça do sumo sacerdote.",
+        "featuredCharacters": [
+          "zacarias_profeta"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus mandou fazer uma coroa e pôr na cabeça de Josué. Eu anunciei o homem chamado Renovo: "
+          },
+          {
+            "type": "term",
+            "key": "zacarias6",
+            "value": "Ele será ao mesmo tempo Rei e Sacerdote"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "zc-06-1-15",
+          "ref": "Zacarias 6.1–15",
+          "book": "zc",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ZEC.6.NVI"
+        },
+        "contextNote": "Os quatro carros (6.1–8) fecham as oito visões, como os cavalos abriram a primeira.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-zc06-1",
+      "eraId": "zc_06",
+      "seriesTitle": "Zacarias · As Visões da Noite",
+      "nextLabel": "Ir para Zc 7",
+      "nextReelId": "reel-zc07-1",
+      "characterId": "zacarias_profeta",
+      "videoAsset": "assets/media/zc_06/videos/zc06_zacarias_6_reel.mp4",
+      "posterAsset": "assets/media/zc_06/zc06_zacarias_6_post.jpg",
+      "mediaHint": "Quatro carros de guerra saindo entre dois montes de bronze ao amanhecer, e numa casa de Jerusalém uma coroa de prata e ouro sendo posta na cabeça do sumo sacerdote.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Eu anunciei: ele será rei e sacerdote ao mesmo tempo.",
+      "subtitle": "“Ele será ao mesmo tempo Rei e Sacerdote” — Zc 6.13",
+      "ref": "Zc 6.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

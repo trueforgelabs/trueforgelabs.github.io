@@ -1,0 +1,140 @@
+{
+  "characters": {},
+  "terms": {
+    "icabode": {
+      "word": "Icabode",
+      "characterId": "criacao",
+      "question": "O que significa o nome Icabode?",
+      "characterAnswer": "Significa 'sem glória' ou 'onde está a glória?'. Morrendo, a mãe repetiu: acabou a glória de Israel, porque a arca de Deus foi tomada. Ela lamentou mais a arca do que o marido e o sogro.",
+      "appNote": "Israel tratou a arca como amuleto de guerra, como se Deus pudesse ser manipulado. Eli tinha 98 anos e julgou Israel por quarenta anos (1 Sm 4.15, 18).",
+      "ref": "1 Sm 4.21–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_04",
+      "title": "Icabode: A Glória se Foi",
+      "ref": "1 Sm 4.1–22",
+      "state": "playable",
+      "description": "Derrotado pelos filisteus em Ebenézer, Israel leva a arca ao campo de batalha. A arca é capturada, Hofni e Fineias morrem, Eli cai da cadeira ao ouvir a notícia, e a nora de Eli dá à luz Icabode antes de morrer.",
+      "avatars": [
+        "eli",
+        "hofni_fineias",
+        "fineias_eli",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_04": [
+      {
+        "id": "st-1sm04-1",
+        "characterId": "hofni_fineias",
+        "time": "Portão de Siló · Notícia de Ebenézer",
+        "image": "assets/media/1sm_04/1sm04_arca_capturada_post.jpg",
+        "mediaHint": "Um mensageiro benjamita com a roupa rasgada e terra na cabeça chegando correndo ao portão de Siló, onde o idoso Eli, cego, está sentado numa cadeira à beira do caminho.",
+        "ref": "1 Sm 4.1–22 · ONBV",
+        "caption": "Levamos a arca da aliança para o acampamento, e o grito do nosso exército fez a terra tremer. Os filisteus tiveram medo — mas lutaram com mais força ainda."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_04": [
+      {
+        "id": "post-1sm04-arca-capturada",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Portão de Siló · Notícia de Ebenézer",
+        "ref": "1 Sm 4.1–22 · ONBV",
+        "badge": "1 Samuel 4 · Ebenézer · A Arca Capturada",
+        "image": "assets/media/1sm_04/1sm04_arca_capturada_post.jpg",
+        "mediaHint": "Um mensageiro benjamita com a roupa rasgada e terra na cabeça chegando correndo ao portão de Siló, onde o idoso Eli, cego, está sentado numa cadeira à beira do caminho.",
+        "featuredCharacters": [
+          "eli",
+          "hofni_fineias",
+          "fineias_eli"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um benjamita correu do campo de batalha até Siló: Israel fugiu, "
+          },
+          {
+            "type": "mention",
+            "characterId": "hofni_fineias",
+            "value": "@hofni.silo"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "fineias_eli",
+            "value": "@fineias.silo"
+          },
+          {
+            "type": "text",
+            "value": " morreram e a arca de Deus foi tomada! Quando ouviu falar da arca, "
+          },
+          {
+            "type": "mention",
+            "characterId": "eli",
+            "value": "@eli.silo"
+          },
+          {
+            "type": "text",
+            "value": " caiu da cadeira para trás e morreu. A nora dele, ao dar à luz, chamou o menino de "
+          },
+          {
+            "type": "term",
+            "key": "icabode",
+            "value": "Icabode"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1sm-04-1-22",
+          "ref": "1 Samuel 4.1–22",
+          "book": "1sm",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.4.NVI"
+        },
+        "contextNote": "Jeremias usará Siló como advertência: o lugar onde Deus fez habitar o seu nome foi abandonado por causa da maldade de Israel (Jr 7.12).",
+        "comments": [
+          {
+            "characterId": "fineias_eli",
+            "role": "Sacerdote de Siló",
+            "text": "Achamos que, com a arca ao nosso lado, ninguém poderia nos vencer."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm04-1",
+      "eraId": "1sm_04",
+      "seriesTitle": "1 Samuel · A Arca entre os Filisteus",
+      "nextLabel": "Ir para 1 Sm 5",
+      "nextReelId": "reel-1sm05-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1sm_04/videos/1sm04_arca_capturada_reel.mp4",
+      "posterAsset": "assets/media/1sm_04/1sm04_arca_capturada_post.jpg",
+      "mediaHint": "Um mensageiro benjamita com a roupa rasgada e terra na cabeça chegando correndo ao portão de Siló, onde o idoso Eli, cego, está sentado numa cadeira à beira do caminho.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "A arca foi tomada. Acabou a glória de Israel.",
+      "subtitle": "“Chamem o menino de Icabode, pois acabou a glória de Israel” — 1 Sm 4.21",
+      "ref": "1 Sm 4.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

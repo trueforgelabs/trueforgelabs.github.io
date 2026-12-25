@@ -1,0 +1,119 @@
+{
+  "characters": {
+    "mica": {
+      "id": "mica",
+      "name": "Mica",
+      "handle": "@mica.efraim",
+      "avatar": "assets/characters/mica/avatar.jpg",
+      "sheetAsset": "assets/characters/mica/sheet.jpg",
+      "status": "Dono de um santuário particular",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_17",
+      "bio": "Morador da região montanhosa de Efraim. Devolvi à minha mãe a prata que eu tinha tirado dela, montei em casa um santuário com éfode e ídolos e contratei um jovem levita de Belém como meu sacerdote.",
+      "lineage": "Montanhas de Efraim"
+    }
+  },
+  "terms": {
+    "cadaUmFazia": {
+      "word": "cada um fazia o que achava certo",
+      "characterId": "mica",
+      "question": "Você não percebeu que fazer imagens contrariava os mandamentos?",
+      "characterAnswer": "Eu chamava tudo de culto ao Senhor! Minha mãe dedicou a prata a Ele, e eu achei que um levita em casa garantiria a bênção. Não havia rei para nos corrigir, e cada um de nós decidia o que era certo do seu próprio jeito.",
+      "appNote": "O refrão 'naquele tempo não havia rei em Israel' (Jz 17.6; 18.1; 19.1; 21.25) estrutura os apêndices do livro (Jz 17–21), mostrando a decadência religiosa e moral.",
+      "ref": "Jz 17.6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_17",
+      "title": "Os Ídolos de Mica",
+      "ref": "Jz 17.1–13",
+      "state": "playable",
+      "description": "Mica devolve à mãe a prata que havia furtado; com parte dela, ela manda fazer uma imagem esculpida e outra de metal. Mica monta um santuário em casa, com éfode e ídolos, e contrata um jovem levita de Belém como sacerdote particular.",
+      "avatars": [
+        "mica",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_17": [
+      {
+        "id": "st-jz17-1",
+        "characterId": "mica",
+        "time": "Casa de Mica · Montanhas de Efraim",
+        "image": "assets/media/jz_17/jz17_idolos_mica_post.jpg",
+        "mediaHint": "Mica orgulhoso diante de um pequeno santuário doméstico com uma imagem de prata, um éfode e ídolos do lar, enquanto um jovem levita de Belém observa da porta.",
+        "ref": "Jz 17.1–13 · ONBV",
+        "caption": "Devolvi a prata que tinha tirado da minha mãe, e ela me abençoou em nome do Senhor. Com uma parte, ela mandou fazer uma imagem — e agora a minha casa tem santuário próprio!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_17": [
+      {
+        "id": "post-jz17-idolos-mica",
+        "type": "image",
+        "characterId": "mica",
+        "time": "Casa de Mica · Montanhas de Efraim",
+        "ref": "Jz 17.1–13 · ONBV",
+        "badge": "Juízes 17 · Santuário Particular · Sacerdote Contratado",
+        "image": "assets/media/jz_17/jz17_idolos_mica_post.jpg",
+        "mediaHint": "Mica orgulhoso diante de um pequeno santuário doméstico com uma imagem de prata, um éfode e ídolos do lar, enquanto um jovem levita de Belém observa da porta.",
+        "featuredCharacters": [
+          "mica"
+        ],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Primeiro consagrei um dos meus filhos como sacerdote. Mas hoje passou por aqui um jovem levita de Belém procurando onde morar, e eu o contratei: dez moedas de prata por ano, roupas e comida. Agora sei que o Senhor vai me fazer bem, porque tenho um levita! Afinal, "
+          },
+          {
+            "type": "term",
+            "key": "cadaUmFazia",
+            "value": "cada um fazia o que achava certo"
+          }
+        ],
+        "verse": {
+          "id": "jz-17-1-13",
+          "ref": "Juízes 17.1–13",
+          "book": "jz",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.17.NVI"
+        },
+        "contextNote": "Mica ('quem é como o Senhor?') carrega um nome que contradiz suas práticas: ele mistura a devoção ao Senhor com imagens proibidas em Êx 20.4.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "O jovem levita concordou em morar com Mica e tornou-se como um dos seus filhos. Mica o consagrou, e ele passou a ser o sacerdote da sua casa."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz17-1",
+      "eraId": "jz_17",
+      "seriesTitle": "Tempo dos Juízes · Quando Não Havia Rei",
+      "nextLabel": "Ir para Jz 18",
+      "nextReelId": "reel-jz18-1",
+      "characterId": "mica",
+      "videoAsset": "assets/media/jz_17/videos/jz17_idolos_mica_reel.mp4",
+      "posterAsset": "assets/media/jz_17/jz17_idolos_mica_post.jpg",
+      "mediaHint": "Mica orgulhoso diante de um pequeno santuário doméstico com uma imagem de prata, um éfode e ídolos do lar, enquanto um jovem levita de Belém observa da porta.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "Montei um santuário em casa, contratei um sacerdote e tive certeza de que tudo estava bem.",
+      "subtitle": "“cada um fazia o que queria, agindo de acordo com o que achava certo” — Jz 17.6",
+      "ref": "Jz 17.1–13 · ONBV",
+      "comments": []
+    }
+  ]
+}

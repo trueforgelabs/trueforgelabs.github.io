@@ -1,0 +1,123 @@
+{
+  "characters": {},
+  "terms": {
+    "tendaEmSilo": {
+      "word": "armou ali a Tenda do Encontro",
+      "characterId": "josue",
+      "question": "Por que transferir a Tenda do Encontro de Gilgal para Siló neste momento?",
+      "characterAnswer": "Porque a terra já estava sob nosso domínio e precisávamos de um centro de adoração acessível a todas as tribos! Aqui em Siló, diante do Senhor, faremos o sorteio justo das sete tribos restantes — começando por Benjamim!",
+      "appNote": "Siló tornou-se o centro religioso de Israel por mais de três séculos (todo o período dos Juízes até 1 Samuel 4).",
+      "ref": "Js 18.1–10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_18",
+      "title": "O Tabernáculo em Siló e Benjamim",
+      "ref": "Js 18.1–28",
+      "state": "playable",
+      "description": "Toda a assembleia se reúne em Siló e arma ali a Tenda do Encontro. Josué repreende as sete tribos que ainda não tomaram posse, envia levantadores para mapear a terra e sorteia a herança de Benjamim.",
+      "avatars": [
+        "josue",
+        "eleazar",
+        "nova_geracao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_18": [
+      {
+        "id": "st-js18-1",
+        "characterId": "josue",
+        "time": "Siló · Centro de Canaã",
+        "image": "assets/media/js_18/js18_silo_tabernaculo_post.jpg",
+        "mediaHint": "O Tabernáculo erguido em uma colina tranquila de Siló cercado pelas tendas das tribos reunidas, enquanto homens partem com pergaminhos para mapear o restante de Canaã.",
+        "ref": "Js 18.1–28 · ONBV",
+        "caption": "Armamos hoje a Tenda do Encontro aqui em Siló — no coração da terra! Mas precisei sacudir as sete tribos que ainda estavam paradas: até quando vocês vão adiar tomar posse da terra que o Deus dos seus pais já entregou?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_18": [
+      {
+        "id": "post-js18-silo-tabernaculo",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Siló · Centro de Canaã",
+        "ref": "Js 18.1–28 · ONBV",
+        "badge": "Josué 18 · Tenda em Siló · Herança de Benjamim",
+        "image": "assets/media/js_18/js18_silo_tabernaculo_post.jpg",
+        "mediaHint": "O Tabernáculo erguido em uma colina tranquila de Siló cercado pelas tendas das tribos reunidas, enquanto homens partem com pergaminhos para mapear o restante de Canaã.",
+        "featuredCharacters": [
+          "josue",
+          "eleazar",
+          "nova_geracao"
+        ],
+        "likes": 1126,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Toda a congregação se reuniu hoje em Siló e "
+          },
+          {
+            "type": "term",
+            "key": "tendaEmSilo",
+            "value": "armou ali a Tenda do Encontro"
+          },
+          {
+            "type": "text",
+            "value": "! Enviei três homens de cada tribo restante para mapear a terra em sete partes e, diante do Senhor, já sorteamos a herança de Benjamim junto a "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "js-18-1-28",
+          "ref": "Josué 18.1–28",
+          "book": "js",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.18.NVI"
+        },
+        "contextNote": "A pergunta de Josué ('Até quando vocês serão negligentes para entrar e tomar posse da terra?', Js 18.3) chama o povo da passividade para a posse concreta das promessas.",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Tribos reunidas em Siló",
+            "text": "Ver a Tenda do Encontro firmada em Siló, no coração de Canaã, dá a sensação de que finalmente chegamos em casa!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js18-1",
+      "eraId": "js_18",
+      "seriesTitle": "Herança em Canaã · Siló",
+      "nextLabel": "Ir para Js 19",
+      "nextReelId": "reel-js19-1",
+      "characterId": "josue",
+      "videoAsset": "assets/media/js_18/videos/js18_silo_tabernaculo_reel.mp4",
+      "posterAsset": "assets/media/js_18/js18_silo_tabernaculo_post.jpg",
+      "mediaHint": "O Tabernáculo erguido em uma colina tranquila de Siló cercado pelas tendas das tribos reunidas, enquanto homens partem com pergaminhos para mapear o restante de Canaã.",
+      "durationLabel": "0:32",
+      "likes": 1122,
+      "caption": "A Tenda do Encontro está de pé em Siló! Até quando vamos esperar para tomar posse do que o Senhor já nos entregou?",
+      "subtitle": "“Toda a assembleia de Israel se reuniu em Siló e armou ali a Tenda do Encontro.” — Js 18.1",
+      "ref": "Js 18.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

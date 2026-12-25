@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "gamaliel": {
+      "id": "gamaliel",
+      "name": "Gamaliel, mestre da lei",
+      "handle": "@gamaliel.mestre",
+      "avatar": "assets/characters/gamaliel/avatar.jpg",
+      "sheetAsset": "assets/characters/gamaliel/sheet.jpg",
+      "status": "Cuidado para não lutar contra Deus",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_05",
+      "bio": "Fariseu e mestre da lei, muito estimado entre o povo e membro do Sinédrio. Aconselhei o conselho a deixar os apóstolos em paz. Saulo de Tarso aprendeu as leis aos meus pés.",
+      "lineage": "Fariseu · Sinédrio"
+    }
+  },
+  "terms": {
+    "atos5": {
+      "word": "deixem estes homens em paz e soltem-nos",
+      "characterId": "gamaliel",
+      "question": "Gamaliel acreditava nos apóstolos?",
+      "characterAnswer": "Eu não disse que acreditava. Eu lembrei de Teudas e de Judas da Galileia, que surgiram e desapareceram. Se aquilo fosse só humano, acabaria sozinho. Se fosse de Deus, ninguém poderia impedir, e eu não queria lutar contra Deus.",
+      "appNote": "Gamaliel foi o mestre com quem Paulo estudou em Jerusalém (22.3).",
+      "ref": "At 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_05",
+      "title": "Se É de Deus",
+      "ref": "At 5.1–42",
+      "state": "playable",
+      "description": "Ananias e Safira vendem uma propriedade, guardam parte do dinheiro e mentem; os dois caem mortos. Muitos sinais acontecem, e doentes são postos nas ruas para que a sombra de Pedro os cubra. Os apóstolos são presos, um anjo os solta, e eles voltam a ensinar no templo. No Sinédrio, Pedro diz: devemos primeiro obedecer a Deus. O fariseu Gamaliel aconselha deixá-los: se a obra for humana, se desfará; se for de Deus, ninguém poderá impedi-la. Açoitados, eles saem alegres.",
+      "avatars": [
+        "gamaliel",
+        "pedro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_05": [
+      {
+        "id": "st-at05-1",
+        "characterId": "gamaliel",
+        "time": "No Sinédrio",
+        "image": "assets/media/at_05/at05_atos_5_post.jpg",
+        "mediaHint": "Um velho mestre da lei de pé no meio do conselho, levantando a mão para acalmar sacerdotes furiosos.",
+        "ref": "At 5.1–42 · ONBV",
+        "caption": "Eu pedi calma ao Sinédrio."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_05": [
+      {
+        "id": "post-at05-atos-5",
+        "type": "image",
+        "characterId": "gamaliel",
+        "time": "No Sinédrio",
+        "ref": "At 5.1–42 · ONBV",
+        "badge": "Atos 5 · Sinédrio · O Conselho de Gamaliel",
+        "image": "assets/media/at_05/at05_atos_5_post.jpg",
+        "mediaHint": "Um velho mestre da lei de pé no meio do conselho, levantando a mão para acalmar sacerdotes furiosos.",
+        "featuredCharacters": [
+          "gamaliel"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu era fariseu, mestre da lei, estimado pelo povo. Os sacerdotes queriam matar aqueles homens. Eu me levantei e disse: "
+          },
+          {
+            "type": "term",
+            "key": "atos5",
+            "value": "deixem estes homens em paz e soltem-nos"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "at-05-1-42",
+          "ref": "Atos 5.1–42",
+          "book": "at",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 42,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.5.NVI"
+        },
+        "contextNote": "Os apóstolos saíram alegres por terem sido humilhados por amor ao nome do Senhor Jesus Cristo (5.41).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at05-1",
+      "eraId": "at_05",
+      "seriesTitle": "Atos · Testemunhas em Jerusalém",
+      "nextLabel": "Ir para At 6",
+      "nextReelId": "reel-at06-1",
+      "characterId": "gamaliel",
+      "videoAsset": "assets/media/at_05/videos/at05_atos_5_reel.mp4",
+      "posterAsset": "assets/media/at_05/at05_atos_5_post.jpg",
+      "mediaHint": "Um velho mestre da lei de pé no meio do conselho, levantando a mão para acalmar sacerdotes furiosos.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu disse: não é bom acabar lutando contra Deus.",
+      "subtitle": "“Devemos primeiro obedecer a Deus, e depois aos homens” — At 5.29",
+      "ref": "At 5.1–42 · ONBV",
+      "comments": []
+    }
+  ]
+}

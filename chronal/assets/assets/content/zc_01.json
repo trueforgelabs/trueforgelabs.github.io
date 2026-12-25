@@ -1,0 +1,142 @@
+{
+  "characters": {
+    "zacarias_profeta": {
+      "id": "zacarias_profeta",
+      "name": "Zacarias",
+      "handle": "@zacarias.filho.de.baraquias",
+      "avatar": "assets/characters/zacarias_profeta/avatar.jpg",
+      "sheetAsset": "assets/characters/zacarias_profeta/sheet.jpg",
+      "status": "Não pela força, mas pelo Espírito",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "zc_01",
+      "bio": "Filho de Baraquias e neto de Ido, sacerdote e profeta em Jerusalém depois do exílio. Junto com Ageu, animei o povo a reconstruir o templo. Recebi visões numa só noite e anunciei o rei humilde montado num jumento.",
+      "lineage": "Filho de Baraquias · Neto de Ido"
+    },
+    "baraquias": {
+      "id": "baraquias",
+      "name": "Baraquias",
+      "handle": "@baraquias.juda",
+      "avatar": "assets/characters/baraquias/avatar.jpg",
+      "sheetAsset": "assets/characters/baraquias/sheet.jpg",
+      "status": "Pai do profeta Zacarias · Zc 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "zc_01",
+      "bio": "Filho de Ido e pai do profeta Zacarias, que encorajou o povo na reconstrução do templo em Jerusalém.",
+      "lineage": "Filho de Ido · Pai do profeta Zacarias (Zc 1.1, 7)"
+    },
+    "ido_profeta": {
+      "id": "ido_profeta",
+      "name": "Ido",
+      "handle": "@ido.sacerdote",
+      "avatar": "assets/characters/ido_profeta/avatar.jpg",
+      "sheetAsset": "assets/characters/ido_profeta/sheet.jpg",
+      "status": "Avô do profeta Zacarias · Zc 1; Ne 12",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "zc_01",
+      "bio": "Sacerdote que voltou do exílio com Zorobabel, pai de Baraquias e avô do profeta Zacarias.",
+      "lineage": "Pai de Baraquias · Avô do profeta Zacarias (Zc 1.1; Ed 5.1; Ne 12.4, 16)"
+    }
+  },
+  "terms": {
+    "zacarias1": {
+      "word": "Voltem para mim, e eu me voltarei para vocês",
+      "characterId": "zacarias_profeta",
+      "question": "Por que lembrar os pais?",
+      "characterAnswer": "Porque eles não ouviram os profetas e foram para o exílio. Eu queria que aquela geração aprendesse com a história. Deus ainda estava pronto para voltar para eles.",
+      "appNote": "Zacarias começou a profetizar dois meses depois de Ageu, em 520 a.C. (Ag 1.1; Ed 5.1). As oito visões de 1.7–6.8 aconteceram numa só noite.",
+      "ref": "Zc 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "zc_01",
+      "title": "Voltem para Mim",
+      "ref": "Zc 1.1–21",
+      "state": "playable",
+      "description": "No segundo ano de Dario, Zacarias chama o povo: não sejam como os seus pais, que não ouviram os profetas; voltem para mim, e eu me voltarei para vocês. Numa noite, ele vê um cavaleiro num cavalo vermelho entre as murtas, que relata que a terra está em paz. O Senhor promete voltar para Jerusalém com misericórdia. Depois aparecem quatro chifres, que espalharam o povo, e quatro ferreiros, que vêm derrubá-los.",
+      "avatars": [
+        "zacarias_profeta"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "zc_01": [
+      {
+        "id": "st-zc01-1",
+        "characterId": "zacarias_profeta",
+        "time": "Numa Noite em Jerusalém",
+        "image": "assets/media/zc_01/zc01_zacarias_1_post.jpg",
+        "mediaHint": "Um cavaleiro num cavalo vermelho parado entre murtas num vale escuro, com outros cavalos vermelhos, malhados e brancos atrás dele.",
+        "ref": "Zc 1.1–21 · ONBV",
+        "caption": "Eu vi um cavaleiro entre as murtas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "zc_01": [
+      {
+        "id": "post-zc01-zacarias-1",
+        "type": "image",
+        "characterId": "zacarias_profeta",
+        "time": "Numa Noite em Jerusalém",
+        "ref": "Zc 1.1–21 · ONBV",
+        "badge": "Zacarias 1 · Jerusalém · A Primeira Visão",
+        "image": "assets/media/zc_01/zc01_zacarias_1_post.jpg",
+        "mediaHint": "Um cavaleiro num cavalo vermelho parado entre murtas num vale escuro, com outros cavalos vermelhos, malhados e brancos atrás dele.",
+        "featuredCharacters": [
+          "zacarias_profeta"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes das visões, Deus me deu um recado simples para o povo: "
+          },
+          {
+            "type": "term",
+            "key": "zacarias1",
+            "value": "Voltem para mim, e eu me voltarei para vocês"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "zc-01-1-21",
+          "ref": "Zacarias 1.1–21",
+          "book": "zc",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ZEC.1.NVI"
+        },
+        "contextNote": "Os quatro chifres representam as nações que espalharam Judá, Israel e Jerusalém (1.19).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-zc01-1",
+      "eraId": "zc_01",
+      "seriesTitle": "Zacarias · As Visões da Noite",
+      "nextLabel": "Ir para Zc 2",
+      "nextReelId": "reel-zc02-1",
+      "characterId": "zacarias_profeta",
+      "videoAsset": "assets/media/zc_01/videos/zc01_zacarias_1_reel.mp4",
+      "posterAsset": "assets/media/zc_01/zc01_zacarias_1_post.jpg",
+      "mediaHint": "Um cavaleiro num cavalo vermelho parado entre murtas num vale escuro, com outros cavalos vermelhos, malhados e brancos atrás dele.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu ouvi: voltem para Deus, e ele vai voltar para vocês.",
+      "subtitle": "“Voltem para mim, e eu me voltarei para vocês” — Zc 1.3",
+      "ref": "Zc 1.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

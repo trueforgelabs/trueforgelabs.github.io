@@ -1,0 +1,123 @@
+{
+  "characters": {},
+  "terms": {
+    "paesDaPresenca": {
+      "word": "dos pães da presença",
+      "characterId": "criacao",
+      "question": "Por que os porteiros e os pães aparecem na lista dos que voltaram?",
+      "characterAnswer": "Porque o povo voltou para reconstruir mais do que casas. Voltar significava restaurar o serviço a Deus: as portas guardadas, os utensílios contados e os pães preparados como antes.",
+      "appNote": "Os pães da presença eram renovados a cada sábado (Lv 24.5–9; 1 Cr 9.32). A lista paralela dos que se estabeleceram em Jerusalém está em Ne 11.",
+      "ref": "1 Cr 9.17–32 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_09",
+      "title": "Os Primeiros a Voltar",
+      "ref": "1 Cr 9.1–44",
+      "state": "playable",
+      "description": "Todo Israel estava registrado por famílias, e Judá foi levado para a Babilônia por sua infidelidade. Os primeiros a voltar se estabelecem em Jerusalém: famílias de Judá, Benjamim, Efraim e Manassés, sacerdotes, levitas e porteiros. Os porteiros guardam as entradas como no tempo de Davi e Samuel. A família de Saul é listada outra vez.",
+      "avatars": [
+        "samuel",
+        "davi",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_09": [
+      {
+        "id": "st-1cr09-1",
+        "characterId": "criacao",
+        "time": "Portas de Jerusalém · Volta do Exílio",
+        "image": "assets/media/1cr_09/1cr09_os_que_voltaram_post.jpg",
+        "mediaHint": "Porteiros levitas abrindo as portas do templo de Jerusalém ao amanhecer, enquanto famílias que voltaram do exílio chegam pela estrada com bagagens e crianças.",
+        "ref": "1 Cr 9.1–44 · ONBV",
+        "caption": "O povo de Judá tinha sido levado para a Babilônia. Agora, algumas famílias voltavam para morar nas suas cidades."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_09": [
+      {
+        "id": "post-1cr09-os-que-voltaram",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Portas de Jerusalém · Volta do Exílio",
+        "ref": "1 Cr 9.1–44 · ONBV",
+        "badge": "1 Crônicas 9 · Jerusalém · De Volta para Casa",
+        "image": "assets/media/1cr_09/1cr09_os_que_voltaram_post.jpg",
+        "mediaHint": "Porteiros levitas abrindo as portas do templo de Jerusalém ao amanhecer, enquanto famílias que voltaram do exílio chegam pela estrada com bagagens e crianças.",
+        "featuredCharacters": [
+          "samuel",
+          "davi"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os primeiros a voltar foram famílias do povo, sacerdotes, levitas e servidores do templo. Duzentos e doze porteiros guardavam as entradas, escolhidos por "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " e pelo profeta "
+          },
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": " porque mereciam confiança. Alguns levitas cuidavam "
+          },
+          {
+            "type": "term",
+            "key": "paesDaPresenca",
+            "value": "dos pães da presença"
+          },
+          {
+            "type": "text",
+            "value": " todo sábado."
+          }
+        ],
+        "verse": {
+          "id": "1cr-09-1-44",
+          "ref": "1 Crônicas 9.1–44",
+          "book": "1cr",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 44,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.9.NVI"
+        },
+        "contextNote": "O capítulo une o passado e o presente: o povo que voltou continua o serviço organizado por Davi e Samuel (1 Cr 9.22).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr09-1",
+      "eraId": "1cr_09",
+      "seriesTitle": "1 Crônicas · As Genealogias",
+      "nextLabel": "Ir para 1 Cr 10",
+      "nextReelId": "reel-1cr10-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/1cr_09/videos/1cr09_os_que_voltaram_reel.mp4",
+      "posterAsset": "assets/media/1cr_09/1cr09_os_que_voltaram_post.jpg",
+      "mediaHint": "Porteiros levitas abrindo as portas do templo de Jerusalém ao amanhecer, enquanto famílias que voltaram do exílio chegam pela estrada com bagagens e crianças.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "As famílias voltaram, e os porteiros abriram de novo as portas da casa do Senhor.",
+      "subtitle": "“Os primeiros a voltarem a morar” — 1 Cr 9.2",
+      "ref": "1 Cr 9.1–44 · ONBV",
+      "comments": []
+    }
+  ]
+}

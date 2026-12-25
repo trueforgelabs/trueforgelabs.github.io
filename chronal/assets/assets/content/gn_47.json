@@ -1,0 +1,250 @@
+{
+  "characters": {},
+  "terms": {
+    "jacoAbencoaFarao": {
+      "word": "Jacó abençoou o faraó",
+      "characterId": "jaco",
+      "question": "Qual o impacto de um pastor idoso abençoar o poderoso Faraó do Egito?",
+      "characterAnswer": "Sempre o maior abençoa o menor! Entrei no palácio sem coroa nem exército, apenas um peregrino de 130 anos; ainda assim, ao entrar e ao sair, derramei a bênção do Deus de Abraão sobre o rei do Egito!",
+      "appNote": "A cena de Gn 47.7–10 cumpre visivelmente Gn 12.3 (“em ti serão abençoadas todas as famílias da terra”): mesmo o trono do maior império da época se curva para receber a bênção de Israel!",
+      "ref": "Gn 47.7–10 · ONBV"
+    },
+    "juramentoCanaa": {
+      "word": "“Não me sepultes no Egito”",
+      "characterId": "jaco",
+      "question": "Por que Jacó fez José jurar que levaria seu corpo de volta a Canaã?",
+      "characterAnswer": "O Egito foi nosso refúgio na fome, e sou muito grato por Gósen — mas o Egito nunca será a nossa pátria definitiva! Pedir para ser sepultado com Abraão, Sara, Isaque, Rebeca e Lia em Macpela é o meu último ato de fé na terra que Deus prometeu.",
+      "appNote": "Esse juramento em Gn 47.29–31 garante que a família nunca se esqueça de que seu futuro pertence à Terra Prometida — tema que José repetirá com seus próprios ossos no fim de Gn 50!",
+      "ref": "Gn 47.27–31 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_47",
+      "title": "Jacó Abençoa o Faraó · Vida em Gósen",
+      "ref": "Gn 47.1–31",
+      "state": "playable",
+      "description": "O peregrino de 130 anos abençoa o Faraó do Egito, Israel floresce nas pastagens de Gósen enquanto José sustenta o país na fome, e Jacó sela seu juramento sobre Canaã.",
+      "avatars": [
+        "jaco",
+        "farao",
+        "jose"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_47": [
+      {
+        "id": "st-gn47-1",
+        "characterId": "farao",
+        "time": "Palácio Real · Bênção do patriarca",
+        "image": "assets/media/gn_47/gn47_jaco_farao_post.jpg",
+        "mediaHint": "Salão monumental do trono egípcio: o idoso Jacó (aparência canônica, apoiado no cajado com dignidade serena) erguendo a mão para abençoar o Faraó (aparência canônica) enquanto José observa sorrindo com profundo respeito.",
+        "ref": "Gn 47.1–12 · ONBV",
+        "caption": "José me apresentou seu pai de cento e trinta anos. O patriarca hebreu abençoou o meu trono ao entrar e ao sair — e dei à sua família a melhor terra de Gósen."
+      },
+      {
+        "id": "st-gn47-2",
+        "characterId": "jaco",
+        "time": "Gósen · 17 anos finais em paz",
+        "image": "assets/media/gn_47/gn47_juramento_jaco_post.jpg",
+        "mediaHint": "Tenda tranquila em Gósen ao pôr do sol: Jacó muito idoso (aparência canônica, 147 anos) recebendo o juramento solene de José (aparência canônica) de sepultá-lo junto aos pais em Canaã, e curvando-se em adoração sobre a cabeceira da cama.",
+        "ref": "Gn 47.27–31 · ONBV",
+        "caption": "Vivi dezessete anos serenos ao lado de José em Gósen. Agora que meus dias se aproximam do fim, ele jurou levar meus ossos de volta para Macpela."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_47": [
+      {
+        "id": "post-gn47-jaco-diante-farao",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Palácio do Faraó · 130 anos de peregrinação",
+        "ref": "Gn 47.1–12 · ONBV",
+        "badge": "Diálogo · Parte 1/3 · O peregrino e o rei",
+        "image": "assets/media/gn_47/gn47_jaco_farao_post.jpg",
+        "mediaHint": "Salão do trono do Egito inundado por luz dourada: Jacó idoso (aparência canônica) abençoando com majestade espiritual o Faraó (aparência canônica) na presença de José.",
+        "featuredCharacters": [
+          "jaco",
+          "farao",
+          "jose"
+        ],
+        "likes": 912,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": ""
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " me conduziu à presença do "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao",
+            "value": "@farao.egito"
+          },
+          {
+            "type": "text",
+            "value": ". O rei nos concedeu o melhor da região de Ramessés, em Gósen — e duas vezes "
+          },
+          {
+            "type": "term",
+            "key": "jacoAbencoaFarao",
+            "value": "abençoei o faraó"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-47-1-12",
+          "ref": "Gênesis 47.1–12",
+          "book": "gn",
+          "chapter": 47,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.47.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Embora Jacó chame seus 130 anos de “difíceis”, nos capítulos seguintes ele reconhece o “Deus que tem sido o meu pastor desde o dia em que nasci até hoje” (Gn 48.15).",
+        "comments": [
+          {
+            "characterId": "farao",
+            "role": "Boas-vindas generosas (Gn 47.5–8)",
+            "text": "A terra do Egito está aberta diante de você, José! Instale seu pai e seus irmãos no melhor lugar — na terra de Gósen! E diga-me, venerável pai de José: quantos anos o senhor já viveu?",
+            "replies": [
+              {
+                "characterId": "jaco",
+                "role": "O testemunho de um peregrino (Gn 47.9)",
+                "text": "Os anos da minha peregrinação são cento e trinta. Poucos e difíceis foram os dias da minha vida, e ainda não chegaram aos anos dos meus pais em suas peregrinações."
+              },
+              {
+                "characterId": "jaco",
+                "role": "Bênção sobre o trono (Gn 47.7, 10)",
+                "text": "Abençoei o faraó ao entrar e voltei a abençoá-lo ao sair. E José sustentou a mim, aos meus irmãos e a toda a nossa casa com pão abundante na terra de Gósen."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn47-gestao-fome",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Egito · “Tu nos salvaste a vida!”",
+        "ref": "Gn 47.13–26 · ONBV",
+        "badge": "Gênesis 47 · Parte 2/3 · Semente para o futuro",
+        "image": "assets/media/gn_47/gn47_sementes_egito_post.jpg",
+        "mediaHint": "Campos junto ao Nilo voltando a florescer no fim da fome: José (aparência canônica) distribuindo sacos de sementes de trigo a agricultores egípcios agradecidos sob o céu claro.",
+        "featuredCharacters": [
+          "jose",
+          "farao"
+        ],
+        "likes": 642,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando a fome severa esgotou toda a prata do Egito e de Canaã, administrei com fidelidade os recursos do "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao",
+            "value": "@farao.egito"
+          },
+          {
+            "type": "text",
+            "value": " para que nenhuma família morresse de inanição — e no último ano entreguei sementes para voltarem a plantar, deixando quatro quintos de toda colheita para o sustento do povo! Eles responderam gratos: “Tu nos salvaste a vida!”"
+          }
+        ],
+        "verse": {
+          "id": "gn-47-13-26",
+          "ref": "Gênesis 47.13–26",
+          "book": "gn",
+          "chapter": 47,
+          "fromVerse": 13,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.47.NVI"
+        },
+        "contextNote": "Enquanto o povo egípcio sobreviveu graças à administração sábia de José, o texto destaca logo a seguir que os israelitas prosperaram e multiplicaram-se muito em Gósen (v. 27).",
+        "comments": []
+      },
+      {
+        "id": "post-gn47-juramento-macpela",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Gósen · 147 anos · Olhar para Canaã",
+        "ref": "Gn 47.27–31 · ONBV",
+        "badge": "Gênesis 47 · Parte 3/3 · Fé até o último fôlego",
+        "image": "assets/media/gn_47/gn47_juramento_jaco_post.jpg",
+        "mediaHint": "Interior sereno iluminado por luz dourada de entardecer em Gósen: Jacó idoso (aparência canônica) segurando a mão de José (aparência canônica) no juramento solene de sepultá-lo em Canaã, e curvando-se em adoração ao Senhor.",
+        "featuredCharacters": [
+          "jaco",
+          "jose"
+        ],
+        "likes": 815,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus me concedeu dezessete anos preciosos de paz ao lado de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " aqui no Egito — exatamente o mesmo tempo que o criei na infância em Canaã! Agora, aos 147 anos, pedi a ele com juramento: "
+          },
+          {
+            "type": "term",
+            "key": "juramentoCanaa",
+            "value": "“Não me sepultes no Egito”"
+          },
+          {
+            "type": "text",
+            "value": ". Quando José jurou, inclinei-me sobre a cabeceira da cama em adoração a Deus."
+          }
+        ],
+        "verse": {
+          "id": "gn-47-27-31",
+          "ref": "Gênesis 47.27–31",
+          "book": "gn",
+          "chapter": 47,
+          "fromVerse": 27,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.47.NVI"
+        },
+        "contextNote": "Que simetria tocante na vida de Jacó: ele criou José por 17 anos em Canaã antes de perdê-lo (Gn 37.2), e Deus devolveu exatamente 17 anos de convivência com José no Egito no fim da vida (Gn 47.28)!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn47-1",
+      "eraId": "gn_47",
+      "seriesTitle": "Gósen · O Peregrino que Abençoou o Faraó",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-gn47-1",
+      "characterId": "jaco",
+      "videoAsset": "assets/media/gn_47/videos/gn47_jaco_farao.mp4",
+      "posterAsset": "assets/media/gn_47/gn47_jaco_farao_post.jpg",
+      "mediaHint": "Vídeo animado: o idoso Jacó abençoando o Faraó no salão real egípcio sob raios dourados, cumprindo a vocação de Abraão de abençoar as nações.",
+      "durationLabel": "0:12",
+      "likes": 850,
+      "caption": "Sem coroa nem exército, o patriarca de 130 anos abençoa o trono do Faraó e guarda os olhos voltados para Canaã.",
+      "subtitle": "“E Jacó abençoou o faraó.” — Gn 47.7",
+      "ref": "Gn 47.7–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

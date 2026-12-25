@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "justicaEDireito": {
+      "word": "administrei justiça e direito para todos",
+      "characterId": "davi",
+      "question": "Por que o registro lembra a justiça junto com as vitórias?",
+      "characterAnswer": "Porque vencer guerras não basta para um rei. O Senhor me deu vitórias para que eu governasse o povo com justiça. A força serve ao direito, não o contrário.",
+      "appNote": "Relato paralelo em 2 Sm 8. O bronze tomado de Hadadezer foi usado por Salomão para o tanque, as colunas e os utensílios do templo (1 Cr 18.8).",
+      "ref": "1 Cr 18.13–14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_18",
+      "title": "O Senhor Dava Vitória a Davi",
+      "ref": "1 Cr 18.1–17",
+      "state": "playable",
+      "description": "Davi derrota os filisteus, os moabitas, Hadadezer de Zobá e os sírios de Damasco, e põe guarnições em Edom. Ele consagra ao Senhor o ouro, a prata e o bronze tomados das nações. Davi reina sobre todo Israel com justiça, e seus oficiais são listados.",
+      "avatars": [
+        "davi",
+        "joabe"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_18": [
+      {
+        "id": "st-1cr18-1",
+        "characterId": "davi",
+        "time": "Fronteiras do Reino · Campanhas de Davi",
+        "image": "assets/media/1cr_18/1cr18_vitorias_de_davi_post.jpg",
+        "mediaHint": "Davi recebendo escudos de ouro e grandes peças de bronze trazidos das guerras, enquanto escribas registram tudo para ser consagrado ao Senhor.",
+        "ref": "1 Cr 18.1–17 · ONBV",
+        "caption": "Venci os filisteus e tomei Gate. Os moabitas se tornaram meus servos e me pagavam tributo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_18": [
+      {
+        "id": "post-1cr18-vitorias-de-davi",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Fronteiras do Reino · Campanhas de Davi",
+        "ref": "1 Cr 18.1–17 · ONBV",
+        "badge": "1 Crônicas 18 · Israel · Justiça e Vitória",
+        "image": "assets/media/1cr_18/1cr18_vitorias_de_davi_post.jpg",
+        "mediaHint": "Davi recebendo escudos de ouro e grandes peças de bronze trazidos das guerras, enquanto escribas registram tudo para ser consagrado ao Senhor.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Onde quer que eu fosse, o Senhor me dava vitória. Consagrei ao Senhor o ouro, a prata e o bronze tomados das nações; muito do bronze serviria um dia para o templo. Reinei sobre todo Israel e "
+          },
+          {
+            "type": "term",
+            "key": "justicaEDireito",
+            "value": "administrei justiça e direito para todos"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1cr-18-1-17",
+          "ref": "1 Crônicas 18.1–17",
+          "book": "1cr",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.18.NVI"
+        },
+        "contextNote": "Joabe comanda o exército, Josafá registra a história do povo, e Zadoque e Abimeleque são os principais sacerdotes (1 Cr 18.15–17).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr18-1",
+      "eraId": "1cr_18",
+      "seriesTitle": "1 Crônicas · O Reino de Davi",
+      "nextLabel": "Ir para 1 Cr 19",
+      "nextReelId": "reel-1cr19-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1cr_18/videos/1cr18_vitorias_de_davi_reel.mp4",
+      "posterAsset": "assets/media/1cr_18/1cr18_vitorias_de_davi_post.jpg",
+      "mediaHint": "Davi recebendo escudos de ouro e grandes peças de bronze trazidos das guerras, enquanto escribas registram tudo para ser consagrado ao Senhor.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "O Senhor me dava vitória, e eu governava com justiça.",
+      "subtitle": "“administrou justiça e direito para todos” — 1 Cr 18.14",
+      "ref": "1 Cr 18.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

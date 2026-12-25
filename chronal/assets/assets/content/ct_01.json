@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "sulamita": {
+      "id": "sulamita",
+      "name": "A Sulamita",
+      "handle": "@a.sulamita",
+      "avatar": "assets/characters/sulamita/avatar.jpg",
+      "sheetAsset": "assets/characters/sulamita/sheet.jpg",
+      "status": "Eu sou do meu amado, e ele é meu",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ct_01",
+      "bio": "Moça do campo, de pele queimada pelo sol porque os meus irmãos me puseram para cuidar das vinhas. Encontrei aquele a quem o meu coração ama e não o deixei ir embora. Aprendi que o amor é forte como a morte.",
+      "lineage": "Moça do campo · Noiva do rei"
+    }
+  },
+  "terms": {
+    "canticos1": {
+      "word": "o seu amor é mais doce que o vinho",
+      "characterId": "sulamita",
+      "question": "Por que comparar o amor ao vinho?",
+      "characterAnswer": "Porque o vinho era a alegria das festas em Israel. Eu queria dizer que estar perto dele me alegra mais do que qualquer festa.",
+      "appNote": "O título hebraico Shir haShirim, 'Cântico dos Cânticos', é uma forma de dizer 'o cântico mais belo'. 1 Rs 4.32 diz que Salomão compôs 1.005 cânticos. Quedar era uma tribo do deserto de tendas escuras de pelo de cabra.",
+      "ref": "Ct 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ct_01",
+      "title": "Mais Doce que o Vinho",
+      "ref": "Ct 1.1–17",
+      "state": "playable",
+      "description": "A canção mais bonita de todas, ligada ao rei Salomão, começa com a voz de uma moça apaixonada. Ela é morena, queimada do sol, porque os irmãos a puseram para cuidar das vinhas. Ela procura o amado pastor ao meio-dia, e os dois trocam elogios: os olhos dela são como pombas, e ele é como um ramo de flores de En-Gedi.",
+      "avatars": [
+        "sulamita",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ct_01": [
+      {
+        "id": "st-ct01-1",
+        "characterId": "sulamita",
+        "time": "Nas Vinhas ao Meio-Dia",
+        "image": "assets/media/ct_01/ct01_canticos_1_post.jpg",
+        "mediaHint": "Uma jovem morena com um lenço na cabeça entre as videiras sob o sol forte, olhando para um pastor que conduz o rebanho na colina.",
+        "ref": "Ct 1.1–17 · ONBV",
+        "caption": "Eu sou morena, mas sou bonita. O sol queimou a minha pele nas vinhas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ct_01": [
+      {
+        "id": "post-ct01-canticos-1",
+        "type": "image",
+        "characterId": "sulamita",
+        "time": "Nas Vinhas ao Meio-Dia",
+        "ref": "Ct 1.1–17 · ONBV",
+        "badge": "Cânticos 1 · Jerusalém · A Canção Mais Bonita",
+        "image": "assets/media/ct_01/ct01_canticos_1_post.jpg",
+        "mediaHint": "Uma jovem morena com um lenço na cabeça entre as videiras sob o sol forte, olhando para um pastor que conduz o rebanho na colina.",
+        "featuredCharacters": [
+          "sulamita"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os meus irmãos me puseram para cuidar das vinhas, e o sol queimou a minha pele. Mas ele me olhou, e eu disse: "
+          },
+          {
+            "type": "term",
+            "key": "canticos1",
+            "value": "o seu amor é mais doce que o vinho"
+          },
+          {
+            "type": "text",
+            "value": ". Diga-me, você a quem eu amo, onde as suas ovelhas descansam ao meio-dia?"
+          }
+        ],
+        "verse": {
+          "id": "ct-01-1-17",
+          "ref": "Cânticos 1.1–17",
+          "book": "ct",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/SNG.1.NVI"
+        },
+        "contextNote": "Na tradição judaica, Cânticos é lido na Páscoa. Muitos cristãos o leem também como figura do amor de Cristo pela Igreja (Ef 5.25–32).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ct01-1",
+      "eraId": "ct_01",
+      "seriesTitle": "Cânticos · Primeiro Amor",
+      "nextLabel": "Ir para Ct 2",
+      "nextReelId": "reel-ct02-1",
+      "characterId": "sulamita",
+      "videoAsset": "assets/media/ct_01/videos/ct01_canticos_1_reel.mp4",
+      "posterAsset": "assets/media/ct_01/ct01_canticos_1_post.jpg",
+      "mediaHint": "Uma jovem morena com um lenço na cabeça entre as videiras sob o sol forte, olhando para um pastor que conduz o rebanho na colina.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu digo: o seu amor é mais doce que o vinho.",
+      "subtitle": "“o seu amor é mais doce que o vinho” — Ct 1.2",
+      "ref": "Ct 1.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

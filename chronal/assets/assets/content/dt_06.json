@@ -1,0 +1,162 @@
+{
+  "characters": {},
+  "terms": {
+    "shemaIsrael": {
+      "word": "Ouve, ó Israel: o Senhor, nosso Deus, é o único Senhor",
+      "characterId": "moises",
+      "question": "Por que você pediu que essas palavras fossem repetidas em casa, no caminho, ao deitar e ao levantar?",
+      "characterAnswer": "Porque a fé não foi feita para ficar presa só nos dias de festa! Se o amor a Deus não respirar na mesa do pão, nas conversas andando pela estrada e na última conversa antes de dormir, a fartura das casas cheias e das vinhas de Canaã pode fazer o nosso coração adormecer e esquecer quem nos libertou!",
+      "appNote": "O Shemá (Dt 6.4–9) tornou-se a confissão diária central do judaísmo e foi citado por Jesus como o 'primeiro e maior de todos os mandamentos' (Mc 12.29–30).",
+      "ref": "Dt 6.4–9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_06",
+      "title": "Shemá Israel: Amarás de Todo o Coração",
+      "ref": "Dt 6.1–25",
+      "state": "playable",
+      "description": "O coração espiritual da fé de Israel: o Shemá ('Ouve, ó Israel!'), amar a Deus de todo o coração, alma e forças, transmitir a fé no cotidiano da casa e responder às perguntas dos filhos sobre a libertação.",
+      "avatars": [
+        "moises",
+        "nova_geracao",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_06": [
+      {
+        "id": "st-dt06-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Shemá Israel",
+        "image": "assets/media/dt_06/dt06_shema_israel_post.jpg",
+        "mediaHint": "Luz dourada intensa banhando Moisés com a mão sobre o peito enquanto pais e mães abraçam seus filhos nas campinas de Moabe ouvindo a proclamação do Shemá.",
+        "ref": "Dt 6.1–25 · ONBV",
+        "caption": "Ouve, ó Israel: o Senhor, nosso Deus, é o único Senhor! Amarás o Senhor, teu Deus, de todo o teu coração, de toda a tua alma e de todas as tuas forças!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_06": [
+      {
+        "id": "post-dt06-shema",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · O Grande Mandamento",
+        "ref": "Dt 6.1–25 · ONBV",
+        "badge": "Deuteronômio 6 · Parte 1/2 · Shemá Israel",
+        "image": "assets/media/dt_06/dt06_shema_israel_post.jpg",
+        "mediaHint": "Moisés proclamando solenemente o Shemá diante de gerações reunidas — avós, pais e crianças — com luz cálida atravessando a poeira dourada do vale.",
+        "featuredCharacters": [
+          "moises",
+          "nova_geracao",
+          "anciaos_israel"
+        ],
+        "likes": 1142,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Gravem estas palavras primeiro no próprio coração antes de ensiná-las a qualquer pessoa: "
+          },
+          {
+            "type": "term",
+            "key": "shemaIsrael",
+            "value": "Ouve, ó Israel: o Senhor, nosso Deus, é o único Senhor"
+          },
+          {
+            "type": "text",
+            "value": "! Amarás o Senhor, teu Deus, de todo o teu coração, de toda a tua alma e de todas as tuas forças. Falem delas com seus filhos sentados em casa, andando pelo caminho, ao deitar e ao levantar — atem-nas como sinal nas mãos, na testa e nos umbrais das suas portas!"
+          }
+        ],
+        "verse": {
+          "id": "dt-06-1-15",
+          "ref": "Deuteronômio 6.1–15",
+          "book": "dt",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.6.NVI"
+        },
+        "contextNote": "Dt 6.4–9 une devoção interior ('no teu coração'), formação familiar cotidiana e gratidão vigilante diante da prosperidade futura.",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Herdeiros da Promessa",
+            "text": "Quando erguermos nossas primeiras casas além do Jordão, estas serão as primeiras palavras gravadas nas nossas portas!",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-dt06-pergunta-filho",
+        "type": "image",
+        "characterId": "nova_geracao",
+        "time": "Tendas em Moabe · Memória Viva",
+        "ref": "Dt 6.1–25 · ONBV",
+        "badge": "Deuteronômio 6 · Parte 2/2 · Quando Teu Filho Perguntar",
+        "image": "assets/media/dt_06/dt06_ensino_filhos_post.jpg",
+        "mediaHint": "Cena íntima ao entardecer diante de uma tenda em Moabe: um pai e uma mãe israelitas sentados com seus filhos pequenos contando, à luz da fogueira, a história da saída do Egito.",
+        "featuredCharacters": [
+          "nova_geracao",
+          "moises"
+        ],
+        "likes": 968,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Amanhã, quando nossos filhos olharem para a nossa casa e perguntarem: 'Por que guardamos estes testemunhos e estatutos?', já sabemos exatamente como responder, como "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " nos ensinou: 'Éramos escravos de Faraó no Egito, mas o Senhor nos tirou de lá com mão poderosa — e nos deu estes mandamentos para o nosso bem e para nos preservar vivos como hoje!'"
+          }
+        ],
+        "verse": {
+          "id": "dt-06-16-25",
+          "ref": "Deuteronômio 6.16–25",
+          "book": "dt",
+          "chapter": 6,
+          "fromVerse": 16,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.6.NVI"
+        },
+        "contextNote": "Na pedagogia bíblica de Dt 6.20–25, a curiosidade das crianças é acolhida com narrativa de libertação ('éramos escravos e Deus nos libertou'), nunca com imposição fria.",
+        "comments": [
+          {
+            "characterId": "moises",
+            "role": "Líder de Israel",
+            "text": "A fé sobrevive de geração em geração não pelo medo, mas quando cada pai e cada mãe sabe contar com brilho nos olhos o que Deus fez!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt06-1",
+      "eraId": "dt_06",
+      "seriesTitle": "Shemá Israel · De Todo o Coração",
+      "nextLabel": "Ir para Dt 7",
+      "nextReelId": "reel-dt07-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_06/videos/dt06_shema_reel.mp4",
+      "posterAsset": "assets/media/dt_06/dt06_shema_israel_post.jpg",
+      "mediaHint": "Sequência luminosa mostrando Moisés proclamando o Shemá e cenas de famílias israelitas caminhando juntas ao amanhecer e conversando com os filhos à beira da fogueira.",
+      "durationLabel": "0:38",
+      "likes": 1120,
+      "caption": "Ouve, ó Israel: o Senhor, nosso Deus, é o único Senhor! Que esse amor respire dentro de cada casa e passe de pais para filhos!",
+      "subtitle": "“Amarás o Senhor, teu Deus, de todo o teu coração, alma e forças.” — Dt 6.5",
+      "ref": "Dt 6.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

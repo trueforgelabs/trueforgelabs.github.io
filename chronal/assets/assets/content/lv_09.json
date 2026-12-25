@@ -1,0 +1,168 @@
+{
+  "characters": {},
+  "terms": {
+    "fogoDoCeu": {
+      "word": "saiu fogo da presença do Senhor e consumiu o holocausto",
+      "characterId": "arao",
+      "question": "Qual o significado de o fogo acender o altar diretamente da presença de Deus no oitavo dia?",
+      "characterAnswer": "Foi a assinatura visível de Deus aprovando o Tabernáculo e aceitando Israel! Depois que ofereci os sacrifícios primeiro por mim mesmo e depois pelo povo, abençoei a nação ao lado de Moisés — e no instante seguinte a Glória do Senhor apareceu diante de todos e o fogo celeste acendeu o altar! O povo inteiro gritou de alegria e caiu de rosto em terra!",
+      "appNote": "Aquele mesmo fogo aceso por Deus em Levítico 9.24 é o fogo que os sacerdotes deviam manter continuamente aceso sem jamais deixar apagar (Lv 6.13)!",
+      "ref": "Lv 9.22–24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_09",
+      "title": "O Oitavo Dia · A Glória e o Fogo do Céu",
+      "ref": "Lv 9.1–24",
+      "state": "playable",
+      "description": "No oitavo dia Arão inaugura o serviço no altar, abençoa Israel junto a Moisés — e a Glória do Senhor aparece diante de toda a nação enviando fogo vivo que acende o altar!",
+      "avatars": [
+        "arao",
+        "moises",
+        "eleazar",
+        "itamar",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_09": [
+      {
+        "id": "st-lv09-1",
+        "characterId": "arao",
+        "time": "Oitavo dia · Primeiro culto oficial",
+        "image": "assets/media/lv_09/lv09_fogo_do_ceu_post.jpg",
+        "mediaHint": "Cena épica e luminosa no Átrio do Tabernáculo: um feixe majestoso de fogo dourado descendo diretamente da Glória do Senhor sobre o Altar de Bronze, consumindo o holocausto enquanto Moisés, Arão e milhares de israelitas gritam de alegria e caem em adoração.",
+        "ref": "Lv 9.1–24 · ONBV",
+        "caption": "No oitavo dia, ergui as mãos para abençoar o povo — e então a Glória do Senhor apareceu a todo o Israel e o fogo de Deus desceu e acendeu o altar!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_09": [
+      {
+        "id": "post-lv09-primeiro-servico-arao",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Oitavo dia · Humildade do Sumo Sacerdote",
+        "ref": "Lv 9.1–21 · ONBV",
+        "badge": "Levítico 9 · Parte 1/2 · Primeiro culto no altar",
+        "image": "assets/media/lv_09/lv09_primeiro_culto_post.jpg",
+        "mediaHint": "Arão (aparência canônica, com as vestes esplêndidas do Sumo Sacerdote) servindo solenemente no Altar de Bronze auxiliado por seus filhos diante de toda a comunidade reunida.",
+        "featuredCharacters": [
+          "arao",
+          "moises",
+          "eleazar",
+          "itamar"
+        ],
+        "likes": 782,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No oitavo dia "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " anunciou: “Hoje o Senhor aparecerá a vocês!” Antes de oferecer qualquer sacrifício pelo povo, precisei oferecer um bezerro pelo MEU próprio pecado — lembrando sempre que o sumo sacerdote também precisa da graça de Deus! Depois apresentei as ofertas de toda a nação."
+          }
+        ],
+        "verse": {
+          "id": "lv-9-1-21",
+          "ref": "Levítico 9.1–21",
+          "book": "lv",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.9.NVI"
+        },
+        "contextNote": "Repare na ironia curadora da graça em Lv 9.2: o primeiro sacrifício que Arão oferece pelo próprio pecado é justamente um bezerro — curando publicamente a ferida do Bezerro de Ouro de Êxodo 32!",
+        "comments": []
+      },
+      {
+        "id": "post-lv09-gloria-fogo-altar",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Tabernáculo · Aprovação do céu",
+        "ref": "Lv 9.22–24 · ONBV",
+        "badge": "Levítico 9 · Parte 2/2 · Fogo da Presença",
+        "image": "assets/media/lv_09/lv09_fogo_do_ceu_post.jpg",
+        "mediaHint": "Explosão de luz celeste dourada sobre o Tabernáculo: fogo descendo diretamente da nuvem de glória sobre o Altar de Bronze diante de Moisés e Arão com braços erguidos e toda a congregação prostrada em júbilo.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 1240,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Então "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " ergueu as mãos e abençoou o povo; entrou com "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " na Tenda do Encontro e ao saírem voltaram a abençoar Israel! Naquele instante a Glória do Senhor apareceu a todo o povo, "
+          },
+          {
+            "type": "term",
+            "key": "fogoDoCeu",
+            "value": "saiu fogo da presença do Senhor e consumiu o holocausto"
+          },
+          {
+            "type": "text",
+            "value": " — e toda a multidão gritou de alegria e caiu com o rosto em terra adorando!"
+          }
+        ],
+        "verse": {
+          "id": "lv-9-22-24",
+          "ref": "Levítico 9.22–24",
+          "book": "lv",
+          "chapter": 9,
+          "fromVerse": 22,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.9.NVI"
+        },
+        "contextNote": "O oitavo dia (v. 1) aponta para além dos sete dias da velha criação — um dia de alegria transbordante e comunhão plena! Mas logo no versículo seguinte (Lv 10.1), um contraste chocante mostra quanto essa santidade exige profundo temor!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv09-1",
+      "eraId": "lv_09",
+      "seriesTitle": "O Oitavo Dia · Fogo da Presença no Altar",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv09-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/lv_09/videos/lv09_fogo_do_ceu.mp4",
+      "posterAsset": "assets/media/lv_09/lv09_fogo_do_ceu_post.jpg",
+      "mediaHint": "Vídeo animado épico: a Glória do Senhor resplandecendo sobre o Tabernáculo e um feixe de fogo vivo acendendo o Altar de Bronze enquanto toda a nação grita em júbilo e adoração.",
+      "durationLabel": "0:12",
+      "likes": 1180,
+      "caption": "No oitavo dia, a Glória do Senhor aparece diante de Israel e o fogo do céu acende o altar sob gritos de alegria!",
+      "subtitle": "“Saiu fogo da presença do Senhor e consumiu o holocausto.” — Lv 9.24",
+      "ref": "Lv 9.22–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

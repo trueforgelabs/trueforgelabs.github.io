@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "flechaDaVitoria": {
+      "word": "a flecha da vitória do Senhor",
+      "characterId": "eliseu",
+      "question": "Por que você ficou irado porque o rei bateu só três vezes?",
+      "characterAnswer": "Porque o Senhor estava oferecendo uma vitória completa, e o rei se contentou com pouco. A falta de zelo dele limitou o que receberia. Quem pede pouco a Deus recebe pouco.",
+      "appNote": "Mesmo depois da morte, Eliseu é sinal de vida: um morto que toca seus ossos ressuscita (2 Rs 13.21). Hazael oprime Israel, mas o Senhor tem compaixão por causa da aliança com Abraão, Isaque e Jacó (13.22–23).",
+      "ref": "2 Rs 13.14–19 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_13",
+      "title": "A Flecha da Vitória e os Ossos de Eliseu",
+      "ref": "2 Rs 13.1–25",
+      "state": "playable",
+      "description": "Jeoacaz e Jeoás reinam em Israel sob a pressão da Síria. Eliseu, doente, manda o rei Jeoás atirar uma flecha pela janela, a flecha da vitória do Senhor, e bater as flechas no chão. O rei bate só três vezes. Eliseu morre e é sepultado. Um morto jogado em seu túmulo toca os ossos de Eliseu e volta à vida. Jeoás vence a Síria três vezes.",
+      "avatars": [
+        "eliseu",
+        "hazael"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_13": [
+      {
+        "id": "st-2rs13-1",
+        "characterId": "eliseu",
+        "time": "Leito de Eliseu · Janela para o Oriente",
+        "image": "assets/media/2rs_13/2rs13_flechas_vitoria_post.jpg",
+        "mediaHint": "O idoso Eliseu no leito, com as mãos sobre as mãos do rei Jeoás que estica um arco diante de uma janela aberta para o oriente.",
+        "ref": "2 Rs 13.1–25 · ONBV",
+        "caption": "O rei Jeoás veio me ver e chorou sobre mim: meu pai! meu pai! O senhor é como carros e cavaleiros de Israel!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_13": [
+      {
+        "id": "post-2rs13-flechas-vitoria",
+        "type": "image",
+        "characterId": "eliseu",
+        "time": "Leito de Eliseu · Janela para o Oriente",
+        "ref": "2 Rs 13.1–25 · ONBV",
+        "badge": "2 Reis 13 · Israel · A Flecha da Vitória",
+        "image": "assets/media/2rs_13/2rs13_flechas_vitoria_post.jpg",
+        "mediaHint": "O idoso Eliseu no leito, com as mãos sobre as mãos do rei Jeoás que estica um arco diante de uma janela aberta para o oriente.",
+        "featuredCharacters": [
+          "eliseu"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pus as minhas mãos sobre as mãos do rei e mandei: atire! É "
+          },
+          {
+            "type": "term",
+            "key": "flechaDaVitoria",
+            "value": "a flecha da vitória do Senhor"
+          },
+          {
+            "type": "text",
+            "value": " sobre a Síria. Depois pedi que ele batesse as flechas no chão. Ele bateu três vezes e parou. Fiquei irado: devia ter batido cinco ou seis vezes, e destruiria os sírios por completo. Agora vencerá só três vezes."
+          }
+        ],
+        "verse": {
+          "id": "2rs-13-1-25",
+          "ref": "2 Reis 13.1–25",
+          "book": "2rs",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.13.NVI"
+        },
+        "contextNote": "Jeoás recupera de Ben-Hadade, filho de Hazael, as cidades perdidas, vencendo-o três vezes, como Eliseu disse (2 Rs 13.25).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs13-1",
+      "eraId": "2rs_13",
+      "seriesTitle": "2 Reis · Os Milagres de Eliseu",
+      "nextLabel": "Ir para 2 Rs 14",
+      "nextReelId": "reel-2rs14-1",
+      "characterId": "eliseu",
+      "videoAsset": "assets/media/2rs_13/videos/2rs13_flechas_vitoria_reel.mp4",
+      "posterAsset": "assets/media/2rs_13/2rs13_flechas_vitoria_post.jpg",
+      "mediaHint": "O idoso Eliseu no leito, com as mãos sobre as mãos do rei Jeoás que estica um arco diante de uma janela aberta para o oriente.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Atire! Esta é a flecha da vitória do Senhor sobre a Síria.",
+      "subtitle": "“logo que o corpo tocou os ossos de Eliseu, o morto voltou à vida e se levantou!” — 2 Rs 13.21",
+      "ref": "2 Rs 13.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

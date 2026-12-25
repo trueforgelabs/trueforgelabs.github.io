@@ -1,0 +1,266 @@
+{
+  "characters": {
+    "nadabe_abiu": {
+      "id": "nadabe_abiu",
+      "name": "Nadabe",
+      "handle": "@nadabe.sacerdote",
+      "avatar": "assets/characters/nadabe/avatar.jpg",
+      "sheetAsset": "assets/characters/nadabe/sheet.jpg",
+      "status": "Primogênito de Arão · Êx 24; Lv 8–10",
+      "statusType": "active",
+      "lifecycle": "present",
+      "diedIn": "lv_10",
+      "era": "lv_08",
+      "bio": "Filho mais velho de Arão. Subiu o Monte Sinai com Moisés e os anciãos e foi consagrado sacerdote à entrada da Tenda. Ao oferecer fogo estranho com o irmão Abiú, tornou-se advertência solene sobre a santidade de Deus.",
+      "lineage": "Primogênito de Arão e Eliseba · Tribo de Levi (Êx 6.23; 24.1; Lv 10.1–2)"
+    },
+    "abiu": {
+      "id": "abiu",
+      "name": "Abiú",
+      "handle": "@abiu.sacerdote",
+      "avatar": "assets/characters/abiu/avatar.jpg",
+      "sheetAsset": "assets/characters/abiu/sheet.jpg",
+      "status": "Segundo filho de Arão · Êx 24; Lv 8–10",
+      "statusType": "active",
+      "lifecycle": "present",
+      "diedIn": "lv_10",
+      "era": "lv_08",
+      "bio": "Segundo filho de Arão. Subiu o Monte Sinai com Moisés e os anciãos e foi consagrado sacerdote à entrada da Tenda. Ao oferecer fogo estranho com o irmão Nadabe, morreu diante do Senhor no mesmo dia que ele.",
+      "lineage": "Segundo filho de Arão e Eliseba · Tribo de Levi (Êx 6.23; 24.1; Lv 10.1–2)"
+    },
+    "eleazar": {
+      "id": "eleazar",
+      "name": "Eleazar",
+      "handle": "@eleazar.sacerdote",
+      "avatar": "assets/characters/eleazar/avatar.jpg",
+      "sheetAsset": "assets/characters/eleazar/sheet.jpg",
+      "status": "Sacerdote fiel · Lv 8–10; Nm 20",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lv_08",
+      "bio": "Terceiro filho de Arão, sacerdote dedicado e reverente que permaneceu fiel após a tragédia de seus irmãos mais velhos e mais tarde sucederia seu pai como Sumo Sacerdote de Israel.",
+      "lineage": "Filho de Arão e Eliseba · Pai de Fineias · Tribo de Levi (Êx 6.23; Lv 8–10)"
+    },
+    "itamar": {
+      "id": "itamar",
+      "name": "Itamar",
+      "handle": "@itamar.sacerdote",
+      "avatar": "assets/characters/itamar/avatar.jpg",
+      "sheetAsset": "assets/characters/itamar/sheet.jpg",
+      "status": "Sacerdote e tesoureiro · Êx 38; Lv 8–10",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lv_08",
+      "bio": "Quarto filho de Arão, responsável pela prestação de contas transparente dos metais do Tabernáculo e sacerdote fiel ao lado de Eleazar no serviço contínuo do santuário.",
+      "lineage": "Filho mais novo de Arão e Eliseba · Tribo de Levi (Êx 6.23; Êx 38.21; Lv 8–10)"
+    }
+  },
+  "terms": {
+    "seteDiasOrdenacao": {
+      "word": "sete dias e sete noites à entrada da Tenda do Encontro",
+      "characterId": "arao",
+      "question": "Por que Arão e seus filhos permaneceram sete dias inteiros sem sair da entrada da Tenda?",
+      "characterAnswer": "Sete dias é o ciclo completo da criação! Durante uma semana inteira fomos lavados, revestidos, ungidos e dedicados a Deus diante de todo Israel — preparando-nos para o oitavo dia, quando a Glória do Senhor acenderia o altar diante da congregação inteira!",
+      "appNote": "A cerimônia executada por Moisés em Levítico 8 cumpre fielmente cada detalhe ordenado em Êxodo 29, com o refrão “como o Senhor havia ordenado a Moisés” repetido sete vezes!",
+      "ref": "Lv 8.31–36 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_08",
+      "title": "A Consagração de Arão e Seus Filhos · Sete Dias",
+      "ref": "Lv 8.1–36",
+      "state": "playable",
+      "description": "Diante de toda a assembleia de Israel à entrada do Tabernáculo, Moisés lava, veste e unge Arão, Nadabe, Abiú, Eleazar e Itamar em sete dias solenes de consagração.",
+      "avatars": [
+        "moises",
+        "arao",
+        "nadabe_abiu",
+        "abiu",
+        "eleazar",
+        "itamar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_08": [
+      {
+        "id": "st-lv08-1",
+        "characterId": "arao",
+        "time": "Entrada da Tenda · Ordenação pública",
+        "image": "assets/media/lv_08/lv08_ordenacao_sacerdotes_post.jpg",
+        "mediaHint": "Assembleia solene de Israel diante do Tabernáculo sob o sol matinal: Moisés (aparência canônica) derramando óleo perfumado da unção sobre a cabeça de Arão já vestido com o Peitoral das doze pedras enquanto Nadabe, Abiú, Eleazar e Itamar observam consagrados ao lado.",
+        "ref": "Lv 8.1–13 · ONBV",
+        "caption": "Diante de toda a comunidade de Israel, Moisés me vestiu com o Éfode, o Peitoral com Urim e Tumim e a coroa “Santidade ao Senhor” — e derramou o óleo da unção sobre a minha cabeça!"
+      },
+      {
+        "id": "st-lv08-2",
+        "characterId": "eleazar",
+        "time": "Pátio da Tenda · Sete dias de vigília",
+        "image": "assets/media/lv_08/lv08_sete_dias_vigilia_post.jpg",
+        "mediaHint": "Noite estrelada tranquila na entrada da Tenda do Encontro iluminada pelo fogo do altar: Arão, Nadabe, Abiú, Eleazar e Itamar em túnicas brancas de linho vigiando juntos durante os sete dias de consagração.",
+        "ref": "Lv 8.14–36 · ONBV",
+        "caption": "Durante sete dias e sete noites permanecemos com nosso pai Arão à entrada da Tenda do Encontro cumprindo fielmente a ordenação do Senhor — prontos para o oitavo dia!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_08": [
+      {
+        "id": "post-lv08-vestes-uncao",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Tabernáculo · Diante de toda a nação",
+        "ref": "Lv 8.1–13 · ONBV",
+        "badge": "Levítico 8 · Parte 1/2 · Unção do Sacerdócio",
+        "image": "assets/media/lv_08/lv08_ordenacao_sacerdotes_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) colocando o Peitoral das doze pedras e ungindo Arão (aparência canônica) diante de toda a multidão reverente de Israel e dos quatro filhos de Arão em vestes alvas.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "nadabe_abiu",
+          "abiu",
+          "eleazar",
+          "itamar"
+        ],
+        "likes": 815,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Reuni toda a comunidade à entrada da Tenda do Encontro para testemunhar a ordenação de "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e seus quatro filhos — "
+          },
+          {
+            "type": "mention",
+            "characterId": "nadabe_abiu",
+            "value": "@nadabe.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "abiu",
+            "value": "@abiu.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "itamar",
+            "value": "@itamar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": "! Lavei-os com água, revesti Arão com o Peitoral com Urim e Tumim e o diadema de ouro, ungi todo o Tabernáculo e derramei o óleo perfumado sobre sua cabeça!"
+          }
+        ],
+        "verse": {
+          "id": "lv-8-1-13",
+          "ref": "Levítico 8.1–13",
+          "book": "lv",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.8.NVI"
+        },
+        "contextNote": "A ordenação sacerdotal não aconteceu escondida: Deus convocou TODA a comunidade para assistir, confirmando que o sacerdócio existe para servir o povo inteiro diante de Deus.",
+        "comments": []
+      },
+      {
+        "id": "post-lv08-sete-dias-consagracao",
+        "type": "image",
+        "characterId": "eleazar",
+        "time": "Entrada da Tenda · Sete dias de entrega",
+        "ref": "Lv 8.14–36 · ONBV",
+        "badge": "Levítico 8 · Parte 2/2 · Sete Dias de Vigília",
+        "image": "assets/media/lv_08/lv08_sete_dias_vigilia_post.jpg",
+        "mediaHint": "Arão e seus quatro filhos sentados em vigília solene e união fraterna à entrada da Tenda iluminada durante a semana completa de consagração.",
+        "featuredCharacters": [
+          "eleazar",
+          "itamar",
+          "nadabe_abiu",
+          "abiu",
+          "arao",
+          "moises"
+        ],
+        "likes": 712,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois que "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " ofereceu os sacrifícios de purificação e consagrou nossa orelha direita, polegar direito e pé direito, permanecemos "
+          },
+          {
+            "type": "term",
+            "key": "seteDiasOrdenacao",
+            "value": "sete dias e sete noites à entrada da Tenda do Encontro"
+          },
+          {
+            "type": "text",
+            "value": " guardando fielmente as ordens do Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "lv-8-14-36",
+          "ref": "Levítico 8.14–36",
+          "book": "lv",
+          "chapter": 8,
+          "fromVerse": 14,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.8.NVI"
+        },
+        "contextNote": "Repare que o capítulo termina em obediência perfeita (“fizeram tudo o que o Senhor ordenara”), preparando a festa gloriosa do Oitavo Dia em Levítico 9!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv08-1",
+      "eraId": "lv_08",
+      "seriesTitle": "Ordenação · Sete Dias à Entrada da Tenda",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv08-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/lv_08/videos/lv08_ordenacao_sacerdotes.mp4",
+      "posterAsset": "assets/media/lv_08/lv08_ordenacao_sacerdotes_post.jpg",
+      "mediaHint": "Vídeo animado: o óleo perfumado descendo sobre a cabeça de Arão diante de todo o povo seguido pela semana de vigília silenciosa à porta da Tenda.",
+      "durationLabel": "0:12",
+      "likes": 745,
+      "caption": "Diante de todo o Israel, eu e meus quatro filhos fomos lavados, vestidos e ungidos para servir o Deus vivo.",
+      "subtitle": "“Permaneçam à entrada da Tenda do Encontro dia e noite durante sete dias.” — Lv 8.35",
+      "ref": "Lv 8.1–36 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo10": {
+      "word": "O Senhor é o protetor do órfão!",
+      "characterId": "criacao",
+      "question": "Deus parecia distante. O que o salmista concluiu?",
+      "characterAnswer": "Que a distância era só aparente. O Senhor vê a injustiça, escuta o desejo dos humildes e faz justiça ao órfão e ao oprimido, para que o homem da terra não os aterrorize mais.",
+      "appNote": "O Sl 10 continua o acróstico do Sl 9 e não tem título. Paulo cita 10.7 em Rm 3.14 ao descrever a boca dos maus.",
+      "ref": "Sl 10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_10",
+      "title": "Por que Tão Longe?",
+      "ref": "Sl 10.1–18",
+      "state": "playable",
+      "description": "O salmista pergunta por que o Senhor parece distante na hora da angústia. O perverso persegue o pobre, arma ciladas e pensa que Deus se esqueceu. Mas o Senhor vê a aflição, defende o órfão e ouve o desejo dos humildes.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_10": [
+      {
+        "id": "st-sl10-1",
+        "characterId": "criacao",
+        "time": "O Clamor dos Pobres",
+        "image": "assets/media/sl_10/sl10_salmo_10_post.jpg",
+        "mediaHint": "Um homem pobre encolhido num beco escuro enquanto um homem rico o espreita, e um raio de luz cai do céu sobre o pobre.",
+        "ref": "Sl 10.1–18 · ONBV",
+        "caption": "O salmista clama: Senhor, por que se esconde na hora da angústia?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_10": [
+      {
+        "id": "post-sl10-salmo-10",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "O Clamor dos Pobres",
+        "ref": "Sl 10.1–18 · ONBV",
+        "badge": "Salmos 10 · Salmo · O Protetor do Órfão",
+        "image": "assets/media/sl_10/sl10_salmo_10_post.jpg",
+        "mediaHint": "Um homem pobre encolhido num beco escuro enquanto um homem rico o espreita, e um raio de luz cai do céu sobre o pobre.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O perverso persegue o pobre e diz no coração: Deus esqueceu, nunca verá. Mas o salmista responde: o Senhor vê quem sofre, e o pobre confia nele. "
+          },
+          {
+            "type": "term",
+            "key": "salmo10",
+            "value": "O Senhor é o protetor do órfão!"
+          }
+        ],
+        "verse": {
+          "id": "sl-10-1-18",
+          "ref": "Salmos 10.1–18",
+          "book": "sl",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.10.NVI"
+        },
+        "contextNote": "O salmo termina com a certeza: 'O Senhor é rei eterno' (Sl 10.16).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl10-1",
+      "eraId": "sl_10",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 11",
+      "nextReelId": "reel-sl11-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_10/videos/sl10_salmo_10_reel.mp4",
+      "posterAsset": "assets/media/sl_10/sl10_salmo_10_post.jpg",
+      "mediaHint": "Um homem pobre encolhido num beco escuro enquanto um homem rico o espreita, e um raio de luz cai do céu sobre o pobre.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Quando Deus parece longe, ele continua vendo o órfão e o pobre.",
+      "subtitle": "“O Senhor é o protetor do órfão!” — Sl 10.14",
+      "ref": "Sl 10.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

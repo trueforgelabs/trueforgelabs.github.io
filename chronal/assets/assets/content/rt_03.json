@@ -1,0 +1,135 @@
+{
+  "characters": {},
+  "terms": {
+    "resgatador": {
+      "word": "resgatador",
+      "characterId": "rute",
+      "question": "O que você estava pedindo ao dizer 'estenda a sua capa sobre mim'?",
+      "characterAnswer": "Eu estava pedindo que ele me tomasse como esposa e assumisse o resgate da família de Elimeleque. Boaz já tinha falado do Senhor que me cobria com as Suas asas; eu pedi que ele fosse a resposta àquela bênção.",
+      "appNote": "A palavra hebraica para 'capa' (kanaf) é a mesma usada para as 'asas' de Deus em Rt 2.12. O resgatador (go'el) protegia a terra e a continuidade do nome da família (Lv 25.25; Dt 25.5–6).",
+      "ref": "Rt 3.9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rt_03",
+      "title": "Noite na Eira",
+      "ref": "Rt 3.1–18",
+      "state": "playable",
+      "description": "Noemi orienta Rute a se apresentar a Boaz na eira, depois da debulha da cevada. À meia-noite, Rute pede que ele estenda a capa sobre ela, pois ele é o resgatador. Boaz a elogia como mulher virtuosa, mas revela que há um parente mais próximo, e a envia para casa com seis medidas de cevada.",
+      "avatars": [
+        "rute",
+        "boaz",
+        "noemi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rt_03": [
+      {
+        "id": "st-rt03-1",
+        "characterId": "rute",
+        "time": "Eira de Belém · Meia-Noite",
+        "image": "assets/media/rt_03/rt03_eira_noite_post.jpg",
+        "mediaHint": "Eira iluminada pela lua em Belém, com montes de grãos de cevada; Boaz desperta surpreso e Rute, ajoelhada aos seus pés, segura a ponta da capa dele.",
+        "ref": "Rt 3.1–18 · ONBV",
+        "caption": "Fiz tudo o que minha sogra disse: tomei banho, me perfumei e fui à eira em silêncio. Esperei Boaz dormir perto do monte de cevada e deitei aos pés dele."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rt_03": [
+      {
+        "id": "post-rt03-eira-noite",
+        "type": "image",
+        "characterId": "rute",
+        "time": "Eira de Belém · Meia-Noite",
+        "ref": "Rt 3.1–18 · ONBV",
+        "badge": "Rute 3 · Na Eira · Estenda a Sua Capa",
+        "image": "assets/media/rt_03/rt03_eira_noite_post.jpg",
+        "mediaHint": "Eira iluminada pela lua em Belém, com montes de grãos de cevada; Boaz desperta surpreso e Rute, ajoelhada aos seus pés, segura a ponta da capa dele.",
+        "featuredCharacters": [
+          "rute",
+          "boaz",
+          "noemi"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "À meia-noite ele acordou assustado: quem é você? Respondi: sou Rute, sua serva. Estenda a sua capa sobre mim, porque o senhor é o meu "
+          },
+          {
+            "type": "term",
+            "key": "resgatador",
+            "value": "resgatador"
+          },
+          {
+            "type": "text",
+            "value": ". "
+          },
+          {
+            "type": "mention",
+            "characterId": "boaz",
+            "value": "@boaz.belem"
+          },
+          {
+            "type": "text",
+            "value": " prometeu resolver tudo e me mandou de volta para "
+          },
+          {
+            "type": "mention",
+            "characterId": "noemi",
+            "value": "@noemi.belem"
+          },
+          {
+            "type": "text",
+            "value": " com a capa cheia de cevada — para eu não voltar de mãos vazias."
+          }
+        ],
+        "verse": {
+          "id": "rt-03-1-18",
+          "ref": "Rute 3.1–18",
+          "book": "rt",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.3.NVI"
+        },
+        "contextNote": "Boaz elogia Rute como 'mulher virtuosa' (Rt 3.11), a mesma expressão de Pv 31.10. Na ordem hebraica dos livros, Rute vem logo depois de Provérbios 31.",
+        "comments": [
+          {
+            "characterId": "boaz",
+            "role": "O resgatador",
+            "text": "Toda a cidade sabe que você é uma mulher virtuosa. Se o outro resgatador não quiser cumprir o seu dever, juro pelo Senhor que eu mesmo a resgatarei."
+          },
+          {
+            "characterId": "noemi",
+            "role": "Sogra de Rute",
+            "text": "Espere, minha filha. Esse homem não vai descansar enquanto não resolver este caso ainda hoje."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rt03-1",
+      "eraId": "rt_03",
+      "seriesTitle": "Rute · O Resgatador",
+      "nextLabel": "Ir para Rt 4",
+      "nextReelId": "reel-rt04-1",
+      "characterId": "rute",
+      "videoAsset": "assets/media/rt_03/videos/rt03_eira_noite_reel.mp4",
+      "posterAsset": "assets/media/rt_03/rt03_eira_noite_post.jpg",
+      "mediaHint": "Eira iluminada pela lua em Belém, com montes de grãos de cevada; Boaz desperta surpreso e Rute, ajoelhada aos seus pés, segura a ponta da capa dele.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "À meia-noite, na eira, pedi: estenda a sua capa sobre mim, porque o senhor é o meu resgatador.",
+      "subtitle": "“Estenda a sua capa sobre a sua serva, pois o senhor é o meu resgatador” — Rt 3.9",
+      "ref": "Rt 3.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "characters": {},
+  "terms": {
+    "levantaTeSenhor": {
+      "word": "“Levanta-te, Senhor!”",
+      "characterId": "moises",
+      "question": "Por que você fazia essa oração toda vez que a Arca da Aliança começava a andar?",
+      "characterAnswer": "Para que ninguém jamais esquecesse quem ia na frente da nossa marcha! Quando a Arca partia, eu clamava: “Levanta-te, Senhor! Sejam espalhados os teus inimigos!” E quando pousava para descanso, eu orava: “Volta, Senhor, para os incontáveis milhares de Israel!”",
+      "appNote": "No vigésimo dia do segundo mês do segundo ano (Nm 10.11), termina a permanência de quase um ano no Sinai (desde Êx 19.1) e começa a grande marcha pelo deserto de Parã.",
+      "ref": "Nm 10.11–36 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_10",
+      "title": "As Trombetas de Prata e a Partida do Sinai",
+      "ref": "Nm 10.1–36",
+      "state": "playable",
+      "description": "Após quase um ano inteiro ao pé do Monte Sinai, soam as duas trombetas de prata, a Nuvem se ergue e toda a nação inicia a marcha com a Arca à frente buscando lugar de descanso.",
+      "avatars": [
+        "moises",
+        "arao",
+        "calebe",
+        "josue",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_10": [
+      {
+        "id": "st-nm10-1",
+        "characterId": "moises",
+        "time": "Monte Sinai · A Nuvem se Ergue!",
+        "image": "assets/media/nm_10/nm10_partida_sinai_post.jpg",
+        "mediaHint": "Sacerdotes tocando duas longas trombetas de prata brilhantes enquanto a Nuvem de Glória sobe sobre o Tabernáculo e as tribos erguem suas bandeiras para marchar.",
+        "ref": "Nm 10.1–36 · ONBV",
+        "caption": "Depois de quase um ano ao pé do Sinai, a Nuvem finalmente se ergueu! As trombetas de prata ecoam no vale — estamos a caminho da terra que o Senhor prometeu!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_10": [
+      {
+        "id": "post-nm10-trombetas-partida",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Deserto do Sinai → Deserto de Parã",
+        "ref": "Nm 10.1–36 · ONBV",
+        "badge": "Números 10 · Capítulo completo · Início da marcha",
+        "image": "assets/media/nm_10/nm10_partida_sinai_post.jpg",
+        "mediaHint": "Cena épica ao amanhecer: a Arca da Aliança coberta de azul segue à frente das doze tribos marchando em ordem com estandartes ao vento, deixando o Monte Sinai para trás.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "calebe",
+          "josue"
+        ],
+        "likes": 832,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Com o som claro das duas trombetas de prata batida, a Nuvem se ergueu do Tabernáculo e levantamos acampamento! Convidei meu cunhado Hobabe para caminhar conosco como nossos olhos no deserto e partilhar do bem que o Senhor nos prometeu. E enquanto a Arca seguia três dias à frente buscando lugar de descanso, meu clamor ecoou: "
+          },
+          {
+            "type": "term",
+            "key": "levantaTeSenhor",
+            "value": "“Levanta-te, Senhor!”"
+          },
+          {
+            "type": "text",
+            "value": ""
+          }
+        ],
+        "verse": {
+          "id": "nm-10-1-36",
+          "ref": "Números 10.1–36",
+          "book": "nm",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.10.NVI"
+        },
+        "contextNote": "A partida de Números 10 marca o auge de esperança e organização de Israel — logo antes das duras provas de confiança que virão na estrada.",
+        "comments": [
+          {
+            "characterId": "calebe",
+            "role": "Tribo de Judá",
+            "text": "O coração dispara ao ver a Arca abrindo o caminho! O Sinai nos ensinou quem somos; agora vamos rumo à promessa!",
+            "replies": []
+          },
+          {
+            "characterId": "arao",
+            "role": "Sumo Sacerdote",
+            "text": "Cada toque de prata lembra o povo de que o Senhor se recorda de nós tanto na festa quanto na jornada.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm10-1",
+      "eraId": "nm_10",
+      "seriesTitle": "Números 10 · Partindo do Monte Sinai",
+      "nextLabel": "Próximo: Os Setenta Anciãos e as Codornizes",
+      "nextReelId": "reel-nm11-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/nm_10/videos/nm10_partida_reel.mp4",
+      "posterAsset": "assets/media/nm_10/nm10_partida_sinai_post.jpg",
+      "mediaHint": "Trombetas de prata reluzindo ao sol enquanto a caravana de Israel parte do Monte Sinai sob a sombra da Nuvem dourada.",
+      "durationLabel": "0:33",
+      "likes": 798,
+      "caption": "Soam as trombetas de prata e a Nuvem se ergue: levanta-te, Senhor, e caminha adiante do teu povo!",
+      "subtitle": "“A Arca da Aliança do Senhor foi adiante deles buscando lugar de descanso.” — Nm 10.33",
+      "ref": "Nm 10.1–36 · ONBV",
+      "comments": []
+    }
+  ]
+}

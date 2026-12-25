@@ -1,0 +1,99 @@
+{
+  "characters": {},
+  "terms": {
+    "marcos4": {
+      "word": "Quem é este, que até os ventos e as ondas lhe obedecem?",
+      "characterId": "pedro",
+      "question": "Por que Jesus dormia?",
+      "characterAnswer": "Porque descansava no Pai, enquanto eu achava que íamos morrer. Eu gritei que ele não se importava, e ele mostrou que o mar inteiro obedece à voz dele.",
+      "appNote": "O mar da Galileia fica cercado de montes, e ventos fortes descem de repente sobre a água. A almofada na popa é um detalhe de testemunha.",
+      "ref": "Mc 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mc_04",
+      "title": "Cale-se! Aquiete-se!",
+      "ref": "Mc 4.1–41",
+      "state": "playable",
+      "description": "Do barco, Jesus ensina em parábolas: o lavrador que sai a semear, a candeia que não se esconde, a semente que cresce sozinha e o grão de mostarda. À noite, atravessando o mar, uma tempestade violenta enche o barco enquanto ele dorme numa almofada. Os discípulos o acordam: o Senhor nem se importa? Ele manda o vento e o mar se calarem, e tudo fica calmo.",
+      "avatars": [
+        "pedro",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mc_04": [
+      {
+        "id": "st-mc04-1",
+        "characterId": "pedro",
+        "time": "No Mar à Noite",
+        "image": "assets/media/mc_04/mc04_marcos_4_post.jpg",
+        "mediaHint": "Um barco de pesca quase virando no mar escuro, com um homem dormindo numa almofada na popa enquanto os discípulos gritam.",
+        "ref": "Mc 4.1–41 · ONBV",
+        "caption": "Eu acordei Jesus no meio da tempestade."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mc_04": [
+      {
+        "id": "post-mc04-marcos-4",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "No Mar à Noite",
+        "ref": "Mc 4.1–41 · ONBV",
+        "badge": "Marcos 4 · Mar da Galileia · A Almofada na Popa",
+        "image": "assets/media/mc_04/mc04_marcos_4_post.jpg",
+        "mediaHint": "Um barco de pesca quase virando no mar escuro, com um homem dormindo numa almofada na popa enquanto os discípulos gritam.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu era pescador e nunca tinha visto uma tempestade assim. Ele mandou o mar se calar. Nós perguntamos uns aos outros: "
+          },
+          {
+            "type": "term",
+            "key": "marcos4",
+            "value": "Quem é este, que até os ventos e as ondas lhe obedecem?"
+          }
+        ],
+        "verse": {
+          "id": "mc-04-1-41",
+          "ref": "Marcos 4.1–41",
+          "book": "mc",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 41,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MRK.4.NVI"
+        },
+        "contextNote": "As parábolas de 4.26–32 falam de um Reino que cresce sem que se veja como.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mc04-1",
+      "eraId": "mc_04",
+      "seriesTitle": "Marcos · O Servo na Galileia",
+      "nextLabel": "Ir para Mc 5",
+      "nextReelId": "reel-mc05-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/mc_04/videos/mc04_marcos_4_reel.mp4",
+      "posterAsset": "assets/media/mc_04/mc04_marcos_4_post.jpg",
+      "mediaHint": "Um barco de pesca quase virando no mar escuro, com um homem dormindo numa almofada na popa enquanto os discípulos gritam.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Eu vi o vento e o mar obedecerem a ele.",
+      "subtitle": "“Cale-se! Aquiete-se” — Mc 4.39",
+      "ref": "Mc 4.1–41 · ONBV",
+      "comments": []
+    }
+  ]
+}

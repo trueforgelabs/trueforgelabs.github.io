@@ -1,0 +1,159 @@
+{
+  "characters": {
+    "josias": {
+      "id": "josias",
+      "name": "Josias",
+      "handle": "@josias.juda",
+      "avatar": "assets/characters/josias/avatar.jpg",
+      "sheetAsset": "assets/characters/josias/sheet.jpg",
+      "status": "Rasguei as vestes diante da Lei",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2rs_22",
+      "bio": "Filho de Amom, rei de Judá desde os oito anos de idade. Quando o Livro da Lei foi encontrado no templo, rasguei as minhas vestes, renovei a aliança e purifiquei a terra dos ídolos.",
+      "lineage": "Filho de Amom · Rei de Judá"
+    },
+    "hulda": {
+      "id": "hulda",
+      "name": "Hulda",
+      "handle": "@hulda.profetisa",
+      "avatar": "assets/characters/hulda/avatar.jpg",
+      "sheetAsset": "assets/characters/hulda/sheet.jpg",
+      "status": "Profetisa em Jerusalém",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2rs_22",
+      "bio": "Profetisa, mulher de Salum, o encarregado do guarda-roupa real. Moro na Cidade Baixa de Jerusalém. Quando o rei mandou consultar o Senhor sobre o livro encontrado no templo, eu disse o que o Senhor falou.",
+      "lineage": "Mulher de Salum · Profetisa"
+    },
+    "safa": {
+      "id": "safa",
+      "name": "Safã",
+      "handle": "@safa.escriba",
+      "avatar": "assets/characters/safa/avatar.jpg",
+      "sheetAsset": "assets/characters/safa/sheet.jpg",
+      "status": "Escriba do rei Josias · 2 Rs 22",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2rs_22",
+      "bio": "Escriba real de Josias que recebeu o Livro da Lei encontrado no templo e o leu diante do rei; pai de Aicam e avô de Gedalias.",
+      "lineage": "Escriba de Judá · Pai de Aicam · Avô de Gedalias (2 Rs 22.3–12; Jr 40.5)"
+    }
+  },
+  "terms": {
+    "livroDaLei": {
+      "word": "Livro da Lei",
+      "characterId": "josias",
+      "question": "Como o Livro da Lei pôde ser esquecido dentro do templo?",
+      "characterAnswer": "Depois de décadas de reis que encheram o templo de ídolos, ninguém mais lia a Lei do Senhor. O livro estava na casa de Deus, mas não estava no coração do povo.",
+      "appNote": "Muitos estudiosos identificam o livro com Deuteronômio, por causa das reformas que se seguem: centralização do culto e celebração da Páscoa (2 Rs 23; Dt 12; 16).",
+      "ref": "2 Rs 22.8–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_22",
+      "title": "O Livro Encontrado no Templo",
+      "ref": "2 Rs 22.1–20",
+      "state": "playable",
+      "description": "Josias começa a reinar aos oito anos e anda no caminho de Davi. Durante a reforma do templo, o sumo sacerdote Hilquias encontra o Livro da Lei. O secretário Safã o lê diante do rei, que rasga as vestes. Josias manda consultar o Senhor, e a profetisa Hulda anuncia o castigo de Jerusalém, mas promete que Josias será sepultado em paz.",
+      "avatars": [
+        "josias",
+        "hulda"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_22": [
+      {
+        "id": "st-2rs22-1",
+        "characterId": "josias",
+        "time": "Palácio de Jerusalém · Décimo Oitavo Ano",
+        "image": "assets/media/2rs_22/2rs22_livro_da_lei_post.jpg",
+        "mediaHint": "O jovem rei Josias rasgando as vestes enquanto o secretário Safã lê em voz alta um rolo antigo encontrado no templo, com o sacerdote Hilquias ao lado.",
+        "ref": "2 Rs 22.1–20 · ONBV",
+        "caption": "O secretário Safã me disse: o sacerdote Hilquias me entregou um livro. E começou a ler diante de mim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_22": [
+      {
+        "id": "post-2rs22-livro-da-lei",
+        "type": "image",
+        "characterId": "josias",
+        "time": "Palácio de Jerusalém · Décimo Oitavo Ano",
+        "ref": "2 Rs 22.1–20 · ONBV",
+        "badge": "2 Reis 22 · Jerusalém · A Lei Reencontrada",
+        "image": "assets/media/2rs_22/2rs22_livro_da_lei_post.jpg",
+        "mediaHint": "O jovem rei Josias rasgando as vestes enquanto o secretário Safã lê em voz alta um rolo antigo encontrado no templo, com o sacerdote Hilquias ao lado.",
+        "featuredCharacters": [
+          "josias",
+          "hulda"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando ouvi as palavras do "
+          },
+          {
+            "type": "term",
+            "key": "livroDaLei",
+            "value": "Livro da Lei"
+          },
+          {
+            "type": "text",
+            "value": ", rasguei as minhas vestes. Nós e os nossos pais não obedecemos ao que está escrito nele! Mandei consultar o Senhor, e meus oficiais foram até "
+          },
+          {
+            "type": "mention",
+            "characterId": "hulda",
+            "value": "@hulda.profetisa"
+          },
+          {
+            "type": "text",
+            "value": ", na Cidade Baixa. Ela disse que a desgraça viria, mas que eu não a veria com os meus olhos."
+          }
+        ],
+        "verse": {
+          "id": "2rs-22-1-20",
+          "ref": "2 Reis 22.1–20",
+          "book": "2rs",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.22.NVI"
+        },
+        "contextNote": "Hulda é uma das profetisas do Antigo Testamento, ao lado de Miriã e Débora. O rei manda consultá-la, mesmo havendo outros profetas na época, como Jeremias e Sofonias.",
+        "comments": [
+          {
+            "characterId": "hulda",
+            "role": "Profetisa",
+            "text": "Visto que o seu coração se entristeceu e você se humilhou perante o Senhor, eu ouvirei a oração que fez, declara o Senhor."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs22-1",
+      "eraId": "2rs_22",
+      "seriesTitle": "2 Reis · Os Últimos Reis de Judá",
+      "nextLabel": "Ir para 2 Rs 23",
+      "nextReelId": "reel-2rs23-1",
+      "characterId": "josias",
+      "videoAsset": "assets/media/2rs_22/videos/2rs22_livro_da_lei_reel.mp4",
+      "posterAsset": "assets/media/2rs_22/2rs22_livro_da_lei_post.jpg",
+      "mediaHint": "O jovem rei Josias rasgando as vestes enquanto o secretário Safã lê em voz alta um rolo antigo encontrado no templo, com o sacerdote Hilquias ao lado.",
+      "durationLabel": "0:36",
+      "likes": 992,
+      "caption": "Um livro esquecido no templo me fez rasgar as vestes.",
+      "subtitle": "“Encontrei um livro no templo do Senhor” — 2 Rs 22.8",
+      "ref": "2 Rs 22.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

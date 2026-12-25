@@ -1,0 +1,377 @@
+{
+  "terms": {
+    "portaDaCidade": {
+      "word": "sentado à porta de Sodoma",
+      "characterId": "criacao",
+      "question": "O que significava Ló estar “sentado à porta” da cidade?",
+      "characterAnswer": "Nas cidades antigas, a porta era o tribunal e a praça cívica onde os líderes se sentavam. Ló já não apenas morava perto de Sodoma — havia se tornado cidadão influente lá dentro.",
+      "appNote": "A tragédia de Ló em Gênesis 13→19 é progressiva: olhou para Sodoma (13.10), acampou perto (13.12), morou dentro (14.12) e assentou-se à porta (19.1) — mas continuou estranho aos valores perversos da cidade.",
+      "ref": "Gn 19.1 · ONBV"
+    },
+    "zoar": {
+      "word": "Zoar",
+      "characterId": "lo",
+      "question": "Por que o nome da cidade pequena virou “Zoar”?",
+      "characterAnswer": "Porque na hora do desespero implorei aos anjos para fugir para aquela cidadezinha próxima dizendo: “ela não é pequenininha?” — e o nome Zoar significa exatamente “pequena”.",
+      "appNote": "Em hebraico, \"tsoar\" significa “pequena/insignificante”. Note a misericórdia espantosa de Deus: o anjo afirmou que nada poderia fazer contra Sodoma até que Ló chegasse seguro em Zoar (Gn 19.22).",
+      "ref": "Gn 19.20–22 · ONBV"
+    },
+    "estatuaDeSal": {
+      "word": "estátua de sal",
+      "characterId": "criacao",
+      "question": "Por que a esposa de Ló se tornou uma estátua de sal ao olhar para trás?",
+      "characterAnswer": "Não foi simples curiosidade passageira — o verbo original indica olhar para trás com apego e saudade da vida que ficava para trás em Sodoma, desobedecendo ao aviso expresso dos anjos.",
+      "appNote": "A região ao sul do Mar Morto (antiga campina do Jordão) é famosa até hoje por suas impressionantes formações de sal-gema e colunas salinas. No Novo Testamento, Jesus lembra o episódio em Lucas 17.32: “Lembrem-se da mulher de Ló.”",
+      "ref": "Gn 19.26 · ONBV"
+    },
+    "moabeAmom": {
+      "word": "Moabe e Amom",
+      "characterId": "criacao",
+      "question": "Quem foram os moabitas e amonitas na história posterior de Israel?",
+      "characterAnswer": "Dois povos vizinhos que nasceriam a leste do Jordão — marcados por uma origem dolorosa e muitas tensões futuras, mas jamais fora do alcance da graça de Deus.",
+      "appNote": "A Bíblia relata sem censura até os episódios mais sombrios e dolorosos (Gn 19.30–38), mas mostra ao longo dos livros seguintes que a graça de Deus redime origens quebradas — de Moabe viria Rute, bisavó do rei Davi (Rt 1–4; Mt 1.5).",
+      "ref": "Gn 19.36–38 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_19",
+      "title": "Sodoma, Gomorra e Zoar",
+      "ref": "Gn 19.1–38",
+      "state": "playable",
+      "description": "Os dois anjos em Sodoma, o resgate pela mão na madrugada, o juízo sobre a campina, o olhar de Abraão e o desfecho nas montanhas de Zoar.",
+      "avatars": [
+        "lo",
+        "abraao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_19": [
+      {
+        "id": "st-gn19-1",
+        "characterId": "lo",
+        "time": "Madrugada · Fuga de Sodoma",
+        "image": "assets/media/gn_19/gn19_fuga_madrugada_post.jpg",
+        "mediaHint": "Antes do amanhecer: dois mensageiros luminosos conduzindo apressadamente Ló (aparência canônica), sua esposa e suas duas filhas para fora das muralhas de Sodoma sob o céu alaranjado da aurora.",
+        "ref": "Gn 19.15–17 · ONBV",
+        "caption": "Eu ainda hesitava em deixar tudo para trás, mas os anjos nos puxaram pela mão para fora da cidade: “Não olhem para trás!”"
+      },
+      {
+        "id": "st-gn19-2",
+        "characterId": "abraao",
+        "time": "Manhã seguinte · Mirante de Manre",
+        "image": "assets/media/gn_19/gn19_fumaca_campina_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) em pé no mirante rochoso de Manre ao amanhecer contemplando em silêncio grave uma densa coluna de fumaça subindo ao longe sobre a campina do Jordão.",
+        "ref": "Gn 19.27–29 · ONBV",
+        "caption": "Voltei cedo ao lugar onde orei ontem diante do Senhor. A fumaça subia do vale como de uma fornalha... mas Deus ouviu e livrou Ló."
+      },
+      {
+        "id": "st-gn19-3",
+        "characterId": "criacao",
+        "time": "Campina do Jordão · Aviso",
+        "image": "assets/media/gn_19/gn19_juizo_zoar_post.jpg",
+        "mediaHint": "Amanhecer dramático sobre a campina de Sodoma com raios de fogo descendo ao fundo enquanto Ló e suas filhas alcançam as colinas seguras da pequena Zoar.",
+        "ref": "Gn 19.23–26 · ONBV",
+        "caption": "Ao nascer do sol, Ló entrou em Zoar — e o juízo alcançou as cidades da campina."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_19": [
+      {
+        "id": "post-gn19-anjos-sodoma",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Entardecer · Porta de Sodoma",
+        "ref": "Gn 19.1–11 · ONBV",
+        "badge": "Gênesis 19 · Parte 1/5 · Noite hostil",
+        "image": "assets/media/gn_19/gn19_porta_sodoma_post.jpg",
+        "mediaHint": "Entardecer dramático junto aos portões de pedra de Sodoma: Ló (aparência canônica) curvando-se para acolher dois visitantes luminosos enquanto sombras agitadas se aproximam pelas ruas.",
+        "featuredCharacters": [
+          "lo"
+        ],
+        "likes": 456,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao entardecer, os dois anjos chegam a Sodoma e encontram "
+          },
+          {
+            "type": "mention",
+            "characterId": "lo",
+            "value": "@lo.sobrinho"
+          },
+          {
+            "type": "text",
+            "value": " "
+          },
+          {
+            "type": "term",
+            "key": "portaDaCidade",
+            "value": "sentado à porta de Sodoma"
+          },
+          {
+            "type": "text",
+            "value": ". Ele insiste em protegê-los em sua casa — mas antes de se deitarem, homens de toda a cidade cercam a porta em violência extrema, confirmando diante dos anjos o clamor ouvido nos céus. Os anjos puxam Ló para dentro e ferem os agressores de cegueira."
+          }
+        ],
+        "verse": {
+          "id": "gn-19-1-11",
+          "ref": "Gênesis 19.1–11",
+          "book": "gn",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.19.NVI"
+        },
+        "contextNote": "O contraste com a hospitalidade calorosa de Manre (Gn 18) é total: em Sodoma, toda a população (jovens e velhos) une-se em brutalidade contra estrangeiros — confirmando que nem dez justos existiam ali. A proposta desesperada de Ló no v. 8 também revela o quanto a cultura da cidade já havia distorcido seu julgamento.",
+        "comments": []
+      },
+      {
+        "id": "post-gn19-fuga-madrugada",
+        "type": "image",
+        "characterId": "lo",
+        "time": "Madrugada · Puxados pela mão",
+        "ref": "Gn 19.12–17 · ONBV",
+        "badge": "Diálogo · Parte 2/5 · “Não olhe para trás!”",
+        "image": "assets/media/gn_19/gn19_fuga_madrugada_post.jpg",
+        "mediaHint": "Luz cinzenta da aurora antes do sol nascer: dois mensageiros luminosos segurando pelas mãos Ló (aparência canônica), sua esposa e suas duas filhas, conduzindo-os para fora dos portões de Sodoma.",
+        "featuredCharacters": [
+          "lo"
+        ],
+        "likes": 532,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mesmo quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "lo",
+            "value": "@lo.sobrinho"
+          },
+          {
+            "type": "text",
+            "value": " hesitava diante da aurora, a compaixão de Deus falou mais alto: os anjos literalmente tomaram a família pela mão para arrancá-los da destruição."
+          }
+        ],
+        "verse": {
+          "id": "gn-19-12-17",
+          "ref": "Gênesis 19.12–17",
+          "book": "gn",
+          "chapter": 19,
+          "fromVerse": 12,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.19.NVI"
+        },
+        "contextNote": "A frase “como Ló hesitava... porque o Senhor teve misericórdia dele” (v. 16) é um dos retratos mais honestos da graça em todo o Antigo Testamento: Ló foi salvo pela compaixão de Deus, não pela rapidez de sua obediência.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Aviso desprezado pelos genros (Gn 19.12–14)",
+            "text": "Os anjos avisaram Ló para retirar imediatamente toda a família porque o Senhor os enviara para destruir a cidade. Ló correu para alertar os noivos de suas filhas — mas eles riram achando que era brincadeira.",
+            "replies": []
+          },
+          {
+            "characterId": "lo",
+            "role": "Hesitação na aurora (Gn 19.15–16)",
+            "text": "Quando o dia começou a raiar, os anjos insistiram que eu saísse depressa. Mesmo sabendo do perigo, meu coração ainda hesitava em largar a casa e tudo o que construí — até que, por pura misericórdia do Senhor, eles agarraram a minha mão, a da minha esposa e a das minhas filhas e nos tiraram para fora.",
+            "replies": []
+          },
+          {
+            "characterId": "criacao",
+            "role": "A ordem final (Gn 19.17)",
+            "text": "Já do lado de fora, a advertência ecoou clara: “Fuja por sua vida! Não olhe para trás nem pare em lugar algum da campina; fuja para as montanhas para não perecer!”",
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-gn19-zoar-sal",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Nascer do sol · Zoar e o juízo",
+        "ref": "Gn 19.18–26 · ONBV",
+        "badge": "Gênesis 19 · Parte 3/5 · Juízo sobre a campina",
+        "image": "assets/media/gn_19/gn19_juizo_zoar_post.jpg",
+        "mediaHint": "Alvorada intensa sobre a campina do Jordão: ao fundo distante, fogo e fumaça caem dos céus sobre Sodoma e Gomorra; em primeiro plano, Ló e suas filhas alcançam a pequena vila de Zoar.",
+        "featuredCharacters": [
+          "lo"
+        ],
+        "likes": 518,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os anjos atendem o pedido de "
+          },
+          {
+            "type": "mention",
+            "characterId": "lo",
+            "value": "@lo.sobrinho"
+          },
+          {
+            "type": "text",
+            "value": " e poupam a pequena cidade de "
+          },
+          {
+            "type": "term",
+            "key": "zoar",
+            "value": "Zoar"
+          },
+          {
+            "type": "text",
+            "value": ". Assim que Ló entra em segurança ao nascer do sol, o Senhor faz chover enxofre e fogo sobre Sodoma e Gomorra — mas a esposa de Ló olha para trás e torna-se uma "
+          },
+          {
+            "type": "term",
+            "key": "estatuaDeSal",
+            "value": "estátua de sal"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-19-18-26",
+          "ref": "Gênesis 19.18–26",
+          "book": "gn",
+          "chapter": 19,
+          "fromVerse": 18,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.19.NVI"
+        },
+        "contextNote": "O mesmo vale que em Gn 13.10 parecia “o jardim do Senhor” transforma-se em deserto de sal e cinzas. O apego ao passado custou à mulher de Ló a própria vida já fora da cidade.",
+        "comments": []
+      },
+      {
+        "id": "post-gn19-abraao-mirante",
+        "type": "image",
+        "characterId": "abraao",
+        "time": "Manhã em Manre · Fumaça no vale",
+        "ref": "Gn 19.27–29 · ONBV",
+        "badge": "Gênesis 19 · Parte 4/5 · Deus lembrou-se de Abraão",
+        "image": "assets/media/gn_19/gn19_fumaca_campina_post.jpg",
+        "mediaHint": "Abraão (aparência canônica) em silêncio solene no alto das colinas de Manre pela manhã, observando a grande coluna de fumaça elevando-se ao longe sobre a campina destruída.",
+        "featuredCharacters": [
+          "abraao"
+        ],
+        "likes": 594,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Levantei-me cedo e voltei exatamente ao lugar onde ontem intercedi diante do Senhor. Olhando para o vale de Sodoma e Gomorra, vi apenas uma densa fumaça subindo como de uma fornalha. Só depois soube que Deus se lembrou da minha oração e salvou "
+          },
+          {
+            "type": "mention",
+            "characterId": "lo",
+            "value": "@lo.sobrinho"
+          },
+          {
+            "type": "text",
+            "value": " do meio da catástrofe."
+          }
+        ],
+        "verse": {
+          "id": "gn-19-27-29",
+          "ref": "Gênesis 19.27–29",
+          "book": "gn",
+          "chapter": 19,
+          "fromVerse": 27,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.19.NVI"
+        },
+        "contextNote": "Repare na ponte emocional com Gn 18: embora não houvesse dez justos em Sodoma, a intercessão de Abraão não foi em vão — Gn 19.29 diz expressamente que Deus “lembrou-se de Abraão e tirou Ló do meio da catástrofe”.",
+        "comments": []
+      },
+      {
+        "id": "post-gn19-caverna-zoar",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Montanhas de Zoar · Moabe e Amom",
+        "ref": "Gn 19.30–38 · ONBV",
+        "badge": "Gênesis 19 · Parte 5/5 · Desfecho sombrio",
+        "image": "assets/media/gn_19/gn19_caverna_montanhas_post.jpg",
+        "mediaHint": "Cena sóbria e respeitosa: entrada de uma caverna isolada nas montanhas rochosas acima de Zoar ao cair da noite, refletindo o isolamento e o peso final da escolha de Ló.",
+        "featuredCharacters": [
+          "lo"
+        ],
+        "likes": 388,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Com medo de ficar em Zoar, "
+          },
+          {
+            "type": "mention",
+            "characterId": "lo",
+            "value": "@lo.sobrinho"
+          },
+          {
+            "type": "text",
+            "value": " sobe para viver numa caverna nas montanhas com suas duas filhas. Isoladas e desesperadas por descendência, elas embriagam o pai em duas noites sucessivas — episódio sombrio de onde nascem os povos de "
+          },
+          {
+            "type": "term",
+            "key": "moabeAmom",
+            "value": "Moabe e Amom"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "gn-19-30-38",
+          "ref": "Gênesis 19.30–38",
+          "book": "gn",
+          "chapter": 19,
+          "fromVerse": 30,
+          "toVerse": 38,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.19.NVI"
+        },
+        "contextNote": "Ló saiu de Sodoma, mas o desespero e a corrupção moral da cidade ainda ecoaram na caverna. Mesmo assim, a narrativa bíblica posterior mostrará que a graça de Deus alcança até os descendentes de Moabe por meio de Rute!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn19-1",
+      "eraId": "gn_19",
+      "seriesTitle": "Sodoma · Parte 1/2 — Fuga na Aurora",
+      "nextLabel": "Parte 2/2 — Fumaça sobre a Campina",
+      "nextReelId": "reel-gn19-2",
+      "characterId": "lo",
+      "videoAsset": "assets/media/gn_19/videos/gn19_fuga_madrugada.mp4",
+      "posterAsset": "assets/media/gn_19/gn19_fuga_madrugada_post.jpg",
+      "mediaHint": "Vídeo animado: aurora cinzenta e dourada enquanto os anjos conduzem Ló e sua família às pressas pelos portões de Sodoma ao som do vento forte da madrugada.",
+      "durationLabel": "0:12",
+      "likes": 510,
+      "caption": "Antes que o sol nasça sobre a campina, a misericórdia de Deus segura Ló pela mão e o conduz para fora de Sodoma.",
+      "subtitle": "“Porque o Senhor teve misericórdia dele, os homens o tomaram pela mão.” — Gn 19.16",
+      "ref": "Gn 19.12–22 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn19-2",
+      "eraId": "gn_19",
+      "seriesTitle": "Sodoma · Parte 2/2 — O Olhar de Abraão",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn19-1",
+      "characterId": "abraao",
+      "videoAsset": "assets/media/gn_19/videos/gn19_fumaca_campina.mp4",
+      "posterAsset": "assets/media/gn_19/gn19_fumaca_campina_post.jpg",
+      "mediaHint": "Vídeo animado: fumaça espessa subindo silenciosamente no horizonte distante enquanto Abraão observa com sobriedade das colinas de Manre.",
+      "durationLabel": "0:12",
+      "likes": 556,
+      "caption": "Ao ver a fumaça subir sobre o vale, meu coração apertou — mas Deus se lembrou da minha intercessão e salvou Ló.",
+      "subtitle": "“Quando Deus destruiu as cidades da campina, lembrou-se de Abraão e tirou Ló.” — Gn 19.29",
+      "ref": "Gn 19.23–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

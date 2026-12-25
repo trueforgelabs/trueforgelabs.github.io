@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ouveDoCeu": {
+      "word": "ouve do céu",
+      "characterId": "salomao",
+      "question": "Por que a sua oração repete tanto 'ouve do céu'?",
+      "characterAnswer": "Porque eu sabia que o povo ia pecar e sofrer. O templo não seria um amuleto; seria o lugar para onde se voltar em arrependimento. Pedi que Deus ouvisse até o estrangeiro que viesse orar ali.",
+      "appNote": "Relato paralelo em 1 Rs 8.22–53. Daniel orava voltado para Jerusalém no exílio (Dn 6.10), seguindo o pedido de 2 Cr 6.36–39.",
+      "ref": "2 Cr 6.18–21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_06",
+      "title": "A Oração de Dedicação",
+      "ref": "2 Cr 6.1–42",
+      "state": "playable",
+      "description": "Salomão abençoa o povo e, de joelhos sobre uma plataforma de bronze, ora com as mãos estendidas para o céu. Ele pede que Deus ouça as orações feitas em direção ao templo: no pecado, na seca, na guerra, na doença, e até as do estrangeiro. Termina pedindo que o Senhor entre no seu lugar de descanso.",
+      "avatars": [
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_06": [
+      {
+        "id": "st-2cr06-1",
+        "characterId": "salomao",
+        "time": "Plataforma de Bronze · Pátio do Templo",
+        "image": "assets/media/2cr_06/2cr06_oracao_de_dedicacao_post.jpg",
+        "mediaHint": "Salomão ajoelhado sobre uma plataforma de bronze no meio do pátio do templo, com as mãos estendidas para o céu, diante de uma multidão de Israel.",
+        "ref": "2 Cr 6.1–42 · ONBV",
+        "caption": "Fiz uma plataforma de bronze e a coloquei no meio do pátio. Subi nela, me ajoelhei diante de todo o povo e estendi as mãos para o céu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_06": [
+      {
+        "id": "post-2cr06-oracao-de-dedicacao",
+        "type": "image",
+        "characterId": "salomao",
+        "time": "Plataforma de Bronze · Pátio do Templo",
+        "ref": "2 Cr 6.1–42 · ONBV",
+        "badge": "2 Crônicas 6 · Jerusalém · Ouve do Céu",
+        "image": "assets/media/2cr_06/2cr06_oracao_de_dedicacao_post.jpg",
+        "mediaHint": "Salomão ajoelhado sobre uma plataforma de bronze no meio do pátio do templo, com as mãos estendidas para o céu, diante de uma multidão de Israel.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mas é possível Deus morar na terra com os homens? Nem os céus podem contê-lo, quanto menos esta casa! Mesmo assim, pedi: ouve do céu a oração do teu servo e do teu povo. Quando pecarem e se voltarem para ti, "
+          },
+          {
+            "type": "term",
+            "key": "ouveDoCeu",
+            "value": "ouve do céu"
+          },
+          {
+            "type": "text",
+            "value": " e perdoa."
+          }
+        ],
+        "verse": {
+          "id": "2cr-06-1-42",
+          "ref": "2 Crônicas 6.1–42",
+          "book": "2cr",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 42,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.6.NVI"
+        },
+        "contextNote": "Crônicas termina a oração com as palavras do Sl 132.8–10: entra no teu lugar de descanso, tu e a arca do teu poder (2 Cr 6.41–42).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr06-1",
+      "eraId": "2cr_06",
+      "seriesTitle": "2 Crônicas · O Templo de Salomão",
+      "nextLabel": "Ir para 2 Cr 7",
+      "nextReelId": "reel-2cr07-1",
+      "characterId": "salomao",
+      "videoAsset": "assets/media/2cr_06/videos/2cr06_oracao_de_dedicacao_reel.mp4",
+      "posterAsset": "assets/media/2cr_06/2cr06_oracao_de_dedicacao_post.jpg",
+      "mediaHint": "Salomão ajoelhado sobre uma plataforma de bronze no meio do pátio do templo, com as mãos estendidas para o céu, diante de uma multidão de Israel.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Nem os céus podem conter-te. Mesmo assim, ouve do céu e perdoa.",
+      "subtitle": "“é possível Deus morar na terra com os homens?” — 2 Cr 6.18",
+      "ref": "2 Cr 6.1–42 · ONBV",
+      "comments": []
+    }
+  ]
+}

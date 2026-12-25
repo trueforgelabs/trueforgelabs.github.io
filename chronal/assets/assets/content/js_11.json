@@ -1,0 +1,123 @@
+{
+  "characters": {},
+  "terms": {
+    "naoTemasCarros": {
+      "word": "tão numeroso quanto a areia da praia",
+      "characterId": "josue",
+      "question": "Diante de tantos cavalos e carros de guerra reunidos por Jabim de Hazor, o que impediu o exército de recuar?",
+      "characterAnswer": "A palavra do Senhor na véspera! Ele nos ordenou até inutilizar os cavalos e queimar os carros depois da vitória — porque Israel nunca deve confiar em carros de guerra, mas unicamente no Deus vivo. E Ele cumpriu cada palavra que tinha falado a Moisés!",
+      "appNote": "A destruição dos carros de guerra (Js 11.6,9) reflete Dt 17.16: Israel não devia acumular cavalaria como as potências vizinhas, mas depender do Senhor.",
+      "ref": "Js 11.4–9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_11",
+      "title": "A Campanha do Norte e Hazor",
+      "ref": "Js 11.1–23",
+      "state": "playable",
+      "description": "Jabim, rei de Hazor, reúne uma imensa coalizão de reis do norte junto às águas de Merom com numerosos cavalos e carros de guerra. O Senhor entrega todos nas mãos de Josué, e a terra descansa da guerra.",
+      "avatars": [
+        "josue",
+        "nova_geracao",
+        "calebe",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_11": [
+      {
+        "id": "st-js11-1",
+        "characterId": "josue",
+        "time": "Águas de Merom e Hazor · Norte de Canaã",
+        "image": "assets/media/js_11/js11_hazor_norte_post.jpg",
+        "mediaHint": "Exército israelita avançando ao amanhecer sobre as colinas verdes próximas às águas de Merom, com Hazor ao fundo e o sol rompendo as nuvens sobre o norte de Canaã.",
+        "ref": "Js 11.1–23 · ONBV",
+        "caption": "Jabim de Hazor juntou um exército tão numeroso quanto a areia da praia, cheio de cavalos e carros de ferro! Mas o Senhor me disse para não temer — avançamos de surpresa nas águas de Merom, tomamos Hazor, e finalmente a terra repousou das guerras!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_11": [
+      {
+        "id": "post-js11-hazor-norte",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Águas de Merom e Hazor · Norte de Canaã",
+        "ref": "Js 11.1–23 · ONBV",
+        "badge": "Josué 11 · Coalizão do Norte · Queda de Hazor",
+        "image": "assets/media/js_11/js11_hazor_norte_post.jpg",
+        "mediaHint": "Exército israelita avançando ao amanhecer sobre as colinas verdes próximas às águas de Merom, com Hazor ao fundo e o sol rompendo as nuvens sobre o norte de Canaã.",
+        "featuredCharacters": [
+          "josue",
+          "nova_geracao",
+          "calebe"
+        ],
+        "likes": 1007,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No norte, os reis se uniram em um exército "
+          },
+          {
+            "type": "term",
+            "key": "naoTemasCarros",
+            "value": "tão numeroso quanto a areia da praia"
+          },
+          {
+            "type": "text",
+            "value": ", mas o Senhor nos deu vitória nas águas de Merom e tomamos Hazor! Com "
+          },
+          {
+            "type": "mention",
+            "characterId": "nova_geracao",
+            "value": "@filhos.deserto"
+          },
+          {
+            "type": "text",
+            "value": ", cumprimos tudo o que o Senhor tinha ordenado a Moisés — e agora a terra descansa da guerra!"
+          }
+        ],
+        "verse": {
+          "id": "js-11-1-23",
+          "ref": "Josué 11.1–23",
+          "book": "js",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.11.NVI"
+        },
+        "contextNote": "Com a queda de Hazor, principal fortaleza da Galileia, concluem-se as grandes campanhas militares centrais, do sul e do norte.",
+        "comments": [
+          {
+            "characterId": "calebe",
+            "role": "Companheiro de Josué",
+            "text": "Depois de tantos anos de marcha e batalha, ver a terra descansar nas mãos de Israel prova que nem uma promessa do Senhor cai por terra!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js11-1",
+      "eraId": "js_11",
+      "seriesTitle": "Conquista da Promessa · Hazor",
+      "nextLabel": "Ir para Js 12",
+      "nextReelId": "reel-js12-1",
+      "characterId": "josue",
+      "videoAsset": "assets/media/js_11/videos/js11_hazor_norte_reel.mp4",
+      "posterAsset": "assets/media/js_11/js11_hazor_norte_post.jpg",
+      "mediaHint": "Exército israelita avançando ao amanhecer sobre as colinas verdes próximas às águas de Merom, com Hazor ao fundo e o sol rompendo as nuvens sobre o norte de Canaã.",
+      "durationLabel": "0:32",
+      "likes": 989,
+      "caption": "Cavalos e carros numerosos como a areia da praia não resistiram ao Senhor. Hazor caiu, e a terra finalmente descansou da guerra!",
+      "subtitle": "“Assim Josué conquistou toda aquela terra... Então a terra descansou das guerras.” — Js 11.23",
+      "ref": "Js 11.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

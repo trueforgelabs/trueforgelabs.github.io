@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo6": {
+      "word": "não me castigue quando estiver muito irado",
+      "characterId": "davi",
+      "question": "O que mudou no fim da oração?",
+      "characterAnswer": "Nada lá fora tinha mudado ainda. Mudou a certeza dentro de mim: o Senhor ouviu o meu choro. Os meus inimigos teriam de recuar.",
+      "appNote": "O Sl 6 é o primeiro dos sete 'salmos penitenciais' da tradição cristã (6; 32; 38; 51; 102; 130; 143). Jesus cita 6.8 em Mt 7.23.",
+      "ref": "Sl 6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_06",
+      "title": "Lágrimas na Cama",
+      "ref": "Sl 6.1–10",
+      "state": "playable",
+      "description": "Davi pede que Deus não o castigue na sua ira. Está fraco, com os ossos abalados e a alma angustiada. Inunda a cama de lágrimas todas as noites. Mas termina certo de que o Senhor ouviu o seu choro.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_06": [
+      {
+        "id": "st-sl06-1",
+        "characterId": "davi",
+        "time": "Noites de Choro",
+        "image": "assets/media/sl_06/sl06_salmo_6_post.jpg",
+        "mediaHint": "Davi sentado na cama à noite com o rosto entre as mãos, o travesseiro molhado de lágrimas, à luz fraca de uma lamparina.",
+        "ref": "Sl 6.1–10 · ONBV",
+        "caption": "Estou cansado de tanto gemer. Todas as noites molho a minha cama com lágrimas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_06": [
+      {
+        "id": "post-sl06-salmo-6",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Noites de Choro",
+        "ref": "Sl 6.1–10 · ONBV",
+        "badge": "Salmos 6 · Salmo de Davi · O Senhor Ouviu o Choro",
+        "image": "assets/media/sl_06/sl06_salmo_6_post.jpg",
+        "mediaHint": "Davi sentado na cama à noite com o rosto entre as mãos, o travesseiro molhado de lágrimas, à luz fraca de uma lamparina.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Senhor, "
+          },
+          {
+            "type": "term",
+            "key": "salmo6",
+            "value": "não me castigue quando estiver muito irado"
+          },
+          {
+            "type": "text",
+            "value": ". Tenha compaixão de mim, porque estou fraco; os meus ossos tremem. Até quando? Mas agora eu sei: o Senhor ouviu o meu choro e aceitou a minha oração."
+          }
+        ],
+        "verse": {
+          "id": "sl-06-1-10",
+          "ref": "Salmos 6.1–10",
+          "book": "sl",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.6.NVI"
+        },
+        "contextNote": "O título traz 'em oitava', provavelmente uma indicação musical.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl06-1",
+      "eraId": "sl_06",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 7",
+      "nextReelId": "reel-sl07-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_06/videos/sl06_salmo_6_reel.mp4",
+      "posterAsset": "assets/media/sl_06/sl06_salmo_6_post.jpg",
+      "mediaHint": "Davi sentado na cama à noite com o rosto entre as mãos, o travesseiro molhado de lágrimas, à luz fraca de uma lamparina.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Molhei a cama de lágrimas, e o Senhor ouviu o meu choro.",
+      "subtitle": "“não me castigue quando estiver muito irado” — Sl 6.1",
+      "ref": "Sl 6.1–10 · ONBV",
+      "comments": []
+    }
+  ]
+}

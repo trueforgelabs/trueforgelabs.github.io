@@ -1,0 +1,154 @@
+{
+  "characters": {
+    "jotao": {
+      "id": "jotao",
+      "name": "Jotão",
+      "handle": "@jotao.gerizim",
+      "avatar": "assets/characters/jotao/avatar.jpg",
+      "sheetAsset": "assets/characters/jotao/sheet.jpg",
+      "status": "O filho mais novo que escapou",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_09",
+      "bio": "Caçula de Gideão, o único dos setenta irmãos que sobreviveu à pedra de Ofra. Do alto do monte Gerizim contei aos homens de Siquém a parábola das árvores e do espinheiro.",
+      "lineage": "Filho caçula de Gideão (Jerubaal)"
+    },
+    "abimeleque_siquem": {
+      "id": "abimeleque_siquem",
+      "name": "Abimeleque",
+      "handle": "@abimeleque.siquem",
+      "avatar": "assets/characters/abimeleque_siquem/avatar.jpg",
+      "sheetAsset": "assets/characters/abimeleque_siquem/sheet.jpg",
+      "status": "Rei de Siquém à custa de seus irmãos",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "jz_09",
+      "bio": "Filho de Gideão com uma mulher de Siquém. Convenci a família de minha mãe a me fazer rei e paguei a ambição com sangue — até o dia em que uma pedra de moinho caiu do alto da torre de Tebes.",
+      "lineage": "Filho de Gideão com uma mulher de Siquém"
+    }
+  },
+  "terms": {
+    "espinheiro": {
+      "word": "espinheiro",
+      "characterId": "jotao",
+      "question": "Por que você comparou Abimeleque a um espinheiro?",
+      "characterAnswer": "Porque o espinheiro não dá fruto, não dá óleo nem vinho, e não tem sombra para ninguém! Mesmo assim ele convida as árvores a se abrigarem debaixo dele e ameaça queimar os cedros. Um rei que só sabe ferir acaba incendiando o próprio povo.",
+      "appNote": "A fábula de Jotão (Jz 9.7–15) é uma das primeiras críticas à monarquia em Israel. Ela se cumpre literalmente: fogo sai de Abimeleque contra Siquém e de Siquém contra Abimeleque (vv. 20, 49, 57).",
+      "ref": "Jz 9.7–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_09",
+      "title": "A Parábola do Espinheiro",
+      "ref": "Jz 9.1–57",
+      "state": "playable",
+      "description": "Abimeleque convence Siquém a fazê-lo rei e mata setenta irmãos sobre uma só pedra. Só Jotão escapa e grita do monte Gerizim a parábola das árvores. Três anos depois, Siquém se volta contra Abimeleque, que morre atingido por uma pedra de moinho em Tebes.",
+      "avatars": [
+        "jotao",
+        "abimeleque_siquem",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_09": [
+      {
+        "id": "st-jz09-1",
+        "characterId": "jotao",
+        "time": "Topo do Monte Gerizim · Acima de Siquém",
+        "image": "assets/media/jz_09/jz09_jotao_espinheiro_post.jpg",
+        "mediaHint": "Jotão, jovem, de pé no alto do monte Gerizim gritando para a multidão em Siquém lá embaixo, com oliveiras, figueiras, videiras e um espinheiro ilustrados ao redor.",
+        "ref": "Jz 9.1–57 · ONBV",
+        "caption": "Escapei escondido quando mataram os meus setenta irmãos. Subi ao alto do Gerizim e gritei aos homens de Siquém: ouçam-me, para que Deus também ouça vocês!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_09": [
+      {
+        "id": "post-jz09-jotao-espinheiro",
+        "type": "image",
+        "characterId": "jotao",
+        "time": "Topo do Monte Gerizim · Acima de Siquém",
+        "ref": "Jz 9.1–57 · ONBV",
+        "badge": "Juízes 9 · Abimeleque · As Árvores Procuram um Rei",
+        "image": "assets/media/jz_09/jz09_jotao_espinheiro_post.jpg",
+        "mediaHint": "Jotão, jovem, de pé no alto do monte Gerizim gritando para a multidão em Siquém lá embaixo, com oliveiras, figueiras, videiras e um espinheiro ilustrados ao redor.",
+        "featuredCharacters": [
+          "jotao",
+          "abimeleque_siquem"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "As árvores pediram à oliveira, à figueira e à videira que reinassem — e todas recusaram. Só o "
+          },
+          {
+            "type": "term",
+            "key": "espinheiro",
+            "value": "espinheiro"
+          },
+          {
+            "type": "text",
+            "value": " aceitou! Homens de Siquém, se agiram com honestidade com a casa de Gideão, alegrem-se com "
+          },
+          {
+            "type": "mention",
+            "characterId": "abimeleque_siquem",
+            "value": "@abimeleque.siquem"
+          },
+          {
+            "type": "text",
+            "value": ". Se não, que saia fogo entre vocês."
+          }
+        ],
+        "verse": {
+          "id": "jz-09-1-57",
+          "ref": "Juízes 9.1–57",
+          "book": "jz",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 57,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.9.NVI"
+        },
+        "contextNote": "Abimeleque morre em Tebes ferido por uma pedra de moinho lançada por uma mulher (Jz 9.53) e pede ao escudeiro que o mate para não dizerem que uma mulher o matou.",
+        "comments": [
+          {
+            "characterId": "abimeleque_siquem",
+            "role": "Rei de Siquém",
+            "text": "Lembrem-se de que eu sou carne e sangue de vocês! Melhor um rei só do que setenta filhos de Jerubaal mandando em Siquém.",
+            "replies": [
+              {
+                "characterId": "jotao",
+                "role": "Filho caçula de Gideão",
+                "text": "Você subiu ao trono pisando no sangue dos seus irmãos. O fogo que você acendeu vai voltar para você."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz09-1",
+      "eraId": "jz_09",
+      "seriesTitle": "Tempo dos Juízes · A Coroa de Espinhos de Siquém",
+      "nextLabel": "Ir para Jz 10",
+      "nextReelId": "reel-jz10-1",
+      "characterId": "jotao",
+      "videoAsset": "assets/media/jz_09/videos/jz09_jotao_espinheiro_reel.mp4",
+      "posterAsset": "assets/media/jz_09/jz09_jotao_espinheiro_post.jpg",
+      "mediaHint": "Jotão, jovem, de pé no alto do monte Gerizim gritando para a multidão em Siquém lá embaixo, com oliveiras, figueiras, videiras e um espinheiro ilustrados ao redor.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "As árvores procuraram um rei, e só o espinheiro aceitou. Siquém escolheu Abimeleque.",
+      "subtitle": "“Se realmente querem ungir-me rei sobre vocês, venham procurar abrigo debaixo da minha sombra!” — Jz 9.15",
+      "ref": "Jz 9.1–57 · ONBV",
+      "comments": []
+    }
+  ]
+}

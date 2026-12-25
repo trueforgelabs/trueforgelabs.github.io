@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "baalZebube": {
+      "word": "que ele morreria por ter consultado Baal-Zebube",
+      "characterId": "elias",
+      "question": "Por que consultar Baal-Zebube era tão grave?",
+      "characterAnswer": "Porque o rei de Israel foi perguntar sobre a própria vida a um deus dos filisteus, como se o Senhor não existisse. Quem procura outros deuses no dia da aflição mostra em quem realmente confia.",
+      "appNote": "Baal-Zebube, 'senhor das moscas', era cultuado em Ecrom. O nome reaparece no Novo Testamento como Belzebu (Mt 12.24). A roupa de pelos e o cinto de couro de Elias (2 Rs 1.8) lembram João Batista (Mt 3.4).",
+      "ref": "2 Rs 1.3–6, 16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_01",
+      "title": "Fogo do Céu sobre os Cinquenta",
+      "ref": "2 Rs 1.1–18",
+      "state": "playable",
+      "description": "O rei Acazias cai do terraço do palácio em Samaria e manda consultar Baal-Zebube, deus de Ecrom. Elias intercepta os mensageiros: há Deus em Israel! Dois oficiais com cinquenta soldados cada são consumidos pelo fogo do céu; o terceiro implora pela vida. Elias anuncia a morte de Acazias pessoalmente, e Jorão reina em seu lugar.",
+      "avatars": [
+        "elias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_01": [
+      {
+        "id": "st-2rs01-1",
+        "characterId": "elias",
+        "time": "Caminho de Ecrom · Colina de Elias",
+        "image": "assets/media/2rs_01/2rs01_fogo_do_ceu_post.jpg",
+        "mediaHint": "O profeta Elias, vestido de pelos e cinto de couro, sentado no alto de uma colina enquanto fogo desce do céu sobre um oficial e cinquenta soldados com lanças ao pé do monte.",
+        "ref": "2 Rs 1.1–18 · ONBV",
+        "caption": "Os mensageiros do rei iam a Ecrom consultar Baal-Zebube. Saí ao encontro deles: por acaso não há Deus em Israel?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_01": [
+      {
+        "id": "post-2rs01-fogo-do-ceu",
+        "type": "image",
+        "characterId": "elias",
+        "time": "Caminho de Ecrom · Colina de Elias",
+        "ref": "2 Rs 1.1–18 · ONBV",
+        "badge": "2 Reis 1 · Samaria · Há Deus em Israel",
+        "image": "assets/media/2rs_01/2rs01_fogo_do_ceu_post.jpg",
+        "mediaHint": "O profeta Elias, vestido de pelos e cinto de couro, sentado no alto de uma colina enquanto fogo desce do céu sobre um oficial e cinquenta soldados com lanças ao pé do monte.",
+        "featuredCharacters": [
+          "elias"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei mandou cinquenta soldados me buscarem: homem de Deus, desça! Respondi: se eu sou um homem de Deus, que desça fogo do céu! E desceu, duas vezes. O terceiro oficial se ajoelhou e pediu pela vida dos seus homens. Desci com ele e disse ao rei "
+          },
+          {
+            "type": "term",
+            "key": "baalZebube",
+            "value": "que ele morreria por ter consultado Baal-Zebube"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2rs-01-1-18",
+          "ref": "2 Reis 1.1–18",
+          "book": "2rs",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.1.NVI"
+        },
+        "contextNote": "Acazias morre sem filhos, e seu irmão Jorão assume o trono de Israel (2 Rs 1.17).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs01-1",
+      "eraId": "2rs_01",
+      "seriesTitle": "2 Reis · Elias e Eliseu",
+      "nextLabel": "Ir para 2 Rs 2",
+      "nextReelId": "reel-2rs02-1",
+      "characterId": "elias",
+      "videoAsset": "assets/media/2rs_01/videos/2rs01_fogo_do_ceu_reel.mp4",
+      "posterAsset": "assets/media/2rs_01/2rs01_fogo_do_ceu_post.jpg",
+      "mediaHint": "O profeta Elias, vestido de pelos e cinto de couro, sentado no alto de uma colina enquanto fogo desce do céu sobre um oficial e cinquenta soldados com lanças ao pé do monte.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Se eu sou um homem de Deus, que desça fogo do céu! E o fogo desceu.",
+      "subtitle": "“Se eu sou um homem de Deus, que desça fogo do céu” — 2 Rs 1.10",
+      "ref": "2 Rs 1.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

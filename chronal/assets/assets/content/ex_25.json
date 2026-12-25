@@ -1,0 +1,160 @@
+{
+  "characters": {},
+  "terms": {
+    "santuarioHabitar": {
+      "word": "“Façam-me um santuário para que eu habite no meio deles”",
+      "characterId": "moises",
+      "question": "Qual é o objetivo central do Tabernáculo em Êxodo 25?",
+      "characterAnswer": "Desde que a humanidade deixou o Jardim do Éden, o grande desejo de Deus sempre foi voltar a habitar no meio do seu povo! O Tabernáculo não é uma prisão para o Criador — é a sua tenda real montada no centro do acampamento de Israel, mostrando que Ele caminha conosco!",
+      "appNote": "Repare também em Êxodo 25.2: Deus só aceita ofertas trazidas por “todo aquele cujo coração o mover voluntariamente” — nunca por imposto forçado!",
+      "ref": "Êx 25.1–9 · ONBV"
+    },
+    "arcaPropiciatorio": {
+      "word": "Arca da Aliança e Propiciatório com querubins",
+      "characterId": "moises",
+      "question": "Por que o projeto começa pela Arca da Aliança antes mesmo das paredes do Tabernáculo?",
+      "characterAnswer": "Porque Deus desenha o santuário de dentro para fora — começando pelo coração da sua presença! A Arca de acácia revestida de ouro puro guarda as Tábuas do Testemunho; sobre ela vai a tampa de ouro puro (o Propiciatório) com dois querubins de asas estendidas — o lugar onde Deus promete nos encontrar e falar conosco!",
+      "appNote": "A Mesa com os doze Pães da Presença representa a comunhão contínua das 12 tribos com Deus, e o Candelabro de sete braços (Menorá) em forma de amendoeira florida evoca a Árvore da Vida do Éden!",
+      "ref": "Êx 25.10–40 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_25",
+      "title": "Projeto do Santuário · A Arca, a Mesa e o Candelabro",
+      "ref": "Êx 25.1–40",
+      "state": "playable",
+      "description": "No alto do Sinai, Deus revela a Moisés o projeto sagrado para habitar no meio de Israel: ofertas voluntárias, a Arca da Aliança, a Mesa dos Pães e o Candelabro de Ouro.",
+      "avatars": [
+        "moises",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_25": [
+      {
+        "id": "st-ex25-1",
+        "characterId": "moises",
+        "time": "Cume do Sinai · Visão do modelo celestial",
+        "image": "assets/media/ex_25/ex25_arca_alianca_post.jpg",
+        "mediaHint": "Visão luminosa no cume do Sinai: projeto dourado radiante da Arca da Aliança com dois querubins de asas estendidas sobre o propiciatório, varas laterais e brilho celeste sereno.",
+        "ref": "Êx 25.1–22 · ONBV",
+        "caption": "“Façam-me um santuário para que eu habite no meio deles!” Do meio dos dois querubins sobre o propiciatório da Arca, o Senhor prometeu nos encontrar!"
+      },
+      {
+        "id": "st-ex25-2",
+        "characterId": "moises",
+        "time": "Sinai · A Mesa e a Menorá",
+        "image": "assets/media/ex_25/ex25_mesa_menora_post.jpg",
+        "mediaHint": "Ilustração editorial dourada do interior do Lugar Santo: a Mesa de acácia revestida de ouro com os doze Pães da Presença e o Candelabro de ouro puro (Menorá) de sete braços em forma de amendoeira florida iluminando suavemente.",
+        "ref": "Êx 25.23–40 · ONBV",
+        "caption": "Os doze Pães da Presença sobre a mesa de ouro e o Candelabro de sete braços esculpido em flores de amendoeira — a luz e a árvore da vida de volta no meio do povo!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_25": [
+      {
+        "id": "post-ex25-ofertas-arca",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Cume do Sinai · Coração voluntário",
+        "ref": "Êx 25.1–22 · ONBV",
+        "badge": "Êxodo 25 · Parte 1/2 · Arca da Aliança",
+        "image": "assets/media/ex_25/ex25_arca_alianca_post.jpg",
+        "mediaHint": "A Arca da Aliança desenhada em esplendor dourado e madeira de acácia com dois querubins voltados um para o outro sobre o propiciatório, revelada a Moisés na nuvem do Sinai.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 965,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No alto do monte, Deus me mostrou o modelo celestial e revelou o desejo do seu coração: "
+          },
+          {
+            "type": "term",
+            "key": "santuarioHabitar",
+            "value": "“Façam-me um santuário para que eu habite no meio deles”"
+          },
+          {
+            "type": "text",
+            "value": "! Tudo será feito apenas com ofertas voluntárias do coração — começando pela "
+          },
+          {
+            "type": "term",
+            "key": "arcaPropiciatorio",
+            "value": "Arca da Aliança e Propiciatório com querubins"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ex-25-1-22",
+          "ref": "Êxodo 25.1–22",
+          "book": "ex",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.25.NVI"
+        },
+        "contextNote": "Repare no simbolismo das varas permanentes na Arca (v. 15): o Deus de Israel não é um ídolo preso a um templo fixo — Ele é um Deus peregrino que caminha junto com seu povo no deserto!",
+        "comments": []
+      },
+      {
+        "id": "post-ex25-mesa-menora",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Cume do Sinai · Pão e Luz",
+        "ref": "Êx 25.23–40 · ONBV",
+        "badge": "Êxodo 25 · Parte 2/2 · A Mesa e a Menorá",
+        "image": "assets/media/ex_25/ex25_mesa_menora_post.jpg",
+        "mediaHint": "Visão detalhada e serena da Mesa dos Pães da Presença e do Candelabro de ouro batido (Menorá) de sete lâmpadas esculpido em cálices de flores de amendoeira brilhando em luz cálida.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 890,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao lado da Arca, o Lugar Santo abrigará dois sinais constantes de vida e comunhão: a Mesa de ouro com os Pães da Presença sempre diante de Deus e o Candelabro de sete braços (Menorá) moldado numa peça única de ouro batido com flores de amendoeira — lembrando o Jardim do Éden!"
+          }
+        ],
+        "verse": {
+          "id": "ex-25-23-40",
+          "ref": "Êxodo 25.23–40",
+          "book": "ex",
+          "chapter": 25,
+          "fromVerse": 23,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.25.NVI"
+        },
+        "contextNote": "A amendoeira era a primeira árvore a florescer na primavera em Israel, simbolizando vigilância e vida nova. O Tabernáculo inteiro é desenhado como um pequeno Éden restaurado no meio do deserto!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex25-1",
+      "eraId": "ex_25",
+      "seriesTitle": "Projeto do Santuário · A Arca e a Menorá",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex25-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_25/videos/ex25_arca_alianca.mp4",
+      "posterAsset": "assets/media/ex_25/ex25_arca_alianca_post.jpg",
+      "mediaHint": "Vídeo animado: luz dourada revelando no alto do Sinai os detalhes da Arca da Aliança, da Mesa dos Pães e das sete chamas acesas do Candelabro de Ouro.",
+      "durationLabel": "0:12",
+      "likes": 910,
+      "caption": "No cume do Sinai, Deus desenha o santuário para voltar a habitar no meio do seu povo.",
+      "subtitle": "“Façam-me um santuário para que eu habite no meio deles.” — Êx 25.8",
+      "ref": "Êx 25.8–40 · ONBV",
+      "comments": []
+    }
+  ]
+}

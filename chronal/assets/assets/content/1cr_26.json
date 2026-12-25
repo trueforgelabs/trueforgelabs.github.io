@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "bencaoDeObedeEdom": {
+      "word": "Deus tinha abençoado a minha casa ricamente",
+      "characterId": "obede_edom",
+      "question": "O que aconteceu com a sua família depois que a arca saiu da sua casa?",
+      "characterAnswer": "A bênção não foi embora com a arca. Meus filhos cresceram e se tornaram guardas da casa do Senhor. Quem recebeu a presença de Deus por três meses passou a vida inteira servindo à porta dela.",
+      "appNote": "Obede-Edom recebe a arca em 1 Cr 13.14 e serve como porteiro em 15.24 e 16.38. Seus filhos estão em 1 Cr 26.4–8.",
+      "ref": "1 Cr 26.4–8, 15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1cr_26",
+      "title": "Os Guardas das Portas",
+      "ref": "1 Cr 26.1–32",
+      "state": "playable",
+      "description": "Os porteiros são organizados por famílias, entre elas a de Obede-Edom, com muitos filhos capazes. As portas são sorteadas para cada família. Outros levitas cuidam dos tesouros do templo e das ofertas consagradas desde Samuel, Saul, Abner e Joabe. Há também oficiais e juízes espalhados por Israel.",
+      "avatars": [
+        "obede_edom",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1cr_26": [
+      {
+        "id": "st-1cr26-1",
+        "characterId": "obede_edom",
+        "time": "Portas do Templo · Sorteio das Entradas",
+        "image": "assets/media/1cr_26/1cr26_guardas_das_portas_post.jpg",
+        "mediaHint": "Obede-Edom idoso com seus oito filhos de túnicas levíticas diante da porta sul do templo, segurando chaves e lanças, enquanto o depósito ao lado é guardado.",
+        "ref": "1 Cr 26.1–32 · ONBV",
+        "caption": "Deus tinha abençoado a minha casa desde os dias em que a arca ficou conosco. Tive oito filhos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1cr_26": [
+      {
+        "id": "post-1cr26-guardas-das-portas",
+        "type": "image",
+        "characterId": "obede_edom",
+        "time": "Portas do Templo · Sorteio das Entradas",
+        "ref": "1 Cr 26.1–32 · ONBV",
+        "badge": "1 Crônicas 26 · Templo · A Bênção de Obede-Edom",
+        "image": "assets/media/1cr_26/1cr26_guardas_das_portas_post.jpg",
+        "mediaHint": "Obede-Edom idoso com seus oito filhos de túnicas levíticas diante da porta sul do templo, segurando chaves e lanças, enquanto o depósito ao lado é guardado.",
+        "featuredCharacters": [
+          "obede_edom"
+        ],
+        "likes": 1062,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os meus filhos e netos eram homens capazes e fortes para o trabalho: sessenta e dois ao todo. Na sorte das portas, a porta sul ficou comigo, e o depósito, com meus filhos. "
+          },
+          {
+            "type": "term",
+            "key": "bencaoDeObedeEdom",
+            "value": "Deus tinha abençoado a minha casa ricamente"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1cr-26-1-32",
+          "ref": "1 Crônicas 26.1–32",
+          "book": "1cr",
+          "chapter": 26,
+          "fromVerse": 1,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CH.26.NVI"
+        },
+        "contextNote": "Os tesouros do templo incluíam os despojos consagrados por Samuel, Saul, Abner e Joabe (1 Cr 26.28).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1cr26-1",
+      "eraId": "1cr_26",
+      "seriesTitle": "1 Crônicas · O Lugar do Templo",
+      "nextLabel": "Ir para 1 Cr 27",
+      "nextReelId": "reel-1cr27-1",
+      "characterId": "obede_edom",
+      "videoAsset": "assets/media/1cr_26/videos/1cr26_guardas_das_portas_reel.mp4",
+      "posterAsset": "assets/media/1cr_26/1cr26_guardas_das_portas_post.jpg",
+      "mediaHint": "Obede-Edom idoso com seus oito filhos de túnicas levíticas diante da porta sul do templo, segurando chaves e lanças, enquanto o depósito ao lado é guardado.",
+      "durationLabel": "0:32",
+      "likes": 1156,
+      "caption": "A arca ficou três meses na minha casa. Minha família guardou as portas para sempre.",
+      "subtitle": "“Deus tinha abençoado Obede-Edom ricamente!” — 1 Cr 26.5",
+      "ref": "1 Cr 26.1–32 · ONBV",
+      "comments": []
+    }
+  ]
+}

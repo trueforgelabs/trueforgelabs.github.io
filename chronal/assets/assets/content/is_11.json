@@ -1,0 +1,104 @@
+{
+  "characters": {},
+  "terms": {
+    "isaias11": {
+      "word": "o lobo e a ovelha viverão juntos",
+      "characterId": "isaias",
+      "question": "Isso é literal ou figurado?",
+      "characterAnswer": "Eu vi uma paz tão completa que até a criação muda. Seja como for que aconteça, a mensagem é clara: no reino dele, a violência acaba.",
+      "appNote": "Rm 15.12 cita 11.10 sobre a raiz de Jessé. Ap 5.5 e 22.16 chamam Jesus de raiz de Davi. 11.9 é repetido em Hc 2.14.",
+      "ref": "Is 11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "is_11",
+      "title": "O Rebento de Jessé",
+      "ref": "Is 11.1–16",
+      "state": "playable",
+      "description": "Do tronco de Jessé brotará um rebento, e o Espírito do Senhor repousará sobre ele: sabedoria, entendimento, conselho, poder, conhecimento e temor do Senhor. Ele julgará os pobres com justiça. O lobo viverá com a ovelha, e uma criança os guiará. A terra se encherá do conhecimento do Senhor.",
+      "avatars": [
+        "isaias",
+        "jesse",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "is_11": [
+      {
+        "id": "st-is11-1",
+        "characterId": "isaias",
+        "time": "Um Broto no Tronco",
+        "image": "assets/media/is_11/is11_isaias_11_post.jpg",
+        "mediaHint": "Um toco de árvore cortado do qual brota um ramo verde, com um lobo e uma ovelha deitados juntos e uma criança brincando ao lado.",
+        "ref": "Is 11.1–16 · ONBV",
+        "caption": "Eu vi um broto nascer da velha raiz de Jessé."
+      }
+    ]
+  },
+  "postsByEra": {
+    "is_11": [
+      {
+        "id": "post-is11-isaias-11",
+        "type": "image",
+        "characterId": "isaias",
+        "time": "Um Broto no Tronco",
+        "ref": "Is 11.1–16 · ONBV",
+        "badge": "Isaías 11 · Judá · O Reino de Paz",
+        "image": "assets/media/is_11/is11_isaias_11_post.jpg",
+        "mediaHint": "Um toco de árvore cortado do qual brota um ramo verde, com um lobo e uma ovelha deitados juntos e uma criança brincando ao lado.",
+        "featuredCharacters": [
+          "isaias"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi um rei cheio do Espírito do Senhor, que julga os pobres com justiça. "
+          },
+          {
+            "type": "term",
+            "key": "isaias11",
+            "value": "o lobo e a ovelha viverão juntos"
+          },
+          {
+            "type": "text",
+            "value": ", guiados por uma criança."
+          }
+        ],
+        "verse": {
+          "id": "is-11-1-16",
+          "ref": "Isaías 11.1–16",
+          "book": "is",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ISA.11.NVI"
+        },
+        "contextNote": "Jessé era o pai de Davi (1 Sm 16). O tronco cortado indica que a dinastia parecerá morta antes de brotar de novo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-is11-1",
+      "eraId": "is_11",
+      "seriesTitle": "Isaías · A Visão sobre Judá",
+      "nextLabel": "Ir para Is 12",
+      "nextReelId": "reel-is12-1",
+      "characterId": "isaias",
+      "videoAsset": "assets/media/is_11/videos/is11_isaias_11_reel.mp4",
+      "posterAsset": "assets/media/is_11/is11_isaias_11_post.jpg",
+      "mediaHint": "Um toco de árvore cortado do qual brota um ramo verde, com um lobo e uma ovelha deitados juntos e uma criança brincando ao lado.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Eu vi: o lobo e a ovelha vão viver juntos.",
+      "subtitle": "“o lobo e a ovelha viverão juntos” — Is 11.6",
+      "ref": "Is 11.1–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

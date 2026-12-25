@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo95": {
+      "word": "Hoje, se ouvirem a sua voz",
+      "characterId": "criacao",
+      "question": "Por que o aviso depois do convite?",
+      "characterAnswer": "Porque é possível cantar com a boca e endurecer o coração. A geração do deserto viu milagres e mesmo assim duvidou. O salmo chama a ouvir hoje, sem adiar.",
+      "appNote": "Hb 3.7–4.11 cita longamente 95.7–11 para chamar os leitores a entrar no descanso de Deus. Meribá e Massá estão em Êx 17.1–7.",
+      "ref": "Sl 95 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_95",
+      "title": "Venham, Adoremos",
+      "ref": "Sl 95.1–11",
+      "state": "playable",
+      "description": "Um convite a cantar e a se ajoelhar diante do Senhor, o grande Rei, que fez os montes e o mar. Somos o seu rebanho. Mas há um aviso: hoje, se ouvirem a sua voz, não endureçam o coração como os pais em Meribá e Massá.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_95": [
+      {
+        "id": "st-sl95-1",
+        "characterId": "criacao",
+        "time": "Convite à Adoração",
+        "image": "assets/media/sl_95/sl95_salmo_95_post.jpg",
+        "mediaHint": "Um povo ajoelhado diante do templo ao som de cânticos, com montes e mar ao fundo e um pastor guiando ovelhas num campo próximo.",
+        "ref": "Sl 95.1–11 · ONBV",
+        "caption": "O salmista convida: venham, vamos cantar com alegria ao Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_95": [
+      {
+        "id": "post-sl95-salmo-95",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Convite à Adoração",
+        "ref": "Sl 95.1–11 · ONBV",
+        "badge": "Salmos 95 · Salmo · Hoje, se Ouvirem",
+        "image": "assets/media/sl_95/sl95_salmo_95_post.jpg",
+        "mediaHint": "Um povo ajoelhado diante do templo ao som de cânticos, com montes e mar ao fundo e um pastor guiando ovelhas num campo próximo.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 1215,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Venham, vamos nos ajoelhar diante do Senhor que nos criou! Ele é o nosso Deus, e nós somos o seu rebanho. "
+          },
+          {
+            "type": "term",
+            "key": "salmo95",
+            "value": "Hoje, se ouvirem a sua voz"
+          },
+          {
+            "type": "text",
+            "value": ", não endureçam o coração como no deserto, em Meribá e Massá."
+          }
+        ],
+        "verse": {
+          "id": "sl-95-1-11",
+          "ref": "Salmos 95.1–11",
+          "book": "sl",
+          "chapter": 95,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.95.NVI"
+        },
+        "contextNote": "Deus lembra que os pais o puseram à prova no deserto por quarenta anos (Sl 95.9–10).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl95-1",
+      "eraId": "sl_95",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 96",
+      "nextReelId": "reel-sl96-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_95/videos/sl95_salmo_95_reel.mp4",
+      "posterAsset": "assets/media/sl_95/sl95_salmo_95_post.jpg",
+      "mediaHint": "Um povo ajoelhado diante do templo ao som de cânticos, com montes e mar ao fundo e um pastor guiando ovelhas num campo próximo.",
+      "durationLabel": "0:37",
+      "likes": 985,
+      "caption": "Venham, adoremos. E, hoje, ouçam a voz dele.",
+      "subtitle": "“Hoje, se ouvirem a sua voz” — Sl 95.7",
+      "ref": "Sl 95.1–11 · ONBV",
+      "comments": []
+    }
+  ]
+}

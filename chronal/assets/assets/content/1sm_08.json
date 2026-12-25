@@ -1,0 +1,115 @@
+{
+  "characters": {},
+  "terms": {
+    "comoAsNacoes": {
+      "word": "queremos ser como todas as outras nações",
+      "characterId": "anciaos_israel",
+      "question": "Por que vocês insistiram em ter um rei mesmo depois dos avisos de Samuel?",
+      "characterAnswer": "Estávamos cansados de juízes que morriam e de filhos de juízes corruptos. Queríamos alguém visível, à frente do exército, como os outros povos. Só depois entendemos que o Senhor disse a Samuel: não é você que eles rejeitam, é a mim.",
+      "appNote": "Dt 17.14–20 já previa um rei em Israel, desde que escolhido por Deus e submisso à Lei. O problema de 1 Sm 8 não é a monarquia em si, mas o desejo de imitar as nações e substituir a confiança no Senhor.",
+      "ref": "1 Sm 8.5, 19–20 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_08",
+      "title": "Dê-nos um Rei",
+      "ref": "1 Sm 8.1–22",
+      "state": "playable",
+      "description": "Samuel envelhece, e seus filhos aceitam suborno. Os anciãos vão a Ramá e pedem um rei como todas as nações. O Senhor diz a Samuel que é a Ele que o povo rejeita, e manda alertar sobre os direitos do rei: impostos, filhos e filhas a serviço do palácio. O povo insiste.",
+      "avatars": [
+        "samuel",
+        "anciaos_israel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_08": [
+      {
+        "id": "st-1sm08-1",
+        "characterId": "anciaos_israel",
+        "time": "Ramá · Diante da Casa de Samuel",
+        "image": "assets/media/1sm_08/1sm08_pedido_rei_post.jpg",
+        "mediaHint": "Anciãos de Israel reunidos à porta da casa de Samuel em Ramá, apontando para longe como quem fala das outras nações, enquanto Samuel idoso ouve com o rosto entristecido.",
+        "ref": "1 Sm 8.1–22 · ONBV",
+        "caption": "Fomos a Ramá e dissemos a Samuel com franqueza: o senhor está velho, e seus filhos não andam nos seus caminhos. Queremos um rei, como todas as nações têm!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_08": [
+      {
+        "id": "post-1sm08-pedido-rei",
+        "type": "image",
+        "characterId": "anciaos_israel",
+        "time": "Ramá · Diante da Casa de Samuel",
+        "ref": "1 Sm 8.1–22 · ONBV",
+        "badge": "1 Samuel 8 · Ramá · Como Todas as Nações",
+        "image": "assets/media/1sm_08/1sm08_pedido_rei_post.jpg",
+        "mediaHint": "Anciãos de Israel reunidos à porta da casa de Samuel em Ramá, apontando para longe como quem fala das outras nações, enquanto Samuel idoso ouve com o rosto entristecido.",
+        "featuredCharacters": [
+          "anciaos_israel",
+          "samuel"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": " nos alertou: o rei vai tomar nossos filhos para os carros, nossas filhas para a cozinha do palácio e a décima parte das nossas colheitas. Mesmo assim, respondemos: "
+          },
+          {
+            "type": "term",
+            "key": "comoAsNacoes",
+            "value": "queremos ser como todas as outras nações"
+          },
+          {
+            "type": "text",
+            "value": " — um rei que nos governe e saia à frente nas nossas guerras!"
+          }
+        ],
+        "verse": {
+          "id": "1sm-08-1-22",
+          "ref": "1 Samuel 8.1–22",
+          "book": "1sm",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.8.NVI"
+        },
+        "contextNote": "Os filhos de Samuel, Joel e Abias, julgavam em Berseba e repetiam o erro dos filhos de Eli (1 Sm 8.1–3).",
+        "comments": [
+          {
+            "characterId": "samuel",
+            "role": "Profeta em Ramá",
+            "text": "Eu orei ao Senhor, e Ele me disse: faça o que eles pedem, pois é a mim que rejeitam, não a você."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm08-1",
+      "eraId": "1sm_08",
+      "seriesTitle": "1 Samuel · Saul, o Primeiro Rei",
+      "nextLabel": "Ir para 1 Sm 9",
+      "nextReelId": "reel-1sm09-1",
+      "characterId": "anciaos_israel",
+      "videoAsset": "assets/media/1sm_08/videos/1sm08_pedido_rei_reel.mp4",
+      "posterAsset": "assets/media/1sm_08/1sm08_pedido_rei_post.jpg",
+      "mediaHint": "Anciãos de Israel reunidos à porta da casa de Samuel em Ramá, apontando para longe como quem fala das outras nações, enquanto Samuel idoso ouve com o rosto entristecido.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Queríamos um rei como todas as nações. E o Senhor permitiu.",
+      "subtitle": "“Eles não querem mais que eu seja o Rei deles.” — 1 Sm 8.7",
+      "ref": "1 Sm 8.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

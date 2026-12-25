@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "apocalipse18": {
+      "word": "Saiam dela, meu povo",
+      "characterId": "joao_apostolo",
+      "question": "Por que os comerciantes choram?",
+      "characterAnswer": "Eu vi que choravam pela riqueza perdida, não pelo pecado. A lista das mercadorias terminava com escravos e até almas humanas. A cidade tratava pessoas como carga.",
+      "appNote": "O anjo joga no mar uma pedra semelhante a uma pedra de moinho: assim Babilônia será atirada fora (18.21).",
+      "ref": "Ap 18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ap_18",
+      "title": "Caiu a Grande Babilônia",
+      "ref": "Ap 18.1–24",
+      "state": "playable",
+      "description": "Um anjo cheio de esplendor anuncia: caiu a grande Babilônia. Outra voz chama: saiam dela, meu povo. Os reis, os comerciantes e os marinheiros choram de longe ao ver a fumaça da cidade que, em uma hora, perdeu toda a riqueza. Um anjo joga no mar uma pedra como de moinho: assim Babilônia será atirada fora, e nunca mais se ouvirá ali música, trabalho ou a voz dos noivos.",
+      "avatars": [
+        "joao_apostolo",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ap_18": [
+      {
+        "id": "st-ap18-1",
+        "characterId": "joao_apostolo",
+        "time": "Diante da Grande Cidade",
+        "image": "assets/media/ap_18/ap18_apocalipse_18_post.jpg",
+        "mediaHint": "Uma cidade imensa coberta de fumaça ao longe, vista do mar por marinheiros parados nos conveses dos navios.",
+        "ref": "Ap 18.1–24 · ONBV",
+        "caption": "Eu vi uma cidade rica cair em uma hora."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ap_18": [
+      {
+        "id": "post-ap18-apocalipse-18",
+        "type": "image",
+        "characterId": "joao_apostolo",
+        "time": "Diante da Grande Cidade",
+        "ref": "Ap 18.1–24 · ONBV",
+        "badge": "Apocalipse 18 · Babilônia · Em Uma Hora",
+        "image": "assets/media/ap_18/ap18_apocalipse_18_post.jpg",
+        "mediaHint": "Uma cidade imensa coberta de fumaça ao longe, vista do mar por marinheiros parados nos conveses dos navios.",
+        "featuredCharacters": [
+          "joao_apostolo"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu ouvi outra voz chamando do céu: "
+          },
+          {
+            "type": "term",
+            "key": "apocalipse18",
+            "value": "Saiam dela, meu povo"
+          },
+          {
+            "type": "text",
+            "value": " Depois, os reis e os comerciantes choraram de longe."
+          }
+        ],
+        "verse": {
+          "id": "ap-18-1-24",
+          "ref": "Apocalipse 18.1–24",
+          "book": "ap",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/REV.18.NVI"
+        },
+        "contextNote": "Jeremias também mandou amarrar um rolo a uma pedra e jogá-lo no Eufrates como sinal da queda de Babilônia (Jr 51.63–64).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ap18-1",
+      "eraId": "ap_18",
+      "seriesTitle": "Apocalipse · A Nova Jerusalém",
+      "nextLabel": "Ir para Ap 19",
+      "nextReelId": "reel-ap19-1",
+      "characterId": "joao_apostolo",
+      "videoAsset": "assets/media/ap_18/videos/ap18_apocalipse_18_reel.mp4",
+      "posterAsset": "assets/media/ap_18/ap18_apocalipse_18_post.jpg",
+      "mediaHint": "Uma cidade imensa coberta de fumaça ao longe, vista do mar por marinheiros parados nos conveses dos navios.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "Eu ouvi: Caiu! Caiu a grande Babilônia.",
+      "subtitle": "“não tomem parte nos seus pecados” — Ap 18.4",
+      "ref": "Ap 18.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

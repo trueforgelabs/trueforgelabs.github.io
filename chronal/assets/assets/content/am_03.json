@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "amos3": {
+      "word": "O leão rugiu, quem não temerá?",
+      "characterId": "amos",
+      "question": "Por que ser escolhido aumenta o castigo?",
+      "characterAnswer": "Porque Israel conhecia a Deus como nenhum outro povo. Eu disse que ser escolhido não era privilégio para pecar, mas chamado para viver de outro jeito.",
+      "appNote": "3.12 usa a lei do pastor: quem perdia uma ovelha para uma fera trazia os restos como prova (Êx 22.13). As pontas do altar de Betel (3.14) eram um lugar de refúgio (1 Rs 1.50).",
+      "ref": "Am 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "am_03",
+      "title": "O Leão Rugiu",
+      "ref": "Am 3.1–15",
+      "state": "playable",
+      "description": "Deus lembra que escolheu Israel entre todos os povos e por isso vai castigá-lo. Duas pessoas não andam juntas sem acordo, e o leão não ruge sem presa. O Senhor nada faz sem revelar aos profetas. Os palácios de Samaria estão cheios de violência e roubo, e os altares de Betel vão cair. Do povo vai sobrar pouco, como as duas pernas e o pedaço de orelha que o pastor tira da boca do leão.",
+      "avatars": [
+        "amos"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "am_03": [
+      {
+        "id": "st-am03-1",
+        "characterId": "amos",
+        "time": "Diante de Samaria",
+        "image": "assets/media/am_03/am03_amos_3_post.jpg",
+        "mediaHint": "Um leão rugindo no alto de uma colina diante dos palácios de Samaria, enquanto um pastor segura o que sobrou de uma ovelha.",
+        "ref": "Am 3.1–15 · ONBV",
+        "caption": "Eu falei porque o leão rugiu."
+      }
+    ]
+  },
+  "postsByEra": {
+    "am_03": [
+      {
+        "id": "post-am03-amos-3",
+        "type": "image",
+        "characterId": "amos",
+        "time": "Diante de Samaria",
+        "ref": "Am 3.1–15 · ONBV",
+        "badge": "Amós 3 · Samaria · Escolhidos e Responsáveis",
+        "image": "assets/media/am_03/am03_amos_3_post.jpg",
+        "mediaHint": "Um leão rugindo no alto de uma colina diante dos palácios de Samaria, enquanto um pastor segura o que sobrou de uma ovelha.",
+        "featuredCharacters": [
+          "amos"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Me perguntaram por que eu, um pastor, estava profetizando. Eu respondi: "
+          },
+          {
+            "type": "term",
+            "key": "amos3",
+            "value": "O leão rugiu, quem não temerá?"
+          },
+          {
+            "type": "text",
+            "value": " Quando Deus fala, quem pode calar?"
+          }
+        ],
+        "verse": {
+          "id": "am-03-1-15",
+          "ref": "Amós 3.1–15",
+          "book": "am",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/AMO.3.NVI"
+        },
+        "contextNote": "3.7 é uma das afirmações mais claras sobre o papel dos profetas.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-am03-1",
+      "eraId": "am_03",
+      "seriesTitle": "Amós · Que a Justiça Corra",
+      "nextLabel": "Ir para Am 4",
+      "nextReelId": "reel-am04-1",
+      "characterId": "amos",
+      "videoAsset": "assets/media/am_03/videos/am03_amos_3_reel.mp4",
+      "posterAsset": "assets/media/am_03/am03_amos_3_post.jpg",
+      "mediaHint": "Um leão rugindo no alto de uma colina diante dos palácios de Samaria, enquanto um pastor segura o que sobrou de uma ovelha.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu disse: o leão rugiu, quem não vai temer?",
+      "subtitle": "“O leão rugiu, quem não temerá?” — Am 3.8",
+      "ref": "Am 3.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

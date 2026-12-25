@@ -1,0 +1,219 @@
+{
+  "characters": {
+    "josue": {
+      "id": "josue",
+      "name": "Josué",
+      "handle": "@josue",
+      "avatar": "assets/characters/josue/avatar.jpg",
+      "sheetAsset": "assets/characters/josue/sheet.jpg",
+      "status": "Auxiliar fiel e comandante · Êx 17; 24; 32–33",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_17",
+      "bio": "Filho de Num, da tribo de Efraim, jovem servidor inseparável de Moisés. Liderou a defesa de Israel contra Amaleque em Refidim, acompanhou Moisés no Sinai e permanecia em oração na Tenda do Encontro.",
+      "lineage": "Filho de Num · Tribo de Efraim · Futuro sucessor de Moisés (Êx 17.9; 24.13; 33.11)"
+    },
+    "hur": {
+      "id": "hur",
+      "name": "Hur",
+      "handle": "@hur",
+      "avatar": "assets/characters/hur/avatar.jpg",
+      "sheetAsset": "assets/characters/hur/sheet.jpg",
+      "status": "Líder de Judá · Êx 17; 24",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ex_17",
+      "bio": "Líder respeitado da tribo de Judá e avô do mestre artesão Bezalel. Subiu a colina de Refidim ao lado de Arão para sustentar os braços cansados de Moisés em oração até a vitória completa.",
+      "lineage": "Tribo de Judá · Avô de Bezalel (Êx 17.10–12; 24.14; 31.2)"
+    }
+  },
+  "terms": {
+    "aguaDaRocha": {
+      "word": "feriu a rocha em Horebe e dela jorrou água",
+      "characterId": "moises",
+      "question": "Por que aquele lugar recebeu os nomes Massá (“Prova”) e Meribá (“Contenda”)?",
+      "characterAnswer": "Porque na sede de Refidim o povo quase me apedrejou, perguntando com incredulidade: “O Senhor está no meio de nós ou não?” Ainda assim Deus se pôs sobre a rocha diante de mim, mandou feri-la com o cajado que ferira o Nilo — e jorrou água cristalina suficiente para a multidão inteira!",
+      "appNote": "A rocha ferida em Horebe tornou-se um dos símbolos mais poderosos das Escrituras: diante da rebeldia humana, Deus responde entregando água viva que jorra da rocha!",
+      "ref": "Êx 17.1–7 · ONBV"
+    },
+    "senhorMinhaBandeira": {
+      "word": "O Senhor é a minha Bandeira (YHWH Nissi)",
+      "characterId": "josue",
+      "question": "Por que Israel só prevalecia contra Amaleque quando os braços de Moisés ficavam erguidos?",
+      "characterAnswer": "Enquanto eu lutava no vale de Refidim, aprendi ali a maior lição de liderança da minha vida: a vitória nunca veio da nossa espada, mas da dependência de Deus! Quando os braços de Moisés pesavam de cansaço, Arão e Hur colocaram uma pedra sob ele e sustentaram suas mãos firmes até o pôr do sol!",
+      "appNote": "A imagem de Arão e Hur sustentando os braços cansados de Moisés (v. 12) é o retrato clássico da comunhão e do apoio mútuo na liderança espiritual.",
+      "ref": "Êx 17.8–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_17",
+      "title": "Água da Rocha e Vitória em Refidim · YHWH Nissi",
+      "ref": "Êx 17.1–16",
+      "state": "playable",
+      "description": "Em Refidim Deus faz jorrar água viva da rocha de Horebe; quando Amaleque ataca, Josué lidera no vale enquanto Arão e Hur sustentam as mãos erguidas de Moisés no alto da colina.",
+      "avatars": [
+        "moises",
+        "josue",
+        "arao",
+        "hur"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_17": [
+      {
+        "id": "st-ex17-1",
+        "characterId": "moises",
+        "time": "Refidim · Água da rocha",
+        "image": "assets/media/ex_17/ex17_agua_rocha_post.jpg",
+        "mediaHint": "Vale rochoso e seco de Refidim: Moisés (aparência canônica) tocando o rochedo de Horebe com seu cajado diante dos anciãos enquanto uma cascata cristalina e abundante jorra da pedra matando a sede do povo.",
+        "ref": "Êx 17.1–7 · ONBV",
+        "caption": "O povo estava quase me apedrejando pela sede, perguntando se Deus estava conosco. Feri a rocha em Horebe diante dos anciãos — e dela jorrou água pura para todos!"
+      },
+      {
+        "id": "st-ex17-2",
+        "characterId": "hur",
+        "time": "Colina de Refidim · Braços sustentados",
+        "image": "assets/media/ex_17/ex17_bracos_erguidos_post.jpg",
+        "mediaHint": "Topo rochoso da colina de Refidim ao pôr do sol dourado: Moisés sentado numa pedra com o cajado de Deus erguido enquanto Arão e Hur (aparências canônicas), um de cada lado, sustentam firmes os seus braços cansados olhando Josué vencer no vale abaixo.",
+        "ref": "Êx 17.8–16 · ONBV",
+        "caption": "Quando os braços de Moisés pesaram de exaustão, eu e Arão colocamos uma pedra para ele sentar e seguramos suas mãos erguidas até o pôr do sol — e o Senhor deu vitória a Josué!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_17": [
+      {
+        "id": "post-ex17-rocha-horebe",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Refidim · Massá e Meribá",
+        "ref": "Êx 17.1–7 · ONBV",
+        "badge": "Êxodo 17 · Parte 1/2 · Água viva da rocha",
+        "image": "assets/media/ex_17/ex17_agua_rocha_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) diante dos anciãos de Israel em Refidim ferindo a rocha de Horebe enquanto uma torrente límpida de água brota sob o sol do deserto.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 896,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Sem água em Refidim, a sede gerou revolta: “O Senhor está no meio de nós ou não?” Clamei ao Senhor, reuni os anciãos e "
+          },
+          {
+            "type": "term",
+            "key": "aguaDaRocha",
+            "value": "feriu a rocha em Horebe e dela jorrou água"
+          },
+          {
+            "type": "text",
+            "value": " abundante para saciar todo o acampamento!"
+          }
+        ],
+        "verse": {
+          "id": "ex-17-1-7",
+          "ref": "Êxodo 17.1–7",
+          "book": "ex",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.17.NVI"
+        },
+        "contextNote": "Logo após a sede ser saciada pela rocha, surge o primeiro ataque militar contra o povo recém-liberto — e entra em cena pela primeira vez o jovem Josué!",
+        "comments": []
+      },
+      {
+        "id": "post-ex17-amaleque-yhwh-nissi",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Vale de Refidim · Vitória pela intercessão",
+        "ref": "Êx 17.8–16 · ONBV",
+        "badge": "Êxodo 17 · Parte 2/2 · O Senhor é nossa Bandeira",
+        "image": "assets/media/ex_17/ex17_bracos_erguidos_post.jpg",
+        "mediaHint": "Pôr do sol épico sobre Refidim: no alto da colina, Arão e Hur sustentam firmemente os braços erguidos de Moisés com o cajado de Deus enquanto no vale iluminado Josué (aparência canônica) celebra a vitória preservadora de Israel.",
+        "featuredCharacters": [
+          "josue",
+          "moises",
+          "arao",
+          "hur"
+        ],
+        "likes": 1065,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando os amalequitas nos atacaram em Refidim, "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " me confiou a defesa no vale enquanto subiu à colina com o cajado de Deus! Sempre que suas mãos estavam erguidas, nós prevalecíamos; quando cansavam, "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "hur",
+            "value": "@hur"
+          },
+          {
+            "type": "text",
+            "value": " o sustentaram até o pôr do sol. Moisés ergueu um altar chamado "
+          },
+          {
+            "type": "term",
+            "key": "senhorMinhaBandeira",
+            "value": "O Senhor é a minha Bandeira (YHWH Nissi)"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "ex-17-8-16",
+          "ref": "Êxodo 17.8–16",
+          "book": "ex",
+          "chapter": 17,
+          "fromVerse": 8,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.17.NVI"
+        },
+        "contextNote": "Gênesis e Êxodo registram aqui a primeira menção explícita a um “livro escrito” por Moisés (v. 14) — e já apontam para Josué como o futuro líder da próxima geração!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex17-1",
+      "eraId": "ex_17",
+      "seriesTitle": "Refidim · Braços Sustentados e YHWH Nissi",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex17-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_17/videos/ex17_bracos_erguidos.mp4",
+      "posterAsset": "assets/media/ex_17/ex17_bracos_erguidos_post.jpg",
+      "mediaHint": "Vídeo animado: o pôr do sol dourado em Refidim enquanto Arão e Hur sustentam firmemente os braços cansados de Moisés no alto da colina sobre o vale.",
+      "durationLabel": "0:12",
+      "likes": 995,
+      "caption": "Ninguém vence sozinho: enquanto Josué lutava no vale, Arão e Hur sustentaram meus braços cansados até o pôr do sol e a vitória.",
+      "subtitle": "“Moisés construiu um altar e o chamou: O Senhor é a minha Bandeira.” — Êx 17.15",
+      "ref": "Êx 17.8–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

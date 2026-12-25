@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "renovaramOReino": {
+      "word": "renovaram o reino",
+      "characterId": "saul",
+      "question": "Por que você não puniu os que antes desprezaram você como rei?",
+      "characterAnswer": "Alguns queriam matá-los, mas respondi: hoje ninguém morre, porque hoje o Senhor deu a vitória a Israel! Aquele dia não era sobre mim; era sobre o Senhor livrando o seu povo.",
+      "appNote": "A gratidão de Jabes-Gileade a Saul atravessa o livro: são esses homens que resgatarão os corpos de Saul e de seus filhos do muro de Bete-Seã (1 Sm 31.11–13).",
+      "ref": "1 Sm 11.13–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_11",
+      "title": "Saul Liberta Jabes-Gileade",
+      "ref": "1 Sm 11.1–15",
+      "state": "playable",
+      "description": "Naás, o amonita, cerca Jabes-Gileade e exige furar o olho direito de cada morador. O Espírito de Deus vem sobre Saul, que corta uma junta de bois em pedaços e convoca Israel; ao amanhecer, ele derrota os amonitas. Em Gilgal, o reino é renovado.",
+      "avatars": [
+        "saul",
+        "samuel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_11": [
+      {
+        "id": "st-1sm11-1",
+        "characterId": "saul",
+        "time": "Jabes-Gileade · Ao Amanhecer",
+        "image": "assets/media/1sm_11/1sm11_jabes_gileade_post.jpg",
+        "mediaHint": "Saul liderando três colunas de soldados que descem ao amanhecer sobre o acampamento amonita em volta das muralhas de Jabes-Gileade.",
+        "ref": "1 Sm 11.1–15 · ONBV",
+        "caption": "Eu voltava do campo com meus bois quando ouvi o povo chorando: Naás quer furar o olho direito dos homens de Jabes! O Espírito de Deus veio sobre mim com força."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_11": [
+      {
+        "id": "post-1sm11-jabes-gileade",
+        "type": "image",
+        "characterId": "saul",
+        "time": "Jabes-Gileade · Ao Amanhecer",
+        "ref": "1 Sm 11.1–15 · ONBV",
+        "badge": "1 Samuel 11 · Jabes-Gileade · Gilgal Proclama o Rei",
+        "image": "assets/media/1sm_11/1sm11_jabes_gileade_post.jpg",
+        "mediaHint": "Saul liderando três colunas de soldados que descem ao amanhecer sobre o acampamento amonita em volta das muralhas de Jabes-Gileade.",
+        "featuredCharacters": [
+          "saul",
+          "samuel"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Cortei meus bois em pedaços e mandei a todo Israel: quem não seguir Saul e Samuel terá seus bois tratados assim! Trezentos e trinta mil vieram. Ao amanhecer, invadimos o acampamento amonita. Em Gilgal, "
+          },
+          {
+            "type": "term",
+            "key": "renovaramOReino",
+            "value": "renovaram o reino"
+          },
+          {
+            "type": "text",
+            "value": " e todos se alegraram — eu também."
+          }
+        ],
+        "verse": {
+          "id": "1sm-11-1-15",
+          "ref": "1 Samuel 11.1–15",
+          "book": "1sm",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.11.NVI"
+        },
+        "contextNote": "O gesto de Saul de dividir os bois ecoa a convocação do levita de Efraim em Jz 19.29, mas agora para salvar uma cidade, não para vingar um crime.",
+        "comments": [
+          {
+            "characterId": "samuel",
+            "role": "Profeta de Israel",
+            "text": "Venham, vamos a Gilgal para renovar ali o reino."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm11-1",
+      "eraId": "1sm_11",
+      "seriesTitle": "1 Samuel · Saul, o Primeiro Rei",
+      "nextLabel": "Ir para 1 Sm 12",
+      "nextReelId": "reel-1sm12-1",
+      "characterId": "saul",
+      "videoAsset": "assets/media/1sm_11/videos/1sm11_jabes_gileade_reel.mp4",
+      "posterAsset": "assets/media/1sm_11/1sm11_jabes_gileade_post.jpg",
+      "mediaHint": "Saul liderando três colunas de soldados que descem ao amanhecer sobre o acampamento amonita em volta das muralhas de Jabes-Gileade.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "O Espírito veio sobre mim, e ao amanhecer Jabes-Gileade estava livre.",
+      "subtitle": "“proclamaram Saul rei diante do Senhor” — 1 Sm 11.15",
+      "ref": "1 Sm 11.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

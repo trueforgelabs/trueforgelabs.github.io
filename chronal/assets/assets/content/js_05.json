@@ -1,0 +1,121 @@
+{
+  "characters": {},
+  "terms": {
+    "comandanteDoSenhor": {
+      "word": "Comandante do exército do Senhor",
+      "characterId": "josue",
+      "question": "Você perguntou se ele estava do lado de Israel ou dos inimigos, e ele respondeu 'Nem um nem outro'. O que você entendeu com isso?",
+      "characterAnswer": "Eu entendi na hora que não somos nós que chamamos Deus para abençoar nossos planos — somos nós que devemos nos alinhar ao comando dEle! Tirei as sandálias exatamente como Moisés fez diante da sarça, porque o chão onde Ele pisa é santo e a batalha pertence a Ele.",
+      "appNote": "A resposta 'Não! Venho como Comandante do exército do Senhor' (Js 5.14) e a ordem para tirar as sandálias ecoam Êxodo 3.5, mostrando que a conquista é obra divina.",
+      "ref": "Js 5.13–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_05",
+      "title": "Gilgal, a Páscoa e o Comandante",
+      "ref": "Js 5.1–15",
+      "state": "playable",
+      "description": "Em Gilgal, a nova geração é circuncidada, celebra a primeira Páscoa em Canaã e come dos frutos da terra; o maná cessa. Josué encontra o Comandante do exército do Senhor.",
+      "avatars": [
+        "josue",
+        "nova_geracao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_05": [
+      {
+        "id": "st-js05-1",
+        "characterId": "josue",
+        "time": "Gilgal · Diante de Jericó",
+        "image": "assets/media/js_05/js05_comandante_senhor_post.jpg",
+        "mediaHint": "Josué ajoelhado descalço no solo poeirento próximo às muralhas de Jericó diante de uma figura majestosa com espada desembainhada brilhando ao entardecer.",
+        "ref": "Js 5.1–15 · ONBV",
+        "caption": "Hoje comemos dos frutos de Canaã e, pela primeira vez em quarenta anos, o maná não caiu ao amanhecer! Mais tarde, perto de Jericó, encontrei um homem de espada na mão — tirei as sandálias e me prostrei, pois era o próprio Comandante do exército do Senhor!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_05": [
+      {
+        "id": "post-js05-comandante-senhor",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Gilgal · Diante de Jericó",
+        "ref": "Js 5.1–15 · ONBV",
+        "badge": "Josué 5 · Fim do Maná · O Comandante do Senhor",
+        "image": "assets/media/js_05/js05_comandante_senhor_post.jpg",
+        "mediaHint": "Josué ajoelhado descalço no solo poeirento próximo às muralhas de Jericó diante de uma figura majestosa com espada desembainhada brilhando ao entardecer.",
+        "featuredCharacters": [
+          "josue",
+          "nova_geracao"
+        ],
+        "likes": 905,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em Gilgal renovamos a aliança, celebramos a Páscoa com "
+          },
+          {
+            "type": "mention",
+            "characterId": "nova_geracao",
+            "value": "@filhos.deserto"
+          },
+          {
+            "type": "text",
+            "value": " e provamos o pão da própria terra prometida — o maná cessou hoje! Agora há pouco, diante de Jericó, me prostrei ante o "
+          },
+          {
+            "type": "term",
+            "key": "comandanteDoSenhor",
+            "value": "Comandante do exército do Senhor"
+          },
+          {
+            "type": "text",
+            "value": ". A direção desta batalha está nas mãos dEle!"
+          }
+        ],
+        "verse": {
+          "id": "js-05-1-15",
+          "ref": "Josué 5.1–15",
+          "book": "js",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.5.NVI"
+        },
+        "contextNote": "O nome 'Gilgal' remete a 'rolar para longe' (o opróbrio do Egito). O fim do maná marca a transição definitiva do deserto para a terra produtiva.",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Filhos da Promessa",
+            "text": "Nunca vamos esquecer o sabor do primeiro pão colhido em Canaã depois de uma vida inteira comendo maná no deserto!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js05-1",
+      "eraId": "js_05",
+      "seriesTitle": "Conquista da Promessa · Gilgal",
+      "nextLabel": "Ir para Js 6",
+      "nextReelId": "reel-js06-1",
+      "characterId": "josue",
+      "videoAsset": "assets/media/js_05/videos/js05_comandante_senhor_reel.mp4",
+      "posterAsset": "assets/media/js_05/js05_comandante_senhor_post.jpg",
+      "mediaHint": "Josué ajoelhado descalço no solo poeirento próximo às muralhas de Jericó diante de uma figura majestosa com espada desembainhada brilhando ao entardecer.",
+      "durationLabel": "0:32",
+      "likes": 875,
+      "caption": "O maná cessou após quarenta anos, e diante de Jericó tirei as sandálias: o Comandante do exército do Senhor chegou!",
+      "subtitle": "“Tire as sandálias dos pés, porque o lugar onde você está é santo.” — Js 5.15",
+      "ref": "Js 5.1–15 · ONBV",
+      "comments": []
+    }
+  ]
+}

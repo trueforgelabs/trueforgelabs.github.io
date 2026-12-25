@@ -1,0 +1,118 @@
+{
+  "characters": {
+    "ebede_meleque": {
+      "id": "ebede_meleque",
+      "name": "Ebede-Meleque",
+      "handle": "@ebede.meleque",
+      "avatar": "assets/characters/ebede_meleque/avatar.jpg",
+      "sheetAsset": "assets/characters/ebede_meleque/sheet.jpg",
+      "status": "Tirei o profeta do poço",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jr_38",
+      "bio": "Etíope, oficial do palácio do rei Zedequias. Quando jogaram Jeremias num poço de lama para morrer de fome, eu fui falar com o rei e, com trinta homens, puxei o profeta para fora com cordas e trapos velhos.",
+      "lineage": "Etíope · Oficial do palácio"
+    }
+  },
+  "terms": {
+    "jeremias38": {
+      "word": "Coloque esses trapos debaixo dos braços para servirem de almofada",
+      "characterId": "ebede_meleque",
+      "question": "Por que um estrangeiro arriscou a vida por Jeremias?",
+      "characterAnswer": "Porque eu vi uma injustiça e não podia ficar calado. Eu não era de Judá, mas temia o Deus do profeta. Os trapos foram o cuidado que eu pude dar.",
+      "appNote": "Em 39.15–18 Deus promete salvar a vida de Ebede-Meleque porque ele confiou no Senhor. Seu nome significa servo do rei.",
+      "ref": "Jr 38 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_38",
+      "title": "Tirado do Poço",
+      "ref": "Jr 38.1–28",
+      "state": "playable",
+      "description": "Os oficiais acusam Jeremias de desanimar os soldados e o jogam num poço de lama no pátio da guarda. Ebede-Meleque, o etíope do palácio, vai ao rei e pede pela vida do profeta. Com trinta homens, ele baixa cordas e trapos velhos e puxa Jeremias para fora. Depois, Zedequias consulta Jeremias de novo, em segredo.",
+      "avatars": [
+        "ebede_meleque",
+        "jeremias",
+        "zedequias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_38": [
+      {
+        "id": "st-jr38-1",
+        "characterId": "ebede_meleque",
+        "time": "O Poço de Malquias",
+        "image": "assets/media/jr_38/jr38_jeremias_38_post.jpg",
+        "mediaHint": "Um oficial etíope baixando cordas e trapos para dentro de um poço escuro, onde Jeremias está afundado na lama.",
+        "ref": "Jr 38.1–28 · ONBV",
+        "caption": "Eu tirei o profeta do poço com cordas e trapos velhos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_38": [
+      {
+        "id": "post-jr38-jeremias-38",
+        "type": "image",
+        "characterId": "ebede_meleque",
+        "time": "O Poço de Malquias",
+        "ref": "Jr 38.1–28 · ONBV",
+        "badge": "Jeremias 38 · Jerusalém · Um Estrangeiro Corajoso",
+        "image": "assets/media/jr_38/jr38_jeremias_38_post.jpg",
+        "mediaHint": "Um oficial etíope baixando cordas e trapos para dentro de um poço escuro, onde Jeremias está afundado na lama.",
+        "featuredCharacters": [
+          "ebede_meleque"
+        ],
+        "likes": 906,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Jogaram o profeta no poço para morrer de fome. Eu fui ao rei e pedi pela vida dele. Depois gritei lá para baixo: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias38",
+            "value": "Coloque esses trapos debaixo dos braços para servirem de almofada"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jr-38-1-28",
+          "ref": "Jeremias 38.1–28",
+          "book": "jr",
+          "chapter": 38,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.38.NVI"
+        },
+        "contextNote": "Jeremias ficou no pátio da guarda até o dia em que Jerusalém foi tomada (38.28).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr38-1",
+      "eraId": "jr_38",
+      "seriesTitle": "Jeremias · A Queda de Jerusalém",
+      "nextLabel": "Ir para Jr 39",
+      "nextReelId": "reel-jr39-1",
+      "characterId": "ebede_meleque",
+      "videoAsset": "assets/media/jr_38/videos/jr38_jeremias_38_reel.mp4",
+      "posterAsset": "assets/media/jr_38/jr38_jeremias_38_post.jpg",
+      "mediaHint": "Um oficial etíope baixando cordas e trapos para dentro de um poço escuro, onde Jeremias está afundado na lama.",
+      "durationLabel": "0:36",
+      "likes": 1048,
+      "caption": "Eu disse ao profeta: ponha os trapos debaixo dos braços.",
+      "subtitle": "“Coloque esses trapos debaixo dos braços para servirem de almofada” — Jr 38.12",
+      "ref": "Jr 38.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

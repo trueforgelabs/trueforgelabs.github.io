@@ -1,0 +1,121 @@
+{
+  "characters": {},
+  "terms": {
+    "aguaDerramada": {
+      "word": "como a água que depois de derramada na terra não pode mais ser recolhida",
+      "characterId": "joabe",
+      "question": "O que a mulher de Tecoa quis dizer com a água derramada?",
+      "characterAnswer": "Que a vida passa e não volta, e que Deus mesmo busca trazer de volta quem está afastado. Eu queria que o rei pensasse no filho, não só no crime. Funcionou — mas o rei deixou Absalão voltar pela metade, sem reconciliação.",
+      "appNote": "A estratégia de Joabe repete a de Natã: uma história que leva o rei a pronunciar sentença (2 Sm 14.1–20). Tecoa é também a cidade do profeta Amós (Am 1.1).",
+      "ref": "2 Sm 14.14 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_14",
+      "title": "A Mulher de Tecoa",
+      "ref": "2 Sm 14.1–33",
+      "state": "playable",
+      "description": "Joabe percebe que o rei sente falta de Absalão e envia uma mulher sábia de Tecoa com uma história inventada para mover o coração do rei. Davi permite a volta de Absalão, mas por dois anos não quer vê-lo. Absalão incendeia a plantação de Joabe para forçar o encontro e é beijado pelo pai.",
+      "avatars": [
+        "joabe",
+        "absalao",
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_14": [
+      {
+        "id": "st-2sm14-1",
+        "characterId": "joabe",
+        "time": "Jerusalém · Três Anos Depois",
+        "image": "assets/media/2sm_14/2sm14_mulher_tecoa_post.jpg",
+        "mediaHint": "Uma mulher idosa de Tecoa vestida de luto ajoelhada diante de Davi no trono, enquanto Joabe observa discretamente atrás de uma coluna.",
+        "ref": "2 Sm 14.1–33 · ONBV",
+        "caption": "Vi o rei triste por Absalão, que estava em Gesur havia três anos. Chamei uma mulher sábia de Tecoa e coloquei as palavras na boca dela."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_14": [
+      {
+        "id": "post-2sm14-mulher-tecoa",
+        "type": "image",
+        "characterId": "joabe",
+        "time": "Jerusalém · Três Anos Depois",
+        "ref": "2 Sm 14.1–33 · ONBV",
+        "badge": "2 Samuel 14 · Tecoa · A Volta de Absalão",
+        "image": "assets/media/2sm_14/2sm14_mulher_tecoa_post.jpg",
+        "mediaHint": "Uma mulher idosa de Tecoa vestida de luto ajoelhada diante de Davi no trono, enquanto Joabe observa discretamente atrás de uma coluna.",
+        "featuredCharacters": [
+          "joabe",
+          "absalao",
+          "davi"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A mulher de Tecoa contou ao rei uma história de dois irmãos e perguntou: por que o senhor não traz de volta o filho que baniu? "
+          },
+          {
+            "type": "term",
+            "key": "aguaDerramada",
+            "value": "como a água que depois de derramada na terra não pode mais ser recolhida"
+          },
+          {
+            "type": "text",
+            "value": " O rei percebeu minha mão nisso, mas deixou "
+          },
+          {
+            "type": "mention",
+            "characterId": "absalao",
+            "value": "@absalao.principe"
+          },
+          {
+            "type": "text",
+            "value": " voltar. Dois anos sem vê-lo — até que Absalão queimou minha plantação de cevada para chamar minha atenção."
+          }
+        ],
+        "verse": {
+          "id": "2sm-14-1-33",
+          "ref": "2 Samuel 14.1–33",
+          "book": "2sm",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.14.NVI"
+        },
+        "contextNote": "Absalão é descrito como o homem mais belo de Israel, sem defeito da cabeça aos pés, cujos cabelos pesavam cerca de dois quilos e meio quando cortados (2 Sm 14.25–26).",
+        "comments": [
+          {
+            "characterId": "absalao",
+            "role": "Filho do rei",
+            "text": "Por que voltei de Gesur? Melhor seria ter ficado lá! Quero ver o rosto do rei; se eu sou culpado, que ele me mate."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm14-1",
+      "eraId": "2sm_14",
+      "seriesTitle": "2 Samuel · A Espada na Casa de Davi",
+      "nextLabel": "Ir para 2 Sm 15",
+      "nextReelId": "reel-2sm15-1",
+      "characterId": "joabe",
+      "videoAsset": "assets/media/2sm_14/videos/2sm14_mulher_tecoa_reel.mp4",
+      "posterAsset": "assets/media/2sm_14/2sm14_mulher_tecoa_post.jpg",
+      "mediaHint": "Uma mulher idosa de Tecoa vestida de luto ajoelhada diante de Davi no trono, enquanto Joabe observa discretamente atrás de uma coluna.",
+      "durationLabel": "0:36",
+      "likes": 1264,
+      "caption": "Uma história inventada, uma mulher sábia e um pai que queria o filho de volta.",
+      "subtitle": "“tão certo como a água que depois de derramada na terra não pode mais ser recolhida” — 2 Sm 14.14",
+      "ref": "2 Sm 14.1–33 · ONBV",
+      "comments": []
+    }
+  ]
+}

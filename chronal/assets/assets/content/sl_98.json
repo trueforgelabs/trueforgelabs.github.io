@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo98": {
+      "word": "Os rios baterão palmas e os montes cantarão juntos de alegria",
+      "characterId": "criacao",
+      "question": "Como os rios batem palmas?",
+      "characterAnswer": "É poesia: a criação inteira entra na festa. Quando Deus age com justiça, até as águas e os montes parecem aplaudir. O salmista quer que ninguém fique de fora.",
+      "appNote": "Isaac Watts escreveu o hino 'Joy to the World' inspirado no Sl 98. Is 55.12 também fala de árvores batendo palmas.",
+      "ref": "Sl 98 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_98",
+      "title": "Os Rios Batem Palmas",
+      "ref": "Sl 98.1–9",
+      "state": "playable",
+      "description": "Um cântico novo pela vitória do Senhor, que lembrou o seu amor por Israel diante de todas as nações. Toda a terra grita de alegria com harpas e trombetas, o mar ruge, os rios batem palmas e os montes cantam, porque o Senhor vem julgar o mundo.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_98": [
+      {
+        "id": "st-sl98-1",
+        "characterId": "criacao",
+        "time": "Festa da Criação",
+        "image": "assets/media/sl_98/sl98_salmo_98_post.jpg",
+        "mediaHint": "Rios correndo e espirrando água como se batessem palmas, montes cobertos de luz e pessoas tocando trombetas e harpas.",
+        "ref": "Sl 98.1–9 · ONBV",
+        "caption": "O salmista convida: cantem ao Senhor, porque ele fez maravilhas!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_98": [
+      {
+        "id": "post-sl98-salmo-98",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Festa da Criação",
+        "ref": "Sl 98.1–9 · ONBV",
+        "badge": "Salmos 98 · Salmo · A Terra em Festa",
+        "image": "assets/media/sl_98/sl98_salmo_98_post.jpg",
+        "mediaHint": "Rios correndo e espirrando água como se batessem palmas, montes cobertos de luz e pessoas tocando trombetas e harpas.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 726,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Cantem ao Senhor um cântico novo! Ele fez maravilhas; todos os confins da terra viram a sua salvação. Toquem harpas e trombetas! "
+          },
+          {
+            "type": "term",
+            "key": "salmo98",
+            "value": "Os rios baterão palmas e os montes cantarão juntos de alegria"
+          },
+          {
+            "type": "text",
+            "value": ", porque o Senhor vem julgar a terra."
+          }
+        ],
+        "verse": {
+          "id": "sl-98-1-9",
+          "ref": "Salmos 98.1–9",
+          "book": "sl",
+          "chapter": 98,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.98.NVI"
+        },
+        "contextNote": "O Senhor se lembrou do seu amor e da sua fidelidade a Israel (Sl 98.3).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl98-1",
+      "eraId": "sl_98",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 99",
+      "nextReelId": "reel-sl99-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_98/videos/sl98_salmo_98_reel.mp4",
+      "posterAsset": "assets/media/sl_98/sl98_salmo_98_post.jpg",
+      "mediaHint": "Rios correndo e espirrando água como se batessem palmas, montes cobertos de luz e pessoas tocando trombetas e harpas.",
+      "durationLabel": "0:32",
+      "likes": 1108,
+      "caption": "Os rios batem palmas e os montes cantam: o Senhor vem!",
+      "subtitle": "“Os rios baterão palmas e os montes cantarão juntos de alegria” — Sl 98.8",
+      "ref": "Sl 98.1–9 · ONBV",
+      "comments": []
+    }
+  ]
+}

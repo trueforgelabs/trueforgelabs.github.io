@@ -1,0 +1,116 @@
+{
+  "characters": {
+    "jo": {
+      "id": "jo",
+      "name": "Jó",
+      "handle": "@jo.de.uz",
+      "avatar": "assets/characters/jo/avatar.jpg",
+      "sheetAsset": "assets/characters/jo/sheet.jpg",
+      "status": "O Senhor me deu, o Senhor tomou de volta",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jo_01",
+      "bio": "Morador da terra de Uz. Temia a Deus e me esforçava para não praticar o mal. Tive sete filhos, três filhas e muitos rebanhos. Num só dia perdi tudo, e ainda assim busquei a Deus no meio da dor.",
+      "lineage": "Terra de Uz · O Homem Mais Rico do Oriente"
+    }
+  },
+  "terms": {
+    "oSenhorDeu": {
+      "word": "O Senhor me deu, o Senhor tomou de volta; louvado seja o nome do Senhor",
+      "characterId": "jo",
+      "question": "Como você conseguiu adorar no mesmo dia em que perdeu tudo?",
+      "characterAnswer": "Eu saí nu do ventre da minha mãe e nu vou partir. Tudo o que eu tinha veio das mãos de Deus. Não entendia nada do que estava acontecendo, mas não ia acusar Deus de fazer o mal.",
+      "appNote": "Jó não sabe da conversa nos céus, onde Satanás afirmou que Jó só temia a Deus por interesse (Jó 1.9–11). O leitor sabe desde o começo o que Jó nunca chega a saber. Tg 5.11 cita a perseverança de Jó.",
+      "ref": "Jó 1.13–22 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_01",
+      "title": "Num Só Dia",
+      "ref": "Jó 1.1–22",
+      "state": "playable",
+      "description": "Jó, da terra de Uz, é íntegro, teme a Deus e é o homem mais rico do Oriente. Diante do Senhor, Satanás afirma que Jó só teme a Deus porque é abençoado. O Senhor permite que ele toque em tudo o que Jó possui. Num só dia, mensageiros anunciam a perda dos bois, das ovelhas, dos camelos e de todos os filhos. Jó rasga o manto, se prostra e adora.",
+      "avatars": [
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_01": [
+      {
+        "id": "st-jo01-1",
+        "characterId": "jo",
+        "time": "Terra de Uz · O Dia dos Mensageiros",
+        "image": "assets/media/jo_01/jo01_tudo_em_um_dia_post.jpg",
+        "mediaHint": "Jó de joelhos no chão diante de sua casa, com o manto rasgado e a cabeça rapada, enquanto mensageiros cobertos de poeira chegam correndo um atrás do outro.",
+        "ref": "Jó 1.1–22 · ONBV",
+        "caption": "Todo fim de banquete dos meus filhos, eu me levantava cedo e oferecia sacrifícios por cada um deles."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_01": [
+      {
+        "id": "post-jo01-tudo-em-um-dia",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Terra de Uz · O Dia dos Mensageiros",
+        "ref": "Jó 1.1–22 · ONBV",
+        "badge": "Jó 1 · Uz · A Primeira Prova",
+        "image": "assets/media/jo_01/jo01_tudo_em_um_dia_post.jpg",
+        "mediaHint": "Jó de joelhos no chão diante de sua casa, com o manto rasgado e a cabeça rapada, enquanto mensageiros cobertos de poeira chegam correndo um atrás do outro.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um empregado chegou correndo: os sabeus levaram os bois. Enquanto ele ainda falava, outro: fogo do céu queimou as ovelhas. Depois outro: os caldeus roubaram os camelos. E o último: uma ventania derrubou a casa sobre os meus filhos e filhas. Rasguei o manto, rapei a cabeça, me prostrei e disse: "
+          },
+          {
+            "type": "term",
+            "key": "oSenhorDeu",
+            "value": "O Senhor me deu, o Senhor tomou de volta; louvado seja o nome do Senhor"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jo-01-1-22",
+          "ref": "Jó 1.1–22",
+          "book": "jo",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.1.NVI"
+        },
+        "contextNote": "Mesmo no meio de tanto infortúnio, Jó não pecou nem disse que Deus era culpado de coisa alguma (Jó 1.22).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo01-1",
+      "eraId": "jo_01",
+      "seriesTitle": "Jó · A Prova",
+      "nextLabel": "Ir para Jó 2",
+      "nextReelId": "reel-jo02-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_01/videos/jo01_tudo_em_um_dia_reel.mp4",
+      "posterAsset": "assets/media/jo_01/jo01_tudo_em_um_dia_post.jpg",
+      "mediaHint": "Jó de joelhos no chão diante de sua casa, com o manto rasgado e a cabeça rapada, enquanto mensageiros cobertos de poeira chegam correndo um atrás do outro.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Num só dia perdi rebanhos, empregados e filhos. E me prostrei para adorar.",
+      "subtitle": "“O Senhor me deu, o Senhor tomou de volta” — Jó 1.21",
+      "ref": "Jó 1.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

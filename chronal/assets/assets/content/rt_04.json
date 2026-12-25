@@ -1,0 +1,232 @@
+{
+  "characters": {
+    "obede": {
+      "id": "obede",
+      "name": "Obede",
+      "handle": "@obede.belem",
+      "avatar": "assets/characters/obede/avatar.jpg",
+      "sheetAsset": "assets/characters/obede/sheet.jpg",
+      "status": "O menino que devolveu a alegria a Noemi",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "rt_04",
+      "bio": "Filho de Boaz e Rute, nascido em Belém. As vizinhas me deram o nome e disseram que Noemi tinha de novo um filho; minha avó me carregava no colo como quem recebe a vida de volta.",
+      "lineage": "Tribo de Judá · Filho de Boaz e Rute"
+    },
+    "hezrom": {
+      "id": "hezrom",
+      "name": "Hezrom",
+      "handle": "@hezrom.juda",
+      "avatar": "assets/characters/hezrom/avatar.jpg",
+      "sheetAsset": "assets/characters/hezrom/sheet.jpg",
+      "status": "Filho de Perez · Gn 46; Rt 4",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "rt_04",
+      "bio": "Filho primogênito de Perez e neto de Judá. Desceu ao Egito com a família de Jacó e originou o clã dos hezronitas, elo central na linhagem que levou a Davi.",
+      "lineage": "Filho de Perez · Neto de Judá · Pai de Rão (Gn 46.12; Rt 4.18–19; Mt 1.3)"
+    },
+    "rao": {
+      "id": "rao",
+      "name": "Rão",
+      "handle": "@rao.juda",
+      "avatar": "assets/characters/rao/avatar.jpg",
+      "sheetAsset": "assets/characters/rao/sheet.jpg",
+      "status": "Linhagem de Judá · Rt 4; 1 Cr 2",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "rt_04",
+      "bio": "Filho de Hezrom na tribo de Judá e pai de Aminadabe. Preservou a descendência de Perez durante os séculos no Egito até a geração do êxodo.",
+      "lineage": "Filho de Hezrom · Pai de Aminadabe · Tribo de Judá (Rt 4.19; 1 Cr 2.9–10; Mt 1.3–4)"
+    },
+    "aminadabe": {
+      "id": "aminadabe",
+      "name": "Aminadabe",
+      "handle": "@aminadabe.juda",
+      "avatar": "assets/characters/aminadabe/avatar.jpg",
+      "sheetAsset": "assets/characters/aminadabe/sheet.jpg",
+      "status": "Linhagem de Judá · Êx 6; Rt 4",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "rt_04",
+      "bio": "Filho de Rão na tribo de Judá. Pai de Naassom, líder de Judá no deserto, e de Eliseba, esposa do sumo sacerdote Arão — unindo em família as casas real e sacerdotal.",
+      "lineage": "Filho de Rão · Pai de Naassom e Eliseba (Êx 6.23; Rt 4.19–20; Mt 1.4)"
+    },
+    "naassom": {
+      "id": "naassom",
+      "name": "Naassom",
+      "handle": "@naassom.juda",
+      "avatar": "assets/characters/naassom/avatar.jpg",
+      "sheetAsset": "assets/characters/naassom/sheet.jpg",
+      "status": "Líder de Judá no deserto · Nm 1; 7",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "rt_04",
+      "bio": "Filho de Aminadabe e príncipe da tribo de Judá no deserto do Sinai. Foi o primeiro líder tribal a apresentar oferta na dedicação do altar e marchava à frente das tribos de Israel.",
+      "lineage": "Filho de Aminadabe · Pai de Salmom · Príncipe de Judá (Nm 1.7; 7.12; Rt 4.20; Mt 1.4)"
+    },
+    "salmom": {
+      "id": "salmom",
+      "name": "Salmom",
+      "handle": "@salmom.juda",
+      "avatar": "assets/characters/salmom/avatar.jpg",
+      "sheetAsset": "assets/characters/salmom/sheet.jpg",
+      "status": "Filho de Naassom · Rt 4; Mt 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "rt_04",
+      "bio": "Filho de Naassom na geração que entrou em Canaã. Casou-se com Raabe, de Jericó, e com ela teve Boaz, levando adiante a linhagem da promessa em Belém de Judá.",
+      "lineage": "Filho de Naassom · Marido de Raabe · Pai de Boaz (Rt 4.20–21; 1 Cr 2.11; Mt 1.4–5)"
+    }
+  },
+  "terms": {
+    "tirouASandalia": {
+      "word": "tirou a sandália",
+      "characterId": "boaz",
+      "question": "Por que o outro parente tirou a sandália para entregar o direito de resgate?",
+      "characterAnswer": "Era o nosso costume em Israel para oficializar uma transferência: quem abria mão do direito tirava a sandália e a entregava, diante das testemunhas. Ele temia prejudicar a própria herança. Eu aceitei o resgate inteiro — a terra, Rute e o nome da família.",
+      "appNote": "O gesto (Rt 4.7–8) lembra, de forma mais branda, a lei de Dt 25.7–10. A genealogia final (Rt 4.18–22) liga Perez, filho de Judá e Tamar (Gn 38), a Davi.",
+      "ref": "Rt 4.7–8 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "rt_04",
+      "title": "O Resgatador na Porta da Cidade",
+      "ref": "Rt 4.1–22",
+      "state": "playable",
+      "description": "Na porta de Belém, diante de dez anciãos, o parente mais próximo abre mão do resgate e tira a sandália. Boaz compra a propriedade de Elimeleque e se casa com Rute. Nasce Obede, que as vizinhas entregam ao colo de Noemi: ele será o pai de Jessé, pai de Davi.",
+      "avatars": [
+        "boaz",
+        "rute",
+        "noemi",
+        "obede"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "rt_04": [
+      {
+        "id": "st-rt04-1",
+        "characterId": "boaz",
+        "time": "Porta da Cidade · Belém de Efrata",
+        "image": "assets/media/rt_04/rt04_porta_cidade_post.jpg",
+        "mediaHint": "Boaz diante de dez anciãos na porta de Belém, recebendo a sandália do outro parente; em destaque ao lado, Noemi idosa sorrindo com o bebê Obede no colo e Rute ao seu lado.",
+        "ref": "Rt 4.1–22 · ONBV",
+        "caption": "Sentei na porta da cidade e chamei dez anciãos como testemunhas. O outro parente queria a terra, mas recuou quando soube que precisaria se casar com Rute. Tirou a sandália e me entregou o direito."
+      }
+    ]
+  },
+  "postsByEra": {
+    "rt_04": [
+      {
+        "id": "post-rt04-porta-cidade",
+        "type": "image",
+        "characterId": "boaz",
+        "time": "Porta da Cidade · Belém de Efrata",
+        "ref": "Rt 4.1–22 · ONBV",
+        "badge": "Rute 4 · A Sandália · Obede Nasce em Belém",
+        "image": "assets/media/rt_04/rt04_porta_cidade_post.jpg",
+        "mediaHint": "Boaz diante de dez anciãos na porta de Belém, recebendo a sandália do outro parente; em destaque ao lado, Noemi idosa sorrindo com o bebê Obede no colo e Rute ao seu lado.",
+        "featuredCharacters": [
+          "boaz",
+          "rute",
+          "noemi",
+          "obede"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Vocês são testemunhas! Comprei de "
+          },
+          {
+            "type": "mention",
+            "characterId": "noemi",
+            "value": "@noemi.belem"
+          },
+          {
+            "type": "text",
+            "value": " toda a propriedade de Elimeleque e recebi "
+          },
+          {
+            "type": "mention",
+            "characterId": "rute",
+            "value": "@rute.moabita"
+          },
+          {
+            "type": "text",
+            "value": ", a moabita, como minha esposa. Os anciãos abençoaram a nossa casa como a de Raquel e Lia. Hoje nasceu "
+          },
+          {
+            "type": "mention",
+            "characterId": "obede",
+            "value": "@obede.belem"
+          },
+          {
+            "type": "text",
+            "value": ", e as vizinhas gritam pela rua que Noemi tem outro filho! O outro parente "
+          },
+          {
+            "type": "term",
+            "key": "tirouASandalia",
+            "value": "tirou a sandália"
+          },
+          {
+            "type": "text",
+            "value": ", e o Senhor fez o resto."
+          }
+        ],
+        "verse": {
+          "id": "rt-04-1-22",
+          "ref": "Rute 4.1–22",
+          "book": "rt",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.4.NVI"
+        },
+        "contextNote": "Obede é o pai de Jessé e avô de Davi (Rt 4.17): a lealdade de uma moabita no tempo dos juízes prepara a família do futuro rei de Israel.",
+        "comments": [
+          {
+            "characterId": "noemi",
+            "role": "Avó de Obede",
+            "text": "Louvado seja o Senhor, que hoje não me deixou sem resgatador! Este menino me devolve a vida.",
+            "replies": [
+              {
+                "characterId": "rute",
+                "role": "Esposa de Boaz",
+                "text": "Ele é seu também, minha sogra. Eu sempre disse que nunca a deixaria."
+              }
+            ]
+          },
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "Salmom gerou Boaz; Boaz gerou Obede; Obede gerou Jessé; e Jessé gerou Davi."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-rt04-1",
+      "eraId": "rt_04",
+      "seriesTitle": "Rute · O Resgatador",
+      "nextLabel": "Voltar a Rt 1",
+      "nextReelId": "reel-rt01-1",
+      "characterId": "boaz",
+      "videoAsset": "assets/media/rt_04/videos/rt04_porta_cidade_reel.mp4",
+      "posterAsset": "assets/media/rt_04/rt04_porta_cidade_post.jpg",
+      "mediaHint": "Boaz diante de dez anciãos na porta de Belém, recebendo a sandália do outro parente; em destaque ao lado, Noemi idosa sorrindo com o bebê Obede no colo e Rute ao seu lado.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Na porta da cidade, resgatei a herança, o nome e o futuro desta família.",
+      "subtitle": "“Louvado seja o Senhor, que hoje não a deixou sem resgatador!” — Rt 4.14",
+      "ref": "Rt 4.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "characters": {},
+  "terms": {
+    "saraivaComFogo": {
+      "word": "chuva de pedras misturada com fogo",
+      "characterId": "moises",
+      "question": "Por que Deus deu um aviso antecipado antes da sétima praga para que os egípcios abrigassem seus servos e rebanhos?",
+      "characterAnswer": "Mesmo no meio do juízo, a misericórdia de Deus estava aberta! Os oficiais egípcios que temeram a palavra do Senhor correram para recolher seus servos e animais sob abrigo — e todos eles foram salvos, enquanto os que desprezaram o aviso perderam tudo no campo!",
+      "appNote": "A 7ª praga (Êx 9.18–26) mostra claramente que o juízo não é ódio contra o povo egípcio: qualquer egípcio que temesse a palavra do Senhor podia ser poupado!",
+      "ref": "Êx 9.18–26 · ONBV"
+    },
+    "euPequeiDestaVez": {
+      "word": "“Desta vez pequei; o Senhor é justo”",
+      "characterId": "farao_exodo",
+      "question": "O Faraó se arrependeu de verdade em Êxodo 9.27?",
+      "characterAnswer": "As palavras soaram certas enquanto os trovões e raios sacudiam meu palácio — confessei que o Senhor é justo e que eu e meu povo somos culpados. Mas Moisés percebeu na hora que era apenas medo da tempestade, não arrependimento verdadeiro: mal cessou a chuva de pedras, voltei a pecar!",
+      "appNote": "A resposta franca de Moisés no v. 30 (“eu sei que você e seus oficiais ainda não temem o Senhor Deus”) distingue o remorso passageiro pelo castigo do arrependimento genuíno.",
+      "ref": "Êx 9.27–35 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_09",
+      "title": "5ª, 6ª e 7ª Pragas · Peste, Úlceras e Saraiva",
+      "ref": "Êx 9.1–35",
+      "state": "playable",
+      "description": "O gado egípcio perece enquanto o de Israel sobrevive intacto, úlceras vencem até os magos e uma tempestade jamais vista de pedras e fogo desaba sobre o Egito.",
+      "avatars": [
+        "moises",
+        "arao",
+        "farao_exodo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_09": [
+      {
+        "id": "st-ex09-1",
+        "characterId": "moises",
+        "time": "Egito · 5ª e 6ª Pragas",
+        "image": "assets/media/ex_09/ex09_cinzas_ulceras_post.jpg",
+        "mediaHint": "Pátio do palácio egípcio: Moisés (aparência canônica) lançando ao ar punhados de cinza de forno diante do Faraó do Êxodo enquanto uma nuvem fina se espalha e os magos se afastam vencidos pelas úlceras.",
+        "ref": "Êx 9.1–12 · ONBV",
+        "caption": "Na quinta praga nenhum único animal de Israel morreu! Na sexta, lancei cinzas de forno ao ar diante do Faraó — e nem os magos conseguiram permanecer de pé."
+      },
+      {
+        "id": "st-ex09-2",
+        "characterId": "moises",
+        "time": "Céus do Egito · 7ª Praga",
+        "image": "assets/media/ex_09/ex09_saraiva_fogo_post.jpg",
+        "mediaHint": "Tempestade épica sobre o Egito: Moisés (aparência canônica) com o cajado erguido aos céus enquanto trovões, relâmpagos de fogo e pedras de granizo caem sobre os campos egípcios — deixando a terra de Gósen ao fundo iluminada em paz.",
+        "ref": "Êx 9.13–35 · ONBV",
+        "caption": "Avisei antes para recolherem servos e animais sob teto. Quem temeu a palavra do Senhor se salvou quando desabou a maior chuva de pedras e fogo da história do Egito!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_09": [
+      {
+        "id": "post-ex09-peste-gado",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campos do Egito · 5ª Praga · Peste",
+        "ref": "Êx 9.1–7 · ONBV",
+        "badge": "Êxodo 9 · Parte 1/3 · 5ª Praga · Peste nos rebanhos",
+        "image": "assets/media/ex_09/ex09_peste_rebanhos_post.jpg",
+        "mediaHint": "Pastagens verdes de Gósen cheias de rebanhos saudáveis de Israel observados por mensageiros reais surpresos vindos de um Egito sombrio ao fundo.",
+        "featuredCharacters": [
+          "moises",
+          "farao_exodo"
+        ],
+        "likes": 612,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A quinta praga atingiu severamente cavalos, jumentos, camelos, bois e ovelhas nos campos do Egito — ferindo até o culto egípcio ao touro sagrado Ápis! "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_exodo",
+            "value": "@farao.exodo"
+          },
+          {
+            "type": "text",
+            "value": " mandou inspetores conferirem Gósen e descobriu que não havia morrido um único animal dos israelitas; ainda assim, seu coração continuou teimoso."
+          }
+        ],
+        "verse": {
+          "id": "ex-9-1-7",
+          "ref": "Êxodo 9.1–7",
+          "book": "ex",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.9.NVI"
+        },
+        "contextNote": "Repare no cuidado do texto no v. 3 (“os rebanhos que estão no campo”): os animais recolhidos em estábulos sobreviveram, o que explica por que ainda há animais egípcios para a 7ª praga mais adiante no capítulo!",
+        "comments": []
+      },
+      {
+        "id": "post-ex09-ulceras-cinzas",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Palácio Real · 6ª Praga · Úlceras",
+        "ref": "Êx 9.8–12 · ONBV",
+        "badge": "Êxodo 9 · Parte 2/3 · 6ª Praga · Úlceras",
+        "image": "assets/media/ex_09/ex09_cinzas_ulceras_post.jpg",
+        "mediaHint": "Moisés (aparência canônica) espalhando cinzas de forno ao vento diante do Faraó do Êxodo e de Arão enquanto os magos egípcios saem de cena definitivamente vencidos.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "farao_exodo"
+        ],
+        "likes": 628,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Peguei punhados de cinza dos fornos de tijolos — os mesmos fornos onde o Egito escravizava nosso povo — e os lancei ao ar diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_exodo",
+            "value": "@farao.exodo"
+          },
+          {
+            "type": "text",
+            "value": ". A poeira virou úlceras dolorosas em pessoas e animais, e os magos nem sequer puderam ficar de pé diante de mim — saindo de cena de vez!"
+          }
+        ],
+        "verse": {
+          "id": "ex-9-8-12",
+          "ref": "Êxodo 9.8–12",
+          "book": "ex",
+          "chapter": 9,
+          "fromVerse": 8,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.9.NVI"
+        },
+        "contextNote": "É na 6ª praga (v. 12) que pela primeira vez o texto diz que “o Senhor endureceu o coração do faraó” — DEPOIS que o próprio Faraó escolheu endurecer o coração voluntariamente nas cinco primeiras pragas!",
+        "comments": []
+      },
+      {
+        "id": "post-ex09-saraiva-fogo",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Céus do Egito · 7ª Praga · Saraiva e fogo",
+        "ref": "Êx 9.13–35 · ONBV",
+        "badge": "Êxodo 9 · Parte 3/3 · 7ª Praga · Tempestade de fogo",
+        "image": "assets/media/ex_09/ex09_saraiva_fogo_post.jpg",
+        "mediaHint": "Céu tempestuoso monumental sobre o Egito com relâmpagos dourados, fogo correndo sobre o solo e chuva de pedras de granizo enquanto Moisés ergue seu cajado e Gósen brilha intocada ao longe.",
+        "featuredCharacters": [
+          "moises",
+          "farao_exodo"
+        ],
+        "likes": 910,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes de erguer meu cajado aos céus, Deus deu um aviso de misericórdia para que todos recolhessem servos e gado sob abrigo — e muitos oficiais egípcios obedeceram! Então desabou uma "
+          },
+          {
+            "type": "term",
+            "key": "saraivaComFogo",
+            "value": "chuva de pedras misturada com fogo"
+          },
+          {
+            "type": "text",
+            "value": " que arrasou o linho e a cevada (menos em Gósen). Apavorado, "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_exodo",
+            "value": "@farao.exodo"
+          },
+          {
+            "type": "text",
+            "value": " clamou "
+          },
+          {
+            "type": "term",
+            "key": "euPequeiDestaVez",
+            "value": "“Desta vez pequei; o Senhor é justo”"
+          },
+          {
+            "type": "text",
+            "value": " — mas assim que a tempestade parou, voltou a endurecer o coração!"
+          }
+        ],
+        "verse": {
+          "id": "ex-9-13-35",
+          "ref": "Êxodo 9.13–35",
+          "book": "ex",
+          "chapter": 9,
+          "fromVerse": 13,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.9.NVI"
+        },
+        "contextNote": "O versículo 32 guarda um detalhe agrícola preciso que prepara a 8ª praga: o trigo e o centeio ainda eram tardios e escaparam da saraiva — mas seriam devorados pelos gafanhotos no capítulo seguinte!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex09-1",
+      "eraId": "ex_09",
+      "seriesTitle": "As Dez Pragas · 7ª Praga — Chuva de Pedras e Fogo",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex09-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/ex_09/videos/ex09_saraiva_fogo.mp4",
+      "posterAsset": "assets/media/ex_09/ex09_saraiva_fogo_post.jpg",
+      "mediaHint": "Vídeo animado: trovões e relâmpagos cruzando os céus do Egito com granizo e fogo caindo enquanto Gósen permanece protegida sob céu sereno.",
+      "durationLabel": "0:12",
+      "likes": 865,
+      "caption": "Em meio à maior tempestade da história do Egito, quem temeu a palavra de Deus encontrou abrigo e salvação.",
+      "subtitle": "“Somente na terra de Gósen não caiu chuva de pedras.” — Êx 9.26",
+      "ref": "Êx 9.13–35 · ONBV",
+      "comments": []
+    }
+  ]
+}

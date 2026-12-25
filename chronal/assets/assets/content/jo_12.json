@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "sabedoriaEPoder": {
+      "word": "Deus é quem possui a sabedoria e o poder!",
+      "characterId": "jo",
+      "question": "Você estava discordando dos seus amigos sobre o poder de Deus?",
+      "characterAnswer": "Não. Eu sabia tão bem quanto eles que Deus é grande. O que eu não aceitava era a conclusão deles: que o meu sofrimento provava a minha culpa.",
+      "appNote": "Jó 12.10 está entre as afirmações mais claras do Antigo Testamento sobre Deus sustentando a vida de todos os seres (cf. At 17.25, 28).",
+      "ref": "Jó 12.7–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_12",
+      "title": "A Sabedoria e o Poder São Dele",
+      "ref": "Jó 12.1–25",
+      "state": "playable",
+      "description": "Jó responde com ironia: os amigos falam como se a sabedoria fosse morrer com eles. Ele também sabe que Deus é poderoso; até os animais sabem. Na mão de Deus está a vida de todas as criaturas. Ele derruba conselheiros, reis e nações.",
+      "avatars": [
+        "jo",
+        "zofar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_12": [
+      {
+        "id": "st-jo12-1",
+        "characterId": "jo",
+        "time": "Primeira Rodada · Jó Responde",
+        "image": "assets/media/jo_12/jo12_sabedoria_e_poder_post.jpg",
+        "mediaHint": "Jó apontando para animais do campo, aves do céu e peixes no rio, enquanto os amigos cruzam os braços.",
+        "ref": "Jó 12.1–25 · ONBV",
+        "caption": "Eu também tenho inteligência. Não sou menos do que vocês. Quem não sabe dessas coisas?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_12": [
+      {
+        "id": "post-jo12-sabedoria-e-poder",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Primeira Rodada · Jó Responde",
+        "ref": "Jó 12.1–25 · ONBV",
+        "badge": "Jó 12 · Uz · A Resposta Irônica",
+        "image": "assets/media/jo_12/jo12_sabedoria_e_poder_post.jpg",
+        "mediaHint": "Jó apontando para animais do campo, aves do céu e peixes no rio, enquanto os amigos cruzam os braços.",
+        "featuredCharacters": [
+          "jo"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu digo: pergunte aos animais e eles ensinarão. Pergunte às aves do céu e aos peixes do mar. Na mão de Deus está a vida de todas as criaturas. "
+          },
+          {
+            "type": "term",
+            "key": "sabedoriaEPoder",
+            "value": "Deus é quem possui a sabedoria e o poder!"
+          },
+          {
+            "type": "text",
+            "value": " Ele tira o juízo dos conselheiros, derruba reis e engrandece nações."
+          }
+        ],
+        "verse": {
+          "id": "jo-12-1-25",
+          "ref": "Jó 12.1–25",
+          "book": "jo",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.12.NVI"
+        },
+        "contextNote": "Jó se torna motivo de riso para os amigos, embora tenha clamado a Deus e sido respondido no passado (Jó 12.4).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo12-1",
+      "eraId": "jo_12",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 13",
+      "nextReelId": "reel-jo13-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_12/videos/jo12_sabedoria_e_poder_reel.mp4",
+      "posterAsset": "assets/media/jo_12/jo12_sabedoria_e_poder_post.jpg",
+      "mediaHint": "Jó apontando para animais do campo, aves do céu e peixes no rio, enquanto os amigos cruzam os braços.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Na mão de Deus está a vida de todas as criaturas. Eu também sei disso.",
+      "subtitle": "“Deus é quem possui a sabedoria e o poder!” — Jó 12.13",
+      "ref": "Jó 12.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

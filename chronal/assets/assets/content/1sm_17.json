@@ -1,0 +1,163 @@
+{
+  "characters": {
+    "golias": {
+      "id": "golias",
+      "name": "Golias",
+      "handle": "@golias.gate",
+      "avatar": "assets/characters/golias/avatar.jpg",
+      "sheetAsset": "assets/characters/golias/sheet.jpg",
+      "status": "Campeão dos filisteus de Gate",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "1sm_17",
+      "bio": "Gigante de Gate, com quase três metros de altura e armadura de bronze. Desafiei o exército de Israel durante quarenta dias no vale de Elá. Ninguém tinha coragem de descer — até que um rapaz desceu com uma funda.",
+      "lineage": "Gate · Filisteia"
+    },
+    "abner": {
+      "id": "abner",
+      "name": "Abner",
+      "handle": "@abner.comandante",
+      "avatar": "assets/characters/abner/avatar.jpg",
+      "sheetAsset": "assets/characters/abner/sheet.jpg",
+      "status": "Comandante do exército de Saul",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1sm_17",
+      "bio": "Filho de Ner e primo do rei Saul. Comandei o exército de Israel; fui eu que levei ao rei o jovem que voltava do vale de Elá com a cabeça do gigante na mão.",
+      "lineage": "Tribo de Benjamim · Filho de Ner"
+    }
+  },
+  "terms": {
+    "emNomeDoSenhor": {
+      "word": "em nome do Senhor dos Exércitos",
+      "characterId": "davi",
+      "question": "Como um pastor teve coragem de enfrentar um gigante treinado para a guerra?",
+      "characterAnswer": "Eu não fui com a minha força! Lembrei do leão e do urso que o Senhor me deu vitória enquanto eu cuidava das ovelhas. Golias confiava no bronze; eu confiava no Deus que ele insultava. A guerra é do Senhor.",
+      "appNote": "Golias media 'seis côvados e um palmo' (cerca de 2,9 m) segundo o texto hebraico (1 Sm 17.4). A funda era arma de precisão nos exércitos antigos (Jz 20.16).",
+      "ref": "1 Sm 17.45–47 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_17",
+      "title": "Davi e Golias",
+      "ref": "1 Sm 17.1–58",
+      "state": "playable",
+      "description": "Por quarenta dias o gigante Golias desafia Israel no vale de Elá. Davi chega levando comida aos irmãos, ouve as afrontas e se oferece para lutar. Recusa a armadura de Saul, escolhe cinco pedras lisas e derruba Golias com uma funda, em nome do Senhor dos Exércitos.",
+      "avatars": [
+        "davi",
+        "golias",
+        "saul",
+        "abner"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_17": [
+      {
+        "id": "st-1sm17-1",
+        "characterId": "davi",
+        "time": "Vale de Elá · Entre Socó e Azeca",
+        "image": "assets/media/1sm_17/1sm17_davi_golias_post.jpg",
+        "mediaHint": "O jovem Davi girando uma funda no leito seco do vale de Elá diante do gigante Golias em armadura de bronze, com os dois exércitos assistindo das encostas opostas.",
+        "ref": "1 Sm 17.1–58 · ONBV",
+        "caption": "Vim trazer pão e queijo para os meus irmãos e encontrei o exército de Israel tremendo diante de um filisteu. Quem é ele para afrontar os exércitos do Deus vivo?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_17": [
+      {
+        "id": "post-1sm17-davi-golias",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Vale de Elá · Entre Socó e Azeca",
+        "ref": "1 Sm 17.1–58 · ONBV",
+        "badge": "1 Samuel 17 · Vale de Elá · A Guerra é do Senhor",
+        "image": "assets/media/1sm_17/1sm17_davi_golias_post.jpg",
+        "mediaHint": "O jovem Davi girando uma funda no leito seco do vale de Elá diante do gigante Golias em armadura de bronze, com os dois exércitos assistindo das encostas opostas.",
+        "featuredCharacters": [
+          "davi",
+          "golias",
+          "saul"
+        ],
+        "likes": 729,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " me vestiu com a armadura dele, mas eu nem conseguia andar. Tirei tudo, peguei cinco pedras lisas do riacho e a minha funda. "
+          },
+          {
+            "type": "mention",
+            "characterId": "golias",
+            "value": "@golias.gate"
+          },
+          {
+            "type": "text",
+            "value": " me desprezou, e eu respondi: você vem com espada e lança, mas eu venho "
+          },
+          {
+            "type": "term",
+            "key": "emNomeDoSenhor",
+            "value": "em nome do Senhor dos Exércitos"
+          },
+          {
+            "type": "text",
+            "value": "! Uma pedra bastou."
+          }
+        ],
+        "verse": {
+          "id": "1sm-17-1-58",
+          "ref": "1 Samuel 17.1–58",
+          "book": "1sm",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 58,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.17.NVI"
+        },
+        "contextNote": "A pergunta final de Saul a Abner, 'de quem é filho este jovem?' (1 Sm 17.55), prepara a entrada de Davi na corte e na família real.",
+        "comments": [
+          {
+            "characterId": "golias",
+            "role": "Campeão de Gate",
+            "text": "Sou eu algum cachorro, para você vir contra mim com pedaços de pau? Venha, e darei sua carne às aves!"
+          },
+          {
+            "characterId": "abner",
+            "role": "Comandante do exército",
+            "text": "Juro pela sua vida, ó rei, que eu não sei de quem ele é filho. Mas vou trazê-lo à sua presença."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm17-1",
+      "eraId": "1sm_17",
+      "seriesTitle": "1 Samuel · Davi, Golias e Jônatas",
+      "nextLabel": "Ir para 1 Sm 18",
+      "nextReelId": "reel-1sm18-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1sm_17/videos/1sm17_davi_golias_reel.mp4",
+      "posterAsset": "assets/media/1sm_17/1sm17_davi_golias_post.jpg",
+      "mediaHint": "O jovem Davi girando uma funda no leito seco do vale de Elá diante do gigante Golias em armadura de bronze, com os dois exércitos assistindo das encostas opostas.",
+      "durationLabel": "0:31",
+      "likes": 787,
+      "caption": "Cinco pedras, uma funda e uma certeza: a guerra é do Senhor!",
+      "subtitle": "“a guerra é do Senhor” — 1 Sm 17.47",
+      "ref": "1 Sm 17.1–58 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "characters": {
+    "mefibosete": {
+      "id": "mefibosete",
+      "name": "Mefibosete",
+      "handle": "@mefibosete",
+      "avatar": "assets/characters/mefibosete/avatar.jpg",
+      "sheetAsset": "assets/characters/mefibosete/sheet.jpg",
+      "status": "Neto de Saul à mesa do rei",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "2sm_04",
+      "bio": "Filho de Jônatas. Eu tinha cinco anos quando minha ama fugiu comigo nos braços e me deixou cair; desde então sou aleijado dos dois pés. Um cachorro morto como eu passou a comer à mesa do rei Davi.",
+      "lineage": "Tribo de Benjamim · Filho de Jônatas"
+    }
+  },
+  "terms": {
+    "aleijadoDosPes": {
+      "word": "aleijado dos dois pés",
+      "characterId": "mefibosete",
+      "question": "Por que o filho de Jônatas vivia escondido?",
+      "characterAnswer": "Porque, nos reinos ao redor, um novo rei costumava eliminar os herdeiros do rei anterior. Fui criado longe, em Lo-Debar, na casa de Maquir. Eu não sabia que meu pai tinha feito uma aliança com Davi que me alcançaria.",
+      "appNote": "Mefibosete também é chamado Meribaal em 1 Cr 8.34. O texto insere sua história (2 Sm 4.4) para preparar a bondade de Davi em 2 Sm 9.",
+      "ref": "2 Sm 4.4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2sm_04",
+      "title": "O Fim da Casa de Saul",
+      "ref": "2 Sm 4.1–12",
+      "state": "playable",
+      "description": "Dois capitães, Recabe e Baaná, assassinam Is-Bosete enquanto ele dorme e levam a cabeça a Davi esperando recompensa. Davi os condena à morte. Ao lado, o relato lembra Mefibosete, filho de Jônatas, aleijado desde os cinco anos.",
+      "avatars": [
+        "davi",
+        "mefibosete"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2sm_04": [
+      {
+        "id": "st-2sm04-1",
+        "characterId": "mefibosete",
+        "time": "Lo-Debar · Casa de Maquir",
+        "image": "assets/media/2sm_04/2sm04_isbosete_mefibosete_post.jpg",
+        "mediaHint": "Mefibosete, jovem de pés aleijados, sentado à sombra de uma casa simples em Lo-Debar, ouvindo de longe notícias de Hebrom.",
+        "ref": "2 Sm 4.1–12 · ONBV",
+        "caption": "Eu tinha cinco anos quando chegou a notícia de Jezreel. Minha ama me pegou no colo e fugiu, mas na pressa me deixou cair. Desde aquele dia não ando direito."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2sm_04": [
+      {
+        "id": "post-2sm04-isbosete-mefibosete",
+        "type": "image",
+        "characterId": "mefibosete",
+        "time": "Lo-Debar · Casa de Maquir",
+        "ref": "2 Sm 4.1–12 · ONBV",
+        "badge": "2 Samuel 4 · Fim de uma Dinastia · O Menino Aleijado",
+        "image": "assets/media/2sm_04/2sm04_isbosete_mefibosete_post.jpg",
+        "mediaHint": "Mefibosete, jovem de pés aleijados, sentado à sombra de uma casa simples em Lo-Debar, ouvindo de longe notícias de Hebrom.",
+        "featuredCharacters": [
+          "mefibosete",
+          "davi"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Meu avô e meu pai morreram em Gilboa. Agora soube que meu tio Is-Bosete foi morto na própria cama por dois capitães. Sou o último da casa de Saul — e "
+          },
+          {
+            "type": "term",
+            "key": "aleijadoDosPes",
+            "value": "aleijado dos dois pés"
+          },
+          {
+            "type": "text",
+            "value": ". O que o novo rei fará comigo?"
+          }
+        ],
+        "verse": {
+          "id": "2sm-04-1-12",
+          "ref": "2 Samuel 4.1–12",
+          "book": "2sm",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.4.NVI"
+        },
+        "contextNote": "Davi executa os assassinos de Is-Bosete como fez com o amalequita (2 Sm 1.15; 4.9–12): ele não aceita o trono por meio de crimes.",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Rei em Hebrom",
+            "text": "Homens perversos mataram um inocente na própria cama. Não receberão recompensa, mas justiça."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2sm04-1",
+      "eraId": "2sm_04",
+      "seriesTitle": "2 Samuel · Davi Rei",
+      "nextLabel": "Ir para 2 Sm 5",
+      "nextReelId": "reel-2sm05-1",
+      "characterId": "mefibosete",
+      "videoAsset": "assets/media/2sm_04/videos/2sm04_isbosete_mefibosete_reel.mp4",
+      "posterAsset": "assets/media/2sm_04/2sm04_isbosete_mefibosete_post.jpg",
+      "mediaHint": "Mefibosete, jovem de pés aleijados, sentado à sombra de uma casa simples em Lo-Debar, ouvindo de longe notícias de Hebrom.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Caí do colo da minha ama no dia da notícia de Gilboa. Desde então espero o que o novo rei fará.",
+      "subtitle": "“Saul tinha um neto aleijado, chamado Mefibosete, filho de Jônatas.” — 2 Sm 4.4",
+      "ref": "2 Sm 4.1–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

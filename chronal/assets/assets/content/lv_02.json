@@ -1,0 +1,154 @@
+{
+  "characters": {},
+  "terms": {
+    "ofertaCereais": {
+      "word": "oferta de cereais (fruto do trabalho diário)",
+      "characterId": "arao",
+      "question": "Por que havia uma oferta totalmente sem sangue feita de farinha, azeite e incenso?",
+      "characterAnswer": "A oferta de cereais (*Minhah*) significava gratidão e tributo de lealdade pelo pão de cada dia e pelo fruto do trabalho das nossas mãos! Podia vir em flor de farinha crua, assada no forno, na assadeira ou na frigideira — um punhado subia no altar em memória, e o restante sustentava os sacerdotes!",
+      "appNote": "A palavra *minhah* é a mesma usada para o tributo de honra levado a um grande rei. Trazer os primeiros frutos da colheita reconhecia que toda provisão vem de Deus.",
+      "ref": "Lv 2.1–10, 14–16 · ONBV"
+    },
+    "salDaAlianca": {
+      "word": "sal da aliança do teu Deus",
+      "characterId": "moises",
+      "question": "Por que TODA oferta de cereais precisava de sal, mas não podia levar fermento nem mel ao fogo?",
+      "characterAnswer": "O fermento e o mel fermentam e azedam com o tempo — simbolizando corrupção passageira. Já o sal preserva, purifica e não se estraga nunca! Temperar toda oferta com sal lembrava que a aliança de Deus conosco é pura, incorruptível e permanente!",
+      "appNote": "A expressão “aliança de sal” no antigo Oriente Médio significava um pacto inviolável de amizade e fidelidade eterna.",
+      "ref": "Lv 2.11–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lv_02",
+      "title": "A Oferta de Cereais · O Sal da Aliança",
+      "ref": "Lv 2.1–16",
+      "state": "playable",
+      "description": "Farinha fina, azeite puro, incenso aromático e o sal da aliança: o culto de gratidão que consagra a Deus o trabalho cotidiano e os primeiros frutos da terra.",
+      "avatars": [
+        "arao",
+        "moises",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lv_02": [
+      {
+        "id": "st-lv02-1",
+        "characterId": "arao",
+        "time": "Pátio do Tabernáculo · Pão e gratidão",
+        "image": "assets/media/lv_02/lv02_oferta_cereais_post.jpg",
+        "mediaHint": "Mesa de preparo ao lado do Altar de Bronze: tigela de flor de farinha alva regada com azeite dourado, grãos de sal cristalino, incenso aromático e espigas frescas tostadas ao fogo sob luz cálida.",
+        "ref": "Lv 2.1–16 · ONBV",
+        "caption": "Nem toda oferta é sacrifício de animal: na oferta de cereais o trabalhador consagra a Deus o fruto das suas mãos — sempre temperado com o sal incorruptível da aliança!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "lv_02": [
+      {
+        "id": "post-lv02-cereais-sal",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Altar de Bronze · Tributo de gratidão",
+        "ref": "Lv 2.1–16 · ONBV",
+        "badge": "Levítico 2 · Parte 1/2 · Oferta de Cereais",
+        "image": "assets/media/lv_02/lv02_oferta_cereais_post.jpg",
+        "mediaHint": "Arão (aparência canônica) erguendo um punhado de flor de farinha com azeite e incenso sobre o Altar de Bronze enquanto uma família traz pães sem fermento e grãos frescos em gratidão.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 698,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao lado do holocausto, o Senhor ensinou a "
+          },
+          {
+            "type": "term",
+            "key": "ofertaCereais",
+            "value": "oferta de cereais (fruto do trabalho diário)"
+          },
+          {
+            "type": "text",
+            "value": ": flor de farinha fina, azeite, incenso e as primícias das espigas tostadas! Sem fermento nem mel no fogo — mas nunca pode faltar o "
+          },
+          {
+            "type": "term",
+            "key": "salDaAlianca",
+            "value": "sal da aliança do teu Deus"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "lv-2-1-16",
+          "ref": "Levítico 2.1–16",
+          "book": "lv",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.2.NVI"
+        },
+        "contextNote": "Repare na dignidade do trabalho cotidiano em Levítico 2: amassar farinha, preparar azeite e colher grãos tornam-se gestos de adoração quando oferecidos com gratidão a Deus!",
+        "comments": []
+      },
+      {
+        "id": "post-lv02-primicias-alegria",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Sinai · Os primeiros frutos",
+        "ref": "Lv 2.14–16 · ONBV",
+        "badge": "Levítico 2 · Parte 2/2 · Primícias da colheita",
+        "image": "assets/media/lv_02/lv02_primicias_trigo_post.jpg",
+        "mediaHint": "Cesto trançado cheio de espigas douradas de trigo recém-colhidas, azeite brilhante e cristais de sal branco sob a luz suave do sol matinal no deserto.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 594,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Entregar as primícias — os primeiros grãos da safra, e não as sobras — ensinava Israel a confiar que o mesmo Deus que deu a primeira espiga garantiria a colheita inteira!"
+          }
+        ],
+        "verse": {
+          "id": "lv-2-14-16-eco",
+          "ref": "Levítico 2.14–16",
+          "book": "lv",
+          "chapter": 2,
+          "fromVerse": 14,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.2.NVI"
+        },
+        "contextNote": "No próximo capítulo (Lv 3), a adoração culmina em mesa partilhada com alegria: o Sacrifício de Comunhão (Oferta Pacífica)!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lv02-1",
+      "eraId": "lv_02",
+      "seriesTitle": "Oferta de Cereais · O Sal da Aliança",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-lv02-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/lv_02/videos/lv02_oferta_cereais.mp4",
+      "posterAsset": "assets/media/lv_02/lv02_oferta_cereais_post.jpg",
+      "mediaHint": "Vídeo animado: azeite dourado derramado sobre a flor de farinha e grãos cintilantes de sal simbolizando a fidelidade incorruptível da aliança de Deus.",
+      "durationLabel": "0:12",
+      "likes": 640,
+      "caption": "Farinha fina, azeite, primícias e o sal da aliança: o trabalho de cada dia consagrado em gratidão a Deus.",
+      "subtitle": "“Não deixe faltar nas suas ofertas o sal da aliança do seu Deus.” — Lv 2.13",
+      "ref": "Lv 2.1–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "characters": {},
+  "terms": {
+    "meusOlhosTeVeem": {
+      "word": "agora eu vejo o Senhor com meus próprios olhos",
+      "characterId": "jo",
+      "question": "Você nunca soube por que sofreu?",
+      "characterAnswer": "Nunca soube. Mas eu vi o Senhor, e isso me bastou. Eu ganhei sete filhos e três filhas, Jemima, Quézia e Quéren-Hapuque, e vivi para ver os meus bisnetos. Morri velho e cheio de dias.",
+      "appNote": "O Senhor diz duas vezes que os amigos não falaram o que é certo a seu respeito, 'como fez meu servo Jó' (Jó 42.7–8). Jó recebe o dobro dos rebanhos (42.12; cf. 1.3), e as filhas recebem herança junto com os irmãos (42.15), algo raro naquela época.",
+      "ref": "Jó 42.1–17 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_42",
+      "title": "Agora os Meus Olhos Te Veem",
+      "ref": "Jó 42.1–17",
+      "state": "playable",
+      "description": "Jó reconhece que Deus tudo pode e que falou de coisas maravilhosas demais para ele. Antes conhecia Deus de ouvir falar, agora o vê com os próprios olhos, e se arrepende no pó. O Senhor repreende os três amigos e manda Jó orar por eles. Depois Deus restaura Jó, dando-lhe o dobro do que tinha, sete filhos e três filhas. Jó vive mais cento e quarenta anos.",
+      "avatars": [
+        "jo",
+        "elifaz",
+        "bildade",
+        "zofar"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_42": [
+      {
+        "id": "st-jo42-1",
+        "characterId": "jo",
+        "time": "O Fim da Prova · Restauração",
+        "image": "assets/media/jo_42/jo42_agora_meus_olhos_te_veem_post.jpg",
+        "mediaHint": "Jó, já curado, orando com as mãos erguidas diante de um altar, enquanto Elifaz, Bildade e Zofar trazem touros e carneiros para o sacrifício.",
+        "ref": "Jó 42.1–17 · ONBV",
+        "caption": "Agora eu compreendo que o Senhor pode fazer todas as coisas e que ninguém pode impedir os seus planos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_42": [
+      {
+        "id": "post-jo42-agora-meus-olhos-te-veem",
+        "type": "image",
+        "characterId": "jo",
+        "time": "O Fim da Prova · Restauração",
+        "ref": "Jó 42.1–17 · ONBV",
+        "badge": "Jó 42 · Uz · A Restauração de Jó",
+        "image": "assets/media/jo_42/jo42_agora_meus_olhos_te_veem_post.jpg",
+        "mediaHint": "Jó, já curado, orando com as mãos erguidas diante de um altar, enquanto Elifaz, Bildade e Zofar trazem touros e carneiros para o sacrifício.",
+        "featuredCharacters": [
+          "jo",
+          "elifaz",
+          "bildade",
+          "zofar"
+        ],
+        "likes": 1054,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Falei de coisas que eu não entendia, maravilhosas demais para mim. Antes eu só o conhecia de ouvir falar, mas "
+          },
+          {
+            "type": "term",
+            "key": "meusOlhosTeVeem",
+            "value": "agora eu vejo o Senhor com meus próprios olhos"
+          },
+          {
+            "type": "text",
+            "value": ". Por isso me arrependo no pó e na cinza. O Senhor mandou "
+          },
+          {
+            "type": "mention",
+            "characterId": "elifaz",
+            "value": "@elifaz.tema"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "bildade",
+            "value": "@bildade.sua"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "zofar",
+            "value": "@zofar.naamate"
+          },
+          {
+            "type": "text",
+            "value": " me procurarem, e eu orei por eles. Depois ele me deu o dobro do que eu tinha."
+          }
+        ],
+        "verse": {
+          "id": "jo-42-1-17",
+          "ref": "Jó 42.1–17",
+          "book": "jo",
+          "chapter": 42,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.42.NVI"
+        },
+        "contextNote": "Depois que Jó orou por seus amigos, o Senhor o tornou próspero novamente (Jó 42.10).",
+        "comments": [
+          {
+            "characterId": "elifaz",
+            "role": "Amigo de Jó",
+            "text": "Levamos sete touros e sete carneiros, e Jó orou por nós. O Senhor ouviu a oração dele."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo42-1",
+      "eraId": "jo_42",
+      "seriesTitle": "Jó · A Voz na Tempestade",
+      "nextLabel": "Voltar a Jó 1",
+      "nextReelId": "reel-jo01-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_42/videos/jo42_agora_meus_olhos_te_veem_reel.mp4",
+      "posterAsset": "assets/media/jo_42/jo42_agora_meus_olhos_te_veem_post.jpg",
+      "mediaHint": "Jó, já curado, orando com as mãos erguidas diante de um altar, enquanto Elifaz, Bildade e Zofar trazem touros e carneiros para o sacrifício.",
+      "durationLabel": "0:32",
+      "likes": 1212,
+      "caption": "Antes eu conhecia Deus de ouvir falar. Agora os meus olhos o veem.",
+      "subtitle": "“agora eu vejo o Senhor com meus próprios olhos” — Jó 42.5",
+      "ref": "Jó 42.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

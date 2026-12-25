@@ -1,0 +1,247 @@
+{
+  "characters": {},
+  "terms": {
+    "dedoDeDeus": {
+      "word": "“Isto é o dedo de Deus!”",
+      "characterId": "arao",
+      "question": "Por que os próprios magos egípcios admitiram derrota na terceira praga?",
+      "characterAnswer": "Eles conseguiram imitar o sangue e até as rãs — mas quando feri o pó da terra e surgiram nuvens de piolhos/mosquitos por todo o Egito, toda a magia deles falhou! Eles mesmos olharam para o Faraó e confessaram: “Isto é o dedo de Deus!”",
+      "appNote": "A 3ª praga (piolhos/mosquitos) marca o ponto em que os magos egípcios perdem de vez a capacidade de replicar o poder criador de Deus.",
+      "ref": "Êx 8.16–19 · ONBV"
+    },
+    "gosenPoupada": {
+      "word": "farei distinção entre o meu povo e o teu povo",
+      "characterId": "moises",
+      "question": "Por que Deus poupou Gósen a partir da quarta praga?",
+      "characterAnswer": "Para que ninguém no Egito pudesse dizer que as pragas eram apenas desastres naturais ou má sorte do clima! Enquanto nuvens de moscas invadiam até o palácio real, em Gósen — bem ao lado — não entrou um único enxame, provando que o Senhor governa no meio da terra!",
+      "appNote": "A separação sobrenatural de Gósen (Êx 8.22–23) repetiu-se nas pragas seguintes (gado, saraiva, trevas e primogênitos), demonstrando o cuidado soberano de Deus por seu povo.",
+      "ref": "Êx 8.20–24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_08",
+      "title": "2ª, 3ª e 4ª Pragas · Rãs, Piolhos e Moscas",
+      "ref": "Êx 8.1–32",
+      "state": "playable",
+      "description": "Rãs invadem até o quarto do Faraó, os magos se rendem diante dos piolhos (“Isto é o dedo de Deus!”) e Deus faz separação sobrenatural preservando Gósen dos enxames de moscas.",
+      "avatars": [
+        "moises",
+        "arao",
+        "farao_exodo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_08": [
+      {
+        "id": "st-ex08-1",
+        "characterId": "moises",
+        "time": "Palácio do Egito · 2ª Praga",
+        "image": "assets/media/ex_08/ex08_ras_egito_post.jpg",
+        "mediaHint": "Salão egípcio invadido por centenas de rãs saltando sobre degraus, mesas e pilares: Faraó do Êxodo (aparência canônica, exasperado) pedindo a Moisés que ore ao Senhor para retirar as rãs — e escolhendo “amanhã”!",
+        "ref": "Êx 8.1–15 · ONBV",
+        "caption": "As rãs subiram do Nilo e invadiram até o leito do Faraó! Quando perguntei “Para quando devo orar para que desapareçam?”, ele respondeu “Amanhã” — e no momento exato que pediu, Deus as removeu."
+      },
+      {
+        "id": "st-ex08-2",
+        "characterId": "arao",
+        "time": "Egito e Gósen · 3ª e 4ª Pragas",
+        "image": "assets/media/ex_08/ex08_gosen_poupada_post.jpg",
+        "mediaHint": "Vista panorâmica contrastante: nuvens escuras de insetos cobrindo as cidades egípcias ao fundo enquanto a terra de Gósen em primeiro plano brilha serena, limpa e protegida sob o sol.",
+        "ref": "Êx 8.16–32 · ONBV",
+        "caption": "Na terceira praga os magos confessaram: “Isto é o dedo de Deus!” Na quarta, o Senhor poupou completamente a terra de Gósen dos enxames de moscas!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_08": [
+      {
+        "id": "post-ex08-praga-ras",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Egito · 2ª Praga · Rãs",
+        "ref": "Êx 8.1–15 · ONBV",
+        "badge": "Êxodo 8 · Parte 1/3 · 2ª Praga · Rãs",
+        "image": "assets/media/ex_08/ex08_ras_egito_post.jpg",
+        "mediaHint": "Palácio e ruas do Egito cobertos de rãs enquanto Moisés e Arão (aparências canônicas) falam com o Faraó do Êxodo (aparência canônica) que promete pela primeira vez deixar o povo ir.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "farao_exodo"
+        ],
+        "likes": 674,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Sete dias depois, "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " estendeu a mão sobre as águas e uma multidão de rãs cobriu o Egito — entrando nas casas, camas, fornos e amassadeiras! Pela primeira vez "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_exodo",
+            "value": "@farao.exodo"
+          },
+          {
+            "type": "text",
+            "value": " implorou que eu orasse ao Senhor. Deixei ele próprio escolher o horário (“amanhã”) para provar que ninguém é semelhante ao Senhor — mas assim que veio o alívio, endureceu o coração outra vez!"
+          }
+        ],
+        "verse": {
+          "id": "ex-8-1-15",
+          "ref": "Êxodo 8.1–15",
+          "book": "ex",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.8.NVI"
+        },
+        "contextNote": "Heqet, deusa egípcia da fertilidade, tinha cabeça de rã! Ao transformar rãs em praga insuportável — e removê-las exatamente na hora escolhida pelo Faraó — Deus ridiculariza o panteão egípcio.",
+        "comments": []
+      },
+      {
+        "id": "post-ex08-praga-piolhos",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Egito · 3ª Praga · Piolhos",
+        "ref": "Êx 8.16–19 · ONBV",
+        "badge": "Êxodo 8 · Parte 2/3 · 3ª Praga · O dedo de Deus",
+        "image": "assets/media/ex_08/ex08_dedo_de_deus_post.jpg",
+        "mediaHint": "Pátio arenoso do palácio egípcio: Arão (aparência canônica) ferindo o pó da terra com o cajado enquanto nuvens finas de mosquitos/piolhos sobem no ar e os magos egípcios abaixam seus bastões derrotados diante do Faraó.",
+        "featuredCharacters": [
+          "arao",
+          "moises",
+          "farao_exodo"
+        ],
+        "likes": 715,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Sem aviso prévio, feri o pó da terra com o cajado e todo o pó do Egito virou piolhos sobre homens e animais! Os magos tentaram imitar com suas artes secretas, mas não conseguiram — e enfim confessaram diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_exodo",
+            "value": "@farao.exodo"
+          },
+          {
+            "type": "text",
+            "value": ": "
+          },
+          {
+            "type": "term",
+            "key": "dedoDeDeus",
+            "value": "“Isto é o dedo de Deus!”"
+          }
+        ],
+        "verse": {
+          "id": "ex-8-16-19",
+          "ref": "Êxodo 8.16–19",
+          "book": "ex",
+          "chapter": 8,
+          "fromVerse": 16,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.8.NVI"
+        },
+        "contextNote": "Repare na estrutura literária das 9 primeiras pragas: elas formam 3 ciclos de 3 pragas (1–3, 4–6, 7–9), sendo que a primeira de cada trio acontece pela manhã junto ao rio e a terceira vem sempre sem aviso prévio!",
+        "comments": []
+      },
+      {
+        "id": "post-ex08-praga-moscas-gosen",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Egito e Gósen · 4ª Praga · Moscas",
+        "ref": "Êx 8.20–32 · ONBV",
+        "badge": "Diálogo · Parte 3/3 · 4ª Praga · Gósen preservada",
+        "image": "assets/media/ex_08/ex08_gosen_poupada_post.jpg",
+        "mediaHint": "Divisão luminosa visível no horizonte: enxames escuros de moscas castigando o Egito à esquerda enquanto a terra verde de Gósen à direita permanece inteiramente límpida e em paz.",
+        "featuredCharacters": [
+          "moises",
+          "farao_exodo"
+        ],
+        "likes": 742,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na quarta praga, Deus cumpriu a palavra: “"
+          },
+          {
+            "type": "term",
+            "key": "gosenPoupada",
+            "value": "farei distinção entre o meu povo e o teu povo"
+          },
+          {
+            "type": "text",
+            "value": "!” Enxames densos de moscas arruinaram o Egito, mas nenhum entrou em Gósen. "
+          },
+          {
+            "type": "mention",
+            "characterId": "farao_exodo",
+            "value": "@farao.exodo"
+          },
+          {
+            "type": "text",
+            "value": " tentou negociar meias-liberdades, mas assim que orei e as moscas desapareceram, endureceu o coração de novo."
+          }
+        ],
+        "verse": {
+          "id": "ex-8-20-32",
+          "ref": "Êxodo 8.20–32",
+          "book": "ex",
+          "chapter": 8,
+          "fromVerse": 20,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.8.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare nas quatro tentativas de compromisso que o Faraó fará (8.25 “fiquem no Egito”; 8.28 “não vão longe”; 10.11 “vão só os homens”; 10.24 “deixem os rebanhos”) — e Moisés recusa todas!",
+        "comments": [
+          {
+            "characterId": "farao_exodo",
+            "role": "Primeira tentativa de acordo (Êx 8.25)",
+            "text": "Basta! Podem oferecer sacrifícios ao seu Deus... mas façam isso AQUI MESMO dentro da terra do Egito!",
+            "replies": [
+              {
+                "characterId": "moises",
+                "role": "Recusa firme (Êx 8.26–27)",
+                "text": "Não podemos sacrificar aqui! Os animais que oferecemos ao Senhor são sagrados para os egípcios — eles nos apedrejariam! Precisamos caminhar três dias pelo deserto, exatamente como o Senhor nosso Deus nos ordena."
+              },
+              {
+                "characterId": "farao_exodo",
+                "role": "Promessa quebrada outra vez (Êx 8.28–32)",
+                "text": "Está bem, eu deixo vocês irem sacrificar ao seu Deus no deserto — só não vão muito longe! Agora orem por mim para que estas moscas sumam da minha terra!"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex08-1",
+      "eraId": "ex_08",
+      "seriesTitle": "As Dez Pragas · Do Dedo de Deus à Proteção de Gósen",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex08-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/ex_08/videos/ex08_gosen_poupada.mp4",
+      "posterAsset": "assets/media/ex_08/ex08_gosen_poupada_post.jpg",
+      "mediaHint": "Vídeo animado: o contraste nítido entre o Egito assolado pelas pragas das rãs, piolhos e moscas e a paz luminosa sobre a terra de Gósen.",
+      "durationLabel": "0:12",
+      "likes": 710,
+      "caption": "Os magos se rendem diante dos piolhos (“Isto é o dedo de Deus!”) e Gósen permanece intacta sob os enxames.",
+      "subtitle": "“Isto é o dedo de Deus!” — Êx 8.19",
+      "ref": "Êx 8.16–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

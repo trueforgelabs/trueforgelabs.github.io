@@ -1,0 +1,133 @@
+{
+  "characters": {
+    "hirao": {
+      "id": "hirao",
+      "name": "Hirão",
+      "handle": "@hirao.tiro",
+      "avatar": "assets/characters/hirao/avatar.jpg",
+      "sheetAsset": "assets/characters/hirao/sheet.jpg",
+      "status": "Rei de Tiro, amigo de Davi",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1rs_05",
+      "bio": "Rei de Tiro. Sempre fui amigo de Davi. Mandei cedros e ciprestes do Líbano pelo mar em jangadas para o templo que o filho dele construiu.",
+      "lineage": "Rei dos sidônios em Tiro"
+    }
+  },
+  "terms": {
+    "jangadas": {
+      "word": "jangadas",
+      "characterId": "hirao",
+      "question": "Como vocês levavam toras tão grandes do Líbano até Israel?",
+      "characterAnswer": "Cortávamos os cedros nas montanhas, descíamos até a costa e amarrávamos as toras em grandes jangadas. Elas seguiam pelo mar até o porto combinado, onde eram desmontadas. Ninguém sabe cortar madeira como os sidônios!",
+      "appNote": "O cedro do Líbano era a madeira mais nobre do Oriente Antigo. Salomão emprega trinta mil trabalhadores em turnos no Líbano, além de carregadores e cortadores de pedra (1 Rs 5.13–18).",
+      "ref": "1 Rs 5.8–9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1rs_05",
+      "title": "Os Cedros do Líbano",
+      "ref": "1 Rs 5.1–18",
+      "state": "playable",
+      "description": "Hirão, rei de Tiro, envia mensageiros a Salomão. Salomão pede cedros do Líbano para construir o templo prometido a Davi. Hirão envia madeira por mar em jangadas, e Salomão paga com trigo e azeite. Milhares de trabalhadores cortam e preparam pedras e madeira.",
+      "avatars": [
+        "hirao",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1rs_05": [
+      {
+        "id": "st-1rs05-1",
+        "characterId": "hirao",
+        "time": "Porto de Tiro · Jangadas de Cedro",
+        "image": "assets/media/1rs_05/1rs05_cedros_libano_post.jpg",
+        "mediaHint": "Hirão, rei de Tiro, no porto observando enormes toras de cedro do Líbano amarradas em jangadas descendo pela costa, com montanhas nevadas ao fundo.",
+        "ref": "1 Rs 5.1–18 · ONBV",
+        "caption": "Sempre amei Davi. Quando soube que o filho dele estava no trono, mandei saudações. Ele me respondeu pedindo cedros para uma casa ao Deus dele."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1rs_05": [
+      {
+        "id": "post-1rs05-cedros-libano",
+        "type": "image",
+        "characterId": "hirao",
+        "time": "Porto de Tiro · Jangadas de Cedro",
+        "ref": "1 Rs 5.1–18 · ONBV",
+        "badge": "1 Reis 5 · Tiro · Madeira para o Templo",
+        "image": "assets/media/1rs_05/1rs05_cedros_libano_post.jpg",
+        "mediaHint": "Hirão, rei de Tiro, no porto observando enormes toras de cedro do Líbano amarradas em jangadas descendo pela costa, com montanhas nevadas ao fundo.",
+        "featuredCharacters": [
+          "hirao",
+          "salomao"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Bendito seja o Senhor, que deu a Davi um filho sábio! Mandei meus servos descerem os cedros e ciprestes do Líbano até o mar e amarrá-los em "
+          },
+          {
+            "type": "term",
+            "key": "jangadas",
+            "value": "jangadas"
+          },
+          {
+            "type": "text",
+            "value": " até o lugar que "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": " indicou. Ele paga com trigo e azeite puro, ano após ano."
+          }
+        ],
+        "verse": {
+          "id": "1rs-05-1-18",
+          "ref": "1 Reis 5.1–18",
+          "book": "1rs",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.5.NVI"
+        },
+        "contextNote": "Davi já havia recebido cedros de Hirão para o seu palácio (2 Sm 5.11); agora a aliança comercial serve ao templo.",
+        "comments": [
+          {
+            "characterId": "salomao",
+            "role": "Rei de Israel",
+            "text": "Meu pai não pôde construir por causa das guerras. Agora o Senhor me deu paz em todas as fronteiras, e vou construir a casa do seu nome."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1rs05-1",
+      "eraId": "1rs_05",
+      "seriesTitle": "1 Reis · O Templo",
+      "nextLabel": "Ir para 1 Rs 6",
+      "nextReelId": "reel-1rs06-1",
+      "characterId": "hirao",
+      "videoAsset": "assets/media/1rs_05/videos/1rs05_cedros_libano_reel.mp4",
+      "posterAsset": "assets/media/1rs_05/1rs05_cedros_libano_post.jpg",
+      "mediaHint": "Hirão, rei de Tiro, no porto observando enormes toras de cedro do Líbano amarradas em jangadas descendo pela costa, com montanhas nevadas ao fundo.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Cedros do Líbano descendo pelo mar em jangadas para a casa do Senhor.",
+      "subtitle": "“estou com planos de construir uma casa para o Senhor, o meu Deus” — 1 Rs 5.5",
+      "ref": "1 Rs 5.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

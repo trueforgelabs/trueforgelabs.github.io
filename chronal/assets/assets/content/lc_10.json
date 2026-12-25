@@ -1,0 +1,113 @@
+{
+  "characters": {
+    "marta": {
+      "id": "marta",
+      "name": "Marta",
+      "handle": "@marta.anfitria",
+      "avatar": "assets/characters/marta/avatar.jpg",
+      "sheetAsset": "assets/characters/marta/sheet.jpg",
+      "status": "Uma coisa só é necessária",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "lc_10",
+      "bio": "Recebi Jesus e os discípulos na minha casa. Eu corria com todo o serviço enquanto a minha irmã Maria ficava sentada ouvindo. Ele me chamou pelo nome duas vezes.",
+      "lineage": "Irmã de Maria"
+    }
+  },
+  "terms": {
+    "lucas10": {
+      "word": "Marta, Marta",
+      "characterId": "marta",
+      "question": "Servir era errado?",
+      "characterAnswer": "Não. Eu abri a minha casa para ele. Mas eu estava preocupada com tudo e esqueci a única coisa necessária. Maria escolheu ouvir, e ninguém podia tirar isso dela.",
+      "appNote": "Sentar aos pés de um mestre era a posição de quem aprende com ele.",
+      "ref": "Lc 10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "lc_10",
+      "title": "Marta, Marta",
+      "ref": "Lc 10.1–42",
+      "state": "playable",
+      "description": "Jesus envia setenta e dois discípulos, que voltam alegres. Um especialista da lei pergunta: quem é o meu próximo? Jesus conta do samaritano que socorreu um homem ferido na estrada. Numa aldeia, Marta o recebe em casa, enquanto Maria, a irmã, se senta aos pés dele para ouvir. Marta reclama, e ele responde que apenas uma coisa é necessária.",
+      "avatars": [
+        "marta",
+        "jesus"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "lc_10": [
+      {
+        "id": "st-lc10-1",
+        "characterId": "marta",
+        "time": "Na Casa de Marta",
+        "image": "assets/media/lc_10/lc10_lucas_10_post.jpg",
+        "mediaHint": "Uma mulher com as mãos cheias de panelas parada na porta da cozinha, olhando a irmã sentada aos pés de Jesus.",
+        "ref": "Lc 10.1–42 · ONBV",
+        "caption": "Eu reclamei da minha irmã."
+      }
+    ]
+  },
+  "postsByEra": {
+    "lc_10": [
+      {
+        "id": "post-lc10-lucas-10",
+        "type": "image",
+        "characterId": "marta",
+        "time": "Na Casa de Marta",
+        "ref": "Lc 10.1–42 · ONBV",
+        "badge": "Lucas 10 · Na Estrada · A Única Coisa Necessária",
+        "image": "assets/media/lc_10/lc10_lucas_10_post.jpg",
+        "mediaHint": "Uma mulher com as mãos cheias de panelas parada na porta da cozinha, olhando a irmã sentada aos pés de Jesus.",
+        "featuredCharacters": [
+          "marta"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu recebi Jesus em casa e corri para servir. Minha irmã ficou sentada ouvindo. Eu reclamei, e ele respondeu: "
+          },
+          {
+            "type": "term",
+            "key": "lucas10",
+            "value": "Marta, Marta"
+          }
+        ],
+        "verse": {
+          "id": "lc-10-1-42",
+          "ref": "Lucas 10.1–42",
+          "book": "lc",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 42,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LUK.10.NVI"
+        },
+        "contextNote": "Antes da visita, Jesus conta a parábola do samaritano que teve misericórdia de um homem ferido na estrada (10.30–37).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-lc10-1",
+      "eraId": "lc_10",
+      "seriesTitle": "Lucas · A Caminho de Jerusalém",
+      "nextLabel": "Ir para Lc 11",
+      "nextReelId": "reel-lc11-1",
+      "characterId": "marta",
+      "videoAsset": "assets/media/lc_10/videos/lc10_lucas_10_reel.mp4",
+      "posterAsset": "assets/media/lc_10/lc10_lucas_10_post.jpg",
+      "mediaHint": "Uma mulher com as mãos cheias de panelas parada na porta da cozinha, olhando a irmã sentada aos pés de Jesus.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Eu ouvi o meu nome duas vezes: Marta, Marta.",
+      "subtitle": "“Agora vá e faça o mesmo” — Lc 10.37",
+      "ref": "Lc 10.1–42 · ONBV",
+      "comments": []
+    }
+  ]
+}

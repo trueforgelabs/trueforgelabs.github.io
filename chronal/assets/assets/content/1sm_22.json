@@ -1,0 +1,110 @@
+{
+  "characters": {},
+  "terms": {
+    "cavernaAdulao": {
+      "word": "caverna",
+      "characterId": "davi",
+      "question": "Por que tantos homens descontentes seguiram um fugitivo?",
+      "characterAnswer": "Porque eu também era um homem sem lugar. Os que tinham dívidas, os que estavam aflitos, os amargurados — todos sabiam como era ser perseguido. Na caverna, aprendi a liderar gente ferida antes de reinar sobre um povo.",
+      "appNote": "A tradição liga a experiência na caverna aos Salmos 57 e 142. Desse grupo sairão os 'valentes de Davi' (2 Sm 23).",
+      "ref": "1 Sm 22.1–2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_22",
+      "title": "A Caverna de Adulão",
+      "ref": "1 Sm 22.1–23",
+      "state": "playable",
+      "description": "Davi se esconde na caverna de Adulão, onde se reúnem sua família e cerca de quatrocentos homens endividados e descontentes. Saul acusa seus servos de conspiração; Doegue denuncia Aimeleque, e Saul manda matar os sacerdotes de Nobe. Só Abiatar escapa e se junta a Davi.",
+      "avatars": [
+        "davi",
+        "saul"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_22": [
+      {
+        "id": "st-1sm22-1",
+        "characterId": "davi",
+        "time": "Caverna de Adulão · Sefelá de Judá",
+        "image": "assets/media/1sm_22/1sm22_caverna_adulao_post.jpg",
+        "mediaHint": "Davi de pé na entrada de uma caverna rochosa em Adulão, cercado por homens maltrapilhos armados, enquanto um sacerdote fugitivo, Abiatar, chega correndo com um colete sacerdotal.",
+        "ref": "1 Sm 22.1–23 · ONBV",
+        "caption": "Me escondi na caverna de Adulão, e meus irmãos e toda a família desceram até mim. Depois vieram os aflitos, os endividados e os amargurados — e eu me tornei líder deles."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_22": [
+      {
+        "id": "post-1sm22-caverna-adulao",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Caverna de Adulão · Sefelá de Judá",
+        "ref": "1 Sm 22.1–23 · ONBV",
+        "badge": "1 Samuel 22 · Adulão · Os Quatrocentos",
+        "image": "assets/media/1sm_22/1sm22_caverna_adulao_post.jpg",
+        "mediaHint": "Davi de pé na entrada de uma caverna rochosa em Adulão, cercado por homens maltrapilhos armados, enquanto um sacerdote fugitivo, Abiatar, chega correndo com um colete sacerdotal.",
+        "featuredCharacters": [
+          "davi",
+          "saul"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quatrocentos homens sem lugar no reino de Saul agora são meus companheiros nesta "
+          },
+          {
+            "type": "term",
+            "key": "cavernaAdulao",
+            "value": "caverna"
+          },
+          {
+            "type": "text",
+            "value": ". Hoje Abiatar chegou trazendo a pior notícia: o rei matou oitenta e cinco sacerdotes em Nobe por minha causa. Fique comigo, eu disse a ele. Quem quer a sua vida quer também a minha."
+          }
+        ],
+        "verse": {
+          "id": "1sm-22-1-23",
+          "ref": "1 Samuel 22.1–23",
+          "book": "1sm",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.22.NVI"
+        },
+        "contextNote": "Doegue, o edomita, executa os sacerdotes que os soldados israelitas se recusaram a tocar (1 Sm 22.17–18), cumprindo de forma trágica o juízo sobre a casa de Eli (1 Sm 2.31–33).",
+        "comments": [
+          {
+            "characterId": "saul",
+            "role": "Rei de Israel",
+            "text": "Ninguém de vocês se preocupa comigo! Nem me avisaram que meu próprio filho fez aliança com o filho de Jessé!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm22-1",
+      "eraId": "1sm_22",
+      "seriesTitle": "1 Samuel · Davi Fugitivo",
+      "nextLabel": "Ir para 1 Sm 23",
+      "nextReelId": "reel-1sm23-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/1sm_22/videos/1sm22_caverna_adulao_reel.mp4",
+      "posterAsset": "assets/media/1sm_22/1sm22_caverna_adulao_post.jpg",
+      "mediaHint": "Davi de pé na entrada de uma caverna rochosa em Adulão, cercado por homens maltrapilhos armados, enquanto um sacerdote fugitivo, Abiatar, chega correndo com um colete sacerdotal.",
+      "durationLabel": "0:36",
+      "likes": 992,
+      "caption": "Numa caverna, quatrocentos homens feridos encontraram um líder.",
+      "subtitle": "“e Davi veio a ser o líder de uns quatrocentos homens” — 1 Sm 22.2",
+      "ref": "1 Sm 22.1–23 · ONBV",
+      "comments": []
+    }
+  ]
+}

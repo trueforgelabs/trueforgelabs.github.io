@@ -1,0 +1,120 @@
+{
+  "characters": {},
+  "terms": {
+    "semPrestacaoDeContas": {
+      "word": "Ninguém pedia contas aos encarregados",
+      "characterId": "joas",
+      "question": "Por que não era preciso conferir as contas dos encarregados?",
+      "characterAnswer": "Porque eram homens honestos. O dinheiro passava por mais de uma pessoa, ia direto para quem consertava o templo, e quem o administrava era digno de confiança.",
+      "appNote": "As ofertas pela culpa e pelo pecado continuavam pertencendo aos sacerdotes (2 Rs 12.16). Em 2 Cr 24.17–22, depois da morte de Joiada, Joás se afasta do Senhor e manda matar Zacarias, filho do sacerdote.",
+      "ref": "2 Rs 12.9–15 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2rs_12",
+      "title": "O Cofre ao Lado do Altar",
+      "ref": "2 Rs 12.1–21",
+      "state": "playable",
+      "description": "Joás faz o que o Senhor aprova enquanto segue as instruções de Joiada. Ele manda reparar o templo, mas os sacerdotes demoram anos. Joiada faz uma abertura na tampa de uma caixa e a coloca ao lado do altar; o dinheiro é entregue a carpinteiros e pedreiros honestos. Hazael ameaça Jerusalém, e Joás entrega os tesouros do templo. Joás é assassinado pelos próprios oficiais.",
+      "avatars": [
+        "joas",
+        "joiada",
+        "hazael"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2rs_12": [
+      {
+        "id": "st-2rs12-1",
+        "characterId": "joas",
+        "time": "Templo de Jerusalém · Vigésimo Terceiro Ano",
+        "image": "assets/media/2rs_12/2rs12_cofre_do_templo_post.jpg",
+        "mediaHint": "O rei Joás jovem observando sacerdotes despejarem moedas de prata de uma grande caixa com abertura na tampa, ao lado do altar do templo, enquanto pedreiros trabalham ao fundo.",
+        "ref": "2 Rs 12.1–21 · ONBV",
+        "caption": "Ordenei aos sacerdotes que usassem as ofertas para consertar o templo. No vigésimo terceiro ano do meu reinado, nada tinha sido feito."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2rs_12": [
+      {
+        "id": "post-2rs12-cofre-do-templo",
+        "type": "image",
+        "characterId": "joas",
+        "time": "Templo de Jerusalém · Vigésimo Terceiro Ano",
+        "ref": "2 Rs 12.1–21 · ONBV",
+        "badge": "2 Reis 12 · Jerusalém · A Restauração do Templo",
+        "image": "assets/media/2rs_12/2rs12_cofre_do_templo_post.jpg",
+        "mediaHint": "O rei Joás jovem observando sacerdotes despejarem moedas de prata de uma grande caixa com abertura na tampa, ao lado do altar do templo, enquanto pedreiros trabalham ao fundo.",
+        "featuredCharacters": [
+          "joas",
+          "joiada"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Chamei "
+          },
+          {
+            "type": "mention",
+            "characterId": "joiada",
+            "value": "@joiada.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e os sacerdotes: por que vocês ainda não repararam o templo? Ele furou a tampa de uma caixa e a colocou ao lado do altar. Quando ficava cheia, o meu secretário e o sumo sacerdote contavam a prata e pagavam os pedreiros. "
+          },
+          {
+            "type": "term",
+            "key": "semPrestacaoDeContas",
+            "value": "Ninguém pedia contas aos encarregados"
+          },
+          {
+            "type": "text",
+            "value": ", porque eles trabalhavam com honestidade."
+          }
+        ],
+        "verse": {
+          "id": "2rs-12-1-21",
+          "ref": "2 Reis 12.1–21",
+          "book": "2rs",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.12.NVI"
+        },
+        "contextNote": "Para salvar Jerusalém de Hazael, Joás entrega os objetos consagrados por Josafá, Jeorão e Acazias (2 Rs 12.17–18). Depois é morto pelos oficiais em Bete-Milo (12.20).",
+        "comments": [
+          {
+            "characterId": "joiada",
+            "role": "Sacerdote",
+            "text": "A caixa fica ao lado direito do altar. Cada oferta irá para os reparos da casa do Senhor."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2rs12-1",
+      "eraId": "2rs_12",
+      "seriesTitle": "2 Reis · Reis de Judá e de Israel",
+      "nextLabel": "Ir para 2 Rs 13",
+      "nextReelId": "reel-2rs13-1",
+      "characterId": "joas",
+      "videoAsset": "assets/media/2rs_12/videos/2rs12_cofre_do_templo_reel.mp4",
+      "posterAsset": "assets/media/2rs_12/2rs12_cofre_do_templo_post.jpg",
+      "mediaHint": "O rei Joás jovem observando sacerdotes despejarem moedas de prata de uma grande caixa com abertura na tampa, ao lado do altar do templo, enquanto pedreiros trabalham ao fundo.",
+      "durationLabel": "0:34",
+      "likes": 1182,
+      "caption": "Mandei pôr uma caixa com um furo na tampa, e o templo do Senhor foi restaurado.",
+      "subtitle": "“Joás fez o que o Senhor aprova enquanto ele seguia as instruções do sacerdote Joiada” — 2 Rs 12.2",
+      "ref": "2 Rs 12.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

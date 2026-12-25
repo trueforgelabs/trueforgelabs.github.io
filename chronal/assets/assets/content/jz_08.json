@@ -1,0 +1,109 @@
+{
+  "characters": {},
+  "terms": {
+    "oSenhorReinara": {
+      "word": "O Senhor será o nosso Rei!",
+      "characterId": "gideao",
+      "question": "Por que recusar ser rei se o povo queria isso?",
+      "characterAnswer": "Porque Israel já tinha Rei! Eu era só um agricultor de Ofra a quem o Senhor deu vitória. Mas confesso: o manto de ouro que fiz com o despojo virou uma armadilha para mim e para a minha família. Recusei a coroa e deixei um ídolo.",
+      "appNote": "Jz 8 mostra a ambiguidade de Gideão: recusa o título de rei (v. 23), mas vive como um, com muitas mulheres e setenta filhos, e chama um deles de Abimeleque, 'meu pai é rei' (v. 31).",
+      "ref": "Jz 8.22–27 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_08",
+      "title": "O Senhor Será o Nosso Rei",
+      "ref": "Jz 8.1–35",
+      "state": "playable",
+      "description": "Gideão acalma Efraim, persegue Zeba e Salmuna, castiga Sucote e Penuel e recusa a coroa: o Senhor será o rei. Mas o éfode de ouro feito em Ofra vira armadilha, e após a morte de Gideão Israel volta a Baal-Berite.",
+      "avatars": [
+        "gideao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_08": [
+      {
+        "id": "st-jz08-1",
+        "characterId": "gideao",
+        "time": "Ofra · Depois da Vitória sobre Midiã",
+        "image": "assets/media/jz_08/jz08_gideao_efode_post.jpg",
+        "mediaHint": "Gideão recusando uma coroa oferecida pelos homens de Israel, enquanto ao fundo um manto sacerdotal de ouro reluz sobre um pedestal em Ofra.",
+        "ref": "Jz 8.1–35 · ONBV",
+        "caption": "Depois de capturar Zeba e Salmuna, os homens de Israel quiseram me fazer rei, e meu filho depois de mim. Respondi sem hesitar: o Senhor será o nosso Rei!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_08": [
+      {
+        "id": "post-jz08-gideao-efode",
+        "type": "image",
+        "characterId": "gideao",
+        "time": "Ofra · Depois da Vitória sobre Midiã",
+        "ref": "Jz 8.1–35 · ONBV",
+        "badge": "Juízes 8 · Recusa da Coroa · O Éfode de Ouro",
+        "image": "assets/media/jz_08/jz08_gideao_efode_post.jpg",
+        "mediaHint": "Gideão recusando uma coroa oferecida pelos homens de Israel, enquanto ao fundo um manto sacerdotal de ouro reluz sobre um pedestal em Ofra.",
+        "featuredCharacters": [
+          "gideao"
+        ],
+        "likes": 996,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Recusei a coroa: "
+          },
+          {
+            "type": "term",
+            "key": "oSenhorReinara",
+            "value": "O Senhor será o nosso Rei!"
+          },
+          {
+            "type": "text",
+            "value": " Pedi apenas os brincos de ouro do despojo e mandei fazer um manto sacerdotal em Ofra. Hoje percebo, com tristeza, que o povo começou a se prostrar diante dele."
+          }
+        ],
+        "verse": {
+          "id": "jz-08-1-35",
+          "ref": "Juízes 8.1–35",
+          "book": "jz",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.8.NVI"
+        },
+        "contextNote": "Após a morte de Gideão, Israel adota Baal-Berite ('senhor da aliança') como deus (Jz 8.33), preparando a tragédia de Abimeleque em Siquém.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Crônicas da Aliança",
+            "text": "Gideão, filho de Joás, morreu em boa velhice e foi sepultado no túmulo do seu pai, em Ofra. Logo depois, os israelitas voltaram a adorar os baalins."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz08-1",
+      "eraId": "jz_08",
+      "seriesTitle": "Tempo dos Juízes · A Saga de Gideão",
+      "nextLabel": "Ir para Jz 9",
+      "nextReelId": "reel-jz09-1",
+      "characterId": "gideao",
+      "videoAsset": "assets/media/jz_08/videos/jz08_gideao_efode_reel.mp4",
+      "posterAsset": "assets/media/jz_08/jz08_gideao_efode_post.jpg",
+      "mediaHint": "Gideão recusando uma coroa oferecida pelos homens de Israel, enquanto ao fundo um manto sacerdotal de ouro reluz sobre um pedestal em Ofra.",
+      "durationLabel": "0:30",
+      "likes": 1018,
+      "caption": "Nem eu nem meu filho reinaremos sobre vocês. O Senhor será o nosso Rei!",
+      "subtitle": "“O Senhor será o nosso Rei!” — Jz 8.23",
+      "ref": "Jz 8.1–35 · ONBV",
+      "comments": []
+    }
+  ]
+}

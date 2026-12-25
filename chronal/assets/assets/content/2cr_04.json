@@ -1,0 +1,108 @@
+{
+  "characters": {},
+  "terms": {
+    "tanqueDeBronze": {
+      "word": "um enorme tanque redondo de metal",
+      "characterId": "criacao",
+      "question": "Para que servia o tanque de bronze?",
+      "characterAnswer": "Os sacerdotes se lavavam nele antes de servir. Ninguém se aproximava do altar sem estar purificado. Era uma lembrança visível de que o serviço a Deus exige santidade.",
+      "appNote": "O tanque substitui a bacia de bronze do Tabernáculo (Êx 30.17–21). O bronze foi fundido na planície do Jordão, entre Sucote e Zeredá (2 Cr 4.17).",
+      "ref": "2 Cr 4.2–6 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2cr_04",
+      "title": "O Mar de Bronze",
+      "ref": "2 Cr 4.1–22",
+      "state": "playable",
+      "description": "Salomão faz um altar de bronze, um enorme tanque redondo de metal sobre doze bois, dez pias, dez candelabros de ouro e dez mesas. Hirão-Abi faz as panelas, as pás e as bacias. O bronze é tanto que não se pode pesá-lo.",
+      "avatars": [
+        "salomao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2cr_04": [
+      {
+        "id": "st-2cr04-1",
+        "characterId": "criacao",
+        "time": "Pátio do Templo · Utensílios Sagrados",
+        "image": "assets/media/2cr_04/2cr04_mar_de_bronze_post.jpg",
+        "mediaHint": "Um imenso tanque redondo de bronze apoiado sobre doze bois de bronze virados para os quatro pontos cardeais, no pátio do templo, com sacerdotes se lavando ao lado.",
+        "ref": "2 Cr 4.1–22 · ONBV",
+        "caption": "O tanque de bronze ficava sobre doze bois: três olhavam para o norte, três para o oeste, três para o sul e três para o leste."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2cr_04": [
+      {
+        "id": "post-2cr04-mar-de-bronze",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Pátio do Templo · Utensílios Sagrados",
+        "ref": "2 Cr 4.1–22 · ONBV",
+        "badge": "2 Crônicas 4 · Templo · Os Utensílios",
+        "image": "assets/media/2cr_04/2cr04_mar_de_bronze_post.jpg",
+        "mediaHint": "Um imenso tanque redondo de bronze apoiado sobre doze bois de bronze virados para os quatro pontos cardeais, no pátio do templo, com sacerdotes se lavando ao lado.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": " mandou fundir "
+          },
+          {
+            "type": "term",
+            "key": "tanqueDeBronze",
+            "value": "um enorme tanque redondo de metal"
+          },
+          {
+            "type": "text",
+            "value": ", com quatro metros e meio de diâmetro, para os sacerdotes se lavarem. As dez pias serviam para lavar as ofertas. Dez candelabros de ouro iluminavam o santuário."
+          }
+        ],
+        "verse": {
+          "id": "2cr-04-1-22",
+          "ref": "2 Crônicas 4.1–22",
+          "book": "2cr",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CH.4.NVI"
+        },
+        "contextNote": "Grande parte do bronze veio das conquistas de Davi contra Hadadezer (1 Cr 18.8).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2cr04-1",
+      "eraId": "2cr_04",
+      "seriesTitle": "2 Crônicas · O Templo de Salomão",
+      "nextLabel": "Ir para 2 Cr 5",
+      "nextReelId": "reel-2cr05-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/2cr_04/videos/2cr04_mar_de_bronze_reel.mp4",
+      "posterAsset": "assets/media/2cr_04/2cr04_mar_de_bronze_post.jpg",
+      "mediaHint": "Um imenso tanque redondo de bronze apoiado sobre doze bois de bronze virados para os quatro pontos cardeais, no pátio do templo, com sacerdotes se lavando ao lado.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Um tanque de bronze sobre doze bois, para que os sacerdotes se purificassem.",
+      "subtitle": "“um enorme tanque redondo de metal” — 2 Cr 4.2",
+      "ref": "2 Cr 4.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

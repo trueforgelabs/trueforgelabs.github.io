@@ -1,0 +1,120 @@
+{
+  "characters": {
+    "sostenes": {
+      "id": "sostenes",
+      "name": "Sóstenes",
+      "handle": "@irmao.sostenes",
+      "avatar": "assets/characters/sostenes/avatar.jpg",
+      "sheetAsset": "assets/characters/sostenes/sheet.jpg",
+      "status": "Escrevendo com Paulo",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1co_01",
+      "bio": "Irmão em Cristo que escreveu com Paulo à igreja de Deus em Corinto. Eu estava com ele em Éfeso quando chegaram as notícias das divisões na igreja.",
+      "lineage": "Companheiro de Paulo"
+    }
+  },
+  "terms": {
+    "1corintios1": {
+      "word": "parem essas discussões entre vocês",
+      "characterId": "sostenes",
+      "question": "Por que a cruz parece loucura?",
+      "characterAnswer": "Porque os judeus pedem sinais e os gentios só creem no que concorda com a sua filosofia. Eu vi Paulo pregar um Messias crucificado. Para uns era ofensa, para outros disparate, mas nós vimos ali o poder de Deus.",
+      "appNote": "Corinto era uma cidade portuária rica da Grécia, na província da Acaia.",
+      "ref": "1Co 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1co_01",
+      "title": "A Mensagem da Cruz",
+      "ref": "1Co 1.1–31",
+      "state": "playable",
+      "description": "Paulo e o irmão Sóstenes escrevem à igreja de Deus em Corinto. Pessoas da casa de Cloe contaram que há discussões: uns dizem que seguem Paulo, outros Apolo ou Pedro, outros Cristo. A mensagem da cruz parece loucura aos que se perdem, mas é poder de Deus para os que são salvos. Deus escolheu o que o mundo acha fraco para envergonhar o que é forte.",
+      "avatars": [
+        "sostenes",
+        "paulo",
+        "jesus",
+        "apolo",
+        "pedro"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1co_01": [
+      {
+        "id": "st-1co01-1",
+        "characterId": "sostenes",
+        "time": "Em Éfeso",
+        "image": "assets/media/1co_01/1co01_1corintios_1_post.jpg",
+        "mediaHint": "Dois homens sentados à mesa numa casa de Éfeso, um ditando e outro escrevendo, com uma mensagem de Corinto aberta ao lado.",
+        "ref": "1Co 1.1–31 · ONBV",
+        "caption": "Eu escrevo com Paulo a uma igreja dividida."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1co_01": [
+      {
+        "id": "post-1co01-1corintios-1",
+        "type": "image",
+        "characterId": "sostenes",
+        "time": "Em Éfeso",
+        "ref": "1Co 1.1–31 · ONBV",
+        "badge": "1 Coríntios 1 · Corinto · Divisões",
+        "image": "assets/media/1co_01/1co01_1corintios_1_post.jpg",
+        "mediaHint": "Dois homens sentados à mesa numa casa de Éfeso, um ditando e outro escrevendo, com uma mensagem de Corinto aberta ao lado.",
+        "featuredCharacters": [
+          "sostenes"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Chegou notícia da casa de Cloe: a igreja de Corinto estava se dividindo por nomes. Paulo e eu suplicamos que "
+          },
+          {
+            "type": "term",
+            "key": "1corintios1",
+            "value": "parem essas discussões entre vocês"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1co-01-1-31",
+          "ref": "1 Coríntios 1.1–31",
+          "book": "1co",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1CO.1.NVI"
+        },
+        "contextNote": "1.12: uns diziam seguir Paulo, outros Apolo, Pedro ou Cristo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1co01-1",
+      "eraId": "1co_01",
+      "seriesTitle": "1 Coríntios · Divisões",
+      "nextLabel": "Ir para 1Co 2",
+      "nextReelId": "reel-1co02-1",
+      "characterId": "sostenes",
+      "videoAsset": "assets/media/1co_01/videos/1co01_1corintios_1_reel.mp4",
+      "posterAsset": "assets/media/1co_01/1co01_1corintios_1_post.jpg",
+      "mediaHint": "Dois homens sentados à mesa numa casa de Éfeso, um ditando e outro escrevendo, com uma mensagem de Corinto aberta ao lado.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu escrevi com Paulo: a mensagem da cruz é o poder de Deus.",
+      "subtitle": "“a fraqueza de Deus é muito mais forte do que a força do homem” — 1Co 1.25",
+      "ref": "1Co 1.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

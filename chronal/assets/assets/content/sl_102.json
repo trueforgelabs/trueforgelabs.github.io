@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo102": {
+      "word": "o Senhor permanece o mesmo, e a sua vida não terá fim",
+      "characterId": "criacao",
+      "question": "O que consola o aflito?",
+      "characterAnswer": "Não a melhora da situação, mas a certeza de que Deus não muda. Os céus passarão, a vida dele passa, mas Deus continua o mesmo, e os filhos dos seus servos viverão seguros.",
+      "appNote": "Hb 1.10–12 aplica 102.25–27 ao Filho de Deus. É um dos sete salmos penitenciais. O título é o único que descreve a situação do orador sem nome.",
+      "ref": "Sl 102 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_102",
+      "title": "Um Pardal no Telhado",
+      "ref": "Sl 102.1–28",
+      "state": "playable",
+      "description": "Oração de um aflito que derrama a sua queixa. Os seus dias somem como fumaça, ele se sente como um pássaro solitário no telhado. Mas o Senhor reina para sempre e terá compaixão de Sião. Os céus passarão como roupa velha, mas Deus permanece o mesmo.",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_102": [
+      {
+        "id": "st-sl102-1",
+        "characterId": "criacao",
+        "time": "Oração de um Aflito",
+        "image": "assets/media/sl_102/sl102_salmo_102_post.jpg",
+        "mediaHint": "Um pardal sozinho num telhado ao entardecer, com uma cidade em ruínas ao fundo e um céu que começa a se abrir.",
+        "ref": "Sl 102.1–28 · ONBV",
+        "caption": "O aflito clama: Senhor, ouça a minha oração!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_102": [
+      {
+        "id": "post-sl102-salmo-102",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Oração de um Aflito",
+        "ref": "Sl 102.1–28 · ONBV",
+        "badge": "Salmos 102 · Salmo · O Que Permanece",
+        "image": "assets/media/sl_102/sl102_salmo_102_post.jpg",
+        "mediaHint": "Um pardal sozinho num telhado ao entardecer, com uma cidade em ruínas ao fundo e um céu que começa a se abrir.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 874,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os dias do aflito somem como fumaça; ele está só como um pássaro no telhado. A vida passa como sombra. Mas o Senhor reina para sempre e terá compaixão de Sião. Os céus envelhecerão como roupa. "
+          },
+          {
+            "type": "term",
+            "key": "salmo102",
+            "value": "o Senhor permanece o mesmo, e a sua vida não terá fim"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "sl-102-1-28",
+          "ref": "Salmos 102.1–28",
+          "book": "sl",
+          "chapter": 102,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.102.NVI"
+        },
+        "contextNote": "O título diz: oração de um aflito que, quase desfalecido, derrama o seu lamento perante o Senhor.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl102-1",
+      "eraId": "sl_102",
+      "seriesTitle": "Salmos · Quarto Livro",
+      "nextLabel": "Ir para Sl 103",
+      "nextReelId": "reel-sl103-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_102/videos/sl102_salmo_102_reel.mp4",
+      "posterAsset": "assets/media/sl_102/sl102_salmo_102_post.jpg",
+      "mediaHint": "Um pardal sozinho num telhado ao entardecer, com uma cidade em ruínas ao fundo e um céu que começa a se abrir.",
+      "durationLabel": "0:36",
+      "likes": 1272,
+      "caption": "Tudo passa como fumaça. O Senhor permanece o mesmo.",
+      "subtitle": "“o Senhor permanece o mesmo, e a sua vida não terá fim” — Sl 102.27",
+      "ref": "Sl 102.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "2corintios3": {
+      "word": "A única carta que eu necessito são vocês, vocês mesmos!",
+      "characterId": "paulo",
+      "question": "O que é a letra que mata?",
+      "characterAnswer": "É a Lei gravada em pedra, que mostra o pecado mas não dá vida. Eu sirvo à nova aliança, em que o Espírito escreve nos corações.",
+      "appNote": "3.7–16 lembra o véu de Moisés depois de falar com Deus (Êx 34.33–35).",
+      "ref": "2Co 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2co_03",
+      "title": "Cartas Vivas",
+      "ref": "2Co 3.1–18",
+      "state": "playable",
+      "description": "Paulo não precisa de cartas de recomendação: os coríntios são a carta de Cristo, escrita pelo Espírito em corações humanos. Deus o fez servo da nova aliança, pois a letra mata, mas o Espírito dá vida. Moisés cobria o rosto com um véu; em Cristo o véu é retirado, e todos refletem a glória do Senhor e são transformados.",
+      "avatars": [
+        "paulo",
+        "jesus",
+        "moises"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2co_03": [
+      {
+        "id": "st-2co03-1",
+        "characterId": "paulo",
+        "time": "Diante dos Críticos",
+        "image": "assets/media/2co_03/2co03_2corintios_3_post.jpg",
+        "mediaHint": "Um homem idoso descendo de um monte com o rosto coberto por um véu e tábuas de pedra nas mãos.",
+        "ref": "2Co 3.1–18 · ONBV",
+        "caption": "Eu não preciso de carta de recomendação."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2co_03": [
+      {
+        "id": "post-2co03-2corintios-3",
+        "type": "image",
+        "characterId": "paulo",
+        "time": "Diante dos Críticos",
+        "ref": "2Co 3.1–18 · ONBV",
+        "badge": "2 Coríntios 3 · Corinto · A Nova Aliança",
+        "image": "assets/media/2co_03/2co03_2corintios_3_post.jpg",
+        "mediaHint": "Um homem idoso descendo de um monte com o rosto coberto por um véu e tábuas de pedra nas mãos.",
+        "featuredCharacters": [
+          "paulo"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Alguns chegaram a Corinto com cartas de recomendação. Eu respondi: "
+          },
+          {
+            "type": "term",
+            "key": "2corintios3",
+            "value": "A única carta que eu necessito são vocês, vocês mesmos!"
+          }
+        ],
+        "verse": {
+          "id": "2co-03-1-18",
+          "ref": "2 Coríntios 3.1–18",
+          "book": "2co",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2CO.3.NVI"
+        },
+        "contextNote": "3.17: onde está o Espírito, aí há liberdade.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2co03-1",
+      "eraId": "2co_03",
+      "seriesTitle": "2 Coríntios · Consolo na Aflição",
+      "nextLabel": "Ir para 2Co 4",
+      "nextReelId": "reel-2co04-1",
+      "characterId": "paulo",
+      "videoAsset": "assets/media/2co_03/videos/2co03_2corintios_3_reel.mp4",
+      "posterAsset": "assets/media/2co_03/2co03_2corintios_3_post.jpg",
+      "mediaHint": "Um homem idoso descendo de um monte com o rosto coberto por um véu e tábuas de pedra nas mãos.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu digo: onde está o Espírito, aí há liberdade.",
+      "subtitle": "“somos transformados com glória cada vez maior” — 2Co 3.18",
+      "ref": "2Co 3.1–18 · ONBV",
+      "comments": []
+    }
+  ]
+}

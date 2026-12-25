@@ -1,0 +1,106 @@
+{
+  "characters": {},
+  "terms": {
+    "amigoNaDificuldade": {
+      "word": "O amigo deve mostrar compreensão e ajuda na hora da dificuldade",
+      "characterId": "jo",
+      "question": "O que você esperava dos seus amigos?",
+      "characterAnswer": "Que ficassem do meu lado, mesmo sem entender. Eu não precisava de lições, precisava de compaixão. Eles tiveram medo do que viram em mim.",
+      "appNote": "Os riachos que correm no inverno e secam no calor eram comuns no deserto da Arábia; as caravanas de Temã e Sabá dependiam deles (Jó 6.15–20).",
+      "ref": "Jó 6.14–24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_06",
+      "title": "Amigos como Riachos Secos",
+      "ref": "Jó 6.1–30",
+      "state": "playable",
+      "description": "Jó responde que a sua dor pesa mais que a areia do mar. Deseja que Deus acabe com a sua vida, e que ao menos lhe reste o consolo de não ter negado as palavras do Santo. Compara os amigos a riachos que secam no calor e pede que lhe mostrem onde errou.",
+      "avatars": [
+        "jo",
+        "elifaz"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_06": [
+      {
+        "id": "st-jo06-1",
+        "characterId": "jo",
+        "time": "Primeira Rodada · Jó Responde",
+        "image": "assets/media/jo_06/jo06_riachos_secos_post.jpg",
+        "mediaHint": "Jó sentado nas cinzas olhando para um leito de riacho seco no deserto, onde caravanas sedentas param desapontadas.",
+        "ref": "Jó 6.1–30 · ONBV",
+        "caption": "Se a minha dor pudesse ser pesada, pesaria mais que a areia do mar."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_06": [
+      {
+        "id": "post-jo06-riachos-secos",
+        "type": "image",
+        "characterId": "jo",
+        "time": "Primeira Rodada · Jó Responde",
+        "ref": "Jó 6.1–30 · ONBV",
+        "badge": "Jó 6 · Uz · Amigos Decepcionantes",
+        "image": "assets/media/jo_06/jo06_riachos_secos_post.jpg",
+        "mediaHint": "Jó sentado nas cinzas olhando para um leito de riacho seco no deserto, onde caravanas sedentas param desapontadas.",
+        "featuredCharacters": [
+          "jo",
+          "elifaz"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "amigoNaDificuldade",
+            "value": "O amigo deve mostrar compreensão e ajuda na hora da dificuldade"
+          },
+          {
+            "type": "text",
+            "value": ", mas vocês me tratam como se eu tivesse abandonado o temor do Todo-poderoso. Vocês são como riachos que somem no verão: as caravanas chegam com sede e não encontram água. Mostrem-me o erro que cometi, e eu me calarei."
+          }
+        ],
+        "verse": {
+          "id": "jo-06-1-30",
+          "ref": "Jó 6.1–30",
+          "book": "jo",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.6.NVI"
+        },
+        "contextNote": "Jó diz que ao menos teria um consolo: não ter negado as palavras do Santo Deus (Jó 6.10).",
+        "comments": [
+          {
+            "characterId": "elifaz",
+            "role": "Amigo de Jó",
+            "text": "Eu só quis ajudar você a enxergar a mão de Deus."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo06-1",
+      "eraId": "jo_06",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 7",
+      "nextReelId": "reel-jo07-1",
+      "characterId": "jo",
+      "videoAsset": "assets/media/jo_06/videos/jo06_riachos_secos_reel.mp4",
+      "posterAsset": "assets/media/jo_06/jo06_riachos_secos_post.jpg",
+      "mediaHint": "Jó sentado nas cinzas olhando para um leito de riacho seco no deserto, onde caravanas sedentas param desapontadas.",
+      "durationLabel": "0:36",
+      "likes": 936,
+      "caption": "Meus amigos são como riachos que secam bem na hora da sede.",
+      "subtitle": "“O amigo deve mostrar compreensão e ajuda na hora da dificuldade” — Jó 6.14",
+      "ref": "Jó 6.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "characters": {},
+  "terms": {
+    "coisasEncobertas": {
+      "word": "as coisas encobertas pertencem ao Senhor, porém as reveladas pertencem a nós e a nossos filhos para sempre",
+      "characterId": "moises",
+      "question": "O que você quis ensinar com essa frase tão marcante sobre coisas encobertas e coisas reveladas?",
+      "characterAnswer": "Há mistérios do futuro e da soberania divina que só pertencem a Deus — não precisamos tentar decifrar o que Ele guardou consigo! Mas tudo o que Ele nos revelou na sua Palavra pertence a nós e aos nossos filhos para praticarmos hoje com fidelidade e paz!",
+      "appNote": "Dt 29.10–15 inclui explicitamente mulheres, crianças e trabalhadores estrangeiros ('o lenhador e o aguadeiro') como membros plenos da cerimônia de aliança, e Dt 29.29 traça o limite saudável entre mistério divino e obediência prática.",
+      "ref": "Dt 29.10–15, 29 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dt_29",
+      "title": "Aliança Renovada em Moabe — Presentes e Futuros",
+      "ref": "Dt 29.1–29",
+      "state": "playable",
+      "description": "Moisés inaugura o terceiro discurso convocando todos — chefes, mulheres, crianças e até o lenhador e o aguadeiro estrangeiro — para renovar a aliança em Moabe também com as gerações futuras, concluindo com a célebre sentença sobre as coisas encobertas e reveladas.",
+      "avatars": [
+        "moises",
+        "nova_geracao",
+        "anciaos_israel",
+        "levitas_arca",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dt_29": [
+      {
+        "id": "st-dt29-1",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · 3º Discurso",
+        "image": "assets/media/dt_29/dt29_alianca_moabe_post.jpg",
+        "mediaHint": "Toda a comunidade de Israel de pé nas campinas de Moabe em círculo amplo — anciãos, mulheres, crianças pequenas e trabalhadores estrangeiros — ouvindo Moisés renovar a aliança sob céu aberto.",
+        "ref": "Dt 29.1–29 · ONBV",
+        "caption": "Todos vocês estão de pé hoje diante do Senhor: chefes, mulheres, criancinhas e até o estrangeiro que corta lenha e carrega água — e esta aliança alcança também quem ainda vai nascer!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "dt_29": [
+      {
+        "id": "post-dt29-alianca-moabe",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Renovação Solene",
+        "ref": "Dt 29.1–29 · ONBV",
+        "badge": "Deuteronômio 29 · Aliança com Todos & Mistério",
+        "image": "assets/media/dt_29/dt29_alianca_moabe_post.jpg",
+        "mediaHint": "Pais segurando crianças pela mão ao lado de anciãos e trabalhadores estrangeiros diante de Moisés sob o céu amplo de Moabe.",
+        "featuredCharacters": [
+          "moises",
+          "nova_geracao",
+          "anciaos_israel",
+          "levitas_arca"
+        ],
+        "likes": 932,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Hoje todos vocês estão de pé diante do Senhor: chefes, anciãos, mulheres, crianças e o estrangeiro que corta a lenha e traz a água! E não é só conosco que o Senhor sela esta aliança — é também com os que ainda não estão aqui hoje! Cuidado para que não brote nenhuma raiz de amargura pensando 'terei paz mesmo andando na teimosia do meu coração'. Pois "
+          },
+          {
+            "type": "term",
+            "key": "coisasEncobertas",
+            "value": "as coisas encobertas pertencem ao Senhor, porém as reveladas pertencem a nós e a nossos filhos para sempre"
+          },
+          {
+            "type": "text",
+            "value": "!"
+          }
+        ],
+        "verse": {
+          "id": "dt-29-1-29",
+          "ref": "Deuteronômio 29.1–29",
+          "book": "dt",
+          "chapter": 29,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.29.NVI"
+        },
+        "contextNote": "Dt 29.18 ('raiz que produz fel e absinto') é retomado em Hb 12.15 como alerta contra a 'raiz de amargura' que contamina a comunidade.",
+        "comments": [
+          {
+            "characterId": "nova_geracao",
+            "role": "Herdeiros da Promessa",
+            "text": "Até as crianças nos braços e o estrangeiro que carrega água fazem parte desta aliança — ninguém ficou de fora diante do Senhor!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dt29-1",
+      "eraId": "dt_29",
+      "seriesTitle": "Aliança em Moabe · Presentes e Futuros",
+      "nextLabel": "Ir para Dt 30",
+      "nextReelId": "reel-dt30-1",
+      "characterId": "moises",
+      "videoAsset": "assets/media/dt_29/videos/dt29_alianca_reel.mp4",
+      "posterAsset": "assets/media/dt_29/dt29_alianca_moabe_post.jpg",
+      "mediaHint": "Multidão diversa — anciãos, mães, crianças e trabalhadores — de pé em silêncio solene sob o céu dourado de Moabe.",
+      "durationLabel": "0:32",
+      "likes": 904,
+      "caption": "Ninguém ficou de fora: chefes, mulheres, crianças, estrangeiros e até as gerações que ainda vão nascer!",
+      "subtitle": "“As coisas reveladas pertencem a nós e a nossos filhos para sempre.” — Dt 29.29",
+      "ref": "Dt 29.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

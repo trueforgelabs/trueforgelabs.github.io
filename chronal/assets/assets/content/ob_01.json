@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "obadias_profeta": {
+      "id": "obadias_profeta",
+      "name": "Obadias",
+      "handle": "@profeta.obadias",
+      "avatar": "assets/characters/obadias_profeta/avatar.jpg",
+      "sheetAsset": "assets/characters/obadias_profeta/sheet.jpg",
+      "status": "Mesmo entre as estrelas, Deus derruba",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ob_01",
+      "bio": "Profeta de Judá. Recebi uma visão sobre Edom, o povo de Esaú, que ficou olhando e se alegrou quando Jerusalém caiu. Anunciei que o orgulho de Edom ia cair e que o Senhor seria Rei.",
+      "lineage": "Profeta de Judá"
+    }
+  },
+  "terms": {
+    "obadias1": {
+      "word": "Como vocês fizeram a Judá, outros vão fazer a vocês",
+      "characterId": "obadias_profeta",
+      "question": "Por que Edom foi tão culpado?",
+      "characterAnswer": "Porque eram irmãos, descendentes de Esaú e Jacó. Eu vi que Edom não só deixou de ajudar: ficou feliz com a desgraça e entregou os que fugiam. Deus não esquece o que se faz com um irmão caído.",
+      "appNote": "Edom descende de Esaú, irmão de Jacó (Gn 36.1). Sl 137.7 lembra Edom no dia da queda de Jerusalém, em 586 a.C. Jr 49.14–16 tem palavras quase iguais a Ob 1–4.",
+      "ref": "Ob 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ob_01",
+      "title": "O Orgulho de Edom",
+      "ref": "Ob 1.1–21",
+      "state": "playable",
+      "description": "Obadias recebe uma visão sobre Edom. O povo que mora nas rochas altas pensa que ninguém pode derrubá-lo, mas Deus diz que, mesmo que suba como a águia e faça o ninho entre as estrelas, ele o derrubará. Edom ficou de lado e se alegrou quando Jerusalém foi saqueada, e até entregou os fugitivos. O que fez a Judá vai voltar para ele. No fim, o monte Sião será refúgio, e o Senhor será Rei.",
+      "avatars": [
+        "obadias_profeta",
+        "esau"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ob_01": [
+      {
+        "id": "st-ob01-1",
+        "characterId": "obadias_profeta",
+        "time": "Diante das Rochas de Edom",
+        "image": "assets/media/ob_01/ob01_obadias_1_post.jpg",
+        "mediaHint": "Uma fortaleza esculpida em rochas altas e vermelhas, com uma águia voando sobre ela e Jerusalém em chamas ao longe.",
+        "ref": "Ob 1.1–21 · ONBV",
+        "caption": "Eu vi o orgulho de Edom cair das alturas."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ob_01": [
+      {
+        "id": "post-ob01-obadias-1",
+        "type": "image",
+        "characterId": "obadias_profeta",
+        "time": "Diante das Rochas de Edom",
+        "ref": "Ob 1.1–21 · ONBV",
+        "badge": "Obadias 1 · Edom · O Irmão que Ficou Olhando",
+        "image": "assets/media/ob_01/ob01_obadias_1_post.jpg",
+        "mediaHint": "Uma fortaleza esculpida em rochas altas e vermelhas, com uma águia voando sobre ela e Jerusalém em chamas ao longe.",
+        "featuredCharacters": [
+          "obadias_profeta"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Edom riu quando Jerusalém caiu. Eu anunciei a resposta de Deus: "
+          },
+          {
+            "type": "term",
+            "key": "obadias1",
+            "value": "Como vocês fizeram a Judá, outros vão fazer a vocês"
+          },
+          {
+            "type": "text",
+            "value": ". E no fim, o Senhor será Rei."
+          }
+        ],
+        "verse": {
+          "id": "ob-01-1-21",
+          "ref": "Obadias 1.1–21",
+          "book": "ob",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/OBA.1.NVI"
+        },
+        "contextNote": "Obadias é o livro mais curto do Antigo Testamento, com apenas 21 versículos.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ob01-1",
+      "eraId": "ob_01",
+      "seriesTitle": "Obadias · A Queda de Edom",
+      "nextLabel": "Voltar a Ob 1",
+      "nextReelId": "reel-ob01-1",
+      "characterId": "obadias_profeta",
+      "videoAsset": "assets/media/ob_01/videos/ob01_obadias_1_reel.mp4",
+      "posterAsset": "assets/media/ob_01/ob01_obadias_1_post.jpg",
+      "mediaHint": "Uma fortaleza esculpida em rochas altas e vermelhas, com uma águia voando sobre ela e Jerusalém em chamas ao longe.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu anunciei: mesmo que você faça o ninho entre as estrelas, Deus vai te derrubar.",
+      "subtitle": "“Mesmo que vocês subam tão alto como as águias e construam seus ninhos entre as estrelas, eu os derrubarei de lá” — Ob 1.4",
+      "ref": "Ob 1.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

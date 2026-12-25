@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "jeremias1": {
+      "word": "Eu já o conhecia antes de você ser formado no ventre de sua mãe",
+      "characterId": "jeremias",
+      "question": "Deus escolhe alguém antes de nascer?",
+      "characterAnswer": "Foi o que ele me disse. Eu não escolhi ser profeta; fui escolhido antes. Isso me sustentou nos dias em que todos estavam contra mim.",
+      "appNote": "O décimo terceiro ano de Josias foi por volta de 627 a.C. Em hebraico, amendoeira (shaqed) e vigiar (shoqed) soam parecido (1.11–12). Gl 1.15 e Sl 139.13–16 ecoam a ideia de ser escolhido no ventre.",
+      "ref": "Jr 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jr_01",
+      "title": "Antes de Você Nascer",
+      "ref": "Jr 1.1–19",
+      "state": "playable",
+      "description": "Jeremias, filho do sacerdote Hilquias, de Anatote, é chamado no décimo terceiro ano do rei Josias. Deus diz que o conhecia antes de formá-lo no ventre. Jeremias diz que é só uma criança, mas Deus toca a sua boca. Ele vê um ramo de amendoeira e uma panela fervendo virada do norte.",
+      "avatars": [
+        "jeremias",
+        "josias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jr_01": [
+      {
+        "id": "st-jr01-1",
+        "characterId": "jeremias",
+        "time": "Anatote · O Chamado",
+        "image": "assets/media/jr_01/jr01_jeremias_1_post.jpg",
+        "mediaHint": "Um jovem sacerdote em Anatote olhando um ramo de amendoeira florido, enquanto ao norte uma panela fervente se inclina sobre o horizonte.",
+        "ref": "Jr 1.1–19 · ONBV",
+        "caption": "Eu disse a Deus que era só uma criança. Ele respondeu que me conhecia antes de eu nascer."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jr_01": [
+      {
+        "id": "post-jr01-jeremias-1",
+        "type": "image",
+        "characterId": "jeremias",
+        "time": "Anatote · O Chamado",
+        "ref": "Jr 1.1–19 · ONBV",
+        "badge": "Jeremias 1 · Anatote · Profeta às Nações",
+        "image": "assets/media/jr_01/jr01_jeremias_1_post.jpg",
+        "mediaHint": "Um jovem sacerdote em Anatote olhando um ramo de amendoeira florido, enquanto ao norte uma panela fervente se inclina sobre o horizonte.",
+        "featuredCharacters": [
+          "jeremias"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu tentei fugir: não sei falar, sou criança. Mas o Senhor disse: "
+          },
+          {
+            "type": "term",
+            "key": "jeremias1",
+            "value": "Eu já o conhecia antes de você ser formado no ventre de sua mãe"
+          },
+          {
+            "type": "text",
+            "value": ". Ele tocou a minha boca e pôs nela as suas palavras."
+          }
+        ],
+        "verse": {
+          "id": "jr-01-1-19",
+          "ref": "Jeremias 1.1–19",
+          "book": "jr",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JER.1.NVI"
+        },
+        "contextNote": "Jeremias profetizou por mais de quarenta anos, de Josias até depois da queda de Jerusalém em 586 a.C.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jr01-1",
+      "eraId": "jr_01",
+      "seriesTitle": "Jeremias · O Chamado e os Avisos",
+      "nextLabel": "Ir para Jr 2",
+      "nextReelId": "reel-jr02-1",
+      "characterId": "jeremias",
+      "videoAsset": "assets/media/jr_01/videos/jr01_jeremias_1_reel.mp4",
+      "posterAsset": "assets/media/jr_01/jr01_jeremias_1_post.jpg",
+      "mediaHint": "Um jovem sacerdote em Anatote olhando um ramo de amendoeira florido, enquanto ao norte uma panela fervente se inclina sobre o horizonte.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu ouvi Deus: eu já conhecia você antes de você nascer.",
+      "subtitle": "“Eu já o conhecia antes de você ser formado no ventre de sua mãe” — Jr 1.5",
+      "ref": "Jr 1.1–19 · ONBV",
+      "comments": []
+    }
+  ]
+}

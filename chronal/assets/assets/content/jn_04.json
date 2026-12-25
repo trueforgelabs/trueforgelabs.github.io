@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "jonas4": {
+      "word": "Eu sabia que o Senhor é um Deus misericordioso e compassivo",
+      "characterId": "jonas",
+      "question": "Como termina a história de Jonas?",
+      "characterAnswer": "Termina com uma pergunta de Deus, sem a minha resposta. Eu tinha pena de uma planta, e Deus tinha compaixão de cento e vinte mil pessoas. A pergunta ficou para quem ouve a história.",
+      "appNote": "4.2 repete a descrição de Deus de Êx 34.6, a mesma que Joel usa em Jl 2.13. Mais tarde, Naum anunciaria a queda de Nínive.",
+      "ref": "Jn 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jn_04",
+      "title": "A Planta e a Compaixão",
+      "ref": "Jn 4.1–11",
+      "state": "playable",
+      "description": "Jonas fica com raiva porque Deus poupou Nínive e confessa: fugi porque sabia que o Senhor é misericordioso e compassivo. Ele sai da cidade e espera para ver o que vai acontecer. Deus faz crescer uma planta para lhe dar sombra, depois manda uma lagarta que a seca e um vento quente. Jonas tem pena da planta, e Deus pergunta: e eu não deveria ter compaixão de Nínive?",
+      "avatars": [
+        "jonas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jn_04": [
+      {
+        "id": "st-jn04-1",
+        "characterId": "jonas",
+        "time": "A Leste de Nínive",
+        "image": "assets/media/jn_04/jn04_jonas_4_post.jpg",
+        "mediaHint": "Um homem emburrado sentado sob uma planta murcha, a leste da grande cidade, com o sol forte e o vento quente do deserto.",
+        "ref": "Jn 4.1–11 · ONBV",
+        "caption": "Eu fiquei com raiva porque Deus perdoou."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jn_04": [
+      {
+        "id": "post-jn04-jonas-4",
+        "type": "image",
+        "characterId": "jonas",
+        "time": "A Leste de Nínive",
+        "ref": "Jn 4.1–11 · ONBV",
+        "badge": "Jonas 4 · Nínive · A Pergunta sem Resposta",
+        "image": "assets/media/jn_04/jn04_jonas_4_post.jpg",
+        "mediaHint": "Um homem emburrado sentado sob uma planta murcha, a leste da grande cidade, com o sol forte e o vento quente do deserto.",
+        "featuredCharacters": [
+          "jonas"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu confessei a Deus por que tinha fugido: "
+          },
+          {
+            "type": "term",
+            "key": "jonas4",
+            "value": "Eu sabia que o Senhor é um Deus misericordioso e compassivo"
+          },
+          {
+            "type": "text",
+            "value": ". Depois chorei por uma planta e ouvi a pergunta dele sobre a cidade."
+          }
+        ],
+        "verse": {
+          "id": "jn-04-1-11",
+          "ref": "Jonas 4.1–11",
+          "book": "jn",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JON.4.NVI"
+        },
+        "contextNote": "O livro termina com a pergunta de Deus em 4.11.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jn04-1",
+      "eraId": "jn_04",
+      "seriesTitle": "Jonas · Nínive e a Compaixão",
+      "nextLabel": "Voltar a Jn 1",
+      "nextReelId": "reel-jn01-1",
+      "characterId": "jonas",
+      "videoAsset": "assets/media/jn_04/videos/jn04_jonas_4_reel.mp4",
+      "posterAsset": "assets/media/jn_04/jn04_jonas_4_post.jpg",
+      "mediaHint": "Um homem emburrado sentado sob uma planta murcha, a leste da grande cidade, com o sol forte e o vento quente do deserto.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Eu ouvi Deus perguntar: e eu não devia ter compaixão de Nínive?",
+      "subtitle": "“por que você acha que eu não deveria sentir compaixão de uma cidade tão grande como Nínive” — Jn 4.11",
+      "ref": "Jn 4.1–11 · ONBV",
+      "comments": []
+    }
+  ]
+}

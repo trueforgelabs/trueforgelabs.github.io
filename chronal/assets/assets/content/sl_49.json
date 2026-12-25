@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo49": {
+      "word": "Mas Deus livrará a minha vida do poder da morte",
+      "characterId": "coraitas",
+      "question": "Por que falar da morte dos ricos?",
+      "characterAnswer": "Porque a riqueza engana: faz parecer que a pessoa é segura para sempre. Mas a morte iguala todos. Eu não tenho como comprar a minha vida; só Deus pode me resgatar.",
+      "appNote": "Jesus conta a parábola do rico que acumulou bens e morreu naquela noite (Lc 12.16–21), com a mesma lição do Sl 49.",
+      "ref": "Sl 49 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_49",
+      "title": "Ninguém Leva Nada",
+      "ref": "Sl 49.1–20",
+      "state": "playable",
+      "description": "O salmista chama todos os povos para ouvir uma lição de sabedoria: ninguém pode pagar a Deus o resgate da própria vida. Ricos e sábios morrem e deixam tudo para os outros. Mas Deus resgatará a vida do justo do poder da morte.",
+      "avatars": [
+        "coraitas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_49": [
+      {
+        "id": "st-sl49-1",
+        "characterId": "coraitas",
+        "time": "Uma Lição para Todos",
+        "image": "assets/media/sl_49/sl49_salmo_49_post.jpg",
+        "mediaHint": "Um homem rico cercado de tesouros diante de uma sepultura aberta, enquanto ao lado um sábio aponta para o céu.",
+        "ref": "Sl 49.1–20 · ONBV",
+        "caption": "Atenção, todos os povos! Eu vou falar com sabedoria."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_49": [
+      {
+        "id": "post-sl49-salmo-49",
+        "type": "image",
+        "characterId": "coraitas",
+        "time": "Uma Lição para Todos",
+        "ref": "Sl 49.1–20 · ONBV",
+        "badge": "Salmos 49 · Salmo dos Coraítas · O Resgate da Vida",
+        "image": "assets/media/sl_49/sl49_salmo_49_post.jpg",
+        "mediaHint": "Um homem rico cercado de tesouros diante de uma sepultura aberta, enquanto ao lado um sábio aponta para o céu.",
+        "featuredCharacters": [
+          "coraitas"
+        ],
+        "likes": 713,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Não fique triste vendo o outro enriquecer. Quando morrer, não levará nada; a sua glória não descerá com ele. "
+          },
+          {
+            "type": "term",
+            "key": "salmo49",
+            "value": "Mas Deus livrará a minha vida do poder da morte"
+          },
+          {
+            "type": "text",
+            "value": " Eu não ponho a esperança na riqueza."
+          }
+        ],
+        "verse": {
+          "id": "sl-49-1-20",
+          "ref": "Salmos 49.1–20",
+          "book": "sl",
+          "chapter": 49,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.49.NVI"
+        },
+        "contextNote": "O refrão diz que até o homem importante e orgulhoso das riquezas morre como qualquer animal (Sl 49.12, 20).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl49-1",
+      "eraId": "sl_49",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 50",
+      "nextReelId": "reel-sl50-1",
+      "characterId": "coraitas",
+      "videoAsset": "assets/media/sl_49/videos/sl49_salmo_49_reel.mp4",
+      "posterAsset": "assets/media/sl_49/sl49_salmo_49_post.jpg",
+      "mediaHint": "Um homem rico cercado de tesouros diante de uma sepultura aberta, enquanto ao lado um sábio aponta para o céu.",
+      "durationLabel": "0:31",
+      "likes": 899,
+      "caption": "Ninguém leva nada para o túmulo. Eu espero que Deus me livre da morte.",
+      "subtitle": "“Mas Deus livrará a minha vida do poder da morte” — Sl 49.15",
+      "ref": "Sl 49.1–20 · ONBV",
+      "comments": []
+    }
+  ]
+}

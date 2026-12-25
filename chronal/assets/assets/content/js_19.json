@@ -1,0 +1,132 @@
+{
+  "characters": {},
+  "terms": {
+    "ultimoAReceber": {
+      "word": "depois que terminaram de repartir a terra",
+      "characterId": "josue",
+      "question": "Sendo o líder de todo Israel, por que você esperou todas as doze tribos receberem suas terras para só então pedir a sua?",
+      "characterAnswer": "Porque quem lidera o povo de Deus serve primeiro e recebe por último! Minha maior alegria não é ter palácios, mas ver cada tribo assentada na sua herança — uma cidade simples nas montanhas para reconstruir e viver em paz já me basta!",
+      "appNote": "Josué ser o último a receber herança (Js 19.49–50) e escolher reconstruir uma cidade modesta (Timnate-Sera) é um dos retratos mais belos de liderança servidora na Escritura.",
+      "ref": "Js 19.49–51 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "js_19",
+      "title": "As Demais Tribos e a Herança de Josué",
+      "ref": "Js 19.1–51",
+      "state": "playable",
+      "description": "Em Siló, são sorteadas as heranças de Simeão, Zebulom, Issacar, Aser, Naftali e Dã. Somente depois que todas as tribos recebem suas terras, Israel entrega a Josué a cidade de Timnate-Sera.",
+      "avatars": [
+        "josue",
+        "eleazar",
+        "anciaos_israel",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "js_19": [
+      {
+        "id": "st-js19-1",
+        "characterId": "josue",
+        "time": "Siló e Timnate-Sera · Montanhas de Efraim",
+        "image": "assets/media/js_19/js19_heranca_josue_post.jpg",
+        "mediaHint": "Josué idoso diante do Tabernáculo em Siló encerrando o sorteio das tribos ao lado de Eleazar, com a colina humilde de Timnate-Sera ao fundo.",
+        "ref": "Js 19.1–51 · ONBV",
+        "caption": "Concluímos em Siló a partilha de todas as tribos: Simeão, Zebulom, Issacar, Aser, Naftali e Dã! Só depois que a última família recebeu seu lugar é que aceitei minha pequena cidade de Timnate-Sera nas montanhas de Efraim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "js_19": [
+      {
+        "id": "post-js19-heranca-josue",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Siló e Timnate-Sera · Montanhas de Efraim",
+        "ref": "Js 19.1–51 · ONBV",
+        "badge": "Josué 19 · Conclusão da Partilha · Timnate-Sera",
+        "image": "assets/media/js_19/js19_heranca_josue_post.jpg",
+        "mediaHint": "Josué idoso diante do Tabernáculo em Siló encerrando o sorteio das tribos ao lado de Eleazar, com a colina humilde de Timnate-Sera ao fundo.",
+        "featuredCharacters": [
+          "josue",
+          "eleazar",
+          "anciaos_israel"
+        ],
+        "likes": 1143,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Terminamos a divisão diante do Senhor em Siló com "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " e os "
+          },
+          {
+            "type": "mention",
+            "characterId": "anciaos_israel",
+            "value": "@anciaos.israel"
+          },
+          {
+            "type": "text",
+            "value": "! Somente "
+          },
+          {
+            "type": "term",
+            "key": "ultimoAReceber",
+            "value": "depois que terminaram de repartir a terra"
+          },
+          {
+            "type": "text",
+            "value": " entre todas as tribos recebi Timnate-Sera para reconstruir e morar."
+          }
+        ],
+        "verse": {
+          "id": "js-19-1-51",
+          "ref": "Josué 19.1–51",
+          "book": "js",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 51,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.19.NVI"
+        },
+        "contextNote": "Simeão recebe sua herança dentro do território de Judá, cumprindo a profecia de Jacó (Gn 49.7) de que Simeão seria espalhado em Israel.",
+        "comments": [
+          {
+            "characterId": "anciaos_israel",
+            "role": "Chefes das tribos",
+            "text": "Você serviu este povo desde a juventude e só pensou na própria casa depois que todas as tribos tinham a sua. Que o Senhor abençoe Timnate-Sera!",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-js19-1",
+      "eraId": "js_19",
+      "seriesTitle": "Herança em Canaã · Siló",
+      "nextLabel": "Ir para Js 20",
+      "nextReelId": "reel-js20-1",
+      "characterId": "josue",
+      "videoAsset": "assets/media/js_19/videos/js19_heranca_josue_reel.mp4",
+      "posterAsset": "assets/media/js_19/js19_heranca_josue_post.jpg",
+      "mediaHint": "Josué idoso diante do Tabernáculo em Siló encerrando o sorteio das tribos ao lado de Eleazar, com a colina humilde de Timnate-Sera ao fundo.",
+      "durationLabel": "0:32",
+      "likes": 1141,
+      "caption": "Todas as doze tribos têm agora o seu lugar em Canaã — só então aceitei minha simples cidade de Timnate-Sera!",
+      "subtitle": "“Depois que terminaram de repartir a terra... deram a Josué a cidade que ele pediu.” — Js 19.49–50",
+      "ref": "Js 19.1–51 · ONBV",
+      "comments": []
+    }
+  ]
+}

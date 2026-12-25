@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo11": {
+      "word": "o que pode fazer o justo?",
+      "characterId": "davi",
+      "question": "Por que você não fugiu?",
+      "characterAnswer": "Porque o meu refúgio não eram os montes, era o Senhor. Se tudo ao redor desmoronava, o trono dele continuava firme nos céus.",
+      "appNote": "A pergunta de 11.3 é feita pelos conselheiros com medo; a resposta de Davi é o versículo seguinte: o Senhor continua no seu templo.",
+      "ref": "Sl 11 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_11",
+      "title": "Fuja para os Montes?",
+      "ref": "Sl 11.1–7",
+      "state": "playable",
+      "description": "Conselheiros mandam Davi fugir como um pássaro para os montes, porque os maus já armaram os arcos. Mas Davi confia no Senhor, que está no seu santo templo e examina os homens. O Senhor ama a justiça, e os retos verão o seu rosto.",
+      "avatars": [
+        "davi"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_11": [
+      {
+        "id": "st-sl11-1",
+        "characterId": "davi",
+        "time": "Um Conselho de Fuga",
+        "image": "assets/media/sl_11/sl11_salmo_11_post.jpg",
+        "mediaHint": "Davi firme no alto de uma muralha enquanto pássaros fogem para os montes e arqueiros se escondem nas sombras.",
+        "ref": "Sl 11.1–7 · ONBV",
+        "caption": "O Senhor é o meu esconderijo. Por que vocês me dizem para fugir como um pássaro?"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_11": [
+      {
+        "id": "post-sl11-salmo-11",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Um Conselho de Fuga",
+        "ref": "Sl 11.1–7 · ONBV",
+        "badge": "Salmos 11 · Salmo de Davi · Firme no Perigo",
+        "image": "assets/media/sl_11/sl11_salmo_11_post.jpg",
+        "mediaHint": "Davi firme no alto de uma muralha enquanto pássaros fogem para os montes e arqueiros se escondem nas sombras.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1107,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Disseram-me: fuja para os montes, os maus já esticaram o arco. Quando os alicerces são destruídos, "
+          },
+          {
+            "type": "term",
+            "key": "salmo11",
+            "value": "o que pode fazer o justo?"
+          },
+          {
+            "type": "text",
+            "value": " Mas o Senhor está no seu santo templo; o seu trono está nos céus. Ele examina a todos."
+          }
+        ],
+        "verse": {
+          "id": "sl-11-1-7",
+          "ref": "Salmos 11.1–7",
+          "book": "sl",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.11.NVI"
+        },
+        "contextNote": "O salmo pode refletir a perseguição de Saul (1 Sm 19–26).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl11-1",
+      "eraId": "sl_11",
+      "seriesTitle": "Salmos · Primeiro Livro",
+      "nextLabel": "Ir para Sl 12",
+      "nextReelId": "reel-sl12-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_11/videos/sl11_salmo_11_reel.mp4",
+      "posterAsset": "assets/media/sl_11/sl11_salmo_11_post.jpg",
+      "mediaHint": "Davi firme no alto de uma muralha enquanto pássaros fogem para os montes e arqueiros se escondem nas sombras.",
+      "durationLabel": "0:33",
+      "likes": 1141,
+      "caption": "Quando me mandaram fugir para os montes, eu fiquei no Senhor.",
+      "subtitle": "“o que pode fazer o justo?” — Sl 11.3",
+      "ref": "Sl 11.1–7 · ONBV",
+      "comments": []
+    }
+  ]
+}

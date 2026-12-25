@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "canticos5": {
+      "word": "Ele se destaca entre dez mil homens",
+      "characterId": "sulamita",
+      "question": "O que ela aprendeu ao perder o amado por um momento?",
+      "characterAnswer": "Aprendi que a preguiça pode custar caro no amor. Eu achei que ele esperaria para sempre. Desde então, quando ele chama, eu respondo logo.",
+      "appNote": "Ap 3.20 usa uma imagem parecida: Jesus está à porta e bate. A descrição do amado em 5.10–16 é a resposta à pergunta das moças de Jerusalém em 5.9.",
+      "ref": "Ct 5 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ct_05",
+      "title": "A Porta que Demorou a Abrir",
+      "ref": "Ct 5.1–16",
+      "state": "playable",
+      "description": "O noivo entra no seu jardim. Mais tarde, numa noite, a moça ouve o amado bater à porta, mas demora a levantar. Quando abre, ele já foi embora. Ela o procura, e os guardas a ferem. As moças perguntam o que o seu amado tem de especial, e ela o descreve: ele se destaca entre dez mil.",
+      "avatars": [
+        "sulamita",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ct_05": [
+      {
+        "id": "st-ct05-1",
+        "characterId": "sulamita",
+        "time": "Uma Noite de Arrependimento",
+        "image": "assets/media/ct_05/ct05_canticos_5_post.jpg",
+        "mediaHint": "Uma jovem abrindo a porta à noite com as mãos perfumadas de mirra, encontrando a rua vazia sob a lua.",
+        "ref": "Ct 5.1–16 · ONBV",
+        "caption": "Eu demorei a abrir a porta, e o meu amado foi embora."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ct_05": [
+      {
+        "id": "post-ct05-canticos-5",
+        "type": "image",
+        "characterId": "sulamita",
+        "time": "Uma Noite de Arrependimento",
+        "ref": "Ct 5.1–16 · ONBV",
+        "badge": "Cânticos 5 · Jerusalém · Entre Dez Mil",
+        "image": "assets/media/ct_05/ct05_canticos_5_post.jpg",
+        "mediaHint": "Uma jovem abrindo a porta à noite com as mãos perfumadas de mirra, encontrando a rua vazia sob a lua.",
+        "featuredCharacters": [
+          "sulamita"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele bateu à porta, e eu demorei. Quando abri, ele já tinha ido. Moças de Jerusalém, se encontrarem o meu amado, digam que estou morrendo de amor. "
+          },
+          {
+            "type": "term",
+            "key": "canticos5",
+            "value": "Ele se destaca entre dez mil homens"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ct-05-1-16",
+          "ref": "Cânticos 5.1–16",
+          "book": "ct",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/SNG.5.NVI"
+        },
+        "contextNote": "Os capítulos 4 e 5 são separados por 5.1, o ponto central do poema, quando o noivo entra no seu jardim.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ct05-1",
+      "eraId": "ct_05",
+      "seriesTitle": "Cânticos · O Dia do Casamento",
+      "nextLabel": "Ir para Ct 6",
+      "nextReelId": "reel-ct06-1",
+      "characterId": "sulamita",
+      "videoAsset": "assets/media/ct_05/videos/ct05_canticos_5_reel.mp4",
+      "posterAsset": "assets/media/ct_05/ct05_canticos_5_post.jpg",
+      "mediaHint": "Uma jovem abrindo a porta à noite com as mãos perfumadas de mirra, encontrando a rua vazia sob a lua.",
+      "durationLabel": "0:35",
+      "likes": 895,
+      "caption": "Eu digo: o meu amado se destaca entre dez mil.",
+      "subtitle": "“Ele se destaca entre dez mil homens” — Ct 5.10",
+      "ref": "Ct 5.1–16 · ONBV",
+      "comments": []
+    }
+  ]
+}

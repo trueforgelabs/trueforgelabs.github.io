@@ -1,0 +1,146 @@
+{
+  "characters": {
+    "esdras": {
+      "id": "esdras",
+      "name": "Esdras",
+      "handle": "@esdras.escriba",
+      "avatar": "assets/characters/esdras/avatar.jpg",
+      "sheetAsset": "assets/characters/esdras/sheet.jpg",
+      "status": "Escriba da Lei do Senhor",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ed_07",
+      "bio": "Sacerdote e escriba, descendente de Arão. Decidi estudar a lei do Senhor, obedecê-la e ensiná-la em Israel. Viajei da Babilônia a Jerusalém, e a boa mão do meu Deus estava sobre mim.",
+      "lineage": "Filho de Seraías · Linhagem de Arão"
+    },
+    "seraias_esdras": {
+      "id": "seraias_esdras",
+      "name": "Seraías",
+      "handle": "@seraias.sacerdote",
+      "avatar": "assets/characters/seraias_esdras/avatar.jpg",
+      "sheetAsset": "assets/characters/seraias_esdras/sheet.jpg",
+      "status": "Sumo sacerdote · 2 Rs 25; Ed 7",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ed_07",
+      "bio": "Sumo sacerdote na queda de Jerusalém, da linhagem de Zadoque e Arão; ancestral direto de Esdras.",
+      "lineage": "Linhagem sacerdotal de Zadoque · Ancestral de Esdras (2 Rs 25.18; Ed 7.1)"
+    }
+  },
+  "terms": {
+    "estudarPraticarEnsinar": {
+      "word": "estudar a lei do Senhor, obedecê-la e ensiná-la",
+      "characterId": "esdras",
+      "question": "Por que nessa ordem: estudar, obedecer e ensinar?",
+      "characterAnswer": "Porque não se pode ensinar o que não se vive, nem viver o que não se conhece. Primeiro a Palavra entra na mente, depois molda a vida, e só então pode ser passada adiante.",
+      "appNote": "Esdras chega a Jerusalém por volta de 458 a.C., quase sessenta anos depois da conclusão do templo. A carta de Artaxerxes (Ed 7.12–26) foi escrita em aramaico.",
+      "ref": "Ed 7.6–10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ed_07",
+      "title": "A Boa Mão de Deus",
+      "ref": "Ed 7.1–28",
+      "state": "playable",
+      "description": "Décadas depois, no reinado de Artaxerxes, Esdras, sacerdote e escriba, sobe da Babilônia a Jerusalém. Ele decidiu estudar, obedecer e ensinar a Lei do Senhor. O rei lhe dá uma carta com permissão para levar israelitas, ouro e prata e para nomear juízes que conheçam a Lei. Esdras louva a Deus.",
+      "avatars": [
+        "esdras",
+        "artaxerxes"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ed_07": [
+      {
+        "id": "st-ed07-1",
+        "characterId": "esdras",
+        "time": "Babilônia · Carta do Rei",
+        "image": "assets/media/ed_07/ed07_escriba_esdras_post.jpg",
+        "mediaHint": "O escriba Esdras recebendo das mãos do rei Artaxerxes uma carta selada, diante de cestos de ouro e prata, com rolos da Lei sob o braço.",
+        "ref": "Ed 7.1–28 · ONBV",
+        "caption": "Saí da Babilônia no primeiro dia do primeiro mês e cheguei a Jerusalém no primeiro dia do quinto mês, porque a boa mão do meu Deus estava sobre mim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ed_07": [
+      {
+        "id": "post-ed07-escriba-esdras",
+        "type": "image",
+        "characterId": "esdras",
+        "time": "Babilônia · Carta do Rei",
+        "ref": "Ed 7.1–28 · ONBV",
+        "badge": "Esdras 7 · Babilônia · Estudar, Praticar e Ensinar",
+        "image": "assets/media/ed_07/ed07_escriba_esdras_post.jpg",
+        "mediaHint": "O escriba Esdras recebendo das mãos do rei Artaxerxes uma carta selada, diante de cestos de ouro e prata, com rolos da Lei sob o braço.",
+        "featuredCharacters": [
+          "esdras",
+          "artaxerxes"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu tinha decidido no coração "
+          },
+          {
+            "type": "term",
+            "key": "estudarPraticarEnsinar",
+            "value": "estudar a lei do Senhor, obedecê-la e ensiná-la"
+          },
+          {
+            "type": "text",
+            "value": ". O rei "
+          },
+          {
+            "type": "mention",
+            "characterId": "artaxerxes",
+            "value": "@artaxerxes.persia"
+          },
+          {
+            "type": "text",
+            "value": " me deu tudo o que pedi: ouro, prata, permissão para quem quisesse voltar e autoridade para nomear juízes. Louvado seja o Senhor, que pôs no coração do rei o desejo de honrar o seu templo!"
+          }
+        ],
+        "verse": {
+          "id": "ed-07-1-28",
+          "ref": "Esdras 7.1–28",
+          "book": "ed",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZR.7.NVI"
+        },
+        "contextNote": "A partir daqui, Esdras narra em primeira pessoa (Ed 7.27–9.15).",
+        "comments": [
+          {
+            "characterId": "artaxerxes",
+            "role": "Rei da Pérsia",
+            "text": "Esdras, use a sabedoria que o seu Deus lhe deu e nomeie juízes que conheçam as leis dele."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ed07-1",
+      "eraId": "ed_07",
+      "seriesTitle": "Esdras · O Escriba",
+      "nextLabel": "Ir para Ed 8",
+      "nextReelId": "reel-ed08-1",
+      "characterId": "esdras",
+      "videoAsset": "assets/media/ed_07/videos/ed07_escriba_esdras_reel.mp4",
+      "posterAsset": "assets/media/ed_07/ed07_escriba_esdras_post.jpg",
+      "mediaHint": "O escriba Esdras recebendo das mãos do rei Artaxerxes uma carta selada, diante de cestos de ouro e prata, com rolos da Lei sob o braço.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Decidi estudar a lei do Senhor, vivê-la e ensiná-la em Israel.",
+      "subtitle": "“Esdras tinha decidido estudar a lei do Senhor” — Ed 7.10",
+      "ref": "Ed 7.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

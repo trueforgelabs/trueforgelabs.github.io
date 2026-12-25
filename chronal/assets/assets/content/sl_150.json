@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo150": {
+      "word": "Todos os seres vivos louvem o Senhor",
+      "characterId": "criacao",
+      "question": "Por que os cânticos de Israel terminam assim?",
+      "characterAnswer": "Porque, depois de lamentos, súplicas, confissões e esperanças, tudo termina em louvor. O último convite é para todo ser que respira. Não há mais pedidos, só Aleluia.",
+      "appNote": "O Sl 150 é a doxologia final de todo o Saltério. A palavra 'louvem' se repete treze vezes no hebraico.",
+      "ref": "Sl 150 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_150",
+      "title": "Tudo o Que Respira",
+      "ref": "Sl 150.1–6",
+      "state": "playable",
+      "description": "O último cântico é um grande final de louvor. Louvem a Deus no santuário e no firmamento, pelos seus feitos e pela sua grandeza, com trombeta, harpa, lira, tamborim, danças, cordas, flautas e címbalos. Tudo o que tem fôlego louve o Senhor. Aleluia!",
+      "avatars": [
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_150": [
+      {
+        "id": "st-sl150-1",
+        "characterId": "criacao",
+        "time": "O Grande Final",
+        "image": "assets/media/sl_150/sl150_salmo_150_post.jpg",
+        "mediaHint": "Uma orquestra imensa com trombetas, harpas, liras, tamborins, flautas e címbalos, com dançarinos e todo tipo de pessoas e animais sob um céu radiante.",
+        "ref": "Sl 150.1–6 · ONBV",
+        "caption": "O salmista diz: Aleluia! Louvem a Deus no seu templo!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_150": [
+      {
+        "id": "post-sl150-salmo-150",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "O Grande Final",
+        "ref": "Sl 150.1–6 · ONBV",
+        "badge": "Salmos 150 · Salmo · Aleluia Final",
+        "image": "assets/media/sl_150/sl150_salmo_150_post.jpg",
+        "mediaHint": "Uma orquestra imensa com trombetas, harpas, liras, tamborins, flautas e címbalos, com dançarinos e todo tipo de pessoas e animais sob um céu radiante.",
+        "featuredCharacters": [
+          "criacao"
+        ],
+        "likes": 850,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Louvem a Deus pelos seus feitos poderosos e pela sua grandeza! Louvem com trombeta, harpa e lira, com tamborim e danças, com cordas e flautas, com címbalos sonoros! "
+          },
+          {
+            "type": "term",
+            "key": "salmo150",
+            "value": "Todos os seres vivos louvem o Senhor"
+          },
+          {
+            "type": "text",
+            "value": "! Aleluia!"
+          }
+        ],
+        "verse": {
+          "id": "sl-150-1-6",
+          "ref": "Salmos 150.1–6",
+          "book": "sl",
+          "chapter": 150,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.150.NVI"
+        },
+        "contextNote": "Os Salmos terminam com a palavra Aleluia, que significa 'louvem o Senhor' (Sl 150.6).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl150-1",
+      "eraId": "sl_150",
+      "seriesTitle": "Salmos · Quinto Livro",
+      "nextLabel": "Voltar a Sl 1",
+      "nextReelId": "reel-sl01-1",
+      "characterId": "criacao",
+      "videoAsset": "assets/media/sl_150/videos/sl150_salmo_150_reel.mp4",
+      "posterAsset": "assets/media/sl_150/sl150_salmo_150_post.jpg",
+      "mediaHint": "Uma orquestra imensa com trombetas, harpas, liras, tamborins, flautas e címbalos, com dançarinos e todo tipo de pessoas e animais sob um céu radiante.",
+      "durationLabel": "0:36",
+      "likes": 840,
+      "caption": "Tudo o que respira, louve o Senhor! Aleluia!",
+      "subtitle": "“Todos os seres vivos louvem o Senhor” — Sl 150.6",
+      "ref": "Sl 150.1–6 · ONBV",
+      "comments": []
+    }
+  ]
+}

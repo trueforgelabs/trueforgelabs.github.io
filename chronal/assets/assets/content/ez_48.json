@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel48": {
+      "word": "O Senhor está aqui",
+      "characterId": "ezequiel",
+      "question": "Por que terminar com esse nome?",
+      "characterAnswer": "Porque eu comecei vendo a glória de Deus no exílio e a vi sair de Jerusalém. Termino sabendo que ele vai morar no meio do seu povo para sempre. Esse é o fim da história.",
+      "appNote": "Ap 21.12–13 descreve a nova Jerusalém com doze portas com os nomes das tribos. Em hebraico, o nome da cidade é Javé-Shamá.",
+      "ref": "Ez 48 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_48",
+      "title": "O Senhor Está Aqui",
+      "ref": "Ez 48.1–35",
+      "state": "playable",
+      "description": "A terra é dividida em faixas para as doze tribos, de Dã ao norte até Gade ao sul, com a porção santa no meio, onde ficam o templo e a cidade. A cidade é um quadrado com doze portas, três em cada lado, cada uma com o nome de uma tribo. E o nome da cidade, desde aquele dia, será: O Senhor está aqui.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_48": [
+      {
+        "id": "st-ez48-1",
+        "characterId": "ezequiel",
+        "time": "A Cidade de Doze Portas",
+        "image": "assets/media/ez_48/ez48_ezequiel_48_post.jpg",
+        "mediaHint": "Uma cidade quadrada com doze portas, cada uma com o nome de uma tribo, sob uma luz que vem do templo.",
+        "ref": "Ez 48.1–35 · ONBV",
+        "caption": "Eu vi a cidade de doze portas e ouvi o seu nome."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_48": [
+      {
+        "id": "post-ez48-ezequiel-48",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "A Cidade de Doze Portas",
+        "ref": "Ez 48.1–35 · ONBV",
+        "badge": "Ezequiel 48 · Israel · O Nome da Cidade",
+        "image": "assets/media/ez_48/ez48_ezequiel_48_post.jpg",
+        "mediaHint": "Uma cidade quadrada com doze portas, cada uma com o nome de uma tribo, sob uma luz que vem do templo.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 1276,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi as doze tribos receberem a sua terra e a cidade de doze portas. O nome dela é: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel48",
+            "value": "O Senhor está aqui"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ez-48-1-35",
+          "ref": "Ezequiel 48.1–35",
+          "book": "ez",
+          "chapter": 48,
+          "fromVerse": 1,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.48.NVI"
+        },
+        "contextNote": "Ezequiel começou com a glória no exílio (1) e termina com a glória morando na cidade (48.35).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez48-1",
+      "eraId": "ez_48",
+      "seriesTitle": "Ezequiel · O Novo Templo",
+      "nextLabel": "Voltar a Ez 1",
+      "nextReelId": "reel-ez01-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_48/videos/ez48_ezequiel_48_reel.mp4",
+      "posterAsset": "assets/media/ez_48/ez48_ezequiel_48_post.jpg",
+      "mediaHint": "Uma cidade quadrada com doze portas, cada uma com o nome de uma tribo, sob uma luz que vem do templo.",
+      "durationLabel": "0:30",
+      "likes": 858,
+      "caption": "Eu ouvi o nome da cidade: o Senhor está aqui.",
+      "subtitle": "“O Senhor está aqui” — Ez 48.35",
+      "ref": "Ez 48.1–35 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel10": {
+      "word": "a glória do Senhor saiu de sobre a entrada do templo",
+      "characterId": "ezequiel",
+      "question": "Deus abandonou o templo?",
+      "characterAnswer": "Eu vi que ele saiu devagar, parando em cada porta, como quem não quer ir. O povo o expulsou com os seus ídolos. Mas a glória voltaria um dia.",
+      "appNote": "1 Sm 4.21 conta o nome Icabode: foi-se a glória de Israel. A glória volta ao templo em 43.1–5, pela mesma porta oriental.",
+      "ref": "Ez 10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_10",
+      "title": "A Glória Sai do Templo",
+      "ref": "Ez 10.1–22",
+      "state": "playable",
+      "description": "O homem de linho pega brasas entre os querubins e as espalha sobre a cidade. Ezequiel vê de novo as rodas e as criaturas e entende que são querubins. A glória do Senhor sai da entrada do templo e se coloca sobre os querubins, que levantam as asas e param na porta oriental.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_10": [
+      {
+        "id": "st-ez10-1",
+        "characterId": "ezequiel",
+        "time": "A Partida da Glória",
+        "image": "assets/media/ez_10/ez10_ezequiel_10_post.jpg",
+        "mediaHint": "Querubins de asas abertas levantando-se do templo, levando acima deles uma luz brilhante em direção à porta oriental.",
+        "ref": "Ez 10.1–22 · ONBV",
+        "caption": "Eu vi a glória do Senhor deixar o templo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_10": [
+      {
+        "id": "post-ez10-ezequiel-10",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "A Partida da Glória",
+        "ref": "Ez 10.1–22 · ONBV",
+        "badge": "Ezequiel 10 · Jerusalém · Os Querubins",
+        "image": "assets/media/ez_10/ez10_ezequiel_10_post.jpg",
+        "mediaHint": "Querubins de asas abertas levantando-se do templo, levando acima deles uma luz brilhante em direção à porta oriental.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu vi o momento mais triste: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel10",
+            "value": "a glória do Senhor saiu de sobre a entrada do templo"
+          },
+          {
+            "type": "text",
+            "value": ". As rodas se levantaram e a glória foi para a porta do oriente."
+          }
+        ],
+        "verse": {
+          "id": "ez-10-1-22",
+          "ref": "Ezequiel 10.1–22",
+          "book": "ez",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.10.NVI"
+        },
+        "contextNote": "Ezequiel percebe em 10.20 que as criaturas do capítulo 1 são querubins, como os da arca da aliança.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez10-1",
+      "eraId": "ez_10",
+      "seriesTitle": "Ezequiel · A Glória e o Vigia",
+      "nextLabel": "Ir para Ez 11",
+      "nextReelId": "reel-ez11-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_10/videos/ez10_ezequiel_10_reel.mp4",
+      "posterAsset": "assets/media/ez_10/ez10_ezequiel_10_post.jpg",
+      "mediaHint": "Querubins de asas abertas levantando-se do templo, levando acima deles uma luz brilhante em direção à porta oriental.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Eu vi a glória sair do templo.",
+      "subtitle": "“a glória do Senhor saiu de sobre a entrada do templo” — Ez 10.18",
+      "ref": "Ez 10.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}

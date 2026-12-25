@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "mateus13": {
+      "word": "O Reino dos céus é como um tesouro que um homem descobriu num campo",
+      "characterId": "mateus",
+      "question": "Por que falar em parábolas?",
+      "characterAnswer": "Eu perguntei isso também. Ele explicou que quem tem ouvidos para ouvir entende, e quem fecha o coração não. Eu deixei tudo por esse tesouro, então essa história é minha.",
+      "appNote": "13.14–15 cita Is 6.9–10. O capítulo 13 é o terceiro grande discurso de Mateus, com sete parábolas. Em Nazaré, o povo lembra a família de Jesus: Maria, Tiago, José, Simão e Judas (13.55).",
+      "ref": "Mt 13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "mt_13",
+      "title": "As Parábolas do Reino",
+      "ref": "Mt 13.1–58",
+      "state": "playable",
+      "description": "Sentado num barco, Jesus ensina em parábolas. A semente cai no caminho, nas pedras, entre espinhos e na terra boa. O joio cresce junto com o trigo até a colheita. O Reino é como a semente de mostarda, o fermento na massa, o tesouro escondido no campo, a pérola de grande valor e a rede cheia de peixes. Em Nazaré, o povo se escandaliza: não é este o filho do carpinteiro?",
+      "avatars": [
+        "mateus",
+        "jesus",
+        "maria_mae"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "mt_13": [
+      {
+        "id": "st-mt13-1",
+        "characterId": "mateus",
+        "time": "À Beira do Mar",
+        "image": "assets/media/mt_13/mt13_mateus_13_post.jpg",
+        "mediaHint": "Um homem ensinando sentado num barco perto da praia, com uma multidão na areia e campos semeados nas colinas ao fundo.",
+        "ref": "Mt 13.1–58 · ONBV",
+        "caption": "Eu ouvi histórias simples que escondiam o Reino."
+      }
+    ]
+  },
+  "postsByEra": {
+    "mt_13": [
+      {
+        "id": "post-mt13-mateus-13",
+        "type": "image",
+        "characterId": "mateus",
+        "time": "À Beira do Mar",
+        "ref": "Mt 13.1–58 · ONBV",
+        "badge": "Mateus 13 · Galileia · O Tesouro no Campo",
+        "image": "assets/media/mt_13/mt13_mateus_13_post.jpg",
+        "mediaHint": "Um homem ensinando sentado num barco perto da praia, com uma multidão na areia e campos semeados nas colinas ao fundo.",
+        "featuredCharacters": [
+          "mateus"
+        ],
+        "likes": 1181,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ele falava de sementes, de peixes e de pérolas. Uma ficou comigo: "
+          },
+          {
+            "type": "term",
+            "key": "mateus13",
+            "value": "O Reino dos céus é como um tesouro que um homem descobriu num campo"
+          }
+        ],
+        "verse": {
+          "id": "mt-13-1-58",
+          "ref": "Mateus 13.1–58",
+          "book": "mt",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 58,
+          "externalUrl": "https://www.bible.com/pt/bible/129/MAT.13.NVI"
+        },
+        "contextNote": "As parábolas mostram um Reino que começa pequeno e escondido e cresce até o fim.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-mt13-1",
+      "eraId": "mt_13",
+      "seriesTitle": "Mateus · O Reino na Galileia",
+      "nextLabel": "Ir para Mt 14",
+      "nextReelId": "reel-mt14-1",
+      "characterId": "mateus",
+      "videoAsset": "assets/media/mt_13/videos/mt13_mateus_13_reel.mp4",
+      "posterAsset": "assets/media/mt_13/mt13_mateus_13_post.jpg",
+      "mediaHint": "Um homem ensinando sentado num barco perto da praia, com uma multidão na areia e campos semeados nas colinas ao fundo.",
+      "durationLabel": "0:35",
+      "likes": 1223,
+      "caption": "Eu ouvi: o Reino dos céus é como um tesouro que um homem descobriu num campo.",
+      "subtitle": "“O Reino dos céus é como uma minúscula semente de mostarda plantada num campo” — Mt 13.31",
+      "ref": "Mt 13.1–58 · ONBV",
+      "comments": []
+    }
+  ]
+}

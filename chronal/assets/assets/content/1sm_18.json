@@ -1,0 +1,150 @@
+{
+  "characters": {
+    "mical": {
+      "id": "mical",
+      "name": "Mical",
+      "handle": "@mical.princesa",
+      "avatar": "assets/characters/mical/avatar.jpg",
+      "sheetAsset": "assets/characters/mical/sheet.jpg",
+      "status": "Filha do rei que amava Davi",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1sm_18",
+      "bio": "Filha mais nova do rei Saul. Eu amava Davi, e meu pai me deu a ele como esposa. Quando os soldados do meu pai cercaram a nossa casa, desci Davi pela janela e deitei um ídolo na cama dele.",
+      "lineage": "Tribo de Benjamim · Filha de Saul"
+    }
+  },
+  "terms": {
+    "aliancaJonatas": {
+      "word": "aliança",
+      "characterId": "jonatas",
+      "question": "Por que você, herdeiro do trono, entregou suas armas e seu manto a Davi?",
+      "characterAnswer": "Porque eu vi o Senhor com ele. O manto e as armas eram sinais de quem eu sou como príncipe — e eu os coloquei sobre Davi. Não me importava quem reinaria, desde que fosse quem o Senhor escolheu.",
+      "appNote": "A amizade de Jônatas e Davi (1 Sm 18.1–4) é selada por aliança formal, renovada em 20.16–17, 42 e 23.18, e honrada por Davi com Mefibosete (2 Sm 9).",
+      "ref": "1 Sm 18.1–4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_18",
+      "title": "Jônatas Ama Davi como a Si Mesmo",
+      "ref": "1 Sm 18.1–30",
+      "state": "playable",
+      "description": "Jônatas faz aliança com Davi e lhe dá seu manto, sua espada e seu arco. As mulheres cantam que Saul matou milhares e Davi dezenas de milhares, e Saul passa a vigiar Davi com ciúme. Saul tenta matá-lo com a lança e exige cem prepúcios de filisteus como dote por Mical, que ama Davi.",
+      "avatars": [
+        "jonatas",
+        "davi",
+        "saul",
+        "mical"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_18": [
+      {
+        "id": "st-1sm18-1",
+        "characterId": "jonatas",
+        "time": "Palácio de Saul · Gibeá",
+        "image": "assets/media/1sm_18/1sm18_alianca_jonatas_post.jpg",
+        "mediaHint": "Jônatas tirando o próprio manto real e entregando-o a Davi, junto com a espada, o arco e o cinto, num pátio do palácio em Gibeá.",
+        "ref": "1 Sm 18.1–30 · ONBV",
+        "caption": "Depois que Davi falou com meu pai, minha alma ficou ligada à dele. Eu o amo como a mim mesmo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_18": [
+      {
+        "id": "post-1sm18-alianca-jonatas",
+        "type": "image",
+        "characterId": "jonatas",
+        "time": "Palácio de Saul · Gibeá",
+        "ref": "1 Sm 18.1–30 · ONBV",
+        "badge": "1 Samuel 18 · Gibeá · Aliança e Ciúme",
+        "image": "assets/media/1sm_18/1sm18_alianca_jonatas_post.jpg",
+        "mediaHint": "Jônatas tirando o próprio manto real e entregando-o a Davi, junto com a espada, o arco e o cinto, num pátio do palácio em Gibeá.",
+        "featuredCharacters": [
+          "jonatas",
+          "davi",
+          "mical"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fiz uma "
+          },
+          {
+            "type": "term",
+            "key": "aliancaJonatas",
+            "value": "aliança"
+          },
+          {
+            "type": "text",
+            "value": " com "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " e entreguei a ele meu manto, minha espada, meu arco e meu cinto. Mas desde que as mulheres cantaram 'Saul matou milhares, e Davi dezenas de milhares', meu pai o olha com desconfiança. Até minha irmã "
+          },
+          {
+            "type": "mention",
+            "characterId": "mical",
+            "value": "@mical.princesa"
+          },
+          {
+            "type": "text",
+            "value": " já não esconde que ama Davi."
+          }
+        ],
+        "verse": {
+          "id": "1sm-18-1-30",
+          "ref": "1 Samuel 18.1–30",
+          "book": "1sm",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.18.NVI"
+        },
+        "contextNote": "O dote pedido por Saul (cem prepúcios filisteus, 1 Sm 18.25) era uma armadilha para que Davi morresse em batalha; Davi entrega o dobro.",
+        "comments": [
+          {
+            "characterId": "mical",
+            "role": "Filha do rei",
+            "text": "Eu amo Davi, e meu pai sabe disso. Só espero que ele não use isso contra ele."
+          },
+          {
+            "characterId": "davi",
+            "role": "Comandante de Saul",
+            "text": "Quem sou eu, e o que é a minha família em Israel, para eu ser genro do rei?"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm18-1",
+      "eraId": "1sm_18",
+      "seriesTitle": "1 Samuel · Davi, Golias e Jônatas",
+      "nextLabel": "Ir para 1 Sm 19",
+      "nextReelId": "reel-1sm19-1",
+      "characterId": "jonatas",
+      "videoAsset": "assets/media/1sm_18/videos/1sm18_alianca_jonatas_reel.mp4",
+      "posterAsset": "assets/media/1sm_18/1sm18_alianca_jonatas_post.jpg",
+      "mediaHint": "Jônatas tirando o próprio manto real e entregando-o a Davi, junto com a espada, o arco e o cinto, num pátio do palácio em Gibeá.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "Amei Davi como a mim mesmo e entreguei a ele o meu manto de príncipe.",
+      "subtitle": "“Jônatas e Davi fizeram uma aliança, porque Jônatas o amava como a si mesmo.” — 1 Sm 18.3",
+      "ref": "1 Sm 18.1–30 · ONBV",
+      "comments": []
+    }
+  ]
+}

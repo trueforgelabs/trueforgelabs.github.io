@@ -1,0 +1,129 @@
+{
+  "characters": {
+    "jonas": {
+      "id": "jonas",
+      "name": "Jonas",
+      "handle": "@jonas.filho.de.amitai",
+      "avatar": "assets/characters/jonas/avatar.jpg",
+      "sheetAsset": "assets/characters/jonas/sheet.jpg",
+      "status": "Fugi para Társis e acabei no peixe",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jn_01",
+      "bio": "Profeta de Israel, filho de Amitai, de Gate-Héfer. Deus me mandou a Nínive, e eu fugi para o lado oposto. Passei três dias dentro de um grande peixe e depois vi a cidade inimiga se arrepender, mesmo sem querer.",
+      "lineage": "Filho de Amitai · Profeta de Israel"
+    },
+    "amitai": {
+      "id": "amitai",
+      "name": "Amitai",
+      "handle": "@amitai.gate",
+      "avatar": "assets/characters/amitai/avatar.jpg",
+      "sheetAsset": "assets/characters/amitai/sheet.jpg",
+      "status": "Pai do profeta Jonas · 2 Rs 14; Jn 1",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jn_01",
+      "bio": "Morador de Gate-Hefer, na Galileia, e pai do profeta Jonas.",
+      "lineage": "Pai do profeta Jonas · Gate-Hefer (2 Rs 14.25; Jn 1.1)"
+    }
+  },
+  "terms": {
+    "jonas1": {
+      "word": "Jonas, porém, preferiu fugir da presença do Senhor",
+      "characterId": "jonas",
+      "question": "Por que Jonas fugiu?",
+      "characterAnswer": "Porque Nínive era a capital dos inimigos do meu povo. Eu tinha medo de que Deus fosse bom com eles. Achei que podia fugir, mas o mar era dele também.",
+      "appNote": "Jonas, filho de Amitai, de Gate-Héfer, profetizou nos dias de Jeroboão (2 Rs 14.25). Jope é a atual Jafa; Társis costuma ser situada no extremo oeste do Mediterrâneo.",
+      "ref": "Jn 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jn_01",
+      "title": "A Fuga para Társis",
+      "ref": "Jn 1.1–17",
+      "state": "playable",
+      "description": "Deus manda Jonas pregar contra a grande cidade de Nínive. Jonas foge para o lado oposto: desce a Jope e embarca para Társis. O Senhor manda uma grande tempestade. Os marinheiros clamam aos seus deuses, enquanto Jonas dorme no porão. A sorte cai sobre ele, que confessa estar fugindo e pede para ser jogado ao mar. O mar se acalma, e um grande peixe engole Jonas.",
+      "avatars": [
+        "jonas"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jn_01": [
+      {
+        "id": "st-jn01-1",
+        "characterId": "jonas",
+        "time": "No Porto de Jope",
+        "image": "assets/media/jn_01/jn01_jonas_1_post.jpg",
+        "mediaHint": "Um navio sendo jogado por ondas enormes no meio da tempestade, com marinheiros lançando a carga ao mar e um homem sendo atirado nas águas.",
+        "ref": "Jn 1.1–17 · ONBV",
+        "caption": "Eu fugi de Deus e embarquei para Társis."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jn_01": [
+      {
+        "id": "post-jn01-jonas-1",
+        "type": "image",
+        "characterId": "jonas",
+        "time": "No Porto de Jope",
+        "ref": "Jn 1.1–17 · ONBV",
+        "badge": "Jonas 1 · Mar Mediterrâneo · A Tempestade",
+        "image": "assets/media/jn_01/jn01_jonas_1_post.jpg",
+        "mediaHint": "Um navio sendo jogado por ondas enormes no meio da tempestade, com marinheiros lançando a carga ao mar e um homem sendo atirado nas águas.",
+        "featuredCharacters": [
+          "jonas"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus me mandou para Nínive, e eu comprei passagem para o outro lado do mundo. Eu sabia que "
+          },
+          {
+            "type": "term",
+            "key": "jonas1",
+            "value": "Jonas, porém, preferiu fugir da presença do Senhor"
+          },
+          {
+            "type": "text",
+            "value": ", mas não deu certo."
+          }
+        ],
+        "verse": {
+          "id": "jn-01-1-17",
+          "ref": "Jonas 1.1–17",
+          "book": "jn",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JON.1.NVI"
+        },
+        "contextNote": "Enquanto o profeta foge, os marinheiros pagãos acabam temendo o Senhor e oferecendo sacrifícios (1.16).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jn01-1",
+      "eraId": "jn_01",
+      "seriesTitle": "Jonas · A Fuga e o Peixe",
+      "nextLabel": "Ir para Jn 2",
+      "nextReelId": "reel-jn02-1",
+      "characterId": "jonas",
+      "videoAsset": "assets/media/jn_01/videos/jn01_jonas_1_reel.mp4",
+      "posterAsset": "assets/media/jn_01/jn01_jonas_1_post.jpg",
+      "mediaHint": "Um navio sendo jogado por ondas enormes no meio da tempestade, com marinheiros lançando a carga ao mar e um homem sendo atirado nas águas.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu fugi para Társis, e Deus mandou uma tempestade atrás de mim.",
+      "subtitle": "“um grande peixe para engolir Jonas” — Jn 1.17",
+      "ref": "Jn 1.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "characters": {
+    "artaxerxes": {
+      "id": "artaxerxes",
+      "name": "Artaxerxes",
+      "handle": "@artaxerxes.persia",
+      "avatar": "assets/characters/artaxerxes/avatar.jpg",
+      "sheetAsset": "assets/characters/artaxerxes/sheet.jpg",
+      "status": "Rei da Pérsia",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "ed_04",
+      "bio": "Rei da Pérsia. Recebi cartas contra os judeus de Jerusalém e mandei parar a obra. Anos depois, dei ao escriba Esdras permissão, ouro e prata para levar a Lei do seu Deus a Jerusalém.",
+      "lineage": "Rei da Pérsia"
+    }
+  },
+  "terms": {
+    "obraParada": {
+      "word": "a obra do templo ficou parada",
+      "characterId": "zorobabel",
+      "question": "Por que vocês recusaram a ajuda dos vizinhos?",
+      "characterAnswer": "Porque eles adoravam o Senhor junto com os seus próprios deuses, desde que a Assíria os trouxe para cá. Construir juntos seria misturar a casa de Deus com a idolatria que nos levou ao exílio.",
+      "appNote": "Os capítulos 4.6–23 agrupam por tema cartas de épocas posteriores (Assuero e Artaxerxes) e estão escritos em aramaico, a língua oficial do império (Ed 4.7). A obra para até o segundo ano de Dario, cerca de 520 a.C. (4.24).",
+      "ref": "Ed 4.1–5, 24 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ed_04",
+      "title": "A Obra Parada",
+      "ref": "Ed 4.1–24",
+      "state": "playable",
+      "description": "Os inimigos de Judá pedem para ajudar na construção, mas Zorobabel e Jesua recusam. Então eles desanimam o povo, subornam oficiais e escrevem cartas de acusação aos reis da Pérsia. O rei Artaxerxes manda parar a reconstrução de Jerusalém, e a obra do templo fica parada até o segundo ano do rei Dario.",
+      "avatars": [
+        "zorobabel",
+        "jesua",
+        "artaxerxes"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ed_04": [
+      {
+        "id": "st-ed04-1",
+        "characterId": "zorobabel",
+        "time": "Canteiro de Obras · Anos de Oposição",
+        "image": "assets/media/ed_04/ed04_obra_parada_post.jpg",
+        "mediaHint": "Andaimes abandonados ao redor dos alicerces do templo em Jerusalém, com ferramentas largadas, enquanto oficiais persas leem uma carta oficial diante de trabalhadores desanimados.",
+        "ref": "Ed 4.1–24 · ONBV",
+        "caption": "Os vizinhos vieram: deixem-nos construir com vocês, porque também buscamos o seu Deus. Respondemos que não."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ed_04": [
+      {
+        "id": "post-ed04-obra-parada",
+        "type": "image",
+        "characterId": "zorobabel",
+        "time": "Canteiro de Obras · Anos de Oposição",
+        "ref": "Ed 4.1–24 · ONBV",
+        "badge": "Esdras 4 · Jerusalém · Cartas contra a Obra",
+        "image": "assets/media/ed_04/ed04_obra_parada_post.jpg",
+        "mediaHint": "Andaimes abandonados ao redor dos alicerces do templo em Jerusalém, com ferramentas largadas, enquanto oficiais persas leem uma carta oficial diante de trabalhadores desanimados.",
+        "featuredCharacters": [
+          "zorobabel",
+          "artaxerxes"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Recusamos a ajuda dos que adoravam o Senhor junto com outros deuses. Desde então, tentaram nos desanimar e amedrontar. Pagaram oficiais contra nós e escreveram cartas aos reis da Pérsia. Uma carta do rei "
+          },
+          {
+            "type": "mention",
+            "characterId": "artaxerxes",
+            "value": "@artaxerxes.persia"
+          },
+          {
+            "type": "text",
+            "value": " mandou parar tudo, e "
+          },
+          {
+            "type": "term",
+            "key": "obraParada",
+            "value": "a obra do templo ficou parada"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "ed-04-1-24",
+          "ref": "Esdras 4.1–24",
+          "book": "ed",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZR.4.NVI"
+        },
+        "contextNote": "A carta acusava Jerusalém de ser uma cidade rebelde que deixaria de pagar impostos ao rei (Ed 4.12–16).",
+        "comments": [
+          {
+            "characterId": "artaxerxes",
+            "role": "Rei da Pérsia",
+            "text": "Ordeno que esses homens parem a construção, e que essa cidade não seja reconstruída enquanto eu não mandar."
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ed04-1",
+      "eraId": "ed_04",
+      "seriesTitle": "Esdras · O Novo Templo",
+      "nextLabel": "Ir para Ed 5",
+      "nextReelId": "reel-ed05-1",
+      "characterId": "zorobabel",
+      "videoAsset": "assets/media/ed_04/videos/ed04_obra_parada_reel.mp4",
+      "posterAsset": "assets/media/ed_04/ed04_obra_parada_post.jpg",
+      "mediaHint": "Andaimes abandonados ao redor dos alicerces do templo em Jerusalém, com ferramentas largadas, enquanto oficiais persas leem uma carta oficial diante de trabalhadores desanimados.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Cartas e subornos pararam a nossa obra, e o templo ficou anos pela metade.",
+      "subtitle": "“a obra do templo de Deus em Jerusalém ficou parada” — Ed 4.24",
+      "ref": "Ed 4.1–24 · ONBV",
+      "comments": []
+    }
+  ]
+}

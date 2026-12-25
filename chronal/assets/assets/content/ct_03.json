@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "canticos3": {
+      "word": "busquei aquele a quem meu coração ama",
+      "characterId": "sulamita",
+      "question": "Por que ela procura o amado de noite pela cidade?",
+      "characterAnswer": "Porque a ausência dele me tirou o sono. Eu não consegui ficar parada esperando. Quem ama de verdade sai à procura.",
+      "appNote": "A liteira (3.7–10) era uma cadeira coberta carregada por homens. A coroa de 3.11, colocada pela mãe do rei, lembra Bate-Seba, mãe de Salomão.",
+      "ref": "Ct 3 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ct_03",
+      "title": "A Liteira de Salomão",
+      "ref": "Ct 3.1–11",
+      "state": "playable",
+      "description": "Certa noite, a moça procura o amado pela cidade e não o encontra. Os guardas passam, e logo depois ela o encontra e não o deixa ir. Então surge do deserto, como coluna de fumaça perfumada, a liteira do rei Salomão cercada por sessenta valentes. As moças de Sião saem para ver o rei com a coroa do dia do seu casamento.",
+      "avatars": [
+        "sulamita",
+        "salomao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ct_03": [
+      {
+        "id": "st-ct03-1",
+        "characterId": "sulamita",
+        "time": "Noite em Jerusalém",
+        "image": "assets/media/ct_03/ct03_canticos_3_post.jpg",
+        "mediaHint": "Uma jovem com uma lamparina pelas ruas escuras de Jerusalém; ao fundo, ao amanhecer, uma liteira dourada chega escoltada por soldados.",
+        "ref": "Ct 3.1–11 · ONBV",
+        "caption": "Eu procurei pela cidade aquele a quem o meu coração ama."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ct_03": [
+      {
+        "id": "post-ct03-canticos-3",
+        "type": "image",
+        "characterId": "sulamita",
+        "time": "Noite em Jerusalém",
+        "ref": "Ct 3.1–11 · ONBV",
+        "badge": "Cânticos 3 · Jerusalém · A Busca na Noite",
+        "image": "assets/media/ct_03/ct03_canticos_3_post.jpg",
+        "mediaHint": "Uma jovem com uma lamparina pelas ruas escuras de Jerusalém; ao fundo, ao amanhecer, uma liteira dourada chega escoltada por soldados.",
+        "featuredCharacters": [
+          "sulamita"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu saí pelas ruas e praças. "
+          },
+          {
+            "type": "term",
+            "key": "canticos3",
+            "value": "busquei aquele a quem meu coração ama"
+          },
+          {
+            "type": "text",
+            "value": ". Quando o encontrei, não o deixei mais ir embora. Saiam, moças de Sião, venham ver o rei no dia do seu casamento!"
+          }
+        ],
+        "verse": {
+          "id": "ct-03-1-11",
+          "ref": "Cânticos 3.1–11",
+          "book": "ct",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/SNG.3.NVI"
+        },
+        "contextNote": "O capítulo 3 é a única cena do casamento propriamente dito: o cortejo real chega para a festa.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ct03-1",
+      "eraId": "ct_03",
+      "seriesTitle": "Cânticos · O Dia do Casamento",
+      "nextLabel": "Ir para Ct 4",
+      "nextReelId": "reel-ct04-1",
+      "characterId": "sulamita",
+      "videoAsset": "assets/media/ct_03/videos/ct03_canticos_3_reel.mp4",
+      "posterAsset": "assets/media/ct_03/ct03_canticos_3_post.jpg",
+      "mediaHint": "Uma jovem com uma lamparina pelas ruas escuras de Jerusalém; ao fundo, ao amanhecer, uma liteira dourada chega escoltada por soldados.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Eu busquei aquele a quem o meu coração ama e o encontrei.",
+      "subtitle": "“busquei aquele a quem meu coração ama” — Ct 3.2",
+      "ref": "Ct 3.1–11 · ONBV",
+      "comments": []
+    }
+  ]
+}

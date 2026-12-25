@@ -1,0 +1,143 @@
+{
+  "characters": {
+    "andre": {
+      "id": "andre",
+      "name": "André, irmão de Simão Pedro",
+      "handle": "@andre.de.betsaida",
+      "avatar": "assets/characters/andre/avatar.jpg",
+      "sheetAsset": "assets/characters/andre/sheet.jpg",
+      "status": "Nós encontramos o Messias",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "joao_01",
+      "bio": "Pescador de Betsaida e discípulo de João Batista. Ouvi João chamar Jesus de Cordeiro de Deus, passei a tarde com ele e corri para buscar o meu irmão Simão.",
+      "lineage": "Irmão de Simão Pedro · Betsaida"
+    },
+    "filipe": {
+      "id": "filipe",
+      "name": "Filipe de Betsaida",
+      "handle": "@filipe.de.betsaida",
+      "avatar": "assets/characters/filipe/avatar.jpg",
+      "sheetAsset": "assets/characters/filipe/sheet.jpg",
+      "status": "Venha e veja",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "joao_01",
+      "bio": "Sou de Betsaida, a cidade de André e Pedro. Jesus me disse: siga-me. Fui logo chamar Natanael e, perto da Páscoa, fiz as contas de quanto pão seria preciso para a multidão.",
+      "lineage": "Betsaida da Galileia · Discípulo"
+    },
+    "natanael": {
+      "id": "natanael",
+      "name": "Natanael, de Caná da Galileia",
+      "handle": "@natanael.de.cana",
+      "avatar": "assets/characters/natanael/avatar.jpg",
+      "sheetAsset": "assets/characters/natanael/sheet.jpg",
+      "status": "Pode vir algo bom de Nazaré?",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "joao_01",
+      "bio": "Eu duvidei que algo bom pudesse vir de Nazaré. Jesus me viu debaixo da figueira antes de Filipe me chamar, e eu disse que ele é o Filho de Deus, o Rei de Israel.",
+      "lineage": "Caná da Galileia"
+    }
+  },
+  "terms": {
+    "joao1": {
+      "word": "Nós encontramos o Messias",
+      "characterId": "andre",
+      "question": "O que André fez primeiro?",
+      "characterAnswer": "Eu fui buscar o meu irmão. Eu não sabia explicar tudo, só sabia que tinha passado a tarde com ele. Levei Simão até Jesus, e Jesus lhe deu um nome novo.",
+      "appNote": "André e Filipe eram de Betsaida, a mesma cidade de Pedro (1.44). Cefas, em aramaico, e Pedro, em grego, querem dizer pedra (1.42).",
+      "ref": "Jo 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "joao_01",
+      "title": "Venham Ver",
+      "ref": "Jo 1.1–51",
+      "state": "playable",
+      "description": "No princípio era aquele que é a Palavra, e ele era Deus; a Palavra tornou-se um ser humano e morou entre nós. João Batista diz que não é o Cristo e aponta Jesus: aí está o Cordeiro de Deus. Dois discípulos de João seguem Jesus e passam a tarde com ele. André chama o irmão Simão, que recebe o nome de Cefas. Filipe chama Natanael, que duvida de Nazaré e acaba dizendo: o Senhor é o Filho de Deus.",
+      "avatars": [
+        "andre",
+        "jesus",
+        "joao_batista",
+        "pedro",
+        "filipe",
+        "natanael"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "joao_01": [
+      {
+        "id": "st-joao01-1",
+        "characterId": "andre",
+        "time": "Do Outro Lado do Jordão",
+        "image": "assets/media/joao_01/joao01_joao_1_post.jpg",
+        "mediaHint": "Dois homens jovens seguindo à distância um homem que caminha pela margem do Jordão ao fim da tarde, enquanto um pregador aponta para ele.",
+        "ref": "Jo 1.1–51 · ONBV",
+        "caption": "Eu passei a tarde com ele."
+      }
+    ]
+  },
+  "postsByEra": {
+    "joao_01": [
+      {
+        "id": "post-joao01-joao-1",
+        "type": "image",
+        "characterId": "andre",
+        "time": "Do Outro Lado do Jordão",
+        "ref": "Jo 1.1–51 · ONBV",
+        "badge": "João 1 · Betânia além do Jordão · O Cordeiro",
+        "image": "assets/media/joao_01/joao01_joao_1_post.jpg",
+        "mediaHint": "Dois homens jovens seguindo à distância um homem que caminha pela margem do Jordão ao fim da tarde, enquanto um pregador aponta para ele.",
+        "featuredCharacters": [
+          "andre"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu era discípulo de João Batista. Ele apontou para Jesus, e eu fui atrás. Naquela noite, procurei o meu irmão e disse: "
+          },
+          {
+            "type": "term",
+            "key": "joao1",
+            "value": "Nós encontramos o Messias"
+          }
+        ],
+        "verse": {
+          "id": "joao-01-1-51",
+          "ref": "João 1.1–51",
+          "book": "joao",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 51,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JHN.1.NVI"
+        },
+        "contextNote": "O relato começa antes da criação: a Palavra estava com Deus e era Deus (1.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-joao01-1",
+      "eraId": "joao_01",
+      "seriesTitle": "João · Os Primeiros Sinais",
+      "nextLabel": "Ir para Jo 2",
+      "nextReelId": "reel-joao02-1",
+      "characterId": "andre",
+      "videoAsset": "assets/media/joao_01/videos/joao01_joao_1_reel.mp4",
+      "posterAsset": "assets/media/joao_01/joao01_joao_1_post.jpg",
+      "mediaHint": "Dois homens jovens seguindo à distância um homem que caminha pela margem do Jordão ao fim da tarde, enquanto um pregador aponta para ele.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu ouvi João dizer: Aí está o Cordeiro de Deus que tira o pecado do mundo!",
+      "subtitle": "“Aquele que é a Palavra tornou-se um ser humano e morou aqui na terra entre nós” — Jo 1.14",
+      "ref": "Jo 1.1–51 · ONBV",
+      "comments": []
+    }
+  ]
+}

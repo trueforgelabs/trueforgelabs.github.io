@@ -1,0 +1,154 @@
+{
+  "characters": {
+    "eude": {
+      "id": "eude",
+      "name": "Eúde",
+      "handle": "@eude.benjamita",
+      "avatar": "assets/characters/eude/avatar.jpg",
+      "sheetAsset": "assets/characters/eude/sheet.jpg",
+      "status": "Libertador canhoto de Benjamim",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_03",
+      "bio": "Benjamita canhoto, filho de Gera, levei o tributo de Israel ao palácio de Eglom em Moabe com um punhal escondido na coxa direita — e voltei tocando a trombeta da liberdade nas montanhas de Efraim.",
+      "lineage": "Tribo de Benjamim · Filho de Gera"
+    },
+    "gera": {
+      "id": "gera",
+      "name": "Gera",
+      "handle": "@gera.benjamim",
+      "avatar": "assets/characters/gera/avatar.jpg",
+      "sheetAsset": "assets/characters/gera/sheet.jpg",
+      "status": "Pai de Eúde · Jz 3",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "jz_03",
+      "bio": "Homem da tribo de Benjamim e pai de Eúde, o juiz canhoto que libertou Israel do rei Eglom de Moabe.",
+      "lineage": "Pai de Eúde · Tribo de Benjamim (Jz 3.15)"
+    }
+  },
+  "terms": {
+    "canhoto": {
+      "word": "canhoto",
+      "characterId": "eude",
+      "question": "Por que ser canhoto fez diferença na sua missão?",
+      "characterAnswer": "Mandei fazer um punhal de dois gumes, de uns quarenta e cinco centímetros, e o prendi na coxa direita, debaixo da roupa. Os guardas procuravam armas do lado esquerdo, onde a maioria carrega. Deus usou justamente o que me fazia diferente.",
+      "appNote": "O nome 'Benjamim' significa 'filho da mão direita' — a ironia de um benjamita canhoto é destacada no próprio texto (Jz 3.15; cf. Jz 20.16).",
+      "ref": "Jz 3.15–16 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jz_03",
+      "title": "Otoniel, Eúde e Sangar",
+      "ref": "Jz 3.1–31",
+      "state": "playable",
+      "description": "Os povos que ficaram em Canaã testam Israel. O Espírito do Senhor vem sobre Otoniel contra Cusã-Risataim; depois, o canhoto Eúde leva o tributo a Eglom, rei de Moabe, e o mata com um punhal escondido; Sangar derrota seiscentos filisteus com um ferrão de bois.",
+      "avatars": [
+        "otniel",
+        "eude",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jz_03": [
+      {
+        "id": "st-jz03-1",
+        "characterId": "eude",
+        "time": "Palácio de Eglom · Perto de Jericó",
+        "image": "assets/media/jz_03/jz03_eude_eglom_post.jpg",
+        "mediaHint": "Eúde, jovem benjamita canhoto, saindo discretamente por uma galeria do palácio de verão de Eglom, com as portas trancadas atrás de si e as colinas de Efraim ao longe.",
+        "ref": "Jz 3.1–31 · ONBV",
+        "caption": "Fui escolhido para levar o tributo ao rei Eglom. Ninguém revistou a minha coxa direita — afinal, quem espera um homem canhoto? Disse a ele: 'Tenho uma mensagem de Deus para o senhor'."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jz_03": [
+      {
+        "id": "post-jz03-eude-eglom",
+        "type": "image",
+        "characterId": "eude",
+        "time": "Palácio de Eglom · Perto de Jericó",
+        "ref": "Jz 3.1–31 · ONBV",
+        "badge": "Juízes 3 · Libertadores · O Punhal de Eúde",
+        "image": "assets/media/jz_03/jz03_eude_eglom_post.jpg",
+        "mediaHint": "Eúde, jovem benjamita canhoto, saindo discretamente por uma galeria do palácio de verão de Eglom, com as portas trancadas atrás de si e as colinas de Efraim ao longe.",
+        "featuredCharacters": [
+          "eude",
+          "otniel"
+        ],
+        "likes": 811,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Dezoito anos pagando tributo a Moabe! Quando clamamos, o Senhor me levantou — eu, um benjamita "
+          },
+          {
+            "type": "term",
+            "key": "canhoto",
+            "value": "canhoto"
+          },
+          {
+            "type": "text",
+            "value": ". Entreguei o tributo, voltei sozinho ao rei e saí pelas portas trancadas. Toquei a trombeta nas montanhas de Efraim e a terra descansou oitenta anos. Antes de mim, "
+          },
+          {
+            "type": "mention",
+            "characterId": "otniel",
+            "value": "@otniel.quenez"
+          },
+          {
+            "type": "text",
+            "value": " já tinha mostrado o caminho."
+          }
+        ],
+        "verse": {
+          "id": "jz-03-1-31",
+          "ref": "Juízes 3.1–31",
+          "book": "jz",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.3.NVI"
+        },
+        "contextNote": "Jz 3 apresenta os três primeiros juízes: Otoniel (o juiz-modelo, de Judá), Eúde (Benjamim, contra Moabe) e Sangar (contra os filisteus), cada um seguindo o ciclo de opressão e livramento.",
+        "comments": [
+          {
+            "characterId": "otniel",
+            "role": "Primeiro juiz de Israel",
+            "text": "O Espírito do Senhor me deu vitória sobre Cusã-Risataim e quarenta anos de paz. Que bom ver você erguer a trombeta, Eúde!",
+            "replies": [
+              {
+                "characterId": "eude",
+                "role": "Libertador de Benjamim",
+                "text": "Aprendi com a sua coragem! Não foi a minha mão esquerda que venceu — foi o Senhor que entregou Moabe."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jz03-1",
+      "eraId": "jz_03",
+      "seriesTitle": "Tempo dos Juízes · Os Primeiros Libertadores",
+      "nextLabel": "Ir para Jz 4",
+      "nextReelId": "reel-jz04-1",
+      "characterId": "eude",
+      "videoAsset": "assets/media/jz_03/videos/jz03_eude_eglom_reel.mp4",
+      "posterAsset": "assets/media/jz_03/jz03_eude_eglom_post.jpg",
+      "mediaHint": "Eúde, jovem benjamita canhoto, saindo discretamente por uma galeria do palácio de verão de Eglom, com as portas trancadas atrás de si e as colinas de Efraim ao longe.",
+      "durationLabel": "0:33",
+      "likes": 813,
+      "caption": "Um punhal escondido, portas trancadas e a minha trombeta nas montanhas: o Senhor nos libertou de Moabe.",
+      "subtitle": "“O Espírito do Senhor controlou completamente Otoniel” — Jz 3.10",
+      "ref": "Jz 3.1–31 · ONBV",
+      "comments": []
+    }
+  ]
+}

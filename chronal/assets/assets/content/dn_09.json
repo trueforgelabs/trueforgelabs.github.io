@@ -1,0 +1,105 @@
+{
+  "characters": {},
+  "terms": {
+    "daniel9": {
+      "word": "Ó meu Deus, incline os seus ouvidos para mim e ouça a minha oração",
+      "characterId": "daniel",
+      "question": "Por que Daniel confessou pecados que não eram dele?",
+      "characterAnswer": "Porque eu fazia parte do meu povo. Eu disse nós pecamos, não eles pecaram. Quem intercede se coloca junto dos culpados diante de Deus.",
+      "appNote": "Jr 25.11–12 e 29.10 falam dos setenta anos. Ne 1 e Ed 9 trazem orações de confissão parecidas. As setenta semanas (9.24–27) são uma das profecias mais discutidas da Bíblia.",
+      "ref": "Dn 9 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "dn_09",
+      "title": "Setenta Semanas",
+      "ref": "Dn 9.1–27",
+      "state": "playable",
+      "description": "No primeiro ano de Dario, Daniel lê em Jeremias que o exílio duraria setenta anos. Ele ora com jejum e cinza, confessando os pecados do povo: não pedimos por causa da nossa justiça, mas pela tua grande misericórdia. Enquanto ora, Gabriel chega na hora do sacrifício da tarde e anuncia setenta semanas até o Ungido e o fim do pecado.",
+      "avatars": [
+        "daniel",
+        "gabriel",
+        "jeremias",
+        "dario_medo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "dn_09": [
+      {
+        "id": "st-dn09-1",
+        "characterId": "daniel",
+        "time": "Uma Oração com Cinzas",
+        "image": "assets/media/dn_09/dn09_daniel_9_post.jpg",
+        "mediaHint": "Daniel ajoelhado com cinzas na cabeça diante de um rolo de Jeremias aberto, enquanto Gabriel chega voando pela janela ao entardecer.",
+        "ref": "Dn 9.1–27 · ONBV",
+        "caption": "Eu li Jeremias e entendi que os setenta anos estavam acabando."
+      }
+    ]
+  },
+  "postsByEra": {
+    "dn_09": [
+      {
+        "id": "post-dn09-daniel-9",
+        "type": "image",
+        "characterId": "daniel",
+        "time": "Uma Oração com Cinzas",
+        "ref": "Dn 9.1–27 · ONBV",
+        "badge": "Daniel 9 · Babilônia · Pela Tua Misericórdia",
+        "image": "assets/media/dn_09/dn09_daniel_9_post.jpg",
+        "mediaHint": "Daniel ajoelhado com cinzas na cabeça diante de um rolo de Jeremias aberto, enquanto Gabriel chega voando pela janela ao entardecer.",
+        "featuredCharacters": [
+          "daniel"
+        ],
+        "likes": 1033,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu li em Jeremias sobre os setenta anos e orei de joelhos. Eu disse a Deus: "
+          },
+          {
+            "type": "term",
+            "key": "daniel9",
+            "value": "Ó meu Deus, incline os seus ouvidos para mim e ouça a minha oração"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "dn-09-1-27",
+          "ref": "Daniel 9.1–27",
+          "book": "dn",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DAN.9.NVI"
+        },
+        "contextNote": "O primeiro ano de Dario (9.1) foi por volta de 539 a.C., pouco antes do decreto de Ciro (Ed 1.1).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-dn09-1",
+      "eraId": "dn_09",
+      "seriesTitle": "Daniel · As Visões dos Reinos",
+      "nextLabel": "Ir para Dn 10",
+      "nextReelId": "reel-dn10-1",
+      "characterId": "daniel",
+      "videoAsset": "assets/media/dn_09/videos/dn09_daniel_9_reel.mp4",
+      "posterAsset": "assets/media/dn_09/dn09_daniel_9_post.jpg",
+      "mediaHint": "Daniel ajoelhado com cinzas na cabeça diante de um rolo de Jeremias aberto, enquanto Gabriel chega voando pela janela ao entardecer.",
+      "durationLabel": "0:31",
+      "likes": 1059,
+      "caption": "Eu orei: incline os ouvidos, meu Deus, e ouça a minha oração.",
+      "subtitle": "“Ó meu Deus, incline os seus ouvidos para mim e ouça a minha oração” — Dn 9.18",
+      "ref": "Dn 9.1–27 · ONBV",
+      "comments": []
+    }
+  ]
+}

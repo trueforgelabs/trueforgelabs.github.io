@@ -1,0 +1,159 @@
+{
+  "characters": {
+    "abigail": {
+      "id": "abigail",
+      "name": "Abigail",
+      "handle": "@abigail.carmelo",
+      "avatar": "assets/characters/abigail/avatar.jpg",
+      "sheetAsset": "assets/characters/abigail/sheet.jpg",
+      "status": "Sabedoria que impediu um massacre",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "1sm_25",
+      "bio": "Mulher sensata e bonita, casada com Nabal em Carmelo. Quando meu marido insultou os homens de Davi, corri com pães, vinho e figos e me ajoelhei no caminho para impedir derramamento de sangue.",
+      "lineage": "Carmelo de Judá · Mulher de Nabal"
+    },
+    "nabal": {
+      "id": "nabal",
+      "name": "Nabal",
+      "handle": "@nabal.carmelo",
+      "avatar": "assets/characters/nabal/avatar.jpg",
+      "sheetAsset": "assets/characters/nabal/sheet.jpg",
+      "status": "Rico, grosseiro e sem juízo",
+      "statusType": "crisis",
+      "lifecycle": "present",
+      "era": "1sm_25",
+      "bio": "Fazendeiro muito rico de Maom, com três mil ovelhas em Carmelo. Quem é esse Davi? Não dou meu pão e minha carne a quem eu não conheço!",
+      "lineage": "Família de Calebe · Maom"
+    }
+  },
+  "terms": {
+    "benditaPrudencia": {
+      "word": "Bendita seja a sua prudência!",
+      "characterId": "abigail",
+      "question": "De onde veio a coragem de enfrentar quatrocentos homens armados?",
+      "characterAnswer": "Eu sabia que Davi lutava as batalhas do Senhor e que um dia seria rei. Lembrei a ele que não precisaria carregar na consciência uma vingança feita com as próprias mãos. A sabedoria às vezes chega montada num jumento, carregada de pão.",
+      "appNote": "Nabal significa 'tolo' (1 Sm 25.25). Abigail é a primeira pessoa no texto a anunciar diretamente a Davi uma 'casa duradoura' (v. 28), antecipando a promessa de 2 Sm 7.",
+      "ref": "1 Sm 25.32–33 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "1sm_25",
+      "title": "A Sabedoria de Abigail",
+      "ref": "1 Sm 25.1–44",
+      "state": "playable",
+      "description": "Samuel morre e é sepultado em Ramá. No Carmelo, o rico Nabal insulta os mensageiros de Davi, que sai com quatrocentos homens para se vingar. Abigail, mulher de Nabal, intercepta Davi com presentes e palavras sábias. Dez dias depois Nabal morre, e Davi toma Abigail como esposa.",
+      "avatars": [
+        "abigail",
+        "nabal",
+        "davi",
+        "samuel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "1sm_25": [
+      {
+        "id": "st-1sm25-1",
+        "characterId": "abigail",
+        "time": "Encosta do Carmelo · Caminho de Davi",
+        "image": "assets/media/1sm_25/1sm25_abigail_nabal_post.jpg",
+        "mediaHint": "Abigail ajoelhada no caminho da montanha diante de Davi e seus homens armados, com jumentos carregados de pães, odres de vinho, passas e figos atrás dela.",
+        "ref": "1 Sm 25.1–44 · ONBV",
+        "caption": "Um dos servos correu para me contar: Davi protegeu nossos pastores no deserto, e Nabal o insultou! Não contei nada ao meu marido e carreguei os jumentos."
+      }
+    ]
+  },
+  "postsByEra": {
+    "1sm_25": [
+      {
+        "id": "post-1sm25-abigail-nabal",
+        "type": "image",
+        "characterId": "abigail",
+        "time": "Encosta do Carmelo · Caminho de Davi",
+        "ref": "1 Sm 25.1–44 · ONBV",
+        "badge": "1 Samuel 25 · Carmelo · Bendita a Sua Prudência",
+        "image": "assets/media/1sm_25/1sm25_abigail_nabal_post.jpg",
+        "mediaHint": "Abigail ajoelhada no caminho da montanha diante de Davi e seus homens armados, com jumentos carregados de pães, odres de vinho, passas e figos atrás dela.",
+        "featuredCharacters": [
+          "abigail",
+          "davi",
+          "nabal"
+        ],
+        "likes": 1025,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Desci a montanha e me prostrei diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": ": meu senhor, não dê atenção a esse homem sem juízo; "
+          },
+          {
+            "type": "mention",
+            "characterId": "nabal",
+            "value": "@nabal.carmelo"
+          },
+          {
+            "type": "text",
+            "value": " faz jus ao nome. Pedi que ele não manchasse as mãos com sangue inocente. Ele respondeu: "
+          },
+          {
+            "type": "term",
+            "key": "benditaPrudencia",
+            "value": "Bendita seja a sua prudência!"
+          }
+        ],
+        "verse": {
+          "id": "1sm-25-1-44",
+          "ref": "1 Samuel 25.1–44",
+          "book": "1sm",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 44,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.25.NVI"
+        },
+        "contextNote": "O capítulo abre com a morte de Samuel (1 Sm 25.1), deixando Davi sem o profeta que o ungiu. Deus, porém, envia sabedoria por meio de uma mulher.",
+        "comments": [
+          {
+            "characterId": "nabal",
+            "role": "Fazendeiro de Maom",
+            "text": "Quem é Davi? Quem é esse filho de Jessé? Hoje em dia há muitos escravos fugindo dos seus senhores!"
+          },
+          {
+            "characterId": "davi",
+            "role": "Líder dos quatrocentos",
+            "text": "Bendito seja o Senhor, o Deus de Israel, que hoje enviou você ao meu encontro!"
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-1sm25-1",
+      "eraId": "1sm_25",
+      "seriesTitle": "1 Samuel · Davi Fugitivo",
+      "nextLabel": "Ir para 1 Sm 26",
+      "nextReelId": "reel-1sm26-1",
+      "characterId": "abigail",
+      "videoAsset": "assets/media/1sm_25/videos/1sm25_abigail_nabal_reel.mp4",
+      "posterAsset": "assets/media/1sm_25/1sm25_abigail_nabal_post.jpg",
+      "mediaHint": "Abigail ajoelhada no caminho da montanha diante de Davi e seus homens armados, com jumentos carregados de pães, odres de vinho, passas e figos atrás dela.",
+      "durationLabel": "0:31",
+      "likes": 1115,
+      "caption": "Desci a montanha com pão e vinho para impedir um massacre.",
+      "subtitle": "“Bendito seja o Senhor, o Deus de Israel, que hoje enviou você ao meu encontro!” — 1 Sm 25.32",
+      "ref": "1 Sm 25.1–44 · ONBV",
+      "comments": []
+    }
+  ]
+}

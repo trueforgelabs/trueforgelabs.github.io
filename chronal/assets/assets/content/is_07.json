@@ -1,0 +1,117 @@
+{
+  "characters": {
+    "acaz": {
+      "id": "acaz",
+      "name": "Acaz",
+      "handle": "@rei.acaz",
+      "avatar": "assets/characters/acaz/avatar.jpg",
+      "sheetAsset": "assets/characters/acaz/sheet.jpg",
+      "status": "Eu não vou pedir sinal nenhum",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "is_07",
+      "bio": "Rei de Judá, filho de Jotão e neto de Uzias. Quando Rezim e Peca vieram contra Jerusalém, o meu coração tremeu como as árvores ao vento. O profeta Isaías me ofereceu um sinal, mas eu preferi confiar na Assíria.",
+      "lineage": "Filho de Jotão · Rei de Judá"
+    }
+  },
+  "terms": {
+    "isaias7": {
+      "word": "Uma virgem ficará grávida e dará à luz um filho e o chamará de Emanuel",
+      "characterId": "acaz",
+      "question": "Por que o rei recusou o sinal?",
+      "characterAnswer": "Porque eu já tinha decidido confiar na Assíria, não em Deus. A minha recusa parecia piedade, mas era incredulidade. O sinal veio mesmo assim.",
+      "appNote": "Mt 1.22–23 aplica 7.14 ao nascimento de Jesus: Emanuel significa Deus conosco. 2 Rs 16.7–9 conta que Acaz pediu ajuda a Tiglate-Pileser, rei da Assíria.",
+      "ref": "Is 7 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "is_07",
+      "title": "O Sinal de Emanuel",
+      "ref": "Is 7.1–25",
+      "state": "playable",
+      "description": "Rezim, da Síria, e Peca, de Israel, se aliam contra Jerusalém, e o coração do rei Acaz treme. Isaías vai ao encontro dele com o filho Sear-Jasube e diz: fique calmo, não tenha medo. Deus oferece um sinal, e Acaz recusa. Então o Senhor mesmo dá o sinal: a virgem dará à luz um filho, Emanuel.",
+      "avatars": [
+        "acaz",
+        "isaias"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "is_07": [
+      {
+        "id": "st-is07-1",
+        "characterId": "acaz",
+        "time": "No Aqueduto do Açude Superior",
+        "image": "assets/media/is_07/is07_isaias_7_post.jpg",
+        "mediaHint": "O rei Acaz inspecionando o aqueduto de Jerusalém, nervoso, enquanto Isaías e um menino se aproximam pela estrada.",
+        "ref": "Is 7.1–25 · ONBV",
+        "caption": "Eu tremi quando soube que a Síria e Israel vinham contra mim."
+      }
+    ]
+  },
+  "postsByEra": {
+    "is_07": [
+      {
+        "id": "post-is07-isaias-7",
+        "type": "image",
+        "characterId": "acaz",
+        "time": "No Aqueduto do Açude Superior",
+        "ref": "Is 7.1–25 · ONBV",
+        "badge": "Isaías 7 · Jerusalém · Um Rei com Medo",
+        "image": "assets/media/is_07/is07_isaias_7_post.jpg",
+        "mediaHint": "O rei Acaz inspecionando o aqueduto de Jerusalém, nervoso, enquanto Isaías e um menino se aproximam pela estrada.",
+        "featuredCharacters": [
+          "acaz"
+        ],
+        "likes": 959,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu estava vendo a água da cidade quando o profeta veio. Ele me mandou pedir um sinal, e eu recusei: não vou tentar o Senhor. Então ele disse: "
+          },
+          {
+            "type": "term",
+            "key": "isaias7",
+            "value": "Uma virgem ficará grávida e dará à luz um filho e o chamará de Emanuel"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "is-07-1-25",
+          "ref": "Isaías 7.1–25",
+          "book": "is",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ISA.7.NVI"
+        },
+        "contextNote": "Sear-Jasube, o nome do filho de Isaías, significa um remanescente voltará.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-is07-1",
+      "eraId": "is_07",
+      "seriesTitle": "Isaías · A Visão sobre Judá",
+      "nextLabel": "Ir para Is 8",
+      "nextReelId": "reel-is08-1",
+      "characterId": "acaz",
+      "videoAsset": "assets/media/is_07/videos/is07_isaias_7_reel.mp4",
+      "posterAsset": "assets/media/is_07/is07_isaias_7_post.jpg",
+      "mediaHint": "O rei Acaz inspecionando o aqueduto de Jerusalém, nervoso, enquanto Isaías e um menino se aproximam pela estrada.",
+      "durationLabel": "0:37",
+      "likes": 977,
+      "caption": "Eu ouvi o profeta: uma virgem dará à luz um filho, Emanuel.",
+      "subtitle": "“Uma virgem ficará grávida e dará à luz um filho e o chamará de Emanuel” — Is 7.14",
+      "ref": "Is 7.1–25 · ONBV",
+      "comments": []
+    }
+  ]
+}

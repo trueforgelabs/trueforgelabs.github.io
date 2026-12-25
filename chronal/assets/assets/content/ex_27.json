@@ -1,0 +1,153 @@
+{
+  "characters": {},
+  "terms": {
+    "altarDeBronze": {
+      "word": "Altar de Bronze no Átrio",
+      "characterId": "moises",
+      "question": "Por que o Altar de Bronze ficava logo na entrada do Átrio, antes de entrar na tenda?",
+      "characterAnswer": "Porque todo o santuário segue uma jornada de aproximação a Deus: antes de entrar no Lugar Santo de ouro, o adorador encontra o grande Altar de Bronze no pátio aberto — lembrando que perdão, entrega e reconciliação abrem a porta para a comunhão com Deus!",
+      "appNote": "Repare na progressão dos metais conforme se aproxima da Arca: bronze no Átrio externo (altar e bases), prata nas bases das tábuas e ouro puro no interior do Lugar Santo e Santíssimo!",
+      "ref": "Êx 27.1–19 · ONBV"
+    },
+    "lampadaContinua": {
+      "word": "azeite puro de oliveira para a lâmpada arder continuamente",
+      "characterId": "arao",
+      "question": "Qual o significado da lâmpada mantida acesa da tarde até a manhã sem nunca se apagar?",
+      "characterAnswer": "Era o nosso dever sagrado diário manter o azeite puro queimando no Candelabro durante toda a noite diante do Véu — testemunho visível de que a luz e o cuidado do Senhor nunca dormem sobre o acampamento de Israel!",
+      "appNote": "O azeite era obtido de azeitonas batidas puras (não prensadas grosseiramente), produzindo chama limpa e quase sem fumaça dentro da tenda fechada.",
+      "ref": "Êx 27.20–21 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ex_27",
+      "title": "O Altar de Bronze, o Átrio e a Chama Contínua",
+      "ref": "Êx 27.1–21",
+      "state": "playable",
+      "description": "O pátio aberto ao redor do Tabernáculo ganha forma: o grande Altar de Bronze portátil, as cortinas brancas do Átrio e o azeite puro para manter a luz sempre acesa.",
+      "avatars": [
+        "moises",
+        "arao",
+        "criacao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ex_27": [
+      {
+        "id": "st-ex27-1",
+        "characterId": "moises",
+        "time": "Sinai · O Pátio Aberto",
+        "image": "assets/media/ex_27/ex27_atrio_altar_post.jpg",
+        "mediaHint": "Vista panorâmica luminosa do Átrio do Tabernáculo cercado por cortinas brancas de linho retorcido sobre colunas de bronze, com o grande Altar de Bronze quadrado com chifres nos quatro cantos em destaque diante da Tenda Sagrada.",
+        "ref": "Êx 27.1–21 · ONBV",
+        "caption": "Uma única porta larga a leste em azul, púrpura e escarlate conduz ao Átrio branco, ao Altar de Bronze e à luz contínua mantida por Arão e seus filhos!"
+      }
+    ]
+  },
+  "postsByEra": {
+    "ex_27": [
+      {
+        "id": "post-ex27-altar-atrio",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Uma porta larga a leste",
+        "ref": "Êx 27.1–19 · ONBV",
+        "badge": "Êxodo 27 · Parte 1/2 · O Altar e o Átrio",
+        "image": "assets/media/ex_27/ex27_atrio_altar_post.jpg",
+        "mediaHint": "Diagrama ilustrado luminoso do pátio retangular do Tabernáculo: cortinas alvas de linho, porta ampla de entrada no lado leste em cores reais e o Altar de Bronze com grelha e varas de transporte.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 612,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Diante da Tenda Sagrada ergue-se o "
+          },
+          {
+            "type": "term",
+            "key": "altarDeBronze",
+            "value": "Altar de Bronze no Átrio"
+          },
+          {
+            "type": "text",
+            "value": " — quadrado, com chifres nos quatro cantos, grelha de bronze e varas de transporte — cercado por um amplo pátio de cortinas brancas de linho fino com uma única entrada ampla e acolhedora voltada para o nascente!"
+          }
+        ],
+        "verse": {
+          "id": "ex-27-1-19",
+          "ref": "Êxodo 27.1–19",
+          "book": "ex",
+          "chapter": 27,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.27.NVI"
+        },
+        "contextNote": "O Átrio media cerca de 45 metros por 22 metros, com uma entrada larga de 9 metros no lado leste — convidativa e acessível a todo israelita que trouxesse sua oferta.",
+        "comments": []
+      },
+      {
+        "id": "post-ex27-azeite-chama-continua",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Lugar Santo · Luz que não se apaga",
+        "ref": "Êx 27.20–21 · ONBV",
+        "badge": "Êxodo 27 · Parte 2/2 · A Lâmpada Contínua",
+        "image": "assets/media/ex_27/ex27_azeite_lampada_post.jpg",
+        "mediaHint": "Arão (aparência canônica) abastecendo suavemente com azeite puro de oliveira as sete lâmpadas brilhantes do Candelabro de ouro dentro do Lugar Santo ao cair da tarde.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 740,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O povo inteiro traz o "
+          },
+          {
+            "type": "term",
+            "key": "lampadaContinua",
+            "value": "azeite puro de oliveira para a lâmpada arder continuamente"
+          },
+          {
+            "type": "text",
+            "value": ", e cabe a mim e aos meus filhos cuidar da chama desde a tarde até a manhã diante do Senhor — um símbolo contínuo de adoração em todas as gerações!"
+          }
+        ],
+        "verse": {
+          "id": "ex-27-20-21",
+          "ref": "Êxodo 27.20–21",
+          "book": "ex",
+          "chapter": 27,
+          "fromVerse": 20,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EXO.27.NVI"
+        },
+        "contextNote": "A menção a Arão e seus filhos no v. 21 introduz naturalmente o tema do capítulo seguinte (Êx 28): a vocação e as vestes esplêndidas do sacerdócio!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ex27-1",
+      "eraId": "ex_27",
+      "seriesTitle": "O Átrio e a Luz Contínua · Portas Abertas a Leste",
+      "nextLabel": "Repetir cena",
+      "nextReelId": "reel-ex27-1",
+      "characterId": "arao",
+      "videoAsset": "assets/media/ex_27/videos/ex27_azeite_lampada.mp4",
+      "posterAsset": "assets/media/ex_27/ex27_azeite_lampada_post.jpg",
+      "mediaHint": "Vídeo animado: chama serena e limpa das sete lâmpadas alimentadas com azeite puro iluminando o interior dourado da Tenda Sagrada do entardecer ao amanhecer.",
+      "durationLabel": "0:12",
+      "likes": 680,
+      "caption": "No pátio aberto o Altar de Bronze acolhe o povo; no interior, o azeite puro mantém acesa a luz diante do Senhor.",
+      "subtitle": "“Para que a lâmpada arda continuamente diante do Senhor.” — Êx 27.20",
+      "ref": "Êx 27.1–21 · ONBV",
+      "comments": []
+    }
+  ]
+}

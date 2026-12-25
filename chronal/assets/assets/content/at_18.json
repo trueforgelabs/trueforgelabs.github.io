@@ -1,0 +1,145 @@
+{
+  "characters": {
+    "priscila": {
+      "id": "priscila",
+      "name": "Priscila",
+      "handle": "@priscila.tendas",
+      "avatar": "assets/characters/priscila/avatar.jpg",
+      "sheetAsset": "assets/characters/priscila/sheet.jpg",
+      "status": "Costurando tendas",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_18",
+      "bio": "Judia, esposa de Áqüila. Fomos expulsos de Roma pela ordem de Cláudio e recomeçamos em Corinto, fazendo tendas com Paulo. Em Éfeso, recebemos Apolo em casa e explicamos melhor o caminho de Deus.",
+      "lineage": "Esposa de Áqüila · Fabricante de tendas"
+    },
+    "aquila": {
+      "id": "aquila",
+      "name": "Áqüila",
+      "handle": "@aquila.do.ponto",
+      "avatar": "assets/characters/aquila/avatar.jpg",
+      "sheetAsset": "assets/characters/aquila/sheet.jpg",
+      "status": "Fabricante de tendas",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_18",
+      "bio": "Judeu natural do Ponto, marido de Priscila. Depois de sair de Roma, abrimos uma oficina de tendas em Corinto, onde Paulo morou e trabalhou conosco.",
+      "lineage": "Natural do Ponto · Marido de Priscila"
+    },
+    "apolo": {
+      "id": "apolo",
+      "name": "Apolo de Alexandria",
+      "handle": "@apolo.de.alexandria",
+      "avatar": "assets/characters/apolo/avatar.jpg",
+      "sheetAsset": "assets/characters/apolo/sheet.jpg",
+      "status": "Mostrando que Jesus é o Cristo",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "at_18",
+      "bio": "Judeu nascido em Alexandria, pregador eloquente. Eu ensinava corretamente sobre Jesus, mas só conhecia o batismo de João, até que Priscila e Áqüila me explicaram melhor. Em Corinto, mostrei pelas Escrituras que Jesus é o Cristo.",
+      "lineage": "Alexandria · Pregador"
+    }
+  },
+  "terms": {
+    "atos18": {
+      "word": "pois eram fabricantes de tendas, como ele",
+      "characterId": "priscila",
+      "question": "O que faltava a Apolo?",
+      "characterAnswer": "Ele falava com entusiasmo e ensinava corretamente sobre Jesus, mas só conhecia o batismo de João. Eu e Áqüila não o corrigimos em público: nós o convidamos para a nossa casa e explicamos o caminho de Deus com mais detalhes.",
+      "appNote": "A ordem de Cláudio expulsou os judeus de Roma (18.2). Gálio era governador da Acaia (18.12).",
+      "ref": "At 18 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "at_18",
+      "title": "Fabricantes de Tendas",
+      "ref": "At 18.1–28",
+      "state": "playable",
+      "description": "Em Corinto, Paulo encontra Áqüila e Priscila, judeus expulsos de Roma por ordem de Cláudio, e trabalha com eles fazendo tendas. Rejeitado na sinagoga, ele se volta para os gentios. Numa visão, o Senhor diz: não tenha medo; fale. Paulo fica um ano e meio, e o governador Gálio se recusa a julgá-lo. Em Éfeso, Priscila e Áqüila ouvem Apolo, pregador entusiasmado que só conhecia o batismo de João, e lhe explicam com mais detalhes o caminho de Deus.",
+      "avatars": [
+        "priscila",
+        "aquila",
+        "paulo",
+        "apolo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "at_18": [
+      {
+        "id": "st-at18-1",
+        "characterId": "priscila",
+        "time": "Na Oficina de Tendas",
+        "image": "assets/media/at_18/at18_atos_18_post.jpg",
+        "mediaHint": "Uma mulher e um homem costurando lonas numa oficina de Corinto, com um viajante trabalhando no mesmo banco.",
+        "ref": "At 18.1–28 · ONBV",
+        "caption": "Eu costurei tendas ao lado de Paulo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "at_18": [
+      {
+        "id": "post-at18-atos-18",
+        "type": "image",
+        "characterId": "priscila",
+        "time": "Na Oficina de Tendas",
+        "ref": "At 18.1–28 · ONBV",
+        "badge": "Atos 18 · Corinto e Éfeso · A Casa de Priscila",
+        "image": "assets/media/at_18/at18_atos_18_post.jpg",
+        "mediaHint": "Uma mulher e um homem costurando lonas numa oficina de Corinto, com um viajante trabalhando no mesmo banco.",
+        "featuredCharacters": [
+          "priscila"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nós fomos expulsos de Roma e recomeçamos em Corinto. Paulo morou e trabalhou conosco, "
+          },
+          {
+            "type": "term",
+            "key": "atos18",
+            "value": "pois eram fabricantes de tendas, como ele"
+          },
+          {
+            "type": "text",
+            "value": ". Anos depois, em Éfeso, recebemos Apolo em casa."
+          }
+        ],
+        "verse": {
+          "id": "at-18-1-28",
+          "ref": "Atos 18.1–28",
+          "book": "at",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ACT.18.NVI"
+        },
+        "contextNote": "Em visão, o Senhor disse a Paulo: Não tenha medo! Fale! Não se cale! (18.9).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-at18-1",
+      "eraId": "at_18",
+      "seriesTitle": "Atos · As Viagens de Paulo",
+      "nextLabel": "Ir para At 19",
+      "nextReelId": "reel-at19-1",
+      "characterId": "priscila",
+      "videoAsset": "assets/media/at_18/videos/at18_atos_18_reel.mp4",
+      "posterAsset": "assets/media/at_18/at18_atos_18_post.jpg",
+      "mediaHint": "Uma mulher e um homem costurando lonas numa oficina de Corinto, com um viajante trabalhando no mesmo banco.",
+      "durationLabel": "0:32",
+      "likes": 828,
+      "caption": "Eu ensinei Apolo à mesa da minha casa.",
+      "subtitle": "“Não tenha medo! Fale! Não se cale” — At 18.9",
+      "ref": "At 18.1–28 · ONBV",
+      "comments": []
+    }
+  ]
+}

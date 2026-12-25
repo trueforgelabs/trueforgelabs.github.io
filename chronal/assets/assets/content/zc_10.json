@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "zacarias10": {
+      "word": "Eu os restabelecerei porque os amo",
+      "characterId": "zacarias_profeta",
+      "question": "Quem eram os maus pastores?",
+      "characterAnswer": "Os líderes que deviam cuidar do povo e o deixaram com adivinhos e ídolos. Eu anunciei que o próprio Deus ia assumir o rebanho e trazer todos de volta.",
+      "appNote": "Jesus teve compaixão das multidões porque eram como ovelhas sem pastor (Mt 9.36). Ez 34 traz a mesma acusação contra os maus pastores.",
+      "ref": "Zc 10 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "zc_10",
+      "title": "O Pastor que Reúne",
+      "ref": "Zc 10.1–12",
+      "state": "playable",
+      "description": "Peçam chuva ao Senhor, e ele dará chuva a todos. Os ídolos e os adivinhos mentem, e o povo anda como ovelhas sem pastor. Deus se irrita com os maus pastores e vai fazer de Judá o seu cavalo de guerra. Ele vai fortalecer Judá, salvar a casa de José e assobiar para reunir os espalhados, do Egito e da Assíria, porque os resgatou.",
+      "avatars": [
+        "zacarias_profeta"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "zc_10": [
+      {
+        "id": "st-zc10-1",
+        "characterId": "zacarias_profeta",
+        "time": "Nos Pastos de Judá",
+        "image": "assets/media/zc_10/zc10_zacarias_10_post.jpg",
+        "mediaHint": "Um pastor assobiando no alto de um monte enquanto ovelhas espalhadas voltam correndo de longe, sob uma chuva de primavera.",
+        "ref": "Zc 10.1–12 · ONBV",
+        "caption": "Eu ouvi Deus prometer assobiar para o seu povo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "zc_10": [
+      {
+        "id": "post-zc10-zacarias-10",
+        "type": "image",
+        "characterId": "zacarias_profeta",
+        "time": "Nos Pastos de Judá",
+        "ref": "Zc 10.1–12 · ONBV",
+        "badge": "Zacarias 10 · Judá · Ovelhas sem Pastor",
+        "image": "assets/media/zc_10/zc10_zacarias_10_post.jpg",
+        "mediaHint": "Um pastor assobiando no alto de um monte enquanto ovelhas espalhadas voltam correndo de longe, sob uma chuva de primavera.",
+        "featuredCharacters": [
+          "zacarias_profeta"
+        ],
+        "likes": 1070,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O povo estava perdido como ovelhas. Eu ouvi a promessa de Deus: "
+          },
+          {
+            "type": "term",
+            "key": "zacarias10",
+            "value": "Eu os restabelecerei porque os amo"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "zc-10-1-12",
+          "ref": "Zacarias 10.1–12",
+          "book": "zc",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/ZEC.10.NVI"
+        },
+        "contextNote": "10.8 diz que Deus vai assobiar para chamar de volta o povo que ele comprou.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-zc10-1",
+      "eraId": "zc_10",
+      "seriesTitle": "Zacarias · O Rei que Vem",
+      "nextLabel": "Ir para Zc 11",
+      "nextReelId": "reel-zc11-1",
+      "characterId": "zacarias_profeta",
+      "videoAsset": "assets/media/zc_10/videos/zc10_zacarias_10_reel.mp4",
+      "posterAsset": "assets/media/zc_10/zc10_zacarias_10_post.jpg",
+      "mediaHint": "Um pastor assobiando no alto de um monte enquanto ovelhas espalhadas voltam correndo de longe, sob uma chuva de primavera.",
+      "durationLabel": "0:32",
+      "likes": 1100,
+      "caption": "Eu ouvi Deus dizer: vou trazer vocês de volta porque os amo.",
+      "subtitle": "“Eu os restabelecerei porque os amo” — Zc 10.6",
+      "ref": "Zc 10.1–12 · ONBV",
+      "comments": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "characters": {},
+  "terms": {
+    "alegriaPassageira": {
+      "word": "a alegria dos maus é passageira",
+      "characterId": "zofar",
+      "question": "Jó tinha oprimido os pobres?",
+      "characterAnswer": "Não, mas eu achei que só podia ser isso. Eu me prendi à regra de que o mal sempre é punido logo. Não deixei espaço para nenhuma exceção.",
+      "appNote": "O próprio Jó mostrará que ajudava os pobres, as viúvas e os órfãos (Jó 29.12–17; 31.16–22). Este é o último discurso de Zofar.",
+      "ref": "Jó 20.4–29 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "jo_20",
+      "title": "A Alegria dos Maus é Passageira",
+      "ref": "Jó 20.1–29",
+      "state": "playable",
+      "description": "Zofar se sente insultado e responde que, desde o princípio, a alegria do perverso dura pouco. A riqueza que ele engole terá de vomitar; o que tomou dos pobres não aproveitará. A ira de Deus cairá sobre ele: essa é a herança que Deus reserva aos maus.",
+      "avatars": [
+        "zofar",
+        "jo"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "jo_20": [
+      {
+        "id": "st-jo20-1",
+        "characterId": "zofar",
+        "time": "Segunda Rodada · Zofar Fala",
+        "image": "assets/media/jo_20/jo20_alegria_passageira_post.jpg",
+        "mediaHint": "Zofar falando com gestos agitados, enquanto ao fundo um homem rico vê seus tesouros desaparecendo como fumaça.",
+        "ref": "Jó 20.1–29 · ONBV",
+        "caption": "Eu ouvi a sua repreensão, Jó, e ela me ofendeu. Agora preciso responder."
+      }
+    ]
+  },
+  "postsByEra": {
+    "jo_20": [
+      {
+        "id": "post-jo20-alegria-passageira",
+        "type": "image",
+        "characterId": "zofar",
+        "time": "Segunda Rodada · Zofar Fala",
+        "ref": "Jó 20.1–29 · ONBV",
+        "badge": "Jó 20 · Naamate · O Segundo Discurso",
+        "image": "assets/media/jo_20/jo20_alegria_passageira_post.jpg",
+        "mediaHint": "Zofar falando com gestos agitados, enquanto ao fundo um homem rico vê seus tesouros desaparecendo como fumaça.",
+        "featuredCharacters": [
+          "zofar"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Você não sabe que desde o princípio, desde que o homem foi posto na terra, "
+          },
+          {
+            "type": "term",
+            "key": "alegriaPassageira",
+            "value": "a alegria dos maus é passageira"
+          },
+          {
+            "type": "text",
+            "value": "? Mesmo que o seu orgulho chegue ao céu, ele desaparece como sonho. Oprimiu e abandonou os pobres. Eu digo: essa é a herança que Deus reserva para os maus."
+          }
+        ],
+        "verse": {
+          "id": "jo-20-1-29",
+          "ref": "Jó 20.1–29",
+          "book": "jo",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOB.20.NVI"
+        },
+        "contextNote": "Jó responderá apontando que, na vida real, muitos perversos prosperam (Jó 21).",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-jo20-1",
+      "eraId": "jo_20",
+      "seriesTitle": "Jó · O Debate",
+      "nextLabel": "Ir para Jó 21",
+      "nextReelId": "reel-jo21-1",
+      "characterId": "zofar",
+      "videoAsset": "assets/media/jo_20/videos/jo20_alegria_passageira_reel.mp4",
+      "posterAsset": "assets/media/jo_20/jo20_alegria_passageira_post.jpg",
+      "mediaHint": "Zofar falando com gestos agitados, enquanto ao fundo um homem rico vê seus tesouros desaparecendo como fumaça.",
+      "durationLabel": "0:34",
+      "likes": 910,
+      "caption": "Eu disse a Jó: a alegria dos maus dura só um momento.",
+      "subtitle": "“a alegria dos maus é passageira” — Jó 20.5",
+      "ref": "Jó 20.1–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

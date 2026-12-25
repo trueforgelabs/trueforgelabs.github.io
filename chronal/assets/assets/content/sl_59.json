@@ -1,0 +1,100 @@
+{
+  "characters": {},
+  "terms": {
+    "salmo59": {
+      "word": "Deus meu, salve-me dos meus inimigos",
+      "characterId": "davi",
+      "question": "Como você escapou naquela noite?",
+      "characterAnswer": "Mical, minha esposa, me desceu pela janela e eu fugi no escuro. De manhã, eu estava vivo para cantar. O amor de Deus foi a minha fortaleza.",
+      "appNote": "A fuga está em 1 Sm 19.11–17: Mical desceu Davi pela janela e pôs um ídolo na cama para enganar os soldados.",
+      "ref": "Sl 59 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "sl_59",
+      "title": "A Casa Vigiada",
+      "ref": "Sl 59.1–17",
+      "state": "playable",
+      "description": "Saul manda soldados vigiarem a casa de Davi para matá-lo de manhã. Davi compara os inimigos a cães que rondam a cidade à noite. Ele pede livramento e promete cantar de manhã o amor de Deus, que é a sua fortaleza.",
+      "avatars": [
+        "davi",
+        "mical",
+        "saul"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "sl_59": [
+      {
+        "id": "st-sl59-1",
+        "characterId": "davi",
+        "time": "Noite na Casa Vigiada",
+        "image": "assets/media/sl_59/sl59_salmo_59_post.jpg",
+        "mediaHint": "A casa de Davi à noite com soldados de Saul espreitando na rua, enquanto Mical ajuda Davi a descer pela janela com uma corda.",
+        "ref": "Sl 59.1–17 · ONBV",
+        "caption": "Saul mandou homens vigiarem a minha casa para me matarem de manhã."
+      }
+    ]
+  },
+  "postsByEra": {
+    "sl_59": [
+      {
+        "id": "post-sl59-salmo-59",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Noite na Casa Vigiada",
+        "ref": "Sl 59.1–17 · ONBV",
+        "badge": "Salmos 59 · Salmo de Davi · Cães na Noite",
+        "image": "assets/media/sl_59/sl59_salmo_59_post.jpg",
+        "mediaHint": "A casa de Davi à noite com soldados de Saul espreitando na rua, enquanto Mical ajuda Davi a descer pela janela com uma corda.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 1083,
+        "captionParts": [
+          {
+            "type": "term",
+            "key": "salmo59",
+            "value": "Deus meu, salve-me dos meus inimigos"
+          },
+          {
+            "type": "text",
+            "value": "! Eles voltam à tarde, rosnando como cães, rondando a cidade. Mas eu cantarei a sua força. De manhã cantarei bem alto o seu amor, porque o Senhor é a minha fortaleza no dia da angústia."
+          }
+        ],
+        "verse": {
+          "id": "sl-59-1-17",
+          "ref": "Salmos 59.1–17",
+          "book": "sl",
+          "chapter": 59,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/PSA.59.NVI"
+        },
+        "contextNote": "O título diz que Saul enviou homens para vigiarem a casa de Davi a fim de matá-lo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-sl59-1",
+      "eraId": "sl_59",
+      "seriesTitle": "Salmos · Segundo Livro",
+      "nextLabel": "Ir para Sl 60",
+      "nextReelId": "reel-sl60-1",
+      "characterId": "davi",
+      "videoAsset": "assets/media/sl_59/videos/sl59_salmo_59_reel.mp4",
+      "posterAsset": "assets/media/sl_59/sl59_salmo_59_post.jpg",
+      "mediaHint": "A casa de Davi à noite com soldados de Saul espreitando na rua, enquanto Mical ajuda Davi a descer pela janela com uma corda.",
+      "durationLabel": "0:33",
+      "likes": 709,
+      "caption": "Vigiaram a minha casa a noite toda. De manhã, eu cantei o amor de Deus.",
+      "subtitle": "“Deus meu, salve-me dos meus inimigos” — Sl 59.1",
+      "ref": "Sl 59.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

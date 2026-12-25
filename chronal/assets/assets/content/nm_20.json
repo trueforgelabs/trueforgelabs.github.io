@@ -1,0 +1,183 @@
+{
+  "characters": {},
+  "terms": {
+    "aguasDeMeriba": {
+      "word": "feri a rocha duas vezes em vez de apenas falar a ela",
+      "characterId": "moises",
+      "question": "Por que ferir a rocha em Meribá teve uma consequência tão pesada para você e Arão?",
+      "characterAnswer": "Porque eu representava o coração do próprio Deus diante do povo! O Senhor havia me mandado apenas FALAR à rocha, mostrando sua mansidão e graça — mas, tomado pela dor do luto por Miriã e pela ira contra o povo, gritei “ouçam, rebeldes, teremos nós de tirar água para vocês?” e bati duas vezes com o cajado! Ainda assim Deus deu água ao povo, mas me lembrou que ninguém está acima de honrar a santidade dele.",
+      "appNote": "Números 20 marca o fim simbólico da geração do Êxodo: Miriã morre em Cades (v. 1), Arão morre no Monte Hor (v. 28) e Moisés recebe o aviso de que verá a terra apenas de longe (v. 12).",
+      "ref": "Nm 20.7–13 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "nm_20",
+      "title": "Águas de Meribá e as Despedidas de Miriã e Arão",
+      "ref": "Nm 20.1–29",
+      "state": "playable",
+      "description": "No quadragésimo ano, Miriã morre em Cades. Em Meribá, irritado pelas queixas, Moisés fere a rocha em vez de falar a ela — perdendo a entrada em Canaã. No Monte Hor, Arão passa as vestes sacerdotais a Eleazar e parte em paz.",
+      "avatars": [
+        "moises",
+        "arao",
+        "eleazar",
+        "miria"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "nm_20": [
+      {
+        "id": "st-nm20-1",
+        "characterId": "eleazar",
+        "time": "Monte Hor · Vestes do Meu Pai",
+        "image": "assets/media/nm_20/nm20_monte_hor_eleazar_post.jpg",
+        "mediaHint": "No alto do Monte Hor sob céu alaranjado, Moisés reveste Eleazar com as vestes sacerdotais de Arão enquanto Arão sorri em paz despedindo-se.",
+        "ref": "Nm 20.22–29 · ONBV",
+        "caption": "Subimos três ao Monte Hor e descemos apenas dois. Visto hoje as vestes sacerdotais do meu pai Arão com lágrimas e temor — o povo inteiro chorou trinta dias por ele."
+      }
+    ]
+  },
+  "postsByEra": {
+    "nm_20": [
+      {
+        "id": "post-nm20-meriba-rocha",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Deserto de Zim · Cades e Meribá",
+        "ref": "Nm 20.1–13 · ONBV",
+        "badge": "Números 20 · Parte 1/2 · Luto e Meribá",
+        "image": "assets/media/nm_20/nm20_aguas_meriba_post.jpg",
+        "mediaHint": "Cena dramática diante de um grande paredão rochoso em Cades: Moisés ferindo a rocha com o cajado enquanto um jorro abundante de água cristalina brota para a multidão e os rebanhos.",
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "miria"
+        ],
+        "likes": 854,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O meu coração estava partido: sepultamos minha irmã "
+          },
+          {
+            "type": "mention",
+            "characterId": "miria",
+            "value": "@miria"
+          },
+          {
+            "type": "text",
+            "value": " aqui em Cades. Logo depois faltou água e o povo voltou a brigar comigo e com "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ". Diante da rocha, perdi a calma e "
+          },
+          {
+            "type": "term",
+            "key": "aguasDeMeriba",
+            "value": "feri a rocha duas vezes em vez de apenas falar a ela"
+          },
+          {
+            "type": "text",
+            "value": ". A água jorrou abundante pela misericórdia de Deus — mas por não o santificar diante de Israel, não conduzirei o povo para dentro de Canaã."
+          }
+        ],
+        "verse": {
+          "id": "nm-20-1-13",
+          "ref": "Números 20.1–13",
+          "book": "nm",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.20.NVI"
+        },
+        "contextNote": "No primeiro episódio da rocha (Êx 17.6), Deus mandou ferir a rocha; em Meribá (Nm 20.8), mandou apenas falar a ela. Mesmo diante da falha do líder, a água jorrou para matar a sede do povo.",
+        "comments": []
+      },
+      {
+        "id": "post-nm20-edom-monte-hor",
+        "type": "image",
+        "characterId": "eleazar",
+        "time": "Fronteira de Edom → Monte Hor",
+        "ref": "Nm 20.14–29 · ONBV",
+        "badge": "Números 20 · Parte 2/2 · Adeus a Arão",
+        "image": "assets/media/nm_20/nm20_monte_hor_eleazar_post.jpg",
+        "mediaHint": "Cena comovente no topo do Monte Hor: Moisés abraça Arão pela última vez enquanto Eleazar recebe o peitoral das doze tribos e toda a congregação olha do vale abaixo.",
+        "featuredCharacters": [
+          "eleazar",
+          "moises",
+          "arao"
+        ],
+        "likes": 878,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de Edom nos negar passagem pacífica pela Estrada Real — e "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " desviar sem levantar espada contra os descendentes de Esaú — chegamos ao Monte Hor. Ali, à vista de toda a congregação, subimos o monte com meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ". Recebi suas vestes sagradas sobre os meus ombros, e meu pai descansou em paz no alto do monte. Todo o Israel chorou por ele durante trinta dias."
+          }
+        ],
+        "verse": {
+          "id": "nm-20-14-29",
+          "ref": "Números 20.14–29",
+          "book": "nm",
+          "chapter": 20,
+          "fromVerse": 14,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.20.NVI"
+        },
+        "contextNote": "A recusa de Edom remonta à antiga tensão entre os irmãos Jacó e Esaú, mas Israel honra o parentesco evitando guerra contra Edom.",
+        "comments": [
+          {
+            "characterId": "moises",
+            "role": "Líder de Israel",
+            "text": "Perder Miriã e Arão no mesmo ano pesa como pedra no peito — mas sei que o sacerdócio está em mãos fiéis com você, Eleazar.",
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-nm20-1",
+      "eraId": "nm_20",
+      "seriesTitle": "Números 20 · Meribá e o Adeus no Monte Hor",
+      "nextLabel": "Próximo: A Serpente de Bronze e as Vitórias",
+      "nextReelId": "reel-nm21-1",
+      "characterId": "eleazar",
+      "videoAsset": "assets/media/nm_20/videos/nm20_monte_hor_reel.mp4",
+      "posterAsset": "assets/media/nm_20/nm20_monte_hor_eleazar_post.jpg",
+      "mediaHint": "Entardecer solene no Monte Hor: o peitoral com doze pedras preciosas passa de Arão para Eleazar enquanto a brisa sopra sobre o deserto.",
+      "durationLabel": "0:34",
+      "likes": 816,
+      "caption": "Subimos três ao Monte Hor e descemos dois: recebi as vestes do meu pai com lágrimas e o compromisso de servir Israel com fidelidade.",
+      "subtitle": "“Toda a casa de Israel chorou a morte de Arão durante trinta dias.” — Nm 20.29",
+      "ref": "Nm 20.22–29 · ONBV",
+      "comments": []
+    }
+  ]
+}

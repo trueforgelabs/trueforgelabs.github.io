@@ -1,0 +1,112 @@
+{
+  "characters": {
+    "habacuque": {
+      "id": "habacuque",
+      "name": "Habacuque",
+      "handle": "@profeta.habacuque",
+      "avatar": "assets/characters/habacuque/avatar.jpg",
+      "sheetAsset": "assets/characters/habacuque/sheet.jpg",
+      "status": "Mesmo sem figos, eu me alegrarei",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "hc_01",
+      "bio": "Profeta de Judá nos dias em que os caldeus se levantavam. Perguntei a Deus até quando o mal ia vencer e subi à torre de vigia para esperar a resposta. Aprendi que o justo vive confiando nele.",
+      "lineage": "Profeta de Judá"
+    }
+  },
+  "terms": {
+    "habacuque1": {
+      "word": "Ó Senhor, quanto tempo ainda vou ter de pedir ajuda antes que o Senhor me ouça?",
+      "characterId": "habacuque",
+      "question": "Pode reclamar com Deus?",
+      "characterAnswer": "Eu reclamei, mas reclamei com ele, não longe dele. As minhas perguntas eram oração. Deus não me repreendeu por perguntar; ele me respondeu.",
+      "appNote": "Os caldeus são os babilônios, que derrotaram a Assíria e o Egito e tomaram Jerusalém em 586 a.C. Paulo cita 1.5 em At 13.41 como aviso aos que não creem.",
+      "ref": "Hc 1 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "hc_01",
+      "title": "Até Quando, Senhor?",
+      "ref": "Hc 1.1–17",
+      "state": "playable",
+      "description": "Habacuque reclama com Deus: até quando vou gritar por socorro? Por todo lado há violência, a lei perde a força e a justiça sai torta. Deus responde que vai levantar os caldeus, uma nação cruel e mais veloz que leopardos e mais feroz que lobos. O profeta fica ainda mais perplexo: como o Deus santo vai usar gente pior que Judá para castigar o seu povo?",
+      "avatars": [
+        "habacuque"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "hc_01": [
+      {
+        "id": "st-hc01-1",
+        "characterId": "habacuque",
+        "time": "Em Jerusalém",
+        "image": "assets/media/hc_01/hc01_habacuque_1_post.jpg",
+        "mediaHint": "Um profeta de braços abertos olhando para o céu no meio de uma rua cheia de brigas, enquanto ao longe cavaleiros caldeus surgem no horizonte.",
+        "ref": "Hc 1.1–17 · ONBV",
+        "caption": "Eu perguntei a Deus até quando."
+      }
+    ]
+  },
+  "postsByEra": {
+    "hc_01": [
+      {
+        "id": "post-hc01-habacuque-1",
+        "type": "image",
+        "characterId": "habacuque",
+        "time": "Em Jerusalém",
+        "ref": "Hc 1.1–17 · ONBV",
+        "badge": "Habacuque 1 · Judá · A Pergunta do Profeta",
+        "image": "assets/media/hc_01/hc01_habacuque_1_post.jpg",
+        "mediaHint": "Um profeta de braços abertos olhando para o céu no meio de uma rua cheia de brigas, enquanto ao longe cavaleiros caldeus surgem no horizonte.",
+        "featuredCharacters": [
+          "habacuque"
+        ],
+        "likes": 737,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu via violência para todo lado e parecia que Deus não ouvia. Eu clamei: "
+          },
+          {
+            "type": "term",
+            "key": "habacuque1",
+            "value": "Ó Senhor, quanto tempo ainda vou ter de pedir ajuda antes que o Senhor me ouça?"
+          }
+        ],
+        "verse": {
+          "id": "hc-01-1-17",
+          "ref": "Habacuque 1.1–17",
+          "book": "hc",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/HAB.1.NVI"
+        },
+        "contextNote": "Habacuque não fala ao povo em nome de Deus; ele fala com Deus em nome do povo.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-hc01-1",
+      "eraId": "hc_01",
+      "seriesTitle": "Habacuque · O Justo Viverá pela Fé",
+      "nextLabel": "Ir para Hc 2",
+      "nextReelId": "reel-hc02-1",
+      "characterId": "habacuque",
+      "videoAsset": "assets/media/hc_01/videos/hc01_habacuque_1_reel.mp4",
+      "posterAsset": "assets/media/hc_01/hc01_habacuque_1_post.jpg",
+      "mediaHint": "Um profeta de braços abertos olhando para o céu no meio de uma rua cheia de brigas, enquanto ao longe cavaleiros caldeus surgem no horizonte.",
+      "durationLabel": "0:31",
+      "likes": 731,
+      "caption": "Eu clamei: até quando, Senhor, vou pedir ajuda?",
+      "subtitle": "“Ó Senhor, quanto tempo ainda vou ter de pedir ajuda antes que o Senhor me ouça?” — Hc 1.2",
+      "ref": "Hc 1.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

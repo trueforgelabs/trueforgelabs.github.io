@@ -1,0 +1,102 @@
+{
+  "characters": {},
+  "terms": {
+    "ezequiel4": {
+      "word": "você deve dormir deitado sobre o lado esquerdo do seu corpo",
+      "characterId": "ezequiel",
+      "question": "Como o povo reagiu a essas encenações?",
+      "characterAnswer": "Eles olhavam curiosos. Eu era um aviso vivo na rua. Quem não ouvia palavras podia entender o que via.",
+      "appNote": "Jr 13 e 19 também usam atos simbólicos. Em 4.14 Ezequiel lembra que nunca comeu nada impuro, e Deus permite que ele use esterco de boi como combustível.",
+      "ref": "Ez 4 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "ez_04",
+      "title": "O Cerco num Tijolo",
+      "ref": "Ez 4.1–17",
+      "state": "playable",
+      "description": "Deus manda Ezequiel desenhar Jerusalém num tijolo e montar um cerco de brinquedo contra ela, com uma placa de ferro entre ele e a cidade. Ele deve deitar sobre o lado esquerdo 390 dias pela culpa de Israel e sobre o direito 40 dias por Judá. Come pão racionado, assado de modo impuro, como sinal da fome do cerco.",
+      "avatars": [
+        "ezequiel"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "ez_04": [
+      {
+        "id": "st-ez04-1",
+        "characterId": "ezequiel",
+        "time": "Uma Encenação no Exílio",
+        "image": "assets/media/ez_04/ez04_ezequiel_4_post.jpg",
+        "mediaHint": "Ezequiel deitado de lado no chão diante de um tijolo com o desenho de Jerusalém cercado por pequenas rampas e aríetes de barro.",
+        "ref": "Ez 4.1–17 · ONBV",
+        "caption": "Eu fiquei deitado de lado por meses como sinal para o povo."
+      }
+    ]
+  },
+  "postsByEra": {
+    "ez_04": [
+      {
+        "id": "post-ez04-ezequiel-4",
+        "type": "image",
+        "characterId": "ezequiel",
+        "time": "Uma Encenação no Exílio",
+        "ref": "Ez 4.1–17 · ONBV",
+        "badge": "Ezequiel 4 · Tel-Abibe · Os Dias da Culpa",
+        "image": "assets/media/ez_04/ez04_ezequiel_4_post.jpg",
+        "mediaHint": "Ezequiel deitado de lado no chão diante de um tijolo com o desenho de Jerusalém cercado por pequenas rampas e aríetes de barro.",
+        "featuredCharacters": [
+          "ezequiel"
+        ],
+        "likes": 848,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu desenhei Jerusalém num tijolo e montei o cerco. Deus me disse: "
+          },
+          {
+            "type": "term",
+            "key": "ezequiel4",
+            "value": "você deve dormir deitado sobre o lado esquerdo do seu corpo"
+          },
+          {
+            "type": "text",
+            "value": ". Cada dia era um ano de culpa."
+          }
+        ],
+        "verse": {
+          "id": "ez-04-1-17",
+          "ref": "Ezequiel 4.1–17",
+          "book": "ez",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/EZK.4.NVI"
+        },
+        "contextNote": "Os 390 e 40 dias (4.5–6) simbolizam anos de pecado de Israel e de Judá.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-ez04-1",
+      "eraId": "ez_04",
+      "seriesTitle": "Ezequiel · A Glória e o Vigia",
+      "nextLabel": "Ir para Ez 5",
+      "nextReelId": "reel-ez05-1",
+      "characterId": "ezequiel",
+      "videoAsset": "assets/media/ez_04/videos/ez04_ezequiel_4_reel.mp4",
+      "posterAsset": "assets/media/ez_04/ez04_ezequiel_4_post.jpg",
+      "mediaHint": "Ezequiel deitado de lado no chão diante de um tijolo com o desenho de Jerusalém cercado por pequenas rampas e aríetes de barro.",
+      "durationLabel": "0:34",
+      "likes": 854,
+      "caption": "Eu fiquei deitado do lado esquerdo pela culpa de Israel.",
+      "subtitle": "“você deve dormir deitado sobre o lado esquerdo do seu corpo” — Ez 4.4",
+      "ref": "Ez 4.1–17 · ONBV",
+      "comments": []
+    }
+  ]
+}

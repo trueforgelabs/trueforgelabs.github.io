@@ -1,0 +1,372 @@
+{
+  "characters": {
+    "ruben": {
+      "id": "ruben",
+      "name": "Rúben",
+      "handle": "@ruben",
+      "avatar": "assets/characters/ruben/avatar.jpg",
+      "avatarsFrom": {
+        "gn_42": "assets/characters/ruben/avatar_45.jpg"
+      },
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/ruben/sheet.jpg",
+      "status": "Primogênito de Israel · Gn 37; 42",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_37",
+      "bio": "Primogênito de Jacó e Lia. Impulsivo no passado, mas dotado de coração protetor: tentou salvar José da morte em Dotã lançando-o na cisterna para devolvê-lo ao pai, e rasgou as vestes ao encontrá-la vazia.",
+      "lineage": "Filho primogênito de Jacó e Lia (Gn 29.32; 37.21–30; 42.22)"
+    },
+    "juda": {
+      "id": "juda",
+      "name": "Judá",
+      "handle": "@juda",
+      "avatar": "assets/characters/juda/avatar.jpg",
+      "avatarsFrom": {
+        "gn_42": "assets/characters/juda/avatar_45.jpg"
+      },
+      "diedIn": "gn_50",
+      "sheetAsset": "assets/characters/juda/sheet.jpg",
+      "status": "Quarto filho de Israel · Gn 37–49",
+      "statusType": "active",
+      "lifecycle": "present",
+      "era": "gn_37",
+      "bio": "Quarto filho de Jacó e Lia. Sugeriu vender José aos mercadores ismaelitas por vinte moedas de prata — mas trilhou uma das jornadas mais profundas de arrependimento, coragem e redenção de sua família.",
+      "lineage": "Filho de Jacó e Lia · Ancestral de Davi e do Messias (Gn 29.35; 37–49)"
+    }
+  },
+  "terms": {
+    "tunicaLonga": {
+      "word": "túnica longa e ornamentada",
+      "characterId": "jose",
+      "question": "Por que aquela túnica de José deixou os irmãos com tanta raiva?",
+      "characterAnswer": "Porque não era apenas uma roupa bonita de cores vivas — uma túnica longa com mangas compridas era traje de nobre ou supervisor, alguém que não precisava sujar as mãos no trabalho pesado dos rebanhos! Ela mostrava aos olhos de todos que eu era o favorito do meu pai.",
+      "appNote": "A expressão hebraica “ketonet passim” pode significar tanto “túnica de mangas longas até os pulsos e tornozelos” quanto “túnica ricamente bordada/colorida” — em ambos os casos, um símbolo ostensivo de favoritismo e status de herdeiro.",
+      "ref": "Gn 37.3–4 · ONBV"
+    },
+    "sonhosDeJose": {
+      "word": "dois sonhos",
+      "characterId": "jose",
+      "question": "Por que José teve dois sonhos tão parecidos (feixes de trigo e astros do céu)?",
+      "characterAnswer": "Na juventude eu contei os sonhos com ingenuidade e sem perceber quanto feria meus irmãos. Só muitos anos depois, no Egito, entendi que quando Deus repete um sonho duas vezes é porque o propósito está firmemente estabelecido — não para eu me gabar, mas para salvar a minha família inteira da fome!",
+      "appNote": "Os feixes de trigo apontam profeticamente para a fome e o celeiro do Egito; o sol, a lua e as onze estrelas representam a família inteira se inclinando diante de José anos mais tarde (Gn 42–47).",
+      "ref": "Gn 37.5–11 · ONBV"
+    },
+    "vintePecasPrata": {
+      "word": "vinte peças de prata",
+      "characterId": "juda",
+      "question": "Por que vinte peças de prata foi o preço cobrado por José?",
+      "characterAnswer": "Vinte siclos de prata era exatamente o preço comum de mercado de um jovem escravo naquela época. Na hora achei que estava evitando derramar sangue e ainda lucrando — mas o grito do meu irmão sendo arrastado acorrentado nos assombraria por mais de vinte anos.",
+      "appNote": "A caravana de ismaelitas/midianitas descia de Gileade levando especiarias, bálsamo e mirra rumo ao Egito — uma rota comercial historicamente bem documentada no segundo milênio a.C.",
+      "ref": "Gn 37.25–28 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "gn_37",
+      "title": "José, os Sonhos e a Cisterna · Vendido ao Egito",
+      "ref": "Gn 37.1–36",
+      "state": "playable",
+      "description": "Começa a grande saga de José: a túnica ornamentada, os sonhos dos feixes e das estrelas, a inveja dos irmãos em Dotã, a venda aos ismaelitas e o luto dilacerante de Jacó.",
+      "avatars": [
+        "jose",
+        "jaco",
+        "ruben",
+        "juda"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "gn_37": [
+      {
+        "id": "st-gn37-1",
+        "characterId": "jose",
+        "time": "Hebrom · 17 anos e dois sonhos",
+        "image": "assets/media/gn_37/gn37_sonhos_jose_post.jpg",
+        "mediaHint": "Vale dourado de Hebrom: o jovem José (aparência canônica, 17 anos, vestindo túnica longa ricamente bordada e colorida) narrando entusiasmado seus sonhos de feixes de trigo e estrelas celestes enquanto os irmãos mais velhos o encaram com ciúme e hostilidade.",
+        "ref": "Gn 37.1–11 · ONBV",
+        "caption": "Sonhei primeiro com nossos feixes de trigo se curvando ao meu, e depois com o sol, a lua e onze estrelas se inclinando diante de mim! Por que meus irmãos ficaram tão furiosos?"
+      },
+      {
+        "id": "st-gn37-2",
+        "characterId": "ruben",
+        "time": "Dotã · Cisterna vazia",
+        "image": "assets/media/gn_37/gn37_cisterna_caravana_post.jpg",
+        "mediaHint": "Planície seca de Dotã ao sol forte: irmãos retirando o assustado José da cisterna seca enquanto uma caravana de camelos ismaelitas se aproxima ao fundo para levá-lo rumo ao Egito.",
+        "ref": "Gn 37.18–30 · ONBV",
+        "caption": "Pedi para não derramarem sangue e jogá-lo na cisterna para eu resgatá-lo depois — mas quando voltei ela estava vazia! Para onde vou agora?"
+      },
+      {
+        "id": "st-gn37-3",
+        "characterId": "jaco",
+        "time": "Hebrom · A túnica manchada",
+        "image": "assets/media/gn_37/gn37_luto_jaco_post.jpg",
+        "mediaHint": "Entardecer sombrio diante da tenda de Jacó: Jacó (aparência canônica, envelhecido e arrasado) segurando contra o peito em pranto inconsolável a túnica colorida rasgada e manchada enquanto os filhos permanecem em silêncio culpado ao fundo.",
+        "ref": "Gn 37.31–36 · ONBV",
+        "caption": "É a túnica do meu filho José... Uma fera o devorou! Descerei de luto à sepultura por meu filho."
+      }
+    ]
+  },
+  "postsByEra": {
+    "gn_37": [
+      {
+        "id": "post-gn37-tunica-sonhos",
+        "type": "image",
+        "characterId": "jose",
+        "time": "Vale de Hebrom · A túnica e os sonhos",
+        "ref": "Gn 37.1–11 · ONBV",
+        "badge": "Gênesis 37 · Parte 1/4 · O sonhador",
+        "image": "assets/media/gn_37/gn37_sonhos_jose_post.jpg",
+        "mediaHint": "Jovem José (aparência canônica, 17 anos, vestindo túnica longa e ornamentada em tons ricos de índigo, ocre e carmesim) falando com entusiasmo diante do pai Jacó pensativo e dos irmãos carrancudos em Hebrom.",
+        "featuredCharacters": [
+          "jose",
+          "jaco",
+          "ruben",
+          "juda"
+        ],
+        "likes": 978,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Aos dezessete anos, meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "jaco",
+            "value": "@jaco"
+          },
+          {
+            "type": "text",
+            "value": " me presenteou com uma "
+          },
+          {
+            "type": "term",
+            "key": "tunicaLonga",
+            "value": "túnica longa e ornamentada"
+          },
+          {
+            "type": "text",
+            "value": " — e meus irmãos já nem conseguiam falar comigo em paz. Quando contei meus "
+          },
+          {
+            "type": "term",
+            "key": "sonhosDeJose",
+            "value": "dois sonhos"
+          },
+          {
+            "type": "text",
+            "value": " sobre os feixes de trigo e as onze estrelas, o ódio deles cresceu ainda mais, mas meu pai guardou tudo no coração."
+          }
+        ],
+        "verse": {
+          "id": "gn-37-1-11",
+          "ref": "Gênesis 37.1–11",
+          "book": "gn",
+          "chapter": 37,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.37.NVI"
+        },
+        "contextNote": "O ciclo de favoritismo se repete pela terceira geração: Isaque preferia Esaú, Rebeca preferia Jacó, e agora Jacó exibe preferência explícita por José — incendiando a inveja dos outros dez filhos.",
+        "comments": []
+      },
+      {
+        "id": "post-gn37-conspiracao-dota",
+        "type": "image",
+        "characterId": "juda",
+        "time": "Planície de Dotã · “Lá vem o sonhador!”",
+        "ref": "Gn 37.12–28 · ONBV",
+        "badge": "Diálogo · Parte 2/4 · Da cisterna à caravana",
+        "image": "assets/media/gn_37/gn37_cisterna_caravana_post.jpg",
+        "mediaHint": "Planície de Dotã sob sol intenso: Rúben tentando conter os irmãos junto à cisterna seca enquanto Judá (aparência canônica) aponta para uma caravana de camelos ismaelitas surgindo na estrada do Egito.",
+        "featuredCharacters": [
+          "jose",
+          "ruben",
+          "juda"
+        ],
+        "likes": 834,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " veio até Dotã procurar por nós, "
+          },
+          {
+            "type": "mention",
+            "characterId": "ruben",
+            "value": "@ruben"
+          },
+          {
+            "type": "text",
+            "value": " impediu que o matássemos. Mas, enquanto ele estava ausente, propus vendê-lo aos ismaelitas por "
+          },
+          {
+            "type": "term",
+            "key": "vintePecasPrata",
+            "value": "vinte peças de prata"
+          },
+          {
+            "type": "text",
+            "value": " — e eles o levaram como escravo para o Egito."
+          }
+        ],
+        "verse": {
+          "id": "gn-37-12-28",
+          "ref": "Gênesis 37.12–28",
+          "book": "gn",
+          "chapter": 37,
+          "fromVerse": 12,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.37.NVI"
+        },
+        "contextNote": "Diálogo dramatizado separado do texto bíblico. Repare na frieza chocante do v. 25: depois de jogarem o irmão na cisterna ouvindo seus gritos de súplica (confirmados depois em Gn 42.21), os irmãos simplesmente “sentaram-se para comer”!",
+        "comments": [
+          {
+            "characterId": "ruben",
+            "role": "Tentativa de resgate (Gn 37.21–22)",
+            "text": "Não vamos tirar a vida dele! Não derramem sangue: joguem-no nesta cisterna seca aqui no deserto, sem encostar a mão nele. (Na verdade, minha intenção era voltar escondido depois para devolvê-lo ao nosso pai!)",
+            "replies": [
+              {
+                "characterId": "juda",
+                "role": "A proposta da venda (Gn 37.26–27)",
+                "text": "Que lucro teremos se matarmos o nosso irmão e escondermos o sangue dele? Olhem aquela caravana de ismaelitas indo para o Egito! Vamos vendê-lo a eles — afinal, é nosso irmão, nossa própria carne."
+              },
+              {
+                "characterId": "jose",
+                "role": "Levado ao Egito (Gn 37.28)",
+                "text": "Arrancaram minha túnica, me tiraram da cisterna e me entregaram por vinte peças de prata enquanto eu suplicava por misericórdia. A caravana seguiu rumo ao Egito — e tudo o que sonhei pareceu morrer naquele dia."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-gn37-engano-luto-jaco",
+        "type": "image",
+        "characterId": "jaco",
+        "time": "Hebrom · Luto inconsolável",
+        "ref": "Gn 37.29–36 · ONBV",
+        "badge": "Gênesis 37 · Parte 3/4 · O cabrito e a túnica",
+        "image": "assets/media/gn_37/gn37_luto_jaco_post.jpg",
+        "mediaHint": "Interior melancólico da tenda em Hebrom: Jacó (aparência canônica, rasgando as vestes e chorando inconsolável) segurando a túnica colorida rasgada de José enquanto seus filhos baixam os olhos em culpa silenciosa.",
+        "featuredCharacters": [
+          "jaco",
+          "ruben",
+          "juda"
+        ],
+        "likes": 892,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Meus filhos trouxeram a túnica de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " rasgada e ensanguentada e perguntaram friamente: “Veja se esta é a túnica do seu filho.” Rasguei minhas vestes, vesti pano de saco e chorei por muitos dias — recuso-me a ser consolado; descerei de luto à sepultura por meu filho."
+          }
+        ],
+        "verse": {
+          "id": "gn-37-29-36",
+          "ref": "Gênesis 37.29–36",
+          "book": "gn",
+          "chapter": 37,
+          "fromVerse": 29,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.37.NVI"
+        },
+        "contextNote": "O eco sombrio de Gn 27: Jacó enganou seu pai Isaque com peles de cabrito e uma roupa emprestada — agora seus filhos o enganam com sangue de cabrito e a túnica de José. Mas o versículo 36 já mostra Deus movendo os fios nos bastidores no Egito!",
+        "comments": []
+      },
+      {
+        "id": "post-gn37-chegada-egito",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Estrada do Egito · O começo oculto da salvação",
+        "ref": "Gn 37.36 · ONBV",
+        "badge": "Gênesis 37 · Parte 4/4 · Rumo ao Egito",
+        "image": "assets/media/gn_37/gn37_chegada_egito_post.jpg",
+        "mediaHint": "Horizonte grandioso do Egito ao pôr do sol com o rio Nilo, palmeiras e obeliscos ao longe: o jovem José (aparência canônica, com expressão resiliente e esperançosa apesar das cordas) chegando com a caravana às portas da cidade.",
+        "featuredCharacters": [
+          "jose"
+        ],
+        "likes": 760,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao cair da tarde no Egito, os sonhos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jose",
+            "value": "@jose.sonhador"
+          },
+          {
+            "type": "text",
+            "value": " parecem enterrados na areia do Egito — mas o mesmo caminho de escravidão será usado pela providência de Deus para salvar nações inteiras da fome!"
+          }
+        ],
+        "verse": {
+          "id": "gn-37-36-final",
+          "ref": "Gênesis 37.36",
+          "book": "gn",
+          "chapter": 37,
+          "fromVerse": 36,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/GEN.37.NVI"
+        },
+        "contextNote": "Antes de acompanhar José na casa de Potifar (Gn 39), o autor de Gênesis faz uma pausa genial no capítulo 38 para mostrar o que aconteceu com Judá em Canaã — o irmão que teve a ideia de vender José!",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-gn37-1",
+      "eraId": "gn_37",
+      "seriesTitle": "José · Parte 1/2 — A Túnica e os Sonhos",
+      "nextLabel": "Parte 2/2 — Da Cisterna ao Egito",
+      "nextReelId": "reel-gn37-2",
+      "characterId": "jose",
+      "videoAsset": "assets/media/gn_37/videos/gn37_sonhos_jose.mp4",
+      "posterAsset": "assets/media/gn_37/gn37_sonhos_jose_post.jpg",
+      "mediaHint": "Vídeo animado: o jovem José em sua túnica ornamentada sob o céu estrelado de Hebrom enquanto feixes de trigo e onze estrelas brilham em visão poética.",
+      "durationLabel": "0:12",
+      "likes": 945,
+      "caption": "Aos 17 anos, vesti a túnica ornamentada do meu pai e sonhei com feixes e estrelas — sem imaginar o ciúme feroz que isso despertaria nos meus irmãos.",
+      "subtitle": "“O sol, a lua e onze estrelas se curvavam diante de mim.” — Gn 37.9",
+      "ref": "Gn 37.1–11 · ONBV",
+      "comments": []
+    },
+    {
+      "id": "reel-gn37-2",
+      "eraId": "gn_37",
+      "seriesTitle": "José · Parte 2/2 — Vendido ao Egito",
+      "nextLabel": "Voltar ao início — Parte 1/2",
+      "nextReelId": "reel-gn37-1",
+      "characterId": "jose",
+      "videoAsset": "assets/media/gn_37/videos/gn37_chegada_egito.mp4",
+      "posterAsset": "assets/media/gn_37/gn37_chegada_egito_post.jpg",
+      "mediaHint": "Vídeo animado: caravana de camelos cruzando as dunas ao pôr do sol rumo às margens do Nilo enquanto José olha firme para o horizonte desconhecido do Egito.",
+      "durationLabel": "0:12",
+      "likes": 860,
+      "caption": "Vendido por vinte peças de prata pelos meus próprios irmãos, cheguei ao Egito como escravo sem imaginar o plano grandioso de Deus.",
+      "subtitle": "“Os midianitas o venderam no Egito a Potifar, oficial do faraó.” — Gn 37.36",
+      "ref": "Gn 37.25–36 · ONBV",
+      "comments": []
+    }
+  ]
+}

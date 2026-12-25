@@ -1,0 +1,106 @@
+{
+  "characters": {},
+  "terms": {
+    "segundaPedro2": {
+      "word": "a pessoa é escrava daquilo que a domina",
+      "characterId": "pedro",
+      "question": "Por que lembrar de Ló?",
+      "characterAnswer": "Porque o Senhor resgatou Ló de Sodoma, um homem justo e aflito no meio da maldade. Eu queria que os irmãos soubessem que o Senhor sabe salvar os piedosos.",
+      "appNote": "2.15–16 lembra Balaão, filho de Beor, repreendido pela própria jumenta (Nm 22).",
+      "ref": "2Pe 2 · ONBV"
+    }
+  },
+  "eras": [
+    {
+      "id": "2pe_02",
+      "title": "Fontes sem Água",
+      "ref": "2Pe 2.1–22",
+      "state": "playable",
+      "description": "Como houve falsos profetas no passado, haverá falsos mestres, gananciosos e imorais. Deus não poupou os anjos que pecaram, nem o mundo antigo, mas guardou Noé; destruiu Sodoma e Gomorra, mas resgatou o justo Ló. Esses mestres seguem o caminho de Balaão, repreendido pela jumenta. Prometem liberdade, mas são escravos da corrupção.",
+      "avatars": [
+        "pedro",
+        "jesus",
+        "noe",
+        "lo",
+        "balaao"
+      ],
+      "playable": true
+    }
+  ],
+  "storiesByEra": {
+    "2pe_02": [
+      {
+        "id": "st-2pe02-1",
+        "characterId": "pedro",
+        "time": "Entre os Falsos Mestres",
+        "image": "assets/media/2pe_02/2pe02_segunda_pedro_2_post.jpg",
+        "mediaHint": "Uma fonte de pedra seca e rachada no meio de um campo, com nuvens escuras passando rápido sem chover.",
+        "ref": "2Pe 2.1–22 · ONBV",
+        "caption": "Eu avisei sobre os falsos mestres."
+      }
+    ]
+  },
+  "postsByEra": {
+    "2pe_02": [
+      {
+        "id": "post-2pe02-segunda-pedro-2",
+        "type": "image",
+        "characterId": "pedro",
+        "time": "Entre os Falsos Mestres",
+        "ref": "2Pe 2.1–22 · ONBV",
+        "badge": "2 Pedro 2 · Sodoma e Balaão · As Fontes Secas",
+        "image": "assets/media/2pe_02/2pe02_segunda_pedro_2_post.jpg",
+        "mediaHint": "Uma fonte de pedra seca e rachada no meio de um campo, com nuvens escuras passando rápido sem chover.",
+        "featuredCharacters": [
+          "pedro"
+        ],
+        "likes": 774,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eles prometiam liberdade e viviam presos. Eu escrevi que "
+          },
+          {
+            "type": "term",
+            "key": "segundaPedro2",
+            "value": "a pessoa é escrava daquilo que a domina"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2pe-02-1-22",
+          "ref": "2 Pedro 2.1–22",
+          "book": "2pe",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2PE.2.NVI"
+        },
+        "contextNote": "2.5: Deus guardou Noé, que falava a favor de Deus, e a sua família.",
+        "comments": []
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "reel-2pe02-1",
+      "eraId": "2pe_02",
+      "seriesTitle": "2 Pedro · Lembrem-se",
+      "nextLabel": "Ir para 2Pe 3",
+      "nextReelId": "reel-2pe03-1",
+      "characterId": "pedro",
+      "videoAsset": "assets/media/2pe_02/videos/2pe02_segunda_pedro_2_reel.mp4",
+      "posterAsset": "assets/media/2pe_02/2pe02_segunda_pedro_2_post.jpg",
+      "mediaHint": "Uma fonte de pedra seca e rachada no meio de um campo, com nuvens escuras passando rápido sem chover.",
+      "durationLabel": "0:32",
+      "likes": 772,
+      "caption": "Eu escrevi: esses homens são como fontes que secaram.",
+      "subtitle": "“o Senhor pode salvar os piedosos das aflições que os rodeiam” — 2Pe 2.9",
+      "ref": "2Pe 2.1–22 · ONBV",
+      "comments": []
+    }
+  ]
+}
