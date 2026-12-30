@@ -1,22 +1,5 @@
-import { db, field, h, number, ranks, rankStyle, title, unwrap } from './core.js';
-
-const tile = (label, value, detail) => h('div', { className: 'card tile' },
-  h('span', { className: 'muted' }, label), h('strong', {}, number(value)), detail && h('small', {}, detail));
-
-const day = (value) => value.split('-').reverse().join('/');
-
-/** One bar per day; pointing at one tells its value, and the table below has them all. */
-function dailyChart(label, days, key) {
-  const peak = Math.max(1, ...days.map((entry) => entry[key]));
-  const summary = `Maior dia: ${number(Math.max(...days.map((entry) => entry[key])))}`;
-  const readout = h('p', { className: 'muted' }, summary);
-  return h('div', { className: 'card chart' }, h('h3', {}, label), readout,
-    h('div', { className: 'bars', ariaHidden: 'true', onmouseleave: () => (readout.textContent = summary) },
-      days.map((entry) => h('div', {
-        onmouseenter: () => (readout.textContent = `${day(entry.day)}: ${number(entry[key])}`),
-      }, h('i', { style: `height: ${(entry[key] / peak) * 100}%` })))),
-    h('div', { className: 'ends muted' }, h('span', {}, day(days[0].day)), h('span', {}, day(days.at(-1).day))));
-}
+import { dailyChart, day, periodReport, table, tile } from './charts.js';
+import { db, h, number, ranks, rankStyle, title, unwrap } from './core.js';
 
 function rankChart(byRank) {
   const peak = Math.max(1, ...Object.values(byRank));
@@ -26,16 +9,32 @@ function rankChart(byRank) {
         h('dd', {}, h('i', { style: `width: ${((byRank[rank] ?? 0) / peak) * 100}%` }), h('span', {}, number(byRank[rank] ?? 0)))))));
 }
 
-const table = (titles, rows) => h('div', { className: 'scroll' }, h('table', {},
-  h('thead', {}, h('tr', {}, titles.map((text) => h('th', { scope: 'col' }, text)))),
-  h('tbody', {}, rows.map((cells) => h('tr', {}, cells.map((cell) => h('td', {}, cell)))))));
-
 const attention = (drafts) => (drafts
   ? h('a', { className: 'card attention', href: '#dungeons' }, h('strong', {}, number(drafts)),
     h('span', {}, drafts === 1 ? 'portal em rascunho, esperando para ser lançado' : 'portais em rascunho, esperando para serem lançados'))
   : h('p', { className: 'card calm' }, 'Nenhuma pendência. Todos os portais estão no ar.'));
 
-const report = (usage) => [
+const platforms = { android: 'Android', ios: 'iPhone' };
+
+/** Newest version first; the apps that do not tell their version come last. */
+function versionsCard(rows) {
+  const total = rows.reduce((sum, row) => sum + row.hunters, 0);
+  const names = [...new Set(rows.map((row) => row.version))]
+    .sort((a, b) => (b ?? '').localeCompare(a ?? '', undefined, { numeric: true }));
+  return h('div', { className: 'card' }, h('h3', {}, 'Versões do app'),
+    h('p', { className: 'muted' }, 'Quem abriu o app no período, pela última versão que usou.'),
+    table(['Versão', 'Caçadores', 'Parte', 'Onde'], names.map((name) => {
+      const found = rows.filter((row) => row.version === name);
+      const hunters = found.reduce((sum, row) => sum + row.hunters, 0);
+      return [name ?? 'Não informada', number(hunters), `${number(Math.round((hunters / total) * 100))}%`,
+        found.filter((row) => row.platform)
+          .map((row) => `${platforms[row.platform] ?? row.platform}: ${number(row.hunters)}`).join(' · ')];
+    })),
+    names.includes(null) && h('p', { className: 'muted' },
+      'Não informada: até a 1.5.10, o app não dizia a sua versão.'));
+}
+
+const report = (usage, versions) => [
   h('div', { className: 'tiles' },
     tile('Contas novas', usage.new_accounts, 'no período'),
     tile('Contas ativas', usage.active_accounts, 'no período'),
@@ -56,6 +55,7 @@ const report = (usage) => [
         h('span', { className: 'rank-name', style: rankStyle(dungeon.rank) }, dungeon.name),
         number(dungeon.started), number(dungeon.cleared)]))),
     rankChart(usage.by_rank)),
+  versionsCard(versions),
   h('h2', {}, 'Hoje, no total'),
   h('div', { className: 'tiles' },
     tile('Caçadores', usage.totals.accounts), tile('Premium', usage.totals.premium),
@@ -63,21 +63,15 @@ const report = (usage) => [
 ];
 
 export async function showOverview(box) {
-  const content = h('div', { className: 'area' });
-  const period = h('select', {}, [[7, '7 dias'], [30, '30 dias'], [90, '90 dias'], [365, '1 ano']]
-    .map(([days, label]) => h('option', { value: days, selected: days === 30 }, label)));
-  const load = async () => {
-    const requested = period.value;
-    const usage = await unwrap(db.rpc('admin_overview', { p_days: Number(requested) }));
-    // Someone may have picked another period while this one was loading.
-    if (period.value === requested) content.replaceChildren(...report(usage));
-    return usage;
-  };
-  period.onchange = () => load().catch((error) => {
-    console.error(error);
-    content.replaceChildren(h('p', { className: 'error' }, 'Não foi possível carregar os dados deste período.'));
+  let drafts;
+  const { period, content, show } = periodReport(async (days) => {
+    const [usage, versions] = await Promise.all([
+      unwrap(db.rpc('admin_overview', { p_days: days })),
+      unwrap(db.rpc('admin_app_versions', { p_days: days })),
+    ]);
+    drafts = usage.drafts;
+    return report(usage, versions);
   });
-
-  const { drafts } = await load();
-  box.replaceChildren(title('Visão geral', 'Como está o Fit Hunter.', field('Período', period)), attention(drafts), content);
+  await show();
+  box.replaceChildren(title('Visão geral', 'Como está o Fit Hunter.', period), attention(drafts), content);
 }

@@ -1,3 +1,4 @@
+import { showAds } from './ads.js';
 import { action, db, field, friendlyError, h, toast, unwrap } from './core.js';
 import { showDungeons } from './dungeons.js';
 import { showOverview } from './overview.js';
@@ -10,6 +11,7 @@ const areas = {
   dungeons: ['Portais', showDungeons],
   users: ['Caçadores', showUsers],
   team: ['Moderadores', showTeam],
+  ads: ['Anúncios', showAds],
 };
 
 function showLogin(message) {

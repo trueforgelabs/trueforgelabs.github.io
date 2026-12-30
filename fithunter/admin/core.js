@@ -95,6 +95,7 @@ const messages = {
   launched_challenges_fixed: 'Um portal já lançado não pode ganhar nem perder tipos de desafio, só mudar os valores.',
   webp_unsupported: 'Este navegador não gera WebP. Use o Chrome ou o Firefox.',
   bad_image: 'Não foi possível ler esta imagem.',
+  ads_unavailable: 'O AdMob não respondeu. Se continuar, o acesso a ele pode ter sido revogado: veja docs/admin-dashboard.md.',
   'Invalid login credentials': 'E-mail ou senha incorretos.',
 };
 export const friendlyError = (error) =>
@@ -107,9 +108,9 @@ export async function unwrap(query) {
   return data;
 }
 
-/** Calls the admin-users function, the only one that holds the service key. */
-export async function usersApi(body) {
-  const { data, error } = await db.functions.invoke('admin-users', { body });
+/** Calls an Edge Function: they hold the keys that cannot be on the page. */
+export async function callFunction(name, body) {
+  const { data, error } = await db.functions.invoke(name, { body });
   if (!error) return data;
   const answer = await error.context?.json?.().catch(() => null);
   throw new Error(answer?.error ?? error.message);

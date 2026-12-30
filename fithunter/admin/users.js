@@ -1,4 +1,4 @@
-import { action, ask, date, db, h, number, rankStyle, title, toast, unwrap, usersApi } from './core.js';
+import { action, ask, callFunction, date, db, h, number, rankStyle, title, toast, unwrap } from './core.js';
 
 const roles = { admin: 'Administrador', mod: 'Moderador' };
 
@@ -70,7 +70,7 @@ function userActions(user, reload) {
     if (!(await ask(`Reverter a penalidade de ${user.full_name}?`, [
       `Devolve ${number(event.xp_lost)} XP perdidos em ${date(event.penalty_date)}, e o nível que eles valem. A pessoa não é avisada.`,
     ], { confirm: 'Reverter' }))) return;
-    const { new_level: level } = await usersApi({ action: 'reverse_penalty', event_id: event.id });
+    const { new_level: level } = await callFunction('admin-users', { action: 'reverse_penalty', event_id: event.id });
     toast(`Penalidade revertida. ${user.full_name} está no nível ${level}.`);
     await reload();
   }
@@ -81,7 +81,7 @@ function userActions(user, reload) {
       'Apaga para sempre o perfil, o progresso, os dados de saúde sincronizados, as mensagens, os amigos e os grupos da pessoa. Não dá para desfazer.',
       'Uma assinatura Premium ativa não é cancelada: só a própria pessoa cancela, na loja.',
     ], { confirm: 'Excluir conta', danger: true, typed: user.email ?? user.full_name.trim() }))) return;
-    await usersApi({ action: 'delete', user_id: user.id });
+    await callFunction('admin-users', { action: 'delete', user_id: user.id });
     toast(`Conta de ${user.full_name} excluída.`);
     await reload();
   }
