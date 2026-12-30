@@ -76,10 +76,12 @@ export async function showOverview(box) {
         tile('Publicações salvas', totals.saved_posts), tile('Passagens salvas', totals.saved_passages),
         tile('Devocionais', totals.devotionals)),
       h('h2', {}, 'Conteúdos com mais interação'),
-      table(['Conteúdo', 'Curtidas', 'Compartilhamentos', 'Salvos', ''], usage.top.map((item) => [
-        item.post_id, number(item.likes), number(item.shares), number(item.saves),
-        appLink(item.post_id.startsWith('reel-') ? 'reel' : 'post', item.post_id),
-      ])));
+      ...usage.top.map((item) => h('article', { className: 'card file' },
+        h('div', {},
+          h('h3', {}, item.post_id),
+          h('div', { className: 'muted' },
+            `Curtidas: ${number(item.likes)} · Compartilhamentos: ${number(item.shares)} · Salvos: ${number(item.saves)}`)),
+        appLink(item.post_id.startsWith('reel-') ? 'reel' : 'post', item.post_id))));
   };
   const period = select({ 30: '30 dias', 7: '7 dias', 90: '90 dias', 365: '1 ano' }, () => showPeriod());
   // Integer keys are listed in ascending order, so the default is set here.
