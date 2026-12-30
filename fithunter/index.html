@@ -3,33 +3,150 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fit Hunter — Suporte</title>
+  <title>Fit Hunter — Seu treino vira RPG</title>
+  <meta name="description" content="Transforme seus treinos, passos e hábitos em XP, missões e níveis. Baixe o app ou fale com o suporte.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Fit Hunter — Seu treino vira RPG">
+  <meta property="og:description" content="Transforme seus treinos, passos e hábitos em XP, missões e níveis.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trueforgelabs.github.io/fithunter/">
+  <meta property="og:image" content="https://trueforgelabs.github.io/assets/fithunter-cover.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://trueforgelabs.github.io/fithunter/">
+  <link rel="icon" href="/assets/fithunter-icon.webp">
   <style>
-    body {
-      margin: 0 auto; max-width: 720px; padding: 32px 20px;
-      background: #030408; color: #cbd5e1;
-      font-family: system-ui, -apple-system, sans-serif; line-height: 1.6;
-      overflow-wrap: break-word;
+    @font-face {
+      font-family: Orbitron; font-weight: 400 900; font-display: swap;
+      src: url("/assets/orbitron.woff2") format("woff2");
     }
-    h1, h2, h3, strong { color: #f8fafc; }
-    h1 { font-size: 28px; line-height: 1.25; }
-    h2 { margin-top: 32px; font-size: 20px; }
-    a { color: #fbbf24; }
-    hr { border: 0; border-top: 1px solid #334155; }
+    /* Same colors and background as the admin panel (admin/admin.css). */
+    :root {
+      color-scheme: dark;
+      --bg: #0a0a0a;
+      --card: #14181a;
+      --line: rgb(0 229 255 / 22%);
+      --text: #f5f5f5;
+      --secondary: #a9b4b8;
+      --accent: #00e5ff;
+      --title: Orbitron, system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--secondary);
+      font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-wrap: break-word;
+    }
+    body::before {
+      content: ""; position: fixed; inset: 0; z-index: -1;
+      background:
+        radial-gradient(900px 620px at 75% -80px, rgb(0 229 255 / 20%), transparent 70%),
+        radial-gradient(700px 500px at 0 100%, rgb(13 71 161 / 28%), transparent 70%),
+        linear-gradient(rgb(0 229 255 / 4%) 1px, transparent 1px) 0 0 / 44px 44px,
+        linear-gradient(90deg, rgb(0 229 255 / 4%) 1px, transparent 1px) 0 0 / 44px 44px;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding-inline: 20px; }
+    h1, h2 { margin: 0; color: var(--text); font-family: var(--title); font-weight: 700; line-height: 1.2; text-wrap: balance; }
+    p { margin: 0; max-width: 60ch; }
+    a { color: var(--text); text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    img { display: block; max-width: 100%; height: auto; }
+
+    .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-block: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; color: var(--text); font: 700 18px/1.2 var(--title); }
+    .brand img { border-radius: 10px; }
+    .top nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px; }
+
+    .hero { display: grid; grid-template-columns: 1fr 360px; gap: 48px; align-items: center; padding-top: 32px; border-bottom: 1px solid var(--line); }
+    .hero > div { display: grid; gap: 24px; padding-bottom: 32px; }
+    .hero h1 { font-size: clamp(32px, 5vw, 54px); }
+    .hero h1 span { color: var(--accent); text-shadow: 0 0 24px rgb(0 229 255 / 55%); }
+    .hero p { font-size: 19px; }
+    .shot { border-radius: 12% 12% 0 0 / 8.5% 8.5% 0 0; }
+    .hero .shot { box-shadow: 0 0 60px rgb(0 229 255 / 25%); clip-path: inset(-80px -80px 0); }
+    .get { display: flex; flex-wrap: wrap; gap: 12px; }
+    .get a {
+      padding: 13px 22px; border-radius: 10px; background: var(--accent); color: #00181c;
+      font: 700 15px/1.4 var(--title); text-decoration: none; box-shadow: 0 0 22px rgb(0 229 255 / 30%);
+    }
+    .get a:hover { background: var(--text); }
+
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding-block: 64px; }
+    .feature {
+      display: flex; flex-direction: column; gap: 12px; padding: 28px 24px 0;
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    }
+    .feature h2 { font-size: 21px; }
+    .feature .shot { width: 260px; margin: auto auto 0; }
+    .feature p { padding-bottom: 12px; }
+
+    .support { display: grid; gap: 16px; padding: 36px 32px; background: var(--card); border: 1px solid var(--accent); border-radius: 14px; box-shadow: 0 0 36px rgb(0 229 255 / 12%); }
+    .support h2 { font-size: 26px; }
+    .support a { justify-self: start; color: var(--accent); font-size: 20px; font-weight: 600; }
+
+    footer { display: flex; flex-wrap: wrap; gap: 8px 24px; padding-block: 40px; font-size: 15px; }
+
+    @media (max-width: 800px) {
+      .hero { grid-template-columns: 1fr; gap: 16px; padding-top: 16px; }
+      .hero .shot { width: 300px; margin: 0 auto; }
+      .features { grid-template-columns: 1fr; padding-block: 40px; }
+      .support { padding: 28px 20px; }
+    }
   </style>
 </head>
 <body>
-<h1>Fit Hunter</h1>
-<p>Transforme seus treinos, passos e hábitos em XP, missões e níveis.</p>
-<h2>Suporte</h2>
-<p>Dúvidas, problemas ou sugestões? Escreva para <a href="mailto:fithunter.app@gmail.com">fithunter.app@gmail.com</a>. Se for um problema no app, conte o modelo do celular e a versão do Fit Hunter.</p>
-<p>Para excluir sua conta e seus dados, use o menu de configurações do app.</p>
-<h2>Baixar o app</h2>
-<ul>
-<li><a href="https://apps.apple.com/br/app/fit-hunter/id6846206880">App Store</a></li>
-<li><a href="https://play.google.com/store/apps/details?id=com.fithunter">Google Play</a></li>
-</ul>
-<hr />
-<p><a href="/fithunter/privacy/">Política de Privacidade</a></p>
+  <header class="wrap top">
+    <span class="brand"><img src="/assets/fithunter-icon.webp" width="40" height="40" alt="">Fit Hunter</span>
+    <nav aria-label="Links">
+      <a href="#suporte">Suporte</a>
+      <a href="/fithunter/privacy/">Política de Privacidade</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Seu treino vira <span>RPG</span></h1>
+        <p>Transforme seus treinos, passos e hábitos em XP, missões e níveis. Comece no rank E e chegue ao S.</p>
+        <div class="get">
+          <a href="https://apps.apple.com/br/app/fit-hunter/id6846206880">App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.fithunter">Google Play</a>
+        </div>
+      </div>
+      <img class="shot" src="/assets/fithunter-app.webp" width="680" height="954" alt="Tela de status do Fit Hunter: caçador no nível 27, barra de XP e missão diária de passos, calorias e distância">
+    </section>
+
+    <div class="features">
+      <section class="feature">
+        <h2>A câmera conta suas repetições</h2>
+        <p>Faça flexões, abdominais e agachamentos na frente do celular. O app conta e confere a execução.</p>
+        <img class="shot" src="/assets/fithunter-camera.webp" width="680" height="954" loading="lazy" alt="Câmera do Fit Hunter contando 18 flexões">
+      </section>
+      <section class="feature">
+        <h2>Entre nos portais</h2>
+        <p>Vença chefes com metas reais de atividade e ganhe equipamentos com bônus de atributos.</p>
+        <img class="shot" src="/assets/fithunter-gates.webp" width="680" height="954" loading="lazy" alt="Lista de portais por rank, cada um com seus desafios e a recompensa em XP">
+      </section>
+      <section class="feature">
+        <h2>Desafie seus amigos</h2>
+        <p>Dispute duelos de treino ao vivo, monte grupos e entre em uma guilda.</p>
+        <img class="shot" src="/assets/fithunter-duel.webp" width="680" height="954" loading="lazy" alt="Duelo de corrida em andamento, com a posição de quatro participantes e o percurso">
+      </section>
+    </div>
+
+    <section class="support" id="suporte">
+      <h2>Suporte</h2>
+      <p>Dúvidas, problemas ou sugestões? Escreva para:</p>
+      <a href="mailto:fithunter.app@gmail.com">fithunter.app@gmail.com</a>
+      <p>Se for um problema no app, conte o modelo do celular e a versão do Fit Hunter.</p>
+      <p>Para excluir sua conta e seus dados, use o menu de configurações do app.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <a href="/">TrueForge Labs</a>
+    <a href="/fithunter/privacy/">Política de Privacidade</a>
+  </footer>
 </body>
 </html>
