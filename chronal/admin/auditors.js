@@ -21,12 +21,10 @@ export async function showAuditors(box) {
   box.replaceChildren(
     h('h2', {}, `Auditores (${auditors.length})`),
     h('div', { className: 'row' }, field('E-mail da conta no Chronal', email), add),
-    h('div', { className: 'scroll' }, h('table', {},
-      h('tr', {}, ['Nome', 'E-mail', 'Relatos', 'Desde', ''].map((title) => h('th', {}, title))),
-      auditors.map((auditor) => h('tr', {},
-        h('td', {}, auditor.display_name),
-        h('td', {}, auditor.email),
-        h('td', {}, number(auditor.reports)),
-        h('td', {}, date(auditor.created_at)),
-        h('td', {}, remove(auditor)))))));
+    ...auditors.map((auditor) => h('article', { className: 'card file' },
+      h('div', {},
+        h('h3', {}, auditor.display_name),
+        h('div', {}, auditor.email),
+        h('div', { className: 'muted' }, `Relatos: ${number(auditor.reports)} · desde ${date(auditor.created_at)}`)),
+      remove(auditor))));
 }
