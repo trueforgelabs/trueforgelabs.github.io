@@ -74,5 +74,6 @@ export async function showOverview(box) {
     return report(usage, versions);
   });
   await show();
-  box.replaceChildren(title('Visão geral', 'Como está o Fit Hunter.', period), attention(drafts), content, supabasePlan());
+  box.replaceChildren(title('Visão geral', 'Como está o Fit Hunter.'), attention(drafts), supabasePlan(),
+    h('div', { className: 'title' }, h('h2', {}, 'Uso do app'), period), content);
 }
