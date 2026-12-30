@@ -1,5 +1,5 @@
 import { appLink, db, field, h, number, select, unwrap } from './core.js';
-import { planMeters } from './plan.js';
+import { cdnPlan, supabasePlan } from './plan.js';
 
 const tile = (label, value) =>
   h('div', { className: 'card' }, h('div', { className: 'muted' }, label), h('div', { className: 'value' }, number(value)));
@@ -71,7 +71,8 @@ export async function showOverview(box) {
     h('h2', {}, 'Visão geral'),
     h('a', { className: 'card attention', href: '#auditorias' },
       h('span', { className: 'value' }, number(open)), open === 1 ? 'auditoria aberta' : 'auditorias abertas'),
-    planMeters(),
+    cdnPlan(),
+    supabasePlan(),
     h('h2', {}, 'Uso do app'),
     h('div', { className: 'row' }, field('Período', period)), report);
 }

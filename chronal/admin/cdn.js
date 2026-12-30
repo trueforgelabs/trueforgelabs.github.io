@@ -1,6 +1,6 @@
 import { action, CDN, cdnApi, fetchPublished, field, h, loadBookNames, number, pages, select, size, toast } from './core.js';
 import { showFiles } from './cdn_files.js';
-import { planMeters } from './plan.js';
+import { cdnPlan } from './plan.js';
 
 const sections = { posts: 'Postagens', stories: 'Stories', reels: 'Cenas', portraits: 'Retratos' };
 const usedAs = { posts: 'postagem', stories: 'story', reels: 'cena', portraits: 'retrato' };
@@ -174,6 +174,6 @@ export async function showCdn(box) {
       tab.dataset.id = id;
       return tab;
     }));
-  box.replaceChildren(planMeters(), h('h2', {}, 'Mídias'), tabs, content);
+  box.replaceChildren(cdnPlan(), h('h2', {}, 'Mídias'), tabs, content);
   showSection('posts');
 }
