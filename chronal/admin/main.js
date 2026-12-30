@@ -21,11 +21,7 @@ function showLogin(message) {
     message && h('p', { className: 'error' }, message),
     field('E-mail', email),
     field('Senha', password),
-    h('button', { className: 'primary' }, 'Entrar'),
-    action('Entrar com Google', () => unwrap(db.auth.signInWithOAuth({
-      provider: 'google',
-      options: { redirectTo: location.origin + location.pathname, queryParams: { prompt: 'select_account' } },
-    }))));
+    h('button', { className: 'primary' }, 'Entrar'));
   form.onsubmit = async (event) => {
     event.preventDefault();
     try {

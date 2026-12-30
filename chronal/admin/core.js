@@ -14,7 +14,7 @@ export async function connect() {
       .filter((line) => line.includes('='))
       .map((line) => [line.slice(0, line.indexOf('=')).trim(), line.slice(line.indexOf('=') + 1).trim()]),
   );
-  db = supabase.createClient(config.SUPABASE_URL, config.SUPABASE_ANON_KEY, { auth: { flowType: 'pkce' } });
+  db = supabase.createClient(config.SUPABASE_URL, config.SUPABASE_ANON_KEY);
 }
 
 /** Text always goes in as text, never as HTML: reports are typed by people. */
