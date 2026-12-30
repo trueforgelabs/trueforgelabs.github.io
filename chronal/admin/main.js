@@ -6,7 +6,7 @@ import { showReports } from './reports.js';
 
 const main = document.getElementById('main');
 const areas = {
-  inicio: ['Visão geral', showOverview],
+  inicio: ['Início', showOverview],
   auditorias: ['Auditorias', showReports],
   auditores: ['Auditores', showAuditors],
   cdn: ['CDN', showCdn],

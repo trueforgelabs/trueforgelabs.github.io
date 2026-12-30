@@ -24,6 +24,26 @@ const table = (titles, rows) => h('div', { className: 'scroll' }, h('table', {},
   h('tr', {}, titles.map((title) => h('th', {}, title))),
   rows.map((cells) => h('tr', {}, cells.map((cell) => h('td', {}, cell))))));
 
+const platforms = { android: 'Android', ios: 'iPhone' };
+
+/** Newest version first; the accounts whose app does not tell its version come last. */
+function versionsCard(rows) {
+  const total = rows.reduce((sum, row) => sum + row.accounts, 0);
+  const versions = [...new Set(rows.map((row) => row.version))]
+    .sort((a, b) => (b ?? '').localeCompare(a ?? '', undefined, { numeric: true }));
+  return h('div', { className: 'card' }, h('h3', {}, 'Versões do app'),
+    h('p', { className: 'muted' }, 'Contas que usaram o Chronal no período, pela última versão que abriram.'),
+    table(['Versão', 'Contas', 'Parte', 'Onde'], versions.map((version) => {
+      const found = rows.filter((row) => row.version === version);
+      const accounts = found.reduce((sum, row) => sum + row.accounts, 0);
+      return [version ?? 'Não informada', number(accounts), `${number(Math.round((accounts / total) * 100))}%`,
+        found.filter((row) => row.platform)
+          .map((row) => `${platforms[row.platform] ?? row.platform}: ${number(row.accounts)}`).join(' · ')];
+    })),
+    versions.includes(null) ? h('p', { className: 'muted' },
+      'Não informada: até a 1.0.17, o app não dizia a sua versão. Quem só entra pelo site também aparece aqui.') : null);
+}
+
 async function openReports() {
   const { count, error } = await db.from('image_reports').select('id', { count: 'exact', head: true }).eq('status', 'open');
   if (error) throw error;
@@ -34,7 +54,8 @@ export async function showOverview(box) {
   const report = h('div');
   const refresh = async () => {
     const requested = period.value;
-    const usage = await unwrap(db.rpc('admin_usage', { p_days: Number(requested) }));
+    const [usage, versions] = await Promise.all(['admin_usage', 'admin_app_versions']
+      .map((name) => unwrap(db.rpc(name, { p_days: Number(requested) }))));
     if (period.value !== requested) return;
     const { totals } = usage;
     report.replaceChildren(
@@ -48,6 +69,7 @@ export async function showOverview(box) {
       h('details', {}, h('summary', {}, 'Ver os dias em tabela'),
         table(['Dia', 'Contas novas', 'Contas ativas'],
           usage.days.toReversed().map((entry) => [day(entry.day), number(entry.new_accounts), number(entry.active_accounts)]))),
+      versionsCard(versions),
       h('h2', {}, 'Desde o início'),
       h('div', { className: 'tiles' },
         tile('Contas', totals.accounts), tile('Curtidas', totals.likes), tile('Compartilhamentos', totals.shares),
@@ -68,7 +90,7 @@ export async function showOverview(box) {
   });
   const [open] = await Promise.all([openReports(), refresh()]);
   box.replaceChildren(
-    h('h2', {}, 'Visão geral'),
+    h('h2', {}, 'Início'),
     h('a', { className: 'card attention', href: '#auditorias' },
       h('span', { className: 'value' }, number(open)), open === 1 ? 'auditoria aberta' : 'auditorias abertas'),
     cdnPlan(),

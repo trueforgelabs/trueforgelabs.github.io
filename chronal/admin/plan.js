@@ -29,12 +29,13 @@ export const cdnPlan = () => planSection('Plano gratuito do CDN', async () => {
   const usage = await cdnApi('GET', { usage: '' });
   return [
     h('div', { className: 'tiles' },
-      meter('Armazenado agora', usage.storedBytes, 10e9, size),
+      meter('Armazenado (última medição)', usage.storedBytes, 10e9, size),
       meter('Gravações e listagens (classe A)', usage.classA, 1e6, number),
       meter('Leituras (classe B)', usage.classB, 10e6, number)),
     h('p', { className: 'muted' },
       `Plano gratuito do Cloudflare R2, somando toda a conta desde o dia 1º. A cobrança de espaço usa a média de 30 dias: `
-      + `até agora, ${size(usage.byteMonths)}-mês de 10 GB-mês. O tráfego é gratuito.`),
+      + `até agora, ${size(usage.byteMonths)}-mês de 10 GB-mês. O tráfego é gratuito. `
+      + 'A Cloudflare mede de tempos em tempos: o total do momento está em CDN → Arquivos.'),
   ];
 });
 
