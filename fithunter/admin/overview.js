@@ -1,5 +1,6 @@
 import { dailyChart, day, periodReport, table, tile } from './charts.js';
 import { db, h, number, ranks, rankStyle, title, unwrap } from './core.js';
+import { supabasePlan } from './plan.js';
 
 function rankChart(byRank) {
   const peak = Math.max(1, ...Object.values(byRank));
@@ -73,5 +74,5 @@ export async function showOverview(box) {
     return report(usage, versions);
   });
   await show();
-  box.replaceChildren(title('Visão geral', 'Como está o Fit Hunter.', period), attention(drafts), content);
+  box.replaceChildren(title('Visão geral', 'Como está o Fit Hunter.', period), attention(drafts), content, supabasePlan());
 }

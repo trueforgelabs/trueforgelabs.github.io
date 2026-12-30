@@ -18,6 +18,9 @@ export const title = (text, subtitle, ...actions) =>
   h('div', { className: 'title' }, h('div', {}, h('h1', {}, `[ ${text} ]`), h('p', {}, subtitle)), actions);
 
 export const number = (value) => value.toLocaleString('pt-BR', { maximumFractionDigits: 2 });
+
+export const size = (bytes) =>
+  bytes >= 1e9 ? `${number(bytes / 1e9)} GB` : bytes >= 1e6 ? `${number(bytes / 1e6)} MB` : `${number(bytes / 1e3)} kB`;
 /** `YYYY-MM-DD` is a calendar day, so it must not move with the time zone. */
 export const date = (value) =>
   new Date(value).toLocaleDateString('pt-BR', value.length === 10 ? { timeZone: 'UTC' } : {});
