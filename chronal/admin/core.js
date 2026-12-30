@@ -30,11 +30,11 @@ export const select = (options, onchange) =>
   h('select', { onchange }, Object.entries(options).map(([value, label]) => h('option', { value }, label)));
 
 let toastTimer;
-export function toast(message) {
+export function toast(message, { stay = false } = {}) {
   const box = document.getElementById('toast');
   box.textContent = message;
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => (box.textContent = ''), 6000);
+  if (!stay) toastTimer = setTimeout(() => (box.textContent = ''), 6000);
 }
 
 /** Runs what a button does: one click at a time, and failures are always shown. */
@@ -75,11 +75,26 @@ export async function unwrap(query) {
   return data;
 }
 
+/** Sends a file showing its progress, which fetch cannot report. */
+const sendFile = (url, { method, headers, body: file }) => new Promise((resolve, reject) => {
+  const request = new XMLHttpRequest();
+  request.open(method, url);
+  for (const [name, value] of Object.entries(headers)) request.setRequestHeader(name, value);
+  const name = file.name ?? 'a imagem';
+  request.upload.onprogress = ({ loaded, total }) => toast(
+    loaded < total ? `Enviando ${name}: ${Math.floor((loaded / total) * 100)}%` : `Gravando ${name} no CDN…`,
+    { stay: true });
+  request.onload = () => resolve(new Response(request.response, { status: request.status }));
+  request.onerror = () => reject(new Error('upload_failed'));
+  request.send(file);
+});
+
 /** Calls the admin-cdn function, the only one that holds the CDN keys. */
 export async function cdnApi(method, params = {}, body) {
   const { data: { session } } = await db.auth.getSession();
   const isFile = body instanceof Blob;
-  const response = await fetch(`${config.SUPABASE_URL}/functions/v1/admin-cdn?${new URLSearchParams(params)}`, {
+  const send = isFile ? sendFile : fetch;
+  const response = await send(`${config.SUPABASE_URL}/functions/v1/admin-cdn?${new URLSearchParams(params)}`, {
     method,
     headers: {
       Authorization: `Bearer ${session?.access_token}`,
