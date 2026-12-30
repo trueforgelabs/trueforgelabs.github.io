@@ -1,4 +1,5 @@
 import { appLink, db, field, h, number, select, unwrap } from './core.js';
+import { loadItems } from './cdn.js';
 import { cdnPlan, supabasePlan } from './plan.js';
 
 const tile = (label, value) =>
@@ -44,6 +45,24 @@ function versionsCard(rows) {
       'Não informada: até a 1.0.17, o app não dizia a sua versão. Quem só entra pelo site também aparece aqui.') : null);
 }
 
+/** The code of the content is its title until the published content, which has the real one, arrives. */
+function contentCard(entry, published) {
+  const id = entry.post_id;
+  const name = h('h3', {}, id);
+  const subtitle = h('div', { className: 'muted' });
+  published.then((items) => {
+    const item = items.get(id);
+    if (!item) return;
+    name.textContent = item.title;
+    subtitle.textContent = `${item.ref} · ${id}`;
+  });
+  return h('article', { className: 'card file' },
+    h('div', {}, name, subtitle,
+      h('div', { className: 'muted' },
+        `Curtidas: ${number(entry.likes)} · Compartilhamentos: ${number(entry.shares)} · Salvos: ${number(entry.saves)}`)),
+    appLink(id.startsWith('reel-') ? 'reel' : 'post', id));
+}
+
 async function openReports() {
   const { count, error } = await db.from('image_reports').select('id', { count: 'exact', head: true }).eq('status', 'open');
   if (error) throw error;
@@ -52,6 +71,12 @@ async function openReports() {
 
 export async function showOverview(box) {
   const report = h('div');
+  const published = loadItems()
+    .then((items) => new Map(Object.values(items).flat().map((item) => [item.id, item])))
+    .catch((error) => {
+      console.error(error);
+      return new Map();
+    });
   const refresh = async () => {
     const requested = period.value;
     const [usage, versions] = await Promise.all(['admin_usage', 'admin_app_versions']
@@ -76,12 +101,7 @@ export async function showOverview(box) {
         tile('Publicações salvas', totals.saved_posts), tile('Passagens salvas', totals.saved_passages),
         tile('Devocionais', totals.devotionals)),
       h('h2', {}, 'Conteúdos com mais interação'),
-      ...usage.top.map((item) => h('article', { className: 'card file' },
-        h('div', {},
-          h('h3', {}, item.post_id),
-          h('div', { className: 'muted' },
-            `Curtidas: ${number(item.likes)} · Compartilhamentos: ${number(item.shares)} · Salvos: ${number(item.saves)}`)),
-        appLink(item.post_id.startsWith('reel-') ? 'reel' : 'post', item.post_id))));
+      ...usage.top.map((entry) => contentCard(entry, published)));
   };
   const period = select({ 30: '30 dias', 7: '7 dias', 90: '90 dias', 365: '1 ano' }, () => showPeriod());
   // Integer keys are listed in ascending order, so the default is set here.

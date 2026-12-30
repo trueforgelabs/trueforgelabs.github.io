@@ -6,7 +6,7 @@ const sections = { posts: 'Postagens', stories: 'Stories', reels: 'Cenas', portr
 const usedAs = { posts: 'postagem', stories: 'story', reels: 'cena', portraits: 'retrato' };
 
 /** Every post, story, scene and portrait of the published content, with its media. */
-async function loadItems() {
+export async function loadItems() {
   const { path } = await fetchPublished('content_manifest_v1.json');
   const { chapters } = await (await fetch(`${CDN}/${path}`)).json();
   const items = { posts: [], stories: [], reels: [], portraits: [] };
