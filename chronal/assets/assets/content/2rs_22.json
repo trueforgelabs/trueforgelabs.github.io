@@ -71,7 +71,7 @@
         "characterId": "josias",
         "time": "Palácio de Jerusalém · Décimo Oitavo Ano",
         "image": "assets/media/2rs_22/2rs22_livro_da_lei_post.jpg",
-        "mediaHint": "O jovem rei Josias rasgando as vestes enquanto o secretário Safã lê em voz alta um rolo antigo encontrado no templo, com o sacerdote Hilquias ao lado.",
+        "mediaHint": "Close em contra-plongée: Josias, de 26 anos, rasga as próprias vestes, com os olhos cheios de lágrimas. Safã abaixa o rolo, assustado. Aparência canônica: Josias, Safã.",
         "ref": "2 Rs 22.1–20 · ONBV",
         "caption": "O secretário Safã me disse: o sacerdote Hilquias me entregou um livro. E começou a ler diante de mim."
       }
@@ -80,23 +80,97 @@
   "postsByEra": {
     "2rs_22": [
       {
-        "id": "post-2rs22-livro-da-lei",
-        "type": "image",
+        "id": "post-2rs22-reforma-honesta",
+        "type": "carousel",
         "characterId": "josias",
-        "time": "Palácio de Jerusalém · Décimo Oitavo Ano",
-        "ref": "2 Rs 22.1–20 · ONBV",
-        "badge": "2 Reis 22 · Jerusalém · A Lei Reencontrada",
-        "image": "assets/media/2rs_22/2rs22_livro_da_lei_post.jpg",
-        "mediaHint": "O jovem rei Josias rasgando as vestes enquanto o secretário Safã lê em voz alta um rolo antigo encontrado no templo, com o sacerdote Hilquias ao lado.",
+        "time": "Templo de Jerusalém · Décimo Oitavo Ano",
+        "ref": "2 Rs 22.1–7 · ONBV",
+        "badge": "2 Reis 22 · Parte 1/3 · Mãos Honestas",
+        "image": null,
+        "mediaHint": "Plano médio: Josias, de 8 anos, sozinho à noite na sala do trono, olha uma harpa antiga pendurada na parede, lembrança de Davi. Luz de luar. Aparência canônica: Josias.",
         "featuredCharacters": [
           "josias",
-          "hulda"
+          "safa"
+        ],
+        "likes": 847,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Tinha oito anos quando me fizeram rei. Escolhi o caminho de "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " e procurei não me desviar nem para a direita nem para a esquerda. Aos vinte e seis, mandei "
+          },
+          {
+            "type": "mention",
+            "characterId": "safa",
+            "value": "@safa.escriba"
+          },
+          {
+            "type": "text",
+            "value": " ao templo: que a prata do povo pagasse carpinteiros e pedreiros. Ninguém precisou prestar contas, porque eram homens honestos."
+          }
+        ],
+        "verse": {
+          "id": "2rs-22-1-7",
+          "ref": "2 Reis 22.1–7",
+          "book": "2rs",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.22.NVI"
+        },
+        "contextNote": "A reforma de Josias repete o modo de trabalho do tempo de Joás (2 Rs 12.11–15).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_22/2rs22_josias_aos_oito_frame.jpg",
+            "label": "1/2 · Um rei de oito anos (2 Rs 22.1–2)",
+            "mediaHint": "Plano médio: Josias, de 8 anos, sozinho à noite na sala do trono, olha uma harpa antiga pendurada na parede, lembrança de Davi. Luz de luar. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_22/2rs22_josias_envia_safa_frame.jpg",
+            "label": "2/2 · A reforma do templo (2 Rs 22.3–7)",
+            "mediaHint": "Plano aberto: Josias, de 26 anos, no pátio do templo, entrega uma ordem a Safã. Carpinteiros e pedreiros trabalham em volta, e o sumo sacerdote Hilquias (uns 60 anos, barba branca longa, vestes de sumo sacerdote) recebe sacos de prata. Aparência canônica: Josias, Safã.",
+            "featuredCharacters": [
+              "josias",
+              "safa"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs22-livro-da-lei",
+        "type": "carousel",
+        "characterId": "josias",
+        "time": "Palácio de Jerusalém · Décimo Oitavo Ano",
+        "ref": "2 Rs 22.8–13 · ONBV",
+        "badge": "2 Reis 22 · Parte 2/3 · A Lei Reencontrada",
+        "image": null,
+        "mediaHint": "Plano médio num depósito empoeirado do templo: o sumo sacerdote Hilquias (uns 60 anos, barba branca longa, vestes de sumo sacerdote) ergue de uma arca um rolo antigo coberto de pó e o mostra a Safã. Um raio de luz bate no rolo. Aparência canônica: Safã.",
+        "featuredCharacters": [
+          "safa",
+          "josias"
         ],
         "likes": 914,
         "captionParts": [
           {
+            "type": "mention",
+            "characterId": "safa",
+            "value": "@safa.escriba"
+          },
+          {
             "type": "text",
-            "value": "Quando ouvi as palavras do "
+            "value": " veio prestar contas da obra e acrescentou: o sacerdote encontrou um livro. Começou a ler. Quando ouvi as palavras do "
           },
           {
             "type": "term",
@@ -105,33 +179,137 @@
           },
           {
             "type": "text",
-            "value": ", rasguei as minhas vestes. Nós e os nossos pais não obedecemos ao que está escrito nele! Mandei consultar o Senhor, e meus oficiais foram até "
-          },
-          {
-            "type": "mention",
-            "characterId": "hulda",
-            "value": "@hulda.profetisa"
-          },
-          {
-            "type": "text",
-            "value": ", na Cidade Baixa. Ela disse que a desgraça viria, mas que eu não a veria com os meus olhos."
+            "value": ", rasguei as minhas vestes. Nem nós nem os nossos pais obedecemos ao que está escrito nele! Mandei que fossem consultar o Senhor por mim e por todo o povo."
           }
         ],
         "verse": {
-          "id": "2rs-22-1-20",
-          "ref": "2 Reis 22.1–20",
+          "id": "2rs-22-8-13",
+          "ref": "2 Reis 22.8–13",
           "book": "2rs",
           "chapter": 22,
-          "fromVerse": 1,
+          "fromVerse": 8,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.22.NVI"
+        },
+        "contextNote": "Muitos estudiosos ligam o livro encontrado a Deuteronômio, por causa das bênçãos e maldições da aliança (Dt 28).",
+        "comments": [
+          {
+            "characterId": "safa",
+            "role": "Secretário do rei",
+            "text": "Li em voz alta para o rei. Antes de eu terminar, ele já tinha rasgado as vestes."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_22/2rs22_hilquias_encontra_o_livro_frame.jpg",
+            "label": "1/4 · “Encontrei um livro” (2 Rs 22.8)",
+            "mediaHint": "Plano médio num depósito empoeirado do templo: o sumo sacerdote Hilquias (uns 60 anos, barba branca longa, vestes de sumo sacerdote) ergue de uma arca um rolo antigo coberto de pó e o mostra a Safã. Um raio de luz bate no rolo. Aparência canônica: Safã.",
+            "featuredCharacters": [
+              "safa"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_22/2rs22_safa_le_o_livro_frame.jpg",
+            "label": "2/4 · Safã lê para o rei (2 Rs 22.9–10)",
+            "mediaHint": "Plano médio na sala do palácio: Safã, de pé, lê o rolo aberto. Josias, no trono, inclina-se para a frente, com a mão parada no ar. Aparência canônica: Josias, Safã.",
+            "featuredCharacters": [
+              "josias",
+              "safa"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_22/2rs22_livro_da_lei_post.jpg",
+            "label": "3/4 · As vestes rasgadas (2 Rs 22.11)",
+            "mediaHint": "Close em contra-plongée: Josias, de 26 anos, rasga as próprias vestes, com os olhos cheios de lágrimas. Safã abaixa o rolo, assustado. Aparência canônica: Josias, Safã.",
+            "featuredCharacters": [
+              "josias",
+              "safa"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_22/2rs22_josias_envia_oficiais_frame.jpg",
+            "label": "4/4 · “Consultem o Senhor” (2 Rs 22.12–13)",
+            "mediaHint": "Plano médio: Josias, de roupa rasgada, segura pelos ombros o sumo sacerdote Hilquias (uns 60 anos, barba branca longa, vestes de sumo sacerdote) e dá ordens urgentes a cinco homens, entre eles Safã, já com o rolo nos braços. Aparência canônica: Josias, Safã.",
+            "featuredCharacters": [
+              "josias",
+              "safa"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs22-hulda",
+        "type": "carousel",
+        "characterId": "hulda",
+        "time": "Jerusalém · Cidade Baixa",
+        "ref": "2 Rs 22.14–20 · ONBV",
+        "badge": "2 Reis 22 · Parte 3/3 · Digam ao Homem que os Enviou",
+        "image": null,
+        "mediaHint": "Plano aberto numa rua estreita: o sumo sacerdote Hilquias (uns 60 anos, barba branca longa, vestes de sumo sacerdote), Safã e mais três oficiais chegam à porta de Hulda, que os recebe com túnicas dobradas no braço, por ser esposa do encarregado do guarda-roupa real. Aparência canônica: Hulda, Safã.",
+        "featuredCharacters": [
+          "hulda",
+          "safa",
+          "josias"
+        ],
+        "likes": 683,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Cinco homens importantes vieram à minha casa, na Cidade Baixa. Dei a eles a palavra do Senhor sem enfeites: a desgraça virá sobre este lugar, como está escrito. Mas digam a "
+          },
+          {
+            "type": "mention",
+            "characterId": "josias",
+            "value": "@josias.juda"
+          },
+          {
+            "type": "text",
+            "value": " que o Senhor viu as suas lágrimas. Ele será sepultado em paz, e seus olhos não verão essa desgraça."
+          }
+        ],
+        "verse": {
+          "id": "2rs-22-14-20",
+          "ref": "2 Reis 22.14–20",
+          "book": "2rs",
+          "chapter": 22,
+          "fromVerse": 14,
           "toVerse": 20,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.22.NVI"
         },
         "contextNote": "Hulda é uma das profetisas do Antigo Testamento, ao lado de Miriã e Débora. O rei manda consultá-la, mesmo havendo outros profetas na época, como Jeremias e Sofonias.",
         "comments": [
           {
-            "characterId": "hulda",
-            "role": "Profetisa",
-            "text": "Visto que o seu coração se entristeceu e você se humilhou perante o Senhor, eu ouvirei a oração que fez, declara o Senhor."
+            "characterId": "josias",
+            "role": "Rei de Judá",
+            "text": "Ela não mandou nenhum elogio de rei. Mandou a verdade, e misericórdia junto."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_22/2rs22_oficiais_procuram_hulda_frame.jpg",
+            "label": "1/3 · Na Cidade Baixa (2 Rs 22.14)",
+            "mediaHint": "Plano aberto numa rua estreita: o sumo sacerdote Hilquias (uns 60 anos, barba branca longa, vestes de sumo sacerdote), Safã e mais três oficiais chegam à porta de Hulda, que os recebe com túnicas dobradas no braço, por ser esposa do encarregado do guarda-roupa real. Aparência canônica: Hulda, Safã.",
+            "featuredCharacters": [
+              "hulda",
+              "safa"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_22/2rs22_hulda_profetiza_frame.jpg",
+            "label": "2/3 · A palavra dura (2 Rs 22.15–17)",
+            "mediaHint": "Close de Hulda, de olhar firme, falando com a mão sobre o rolo aberto. A luz da janela divide o rosto dela entre claro e escuro. Aparência canônica: Hulda.",
+            "featuredCharacters": [
+              "hulda"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_22/2rs22_mensagem_para_josias_frame.jpg",
+            "label": "3/3 · “Eu ouvirei a oração” (2 Rs 22.18–20)",
+            "mediaHint": "Plano médio duplo, unido por um feixe de luz: de um lado, Hulda fala com ternura; do outro, Josias, ajoelhado no palácio, ouve a mensagem com as mãos no rosto. Aparência canônica: Hulda, Josias.",
+            "featuredCharacters": [
+              "hulda",
+              "josias"
+            ]
           }
         ]
       }
@@ -147,7 +325,7 @@
       "characterId": "josias",
       "videoAsset": "assets/media/2rs_22/videos/2rs22_livro_da_lei_reel.mp4",
       "posterAsset": "assets/media/2rs_22/2rs22_livro_da_lei_post.jpg",
-      "mediaHint": "O jovem rei Josias rasgando as vestes enquanto o secretário Safã lê em voz alta um rolo antigo encontrado no templo, com o sacerdote Hilquias ao lado.",
+      "mediaHint": "Close em contra-plongée: Josias, de 26 anos, rasga as próprias vestes, com os olhos cheios de lágrimas. Safã abaixa o rolo, assustado. Aparência canônica: Josias, Safã.",
       "durationLabel": "0:36",
       "likes": 992,
       "caption": "Um livro esquecido no templo me fez rasgar as vestes.",

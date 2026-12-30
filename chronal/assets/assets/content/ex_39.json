@@ -43,12 +43,12 @@
     "ex_39": [
       {
         "id": "post-ex39-vestes-concluidas",
-        "type": "image",
+        "type": "carousel",
         "characterId": "arao",
         "time": "Oficina de tecelagem · Fios de ouro batido",
         "ref": "Êx 39.1–31 · ONBV",
         "badge": "Êxodo 39 · Parte 1/2 · Vestes Sacerdotais Prontas",
-        "image": "assets/media/ex_39/ex39_vestes_prontas_post.jpg",
+        "image": null,
         "mediaHint": "Exposição luminosa na tenda dos artesãos: fios de ouro fino cortados e tecidos no Éfode, o Peitoral cravejado com as doze pedras preciosas, o manto azul com romãs e sinos e a coroa de ouro “Santidade ao Senhor” prontos para consagração.",
         "featuredCharacters": [
           "arao",
@@ -90,16 +90,39 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.39.NVI"
         },
         "contextNote": "A técnica de bater ouro em lâminas finíssimas e cortá-las em fios têxteis (v. 3) mostra o nível extraordinário de sofisticação artesanal que o Espírito de Deus deu à equipe no deserto!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_39/ex39_fios_ouro_frame.jpg",
+            "label": "1/3 · Fios de ouro batido entrelaçados no linho azul, púrpura e carmesim (Êx 39.1–7)",
+            "featuredCharacters": [
+              "bezalel"
+            ]
+          },
+          {
+            "image": "assets/media/ex_39/ex39_vestes_prontas_post.jpg",
+            "label": "2/3 · Peitoral das doze pedras gravadas e manto azul com sininhos (Êx 39.8–26)",
+            "featuredCharacters": [
+              "arao"
+            ]
+          },
+          {
+            "image": "assets/media/ex_39/ex39_coroa_santidade_frame.jpg",
+            "label": "3/3 · Turbantes brancos e diadema de ouro puro concluídos (Êx 39.27–31)",
+            "featuredCharacters": [
+              "arao"
+            ]
+          }
+        ]
       },
       {
         "id": "post-ex39-inspecao-bencao",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Sinai · Eco da Criação",
         "ref": "Êx 39.32–43 · ONBV",
         "badge": "Êxodo 39 · Parte 2/2 · Moisés abençoa a obra",
-        "image": "assets/media/ex_39/ex39_inspecao_bencao_post.jpg",
+        "image": null,
         "mediaHint": "Moisés (aparência canônica) erguendo as mãos em bênção solene diante de Bezalel, Aoliabe e todos os artesãos sorridentes ao lado de todas as peças prontas do Tabernáculo brilhando sob o céu limpo do Sinai.",
         "featuredCharacters": [
           "moises",
@@ -133,7 +156,25 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.39.NVI"
         },
         "contextNote": "Tudo está pronto para o momento mais glorioso do livro de Êxodo: no capítulo 40, no primeiro dia do segundo ano, o Tabernáculo é montado e a própria Glória de Deus desce para habitar nele!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_39/ex39_apresentacao_obra_frame.jpg",
+            "label": "1/2 · Todo o povo traz cada peça concluída do Tabernáculo diante de Moisés (Êx 39.32–41)",
+            "featuredCharacters": [
+              "moises",
+              "bezalel",
+              "aoliabe"
+            ]
+          },
+          {
+            "image": "assets/media/ex_39/ex39_inspecao_bencao_post.jpg",
+            "label": "2/2 · Moisés inspeciona cada detalhe e abençoa todos os artesãos (Êx 39.42–43)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          }
+        ]
       }
     ]
   },

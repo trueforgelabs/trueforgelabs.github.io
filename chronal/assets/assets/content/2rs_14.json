@@ -30,7 +30,7 @@
         "characterId": "criacao",
         "time": "Bete-Semes · Muro de Jerusalém",
         "image": "assets/media/2rs_14/2rs14_espinheiro_cedro_post.jpg",
-        "mediaHint": "Soldados de Israel derrubando um grande trecho do muro de Jerusalém, enquanto o rei Amazias de Judá é levado prisioneiro e ao fundo um cedro do Líbano domina um espinheiro pisoteado.",
+        "mediaHint": "Imagem da parábola: um cedro enorme do Líbano domina a paisagem, e aos seus pés um animal selvagem passa por cima de um espinheiro pequeno e retorcido. Montanhas com neve ao fundo.",
         "ref": "2 Rs 14.1–29 · ONBV",
         "caption": "Amazias voltou de Edom orgulhoso da vitória e mandou dizer ao rei de Israel: venha, vamos nos enfrentar cara a cara."
       }
@@ -39,20 +39,93 @@
   "postsByEra": {
     "2rs_14": [
       {
-        "id": "post-2rs14-espinheiro-cedro",
-        "type": "image",
-        "characterId": "criacao",
-        "time": "Bete-Semes · Muro de Jerusalém",
-        "ref": "2 Rs 14.1–29 · ONBV",
-        "badge": "2 Reis 14 · Judá e Israel · A Vitória que Subiu à Cabeça",
-        "image": "assets/media/2rs_14/2rs14_espinheiro_cedro_post.jpg",
-        "mediaHint": "Soldados de Israel derrubando um grande trecho do muro de Jerusalém, enquanto o rei Amazias de Judá é levado prisioneiro e ao fundo um cedro do Líbano domina um espinheiro pisoteado.",
-        "featuredCharacters": [],
-        "likes": 1218,
+        "id": "post-2rs14-justica-de-amazias",
+        "type": "carousel",
+        "characterId": "amazias",
+        "time": "Jerusalém · Vale do Sal",
+        "ref": "2 Rs 14.1–7 · ONBV",
+        "badge": "2 Reis 14 · Parte 1/4 · Cada Um pelo Seu Pecado",
+        "image": null,
+        "mediaHint": "Plano médio na sala do trono de Jerusalém: Amazias, de 25 anos, com a coroa recém-colocada, olha a espada do pai numa almofada. Pela janela, fumaça nos altares das colinas. Aparência canônica: Amazias.",
+        "featuredCharacters": [
+          "amazias"
+        ],
+        "likes": 881,
         "captionParts": [
           {
             "type": "text",
-            "value": "O rei Jeoás respondeu a Amazias com uma parábola: "
+            "value": "Quando o reino ficou firme nas minhas mãos, matei os oficiais que tinham assassinado meu pai, "
+          },
+          {
+            "type": "mention",
+            "characterId": "joas",
+            "value": "@joas.juda"
+          },
+          {
+            "type": "text",
+            "value": ". Os filhos deles eu poupei, como manda a Lei de Moisés: cada um paga pelo próprio pecado. Depois venci dez mil edomitas no vale do Sal e tomei Selá. Aquela vitória me subiu à cabeça."
+          }
+        ],
+        "verse": {
+          "id": "2rs-14-1-7",
+          "ref": "2 Reis 14.1–7",
+          "book": "2rs",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.14.NVI"
+        },
+        "contextNote": "Amazias segue Deuteronômio: os filhos não seriam mortos pelos pecados dos pais (Dt 24.16).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_14/2rs14_amazias_assume_frame.jpg",
+            "label": "1/3 · O novo rei (2 Rs 14.1–4)",
+            "mediaHint": "Plano médio na sala do trono de Jerusalém: Amazias, de 25 anos, com a coroa recém-colocada, olha a espada do pai numa almofada. Pela janela, fumaça nos altares das colinas. Aparência canônica: Amazias.",
+            "featuredCharacters": [
+              "amazias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_14/2rs14_filhos_poupados_frame.jpg",
+            "label": "2/3 · Os filhos poupados (2 Rs 14.5–6)",
+            "mediaHint": "Plano médio no pátio do palácio: Amazias, com um rolo da Lei aberto na mão, manda os guardas soltarem crianças e jovens assustados, que correm para as mães. Aparência canônica: Amazias.",
+            "featuredCharacters": [
+              "amazias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_14/2rs14_vale_do_sal_frame.jpg",
+            "label": "3/3 · Vitória no vale do Sal (2 Rs 14.7)",
+            "mediaHint": "Plano aberto num vale branco de sal entre penhascos vermelhos: Amazias, no alto de uma rocha, ergue a espada diante da cidade de Selá conquistada. Soldados comemoram. Aparência canônica: Amazias.",
+            "featuredCharacters": [
+              "amazias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs14-espinheiro-cedro",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Bete-Semes · Muro de Jerusalém",
+        "ref": "2 Rs 14.8–16 · ONBV",
+        "badge": "2 Reis 14 · Parte 2/4 · A Vitória que Subiu à Cabeça",
+        "image": null,
+        "mediaHint": "Plano médio: Amazias, orgulhoso, com despojos de Edom ao redor, despacha um mensageiro a cavalo e aponta para o norte. Um conselheiro idoso balança a cabeça. Aparência canônica: Amazias.",
+        "featuredCharacters": [
+          "amazias"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "amazias",
+            "value": "@amazias.juda"
+          },
+          {
+            "type": "text",
+            "value": " desafiou o rei de Israel, e Jeoás respondeu com uma parábola: "
           },
           {
             "type": "term",
@@ -61,20 +134,187 @@
           },
           {
             "type": "text",
-            "value": ". Você venceu Edom e ficou orgulhoso; fique em casa. Amazias não ouviu. Em Bete-Semes, Judá fugiu, e Jeoás derrubou o muro de Jerusalém e levou o ouro e a prata do templo."
+            "value": ". Contente-se com a sua glória e fique em casa! Amazias não ouviu. Em Bete-Semes, Judá fugiu, e Jeoás derrubou o muro de Jerusalém e levou o ouro e a prata do templo."
           }
         ],
         "verse": {
-          "id": "2rs-14-1-29",
-          "ref": "2 Reis 14.1–29",
+          "id": "2rs-14-8-16",
+          "ref": "2 Reis 14.8–16",
           "book": "2rs",
           "chapter": 14,
-          "fromVerse": 1,
+          "fromVerse": 8,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.14.NVI"
+        },
+        "contextNote": "O trecho derrubado do muro tinha cerca de cento e oitenta metros (2 Rs 14.13).",
+        "comments": [
+          {
+            "characterId": "amazias",
+            "role": "Rei de Judá",
+            "text": "Ele me chamou de espinheiro. Eu devia ter escutado o resto da história."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_14/2rs14_desafio_de_amazias_frame.jpg",
+            "label": "1/5 · O desafio (2 Rs 14.8)",
+            "mediaHint": "Plano médio: Amazias, orgulhoso, com despojos de Edom ao redor, despacha um mensageiro a cavalo e aponta para o norte. Um conselheiro idoso balança a cabeça. Aparência canônica: Amazias.",
+            "featuredCharacters": [
+              "amazias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_14/2rs14_espinheiro_cedro_post.jpg",
+            "label": "2/5 · O espinheiro e o cedro (2 Rs 14.9–10)",
+            "mediaHint": "Imagem da parábola: um cedro enorme do Líbano domina a paisagem, e aos seus pés um animal selvagem passa por cima de um espinheiro pequeno e retorcido. Montanhas com neve ao fundo."
+          },
+          {
+            "image": "assets/media/2rs_14/2rs14_derrota_em_bete_semes_frame.jpg",
+            "label": "3/5 · A derrota em Bete-Semes (2 Rs 14.11–12)",
+            "mediaHint": "Plano aberto: soldados de Judá fogem em todas as direções, largando escudos num trigal. O rei Jeoás de Israel (uns 30 anos, barba castanha aparada, couraça sob manto verde-escuro) avança no centro da linha de Israel."
+          },
+          {
+            "image": "assets/media/2rs_14/2rs14_muro_derrubado_frame.jpg",
+            "label": "4/5 · O muro derrubado (2 Rs 14.13–14)",
+            "mediaHint": "Plano aberto: um grande trecho do muro de Jerusalém desaba em pedras e pó. Em primeiro plano, Amazias, de mãos amarradas, assiste ao lado do rei Jeoás de Israel (uns 30 anos, barba castanha aparada, couraça sob manto verde-escuro). Carroças levam ouro do templo. Aparência canônica: Amazias.",
+            "featuredCharacters": [
+              "amazias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_14/2rs14_jeroboao_assume_israel_frame.jpg",
+            "label": "5/5 · Jeroboão no lugar do pai (2 Rs 14.15–16)",
+            "mediaHint": "Sala do trono de Samaria: o rei Jeroboão, filho de Jeoás (uns 40 anos, barba farta preta, manto dourado; não é o filho de Nebate) recebe a coroa ao lado do esquife coberto do pai. Entre os tesouros da sala, taças de ouro trazidas de Jerusalém."
+          }
+        ]
+      },
+      {
+        "id": "post-2rs14-morte-em-laquis",
+        "type": "carousel",
+        "characterId": "uzias",
+        "time": "Láquis · Jerusalém",
+        "ref": "2 Rs 14.17–22 · ONBV",
+        "badge": "2 Reis 14 · Parte 3/4 · Rei aos Dezesseis",
+        "image": null,
+        "mediaHint": "Plano aberto noturno: Amazias, já envelhecido, foge a cavalo, sozinho, com a fortaleza de Láquis à frente. Atrás dele, na curva da estrada, tochas o seguem. Aparência canônica: Amazias.",
+        "featuredCharacters": [
+          "amazias",
+          "uzias"
+        ],
+        "likes": 717,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Conspiraram contra meu pai em Jerusalém. "
+          },
+          {
+            "type": "mention",
+            "characterId": "amazias",
+            "value": "@amazias.juda"
+          },
+          {
+            "type": "text",
+            "value": " fugiu para Láquis, mas os assassinos foram atrás dele. Trouxeram o corpo dele sobre cavalos, e o povo de Judá me fez rei. Eu tinha dezesseis anos. Reconstruí Elate e a devolvi a Judá."
+          }
+        ],
+        "verse": {
+          "id": "2rs-14-17-22",
+          "ref": "2 Reis 14.17–22",
+          "book": "2rs",
+          "chapter": 14,
+          "fromVerse": 17,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.14.NVI"
+        },
+        "contextNote": "Amazias viveu ainda quinze anos depois da morte de Jeoás (2 Rs 14.17).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_14/2rs14_fuga_para_laquis_frame.jpg",
+            "label": "1/3 · A fuga para Láquis (2 Rs 14.17–19)",
+            "mediaHint": "Plano aberto noturno: Amazias, já envelhecido, foge a cavalo, sozinho, com a fortaleza de Láquis à frente. Atrás dele, na curva da estrada, tochas o seguem. Aparência canônica: Amazias.",
+            "featuredCharacters": [
+              "amazias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_14/2rs14_corpo_de_amazias_frame.jpg",
+            "label": "2/3 · A volta sobre cavalos (2 Rs 14.20)",
+            "mediaHint": "Plano aberto na porta de Jerusalém: cavalos trazem um corpo coberto por um manto real. Uzias, de 16 anos, espera imóvel, com o povo em silêncio. Aparência canônica: Uzias.",
+            "featuredCharacters": [
+              "uzias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_14/2rs14_uzias_em_elate_frame.jpg",
+            "label": "3/3 · O jovem rei em Elate (2 Rs 14.21–22)",
+            "mediaHint": "Plano aberto à beira do mar Vermelho: Uzias, com uns 20 anos, acompanha pedreiros que erguem os muros do porto de Elate. Barcos na praia e luz de manhã. Aparência canônica: Uzias.",
+            "featuredCharacters": [
+              "uzias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs14-fronteiras-de-israel",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Lebo-Hamate · Mar Morto",
+        "ref": "2 Rs 14.23–29 · ONBV",
+        "badge": "2 Reis 14 · Parte 4/4 · O Senhor Viu o Sofrimento",
+        "image": null,
+        "mediaHint": "Plano médio na corte de Samaria: Jonas aponta num mapa de couro o caminho de Lebo-Hamate ao mar Morto. O rei Jeroboão, filho de Jeoás (uns 40 anos, barba farta preta, manto dourado; não é o filho de Nebate) se inclina, interessado, com um bezerro de ouro pequeno no nicho atrás. Aparência canônica: Jonas.",
+        "featuredCharacters": [
+          "jonas"
+        ],
+        "likes": 800,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em Israel reinou outro Jeroboão, por quarenta e um anos, e ele não deixou os pecados do primeiro. Mesmo assim, o Senhor viu o grande sofrimento do povo, de escravos e de livres, e ninguém os socorria. Por meio desse rei, Israel recuperou suas fronteiras, como "
+          },
+          {
+            "type": "mention",
+            "characterId": "jonas",
+            "value": "@jonas.filho.de.amitai"
+          },
+          {
+            "type": "text",
+            "value": ", o profeta de Gate-Héfer, tinha anunciado."
+          }
+        ],
+        "verse": {
+          "id": "2rs-14-23-29",
+          "ref": "2 Reis 14.23–29",
+          "book": "2rs",
+          "chapter": 14,
+          "fromVerse": 23,
           "toVerse": 29,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.14.NVI"
         },
         "contextNote": "O Senhor ainda tem compaixão de Israel e o salva pela mão de Jeroboão, filho de Jeoás (2 Rs 14.26–27). É a época dos profetas Amós e Oseias.",
-        "comments": []
+        "comments": [
+          {
+            "characterId": "jonas",
+            "role": "Profeta de Gate-Héfer",
+            "text": "Essa mensagem eu levei sem reclamar: eram boas notícias para a minha gente."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_14/2rs14_jonas_diante_do_rei_frame.jpg",
+            "label": "1/2 · A palavra de Jonas (2 Rs 14.23–25)",
+            "mediaHint": "Plano médio na corte de Samaria: Jonas aponta num mapa de couro o caminho de Lebo-Hamate ao mar Morto. O rei Jeroboão, filho de Jeoás (uns 40 anos, barba farta preta, manto dourado; não é o filho de Nebate) se inclina, interessado, com um bezerro de ouro pequeno no nicho atrás. Aparência canônica: Jonas.",
+            "featuredCharacters": [
+              "jonas"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_14/2rs14_fronteiras_recuperadas_frame.jpg",
+            "label": "2/2 · As fronteiras recuperadas (2 Rs 14.26–29)",
+            "mediaHint": "Plano aberto no norte: o rei Jeroboão, filho de Jeoás (uns 40 anos, barba farta preta, manto dourado; não é o filho de Nebate), num carro, entra em território retomado, e famílias pobres e escravos libertos saem para a estrada, emocionados."
+          }
+        ]
       }
     ]
   },
@@ -88,7 +328,7 @@
       "characterId": "criacao",
       "videoAsset": "assets/media/2rs_14/videos/2rs14_espinheiro_cedro_reel.mp4",
       "posterAsset": "assets/media/2rs_14/2rs14_espinheiro_cedro_post.jpg",
-      "mediaHint": "Soldados de Israel derrubando um grande trecho do muro de Jerusalém, enquanto o rei Amazias de Judá é levado prisioneiro e ao fundo um cedro do Líbano domina um espinheiro pisoteado.",
+      "mediaHint": "Imagem da parábola: um cedro enorme do Líbano domina a paisagem, e aos seus pés um animal selvagem passa por cima de um espinheiro pequeno e retorcido. Montanhas com neve ao fundo.",
       "durationLabel": "0:36",
       "likes": 1264,
       "caption": "O espinheiro pediu a filha do cedro, e um animal selvagem passou por cima dele.",

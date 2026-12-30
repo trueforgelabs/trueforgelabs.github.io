@@ -68,12 +68,12 @@
     "ex_32": [
       {
         "id": "post-ex32-bezerro-intercessao",
-        "type": "image",
+        "type": "carousel",
         "characterId": "arao",
         "time": "Acampamento · Impaciência e idolatria",
         "ref": "Êx 32.1–14 · ONBV",
         "badge": "Êxodo 32 · Parte 1/3 · O Bezerro de Ouro",
-        "image": "assets/media/ex_32/ex32_bezerro_ouro_post.jpg",
+        "image": null,
         "mediaHint": "Acampamento caótico diante do Sinai: multidão festejando ao redor de um bezerro de ouro enquanto no cume iluminado Moisés suplica a Deus que poupe Israel.",
         "featuredCharacters": [
           "arao",
@@ -114,16 +114,32 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.32.NVI"
         },
         "contextNote": "Repare na rapidez assustadora da queda: apenas 40 dias após jurar “faremos tudo o que o Senhor ordenou” (Êx 24.7), Israel viola os dois primeiros mandamentos ao pé da própria montanha onde ouviu a voz de Deus!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_32/ex32_bezerro_ouro_post.jpg",
+            "label": "1/2 · Impaciência no acampamento e fundição do bezerro de ouro (Êx 32.1–6)",
+            "featuredCharacters": [
+              "arao"
+            ]
+          },
+          {
+            "image": "assets/media/ex_32/ex32_intercessao_monte_frame.jpg",
+            "label": "2/2 · No alto do Sinai, Moisés intercede lembrando Abraão, Isaque e Jacó (Êx 32.7–14)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          }
+        ]
       },
       {
         "id": "post-ex32-tabuas-quebradas-confronto",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Pé do Sinai · Confronto e disciplina",
         "ref": "Êx 32.15–29 · ONBV",
         "badge": "Diálogo · Parte 2/3 · “Que te fez este povo?”",
-        "image": "assets/media/ex_32/ex32_tabuas_quebradas_post.jpg",
+        "image": null,
         "mediaHint": "Moisés e Josué (aparências canônicas) descendo o Sinai diante do bezerro de ouro e das tábuas de pedra partidas no chão enquanto Moisés confronta Arão cabisbaixo.",
         "featuredCharacters": [
           "moises",
@@ -181,6 +197,25 @@
                 "role": "Desculpa frágil (Êx 32.22–24)",
                 "text": "Não te acendas em ira, meu senhor! Você sabe como este povo é propenso ao mal... Eles me deram o ouro, eu o joguei no fogo e — saiu este bezerro! (Enquanto eu inventava desculpas, Moisés chamou “Quem é do Senhor, venha até mim!” e os levitas se colocaram ao lado dele para conter a rebelião.)"
               }
+            ]
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/ex_32/ex32_tabuas_quebradas_post.jpg",
+            "label": "1/2 · Descendo com Josué, Moisés quebra as tábuas ao ver a idolatria (Êx 32.15–20)",
+            "featuredCharacters": [
+              "moises",
+              "josue",
+              "arao"
+            ]
+          },
+          {
+            "image": "assets/media/ex_32/ex32_quem_do_senhor_frame.jpg",
+            "label": "2/2 · Confronto com Arão e o chamado decisivo: quem é do Senhor? (Êx 32.21–29)",
+            "featuredCharacters": [
+              "moises",
+              "arao"
             ]
           }
         ]

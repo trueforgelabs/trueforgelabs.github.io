@@ -121,25 +121,33 @@
   "postsByEra": {
     "rt_04": [
       {
-        "id": "post-rt04-porta-cidade",
+        "id": "post-rt04-ancioes-portao",
         "type": "image",
         "characterId": "boaz",
-        "time": "Porta da Cidade · Belém de Efrata",
-        "ref": "Rt 4.1–22 · ONBV",
-        "badge": "Rute 4 · A Sandália · Obede Nasce em Belém",
-        "image": "assets/media/rt_04/rt04_porta_cidade_post.jpg",
-        "mediaHint": "Boaz diante de dez anciãos na porta de Belém, recebendo a sandália do outro parente; em destaque ao lado, Noemi idosa sorrindo com o bebê Obede no colo e Rute ao seu lado.",
+        "time": "Portão de Belém · Manhã",
+        "ref": "Rt 4.1–6 · ONBV",
+        "badge": "Rute 4 · Parte 1/4 · Os Dez Anciãos no Portão",
+        "image": "assets/media/rt_04/rt04_ancioes_portao_post.jpg",
+        "mediaHint": "Pela manhã sob o grande arco de pedra do portão de Belém, Boaz senta-se com o parente mais próximo e dez anciãos respeitáveis da cidade discutindo a compra da terra de Elimeleque e o resgate de Rute.",
         "featuredCharacters": [
           "boaz",
-          "rute",
           "noemi",
-          "obede"
+          "rute"
         ],
-        "likes": 848,
+        "likes": 825,
         "captionParts": [
           {
             "type": "text",
-            "value": "Vocês são testemunhas! Comprei de "
+            "value": "Logo cedo fui ao portão de Belém, reuni dez anciãos da cidade e chamei o parente mais próximo de "
+          },
+          {
+            "type": "mention",
+            "characterId": "elimeleque",
+            "value": "@elimeleque"
+          },
+          {
+            "type": "text",
+            "value": ". Primeiro ele topou comprar a terra de "
           },
           {
             "type": "mention",
@@ -148,7 +156,7 @@
           },
           {
             "type": "text",
-            "value": " toda a propriedade de Elimeleque e recebi "
+            "value": " — mas quando avisei que o resgate incluía casar-se com "
           },
           {
             "type": "mention",
@@ -157,16 +165,40 @@
           },
           {
             "type": "text",
-            "value": ", a moabita, como minha esposa. Os anciãos abençoaram a nossa casa como a de Raquel e Lia. Hoje nasceu "
-          },
-          {
-            "type": "mention",
-            "characterId": "obede",
-            "value": "@obede.belem"
-          },
+            "value": " para levantar descendência ao falecido, ele recuou temendo prejudicar sua própria herança!"
+          }
+        ],
+        "verse": {
+          "id": "rt-04-1-6",
+          "ref": "Rute 4.1–6",
+          "book": "rt",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.4.NVI"
+        },
+        "contextNote": "O portão da cidade era o tribunal público do antigo Israel; a recusa do parente anônimo abre o caminho legal e honroso para Boaz.",
+        "comments": []
+      },
+      {
+        "id": "post-rt04-porta-cidade",
+        "type": "image",
+        "characterId": "boaz",
+        "time": "Portão de Belém · Testemunho Público",
+        "ref": "Rt 4.7–12 · ONBV",
+        "badge": "Rute 4 · Parte 2/4 · O Sinal da Sandália",
+        "image": "assets/media/rt_04/rt04_porta_cidade_post.jpg",
+        "mediaHint": "Boaz diante de dez anciãos na porta de Belém, recebendo a sandália do outro parente; em destaque ao lado, Noemi idosa sorrindo com o bebê Obede no colo e Rute ao seu lado.",
+        "featuredCharacters": [
+          "boaz",
+          "rute",
+          "noemi"
+        ],
+        "likes": 935,
+        "captionParts": [
           {
             "type": "text",
-            "value": ", e as vizinhas gritam pela rua que Noemi tem outro filho! O outro parente "
+            "value": "Conforme o antigo costume de Israel para selar a transferência de direito, o parente "
           },
           {
             "type": "term",
@@ -175,19 +207,89 @@
           },
           {
             "type": "text",
-            "value": ", e o Senhor fez o resto."
+            "value": " e a entregou a mim! Declarei diante dos dez anciãos e de todo o povo: vocês são testemunhas de que hoje resgato as terras da família e tomo "
+          },
+          {
+            "type": "mention",
+            "characterId": "rute",
+            "value": "@rute.moabita"
+          },
+          {
+            "type": "text",
+            "value": " como minha esposa! Todos responderam abençoando nossa casa como as de Raquel e Lia."
           }
         ],
         "verse": {
-          "id": "rt-04-1-22",
-          "ref": "Rute 4.1–22",
+          "id": "rt-04-7-12",
+          "ref": "Rute 4.7–12",
           "book": "rt",
           "chapter": 4,
-          "fromVerse": 1,
-          "toVerse": 22,
+          "fromVerse": 7,
+          "toVerse": 12,
           "externalUrl": "https://www.bible.com/pt/bible/129/RUT.4.NVI"
         },
-        "contextNote": "Obede é o pai de Jessé e avô de Davi (Rt 4.17): a lealdade de uma moabita no tempo dos juízes prepara a família do futuro rei de Israel.",
+        "contextNote": "Tirar e entregar a sandália (Rt 4.7–8) simbolizava transferir o direito de pisar e possuir legalmente a propriedade.",
+        "comments": []
+      },
+      {
+        "id": "post-rt04-nascimento-obede",
+        "type": "image",
+        "characterId": "noemi",
+        "time": "Casa de Boaz e Rute · Belém",
+        "ref": "Rt 4.13–17 · ONBV",
+        "badge": "Rute 4 · Parte 3/4 · Nasceu um Filho a Noemi!",
+        "image": "assets/media/rt_04/rt04_nascimento_obede_post.jpg",
+        "mediaHint": "No pátio ensolarado da casa de Boaz em Belém, Noemi radiante de alegria segura no colo o recém-nascido Obede cercada pelas mulheres vizinhas sorrindo em festa, enquanto Boaz e Rute observam emocionados lado a lado.",
+        "featuredCharacters": [
+          "noemi",
+          "rute",
+          "boaz",
+          "obede"
+        ],
+        "likes": 1012,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor abençoou o casamento de "
+          },
+          {
+            "type": "mention",
+            "characterId": "boaz",
+            "value": "@boaz.belem"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "rute",
+            "value": "@rute.moabita"
+          },
+          {
+            "type": "text",
+            "value": ", e ela deu à luz um menino! Tomei o pequeno "
+          },
+          {
+            "type": "mention",
+            "characterId": "obede",
+            "value": "@obede.belem"
+          },
+          {
+            "type": "text",
+            "value": " no meu colo enquanto as mulheres de Belém celebravam: a sua nora que a ama vale mais que sete filhos! A amargura de Mara deu lugar à mais doce alegria."
+          }
+        ],
+        "verse": {
+          "id": "rt-04-13-17",
+          "ref": "Rute 4.13–17",
+          "book": "rt",
+          "chapter": 4,
+          "fromVerse": 13,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.4.NVI"
+        },
+        "contextNote": "Obede significa 'servo' — o menino restaurará a velhice de Noemi e se tornará o avô do rei Davi.",
         "comments": [
           {
             "characterId": "noemi",
@@ -200,7 +302,118 @@
                 "text": "Ele é seu também, minha sogra. Eu sempre disse que nunca a deixaria."
               }
             ]
+          }
+        ]
+      },
+      {
+        "id": "post-rt04-linhagem-davi",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Belém de Judá · Linhagem Real",
+        "ref": "Rt 4.18–22 · ONBV",
+        "badge": "Rute 4 · Parte 4/4 · De Boaz e Rute Até Davi",
+        "image": "assets/media/rt_04/rt04_linhagem_davi_post.jpg",
+        "mediaHint": "Panorama dourado das colinas e campos de trigo de Belém ao amanhecer, onde Boaz e Rute caminham em paz com o pequeno Obede no colo olhando o horizonte que anuncia a linhagem real de Jessé e do futuro rei Davi.",
+        "featuredCharacters": [
+          "boaz",
+          "rute",
+          "obede",
+          "salmom",
+          "naassom",
+          "aminadabe",
+          "rao",
+          "hezrom"
+        ],
+        "likes": 945,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A história silenciosa de fidelidade em Belém entra no coração do plano de Deus: de Perez, "
           },
+          {
+            "type": "mention",
+            "characterId": "hezrom",
+            "value": "@hezrom.juda"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "rao",
+            "value": "@rao.juda"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "aminadabe",
+            "value": "@aminadabe.juda"
+          },
+          {
+            "type": "text",
+            "value": ", "
+          },
+          {
+            "type": "mention",
+            "characterId": "naassom",
+            "value": "@naassom.juda"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "salmom",
+            "value": "@salmom.juda"
+          },
+          {
+            "type": "text",
+            "value": " nasceu "
+          },
+          {
+            "type": "mention",
+            "characterId": "boaz",
+            "value": "@boaz.belem"
+          },
+          {
+            "type": "text",
+            "value": "; de Boaz e "
+          },
+          {
+            "type": "mention",
+            "characterId": "rute",
+            "value": "@rute.moabita"
+          },
+          {
+            "type": "text",
+            "value": " nasceu "
+          },
+          {
+            "type": "mention",
+            "characterId": "obede",
+            "value": "@obede.belem"
+          },
+          {
+            "type": "text",
+            "value": ", pai de Jessé — e Jessé foi o pai do rei Davi!"
+          }
+        ],
+        "verse": {
+          "id": "rt-04-18-22",
+          "ref": "Rute 4.18–22",
+          "book": "rt",
+          "chapter": 4,
+          "fromVerse": 18,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.4.NVI"
+        },
+        "contextNote": "Obede é o pai de Jessé e avô de Davi (Rt 4.17): a lealdade de uma moabita no tempo dos juízes prepara a família do futuro rei de Israel.",
+        "comments": [
           {
             "characterId": "criacao",
             "role": "Crônicas da Aliança",

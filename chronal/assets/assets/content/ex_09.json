@@ -142,12 +142,12 @@
       },
       {
         "id": "post-ex09-saraiva-fogo",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Céus do Egito · 7ª Praga · Saraiva e fogo",
         "ref": "Êx 9.13–35 · ONBV",
         "badge": "Êxodo 9 · Parte 3/3 · 7ª Praga · Tempestade de fogo",
-        "image": "assets/media/ex_09/ex09_saraiva_fogo_post.jpg",
+        "image": null,
         "mediaHint": "Céu tempestuoso monumental sobre o Egito com relâmpagos dourados, fogo correndo sobre o solo e chuva de pedras de granizo enquanto Moisés ergue seu cajado e Gósen brilha intocada ao longe.",
         "featuredCharacters": [
           "moises",
@@ -197,7 +197,32 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.9.NVI"
         },
         "contextNote": "O versículo 32 guarda um detalhe agrícola preciso que prepara a 8ª praga: o trigo e o centeio ainda eram tardios e escaparam da saraiva — mas seriam devorados pelos gafanhotos no capítulo seguinte!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_09/ex09_aviso_rebanhos_frame.jpg",
+            "label": "1/3 · Moisés alerta: quem temer a palavra recolha o gado em casa (Êx 9.13–21)",
+            "featuredCharacters": [
+              "moises",
+              "farao_exodo"
+            ]
+          },
+          {
+            "image": "assets/media/ex_09/ex09_saraiva_fogo_post.jpg",
+            "label": "2/3 · Trovões, granizo devastador e fogo correndo pela terra (Êx 9.22–26)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/ex_09/ex09_farao_confessa_frame.jpg",
+            "label": "3/3 · Faraó admite ter errado, mas quebra a palavra quando cessa a chuva (Êx 9.27–35)",
+            "featuredCharacters": [
+              "moises",
+              "farao_exodo"
+            ]
+          }
+        ]
       }
     ]
   },

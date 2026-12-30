@@ -61,12 +61,12 @@
     "gn_43": [
       {
         "id": "post-gn43-juda-fiador",
-        "type": "image",
+        "type": "carousel",
         "characterId": "juda",
         "time": "Canaã · “Envie o menino comigo”",
         "ref": "Gn 43.1–15 · ONBV",
         "badge": "Diálogo · Parte 1/3 · O novo Judá",
-        "image": "assets/media/gn_43/gn43_juda_fiador_post.jpg",
+        "image": null,
         "mediaHint": "Tenda de Israel em Canaã: Jacó idoso (aparência canônica) ouvindo com emoção a promessa solene de Judá (aparência canônica) enquanto os irmãos preparam presentes de bálsamo, mel, pistache, amêndoas e prata em dobro.",
         "featuredCharacters": [
           "juda",
@@ -144,16 +144,34 @@
               }
             ]
           }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/gn_43/gn43_juda_fiador_post.jpg",
+            "label": "1/2 · Judá oferece a própria vida como fiador por Benjamim diante de Jacó (Gn 43.1–10)",
+            "featuredCharacters": [
+              "juda",
+              "jaco"
+            ]
+          },
+          {
+            "image": "assets/media/gn_43/gn43_presentes_canaa_frame.jpg",
+            "label": "2/2 · Jacó envia bálsamo, mel, pistache, prata dobrada e entrega tudo a Deus (Gn 43.11–15)",
+            "featuredCharacters": [
+              "jaco",
+              "juda"
+            ]
+          }
         ]
       },
       {
         "id": "post-gn43-paz-casa-jose",
-        "type": "image",
+        "type": "carousel",
         "characterId": "jose",
         "time": "Residência de José · “Deus seja gracioso, meu filho”",
         "ref": "Gn 43.16–30 · ONBV",
         "badge": "Gênesis 43 · Parte 2/3 · Rever Benjamim",
-        "image": "assets/media/gn_43/gn43_reencontro_benjamim_post.jpg",
+        "image": null,
         "mediaHint": "Pátio ensolarado da casa de José no Egito: Simeão liberto reunido aos irmãos enquanto José (aparência canônica) olha com profunda ternura e olhos marejados para o irmão caçula Benjamim (aparência canônica).",
         "featuredCharacters": [
           "jose",
@@ -205,7 +223,23 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/GEN.43.NVI"
         },
         "contextNote": "É a segunda vez que José chora escondido (Gn 42.24 e 43.30). Apesar da postura firme do teste, seu coração não guarda rancor algum — transborda de amor pela família.",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/gn_43/gn43_mordomo_paz_frame.jpg",
+            "label": "1/2 · Medo à porta da casa de José acalmado pelo mordomo trazendo Simeão (Gn 43.16–25)",
+            "featuredCharacters": [
+              "juda"
+            ]
+          },
+          {
+            "image": "assets/media/gn_43/gn43_reencontro_benjamim_post.jpg",
+            "label": "2/2 · José vê seu irmão Benjamim e corre ao quarto para chorar escondido (Gn 43.26–30)",
+            "featuredCharacters": [
+              "jose"
+            ]
+          }
+        ]
       },
       {
         "id": "post-gn43-banquete-porcao",

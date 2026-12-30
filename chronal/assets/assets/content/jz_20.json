@@ -3,9 +3,9 @@
   "terms": {
     "comoUmSoHomem": {
       "word": "como um só homem",
-      "characterId": "anciaos_israel",
-      "question": "Se o Senhor mandou subir contra Benjamim, por que vocês perderam as duas primeiras batalhas?",
-      "characterAnswer": "Porque subimos confiantes na nossa força e no nosso número! Só na terceira vez jejuamos, choramos e oferecemos holocaustos diante do Senhor em Betel. A unidade que tínhamos era contra Benjamim — mas ainda precisávamos de humildade diante de Deus.",
+      "characterId": "criacao",
+      "question": "Se o Senhor mandou subir contra Benjamim, por que Israel perdeu as duas primeiras batalhas?",
+      "characterAnswer": "Porque as tribos subiram confiantes na própria força numérica. Só na terceira vez jejuaram, choraram e ofereceram holocaustos diante do Senhor em Betel, aprendendo que unidade sem humildade diante de Deus não basta.",
       "appNote": "A expressão 'como um só homem' (Jz 20.1, 8, 11) mostra uma unidade nacional que Israel não teve contra os inimigos externos ao longo do livro — só contra um irmão.",
       "ref": "Jz 20.8–11, 26–28 · ONBV"
     }
@@ -18,7 +18,6 @@
       "state": "playable",
       "description": "Todo Israel, de Dã a Berseba, se reúne em Mispá. Benjamim se recusa a entregar os culpados de Gibeá. Israel perde duas batalhas, chora em Betel, consulta o Senhor por meio de Fineias e, na terceira, vence por emboscada; restam apenas seiscentos benjamitas na rocha de Rimom.",
       "avatars": [
-        "anciaos_israel",
         "fineias",
         "levita_efraim"
       ],
@@ -29,36 +28,35 @@
     "jz_20": [
       {
         "id": "st-jz20-1",
-        "characterId": "anciaos_israel",
+        "characterId": "criacao",
         "time": "Assembleia de Mispá · Diante de Gibeá",
         "image": "assets/media/jz_20/jz20_guerra_benjamim_post.jpg",
         "mediaHint": "Exército das tribos de Israel reunido diante das colinas de Gibeá, enquanto uma coluna de fumaça sobe da cidade e Fineias, idoso, ergue as mãos junto à arca em Betel.",
         "ref": "Jz 20.1–48 · ONBV",
-        "caption": "Quatrocentos mil homens de espada se reuniram em Mispá, como um só homem. Pedimos a Benjamim que entregasse os culpados de Gibeá, e eles preferiram a guerra contra os próprios irmãos."
+        "caption": "Quatrocentos mil homens de espada se reuniram em Mispá como um só homem, mas Benjamim recusou entregar os culpados de Gibeá e deflagrou uma guerra civil trágica."
       }
     ]
   },
   "postsByEra": {
     "jz_20": [
       {
-        "id": "post-jz20-guerra-benjamim",
-        "type": "image",
-        "characterId": "anciaos_israel",
-        "time": "Assembleia de Mispá · Diante de Gibeá",
-        "ref": "Jz 20.1–48 · ONBV",
-        "badge": "Juízes 20 · Mispá · Israel contra Benjamim",
-        "image": "assets/media/jz_20/jz20_guerra_benjamim_post.jpg",
-        "mediaHint": "Exército das tribos de Israel reunido diante das colinas de Gibeá, enquanto uma coluna de fumaça sobe da cidade e Fineias, idoso, ergue as mãos junto à arca em Betel.",
+        "id": "post-jz20-assembleia-mispa",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Mispá · De Dã a Berseba",
+        "ref": "Jz 20.1–17 · ONBV",
+        "badge": "Juízes 20 · Parte 1/4 · Israel reunido em Mispá",
+        "image": null,
+        "mediaHint": "Grande assembleia solene das tribos de Israel reunidas em Mispá ouvindo o relato da tragédia de Gibeá enquanto mensageiros partem para Benjamim.",
         "featuredCharacters": [
-          "anciaos_israel",
-          "fineias",
-          "levita_efraim"
+          "levita_efraim",
+          "fineias"
         ],
-        "likes": 840,
+        "likes": 732,
         "captionParts": [
           {
             "type": "text",
-            "value": "Toda a nação ficou unida "
+            "value": "De Dã até Berseba e da terra de Gileade, todas as tribos se reuniram em Mispá "
           },
           {
             "type": "term",
@@ -67,7 +65,54 @@
           },
           {
             "type": "text",
-            "value": ", mas perdemos duas batalhas e choramos em Betel diante da arca. "
+            "value": " para pedir justiça! Enviaram mensageiros a Benjamim exigindo que entregassem os culpados de Gibeá, mas a tribo irmã recusou-se a ouvir e mobilizou seu exército para a guerra."
+          }
+        ],
+        "verse": {
+          "id": "jz-20-1-17",
+          "ref": "Juízes 20.1–17",
+          "book": "jz",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.20.NVI"
+        },
+        "contextNote": "A recusa de Benjamim em corrigir o mal dentro da própria cidade arrastou toda a nação para uma dolorosa guerra civil.",
+        "comments": [
+          {
+            "characterId": "levita_efraim",
+            "role": "Levita das montanhas de Efraim",
+            "text": "Contei diante de todos o que fizeram em Gibeá. Nunca imaginei ver Israel inteiro em guerra por causa daquela noite."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/jz_20/jz20_assembleia_mispa_post.jpg",
+            "label": "1/2 · Quatrocentos mil israelitas reunidos em Mispá exigem justiça (Jz 20.1–11)"
+          },
+          {
+            "image": "assets/media/jz_20/jz20_recusa_benjamim_frame.jpg",
+            "label": "2/2 · Benjamim recusa entregar os culpados e prepara seus fundeiros (Jz 20.12–17)"
+          }
+        ]
+      },
+      {
+        "id": "post-jz20-guerra-benjamim",
+        "type": "carousel",
+        "characterId": "fineias",
+        "time": "Betel · Diante da Arca da Aliança",
+        "ref": "Jz 20.18–28 · ONBV",
+        "badge": "Juízes 20 · Parte 2/4 · Jejum e choro em Betel",
+        "image": null,
+        "mediaHint": "Fineias idoso como sumo sacerdote ajoelhado em oração e choro diante da Arca da Aliança em Betel com os anciãos de Israel.",
+        "featuredCharacters": [
+          "fineias"
+        ],
+        "likes": 812,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Por dois dias terríveis Israel sofreu pesadas perdas diante de Gibeá. Somente então o povo inteiro subiu a Betel, sentou-se diante da Arca, chorou e jejuou até o entardecer oferecendo holocaustos! Eu, "
           },
           {
             "type": "mention",
@@ -76,31 +121,108 @@
           },
           {
             "type": "text",
-            "value": " consultou o Senhor, e Ele respondeu: vão, amanhã eu os entregarei. Vencemos — e agora uma tribo inteira de Israel está quase extinta."
+            "value": ", consultei o Senhor — e dessa vez Ele respondeu com clareza para pôr fim àquele mal."
           }
         ],
         "verse": {
-          "id": "jz-20-1-48",
-          "ref": "Juízes 20.1–48",
+          "id": "jz-20-18-28",
+          "ref": "Juízes 20.18–28",
           "book": "jz",
           "chapter": 20,
-          "fromVerse": 1,
-          "toVerse": 48,
+          "fromVerse": 18,
+          "toVerse": 28,
           "externalUrl": "https://www.bible.com/pt/bible/129/JDG.20.NVI"
         },
-        "contextNote": "A menção a Fineias, neto de Arão (Jz 20.28), situa esta guerra civil no início do período dos juízes, embora o relato esteja no final do livro.",
+        "contextNote": "A presença de Fineias, neto de Arão, situa este episódio ainda nas primeiras gerações após Josué — mostrando quão rápida foi a crise espiritual.",
         "comments": [
           {
             "characterId": "fineias",
             "role": "Sacerdote diante da arca",
             "text": "Perguntei ao Senhor se devíamos sair de novo contra o nosso irmão Benjamim. E Ele respondeu: vão, porque amanhã eu farei com que vocês vençam."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/jz_20/jz20_guerra_benjamim_post.jpg",
+            "label": "1/2 · Dois dias de derrotas amargas diante de Benjamim (Jz 20.18–25)"
           },
           {
-            "characterId": "levita_efraim",
-            "role": "Levita das montanhas de Efraim",
-            "text": "Contei diante de todos o que fizeram em Gibeá. Nunca imaginei ver Israel inteiro em guerra por causa daquela noite."
+            "image": "assets/media/jz_20/jz20_jejum_betel_frame.jpg",
+            "label": "2/2 · Israel chora e jejua diante da Arca em Betel com Fineias (Jz 20.26–28)"
           }
         ]
+      },
+      {
+        "id": "post-jz20-emboscada-gibea",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Colinas de Gibeá · A Coluna de Fumaça",
+        "ref": "Jz 20.29–39 · ONBV",
+        "badge": "Juízes 20 · Parte 3/4 · A emboscada em Gibeá",
+        "image": null,
+        "mediaHint": "Uma grande coluna de fumaça erguendo-se de Gibeá como sinal da emboscada enquanto os exércitos de Israel mudam o rumo da batalha nas colinas.",
+        "featuredCharacters": [
+          "fineias"
+        ],
+        "likes": 738,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na terceira investida, Israel montou emboscadas ao redor de Gibeá. Quando os defensores saíram em perseguição pelas estradas das colinas, o sinal combinado ergueu-se ao céu: uma densa coluna de fumaça subindo da cidade, virando o curso do combate."
+          }
+        ],
+        "verse": {
+          "id": "jz-20-29-39",
+          "ref": "Juízes 20.29–39",
+          "book": "jz",
+          "chapter": 20,
+          "fromVerse": 29,
+          "toVerse": 39,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.20.NVI"
+        },
+        "contextNote": "A tática da emboscada com sinal de fumaça ecoa diretamente a tomada de Ai em Josué 8 — mas aqui usada em uma trágica guerra entre tribos irmãs.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_20/jz20_emboscada_gibea_post.jpg",
+            "label": "1/2 · A emboscada oculta nos arredores de Gibeá no terceiro dia (Jz 20.29–35)"
+          },
+          {
+            "image": "assets/media/jz_20/jz20_coluna_fumaca_frame.jpg",
+            "label": "2/2 · A grande coluna de fumaça sobre Gibeá vira a batalha (Jz 20.36–39)"
+          }
+        ]
+      },
+      {
+        "id": "post-jz20-rocha-rimom",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Gibeá → Rocha de Rimom",
+        "ref": "Jz 20.40–48 · ONBV",
+        "badge": "Juízes 20 · Parte 4/4 · Os seiscentos na rocha de Rimom",
+        "image": "assets/media/jz_20/jz20_rocha_rimom_post.jpg",
+        "mediaHint": "Sobreviventes de Benjamim refugiados no alto da imponente rocha calcária de Rimom ao entardecer enquanto fumaça distante lembra o custo trágico da guerra civil.",
+        "featuredCharacters": [
+          "fineias"
+        ],
+        "likes": 754,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Com estratégia semelhante à de Ai, a emboscada decidiu a batalha em Gibeá, mas o preço foi devastador: quase toda a tribo de Benjamim pereceu, e apenas seiscentos sobreviventes conseguiram fugir para a rocha de Rimom, onde permaneceram isolados por quatro meses."
+          }
+        ],
+        "verse": {
+          "id": "jz-20-40-48",
+          "ref": "Juízes 20.40–48",
+          "book": "jz",
+          "chapter": 20,
+          "fromVerse": 40,
+          "toVerse": 48,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.20.NVI"
+        },
+        "contextNote": "Mesmo vencendo o combate, Israel percebeu imediatamente que uma guerra contra o próprio irmão não deixa vencedores — apenas feridas profundas.",
+        "comments": []
       }
     ]
   },
@@ -111,13 +233,13 @@
       "seriesTitle": "Tempo dos Juízes · Quando Não Havia Rei",
       "nextLabel": "Ir para Jz 21",
       "nextReelId": "reel-jz21-1",
-      "characterId": "anciaos_israel",
+      "characterId": "criacao",
       "videoAsset": "assets/media/jz_20/videos/jz20_guerra_benjamim_reel.mp4",
       "posterAsset": "assets/media/jz_20/jz20_guerra_benjamim_post.jpg",
       "mediaHint": "Exército das tribos de Israel reunido diante das colinas de Gibeá, enquanto uma coluna de fumaça sobe da cidade e Fineias, idoso, ergue as mãos junto à arca em Betel.",
       "durationLabel": "0:34",
       "likes": 910,
-      "caption": "Nós nos unimos como um só homem — contra o nosso próprio irmão.",
+      "caption": "As tribos se uniram como um só homem — numa guerra dolorosa contra o próprio irmão Benjamim.",
       "subtitle": "“Assim toda a nação ficou unida como um só homem” — Jz 20.11",
       "ref": "Jz 20.1–48 · ONBV",
       "comments": []

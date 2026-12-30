@@ -41,23 +41,86 @@
   "postsByEra": {
     "1sm_23": [
       {
+        "id": "post-1sm23-livramento-queila",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Muralhas de Queila",
+        "ref": "1 Sm 23.1–14 · ONBV",
+        "badge": "1 Samuel 23 · Parte 1/2 · Consultando o Senhor",
+        "image": null,
+        "mediaHint": "Davi consultando o Senhor junto ao sacerdote Abiatar que segura o éfode de linho diante das muralhas de pedra de Queila após livrar a cidade dos filisteus.",
+        "featuredCharacters": [
+          "davi",
+          "saul"
+        ],
+        "likes": 748,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os filisteus estavam saqueando as eiras de Queila. Consultei o Senhor duas vezes e fomos livrar a cidade! Mas quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " marchou para nos cercar, consultei novamente pelo éfode com Abiatar e soube que os moradores nos entregariam — então partimos de volta às fortalezas do deserto."
+          }
+        ],
+        "verse": {
+          "id": "1sm-23-1-14",
+          "ref": "1 Samuel 23.1–14",
+          "book": "1sm",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.23.NVI"
+        },
+        "contextNote": "Contrastando com Saul, Davi busca a orientação de Deus passo a passo antes de cada movimento militar.",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Fugitivo em Zife",
+            "text": "Eu consultei o Senhor antes de salvar Queila, e Ele respondeu. Mas em Horesa foi você quem Ele enviou para me sustentar."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_23/1sm23_livramento_queila_post.jpg",
+            "label": "1/2 · Davi consulta o Senhor e liberta Queila dos filisteus (1 Sm 23.1–6)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_23/1sm23_saida_queila_frame.jpg",
+            "label": "2/2 · Deus avisa da traição de Queila e Davi escapa para o deserto (1 Sm 23.7–14)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          }
+        ]
+      },
+      {
         "id": "post-1sm23-queila-horesa",
-        "type": "image",
+        "type": "carousel",
         "characterId": "jonatas",
-        "time": "Horesa · Deserto de Zife",
-        "ref": "1 Sm 23.1–29 · ONBV",
-        "badge": "1 Samuel 23 · Horesa · Força em Deus",
-        "image": "assets/media/1sm_23/1sm23_queila_horesa_post.jpg",
-        "mediaHint": "Jônatas e Davi sentados lado a lado numa floresta seca do deserto de Zife, com Jônatas segurando o ombro do amigo e apontando para o céu.",
+        "time": "Bosque de Horesa · Deserto de Zife",
+        "ref": "1 Sm 23.15–29 · ONBV",
+        "badge": "1 Samuel 23 · Parte 2/2 · Mão Firme em Deus",
+        "image": null,
+        "mediaHint": "No bosque seco de Horesa no deserto de Zife, Jônatas pousando a mão firme sobre o ombro do amigo Davi barbado para encorajar sua fé em Deus.",
         "featuredCharacters": [
           "jonatas",
           "davi"
         ],
-        "likes": 951,
+        "likes": 902,
         "captionParts": [
           {
             "type": "text",
-            "value": "Disse a "
+            "value": "Encontrei "
           },
           {
             "type": "mention",
@@ -66,33 +129,45 @@
           },
           {
             "type": "text",
-            "value": ": não tenha medo! Meu pai não vai encontrar você. Você será rei sobre Israel, e eu serei o seu segundo — e meu pai sabe disso. Renovamos a nossa "
+            "value": " escondido em Horesa e fui até ele para fortalecer-lhe a confiança em Deus. Não tenha medo: a mão de meu pai não o alcançará. Você será rei sobre Israel, e eu estarei ao seu lado. Renovamos nossa "
           },
           {
             "type": "term",
             "key": "aliancaHoresa",
-            "value": "aliança"
+            "value": "aliança diante do Senhor"
           },
           {
             "type": "text",
-            "value": " diante do Senhor. Foi a última vez que nos abraçamos."
+            "value": " — sem saber que seria a última vez que nos veríamos."
           }
         ],
         "verse": {
-          "id": "1sm-23-1-29",
-          "ref": "1 Samuel 23.1–29",
+          "id": "1sm-23-15-29",
+          "ref": "1 Samuel 23.15–29",
           "book": "1sm",
           "chapter": 23,
-          "fromVerse": 1,
+          "fromVerse": 15,
           "toVerse": 29,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.23.NVI"
         },
         "contextNote": "Os zifeus traem Davi duas vezes (1 Sm 23.19; 26.1). O lugar onde Saul desiste da perseguição recebe o nome de 'Rocha da Separação' (23.28).",
-        "comments": [
+        "comments": [],
+        "slides": [
           {
-            "characterId": "davi",
-            "role": "Fugitivo em Zife",
-            "text": "Eu consultei o Senhor antes de salvar Queila, e Ele respondeu. Mas em Horesa foi você quem Ele enviou para me sustentar."
+            "image": "assets/media/1sm_23/1sm23_queila_horesa_post.jpg",
+            "label": "1/2 · Último encontro em Horesa: Jônatas fortalece a fé de Davi (1 Sm 23.15–18)",
+            "featuredCharacters": [
+              "davi",
+              "jonatas"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_23/1sm23_rocha_separacao_frame.jpg",
+            "label": "2/2 · Cercados no monte em Maom: um ataque filisteu desvia Saul (1 Sm 23.19–29)",
+            "featuredCharacters": [
+              "davi",
+              "saul"
+            ]
           }
         ]
       }

@@ -11,7 +11,10 @@
       "lifecycle": "present",
       "era": "nm_01",
       "bio": "Filho de Jefoné, da tribo de Judá. Homem de espírito inabalável que não mediu a promessa pelo tamanho dos gigantes, mas pela grandeza do Deus vivo.",
-      "lineage": "Filho de Jefoné · Tribo de Judá"
+      "lineage": "Filho de Jefoné · Tribo de Judá",
+      "avatarsFrom": {
+        "js_14": "assets/characters/calebe/avatar_85.jpg"
+      }
     }
   },
   "terms": {
@@ -60,31 +63,29 @@
         "id": "post-nm01-censo-doze-tribos",
         "type": "image",
         "characterId": "moises",
-        "time": "Tenda do Encontro · Deserto do Sinai",
-        "ref": "Nm 1.1–54 · ONBV",
-        "badge": "Números 1 · Capítulo completo · Preparação para a marcha",
+        "time": "Deserto do Sinai · 2º Ano",
+        "ref": "Nm 1.1–46 · ONBV",
+        "badge": "Números 1 · Parte 1/2 · O Censo no Sinai",
         "image": "assets/media/nm_01/nm01_censo_tribos_post.jpg",
         "mediaHint": "Grande vista do acampamento no deserto do Sinai: Moisés, Arão e os doze líderes tribais registrando as famílias de Israel enquanto os levitas cercam o Tabernáculo.",
         "featuredCharacters": [
           "moises",
-          "arao",
-          "calebe",
-          "eleazar"
+          "arao"
         ],
-        "likes": 794,
+        "likes": 790,
         "captionParts": [
           {
             "type": "text",
-            "value": "No primeiro dia do segundo mês do segundo ano depois da nossa saída do Egito, o Senhor me falou na Tenda do Encontro e ordenou o "
+            "value": "Um mês depois de erguer o Tabernáculo, o Senhor ordenou o "
           },
           {
             "type": "term",
             "key": "censoSinai",
-            "value": "recenseamento das doze tribos no Sinai"
+            "value": "censo das doze tribos"
           },
           {
             "type": "text",
-            "value": " junto com "
+            "value": " com "
           },
           {
             "type": "mention",
@@ -93,16 +94,16 @@
           },
           {
             "type": "text",
-            "value": " e um líder de cada tribo. Contamos 603.550 homens prontos para defender o povo — enquanto os levitas foram separados para guardar, desmontar e conduzir o Tabernáculo no coração do acampamento!"
+            "value": " e um príncipe de cada tribo: seiscentos e três mil quinhentos e cinquenta homens prontos para marchar rumo à promessa!"
           }
         ],
         "verse": {
-          "id": "nm-1-1-54",
-          "ref": "Números 1.1–54",
+          "id": "nm-01-1-46",
+          "ref": "Números 1.1–46",
           "book": "nm",
           "chapter": 1,
           "fromVerse": 1,
-          "toVerse": 54,
+          "toVerse": 46,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.1.NVI"
         },
         "contextNote": "A tribo de José aparece dividida em duas tribos completas (Efraim e Manassés), mantendo doze tribos militares enquanto Levi fica dedicado ao cuidado integral do Tabernáculo.",
@@ -120,6 +121,38 @@
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-nm01-guarda-levitas",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Ao Redor do Tabernáculo · Sinai",
+        "ref": "Nm 1.47–54 · ONBV",
+        "badge": "Números 1 · Parte 2/2 · Os Levitas Guardam o Santuário",
+        "image": "assets/media/nm_01/nm01_guarda_levitas_post.jpg",
+        "mediaHint": "Ao redor do pátio branco do Tabernáculo no Sinai, a tribo de Levi arma suas tendas em círculo protetor cuidando da montagem, desmontagem e guarda sagrada da Tenda.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 740,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Somente a tribo de Levi não entrou na contagem militar: o Senhor separou os levitas para acamparem bem ao redor do Tabernáculo, cuidando de armá-lo, desmontá-lo e protegê-lo em cada etapa da jornada!"
+          }
+        ],
+        "verse": {
+          "id": "nm-01-47-54",
+          "ref": "Números 1.47–54",
+          "book": "nm",
+          "chapter": 1,
+          "fromVerse": 47,
+          "toVerse": 54,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.1.NVI"
+        },
+        "contextNote": "Os levitas formam um cordão espiritual entre o santuário santo e o restante do acampamento.",
+        "comments": []
       }
     ]
   },

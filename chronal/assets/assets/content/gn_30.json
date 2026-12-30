@@ -23,6 +23,7 @@
       "name": "Bila",
       "handle": "@bila.jaco",
       "avatar": "assets/characters/bila/avatar.jpg",
+      "diedIn": "gn_50",
       "sheetAsset": "assets/characters/bila/sheet.jpg",
       "status": "Serva de Raquel · Gn 30",
       "statusType": "active",
@@ -36,6 +37,7 @@
       "name": "Zilpa",
       "handle": "@zilpa.jaco",
       "avatar": "assets/characters/zilpa/avatar.jpg",
+      "diedIn": "gn_50",
       "sheetAsset": "assets/characters/zilpa/sheet.jpg",
       "status": "Serva de Lia · Gn 30",
       "statusType": "active",
@@ -49,6 +51,7 @@
       "name": "Dã",
       "handle": "@da.israel",
       "avatar": "assets/characters/da/avatar.jpg",
+      "diedIn": "gn_50",
       "sheetAsset": "assets/characters/da/sheet.jpg",
       "status": "Quinto filho de Jacó · Gn 30; 49",
       "statusType": "active",
@@ -62,6 +65,7 @@
       "name": "Naftali",
       "handle": "@naftali.israel",
       "avatar": "assets/characters/naftali/avatar.jpg",
+      "diedIn": "gn_50",
       "sheetAsset": "assets/characters/naftali/sheet.jpg",
       "status": "Sexto filho de Jacó · Gn 30; 49",
       "statusType": "active",
@@ -75,6 +79,7 @@
       "name": "Gade",
       "handle": "@gade.israel",
       "avatar": "assets/characters/gade/avatar.jpg",
+      "diedIn": "gn_50",
       "sheetAsset": "assets/characters/gade/sheet.jpg",
       "status": "Sétimo filho de Jacó · Gn 30; 49",
       "statusType": "active",
@@ -88,6 +93,7 @@
       "name": "Aser",
       "handle": "@aser.israel",
       "avatar": "assets/characters/aser/avatar.jpg",
+      "diedIn": "gn_50",
       "sheetAsset": "assets/characters/aser/sheet.jpg",
       "status": "Oitavo filho de Jacó · Gn 30; 49",
       "statusType": "active",
@@ -101,6 +107,7 @@
       "name": "Issacar",
       "handle": "@issacar.israel",
       "avatar": "assets/characters/issacar/avatar.jpg",
+      "diedIn": "gn_50",
       "sheetAsset": "assets/characters/issacar/sheet.jpg",
       "status": "Nono filho de Jacó · Gn 30; 49",
       "statusType": "active",
@@ -114,6 +121,7 @@
       "name": "Zebulom",
       "handle": "@zebulom.israel",
       "avatar": "assets/characters/zebulom/avatar.jpg",
+      "diedIn": "gn_50",
       "sheetAsset": "assets/characters/zebulom/sheet.jpg",
       "status": "Décimo filho de Jacó · Gn 30; 49",
       "statusType": "active",
@@ -184,12 +192,12 @@
     "gn_30": [
       {
         "id": "post-gn30-rivalidade-tribos",
-        "type": "image",
+        "type": "carousel",
         "characterId": "criacao",
         "time": "Harã · Uma casa grande e ferida",
         "ref": "Gn 30.1–21 · ONBV",
         "badge": "Gênesis 30 · Parte 1/3 · Rivalidade entre irmãs",
-        "image": "assets/media/gn_30/gn30_familia_hara_post.jpg",
+        "image": null,
         "mediaHint": "Acampamento movimentado de tendas em Harã ao entardecer: Lia e Raquel (aparências canônicas) em extremos opostos olhando com tensão enquanto várias crianças brincam entre os rebanhos ao redor de Jacó.",
         "featuredCharacters": [
           "raquel",
@@ -249,7 +257,26 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/GEN.30.NVI"
         },
         "contextNote": "Gênesis nunca idealiza a família dos patriarcas: expõe com realismo as feridas do ciúme e da poligamia — e mostra que, mesmo em meio à bagunça humana, Deus tece a história das doze tribos de Israel.",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/gn_30/gn30_familia_hara_post.jpg",
+            "label": "1/2 · A dor da rivalidade no lar entre Raquel e Lia em Harã (Gn 30.1–13)",
+            "featuredCharacters": [
+              "raquel",
+              "lia",
+              "jaco"
+            ]
+          },
+          {
+            "image": "assets/media/gn_30/gn30_mandragoras_filhos_frame.jpg",
+            "label": "2/2 · As mandrágoras de Rúben e o nascimento dos filhos de Israel (Gn 30.14–21)",
+            "featuredCharacters": [
+              "lia",
+              "raquel"
+            ]
+          }
+        ]
       },
       {
         "id": "post-gn30-nascimento-jose",
@@ -295,12 +322,12 @@
       },
       {
         "id": "post-gn30-acordo-rebanhos",
-        "type": "image",
+        "type": "carousel",
         "characterId": "jaco",
         "time": "Pastagens de Harã · Salário e astúcia",
         "ref": "Gn 30.25–43 · ONBV",
         "badge": "Diálogo · Parte 3/3 · O salário de Jacó",
-        "image": "assets/media/gn_30/gn30_rebanhos_malhados_post.jpg",
+        "image": null,
         "mediaHint": "Pastagem ampla em Padã-Arã: Jacó (aparência canônica) negociando com Labão (aparência canônica) diante de centenas de ovelhas e cabras malhadas e listradas bebendo nos tanques de pedra.",
         "featuredCharacters": [
           "jaco",
@@ -357,6 +384,23 @@
                 "role": "A proposta dos malhados (Gn 30.31–33)",
                 "text": "Não precisa me dar nada agora: separe todos os animais salpicados, malhados e escuros. De hoje em diante, apenas os que nascerem assim serão o meu salário — assim minha honestidade ficará clara diante de todos!"
               }
+            ]
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/gn_30/gn30_acordo_labao_frame.jpg",
+            "label": "1/2 · Novo contrato: Jacó pede apenas as ovelhas malhadas e listradas (Gn 30.25–36)",
+            "featuredCharacters": [
+              "jaco",
+              "labao"
+            ]
+          },
+          {
+            "image": "assets/media/gn_30/gn30_rebanhos_malhados_post.jpg",
+            "label": "2/2 · Varas descascadas nos bebedouros e multiplicação extraordinária dos rebanhos (Gn 30.37–43)",
+            "featuredCharacters": [
+              "jaco"
             ]
           }
         ]

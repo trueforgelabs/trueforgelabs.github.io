@@ -19,8 +19,7 @@
       "description": "Todas as tribos vão a Hebrom e ungem Davi rei sobre Israel. Davi conquista a fortaleza de Sião dos jebuseus e a chama de Cidade de Davi. Hirão, rei de Tiro, envia cedros e artesãos, e Davi derrota os filisteus no vale de Refaim.",
       "avatars": [
         "davi",
-        "joabe",
-        "anciaos_israel"
+        "joabe"
       ],
       "playable": true
     }
@@ -42,23 +41,22 @@
     "2sm_05": [
       {
         "id": "post-2sm05-cidade-davi",
-        "type": "image",
+        "type": "carousel",
         "characterId": "davi",
-        "time": "Fortaleza de Sião · Jerusalém",
-        "ref": "2 Sm 5.1–25 · ONBV",
-        "badge": "2 Samuel 5 · Jerusalém · Rei de Todo Israel",
-        "image": "assets/media/2sm_05/2sm05_cidade_davi_post.jpg",
-        "mediaHint": "Davi de pé nas muralhas recém-conquistadas da fortaleza de Sião, olhando para as colinas de Jerusalém, enquanto trabalhadores de Tiro descarregam toras de cedro.",
+        "time": "Jerusalém · Fortaleza de Sião",
+        "ref": "2 Sm 5.1–12 · ONBV",
+        "badge": "2 Samuel 5 · Parte 1/2 · Rei de Todo Israel",
+        "image": null,
+        "mediaHint": "No alto das muralhas recém-conquistadas de Jerusalém (Sião), o rei Davi com coroa de ouro e manto azul-real contemplando o início da construção de seu palácio de cedro com vigas enviadas por Hirão de Tiro, ao lado de Joabe.",
         "featuredCharacters": [
           "davi",
-          "anciaos_israel",
           "joabe"
         ],
-        "likes": 885,
+        "likes": 935,
         "captionParts": [
           {
             "type": "text",
-            "value": "Os jebuseus zombaram: nem cegos e aleijados deixariam você entrar! Mas subimos pelo canal de água e tomamos a "
+            "value": "Todas as tribos de Israel vieram a Hebrom me ungir rei sobre toda a nação! Marchamos então contra Jerusalém e conquistamos a "
           },
           {
             "type": "term",
@@ -67,38 +65,103 @@
           },
           {
             "type": "text",
-            "value": ". Agora ela se chama Cidade de Davi. Os "
+            "value": " com a ousadia de "
           },
           {
             "type": "mention",
-            "characterId": "anciaos_israel",
-            "value": "@anciaos.israel"
+            "characterId": "joabe",
+            "value": "@joabe.comandante"
           },
           {
             "type": "text",
-            "value": " me ungiram rei sobre todas as tribos — e eu vejo que o Senhor firmou o meu reino por amor do seu povo."
+            "value": ". Hirão de Tiro já mandou cedros e mestres de obra para erguer meu palácio — agora sei que o Senhor firmou meu reino por amor ao seu povo."
           }
         ],
         "verse": {
-          "id": "2sm-05-1-25",
-          "ref": "2 Samuel 5.1–25",
+          "id": "2sm-05-1-12",
+          "ref": "2 Samuel 5.1–12",
           "book": "2sm",
           "chapter": 5,
           "fromVerse": 1,
-          "toVerse": 25,
+          "toVerse": 12,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.5.NVI"
         },
-        "contextNote": "Jerusalém havia sido atacada em Jz 1.8 e continuava jebuseia (Js 15.63; Jz 1.21). 1 Cr 11.6 atribui a Joabe a primeira subida, que lhe rendeu o comando do exército.",
+        "contextNote": "Jerusalém ficava na fronteira entre Judá e Benjamim, sem pertencer a nenhuma tribo antes — escolha estratégica ideal para unir todo Israel.",
         "comments": [
           {
-            "characterId": "anciaos_israel",
-            "role": "Tribos de Israel",
-            "text": "Mesmo quando Saul era rei, era você quem conduzia Israel nas batalhas. O Senhor disse: você apascentará o meu povo."
+            "characterId": "criacao",
+            "role": "Unção em Hebrom",
+            "text": "Todas as tribos vieram a Hebrom lembrar a Davi que, mesmo sob Saul, já era ele quem conduzia Israel e fora escolhido pelo Senhor para apascentar o povo."
           },
           {
             "characterId": "joabe",
             "role": "Comandante de Davi",
             "text": "Fui o primeiro a subir. Agora o exército é meu."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_05/2sm05_todas_tribos_hebrom_frame.jpg",
+            "label": "1/2 · Todas as doze tribos ungem Davi rei de todo Israel (2 Sm 5.1–5)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_05/2sm05_cidade_davi_post.jpg",
+            "label": "2/2 · Conquista de Sião e construção do palácio de cedro (2 Sm 5.6–12)",
+            "featuredCharacters": [
+              "davi",
+              "joabe"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm05-vale-refaim",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Vale de Refaim · Bosque das Amoreiras",
+        "ref": "2 Sm 5.13–25 · ONBV",
+        "badge": "2 Samuel 5 · Parte 2/2 · Passos nas Amoreiras",
+        "image": null,
+        "mediaHint": "Ao amanhecer junto a um bosque de amoreiras agitadas pelo vento no vale de Refaim, o rei Davi ergue a mão dando sinal de ataque aos seus guerreiros contra o acampamento filisteu no vale.",
+        "featuredCharacters": [
+          "davi",
+          "joabe"
+        ],
+        "likes": 812,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os filisteus subiram duas vezes contra o vale de Refaim ao saber que fui coroado. Consultei o Senhor antes de cada batalha: primeiro Ele abriu brecha como águas impetuosas em Baal-Perazim; na segunda, mandou esperar até ouvir som de marcha nas copas das amoreiras — o próprio Deus ia adiante de nós!"
+          }
+        ],
+        "verse": {
+          "id": "2sm-05-13-25",
+          "ref": "2 Samuel 5.13–25",
+          "book": "2sm",
+          "chapter": 5,
+          "fromVerse": 13,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.5.NVI"
+        },
+        "contextNote": "Jerusalém havia sido atacada em Jz 1.8 e continuava jebuseia (Js 15.63; Jz 1.21). 1 Cr 11.6 atribui a Joabe a primeira subida, que lhe rendeu o comando do exército.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_05/2sm05_baal_perazim_frame.jpg",
+            "label": "1/2 · Primeira vitória em Baal-Perazim: Deus rompe como águas (2 Sm 5.13–21)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_05/2sm05_vale_refaim_post.jpg",
+            "label": "2/2 · Som de marcha nas amoreiras e derrota filisteia (2 Sm 5.22–25)",
+            "featuredCharacters": [
+              "davi"
+            ]
           }
         ]
       }

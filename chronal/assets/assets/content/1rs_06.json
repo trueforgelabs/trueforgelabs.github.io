@@ -39,22 +39,77 @@
   "postsByEra": {
     "1rs_06": [
       {
-        "id": "post-1rs06-templo-construcao",
-        "type": "image",
+        "id": "post-1rs06-pedras-silencio",
+        "type": "carousel",
         "characterId": "salomao",
-        "time": "Monte Moriá · Canteiro do Templo",
-        "ref": "1 Rs 6.1–38 · ONBV",
-        "badge": "1 Reis 6 · O Templo · Sete Anos de Obra",
-        "image": "assets/media/1rs_06/1rs06_templo_construcao_post.jpg",
-        "mediaHint": "Timelapse ilustrado da construção do templo de Salomão em silêncio: pedras já talhadas sendo assentadas por cordas, paredes de cedro e o interior revestido de ouro com dois grandes querubins.",
+        "time": "Monte Moriá · Jerusalém",
+        "ref": "1 Rs 6.1–18 · ONBV",
+        "badge": "1 Reis 6 · Parte 1/2 · Pedras Lavradas em Silêncio",
+        "image": null,
+        "mediaHint": "No alto do monte Moriá em Jerusalém, construtores encaixam em silêncio reverente grandes blocos brancos de calcário já talhados na pedreira e painéis aromáticos de cedro entalhados com cabaças e flores, sob o olhar do rei Salomão.",
         "featuredCharacters": [
-          "salomao"
+          "salomao",
+          "hirao"
         ],
-        "likes": 922,
+        "likes": 868,
         "captionParts": [
           {
             "type": "text",
-            "value": "Por dentro, as paredes são de cedro, e o "
+            "value": "No quarto ano do meu reinado, quatrocentos e oitenta anos depois da saída do Egito, começamos a erguer a Casa do Senhor! As pedras já chegam prontas da pedreira para que nenhum som de martelo, machado ou ferro quebre a reverência da obra. Por dentro, nenhum bloco fica à mostra — tudo revestido de cedro perfumado do Líbano entalhado com flores e frutos."
+          }
+        ],
+        "verse": {
+          "id": "1rs-06-1-18",
+          "ref": "1 Reis 6.1–18",
+          "book": "1rs",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.6.NVI"
+        },
+        "contextNote": "A obra durou sete anos (1 Rs 6.38) no monte Moriá (2 Cr 3.1), o mesmo monte onde Abraão ofereceu Isaque e Davi comprou a eira de Araúna.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_06/1rs06_fundacao_templo_frame.jpg",
+            "label": "1/3 · Lançamento dos alicerces do Templo no Monte Moriá (1 Rs 6.1–6)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_06/1rs06_pedras_silencio_post.jpg",
+            "label": "2/3 · Pedras já lavradas encaixadas em silêncio (1 Rs 6.7–13)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_06/1rs06_cedro_entalhado_frame.jpg",
+            "label": "3/3 · Paredes revestidas de cedro entalhado com flores e frutos (1 Rs 6.14–18)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs06-templo-construcao",
+        "type": "carousel",
+        "characterId": "salomao",
+        "time": "Interior do Templo · Jerusalém",
+        "ref": "1 Rs 6.19–38 · ONBV",
+        "badge": "1 Reis 6 · Parte 2/2 · O Santo dos Santos",
+        "image": null,
+        "mediaHint": "No interior dourado do Templo recém-concluído, o rei Salomão contempla com reverência os dois imensos querubins de madeira de oliveira revestidos de ouro puro com asas estendidas de parede a parede no Santo dos Santos.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 935,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Preparei o "
           },
           {
             "type": "term",
@@ -63,20 +118,43 @@
           },
           {
             "type": "text",
-            "value": " é revestido de ouro puro, com dois querubins de madeira de oliveira, de asas abertas de parede a parede. O Senhor me disse: se você andar nos meus caminhos, habitarei no meio de Israel."
+            "value": " totalmente revestido de ouro puro para receber a arca da aliança! Ali erguemos dois majestosos querubins de madeira de oliveira cobertos de ouro, com asas estendidas tocando de parede a parede, e portas esculpidas com palmeiras e flores. Em sete anos a Casa do Senhor ficou pronta em cada detalhe."
           }
         ],
         "verse": {
-          "id": "1rs-06-1-38",
-          "ref": "1 Reis 6.1–38",
+          "id": "1rs-06-19-38",
+          "ref": "1 Reis 6.19–38",
           "book": "1rs",
           "chapter": 6,
-          "fromVerse": 1,
+          "fromVerse": 19,
           "toVerse": 38,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.6.NVI"
         },
         "contextNote": "O templo segue a planta do tabernáculo do deserto (Êx 26), em dimensões dobradas, com vestíbulo, Lugar Santo e Santo dos Santos.",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_06/1rs06_revestimento_ouro_frame.jpg",
+            "label": "1/3 · Artesãos revestindo o interior de ouro puro (1 Rs 6.19–22)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_06/1rs06_templo_construcao_post.jpg",
+            "label": "2/3 · Querubins gigantes de ouro no Santo dos Santos (1 Rs 6.23–30)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_06/1rs06_portas_oliveira_frame.jpg",
+            "label": "3/3 · Portas de oliveira esculpidas e revestidas de ouro (1 Rs 6.31–38)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          }
+        ]
       }
     ]
   },

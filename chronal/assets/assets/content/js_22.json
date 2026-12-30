@@ -19,8 +19,6 @@
       "description": "As tribos de Rúben, Gade e meia Manassés voltam para leste do Jordão e erguem um grande altar junto ao rio. Quase estoura uma guerra civil, mas Fineias dialoga e descobre que o altar não é para sacrifícios, mas um memorial de unidade.",
       "avatars": [
         "fineias",
-        "nova_geracao",
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -42,59 +40,110 @@
   "postsByEra": {
     "js_22": [
       {
-        "id": "post-js22-altar-testemunho",
+        "id": "post-js22-despedida-leste",
         "type": "image",
-        "characterId": "fineias",
-        "time": "Margens do Jordão · Gileade",
-        "ref": "Js 22.1–34 · ONBV",
-        "badge": "Josué 22 · Diálogo Antes da Guerra · Altar de Testemunho",
-        "image": "assets/media/js_22/js22_altar_testemunho_post.jpg",
-        "mediaHint": "Fineias e dez chefes de tribos dialogando com os líderes de Rúben e Gade diante de um imenso altar de pedras erguido junto às margens do rio Jordão.",
+        "characterId": "josue",
+        "time": "Siló → Leste do Jordão",
+        "ref": "Js 22.1–9 · ONBV",
+        "badge": "Josué 22 · Parte 1/3 · Missão Cumprida Pelos Irmãos",
+        "image": "assets/media/js_22/js22_despedida_leste_post.jpg",
+        "mediaHint": "Em Siló, o idoso Josué abraça e abençoa os guerreiros de Rúben, Gade e Manassés que cumpriram fielmente anos de campanha e agora voltam para suas famílias levando rebanhos e despojos.",
         "featuredCharacters": [
-          "fineias",
-          "nova_geracao",
-          "anciaos_israel"
+          "josue"
         ],
-        "likes": 1194,
+        "likes": 815,
         "captionParts": [
           {
             "type": "text",
-            "value": "Fui enviado com dez líderes para confrontar as tribos do leste sobre o altar junto ao Jordão. Antes de qualquer espada ser erguida, escutamos a resposta deles: o altar é apenas uma "
+            "value": "Chamei os guerreiros de Rúben, Gade e metade de Manassés: vocês não abandonaram seus irmãos em nenhum dia desta longa jornada! Agora voltem em paz para suas tendas além do Jordão — mas guardem com todo o coração o mandamento de amar e servir somente ao Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "js-22-1-9",
+          "ref": "Josué 22.1–9",
+          "book": "js",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.22.NVI"
+        },
+        "contextNote": "A fidelidade dessas tribos por cerca de sete anos de campanha mostra profunda lealdade comunitária.",
+        "comments": []
+      },
+      {
+        "id": "post-js22-crise-altar",
+        "type": "image",
+        "characterId": "fineias",
+        "time": "Margem do Jordão · Delegação de Siló",
+        "ref": "Js 22.10–20 · ONBV",
+        "badge": "Josué 22 · Parte 2/3 · O Grande Altar Que Quase Gerou Guerra",
+        "image": "assets/media/js_22/js22_crise_altar_post.jpg",
+        "mediaHint": "À margem do Jordão diante de um enorme altar imponente de pedras recém-erguido, Fineias e dez líderes das tribos confrontam preocupados os representantes de Rúben, Gade e Manassés temendo rebelião religiosa.",
+        "featuredCharacters": [
+          "fineias"
+        ],
+        "likes": 832,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando soubemos que as tribos do leste construíram um altar gigantesco junto ao Jordão, Israel inteiro se reuniu em Siló pronto para a guerra temendo uma nova apostasia! Antes de erguer espadas, fui lá com dez chefes de tribos para conversar face a face e lembrar o pecado de Peor e Acã."
+          }
+        ],
+        "verse": {
+          "id": "js-22-10-20",
+          "ref": "Josué 22.10–20",
+          "book": "js",
+          "chapter": 22,
+          "fromVerse": 10,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.22.NVI"
+        },
+        "contextNote": "Ouvir antes de atacar (Js 22.13–15) evitou uma guerra civil desastrosa por puro mal-entendido.",
+        "comments": []
+      },
+      {
+        "id": "post-js22-altar-testemunho",
+        "type": "image",
+        "characterId": "fineias",
+        "time": "Altar Ede · Margem do Jordão",
+        "ref": "Js 22.21–34 · ONBV",
+        "badge": "Josué 22 · Parte 3/3 · Um Altar de Testemunho",
+        "image": "assets/media/js_22/js22_altar_testemunho_post.jpg",
+        "mediaHint": "Fineias e dez chefes de tribos dialogando com os líderes de Rúben e Gade diante de um imenso altar de pedras erguido junto às margens do rio Jordão.",
+        "featuredCharacters": [
+          "fineias"
+        ],
+        "likes": 912,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Que alívio imenso ouvir a resposta deles! Não ergueram o altar para oferecer sacrifícios fora de Siló, mas como uma réplica e "
           },
           {
             "type": "term",
             "key": "altarDeTestemunho",
-            "value": "testemunha entre nós e vocês"
+            "value": "altar de testemunho"
           },
           {
             "type": "text",
-            "value": " de que o Senhor é Deus! Voltei a Siló levando paz para "
-          },
-          {
-            "type": "mention",
-            "characterId": "nova_geracao",
-            "value": "@filhos.deserto"
-          },
-          {
-            "type": "text",
-            "value": "!"
+            "value": " — para que no futuro nossos filhos jamais digam que eles não têm parte com o Senhor! Chamaram o altar de 'Testemunho', e voltamos em paz louvando a Deus!"
           }
         ],
         "verse": {
-          "id": "js-22-1-34",
-          "ref": "Josué 22.1–34",
+          "id": "js-22-21-34",
+          "ref": "Josué 22.21–34",
           "book": "js",
           "chapter": 22,
-          "fromVerse": 1,
+          "fromVerse": 21,
           "toVerse": 34,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.22.NVI"
         },
         "contextNote": "Josué havia despedido Rúben, Gade e meia Manassés com bênção e gratidão por terem cumprido sua palavra durante toda a campanha.",
         "comments": [
           {
-            "characterId": "anciaos_israel",
-            "role": "Tribos de Israel",
-            "text": "Bendito seja o Senhor que nos livrou de derramar sangue de irmãos! Que este altar lembre para sempre que o Jordão não divide a nossa fé.",
+            "characterId": "criacao",
+            "role": "Altar Testemunho",
+            "text": "Israel bendisse o Senhor por ter sido livrado de derramar sangue de irmãos, e o altar junto ao Jordão ficou como sinal de que o rio não dividia a fé do povo.",
             "replies": []
           }
         ]

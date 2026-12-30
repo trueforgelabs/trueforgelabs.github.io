@@ -19,8 +19,6 @@
       "description": "Moisés ensina discernimento espiritual: mesmo que um profeta realize sinais impressionantes ou que alguém muito querido proponha seguir outros deuses, a lealdade ao Deus que libertou Israel vem primeiro.",
       "avatars": [
         "moises",
-        "anciaos_israel",
-        "levitas_arca",
         "criacao"
       ],
       "playable": true
@@ -46,58 +44,78 @@
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Lealdade à Aliança",
-        "ref": "Dt 13.1–18 · ONBV",
-        "badge": "Deuteronômio 13 · Discernimento & Fidelidade",
+        "ref": "Dt 13.1–11 · ONBV",
+        "badge": "Deuteronômio 13 · Parte 1/2 · Até Sinais São Prova de Amor",
         "image": "assets/media/dt_13/dt13_discernimento_post.jpg",
         "mediaHint": "Assembleia solene de Moisés e anciãos das tribos examinando com seriedade os princípios de discernimento espiritual e investigação justa.",
         "featuredCharacters": [
-          "moises",
-          "anciaos_israel",
-          "levitas_arca"
+          "moises"
         ],
         "likes": 774,
         "captionParts": [
           {
             "type": "text",
-            "value": "A tentação de abandonar o Senhor pode vir vestida de milagre, de carinho familiar ou de pressão coletiva. Mesmo que se levante alguém anunciando prodígios e o sinal aconteça, se disser 'vamos seguir outros deuses', não ouçam: "
+            "value": "Se um falso profeta fizer um sinal extraordinário mas convidar vocês a seguirem outros deuses, não deem ouvidos! O Senhor permite essa "
           },
           {
             "type": "term",
             "key": "provaDeAmor",
-            "value": "o Senhor os põe à prova para saber se o amam de todo o coração"
+            "value": "prova de amor"
           },
           {
             "type": "text",
-            "value": "! E diante de qualquer denúncia contra uma cidade, "
-          },
-          {
-            "type": "mention",
-            "characterId": "anciaos_israel",
-            "value": "@anciaos.israel"
-          },
-          {
-            "type": "text",
-            "value": ", nunca julguem por rumor: investiguem com rigor e apeguem-se somente ao Senhor!"
+            "value": " para ver se vocês O amam de todo o coração — mesmo que o convite venha de um parente ou amigo íntimo."
           }
         ],
         "verse": {
-          "id": "dt-13-1-18",
-          "ref": "Deuteronômio 13.1–18",
+          "id": "dt-13-1-11",
+          "ref": "Deuteronômio 13.1–11",
           "book": "dt",
           "chapter": 13,
           "fromVerse": 1,
-          "toVerse": 18,
+          "toVerse": 11,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.13.NVI"
         },
         "contextNote": "Dt 13 alerta contra três frentes de sedução espiritual — carismática (falso profeta), afetiva (pessoa íntima) e social (cidade inteira) — ancorando a fé na verdade revelada.",
         "comments": [
           {
-            "characterId": "anciaos_israel",
-            "role": "Juízes das tribos",
-            "text": "Investigar com diligência antes de qualquer sentença e medir toda profecia pela fidelidade ao Deus vivo: assim protegeremos nossas cidades!",
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
+            "text": "Investigar com diligência antes de qualquer sentença e medir toda palavra pela fidelidade ao Deus vivo: assim guardaremos a paz das nossas cidades!",
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-dt13-cidade-fidelidade",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Lealdade à Aliança",
+        "ref": "Dt 13.12–18 · ONBV",
+        "badge": "Deuteronômio 13 · Parte 2/2 · Investigação Rigorosa Antes de Agir",
+        "image": "assets/media/dt_13/dt13_cidade_fidelidade_post.jpg",
+        "mediaHint": "Anciãos de Israel reunidos à porta de uma cidade investigando cuidadosamente boatos e testemunhos antes de qualquer julgamento, protegendo a justiça e a fidelidade comunitária.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 764,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "E se correr boato de que uma cidade inteira se desviou para ídolos, não ajam por impulso: investiguem, examinem e apurem cada fato com rigor para guardar o país na verdade e na misericórdia do Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "dt-13-12-18",
+          "ref": "Deuteronômio 13.12–18",
+          "book": "dt",
+          "chapter": 13,
+          "fromVerse": 12,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.13.NVI"
+        },
+        "contextNote": "Cada ensinamento em Moabe traduz o amor a Deus em justiça prática na vida diária.",
+        "comments": []
       }
     ]
   },

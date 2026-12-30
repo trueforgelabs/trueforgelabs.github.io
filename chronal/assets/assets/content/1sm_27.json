@@ -42,19 +42,38 @@
         "id": "post-1sm27-ziclague",
         "type": "image",
         "characterId": "davi",
-        "time": "Ziclague · Terra dos Filisteus",
-        "ref": "1 Sm 27.1–12 · ONBV",
-        "badge": "1 Samuel 27 · Ziclague · Asilo em Terra Inimiga",
+        "time": "Gate → Ziclague · Filístia",
+        "ref": "1 Sm 27.1–6 · ONBV",
+        "badge": "1 Samuel 27 · Parte 1/2 · Refúgio em Ziclague",
         "image": "assets/media/1sm_27/1sm27_ziclague_post.jpg",
         "mediaHint": "Davi à porta da pequena cidade de Ziclague, no Neguebe, recebendo as chaves de um oficial filisteu, com seus seiscentos homens e suas famílias atrás.",
         "featuredCharacters": [
-          "davi"
+          "davi",
+          "abigail"
         ],
-        "likes": 1099,
+        "likes": 768,
         "captionParts": [
           {
             "type": "text",
-            "value": "O rei Aquis me deu "
+            "value": "Exausto de fugir de "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": ", desci com meus seiscentos homens e minhas esposas Ainoã e "
+          },
+          {
+            "type": "mention",
+            "characterId": "abigail",
+            "value": "@abigail.carmelo"
+          },
+          {
+            "type": "text",
+            "value": " para o território filisteu. Quando Saul soube, parou enfim de me perseguir — e o rei Aquis nos cedeu a cidade de "
           },
           {
             "type": "term",
@@ -63,15 +82,46 @@
           },
           {
             "type": "text",
-            "value": " para morar com minhas duas mulheres e seiscentos homens. Saul parou de me procurar. Mas cada vez que eu voltava de uma incursão, precisava esconder do rei filisteu para onde tinha ido de verdade."
+            "value": " para morarmos em paz."
           }
         ],
         "verse": {
-          "id": "1sm-27-1-12",
-          "ref": "1 Samuel 27.1–12",
+          "id": "1sm-27-1-6",
+          "ref": "1 Samuel 27.1–6",
           "book": "1sm",
           "chapter": 27,
           "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.27.NVI"
+        },
+        "contextNote": "Davi permaneceu dezesseis meses em Ziclague; a cidade passou desde então a pertencer aos reis de Judá (1 Sm 27.6).",
+        "comments": []
+      },
+      {
+        "id": "post-1sm27-incursoes-sul",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Fronteira do Neguebe · Dezesseis Meses",
+        "ref": "1 Sm 27.7–12 · ONBV",
+        "badge": "1 Samuel 27 · Parte 2/2 · Jogo Duplo na Fronteira",
+        "image": "assets/media/1sm_27/1sm27_incursoes_sul_post.jpg",
+        "mediaHint": "Na corte do rei Aquis em Gate, Davi entrega parte dos rebanhos capturados em incursões contra povos saqueadores do deserto sul, mantendo silêncio estratégico enquanto Aquis passa a confiar plenamente nele.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 732,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Durante dezesseis meses fiz incursões contra os gesuritas, gersitas e amalequitas do deserto do sul, trazendo rebanhos até o rei Aquis. Cada vez que ele perguntava onde eu havia atacado, respondia de modo ambíguo apontando o sul de Judá — e Aquis se convenceu de que eu jamais voltaria ao meu povo."
+          }
+        ],
+        "verse": {
+          "id": "1sm-27-7-12",
+          "ref": "1 Samuel 27.7–12",
+          "book": "1sm",
+          "chapter": 27,
+          "fromVerse": 7,
           "toVerse": 12,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.27.NVI"
         },

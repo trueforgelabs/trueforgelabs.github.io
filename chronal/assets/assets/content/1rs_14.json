@@ -42,23 +42,22 @@
     "1rs_14": [
       {
         "id": "post-1rs14-mulher-disfarcada",
-        "type": "image",
+        "type": "carousel",
         "characterId": "aias",
         "time": "Casa de Aías · Siló",
-        "ref": "1 Rs 14.1–31 · ONBV",
-        "badge": "1 Reis 14 · Siló · Nenhum Disfarce Esconde",
-        "image": "assets/media/1rs_14/1rs14_mulher_disfarcada_post.jpg",
-        "mediaHint": "O profeta Aías, idoso e cego, sentado em sua casa em Siló, apontando para a porta onde uma mulher disfarçada com presentes de pão e mel acaba de entrar.",
+        "ref": "1 Rs 14.1–20 · ONBV",
+        "badge": "1 Reis 14 · Parte 1/2 · Disfarce Descoberto",
+        "image": null,
+        "mediaHint": "Na soleira sombria da casa simples de pedra em Siló, o idoso profeta Aías já cego reconhece de imediato a esposa do rei Jeroboão disfarçada com manto simples carregando pães e um jarro de mel, anunciando o juízo do Senhor.",
         "featuredCharacters": [
           "aias",
-          "jeroboao",
-          "roboao"
+          "jeroboao"
         ],
-        "likes": 1218,
+        "likes": 795,
         "captionParts": [
           {
             "type": "text",
-            "value": "Ouvi os passos dela e gritei: entre, esposa de "
+            "value": "Meus olhos já não enxergam pela velhice, mas o Senhor me avisou antes mesmo que ela batesse à porta! A esposa de "
           },
           {
             "type": "mention",
@@ -67,7 +66,7 @@
           },
           {
             "type": "text",
-            "value": "! Por que finge ser outra pessoa? Tenho notícias duras: o Senhor vai varrer a casa de Jeroboão como se varre o lixo. "
+            "value": " veio disfarçada com pães e mel perguntar pelo filho doente. Mal ouvi seus passos na soleira, chamei-a pelo nome e entreguei a dura palavra: assim que seus pés entrarem na cidade, "
           },
           {
             "type": "term",
@@ -76,15 +75,70 @@
           },
           {
             "type": "text",
-            "value": " quando você puser os pés na cidade — e será o único da família sepultado com honra."
+            "value": ", e a casa de Jeroboão será varrida por causa dos ídolos em Israel."
           }
         ],
         "verse": {
-          "id": "1rs-14-1-31",
-          "ref": "1 Reis 14.1–31",
+          "id": "1rs-14-1-20",
+          "ref": "1 Reis 14.1–20",
           "book": "1rs",
           "chapter": 14,
           "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.14.NVI"
+        },
+        "contextNote": "Apenas o menino Abias recebeu sepultura honrosa por haver nele 'algo de bom diante do Senhor' (1 Rs 14.13).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_14/1rs14_disfarce_esposa_frame.jpg",
+            "label": "1/3 · Jeroboão disfarça a esposa para ir a Siló (1 Rs 14.1–4)",
+            "featuredCharacters": [
+              "jeroboao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_14/1rs14_mulher_disfarcada_post.jpg",
+            "label": "2/3 · Aías cego reconhece a rainha na soleira (1 Rs 14.5–16)",
+            "featuredCharacters": [
+              "aias",
+              "jeroboao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_14/1rs14_luto_tirza_frame.jpg",
+            "label": "3/3 · Luto em Tirza quando seus pés cruzam a porta (1 Rs 14.17–20)",
+            "featuredCharacters": [
+              "jeroboao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs14-escudos-bronze",
+        "type": "carousel",
+        "characterId": "roboao",
+        "time": "Palácio de Jerusalém · Quinto Ano",
+        "ref": "1 Rs 14.21–31 · ONBV",
+        "badge": "1 Reis 14 · Parte 2/2 · Ouro Trocado Por Bronze",
+        "image": null,
+        "mediaHint": "Na entrada do palácio real de Jerusalém após o saque do faraó Sisaque do Egito, o rei Roboão caminha sombrio escoltado por guardas carregando escudos de bronze polido no lugar dos antigos escudos de ouro de Salomão.",
+        "featuredCharacters": [
+          "roboao"
+        ],
+        "likes": 752,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em Judá também nos afastamos do Senhor com altares nas colinas — e no quinto ano do meu reinado o faraó Sisaque subiu do Egito contra Jerusalém! Ele saqueou os tesouros do Templo e do palácio e levou todos os escudos de ouro que meu pai Salomão fez. Para manter a aparência nas procissões da guarda, mandei forjar escudos de bronze no lugar do ouro perdido."
+          }
+        ],
+        "verse": {
+          "id": "1rs-14-21-31",
+          "ref": "1 Reis 14.21–31",
+          "book": "1rs",
+          "chapter": 14,
+          "fromVerse": 21,
           "toVerse": 31,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.14.NVI"
         },
@@ -94,6 +148,22 @@
             "characterId": "roboao",
             "role": "Rei de Judá",
             "text": "Sisaque levou todos os escudos de ouro que meu pai fez. Mandei fazer escudos de bronze no lugar deles."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_14/1rs14_sisaque_saque_frame.jpg",
+            "label": "1/2 · Sisaque do Egito saqueia os tesouros e escudos de ouro (1 Rs 14.25–26)",
+            "featuredCharacters": [
+              "roboao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_14/1rs14_escudos_bronze_post.jpg",
+            "label": "2/2 · Roboão substitui os escudos de ouro por bronze (1 Rs 14.27–31)",
+            "featuredCharacters": [
+              "roboao"
+            ]
           }
         ]
       }

@@ -20,8 +20,7 @@
       "avatars": [
         "otniel",
         "acsa",
-        "calebe",
-        "anciaos_israel"
+        "calebe"
       ],
       "playable": true
     }
@@ -42,33 +41,23 @@
   "postsByEra": {
     "jz_01": [
       {
-        "id": "post-jz01-juda-sobe",
-        "type": "image",
-        "characterId": "otniel",
-        "time": "Debir · Neguebe de Judá",
-        "ref": "Jz 1.1–36 · ONBV",
-        "badge": "Juízes 1 · Judá na Frente · Fontes de Acsa",
-        "image": "assets/media/jz_01/jz01_juda_sobe_post.jpg",
-        "mediaHint": "Otoniel e Acsa diante das fontes de água no Neguebe, com Calebe idoso ao fundo apontando para as nascentes superiores e inferiores entre colinas áridas.",
+        "id": "post-jz01-juda-simeao",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Bezeque e Hebrom · Judá",
+        "ref": "Jz 1.1–10 · ONBV",
+        "badge": "Juízes 1 · Parte 1/3 · Judá sobe primeiro",
+        "image": null,
+        "mediaHint": "Guerreiros de Judá e Simeão avançando unidos pelas colinas rochosas de Judá após consultarem o Senhor.",
         "featuredCharacters": [
-          "otniel",
-          "acsa",
-          "calebe"
+          "calebe",
+          "otniel"
         ],
-        "likes": 737,
+        "likes": 742,
         "captionParts": [
           {
             "type": "text",
-            "value": "Conquistei Debir e recebi "
-          },
-          {
-            "type": "mention",
-            "characterId": "acsa",
-            "value": "@acsa.calebe"
-          },
-          {
-            "type": "text",
-            "value": " como esposa, como meu tio "
+            "value": "Depois da morte de Josué, Israel consultou o Senhor sobre quem subiria primeiro contra os cananeus, e a resposta foi clara: Judá! Unidos aos irmãos de Simeão, venceram em Bezeque e avançaram até Hebrom — onde "
           },
           {
             "type": "mention",
@@ -77,28 +66,80 @@
           },
           {
             "type": "text",
-            "value": " tinha prometido. Ela pediu fontes de água e ganhou as de cima e as de baixo! Mas meu coração pesa: tribo após tribo, nossos irmãos "
-          },
-          {
-            "type": "term",
-            "key": "naoExpulsaram",
-            "value": "não expulsaram os cananeus"
-          },
-          {
-            "type": "text",
-            "value": " que moravam na terra."
+            "value": " e sua casa firmaram presença na terra."
           }
         ],
         "verse": {
-          "id": "jz-01-1-36",
-          "ref": "Juízes 1.1–36",
+          "id": "jz-01-1-10",
+          "ref": "Juízes 1.1–10",
           "book": "jz",
           "chapter": 1,
           "fromVerse": 1,
-          "toVerse": 36,
+          "toVerse": 10,
           "externalUrl": "https://www.bible.com/pt/bible/129/JDG.1.NVI"
         },
-        "contextNote": "Jz 1 retoma o pedido de Acsa narrado em Js 15.16–19 e mostra Judá cumprindo a ordem divina enquanto as demais tribos falham em completar a ocupação.",
+        "contextNote": "A cooperação fraterna entre Judá e Simeão abre o livro de Juízes em tom de unidade, logo antes das concessões que marcarão o resto da geração.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_01/jz01_juda_simeao_post.jpg",
+            "label": "1/2 · Judá e Simeão sobem juntos contra Bezeque (Jz 1.1–7)"
+          },
+          {
+            "image": "assets/media/jz_01/jz01_jerusalem_hebrom_frame.jpg",
+            "label": "2/2 · Avanço sobre Jerusalém e as colinas de Hebrom (Jz 1.8–10)"
+          }
+        ]
+      },
+      {
+        "id": "post-jz01-juda-sobe",
+        "type": "carousel",
+        "characterId": "otniel",
+        "time": "Debir · Neguebe de Judá",
+        "ref": "Jz 1.11–21 · ONBV",
+        "badge": "Juízes 1 · Parte 2/3 · Otoniel, Acsa e as fontes",
+        "image": null,
+        "mediaHint": "Otoniel, Acsa e Calebe junto às fontes de água no sul de Judá.",
+        "featuredCharacters": [
+          "otniel",
+          "acsa",
+          "calebe"
+        ],
+        "likes": 812,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "calebe",
+            "value": "@calebe.juda"
+          },
+          {
+            "type": "text",
+            "value": " prometeu a mão de "
+          },
+          {
+            "type": "mention",
+            "characterId": "acsa",
+            "value": "@acsa.calebe"
+          },
+          {
+            "type": "text",
+            "value": " a quem conquistasse Quiriate-Sefer, avancei com coragem e tomei a cidade! E Acsa ainda pediu ao pai um presente que transformou nossa terra seca em vida: as fontes superiores e inferiores!"
+          }
+        ],
+        "verse": {
+          "id": "jz-01-11-21",
+          "ref": "Juízes 1.11–21",
+          "book": "jz",
+          "chapter": 1,
+          "fromVerse": 11,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.1.NVI"
+        },
+        "contextNote": "A iniciativa de Otoniel e a sabedoria de Acsa já preparam o primeiro juiz libertador de Israel em Jz 3.",
         "comments": [
           {
             "characterId": "acsa",
@@ -116,6 +157,72 @@
             "characterId": "calebe",
             "role": "Patriarca de Hebrom",
             "text": "Expulsei de Hebrom os três filhos de Enaque, como Moisés tinha prometido. Que nenhum de vocês se acomode com a obra pela metade!"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/jz_01/jz01_juda_sobe_post.jpg",
+            "label": "1/2 · Otniel conquista Quiriate-Sefer e casa-se com Acsa (Jz 1.11–15)",
+            "featuredCharacters": [
+              "otniel",
+              "acsa",
+              "calebe"
+            ]
+          },
+          {
+            "image": "assets/media/jz_01/jz01_carros_ferro_frame.jpg",
+            "label": "2/2 · Cidades tomadas e o obstáculo dos carros de ferro no vale (Jz 1.16–21)"
+          }
+        ]
+      },
+      {
+        "id": "post-jz01-betel-tribos",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "De Betel ao Norte de Canaã",
+        "ref": "Jz 1.22–36 · ONBV",
+        "badge": "Juízes 1 · Parte 3/3 · Conquista incompleta",
+        "image": null,
+        "mediaHint": "A casa de José entrando em Betel enquanto ao fundo várias tribos optam por conviver com cidades muradas cananeias nos vales.",
+        "featuredCharacters": [
+          "calebe",
+          "otniel"
+        ],
+        "likes": 718,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A casa de José subiu contra Betel com a ajuda do Senhor, mas tribo após tribo — Manassés, Efraim, Zebulom, Aser, Naftali e Dã — "
+          },
+          {
+            "type": "term",
+            "key": "naoExpulsaram",
+            "value": "não expulsaram"
+          },
+          {
+            "type": "text",
+            "value": " os moradores das planícies. Em vez de completar a missão, acomodaram-se cobrando tributo e abrindo a porta para os conflitos futuros."
+          }
+        ],
+        "verse": {
+          "id": "jz-01-22-36",
+          "ref": "Juízes 1.22–36",
+          "book": "jz",
+          "chapter": 1,
+          "fromVerse": 22,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.1.NVI"
+        },
+        "contextNote": "O refrão repetido 'não expulsaram' (Jz 1.21, 27–33) explica por que a geração seguinte acabou absorvendo os cultos cananeus.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_01/jz01_betel_tribos_post.jpg",
+            "label": "1/2 · A casa de José descobre a entrada secreta de Betel (Jz 1.22–26)"
+          },
+          {
+            "image": "assets/media/jz_01/jz01_conquista_incompleta_frame.jpg",
+            "label": "2/2 · Tribos deixam cidades cananeias sem conquistar (Jz 1.27–36)"
           }
         ]
       }

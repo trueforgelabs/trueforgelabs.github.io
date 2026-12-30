@@ -60,12 +60,12 @@
     "gn_44": [
       {
         "id": "post-gn44-taca-no-saco",
-        "type": "image",
+        "type": "carousel",
         "characterId": "jose",
         "time": "Saída do Egito · O teste final",
         "ref": "Gn 44.1–17 · ONBV",
         "badge": "Gênesis 44 · Parte 1/3 · O teste da lealdade",
-        "image": "assets/media/gn_44/gn44_taca_prata_post.jpg",
+        "image": null,
         "mediaHint": "Estrada do deserto na saída do Egito: sacos de cereal abertos em fila diante do mordomo egípcio segurando a taça de prata retirada do saco de Benjamim, enquanto Judá e os irmãos permanecem unidos ao lado do caçula.",
         "featuredCharacters": [
           "jose",
@@ -107,16 +107,33 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/GEN.44.NVI"
         },
         "contextNote": "Repare na frase de Judá no v. 16: “Deus descobriu a culpa de teus servos.” Ele não se refere à taça (ele sabia que Benjamim era inocente), mas ao pecado antigo de vinte anos atrás contra José!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/gn_44/gn44_taca_prata_post.jpg",
+            "label": "1/2 · O mordomo alcança os irmãos e encontra a taça de prata no saco de Benjamim (Gn 44.1–12)",
+            "featuredCharacters": [
+              "juda"
+            ]
+          },
+          {
+            "image": "assets/media/gn_44/gn44_irmaos_rasgam_vestes_frame.jpg",
+            "label": "2/2 · Desta vez nenhum irmão abandona o caçula — todos voltam juntos! (Gn 44.13–17)",
+            "featuredCharacters": [
+              "juda",
+              "jose"
+            ]
+          }
+        ]
       },
       {
         "id": "post-gn44-discurso-juda",
-        "type": "image",
+        "type": "carousel",
         "characterId": "juda",
         "time": "Palácio de José · O maior discurso de Gênesis",
         "ref": "Gn 44.18–34 · ONBV",
         "badge": "Diálogo · Parte 2/3 · Em lugar do irmão",
-        "image": "assets/media/gn_44/gn44_discurso_juda_post.jpg",
+        "image": null,
         "mediaHint": "Cena de grande intensidade emocional no salão egípcio: Judá (aparência canônica) dando um passo à frente para suplicar com paixão e integridade diante de José (aparência canônica) enquanto os demais irmãos acompanham emocionados.",
         "featuredCharacters": [
           "juda",
@@ -186,6 +203,24 @@
             "role": "A oferta substitutiva (Gn 44.33–34)",
             "text": "Por isso, peço-te agora: deixe que eu, teu servo, fique aqui como escravo do meu senhor no lugar do rapaz, e deixe que ele volte com os irmãos! Como poderia eu voltar para o meu pai sem o menino? Não suportaria ver a desgraça que cairia sobre o meu pai!",
             "replies": []
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/gn_44/gn44_discurso_juda_post.jpg",
+            "label": "1/2 · Judá aproxima-se e descreve com ternura a dor mortal do velho pai (Gn 44.18–31)",
+            "featuredCharacters": [
+              "juda",
+              "jose"
+            ]
+          },
+          {
+            "image": "assets/media/gn_44/gn44_juda_escravo_lugar_frame.jpg",
+            "label": "2/2 · 'Fique eu como escravo no lugar do menino!' — transformação completa (Gn 44.32–34)",
+            "featuredCharacters": [
+              "juda",
+              "jose"
+            ]
           }
         ]
       },

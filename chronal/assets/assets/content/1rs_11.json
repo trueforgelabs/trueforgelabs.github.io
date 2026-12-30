@@ -11,7 +11,8 @@
       "lifecycle": "present",
       "era": "1rs_11",
       "bio": "Filho de Nebate, efraimita, supervisor dos trabalhadores de José. O profeta Aías rasgou um manto em doze pedaços e me deu dez. Fiz bezerros de ouro em Betel e em Dã para que o povo não subisse a Jerusalém.",
-      "lineage": "Tribo de Efraim · Filho de Nebate"
+      "lineage": "Tribo de Efraim · Filho de Nebate",
+      "diedIn": "1rs_14"
     },
     "aias": {
       "id": "aias",
@@ -82,32 +83,21 @@
     "1rs_11": [
       {
         "id": "post-1rs11-coracao-desviado",
-        "type": "image",
-        "characterId": "aias",
-        "time": "Caminho fora de Jerusalém",
-        "ref": "1 Rs 11.1–43 · ONBV",
-        "badge": "1 Reis 11 · Doze Pedaços · O Reino Será Dividido",
-        "image": "assets/media/1rs_11/1rs11_coracao_desviado_post.jpg",
-        "mediaHint": "O profeta Aías rasgando um manto novo em doze pedaços diante do jovem Jeroboão, sozinhos num campo fora de Jerusalém, com dez pedaços estendidos para Jeroboão.",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Monte das Oliveiras · Velhice de Salomão",
+        "ref": "1 Rs 11.1–13 · ONBV",
+        "badge": "1 Reis 11 · Parte 1/3 · O Coração Dividido",
+        "image": null,
+        "mediaHint": "Ao entardecer sombrio sobre as colinas a leste de Jerusalém com o Templo distante ao fundo, o envelhecido rei Salomão de barba grisalha e olhar pesado contempla altares pagãos fumegantes construídos para suas esposas estrangeiras.",
         "featuredCharacters": [
-          "aias",
-          "jeroboao",
           "salomao"
         ],
-        "likes": 1107,
+        "likes": 815,
         "captionParts": [
           {
             "type": "text",
-            "value": "Disse a "
-          },
-          {
-            "type": "mention",
-            "characterId": "jeroboao",
-            "value": "@jeroboao.nebate"
-          },
-          {
-            "type": "text",
-            "value": ": pegue dez pedaços, porque o Senhor vai tirar o reino da mão de Salomão e dar dez tribos a você. Uma tribo ficará com a casa de Davi, por amor a Jerusalém. Na velhice, "
+            "value": "Mesmo tendo recebido duas aparições diretas do Senhor, "
           },
           {
             "type": "mention",
@@ -116,24 +106,154 @@
           },
           {
             "type": "text",
-            "value": " deixou que as mulheres estrangeiras "
+            "value": " uniu-se a muitas mulheres estrangeiras de nações que Deus proibira. Na velhice, elas "
           },
           {
             "type": "term",
             "key": "desviassemOCoracao",
-            "value": "desviassem o seu coração"
+            "value": "desviaram o coração"
           },
           {
             "type": "text",
-            "value": "."
+            "value": " dele para Astarote, Moloque e Camos, e ele construiu altares nos montes em frente a Jerusalém. O Senhor anunciou que rasgaria o reino de seu filho, deixando apenas uma tribo por amor a Davi."
           }
         ],
         "verse": {
-          "id": "1rs-11-1-43",
-          "ref": "1 Reis 11.1–43",
+          "id": "1rs-11-1-13",
+          "ref": "1 Reis 11.1–13",
           "book": "1rs",
           "chapter": 11,
           "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.11.NVI"
+        },
+        "contextNote": "A queda de Salomão confirma o alerta de Deuteronômio 17.17: 'O rei não deverá tomar muitas mulheres, para que o seu coração não se desvie'.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_11/1rs11_esposas_estrangeiras_frame.jpg",
+            "label": "1/2 · Esposas estrangeiras na corte envelhecida de Salomão (1 Rs 11.1–6)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_11/1rs11_coracao_desviado_post.jpg",
+            "label": "2/2 · Altares pagãos erguidos no monte em frente a Jerusalém (1 Rs 11.7–13)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs11-adversarios-reino",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Fronteiras de Edom e Damasco",
+        "ref": "1 Rs 11.14–25 · ONBV",
+        "badge": "1 Reis 11 · Parte 2/3 · O Fim da Paz",
+        "image": null,
+        "mediaHint": "No salão de conselho do palácio de Jerusalém ao anoitecer, o envelhecido rei Salomão recebe com semblante preocupado mensageiros relatando ataques nas fronteiras de Edom por Hadade e de Damasco por Rezom.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 724,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A paz sem fronteiras que marcou o reinado de "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": " começou a ruir. O Senhor levantou adversários de fora: Hadade, príncipe sobrevivente de Edom que regressou do Egito, e Rezom, que tomou Damasco e reinou sobre a Síria, trazendo inquietação constante até o fim dos dias do rei."
+          }
+        ],
+        "verse": {
+          "id": "1rs-11-14-25",
+          "ref": "1 Reis 11.14–25",
+          "book": "1rs",
+          "chapter": 11,
+          "fromVerse": 14,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.11.NVI"
+        },
+        "contextNote": "Os conflitos externos com Edom e Damasco mostram o enfraquecimento gradual do império antes mesmo da ruptura interna das tribos.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_11/1rs11_hadade_rezom_frame.jpg",
+            "label": "1/2 · Hadade de Edom e Rezom de Damasco mobilizam-se nas fronteiras (1 Rs 11.14–25)"
+          },
+          {
+            "image": "assets/media/1rs_11/1rs11_adversarios_reino_post.jpg",
+            "label": "2/2 · Relatos de fronteira chegam ao entristecido Salomão (1 Rs 11.14–25)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs11-capa-doze-pedacos",
+        "type": "carousel",
+        "characterId": "aias",
+        "time": "Estrada Fora de Jerusalém",
+        "ref": "1 Rs 11.26–43 · ONBV",
+        "badge": "1 Reis 11 · Parte 3/3 · A Capa em Doze Pedaços",
+        "image": null,
+        "mediaHint": "Numa estrada ventosa e deserta fora das muralhas de Jerusalém, o austero profeta Aías de Siló rasga sua capa nova em doze pedaços e entrega dez deles ao surpreso jovem supervisor Jeroboão, filho de Nebate.",
+        "featuredCharacters": [
+          "aias",
+          "jeroboao",
+          "nebate",
+          "salomao"
+        ],
+        "likes": 892,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Encontrei "
+          },
+          {
+            "type": "mention",
+            "characterId": "jeroboao",
+            "value": "@jeroboao.nebate"
+          },
+          {
+            "type": "text",
+            "value": ", filho de "
+          },
+          {
+            "type": "mention",
+            "characterId": "nebate",
+            "value": "@nebate.efraim"
+          },
+          {
+            "type": "text",
+            "value": ", sozinho numa estrada fora de Jerusalém. Tirei a capa nova que eu vestia, rasguei-a em doze pedaços e entreguei dez nas mãos dele: assim diz o Senhor — rasgarei o reino da mão de "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": " e darei dez tribos a você! Salomão tentou matá-lo, ele fugiu para o Egito, e pouco depois Salomão morreu após quarenta anos no trono."
+          }
+        ],
+        "verse": {
+          "id": "1rs-11-26-43",
+          "ref": "1 Reis 11.26–43",
+          "book": "1rs",
+          "chapter": 11,
+          "fromVerse": 26,
           "toVerse": 43,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.11.NVI"
         },
@@ -143,6 +263,30 @@
             "characterId": "jeroboao",
             "role": "Supervisor de Efraim",
             "text": "Dez pedaços na minha mão... e se eu andar nos caminhos do Senhor, Ele construirá para mim uma casa firme, como para Davi."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_11/1rs11_capa_doze_pedacos_post.jpg",
+            "label": "1/3 · Aías rasga a capa nova em doze pedaços para Jeroboão (1 Rs 11.26–39)",
+            "featuredCharacters": [
+              "aias",
+              "jeroboao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_11/1rs11_fuga_jeroboao_frame.jpg",
+            "label": "2/3 · Jeroboão foge para o Egito escapando de Salomão (1 Rs 11.40)",
+            "featuredCharacters": [
+              "jeroboao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_11/1rs11_morte_salomao_frame.jpg",
+            "label": "3/3 · Fim dos quarenta anos e sepultamento de Salomão (1 Rs 11.41–43)",
+            "featuredCharacters": [
+              "salomao"
+            ]
           }
         ]
       }

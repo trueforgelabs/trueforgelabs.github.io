@@ -41,32 +41,161 @@
   "postsByEra": {
     "1sm_20": [
       {
+        "id": "post-1sm20-pacto-campo",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Campo Fora de Gibeá",
+        "ref": "1 Sm 20.1–17 · ONBV",
+        "badge": "1 Samuel 20 · Parte 1/3 · Um Passo da Morte",
+        "image": null,
+        "mediaHint": "Davi e Jônatas conversando intensamente num campo rochoso isolado perto de Gibeá, selando juramento de lealdade eterna entre suas famílias.",
+        "featuredCharacters": [
+          "davi",
+          "jonatas"
+        ],
+        "likes": 822,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fugi de Naiote até encontrar "
+          },
+          {
+            "type": "mention",
+            "characterId": "jonatas",
+            "value": "@jonatas.principe"
+          },
+          {
+            "type": "text",
+            "value": ": há apenas um passo entre mim e a morte! Saímos ao campo aberto e renovamos diante do Senhor a promessa de bondade que jamais se apagará, nem mesmo entre os nossos descendentes."
+          }
+        ],
+        "verse": {
+          "id": "1sm-20-1-17",
+          "ref": "1 Samuel 20.1–17",
+          "book": "1sm",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.20.NVI"
+        },
+        "contextNote": "Essa aliança explica por que, anos depois como rei, Davi honrou Mefibosete, filho aleijado de Jônatas (2 Sm 9).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_20/1sm20_davi_busca_jonatas_frame.jpg",
+            "label": "1/2 · A um passo da morte: Davi e Jônatas combinam o teste da Lua Nova (1 Sm 20.1–10)",
+            "featuredCharacters": [
+              "davi",
+              "jonatas"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_20/1sm20_pacto_campo_post.jpg",
+            "label": "2/2 · Pacto perpétuo no campo aberto sob o testemunho do Senhor (1 Sm 20.11–17)",
+            "featuredCharacters": [
+              "davi",
+              "jonatas"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm20-mesa-lua-nova",
+        "type": "carousel",
+        "characterId": "jonatas",
+        "time": "Mesa da Lua Nova · Gibeá",
+        "ref": "1 Sm 20.18–34 · ONBV",
+        "badge": "1 Samuel 20 · Parte 2/3 · O Lugar Vazio na Mesa",
+        "image": null,
+        "mediaHint": "Banquete da lua nova na mesa de pedra de Saul: o lugar de Davi vazio, Saul enfurecido empunhando sua lança enquanto Jônatas se levanta indignado diante de Abner.",
+        "featuredCharacters": [
+          "jonatas",
+          "saul",
+          "abner"
+        ],
+        "likes": 779,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No segundo dia da festa da lua nova, meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " perguntou pelo lugar vazio de Davi. Quando defendi meu amigo, o rei explodiu em ira na frente de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abner",
+            "value": "@abner.comandante"
+          },
+          {
+            "type": "text",
+            "value": " e atirou a própria lança contra mim! Levantei da mesa sem comer — agora eu tinha certeza de que ele decidiu matar Davi."
+          }
+        ],
+        "verse": {
+          "id": "1sm-20-18-34",
+          "ref": "1 Samuel 20.18–34",
+          "book": "1sm",
+          "chapter": 20,
+          "fromVerse": 18,
+          "toVerse": 34,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.20.NVI"
+        },
+        "contextNote": "Saul revela a raiz do seu ódio em 1 Sm 20.31: sabe que o trono passará da sua linhagem para o filho de Jessé.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_20/1sm20_sinal_pedra_ezel_frame.jpg",
+            "label": "1/2 · O código secreto das três flechas junto à pedra de Ezel (1 Sm 20.18–23)",
+            "featuredCharacters": [
+              "jonatas",
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_20/1sm20_mesa_lua_nova_post.jpg",
+            "label": "2/2 · Cadeira vazia no banquete da Lua Nova e fúria de Saul (1 Sm 20.24–34)",
+            "featuredCharacters": [
+              "saul",
+              "jonatas",
+              "abner"
+            ]
+          }
+        ]
+      },
+      {
         "id": "post-1sm20-flechas-jonatas",
         "type": "image",
         "characterId": "jonatas",
-        "time": "Campo perto da Pedra de Ezel",
-        "ref": "1 Sm 20.1–43 · ONBV",
-        "badge": "1 Samuel 20 · Ezel · A Despedida",
+        "time": "Campo Junto à Pedra Ezel",
+        "ref": "1 Sm 20.35–43 · ONBV",
+        "badge": "1 Samuel 20 · Parte 3/3 · O Sinal das Flechas",
         "image": "assets/media/1sm_20/1sm20_flechas_jonatas_post.jpg",
-        "mediaHint": "Jônatas abraçado a Davi num campo deserto perto de uma grande pedra, ambos chorando, enquanto um menino corre ao longe levando flechas e o arco de volta à cidade.",
+        "mediaHint": "No campo aberto junto à grande pedra Ezel, Jônatas e Davi abraçados em lágrimas na despedida após o sinal das flechas, com o arco de lado.",
         "featuredCharacters": [
           "jonatas",
           "davi"
         ],
-        "likes": 840,
+        "likes": 938,
         "captionParts": [
           {
             "type": "text",
-            "value": "Atirei as flechas e gritei ao menino: "
+            "value": "Atirei a flecha bem longe e gritei para o rapaz: "
           },
           {
             "type": "term",
             "key": "flechaAlemDeVoce",
-            "value": "a flecha está além de você"
+            "value": "a flecha está mais adiante"
           },
           {
             "type": "text",
-            "value": " Era o sinal para "
+            "value": "! Era o código combinado. Quando o moço voltou para a cidade, "
           },
           {
             "type": "mention",
@@ -75,15 +204,15 @@
           },
           {
             "type": "text",
-            "value": " fugir. Quando o menino voltou para a cidade, Davi saiu de trás da pedra, se inclinou três vezes, e nós nos beijamos e choramos juntos. Vá em paz: o Senhor é testemunha entre mim e você para sempre."
+            "value": " saiu de trás da pedra e nos abraçamos chorando muito. Vá em paz, meu irmão — o Senhor é testemunha entre nós para sempre."
           }
         ],
         "verse": {
-          "id": "1sm-20-1-43",
-          "ref": "1 Samuel 20.1–43",
+          "id": "1sm-20-35-43",
+          "ref": "1 Samuel 20.35–43",
           "book": "1sm",
           "chapter": 20,
-          "fromVerse": 1,
+          "fromVerse": 35,
           "toVerse": 43,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.20.NVI"
         },

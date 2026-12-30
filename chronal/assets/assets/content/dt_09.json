@@ -20,7 +20,6 @@
       "avatars": [
         "moises",
         "eleazar",
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -42,41 +41,70 @@
   "postsByEra": {
     "dt_09": [
       {
-        "id": "post-dt09-nao-pela-justica",
+        "id": "post-dt09-tabuas-bezerro",
         "type": "image",
         "characterId": "moises",
-        "time": "Campinas de Moabe · Lição de Graça",
-        "ref": "Dt 9.1–29 · ONBV",
-        "badge": "Deuteronômio 9 · Humildade & Intercessão",
-        "image": "assets/media/dt_09/dt09_intercessao_moises_post.jpg",
-        "mediaHint": "Cena dramática e reverente: Moisés em oração fervorosa por Israel, lembrando o contraste entre o fogo no Sinai e a fragilidade humana.",
+        "time": "Memória do Sinai · Tábuas Quebradas",
+        "ref": "Dt 9.1–17 · ONBV",
+        "badge": "Deuteronômio 9 · Parte 1/2 · Não Pela Nossa Justiça",
+        "image": "assets/media/dt_09/dt09_quebrando_tabuas_bezerro_post.jpg",
+        "mediaHint": "Moisés relembra ao povo o dia em que desceu do Sinai com as tábuas escritas pelo dedo de Deus e as despedaçou ao ver o bezerro de ouro.",
         "featuredCharacters": [
-          "moises",
-          "eleazar",
-          "anciaos_israel"
+          "moises"
         ],
-        "likes": 856,
+        "likes": 825,
         "captionParts": [
           {
             "type": "text",
-            "value": "Vocês estão prestes a atravessar o Jordão diante de cidades muradas até os céus — mas jamais digam no coração 'é pela minha justiça que recebo esta terra'! Eu nunca esqueci o dia em que desci do Sinai com as tábuas escritas pelo dedo de Deus e vi o bezerro fundido. Quebrei as tábuas diante dos olhos do povo, reduzi o ídolo a pó e "
+            "value": "Não pensem jamais 'o Senhor nos deu esta terra por nossa própria justiça'! Lembrem como depressa fundiram um bezerro de ouro no Sinai, e eu desci do monte e quebrei as duas tábuas da aliança diante dos seus olhos!"
+          }
+        ],
+        "verse": {
+          "id": "dt-09-1-17",
+          "ref": "Deuteronômio 9.1–17",
+          "book": "dt",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.9.NVI"
+        },
+        "contextNote": "Moisés desmonta o orgulho espiritual: Canaã é dom da graça e fidelidade de Deus, nunca mérito de Israel.",
+        "comments": []
+      },
+      {
+        "id": "post-dt09-nao-pela-justica",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Horebe · Quarenta Dias em Intercessão",
+        "ref": "Dt 9.18–29 · ONBV",
+        "badge": "Deuteronômio 9 · Parte 2/2 · Quarenta Dias Prostrado Por Vocês",
+        "image": "assets/media/dt_09/dt09_intercessao_moises_post.jpg",
+        "mediaHint": "Moisés prostrado em jejum e oração diante do Senhor durante quarenta dias e quarenta noites suplicando misericórdia por Israel e por Arão.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 912,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fiquei "
           },
           {
             "type": "term",
             "key": "quarentaDiasProstrado",
-            "value": "prostrei-me diante do Senhor quarenta dias e quarenta noites"
+            "value": "quarenta dias e quarenta noites prostrado"
           },
           {
             "type": "text",
-            "value": ", sem comer pão nem beber água, orando por Israel e também por meu irmão Arão. O Senhor me ouviu — porque somos o seu povo pela misericórdia dEle!"
+            "value": " sem comer pão nem beber água, orando por vocês e por meu irmão Arão! E mais uma vez o Senhor me ouviu por amor a Abraão, Isaque e Jacó — foi a misericórdia dEle que nos manteve vivos!"
           }
         ],
         "verse": {
-          "id": "dt-09-1-29",
-          "ref": "Deuteronômio 9.1–29",
+          "id": "dt-09-18-29",
+          "ref": "Deuteronômio 9.18–29",
           "book": "dt",
           "chapter": 9,
-          "fromVerse": 1,
+          "fromVerse": 18,
           "toVerse": 29,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.9.NVI"
         },

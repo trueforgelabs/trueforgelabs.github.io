@@ -18,8 +18,7 @@
       "state": "playable",
       "description": "A arca é levada ao Santo dos Santos, e a nuvem da glória do Senhor enche o templo, de modo que os sacerdotes não conseguem ficar. Salomão abençoa o povo e faz uma longa oração: nem os céus podem conter Deus, mas que Ele ouça as orações feitas em direção àquela casa. A festa dura catorze dias.",
       "avatars": [
-        "salomao",
-        "anciaos_israel"
+        "salomao"
       ],
       "playable": true
     }
@@ -40,49 +39,220 @@
   "postsByEra": {
     "1rs_08": [
       {
-        "id": "post-1rs08-dedicacao-templo",
-        "type": "image",
-        "characterId": "salomao",
-        "time": "Pátio do Templo · Festa da Dedicação",
-        "ref": "1 Rs 8.1–66 · ONBV",
-        "badge": "1 Reis 8 · Dedicação · Os Céus Não Te Contêm",
-        "image": "assets/media/1rs_08/1rs08_dedicacao_templo_post.jpg",
-        "mediaHint": "Salomão de joelhos diante do altar de bronze com as mãos erguidas para o céu, enquanto uma nuvem luminosa enche o templo e os sacerdotes recuam para fora.",
+        "id": "post-1rs08-arca-nuvem-templo",
+        "type": "carousel",
+        "characterId": "zadoque",
+        "time": "Templo de Jerusalém · Festa dos Tabernáculos",
+        "ref": "1 Rs 8.1–13 · ONBV",
+        "badge": "1 Reis 8 · Parte 1/4 · A Nuvem da Glória",
+        "image": null,
+        "mediaHint": "Diante das grandes portas douradas do Templo de Salomão entre as colunas Jaquim e Boaz, sacerdotes de branco acabam de instalar a arca da aliança e saem reverentes enquanto uma densa e luminosa nuvem da glória divina enche todo o santuário.",
         "featuredCharacters": [
-          "salomao",
-          "anciaos_israel"
+          "zadoque",
+          "salomao"
         ],
-        "likes": 996,
+        "likes": 965,
         "captionParts": [
           {
             "type": "text",
-            "value": "Ajoelhei diante de todo Israel e orei: "
+            "value": "Carregamos nos ombros a arca da aliança desde a Cidade de Davi e a depositamos no Santo dos Santos, sob as asas estendidas dos querubins — dentro dela, apenas as duas tábuas de pedra do Sinai! Mal saímos do Lugar Santo, uma nuvem gloriosa encheu toda a Casa do Senhor com tal esplendor que nenhum de nós conseguia ficar em pé para ministrar."
+          }
+        ],
+        "verse": {
+          "id": "1rs-08-1-13",
+          "ref": "1 Reis 8.1–13",
+          "book": "1rs",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.8.NVI"
+        },
+        "contextNote": "A nuvem que enche o templo (1 Rs 8.10–11) retoma a glória que encheu o tabernáculo no deserto (Êx 40.34–35).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_08/1rs08_procissao_arca_frame.jpg",
+            "label": "1/2 · Sacerdotes carregam a Arca subindo ao Templo (1 Rs 8.1–9)",
+            "featuredCharacters": [
+              "zadoque",
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_08/1rs08_arca_nuvem_templo_post.jpg",
+            "label": "2/2 · A nuvem da glória do Senhor enche o santuário (1 Rs 8.10–13)",
+            "featuredCharacters": [
+              "zadoque",
+              "salomao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs08-dedicacao-templo",
+        "type": "carousel",
+        "characterId": "salomao",
+        "time": "Altar do Pátio do Templo · Jerusalém",
+        "ref": "1 Rs 8.14–30 · ONBV",
+        "badge": "1 Reis 8 · Parte 2/4 · Os Céus Não Te Contêm",
+        "image": null,
+        "mediaHint": "No pátio monumental do Templo diante do grande altar de bronze e de toda a multidão reunida de Israel, o rei Salomão estende as duas mãos abertas para o céu dourado em solene oração de dedicação.",
+        "featuredCharacters": [
+          "salomao",
+          "zadoque"
+        ],
+        "likes": 982,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ergui as mãos para o céu diante de toda a assembleia de Israel e orei: ó Senhor, não há Deus semelhante a ti! Se nem os céus e o mais alto dos céus "
           },
           {
             "type": "term",
             "key": "ceusNaoContem",
-            "value": "os céus e os mais altos céus são pequenos para o Senhor caber neles"
+            "value": "podem te conter"
           },
           {
             "type": "text",
-            "value": " Que os teus olhos estejam abertos noite e dia para esta casa. Quando o teu povo pecar e se arrepender, ou quando um estrangeiro vier de longe por causa do teu nome, ouve dos céus e perdoa!"
+            "value": ", muito menos esta casa que construí! Ainda assim, esteja atento dia e noite a este lugar e ouve lá dos céus, lugar da tua habitação, quando o teu povo clamar e perdoa."
           }
         ],
         "verse": {
-          "id": "1rs-08-1-66",
-          "ref": "1 Reis 8.1–66",
+          "id": "1rs-08-14-30",
+          "ref": "1 Reis 8.14–30",
           "book": "1rs",
           "chapter": 8,
-          "fromVerse": 1,
+          "fromVerse": 14,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.8.NVI"
+        },
+        "contextNote": "Salomão reconhece que o Templo não aprisiona Deus: o Senhor habita nos céus, mas escolheu colocar ali o seu Nome para ouvir o povo.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_08/1rs08_bencao_assembleia_frame.jpg",
+            "label": "1/2 · Salomão volta-se abençoando toda a congregação de Israel (1 Rs 8.14–21)",
+            "featuredCharacters": [
+              "salomao",
+              "zadoque"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_08/1rs08_dedicacao_templo_post.jpg",
+            "label": "2/2 · Mãos erguidas ao céu: nem os céus te contêm! (1 Rs 8.22–30)",
+            "featuredCharacters": [
+              "salomao",
+              "zadoque"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs08-oracao-nacoes",
+        "type": "carousel",
+        "characterId": "salomao",
+        "time": "Pátio do Templo · Jerusalém",
+        "ref": "1 Rs 8.31–50 · ONBV",
+        "badge": "1 Reis 8 · Parte 3/4 · Casa de Oração Para Todos",
+        "image": null,
+        "mediaHint": "Ajoelhado em frente ao altar de bronze no pátio do Templo com a luz suave do céu iluminando seu rosto, o rei Salomão intercede de mãos erguidas por Israel e por todos os povos estrangeiros que vierem buscar o nome do Senhor.",
+        "featuredCharacters": [
+          "salomao"
+        ],
+        "likes": 890,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Intercedi por cada aflição que possa atingir nosso povo: seca, fome, praga, guerra ou exílio — se voltarem o coração para ti em arrependimento, ouve nos céus e perdoa! E orei também pelo estrangeiro que vier de terras distantes por causa do teu grande nome: atende o clamor dele, para que todos os povos da terra conheçam o Senhor."
+          }
+        ],
+        "verse": {
+          "id": "1rs-08-31-50",
+          "ref": "1 Reis 8.31–50",
+          "book": "1rs",
+          "chapter": 8,
+          "fromVerse": 31,
+          "toVerse": 50,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.8.NVI"
+        },
+        "contextNote": "A oração pelo estrangeiro (1 Rs 8.41–43) antecipa a vocação missionária de Israel e a frase de Jesus: 'Minha casa será chamada casa de oração para todas as nações'.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_08/1rs08_oracao_nacoes_post.jpg",
+            "label": "1/3 · Intercessão pela chuva, justiça e perdão de Israel (1 Rs 8.31–40)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_08/1rs08_estrangeiro_templo_frame.jpg",
+            "label": "2/3 · Oração pelo estrangeiro que vier de longe buscar a Deus (1 Rs 8.41–43)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_08/1rs08_oracao_exilio_frame.jpg",
+            "label": "3/3 · Clamor pelos cativos que orarem voltados para Jerusalém (1 Rs 8.44–50)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs08-festa-dedicacao",
+        "type": "carousel",
+        "characterId": "salomao",
+        "time": "Pátio do Templo · Quatorze Dias de Festa",
+        "ref": "1 Rs 8.51–66 · ONBV",
+        "badge": "1 Reis 8 · Parte 4/4 · Nenhuma Palavra Falhou",
+        "image": null,
+        "mediaHint": "Ao pôr do sol dourado no vasto pátio do Templo de Jerusalém, o rei Salomão de pé abençoa uma multidão jubilosa de famílias israelitas celebrando a festa de dedicação com música, oferendas e alegria.",
+        "featuredCharacters": [
+          "salomao",
+          "zadoque"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Levantei-me diante do altar e abençoei toda a congregação em alta voz: bendito seja o Senhor, porque não falhou uma só palavra de todas as boas promessas que Ele fez! Celebramos quatorze dias de festa desde o norte até a fronteira do Egito, e cada família voltou para casa com o coração transbordando de alegria."
+          }
+        ],
+        "verse": {
+          "id": "1rs-08-51-66",
+          "ref": "1 Reis 8.51–66",
+          "book": "1rs",
+          "chapter": 8,
+          "fromVerse": 51,
           "toVerse": 66,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.8.NVI"
         },
-        "contextNote": "A nuvem que enche o templo (1 Rs 8.10–11) retoma a glória que encheu o tabernáculo no deserto (Êx 40.34–35).",
+        "contextNote": "A dedicação coincidiu com a Festa dos Tabernáculos (7.º mês), encerrando o ápice espiritual da monarquia unida.",
         "comments": [
           {
-            "characterId": "anciaos_israel",
-            "role": "Todo Israel",
-            "text": "Bendito seja o Senhor, que deu descanso ao seu povo, como prometeu! Nenhuma palavra das suas promessas deixou de se cumprir."
+            "characterId": "criacao",
+            "role": "Registro da dedicação",
+            "text": "Todo o povo abençoou o Senhor naquele dia, reconhecendo que nenhuma palavra das suas boas promessas havia falhado."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_08/1rs08_festa_dedicacao_post.jpg",
+            "label": "1/2 · Salomão em pé abençoa o povo: nenhuma palavra falhou (1 Rs 8.51–61)",
+            "featuredCharacters": [
+              "salomao",
+              "zadoque"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_08/1rs08_alegria_familias_frame.jpg",
+            "label": "2/2 · Quatorze dias de festa e famílias voltando em alegria (1 Rs 8.62–66)",
+            "featuredCharacters": [
+              "salomao"
+            ]
           }
         ]
       }

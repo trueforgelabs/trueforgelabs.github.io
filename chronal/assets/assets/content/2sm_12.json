@@ -11,7 +11,12 @@
       "lifecycle": "present",
       "era": "2sm_12",
       "bio": "Filho de Davi e Bate-Seba, nascido em Jerusalém. O Senhor me amou e mandou o profeta Natã me chamar de Jedidias, 'amado do Senhor'.",
-      "lineage": "Filho de Davi e Bate-Seba"
+      "lineage": "Filho de Davi e Bate-Seba",
+      "avatarsFrom": {
+        "1rs_01": "assets/characters/salomao/avatar_22.jpg",
+        "1rs_11": "assets/characters/salomao/avatar_55.jpg"
+      },
+      "diedIn": "1rs_11"
     }
   },
   "terms": {
@@ -57,33 +62,108 @@
     "2sm_12": [
       {
         "id": "post-2sm12-voce-e-o-homem",
-        "type": "image",
+        "type": "carousel",
         "characterId": "nata",
-        "time": "Sala do Trono · Jerusalém",
-        "ref": "2 Sm 12.1–31 · ONBV",
-        "badge": "2 Samuel 12 · Confronto do Profeta · Perdão e Consequência",
-        "image": "assets/media/2sm_12/2sm12_voce_e_o_homem_post.jpg",
-        "mediaHint": "O profeta Natã apontando firmemente para Davi sentado no trono, que se inclina para frente com o rosto em choque; ao lado, uma pequena ilustração de um pobre abraçado a uma única ovelhinha.",
+        "time": "Salão do Trono · Jerusalém",
+        "ref": "2 Sm 12.1–15 · ONBV",
+        "badge": "2 Samuel 12 · Parte 1/2 · Você é Esse Homem!",
+        "image": null,
+        "mediaHint": "No grandioso salão do trono do palácio de cedro em Jerusalém, o profeta Natã aponta com firmeza solene para o rei Davi em seu trono ao revelar a parábola da cordeirinha do pobre, enquanto Davi se levanta chocado e quebrantado.",
         "featuredCharacters": [
           "nata",
-          "davi",
-          "bate_seba",
-          "salomao"
+          "davi"
         ],
-        "likes": 1144,
+        "likes": 968,
         "captionParts": [
           {
             "type": "text",
-            "value": "Contei ao rei sobre o homem rico que tomou a única "
+            "value": "Entrei no palácio de "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " e contei a história do homem rico que roubou a única "
           },
           {
             "type": "term",
             "key": "ovelhaDoPobre",
-            "value": "ovelha"
+            "value": "ovelhinha do pobre"
           },
           {
             "type": "text",
-            "value": " para servir ao seu visitante. Ele se enfureceu: esse homem merece morrer! Respondi: você é esse homem! Ele confessou: pequei contra o Senhor. O Senhor o perdoou, mas a espada não se afastará da sua casa. Depois nasceu "
+            "value": ". O rei explodiu em indignação contra o culpado! Então olhei nos olhos dele e disse: você é esse homem! Ali mesmo caiu a máscara — e ele confessou sem desculpas: pequei contra o Senhor."
+          }
+        ],
+        "verse": {
+          "id": "2sm-12-1-15",
+          "ref": "2 Samuel 12.1–15",
+          "book": "2sm",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.12.NVI"
+        },
+        "contextNote": "O arrependimento imediato de Davi contrasta com as desculpas de Saul e inspirou o Salmo 51 ('Cria em mim um coração puro, ó Deus').",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Rei arrependido",
+            "text": "Pequei contra o Senhor."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_12/2sm12_parabola_ovelha_frame.jpg",
+            "label": "1/2 · Natã conta ao indignado Davi a parábola da cordeirinha (2 Sm 12.1–6)",
+            "featuredCharacters": [
+              "nata",
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_12/2sm12_voce_e_o_homem_post.jpg",
+            "label": "2/2 · 'Você é esse homem!' — a confissão quebrantada de Davi (2 Sm 12.7–15)",
+            "featuredCharacters": [
+              "nata",
+              "davi"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm12-salomao-jedidias",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Palácio Real de Jerusalém",
+        "ref": "2 Sm 12.16–31 · ONBV",
+        "badge": "2 Samuel 12 · Parte 2/2 · Graça Depois do Pranto",
+        "image": null,
+        "mediaHint": "No pátio ensolarado do palácio de Jerusalém após o luto, o rei Davi consola Bate-Seba segurando o recém-nascido Salomão enquanto o profeta Natã abençoa a criança com o nome Jedidias.",
+        "featuredCharacters": [
+          "davi",
+          "bate_seba",
+          "salomao",
+          "nata",
+          "joabe"
+        ],
+        "likes": 884,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Jejuei prostrado no chão sete dias implorando pelo nosso filho; quando o menino partiu, lavei-me, adorei ao Senhor e consolei "
+          },
+          {
+            "type": "mention",
+            "characterId": "bate_seba",
+            "value": "@bateseba"
+          },
+          {
+            "type": "text",
+            "value": ". Pela misericórdia de Deus, ela deu à luz "
           },
           {
             "type": "mention",
@@ -92,25 +172,38 @@
           },
           {
             "type": "text",
-            "value": ", e o Senhor me mandou chamá-lo de Jedidias."
+            "value": ", a quem "
+          },
+          {
+            "type": "mention",
+            "characterId": "nata",
+            "value": "@nata.profeta"
+          },
+          {
+            "type": "text",
+            "value": " chamou Jedidias — amado do Senhor. Logo depois, marchei ao chamado de "
+          },
+          {
+            "type": "mention",
+            "characterId": "joabe",
+            "value": "@joabe.comandante"
+          },
+          {
+            "type": "text",
+            "value": " e tomamos Rabá."
           }
         ],
         "verse": {
-          "id": "2sm-12-1-31",
-          "ref": "2 Samuel 12.1–31",
+          "id": "2sm-12-16-31",
+          "ref": "2 Samuel 12.16–31",
           "book": "2sm",
           "chapter": 12,
-          "fromVerse": 1,
+          "fromVerse": 16,
           "toVerse": 31,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.12.NVI"
         },
         "contextNote": "A confissão de Davi (2 Sm 12.13) contrasta com as desculpas de Saul (1 Sm 15.20–21). O Salmo 51 traz o título 'quando o profeta Natã foi falar com ele'.",
         "comments": [
-          {
-            "characterId": "davi",
-            "role": "Rei arrependido",
-            "text": "Pequei contra o Senhor."
-          },
           {
             "characterId": "bate_seba",
             "role": "Mãe de Salomão",
@@ -121,6 +214,25 @@
                 "role": "Profeta do Senhor",
                 "text": "O Senhor o ama. Chamem-no Jedidias."
               }
+            ]
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_12/2sm12_jejum_chao_frame.jpg",
+            "label": "1/2 · Davi jejua prostrado no chão e adora após a perda (2 Sm 12.16–23)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_12/2sm12_salomao_jedidias_post.jpg",
+            "label": "2/2 · Nascimento de Salomão (Jedidias) e vitória final em Rabá (2 Sm 12.24–31)",
+            "featuredCharacters": [
+              "davi",
+              "bate_seba",
+              "salomao",
+              "nata"
             ]
           }
         ]

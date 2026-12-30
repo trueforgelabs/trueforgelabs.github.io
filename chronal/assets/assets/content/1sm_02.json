@@ -73,24 +73,23 @@
     "1sm_02": [
       {
         "id": "post-1sm02-cantico-ana",
-        "type": "image",
+        "type": "carousel",
         "characterId": "ana",
-        "time": "Siló · Festa Anual",
-        "ref": "1 Sm 2.1–36 · ONBV",
-        "badge": "1 Samuel 2 · Cântico de Ana · A Casa de Eli",
-        "image": "assets/media/1sm_02/1sm02_cantico_ana_post.jpg",
-        "mediaHint": "Ana cantando de braços erguidos em Siló, enquanto o menino Samuel, de túnica de linho, serve diante do santuário e, ao fundo, dois sacerdotes tomam carne da panela com um garfo de três dentes.",
+        "time": "Pátio de Siló",
+        "ref": "1 Sm 2.1–11 · ONBV",
+        "badge": "1 Samuel 2 · Parte 1/3 · Cântico de Ana",
+        "image": null,
+        "mediaHint": "Ana cantando de braços erguidos no pátio de Siló em júbilo, enquanto o menino Samuel, de pequena túnica de linho, serve diante do santuário.",
         "featuredCharacters": [
           "ana",
           "samuel",
-          "hofni_fineias",
-          "fineias_eli"
+          "elcana"
         ],
-        "likes": 774,
+        "likes": 804,
         "captionParts": [
           {
             "type": "text",
-            "value": "Ninguém é santo como o Senhor; não há "
+            "value": "Meu coração exulta no Senhor! Não há "
           },
           {
             "type": "term",
@@ -99,7 +98,7 @@
           },
           {
             "type": "text",
-            "value": "! Ele levanta o pobre do pó e humilha os orgulhosos. Meu "
+            "value": ". Ele quebra o arco dos fortes e levanta do pó o necessitado. Voltamos para Ramá em paz, deixando "
           },
           {
             "type": "mention",
@@ -108,7 +107,58 @@
           },
           {
             "type": "text",
-            "value": " cresce servindo de túnica de linho — enquanto "
+            "value": " servindo diante do Senhor."
+          }
+        ],
+        "verse": {
+          "id": "1sm-02-1-11",
+          "ref": "1 Samuel 2.1–11",
+          "book": "1sm",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.2.NVI"
+        },
+        "contextNote": "O cântico de Ana antecipa o Magnificat de Maria (Lc 1.46–55) e menciona pela primeira vez o 'ungido' do Senhor.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_02/1sm02_cantico_ana_post.jpg",
+            "label": "1/2 · O cântico profético de Ana exaltando o Senhor (1 Sm 2.1–6)",
+            "featuredCharacters": [
+              "ana"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_02/1sm02_exalta_humildes_frame.jpg",
+            "label": "2/2 · Deus levanta o pobre do pó e fortalece o seu ungido (1 Sm 2.7–11)",
+            "featuredCharacters": [
+              "ana",
+              "samuel"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm02-filhos-eli-tunica",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Altar de Siló",
+        "ref": "1 Sm 2.12–21 · ONBV",
+        "badge": "1 Samuel 2 · Parte 2/3 · Contraste em Siló",
+        "image": null,
+        "mediaHint": "Contraste no pátio de Siló: Hofni e Fineias exigindo carne crua com um garfo de três dentes junto ao caldeirão, enquanto Ana entrega a túnica nova ao pequeno Samuel.",
+        "featuredCharacters": [
+          "hofni_fineias",
+          "fineias_eli",
+          "samuel",
+          "ana"
+        ],
+        "likes": 648,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em Siló crescia um contraste doloroso: "
           },
           {
             "type": "mention",
@@ -126,25 +176,104 @@
           },
           {
             "type": "text",
-            "value": " tratam com desprezo as ofertas do Senhor."
+            "value": " desprezavam as ofertas do Senhor e tomavam à força a melhor carne do povo. Enquanto isso, o pequeno "
+          },
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": " vestia sua túnica de linho e recebia todos os anos a roupinha nova que "
+          },
+          {
+            "type": "mention",
+            "characterId": "ana",
+            "value": "@ana.rama"
+          },
+          {
+            "type": "text",
+            "value": " costurava para ele."
           }
         ],
         "verse": {
-          "id": "1sm-02-1-36",
-          "ref": "1 Samuel 2.1–36",
+          "id": "1sm-02-12-21",
+          "ref": "1 Samuel 2.12–21",
           "book": "1sm",
           "chapter": 2,
-          "fromVerse": 1,
-          "toVerse": 36,
+          "fromVerse": 12,
+          "toVerse": 21,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.2.NVI"
         },
-        "contextNote": "O contraste entre o menino Samuel, que 'crescia diante do Senhor', e os filhos de Eli, 'homens maus', estrutura 1 Sm 2.",
+        "contextNote": "Enquanto os filhos de Eli corrompiam o culto em Siló, o Senhor abençoou Ana com mais três filhos e duas filhas.",
         "comments": [
           {
             "characterId": "hofni_fineias",
             "role": "Sacerdote de Siló",
             "text": "Antes de queimarem a gordura, nos deem a carne crua para assar! Se não derem por bem, tomamos à força."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_02/1sm02_corrupcao_hofni_frame.jpg",
+            "label": "1/2 · Hofni e Fineias desprezam as ofertas no santuário de Siló (1 Sm 2.12–17)",
+            "featuredCharacters": [
+              "eli"
+            ]
           },
+          {
+            "image": "assets/media/1sm_02/1sm02_filhos_eli_tunica_post.jpg",
+            "label": "2/2 · Ana traz todo ano uma túnica nova ao menino Samuel (1 Sm 2.18–21)",
+            "featuredCharacters": [
+              "ana",
+              "samuel"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm02-profecia-casa-eli",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Entrada do Santuário · Siló",
+        "ref": "1 Sm 2.22–36 · ONBV",
+        "badge": "1 Samuel 2 · Parte 3/3 · Sentença sobre a Casa de Eli",
+        "image": null,
+        "mediaHint": "Um homem de Deus confrontando o idoso Eli à entrada do santuário de Siló, anunciando o juízo sobre sua casa sacerdotal enquanto Samuel cresce ao fundo.",
+        "featuredCharacters": [
+          "eli",
+          "hofni_fineias",
+          "fineias_eli",
+          "samuel"
+        ],
+        "likes": 615,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Já muito velho, "
+          },
+          {
+            "type": "mention",
+            "characterId": "eli",
+            "value": "@eli.silo"
+          },
+          {
+            "type": "text",
+            "value": " repreendeu os filhos sem contê-los. Um homem de Deus veio então até Siló e pronunciou a sentença: quem honra o Senhor será honrado, mas a casa sacerdotal que desprezou o altar cairia num só dia."
+          }
+        ],
+        "verse": {
+          "id": "1sm-02-22-36",
+          "ref": "1 Samuel 2.22–36",
+          "book": "1sm",
+          "chapter": 2,
+          "fromVerse": 22,
+          "toVerse": 36,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.2.NVI"
+        },
+        "contextNote": "O contraste entre o menino Samuel, que 'crescia diante do Senhor', e os filhos de Eli, 'homens maus', estrutura 1 Sm 2.",
+        "comments": [
           {
             "characterId": "eli",
             "role": "Sacerdote de Siló",
@@ -155,6 +284,23 @@
                 "role": "Menino de Siló",
                 "text": "Eu continuo servindo ao Senhor junto com o senhor, Eli."
               }
+            ]
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_02/1sm02_eli_repreende_frame.jpg",
+            "label": "1/2 · Idoso Eli repreende brandamente os filhos que não o ouvem (1 Sm 2.22–26)",
+            "featuredCharacters": [
+              "eli",
+              "samuel"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_02/1sm02_profecia_casa_eli_post.jpg",
+            "label": "2/2 · Homem de Deus anuncia o juízo sobre a casa de Eli (1 Sm 2.27–36)",
+            "featuredCharacters": [
+              "eli"
             ]
           }
         ]

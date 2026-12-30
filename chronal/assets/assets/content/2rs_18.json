@@ -58,7 +58,7 @@
         "characterId": "ezequias",
         "time": "Açude Superior · Muros de Jerusalém",
         "image": "assets/media/2rs_18/2rs18_ezequias_confia_post.jpg",
-        "mediaHint": "O comandante assírio gritando ao lado do aqueduto do açude superior, diante do povo em silêncio sobre os muros de Jerusalém e de três oficiais de Ezequias de vestes rasgadas.",
+        "mediaHint": "Plano aberto e dramático: o comandante assírio (uns 45 anos, barba cacheada, elmo cônico e manto franjado vermelho), de costas em primeiro plano, com os braços abertos, grita para o alto. Sobre os muros de Jerusalém, uma multidão enorme ouve em silêncio.",
         "ref": "2 Rs 18.1–37 · ONBV",
         "caption": "Mandei despedaçar a serpente de bronze que Moisés tinha feito. O povo queimava incenso para ela e a chamava de Neustã."
       }
@@ -67,23 +67,89 @@
   "postsByEra": {
     "2rs_18": [
       {
-        "id": "post-2rs18-ezequias-confia",
-        "type": "image",
+        "id": "post-2rs18-neusta",
+        "type": "carousel",
         "characterId": "ezequias",
-        "time": "Açude Superior · Muros de Jerusalém",
-        "ref": "2 Rs 18.1–37 · ONBV",
-        "badge": "2 Reis 18 · Jerusalém · A Ameaça da Assíria",
-        "image": "assets/media/2rs_18/2rs18_ezequias_confia_post.jpg",
-        "mediaHint": "O comandante assírio gritando ao lado do aqueduto do açude superior, diante do povo em silêncio sobre os muros de Jerusalém e de três oficiais de Ezequias de vestes rasgadas.",
+        "time": "Jerusalém · Altos das Colinas",
+        "ref": "2 Rs 18.1–8 · ONBV",
+        "badge": "2 Reis 18 · Parte 1/3 · A Serpente em Pedaços",
+        "image": null,
+        "mediaHint": "Plano médio: Ezequias, de 25 anos, sentado no trono de Davi, recebe com as duas mãos o rolo da Lei. No canto, servos retiram os ídolos do pai. Aparência canônica: Ezequias.",
+        "featuredCharacters": [
+          "ezequias"
+        ],
+        "likes": 699,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mandei derrubar os altares das colinas, as colunas e os postes-ídolos. E despedacei a serpente de bronze que "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " fez no deserto. O povo queimava incenso a ela e lhe dava o nome de Neustã. O Senhor estava comigo em tudo o que eu fazia, e deixei de pagar impostos ao rei da Assíria."
+          }
+        ],
+        "verse": {
+          "id": "2rs-18-1-8",
+          "ref": "2 Reis 18.1–8",
+          "book": "2rs",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.18.NVI"
+        },
+        "contextNote": "A serpente foi feita para que os feridos olhassem para ela e vivessem (Nm 21.8–9). Jesus a usa como figura da sua própria morte (Jo 3.14).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_18/2rs18_ezequias_assume_frame.jpg",
+            "label": "1/3 · Um rei diferente do pai (2 Rs 18.1–3)",
+            "mediaHint": "Plano médio: Ezequias, de 25 anos, sentado no trono de Davi, recebe com as duas mãos o rolo da Lei. No canto, servos retiram os ídolos do pai. Aparência canônica: Ezequias.",
+            "featuredCharacters": [
+              "ezequias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_18/2rs18_serpente_despedacada_frame.jpg",
+            "label": "2/3 · A serpente de bronze (2 Rs 18.4)",
+            "mediaHint": "Plano médio dinâmico: Ezequias ergue um martelo sobre a serpente de bronze caída no chão, já partida. Incensários tombados e gente chocada em volta. Aparência canônica: Ezequias.",
+            "featuredCharacters": [
+              "ezequias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_18/2rs18_ezequias_se_rebela_frame.jpg",
+            "label": "3/3 · “Não pago mais” (2 Rs 18.5–8)",
+            "mediaHint": "Plano médio na sala do trono: Ezequias devolve a um cobrador assírio a tabuinha de impostos. Oficiais se entreolham, nervosos, e ele permanece sereno. Aparência canônica: Ezequias.",
+            "featuredCharacters": [
+              "ezequias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs18-ouro-das-portas",
+        "type": "carousel",
+        "characterId": "ezequias",
+        "time": "Jerusalém · Portas do Templo",
+        "ref": "2 Rs 18.9–16 · ONBV",
+        "badge": "2 Reis 18 · Parte 2/3 · Errei",
+        "image": null,
+        "mediaHint": "Plano aberto no muro norte de Jerusalém: Ezequias observa refugiados de Samaria subindo pela estrada, com fumaça no horizonte atrás deles. Aparência canônica: Ezequias.",
         "featuredCharacters": [
           "ezequias",
           "senaqueribe"
         ],
-        "likes": 766,
+        "likes": 782,
         "captionParts": [
           {
             "type": "text",
-            "value": "Derrubei os altares das colinas e os postes de Aserá. Quando "
+            "value": "Vi Samaria cair em três anos de cerco. Oito anos depois, "
           },
           {
             "type": "mention",
@@ -92,33 +158,145 @@
           },
           {
             "type": "text",
-            "value": " tomou as cidades de Judá, paguei o tributo, e ele mandou o seu comandante mesmo assim. Junto ao açude, ele gritou em hebraico para o povo nos muros: "
-          },
-          {
-            "type": "term",
-            "key": "emQueConfia",
-            "value": "em que vocês baseiam sua confiança"
-          },
-          {
-            "type": "text",
-            "value": "? Mandei o povo ficar calado."
+            "value": " tomou as cidades fortificadas de Judá. Mandei dizer a ele, em Láquis: errei, pago o que você exigir. Dei toda a prata do templo e do palácio. E arranquei o ouro das portas da casa do Senhor com as minhas próprias ordens."
           }
         ],
         "verse": {
-          "id": "2rs-18-1-37",
-          "ref": "2 Reis 18.1–37",
+          "id": "2rs-18-9-16",
+          "ref": "2 Reis 18.9–16",
           "book": "2rs",
           "chapter": 18,
-          "fromVerse": 1,
-          "toVerse": 37,
+          "fromVerse": 9,
+          "toVerse": 16,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.18.NVI"
         },
-        "contextNote": "O povo de Samaria tinha sido levado para a Assíria poucos anos antes (2 Rs 18.9–12), e a mesma ameaça chega agora a Jerusalém.",
+        "contextNote": "Senaqueribe exige dez toneladas e meia de prata e mil e cinquenta quilos de ouro (2 Rs 18.14).",
         "comments": [
           {
             "characterId": "senaqueribe",
             "role": "Rei da Assíria",
-            "text": "Que nenhum dos deuses das nações livrou a sua terra da minha mão! Como o Senhor livrará Jerusalém?"
+            "text": "Ele pagou. Eu quis a cidade mesmo assim."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_18/2rs18_ezequias_ve_refugiados_frame.jpg",
+            "label": "1/3 · Notícias de Samaria (2 Rs 18.9–12)",
+            "mediaHint": "Plano aberto no muro norte de Jerusalém: Ezequias observa refugiados de Samaria subindo pela estrada, com fumaça no horizonte atrás deles. Aparência canônica: Ezequias.",
+            "featuredCharacters": [
+              "ezequias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_18/2rs18_senaqueribe_toma_laquis_frame.jpg",
+            "label": "2/3 · As cidades fortificadas (2 Rs 18.13)",
+            "mediaHint": "Plano aberto: Senaqueribe, no trono diante de Láquis, vê seu exército subir a rampa de cerco. Torres, aríetes e muros quebrados. Aparência canônica: Senaqueribe.",
+            "featuredCharacters": [
+              "senaqueribe"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_18/2rs18_ouro_das_portas_frame.jpg",
+            "label": "3/3 · O ouro arrancado (2 Rs 18.14–16)",
+            "mediaHint": "Plano médio: artesãos raspam e arrancam placas de ouro das portas do templo. Ezequias, ao lado, encosta a testa no batente já nu. Aparência canônica: Ezequias.",
+            "featuredCharacters": [
+              "ezequias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs18-ezequias-confia",
+        "type": "carousel",
+        "characterId": "ezequias",
+        "time": "Açude Superior · Muros de Jerusalém",
+        "ref": "2 Rs 18.17–37 · ONBV",
+        "badge": "2 Reis 18 · Parte 3/3 · A Ameaça da Assíria",
+        "image": null,
+        "mediaHint": "Plano aberto fora dos muros: o comandante assírio (uns 45 anos, barba cacheada, elmo cônico e manto franjado vermelho), com dois outros oficiais e um grande exército atrás, encontra Eliaquim, administrador do palácio (uns 50 anos, alto, túnica branca com faixa azul), Sebna, o secretário (uns 40 anos, baixo, estojo de escriba no cinto) e Joá, o historiador (uns 60 anos, barba branca, rolos debaixo do braço) ao lado do canal do açude superior.",
+        "featuredCharacters": [
+          "ezequias"
+        ],
+        "likes": 766,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Paguei o tributo, e "
+          },
+          {
+            "type": "mention",
+            "characterId": "senaqueribe",
+            "value": "@senaqueribe.assiria"
+          },
+          {
+            "type": "text",
+            "value": " mandou um exército mesmo assim. Junto ao açude, o comandante dele perguntou "
+          },
+          {
+            "type": "term",
+            "key": "emQueConfia",
+            "value": "em que eu baseava a minha confiança"
+          },
+          {
+            "type": "text",
+            "value": ". Pediram que falasse em aramaico, e ele gritou em hebraico para o povo nos muros: que deus já livrou alguém da minha mão? Eu tinha mandado o povo não responder nada. E ninguém respondeu."
+          }
+        ],
+        "verse": {
+          "id": "2rs-18-17-37",
+          "ref": "2 Reis 18.17–37",
+          "book": "2rs",
+          "chapter": 18,
+          "fromVerse": 17,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.18.NVI"
+        },
+        "contextNote": "Isaías também tinha avisado que o Egito era um apoio inútil (Is 30.1–7).",
+        "comments": [
+          {
+            "characterId": "senaqueribe",
+            "role": "Rei da Assíria",
+            "text": "O Egito é uma vara que se quebra e fura a mão de quem se apoia nela."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_18/2rs18_embaixada_no_acude_frame.jpg",
+            "label": "1/7 · Junto ao açude (2 Rs 18.17–18)",
+            "mediaHint": "Plano aberto fora dos muros: o comandante assírio (uns 45 anos, barba cacheada, elmo cônico e manto franjado vermelho), com dois outros oficiais e um grande exército atrás, encontra Eliaquim, administrador do palácio (uns 50 anos, alto, túnica branca com faixa azul), Sebna, o secretário (uns 40 anos, baixo, estojo de escriba no cinto) e Joá, o historiador (uns 60 anos, barba branca, rolos debaixo do braço) ao lado do canal do açude superior."
+          },
+          {
+            "image": "assets/media/2rs_18/2rs18_comandante_zomba_frame.jpg",
+            "label": "2/7 · Uma vara quebrada (2 Rs 18.19–22)",
+            "mediaHint": "Plano médio: o comandante assírio (uns 45 anos, barba cacheada, elmo cônico e manto franjado vermelho) parte uma vara de junco com as mãos, zombando. Eliaquim, administrador do palácio (uns 50 anos, alto, túnica branca com faixa azul) mantém o rosto firme, e Sebna, o secretário (uns 40 anos, baixo, estojo de escriba no cinto) anota com a mão tensa."
+          },
+          {
+            "image": "assets/media/2rs_18/2rs18_aposta_dos_cavalos_frame.jpg",
+            "label": "3/7 · Dois mil cavalos (2 Rs 18.23–25)",
+            "mediaHint": "Vista baixa, entre as patas dos cavalos: o comandante assírio (uns 45 anos, barba cacheada, elmo cônico e manto franjado vermelho) mostra com o braço fileiras de cavalos sem cavaleiros. No alto dos muros, poucos soldados de Judá."
+          },
+          {
+            "image": "assets/media/2rs_18/2rs18_pedido_dos_oficiais_frame.jpg",
+            "label": "4/7 · “Fale em aramaico” (2 Rs 18.26–27)",
+            "mediaHint": "Close em grupo: Eliaquim, administrador do palácio (uns 50 anos, alto, túnica branca com faixa azul) pede em voz baixa, com a mão estendida, e olha para cima, para o povo nos muros. O comandante assírio (uns 45 anos, barba cacheada, elmo cônico e manto franjado vermelho) sorri, percebendo o medo."
+          },
+          {
+            "image": "assets/media/2rs_18/2rs18_ezequias_confia_post.jpg",
+            "label": "5/7 · O grito em hebraico (2 Rs 18.28–35)",
+            "mediaHint": "Plano aberto e dramático: o comandante assírio (uns 45 anos, barba cacheada, elmo cônico e manto franjado vermelho), de costas em primeiro plano, com os braços abertos, grita para o alto. Sobre os muros de Jerusalém, uma multidão enorme ouve em silêncio."
+          },
+          {
+            "image": "assets/media/2rs_18/2rs18_silencio_do_povo_frame.jpg",
+            "label": "6/7 · O silêncio dos muros (2 Rs 18.36)",
+            "mediaHint": "Close percorrendo os rostos no muro: um velho, uma mãe com um bebê, um menino e um soldado, todos de lábios fechados e olhos cheios de medo."
+          },
+          {
+            "image": "assets/media/2rs_18/2rs18_oficiais_diante_do_rei_frame.jpg",
+            "label": "7/7 · Roupas rasgadas (2 Rs 18.37)",
+            "mediaHint": "Plano médio no palácio: Eliaquim, administrador do palácio (uns 50 anos, alto, túnica branca com faixa azul), Sebna, o secretário (uns 40 anos, baixo, estojo de escriba no cinto) e Joá, o historiador (uns 60 anos, barba branca, rolos debaixo do braço), de roupas rasgadas, contam tudo a Ezequias, que segura o braço do trono. Aparência canônica: Ezequias.",
+            "featuredCharacters": [
+              "ezequias"
+            ]
           }
         ]
       }
@@ -134,7 +312,7 @@
       "characterId": "ezequias",
       "videoAsset": "assets/media/2rs_18/videos/2rs18_ezequias_confia_reel.mp4",
       "posterAsset": "assets/media/2rs_18/2rs18_ezequias_confia_post.jpg",
-      "mediaHint": "O comandante assírio gritando ao lado do aqueduto do açude superior, diante do povo em silêncio sobre os muros de Jerusalém e de três oficiais de Ezequias de vestes rasgadas.",
+      "mediaHint": "Plano aberto e dramático: o comandante assírio (uns 45 anos, barba cacheada, elmo cônico e manto franjado vermelho), de costas em primeiro plano, com os braços abertos, grita para o alto. Sobre os muros de Jerusalém, uma multidão enorme ouve em silêncio.",
       "durationLabel": "0:32",
       "likes": 828,
       "caption": "O comandante assírio gritou ao meu povo: em que vocês baseiam sua confiança?",

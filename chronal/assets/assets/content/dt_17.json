@@ -19,8 +19,6 @@
       "description": "Moisés estabelece a exigência de múltiplas testemunhas, a corte central de apelação e a notável constituição para o futuro rei: sem luxo excessivo, copiando à mão a Lei para lê-la todos os dias como irmão do povo.",
       "avatars": [
         "moises",
-        "anciaos_israel",
-        "levitas_arca",
         "criacao"
       ],
       "playable": true
@@ -42,49 +40,78 @@
   "postsByEra": {
     "dt_17": [
       {
-        "id": "post-dt17-tribunal-rei",
+        "id": "post-dt17-tribunal-superior",
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Limites do Poder",
-        "ref": "Dt 17.1–20 · ONBV",
-        "badge": "Deuteronômio 17 · Corte Central & Lei do Rei",
-        "image": "assets/media/dt_17/dt17_rei_lei_post.jpg",
-        "mediaHint": "Sacerdotes levitas e juízes deliberando em harmonia ao lado da imagem simbólica de um pergaminho da Lei aberto diante de um trono modesto.",
+        "ref": "Dt 17.1–13 · ONBV",
+        "badge": "Deuteronômio 17 · Parte 1/2 · Tribunal Justo e Duas Testemunhas",
+        "image": "assets/media/dt_17/dt17_tribunal_superior_post.jpg",
+        "mediaHint": "No tribunal central junto ao santuário, sacerdotes e juízes analisam uma causa difícil ouvindo testemunhas com rigor para garantir veredictos imparciais.",
         "featuredCharacters": [
-          "moises",
-          "anciaos_israel",
-          "levitas_arca"
+          "moises"
         ],
         "likes": 924,
         "captionParts": [
           {
             "type": "text",
-            "value": "Ninguém será condenado pelo depoimento de uma única testemunha — são necessárias duas ou três testemunhas verdadeiras após investigação cuidadosa! Causas difíceis subirão ao tribunal central dos sacerdotes levitas e do juiz em exercício. E se no futuro vocês disserem 'queremos um rei', lembrem-se: ele não acumulará cavalos, nem muitas mulheres, nem ouro; antes, "
+            "value": "Ninguém será condenado pela palavra de uma única testemunha! E quando uma causa for complexa demais para os juízes locais, subam ao tribunal central de sacerdotes e juízes para receber decisão imparcial segundo a Lei."
+          }
+        ],
+        "verse": {
+          "id": "dt-17-1-13",
+          "ref": "Deuteronômio 17.1–13",
+          "book": "dt",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.17.NVI"
+        },
+        "contextNote": "Moisés prepara a nova geração nas campinas de Moabe para viver a aliança na terra prometida.",
+        "comments": []
+      },
+      {
+        "id": "post-dt17-tribunal-rei",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Limites do Poder",
+        "ref": "Dt 17.14–20 · ONBV",
+        "badge": "Deuteronômio 17 · Parte 2/2 · A Lei do Futuro Rei",
+        "image": "assets/media/dt_17/dt17_rei_lei_post.jpg",
+        "mediaHint": "Sacerdotes levitas e juízes deliberando em harmonia ao lado da imagem simbólica de um pergaminho da Lei aberto diante de um trono modesto.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 914,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um dia vocês pedirão um rei. Eis a "
           },
           {
             "type": "term",
             "key": "leiDoRei",
-            "value": "escreverá para si uma cópia desta Lei e a lerá todos os dias da sua vida"
+            "value": "lei do rei"
           },
           {
             "type": "text",
-            "value": ", para que seu coração não se eleve sobre os seus irmãos!"
+            "value": ": não acumule cavalos, nem muitas mulheres, nem prata e ouro! Copie à mão seu próprio rolo da Lei e leia-o todos os dias para jamais se achar acima dos seus irmãos!"
           }
         ],
         "verse": {
-          "id": "dt-17-1-20",
-          "ref": "Deuteronômio 17.1–20",
+          "id": "dt-17-14-20",
+          "ref": "Deuteronômio 17.14–20",
           "book": "dt",
           "chapter": 17,
-          "fromVerse": 1,
+          "fromVerse": 14,
           "toVerse": 20,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.17.NVI"
         },
         "contextNote": "Séculos mais tarde, o desrespeito de Salomão justamente às três proibições de Dt 17.16–17 (cavalos do Egito, muitas esposas e excesso de ouro) cumpriu tragicamente o alerta de Moisés.",
         "comments": [
           {
-            "characterId": "levitas_arca",
-            "role": "Guardiões do Santuário",
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
             "text": "Será uma honra guardar o rolo oficial da Lei para que até o maior governante do futuro venha copiar cada palavra com humildade!",
             "replies": []
           }

@@ -40,45 +40,117 @@
   "postsByEra": {
     "2sm_08": [
       {
-        "id": "post-2sm08-vitorias-davi",
+        "id": "post-2sm08-fronteiras-vitoria",
         "type": "image",
         "characterId": "joabe",
-        "time": "Campanhas do Rei · De Gate a Damasco",
-        "ref": "2 Sm 8.1–18 · ONBV",
-        "badge": "2 Samuel 8 · O Reino se Expande · Justiça e Retidão",
-        "image": "assets/media/2sm_08/2sm08_vitorias_davi_post.jpg",
-        "mediaHint": "Mapa ilustrado em estilo de pergaminho com as campanhas de Davi, de Gate à Filístia até Damasco e Edom, com Joabe à frente de soldados sob o estandarte real.",
+        "time": "Fronteiras de Filístia, Moabe e Zobá",
+        "ref": "2 Sm 8.1–8 · ONBV",
+        "badge": "2 Samuel 8 · Parte 1/2 · Vitórias em Todas as Fronteiras",
+        "image": "assets/media/2sm_08/2sm08_fronteiras_vitoria_post.jpg",
+        "mediaHint": "Num vale aberto ao norte perto de Damasco e Zobá, o rei Davi e o comandante Joabe lideram Israel à vitória sobre os carros de guerra de Hadadezer, capturando escudos de ouro e grande quantidade de bronze.",
         "featuredCharacters": [
           "joabe",
           "davi"
         ],
-        "likes": 996,
+        "likes": 790,
         "captionParts": [
           {
             "type": "text",
-            "value": "Vencemos filisteus, moabitas, arameus e edomitas. O ouro e a prata do despojo, o rei não guardou para si: consagrou tudo ao Senhor. Eu comando o exército, mas o que todos comentam é que o rei "
+            "value": "O Senhor deu vitória a "
           },
           {
-            "type": "term",
-            "key": "justoComTodos",
-            "value": "foi um rei justo, tratando com igualdade todo o povo"
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " por onde quer que marchamos: subjugamos os filisteus, vencemos Moabe, derrotamos os carros de Hadadezer de Zobá e os arameus de Damasco, trazendo escudos de ouro e montanhas de bronze para Jerusalém!"
           }
         ],
         "verse": {
-          "id": "2sm-08-1-18",
-          "ref": "2 Samuel 8.1–18",
+          "id": "2sm-08-1-8",
+          "ref": "2 Samuel 8.1–8",
           "book": "2sm",
           "chapter": 8,
           "fromVerse": 1,
-          "toVerse": 18,
+          "toVerse": 8,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.8.NVI"
         },
-        "contextNote": "A lista de oficiais (2 Sm 8.16–18) inclui os 'queretitas e peletitas', a guarda pessoal de mercenários estrangeiros de Davi.",
+        "contextNote": "A expansão até o Eufrates cumpre a antiga promessa territorial feita a Abraão (Gn 15.18).",
         "comments": [
           {
             "characterId": "davi",
             "role": "Rei de Israel",
             "text": "Não foi a minha espada. O Senhor me deu vitória por onde eu fui."
+          }
+        ]
+      },
+      {
+        "id": "post-2sm08-vitorias-davi",
+        "type": "carousel",
+        "characterId": "joabe",
+        "time": "Palácio Real · Jerusalém",
+        "ref": "2 Sm 8.9–18 · ONBV",
+        "badge": "2 Samuel 8 · Parte 2/2 · Tesouros Consagrados e Justiça",
+        "image": null,
+        "mediaHint": "Mapa ilustrado em estilo de pergaminho com as campanhas de Davi, de Gate à Filístia até Damasco e Edom, com Joabe à frente de soldados sob o estandarte real.",
+        "featuredCharacters": [
+          "joabe",
+          "davi"
+        ],
+        "likes": 825,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Até o rei Toí de Hamate enviou seu filho com vasos de prata, ouro e bronze! "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " não guardou nada do despojo para si — consagrou tudo ao Senhor. Eu comando o exército, mas o que todo o povo comenta é que ele "
+          },
+          {
+            "type": "term",
+            "key": "justoComTodos",
+            "value": "foi um rei justo, tratando com igualdade todo o povo"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2sm-08-9-18",
+          "ref": "2 Samuel 8.9–18",
+          "book": "2sm",
+          "chapter": 8,
+          "fromVerse": 9,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.8.NVI"
+        },
+        "contextNote": "A lista de oficiais (2 Sm 8.16–18) inclui os 'queretitas e peletitas', a guarda pessoal de mercenários estrangeiros de Davi.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_08/2sm08_vitorias_davi_post.jpg",
+            "label": "1/2 · Davi consagra ao Senhor os escudos de ouro e tributos (2 Sm 8.9–14)",
+            "featuredCharacters": [
+              "davi",
+              "joabe"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_08/2sm08_justica_governo_frame.jpg",
+            "label": "2/2 · Davi administra justiça com seus oficiais e sacerdotes (2 Sm 8.15–18)",
+            "featuredCharacters": [
+              "davi",
+              "joabe"
+            ]
           }
         ]
       }

@@ -42,25 +42,65 @@
   "postsByEra": {
     "nm_31": [
       {
+        "id": "post-nm31-campanha-midia",
+        "type": "image",
+        "characterId": "fineias",
+        "time": "Fronteira de Midiã",
+        "ref": "Nm 31.1–24 · ONBV",
+        "badge": "Números 31 · Parte 1/2 · Doze Mil Guerreiros e Trombetas",
+        "image": "assets/media/nm_31/nm31_campanha_midia_post.jpg",
+        "mediaHint": "Mil homens de cada uma das doze tribos marcham sob o som das trombetas sagradas empunhadas por Fineias enfrentando os cinco reis de Midiã que armaram a cilada de Peor.",
+        "featuredCharacters": [
+          "fineias",
+          "moises"
+        ],
+        "likes": 745,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mil homens de cada tribo marcharam comigo levando as trombetas sagradas para enfrentar os cinco reis de Midiã que planejaram a queda de Baal-Peor sob conselho de Balaão. Voltamos vitoriosos e passamos sete dias em purificação fora do acampamento."
+          }
+        ],
+        "verse": {
+          "id": "nm-31-1-24",
+          "ref": "Números 31.1–24",
+          "book": "nm",
+          "chapter": 31,
+          "fromVerse": 1,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.31.NVI"
+        },
+        "contextNote": "A purificação obrigatória mesmo após vitória lembrava que a guerra sempre traz peso espiritual.",
+        "comments": []
+      },
+      {
         "id": "post-nm31-midia-partilha",
         "type": "image",
         "characterId": "fineias",
-        "time": "Campinas de Moabe · Justiça e Gratidão",
-        "ref": "Nm 31.1–54 · ONBV",
-        "badge": "Números 31 · Capítulo completo · Proteção e equidade",
+        "time": "Campinas de Moabe · Partilha Justa",
+        "ref": "Nm 31.25–54 · ONBV",
+        "badge": "Números 31 · Parte 2/2 · Nenhum Homem Faltou!",
         "image": "assets/media/nm_31/nm31_retorno_partilha_post.jpg",
         "mediaHint": "Cena de retorno sereno nas campinas de Moabe: Fineias com as trombetas de prata ao lado de Moisés e Eleazar enquanto os comandantes entregam ofertas de gratidão para a Tenda.",
         "featuredCharacters": [
           "fineias",
           "moises",
-          "eleazar",
-          "josue"
+          "eleazar"
         ],
-        "likes": 674,
+        "likes": 810,
         "captionParts": [
           {
             "type": "text",
-            "value": "Marchei com os objetos sagrados e as trombetas junto a mil homens de cada tribo contra os príncipes midianitas que armaram a cilada de Baal-Peor por conselho de Balaão. Na volta, depois da purificação exigida por "
+            "value": "Os despojos foram divididos em "
+          },
+          {
+            "type": "term",
+            "key": "partilhaIgual",
+            "value": "partilha igual"
+          },
+          {
+            "type": "text",
+            "value": " entre quem lutou e a comunidade que ficou no acampamento! E ao conferir a chamada, os comandantes trouxeram ouro em gratidão a "
           },
           {
             "type": "mention",
@@ -78,24 +118,15 @@
           },
           {
             "type": "text",
-            "value": ", o Senhor nos ensinou a "
-          },
-          {
-            "type": "term",
-            "key": "partilhaIgual",
-            "value": "dividir em partes iguais entre quem combateu e quem guardou o acampamento"
-          },
-          {
-            "type": "text",
-            "value": " — e celebramos com gratidão que nenhum dos doze mil homens se perdeu!"
+            "value": ": não faltou um só dos nossos homens!"
           }
         ],
         "verse": {
-          "id": "nm-31-1-54",
-          "ref": "Números 31.1–54",
+          "id": "nm-31-25-54",
+          "ref": "Números 31.25–54",
           "book": "nm",
           "chapter": 31,
-          "fromVerse": 1,
+          "fromVerse": 25,
           "toVerse": 54,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.31.NVI"
         },

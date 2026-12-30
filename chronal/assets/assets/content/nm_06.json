@@ -50,51 +50,81 @@
   "postsByEra": {
     "nm_06": [
       {
-        "id": "post-nm06-nazireu-bencao",
+        "id": "post-nm06-voto-nazireu",
         "type": "image",
-        "characterId": "arao",
-        "time": "Átrio do Tabernáculo · O Nome do Senhor",
-        "ref": "Nm 6.1–27 · ONBV",
-        "badge": "Números 6 · Capítulo completo · A Bênção Sacerdotal",
-        "image": "assets/media/nm_06/nm06_bencao_sacerdotal_post.jpg",
-        "mediaHint": "Cena luminosa e emocionante: Arão, Eleazar e Itamar abençoando famílias inteiras diante do Tabernáculo sob luz dourada serena.",
+        "characterId": "moises",
+        "time": "Sinai · Consagração Voluntária",
+        "ref": "Nm 6.1–21 · ONBV",
+        "badge": "Números 6 · Parte 1/2 · O Voto de Nazireu",
+        "image": "assets/media/nm_06/nm06_voto_nazireu_post.jpg",
+        "mediaHint": "Diante da Tenda do Encontro, um israelita comum faz o voto voluntário de nazireu consagrando-se ao Senhor, abstendo-se de vinho e deixando o cabelo crescer como sinal visível de dedicação.",
         "featuredCharacters": [
-          "arao",
           "moises",
-          "eleazar",
-          "itamar"
+          "arao"
         ],
-        "likes": 946,
+        "likes": 810,
         "captionParts": [
           {
             "type": "text",
-            "value": "Além de abrir a qualquer homem ou mulher o "
+            "value": "Não precisa nascer sacerdote para viver um tempo especial de consagração! Qualquer homem ou mulher pode fazer o "
           },
           {
             "type": "term",
             "key": "votoNazireu",
-            "value": "voto voluntário de nazireu"
+            "value": "voto de nazireu"
           },
           {
             "type": "text",
-            "value": " para consagração especial, hoje o Senhor confiou a mim e aos meus filhos as palavras que mais aquecem o meu coração: "
+            "value": ": abster-se de vinho, não cortar o cabelo e manter-se puro, encerrando o período com ofertas de gratidão na entrada da Tenda."
+          }
+        ],
+        "verse": {
+          "id": "nm-06-1-21",
+          "ref": "Números 6.1–21",
+          "book": "nm",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.6.NVI"
+        },
+        "contextNote": "Sansão, Samuel e João Batista viveram votos ligados ao nazireado.",
+        "comments": []
+      },
+      {
+        "id": "post-nm06-nazireu-bencao",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Pátio do Tabernáculo · Sinai",
+        "ref": "Nm 6.22–27 · ONBV",
+        "badge": "Números 6 · Parte 2/2 · O Senhor Te Abençoe e Te Guarde",
+        "image": "assets/media/nm_06/nm06_bencao_sacerdotal_post.jpg",
+        "mediaHint": "Cena luminosa e emocionante: Arão, Eleazar e Itamar abençoando famílias inteiras diante do Tabernáculo sob luz dourada serena.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 995,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor nos deu as palavras mais luminosas para colocar o Seu nome sobre o povo — a "
           },
           {
             "type": "term",
             "key": "bencaoAronica",
-            "value": "“O Senhor te abençoe e te guarde”"
+            "value": "bênção sacerdotal"
           },
           {
             "type": "text",
-            "value": "! Nós pronunciamos as palavras, mas é o próprio Deus quem coloca o seu Nome sobre Israel e derrama shalom sobre o seu povo!"
+            "value": ": O Senhor te abençoe e te guarde; o Senhor faça resplandecer o seu rosto sobre ti e tenha misericórdia de ti; o Senhor sobre ti levante o seu rosto e te dê a paz!"
           }
         ],
         "verse": {
-          "id": "nm-6-1-27",
-          "ref": "Números 6.1–27",
+          "id": "nm-06-22-27",
+          "ref": "Números 6.22–27",
           "book": "nm",
           "chapter": 6,
-          "fromVerse": 1,
+          "fromVerse": 22,
           "toVerse": 27,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.6.NVI"
         },

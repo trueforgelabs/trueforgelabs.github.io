@@ -42,24 +42,33 @@
   "postsByEra": {
     "1sm_19": [
       {
-        "id": "post-1sm19-fuga-janela",
-        "type": "image",
-        "characterId": "mical",
-        "time": "Casa de Davi · Noite em Gibeá",
-        "ref": "1 Sm 19.1–24 · ONBV",
-        "badge": "1 Samuel 19 · Gibeá · A Fuga pela Janela",
-        "image": "assets/media/1sm_19/1sm19_fuga_janela_post.jpg",
-        "mediaHint": "Mical segurando uma corda enquanto Davi desce por uma janela no muro da casa à luz da lua, com soldados de Saul vigiando a porta da frente.",
+        "id": "post-1sm19-intercessao-jonatas",
+        "type": "carousel",
+        "characterId": "jonatas",
+        "time": "Campo de Gibeá",
+        "ref": "1 Sm 19.1–10 · ONBV",
+        "badge": "1 Samuel 19 · Parte 1/2 · Em Defesa do Inocente",
+        "image": null,
+        "mediaHint": "Jônatas caminhando no campo aberto ao lado do sombrio rei Saul, intercedendo com firmeza e respeito pela vida inocente de Davi.",
         "featuredCharacters": [
-          "mical",
-          "davi",
-          "saul"
+          "jonatas",
+          "saul",
+          "davi"
         ],
-        "likes": 803,
+        "likes": 760,
         "captionParts": [
           {
             "type": "text",
-            "value": "Desci "
+            "value": "Meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " ordenou que matassem "
           },
           {
             "type": "mention",
@@ -68,24 +77,104 @@
           },
           {
             "type": "text",
-            "value": " pela janela, deitei um "
+            "value": ". Avisei meu amigo, falei bem dele no campo e consegui um juramento do rei de que não o mataria. Mas durou pouco: noutra crise de fúria, a lança de Saul quase o cravou na parede enquanto ele tocava harpa."
+          }
+        ],
+        "verse": {
+          "id": "1sm-19-1-10",
+          "ref": "1 Samuel 19.1–10",
+          "book": "1sm",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.19.NVI"
+        },
+        "contextNote": "A intercessão corajosa de Jônatas atrasa a ruptura final, mas o ciúme de Saul já ultrapassa o controle da razão.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_19/1sm19_intercessao_jonatas_post.jpg",
+            "label": "1/2 · Jônatas intercede por Davi e reconcilia temporariamente o pai (1 Sm 19.1–7)",
+            "featuredCharacters": [
+              "jonatas",
+              "saul",
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_19/1sm19_nova_lanca_fuga_frame.jpg",
+            "label": "2/2 · Nova tentativa de lança no palácio força Davi a fugir de noite (1 Sm 19.8–10)",
+            "featuredCharacters": [
+              "saul",
+              "davi"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm19-fuga-janela",
+        "type": "carousel",
+        "characterId": "mical",
+        "time": "Casa de Davi · Noite",
+        "ref": "1 Sm 19.11–24 · ONBV",
+        "badge": "1 Samuel 19 · Parte 2/2 · Fuga pela Janela",
+        "image": null,
+        "mediaHint": "Sob o luar noturno, Mical segurando firme uma corda enquanto Davi desce pela janela de pedra do muro da casa para escapar dos guardas de Saul.",
+        "featuredCharacters": [
+          "mical",
+          "davi",
+          "saul",
+          "samuel"
+        ],
+        "likes": 834,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os guardas do meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " cercaram nossa casa para matar "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " ao amanhecer. Ajudei meu marido a descer pela janela no escuro e coloquei um "
           },
           {
             "type": "term",
             "key": "idoloNaCama",
-            "value": "ídolo"
+            "value": "ídolo na cama"
           },
           {
             "type": "text",
-            "value": " com pelos de cabra na cabeceira e disse aos mensageiros que ele estava doente. Quando meu pai descobriu, me perguntou por que eu o enganei. Eu disse que Davi me ameaçou. Menti para salvar meu marido."
+            "value": " coberto com pano e pelos de cabra para ganhar tempo até ele alcançar "
+          },
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": " em Ramá."
           }
         ],
         "verse": {
-          "id": "1sm-19-1-24",
-          "ref": "1 Samuel 19.1–24",
+          "id": "1sm-19-11-24",
+          "ref": "1 Samuel 19.11–24",
           "book": "1sm",
           "chapter": 19,
-          "fromVerse": 1,
+          "fromVerse": 11,
           "toVerse": 24,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.19.NVI"
         },
@@ -100,6 +189,25 @@
             "characterId": "saul",
             "role": "Rei de Israel",
             "text": "Por que você me enganou assim e deixou fugir o meu inimigo?"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_19/1sm19_fuga_janela_post.jpg",
+            "label": "1/2 · Mical desce Davi pela janela escapando dos guardas de Saul (1 Sm 19.11–17)",
+            "featuredCharacters": [
+              "mical",
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_19/1sm19_naiote_samuel_frame.jpg",
+            "label": "2/2 · Refúgio em Ramá junto a Samuel e o Espírito sobre os mensageiros (1 Sm 19.18–24)",
+            "featuredCharacters": [
+              "davi",
+              "samuel",
+              "saul"
+            ]
           }
         ]
       }

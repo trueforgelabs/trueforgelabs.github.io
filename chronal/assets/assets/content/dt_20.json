@@ -21,7 +21,6 @@
         "moises",
         "josue",
         "eleazar",
-        "nova_geracao",
         "criacao"
       ],
       "playable": true
@@ -43,38 +42,74 @@
   "postsByEra": {
     "dt_20": [
       {
-        "id": "post-dt20-etica-guerra",
+        "id": "post-dt20-coragem-dispensas",
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Limites da Guerra",
-        "ref": "Dt 20.1–20 · ONBV",
-        "badge": "Deuteronômio 20 · Coragem, Paz & Criação",
-        "image": "assets/media/dt_20/dt20_arvores_paz_post.jpg",
-        "mediaHint": "Sacerdote Eleazar encorajando os israelitas diante de oliveiras preservadas enquanto oficiais liberam com respeito um jovem noivo para voltar para casa.",
+        "ref": "Dt 20.1–9 · ONBV",
+        "badge": "Deuteronômio 20 · Parte 1/2 · Quem Tem Casa Nova ou Medo Volte Para Casa",
+        "image": "assets/media/dt_20/dt20_coragem_dispensas_post.jpg",
+        "mediaHint": "Antes de uma batalha, oficiais israelitas anunciam que recém-casados, quem construiu casa nova, plantou vinha ou está com medo podem voltar livremente para casa em paz.",
         "featuredCharacters": [
           "moises",
           "josue",
-          "eleazar",
-          "nova_geracao"
+          "eleazar"
         ],
         "likes": 918,
         "captionParts": [
           {
             "type": "text",
-            "value": "Quando virem cavalos e carros mais numerosos do que vocês, não desfaleça o coração: o Senhor que nos tirou do Egito vai conosco! Mas antes de qualquer combate, dispensem com honra quem construiu casa nova, plantou vinha, está noivo ou sente medo no coração. Ofereçam primeiro a paz às cidades distantes — e mesmo num cerco, jamais derrubem as árvores que dão fruto: "
+            "value": "Antes de qualquer batalha, o sacerdote lembra que o Senhor marcha conosco — e os oficiais dispensam com misericórdia quem construiu casa nova, plantou vinha, acabou de casar ou está com medo, para que volte em paz ao seu lar!"
+          }
+        ],
+        "verse": {
+          "id": "dt-20-1-9",
+          "ref": "Deuteronômio 20.1–9",
+          "book": "dt",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.20.NVI"
+        },
+        "contextNote": "Moisés prepara a nova geração nas campinas de Moabe para viver a aliança na terra prometida.",
+        "comments": []
+      },
+      {
+        "id": "post-dt20-etica-guerra",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Limites da Guerra",
+        "ref": "Dt 20.10–20 · ONBV",
+        "badge": "Deuteronômio 20 · Parte 2/2 · Ofereçam Paz e Poupe as Árvores!",
+        "image": "assets/media/dt_20/dt20_arvores_paz_post.jpg",
+        "mediaHint": "Sacerdote Eleazar encorajando os israelitas diante de oliveiras preservadas enquanto oficiais liberam com respeito um jovem noivo para voltar para casa.",
+        "featuredCharacters": [
+          "moises",
+          "josue",
+          "eleazar"
+        ],
+        "likes": 908,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao se aproximarem de uma cidade distante, ofereçam primeiro termos de paz! E mesmo num cerco, jamais derrubem árvores frutíferas: acaso a "
           },
           {
             "type": "term",
             "key": "arvoreDoCampo",
-            "value": "acaso a árvore do campo é homem para ser sitiada por ti?"
+            "value": "árvore do campo"
+          },
+          {
+            "type": "text",
+            "value": " é inimigo para ser atacada?"
           }
         ],
         "verse": {
-          "id": "dt-20-1-20",
-          "ref": "Deuteronômio 20.1–20",
+          "id": "dt-20-10-20",
+          "ref": "Deuteronômio 20.10–20",
           "book": "dt",
           "chapter": 20,
-          "fromVerse": 1,
+          "fromVerse": 10,
           "toVerse": 20,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.20.NVI"
         },

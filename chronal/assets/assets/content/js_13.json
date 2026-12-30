@@ -20,8 +20,6 @@
       "avatars": [
         "josue",
         "eleazar",
-        "anciaos_israel",
-        "levitas_arca",
         "criacao"
       ],
       "playable": true
@@ -46,67 +44,38 @@
         "id": "post-js13-partilha-inicio",
         "type": "image",
         "characterId": "josue",
-        "time": "Gilgal · Início da Partilha da Terra",
-        "ref": "Js 13.1–33 · ONBV",
-        "badge": "Josué 13 · Partilha da Herança · Porção de Levi",
+        "time": "Acampamento de Gilgal · Velhice de Josué",
+        "ref": "Js 13.1–14 · ONBV",
+        "badge": "Josué 13 · Parte 1/2 · Começa a Partilha e a Herança de Levi",
         "image": "assets/media/js_13/js13_partilha_inicio_post.jpg",
         "mediaHint": "Josué idoso, com cabelos grisalhos e olhar firme, inclinado sobre mapas e rolos de fronteiras junto a Eleazar e anciãos em Gilgal.",
         "featuredCharacters": [
           "josue",
-          "eleazar",
-          "anciaos_israel",
-          "levitas_arca"
+          "eleazar"
         ],
-        "likes": 1041,
+        "likes": 785,
         "captionParts": [
           {
             "type": "text",
-            "value": "Já estou avançado em idade, mas a missão não parou! Junto a "
-          },
-          {
-            "type": "mention",
-            "characterId": "eleazar",
-            "value": "@eleazar.sacerdote"
-          },
-          {
-            "type": "text",
-            "value": " e aos "
-          },
-          {
-            "type": "mention",
-            "characterId": "anciaos_israel",
-            "value": "@anciaos.israel"
-          },
-          {
-            "type": "text",
-            "value": ", começo hoje a repartir a terra por sorteio. E lembro a todos sobre os "
-          },
-          {
-            "type": "mention",
-            "characterId": "levitas_arca",
-            "value": "@levitas.arca"
-          },
-          {
-            "type": "text",
-            "value": ": "
+            "value": "Já estou avançado em idade e ainda há muita terra a possuir, mas o Senhor mandou iniciar a partilha entre as nove tribos e meia! Somente a tribo de Levi não recebeu porção de terra — porque o próprio Senhor Deus de Israel é a "
           },
           {
             "type": "term",
             "key": "herancaDeLevi",
-            "value": "o Senhor é a herança deles"
+            "value": "herança de Levi"
           },
           {
             "type": "text",
-            "value": "!"
+            "value": "."
           }
         ],
         "verse": {
-          "id": "js-13-1-33",
-          "ref": "Josué 13.1–33",
+          "id": "js-13-1-14",
+          "ref": "Josué 13.1–14",
           "book": "js",
           "chapter": 13,
           "fromVerse": 1,
-          "toVerse": 33,
+          "toVerse": 14,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.13.NVI"
         },
         "contextNote": "Josué 13 abre a seção da partilha da terra, confirmando a herança de Rúben, Gade e meia tribo de Manassés a leste do Jordão.",
@@ -118,6 +87,37 @@
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-js13-heranca-leste",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Planícies de Moabe e Basã",
+        "ref": "Js 13.15–33 · ONBV",
+        "badge": "Josué 13 · Parte 2/2 · Terras de Rúben, Gade e Manassés",
+        "image": "assets/media/js_13/js13_heranca_leste_post.jpg",
+        "mediaHint": "Nos campos férteis e pastagens de Gileade e Basã a leste do Jordão, famílias de Rúben, Gade e meia tribo de Manassés estabelecem seus rebanhos e aldeias em paz.",
+        "featuredCharacters": [
+          "josue"
+        ],
+        "likes": 720,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Confirma-se a partilha feita por Moisés a leste do Jordão: as cidades e planícies de Rúben, os vales e colinas de Gade em Gileade, e as cidades fortificadas de Basã dadas à metade da tribo de Manassés — lembrando sempre que o Senhor é a herança dos levitas."
+          }
+        ],
+        "verse": {
+          "id": "js-13-15-33",
+          "ref": "Josué 13.15–33",
+          "book": "js",
+          "chapter": 13,
+          "fromVerse": 15,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.13.NVI"
+        },
+        "contextNote": "A menção repetida à herança de Levi (Js 13.14, 33) sublinha que a presença de Deus vale mais que qualquer território.",
+        "comments": []
       }
     ]
   },

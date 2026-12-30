@@ -42,32 +42,32 @@
     "2sm_14": [
       {
         "id": "post-2sm14-mulher-tecoa",
-        "type": "image",
+        "type": "carousel",
         "characterId": "joabe",
-        "time": "Jerusalém · Três Anos Depois",
-        "ref": "2 Sm 14.1–33 · ONBV",
-        "badge": "2 Samuel 14 · Tecoa · A Volta de Absalão",
-        "image": "assets/media/2sm_14/2sm14_mulher_tecoa_post.jpg",
-        "mediaHint": "Uma mulher idosa de Tecoa vestida de luto ajoelhada diante de Davi no trono, enquanto Joabe observa discretamente atrás de uma coluna.",
+        "time": "Salão do Trono · Jerusalém",
+        "ref": "2 Sm 14.1–20 · ONBV",
+        "badge": "2 Samuel 14 · Parte 1/2 · A Parábola de Tecoa",
+        "image": null,
+        "mediaHint": "No grandioso salão do trono do palácio de cedro em Jerusalém, uma mulher sábia de Tecoa vestida de luto ajoelhada diante do rei Davi, usando a parábola da água derramada no chão enquanto Joabe observa ao lado das colunas.",
         "featuredCharacters": [
           "joabe",
-          "absalao",
-          "davi"
+          "davi",
+          "absalao"
         ],
-        "likes": 1218,
+        "likes": 738,
         "captionParts": [
           {
             "type": "text",
-            "value": "A mulher de Tecoa contou ao rei uma história de dois irmãos e perguntou: por que o senhor não traz de volta o filho que baniu? "
+            "value": "Vi que o coração de "
           },
           {
-            "type": "term",
-            "key": "aguaDerramada",
-            "value": "como a água que depois de derramada na terra não pode mais ser recolhida"
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
           },
           {
             "type": "text",
-            "value": " O rei percebeu minha mão nisso, mas deixou "
+            "value": " sofria em silêncio por "
           },
           {
             "type": "mention",
@@ -76,15 +76,100 @@
           },
           {
             "type": "text",
-            "value": " voltar. Dois anos sem vê-lo — até que Absalão queimou minha plantação de cevada para chamar minha atenção."
+            "value": ". Trouxe uma mulher sábia de Tecoa disfarçada de viúva para falar ao rei sobre "
+          },
+          {
+            "type": "term",
+            "key": "aguaDerramada",
+            "value": "água derramada na terra"
+          },
+          {
+            "type": "text",
+            "value": " que não se recolhe mais. O rei percebeu logo a minha mão por trás — e autorizou trazer o filho de volta!"
           }
         ],
         "verse": {
-          "id": "2sm-14-1-33",
-          "ref": "2 Samuel 14.1–33",
+          "id": "2sm-14-1-20",
+          "ref": "2 Samuel 14.1–20",
           "book": "2sm",
           "chapter": 14,
           "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.14.NVI"
+        },
+        "contextNote": "Como Natã em 2 Sm 12, a mulher de Tecoa usa uma parábola jurídica para tocar a consciência do rei.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_14/2sm14_joabe_tecoa_frame.jpg",
+            "label": "1/3 · Joabe instrui a mulher sábia de Tecoa disfarçada de viúva (2 Sm 14.1–3)",
+            "featuredCharacters": [
+              "joabe"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_14/2sm14_mulher_tecoa_post.jpg",
+            "label": "2/3 · A parábola da água derramada diante do trono de Davi (2 Sm 14.4–14)",
+            "featuredCharacters": [
+              "davi",
+              "joabe"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_14/2sm14_davi_descobre_joabe_frame.jpg",
+            "label": "3/3 · Davi percebe a mão de Joabe e autoriza trazer o filho (2 Sm 14.15–20)",
+            "featuredCharacters": [
+              "davi",
+              "joabe"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm14-campo-cevada",
+        "type": "carousel",
+        "characterId": "absalao",
+        "time": "Jerusalém · Dois Anos Sem Ver o Rei",
+        "ref": "2 Sm 14.21–33 · ONBV",
+        "badge": "2 Samuel 14 · Parte 2/2 · Fogo no Campo de Joabe",
+        "image": null,
+        "mediaHint": "Num campo dourado de cevada em chamas fora de Jerusalém, Joabe indignado confronta o belo príncipe Absalão de longos cabelos esvoaçantes, exigindo resposta pelo incêndio que o forçou a levá-lo diante do rei.",
+        "featuredCharacters": [
+          "absalao",
+          "joabe",
+          "davi"
+        ],
+        "likes": 755,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fui trazido de Gesur por "
+          },
+          {
+            "type": "mention",
+            "characterId": "joabe",
+            "value": "@joabe.comandante"
+          },
+          {
+            "type": "text",
+            "value": ", mas meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " proibiu que eu entrasse no palácio por dois anos inteiros! Chamei Joabe duas vezes e ele se recusou a vir — então mandei incendiar o campo de cevada dele. Funcionou na hora: finalmente fui levado diante do rei e recebi seu beijo."
+          }
+        ],
+        "verse": {
+          "id": "2sm-14-21-33",
+          "ref": "2 Samuel 14.21–33",
+          "book": "2sm",
+          "chapter": 14,
+          "fromVerse": 21,
           "toVerse": 33,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.14.NVI"
         },
@@ -94,6 +179,24 @@
             "characterId": "absalao",
             "role": "Filho do rei",
             "text": "Por que voltei de Gesur? Melhor seria ter ficado lá! Quero ver o rosto do rei; se eu sou culpado, que ele me mate."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_14/2sm14_campo_cevada_post.jpg",
+            "label": "1/2 · Absalão incendeia o campo de cevada para atrair Joabe (2 Sm 14.21–31)",
+            "featuredCharacters": [
+              "absalao",
+              "joabe"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_14/2sm14_beijo_frio_davi_frame.jpg",
+            "label": "2/2 · Reencontro tenso no palácio: o beijo formal do rei (2 Sm 14.32–33)",
+            "featuredCharacters": [
+              "absalao",
+              "davi"
+            ]
           }
         ]
       }

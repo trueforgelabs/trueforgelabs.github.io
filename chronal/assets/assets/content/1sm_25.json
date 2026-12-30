@@ -24,7 +24,8 @@
       "lifecycle": "present",
       "era": "1sm_25",
       "bio": "Fazendeiro muito rico de Maom, com três mil ovelhas em Carmelo. Quem é esse Davi? Não dou meu pão e minha carne a quem eu não conheço!",
-      "lineage": "Família de Calebe · Maom"
+      "lineage": "Família de Calebe · Maom",
+      "diedIn": "1sm_25"
     }
   },
   "terms": {
@@ -69,24 +70,24 @@
   "postsByEra": {
     "1sm_25": [
       {
-        "id": "post-1sm25-abigail-nabal",
-        "type": "image",
-        "characterId": "abigail",
-        "time": "Encosta do Carmelo · Caminho de Davi",
-        "ref": "1 Sm 25.1–44 · ONBV",
-        "badge": "1 Samuel 25 · Carmelo · Bendita a Sua Prudência",
-        "image": "assets/media/1sm_25/1sm25_abigail_nabal_post.jpg",
-        "mediaHint": "Abigail ajoelhada no caminho da montanha diante de Davi e seus homens armados, com jumentos carregados de pães, odres de vinho, passas e figos atrás dela.",
+        "id": "post-1sm25-insulto-nabal",
+        "type": "carousel",
+        "characterId": "nabal",
+        "time": "Tosquia das Ovelhas · Carmelo",
+        "ref": "1 Sm 25.1–17 · ONBV",
+        "badge": "1 Samuel 25 · Parte 1/3 · O Insulto de Nabal",
+        "image": null,
+        "mediaHint": "Na festa da tosquia de ovelhas no Carmelo, o rico e rude Nabal dispensando com desprezo os jovens mensageiros de Davi diante dos servos apreensivos.",
         "featuredCharacters": [
-          "abigail",
+          "nabal",
           "davi",
-          "nabal"
+          "abigail"
         ],
-        "likes": 1025,
+        "likes": 632,
         "captionParts": [
           {
             "type": "text",
-            "value": "Desci a montanha e me prostrei diante de "
+            "value": "Estava no meio da festa da tosquia das minhas três mil ovelhas quando chegaram dez rapazes mandados por "
           },
           {
             "type": "mention",
@@ -95,7 +96,81 @@
           },
           {
             "type": "text",
-            "value": ": meu senhor, não dê atenção a esse homem sem juízo; "
+            "value": " pedindo comida. Quem é esse filho de Jessé? Hoje todo servo foge do seu senhor! Mandei todos embora de mãos vazias — e não dou satisfação nem para "
+          },
+          {
+            "type": "mention",
+            "characterId": "abigail",
+            "value": "@abigail.carmelo"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1sm-25-1-17",
+          "ref": "1 Samuel 25.1–17",
+          "book": "1sm",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.25.NVI"
+        },
+        "contextNote": "O capítulo abre com a morte e o luto nacional de Samuel (1 Sm 25.1), deixando Davi sem seu principal mentor espiritual.",
+        "comments": [
+          {
+            "characterId": "nabal",
+            "role": "Fazendeiro de Maom",
+            "text": "Quem é Davi? Quem é esse filho de Jessé? Hoje em dia há muitos escravos fugindo dos seus senhores!"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_25/1sm25_morte_samuel_frame.jpg",
+            "label": "1/2 · Todo Israel lamenta a morte de Samuel em Ramá (1 Sm 25.1)",
+            "featuredCharacters": [
+              "samuel"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_25/1sm25_insulto_nabal_post.jpg",
+            "label": "2/2 · O arrogante Nabal humilha os mensageiros de Davi na tosquia (1 Sm 25.2–17)",
+            "featuredCharacters": [
+              "davi",
+              "abigail"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm25-abigail-nabal",
+        "type": "carousel",
+        "characterId": "abigail",
+        "time": "Desfiladeiro do Carmelo",
+        "ref": "1 Sm 25.18–35 · ONBV",
+        "badge": "1 Samuel 25 · Parte 2/3 · Sabedoria Que Impede Sangue",
+        "image": null,
+        "mediaHint": "Abigail ajoelhada no caminho rochoso da montanha diante de Davi e seus guerreiros armados, com jumentos carregados de pães, odres de vinho, figos e passas.",
+        "featuredCharacters": [
+          "abigail",
+          "davi",
+          "nabal"
+        ],
+        "likes": 926,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um servo me avisou a tempo que "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " descia armado com quatrocentos homens após o insulto de "
           },
           {
             "type": "mention",
@@ -104,36 +179,103 @@
           },
           {
             "type": "text",
-            "value": " faz jus ao nome. Pedi que ele não manchasse as mãos com sangue inocente. Ele respondeu: "
+            "value": ". Sem perder um minuto, carreguei jumentos com pães, vinho, passas e figos, desci ao encontro dele e me prostrei aos seus pés pedindo que não derramasse sangue inocente. Ele bendisse a Deus pela minha "
           },
           {
             "type": "term",
             "key": "benditaPrudencia",
-            "value": "Bendita seja a sua prudência!"
+            "value": "prudência"
+          },
+          {
+            "type": "text",
+            "value": " e recolheu a espada!"
           }
         ],
         "verse": {
-          "id": "1sm-25-1-44",
-          "ref": "1 Samuel 25.1–44",
+          "id": "1sm-25-18-35",
+          "ref": "1 Samuel 25.18–35",
           "book": "1sm",
           "chapter": 25,
-          "fromVerse": 1,
-          "toVerse": 44,
+          "fromVerse": 18,
+          "toVerse": 35,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.25.NVI"
         },
-        "contextNote": "O capítulo abre com a morte de Samuel (1 Sm 25.1), deixando Davi sem o profeta que o ungiu. Deus, porém, envia sabedoria por meio de uma mulher.",
+        "contextNote": "O discurso de Abigail (1 Sm 25.24–31) é um dos mais longos e sábios de uma mulher no Antigo Testamento.",
         "comments": [
-          {
-            "characterId": "nabal",
-            "role": "Fazendeiro de Maom",
-            "text": "Quem é Davi? Quem é esse filho de Jessé? Hoje em dia há muitos escravos fugindo dos seus senhores!"
-          },
           {
             "characterId": "davi",
             "role": "Líder dos quatrocentos",
             "text": "Bendito seja o Senhor, o Deus de Israel, que hoje enviou você ao meu encontro!"
           }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_25/1sm25_jumentos_provisoes_frame.jpg",
+            "label": "1/2 · Abigail corre com jumentos carregados de pães, passas e figos (1 Sm 25.18–22)",
+            "featuredCharacters": [
+              "abigail"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_25/1sm25_abigail_nabal_post.jpg",
+            "label": "2/2 · Sabedoria de Abigail detém a espada de Davi no desfiladeiro (1 Sm 25.23–35)",
+            "featuredCharacters": [
+              "abigail",
+              "davi"
+            ]
+          }
         ]
+      },
+      {
+        "id": "post-1sm25-casamento-abigail",
+        "type": "image",
+        "characterId": "abigail",
+        "time": "Do Carmelo ao Acampamento de Davi",
+        "ref": "1 Sm 25.36–44 · ONBV",
+        "badge": "1 Samuel 25 · Parte 3/3 · O Juízo de Deus e Novo Começo",
+        "image": "assets/media/1sm_25/1sm25_casamento_abigail_post.jpg",
+        "mediaHint": "Abigail viajando com serenidade sobre seu jumento acompanhada de suas cinco servas pelas colinas da Judeia para tornar-se esposa de Davi após a morte de Nabal.",
+        "featuredCharacters": [
+          "abigail",
+          "davi",
+          "nabal"
+        ],
+        "likes": 810,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Esperei amanhecer e contei tudo a "
+          },
+          {
+            "type": "mention",
+            "characterId": "nabal",
+            "value": "@nabal.carmelo"
+          },
+          {
+            "type": "text",
+            "value": " quando passou a embriaguez. O coração dele gelou como pedra, e dez dias depois o Senhor o feriu. Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " soube, bendisse a Deus por ter defendido sua causa sem derramar sangue e mandou mensageiros me pedir em casamento."
+          }
+        ],
+        "verse": {
+          "id": "1sm-25-36-44",
+          "ref": "1 Samuel 25.36–44",
+          "book": "1sm",
+          "chapter": 25,
+          "fromVerse": 36,
+          "toVerse": 44,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.25.NVI"
+        },
+        "contextNote": "O capítulo abre com a morte de Samuel (1 Sm 25.1), deixando Davi sem o profeta que o ungiu. Deus, porém, envia sabedoria por meio de uma mulher.",
+        "comments": []
       }
     ]
   },

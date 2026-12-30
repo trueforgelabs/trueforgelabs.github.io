@@ -40,22 +40,41 @@
   "postsByEra": {
     "jz_18": [
       {
-        "id": "post-jz18-da-lais",
-        "type": "image",
-        "characterId": "mica",
-        "time": "Estrada de Laís · Ao Norte",
-        "ref": "Jz 18.1–31 · ONBV",
-        "badge": "Juízes 18 · Migração de Dã · Os Deuses Roubados",
-        "image": "assets/media/jz_18/jz18_da_lais_post.jpg",
-        "mediaHint": "Seiscentos guerreiros danitas marchando para o norte carregando ídolos e um éfode, com o jovem levita entre eles, enquanto Mica corre atrás gritando na estrada empoeirada.",
+        "id": "post-jz18-espias-da",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Montanhas de Efraim → Vale de Laís",
+        "ref": "Jz 18.1–13 · ONBV",
+        "badge": "Juízes 18 · Parte 1/2 · Os cinco espias de Dã",
+        "image": null,
+        "mediaHint": "Cinco guerreiros espias da tribo de Dã observando do alto de uma colina verde a cidade tranquila e fértil de Laís ao norte.",
         "featuredCharacters": [
-          "mica"
+          "mica",
+          "levita_efraim"
         ],
-        "likes": 766,
+        "likes": 718,
         "captionParts": [
           {
             "type": "text",
-            "value": "Corri atrás deles gritando: vocês levaram os deuses que eu fiz e o meu sacerdote! O que mais me resta? Responderam que, se eu insistisse, homens furiosos me atacariam. Voltei para casa de mãos vazias. Eles seguiram para "
+            "value": "Sem território firme para morar, a tribo de Dã enviou cinco guerreiros para explorar o norte. Passando pela casa de "
+          },
+          {
+            "type": "mention",
+            "characterId": "mica",
+            "value": "@mica.efraim"
+          },
+          {
+            "type": "text",
+            "value": ", reconheceram a voz do jovem "
+          },
+          {
+            "type": "mention",
+            "characterId": "levita_efraim",
+            "value": "@levita.efraim"
+          },
+          {
+            "type": "text",
+            "value": " e seguiram até "
           },
           {
             "type": "term",
@@ -64,24 +83,91 @@
           },
           {
             "type": "text",
-            "value": "."
+            "value": " — uma cidade rica, tranquila e isolada, fácil de conquistar."
           }
         ],
         "verse": {
-          "id": "jz-18-1-31",
-          "ref": "Juízes 18.1–31",
+          "id": "jz-18-1-13",
+          "ref": "Juízes 18.1–13",
           "book": "jz",
           "chapter": 18,
           "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.18.NVI"
+        },
+        "contextNote": "A migração de Dã para o extremo norte de Canaã explica a futura expressão geográfica bíblica 'de Dã até Berseba'.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_18/jz18_espias_da_post.jpg",
+            "label": "1/2 · Cinco espias de Dã reconhecem a voz do levita na casa de Mica (Jz 18.1–6)",
+            "featuredCharacters": [
+              "mica"
+            ]
+          },
+          {
+            "image": "assets/media/jz_18/jz18_descoberta_lais_frame.jpg",
+            "label": "2/2 · Os espias descobrem o vale fértil e tranquilo de Laís (Jz 18.7–13)"
+          }
+        ]
+      },
+      {
+        "id": "post-jz18-da-lais",
+        "type": "carousel",
+        "characterId": "mica",
+        "time": "Estrada de Efraim → Dã",
+        "ref": "Jz 18.14–31 · ONBV",
+        "badge": "Juízes 18 · Parte 2/2 · Seiscentos danitas e meus ídolos",
+        "image": null,
+        "mediaHint": "Mica revoltado e impotente na estrada enquanto seiscentos guerreiros de Dã marcham levando seus ídolos e o jovem levita.",
+        "featuredCharacters": [
+          "mica",
+          "levita_efraim"
+        ],
+        "likes": 760,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os seiscentos guerreiros de Dã invadiram meu santuário, levaram meus ídolos de prata e compraram meu sacerdote "
+          },
+          {
+            "type": "mention",
+            "characterId": "levita_efraim",
+            "value": "@levita.efraim"
+          },
+          {
+            "type": "text",
+            "value": " prometendo fazê-lo sacerdote de uma tribo inteira! Corri atrás deles com meus vizinhos, mas me mandaram calar a boca pela força — que tristeza perceber tarde demais que um deus que pode ser roubado não protege ninguém!"
+          }
+        ],
+        "verse": {
+          "id": "jz-18-14-31",
+          "ref": "Juízes 18.14–31",
+          "book": "jz",
+          "chapter": 18,
+          "fromVerse": 14,
           "toVerse": 31,
           "externalUrl": "https://www.bible.com/pt/bible/129/JDG.18.NVI"
         },
-        "contextNote": "O sacerdote de Dã é identificado como Jônatas, neto de Moisés (Jz 18.30; muitos manuscritos trazem 'Manassés' para poupar o nome de Moisés), indicando como a apostasia chegou cedo à família do legislador.",
+        "contextNote": "A ironia amarga de Mica ('levaram os deuses que eu fiz!') expõe o vazio espiritual da idolatria doméstica.",
         "comments": [
           {
             "characterId": "criacao",
             "role": "Crônicas da Aliança",
             "text": "Os danitas mantiveram a imagem de Mica durante todo o tempo em que a casa de Deus esteve em Siló."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/jz_18/jz18_roubo_idolos_mica_frame.jpg",
+            "label": "1/2 · Seiscentos guerreiros de Dã levam os ídolos e o levita de Mica (Jz 18.14–26)",
+            "featuredCharacters": [
+              "mica"
+            ]
+          },
+          {
+            "image": "assets/media/jz_18/jz18_da_lais_post.jpg",
+            "label": "2/2 · Conquista de Laís e fundação do santuário próprio de Dã (Jz 18.27–31)"
           }
         ]
       }

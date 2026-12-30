@@ -44,21 +44,24 @@
   "postsByEra": {
     "1rs_02": [
       {
-        "id": "post-1rs02-trono-firmado",
-        "type": "image",
+        "id": "post-1rs02-despedida-davi",
+        "type": "carousel",
         "characterId": "salomao",
-        "time": "Palácio de Jerusalém · Morte de Davi",
-        "ref": "1 Rs 2.1–46 · ONBV",
-        "badge": "1 Reis 2 · Jerusalém · O Trono de Davi Firmado",
-        "image": "assets/media/1rs_02/1rs02_trono_firmado_post.jpg",
-        "mediaHint": "O rei Davi idoso no leito, segurando a mão do jovem Salomão ajoelhado ao seu lado, num quarto do palácio iluminado por lâmpadas.",
+        "time": "Palácio de Cedro · Jerusalém",
+        "ref": "1 Rs 2.1–12 · ONBV",
+        "badge": "1 Reis 2 · Parte 1/3 · Últimas Palavras de Davi",
+        "image": null,
+        "mediaHint": "Nos aposentos silenciosos do palácio de cedro em Jerusalém iluminados por lamparinas quentes, o idoso rei Davi em seu leito segura com solenidade as mãos do jovem rei Salomão ajoelhado ao lado, transmitindo seu último encargo.",
         "featuredCharacters": [
           "salomao",
-          "davi",
-          "benaia"
+          "davi"
         ],
-        "likes": 774,
+        "likes": 948,
         "captionParts": [
+          {
+            "type": "text",
+            "value": "Perto de partir pelo caminho de toda a terra, meu pai "
+          },
           {
             "type": "mention",
             "characterId": "davi",
@@ -66,7 +69,82 @@
           },
           {
             "type": "text",
-            "value": ", meu pai, descansou depois de quarenta anos de reinado. Ele me deixou a Lei do Senhor e contas antigas para acertar. Adonias pediu Abisague, e entendi que ele ainda queria o trono. Mandei "
+            "value": " me chamou e deixou seu maior tesouro: seja forte, mostre-se homem e guarde os mandamentos do Senhor para prosperar em tudo o que fizer! Também me confiou acertos pendentes de justiça e gratidão aos filhos de Barzilai. Depois de quarenta anos de reinado, ele descansou em paz na Cidade de Davi."
+          }
+        ],
+        "verse": {
+          "id": "1rs-02-1-12",
+          "ref": "1 Reis 2.1–12",
+          "book": "1rs",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.2.NVI"
+        },
+        "contextNote": "Davi morre após 40 anos de reinado (7 em Hebrom e 33 em Jerusalém), ecoando as palavras de coragem dadas a Josué (Js 1.7–9).",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Últimas palavras",
+            "text": "Guarde os mandamentos do Senhor, como está escrito na Lei de Moisés, para que você prospere em tudo o que fizer."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_02/1rs02_despedida_davi_post.jpg",
+            "label": "1/2 · Último encargo de Davi a Salomão (1 Rs 2.1–9)",
+            "featuredCharacters": [
+              "davi",
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_02/1rs02_sepultamento_davi_frame.jpg",
+            "label": "2/2 · Sepultamento honroso de Davi na Cidade de Davi (1 Rs 2.10–12)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs02-juizo-adonias",
+        "type": "carousel",
+        "characterId": "salomao",
+        "time": "Salão do Trono · Jerusalém",
+        "ref": "1 Rs 2.13–27 · ONBV",
+        "badge": "1 Reis 2 · Parte 2/3 · Pedido Perigoso",
+        "image": null,
+        "mediaHint": "No grandioso salão do trono do palácio de cedro em Jerusalém, o rei Salomão levanta-se de seu trono com expressão severa ao ouvir da rainha-mãe Bate-Seba, sentada num trono à sua direita, o pedido ambicioso de Adonias por Abisague.",
+        "featuredCharacters": [
+          "salomao",
+          "bate_seba",
+          "adonias",
+          "benaia"
+        ],
+        "likes": 762,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Recebi minha mãe "
+          },
+          {
+            "type": "mention",
+            "characterId": "bate_seba",
+            "value": "@bateseba"
+          },
+          {
+            "type": "text",
+            "value": " com toda honra em um trono à minha direita, mas estremeci ao ouvir o recado de "
+          },
+          {
+            "type": "mention",
+            "characterId": "adonias",
+            "value": "@adonias.principe"
+          },
+          {
+            "type": "text",
+            "value": ": pedir Abisague, a serva do meu pai, era reivindicar o próprio trono outra vez! Cumprindo a justiça do reino, enviei "
           },
           {
             "type": "mention",
@@ -75,38 +153,150 @@
           },
           {
             "type": "text",
-            "value": " cumprir as ordens. O reino ficou "
+            "value": " e afastei Abiatar do sacerdócio para Anatote, cumprindo a palavra dada à casa de Eli."
+          }
+        ],
+        "verse": {
+          "id": "1rs-02-13-27",
+          "ref": "1 Reis 2.13–27",
+          "book": "1rs",
+          "chapter": 2,
+          "fromVerse": 13,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.2.NVI"
+        },
+        "contextNote": "No Antigo Oriente Próximo, tomar uma esposa ou concubina do rei anterior equivalia a reclamar direito legal ao trono (cf. 2 Sm 16.21–22).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_02/1rs02_adonias_bateseba_frame.jpg",
+            "label": "1/2 · Adonias pede Abisague por meio de Bate-Seba (1 Rs 2.13–18)",
+            "featuredCharacters": [
+              "adonias",
+              "bate_seba"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_02/1rs02_juizo_adonias_post.jpg",
+            "label": "2/2 · Salomão percebe a trama e pronuncia a sentença (1 Rs 2.19–27)",
+            "featuredCharacters": [
+              "salomao",
+              "bate_seba",
+              "benaia"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs02-trono-firmado",
+        "type": "carousel",
+        "characterId": "salomao",
+        "time": "Jerusalém · Trono de Davi",
+        "ref": "1 Rs 2.28–46 · ONBV",
+        "badge": "1 Reis 2 · Parte 3/3 · O Reino Firmado",
+        "image": null,
+        "mediaHint": "No salão do trono de cedro em Jerusalém, o jovem rei Salomão empunha o cetro enquanto Benaia recebe o comando do exército e Zadoque assume como sumo sacerdote após a sentença sobre Joabe e Simei.",
+        "featuredCharacters": [
+          "salomao",
+          "benaia",
+          "zadoque",
+          "joabe",
+          "simei"
+        ],
+        "likes": 810,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "joabe",
+            "value": "@joabe.comandante"
+          },
+          {
+            "type": "text",
+            "value": " fugiu para os chifres do altar por ter apoiado o golpe e derramado o sangue inocente de Abner e Amasa, "
+          },
+          {
+            "type": "mention",
+            "characterId": "benaia",
+            "value": "@benaia.guarda"
+          },
+          {
+            "type": "text",
+            "value": " cumpriu a sentença e assumiu o exército, enquanto "
+          },
+          {
+            "type": "mention",
+            "characterId": "zadoque",
+            "value": "@zadoque.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " ficou no sacerdócio. Depois que "
+          },
+          {
+            "type": "mention",
+            "characterId": "simei",
+            "value": "@simei.benjamita"
+          },
+          {
+            "type": "text",
+            "value": " quebrou seu próprio juramento saindo de Jerusalém, o reino ficou enfim "
           },
           {
             "type": "term",
             "key": "firmadoNasMaos",
-            "value": "firmado nas mãos"
+            "value": "firmado nas minhas mãos"
           },
           {
             "type": "text",
-            "value": " de Salomão."
+            "value": "."
           }
         ],
         "verse": {
-          "id": "1rs-02-1-46",
-          "ref": "1 Reis 2.1–46",
+          "id": "1rs-02-28-46",
+          "ref": "1 Reis 2.28–46",
           "book": "1rs",
           "chapter": 2,
-          "fromVerse": 1,
+          "fromVerse": 28,
           "toVerse": 46,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.2.NVI"
         },
         "contextNote": "As últimas instruções de Davi (1 Rs 2.2–9) misturam fidelidade à Lei e acerto de contas político, mostrando um rei realista no fim da vida.",
         "comments": [
           {
-            "characterId": "davi",
-            "role": "Últimas palavras",
-            "text": "Guarde os mandamentos do Senhor, como está escrito na Lei de Moisés, para que você prospere em tudo o que fizer."
-          },
-          {
             "characterId": "benaia",
             "role": "Chefe do exército",
             "text": "Cumpri a ordem do rei. Agora eu comando o exército no lugar de Joabe."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_02/1rs02_joabe_altar_frame.jpg",
+            "label": "1/3 · Joabe se agarra aos chifres do altar diante de Benaia (1 Rs 2.28–34)",
+            "featuredCharacters": [
+              "joabe",
+              "benaia"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_02/1rs02_simei_juizo_frame.jpg",
+            "label": "2/3 · Simei quebra o juramento saindo de Jerusalém (1 Rs 2.36–45)",
+            "featuredCharacters": [
+              "simei",
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_02/1rs02_trono_firmado_post.jpg",
+            "label": "3/3 · Benaia e Zadoque assumem e o reino é firmado (1 Rs 2.35, 46)",
+            "featuredCharacters": [
+              "salomao",
+              "benaia",
+              "zadoque"
+            ]
           }
         ]
       }

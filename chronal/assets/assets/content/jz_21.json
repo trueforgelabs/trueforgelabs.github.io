@@ -3,9 +3,9 @@
   "terms": {
     "cadaUmAchava": {
       "word": "cada um fazia o que achava que estava certo",
-      "characterId": "anciaos_israel",
-      "question": "Depois de tudo, que lição vocês tiraram desses anos?",
-      "characterAnswer": "Que um povo sem o Senhor no centro inventa soluções que geram nova violência. Juramos com pressa, como Jefté, e depois procuramos brechas. Precisamos de alguém que nos guie segundo a vontade de Deus — e não segundo o que cada um acha certo.",
+      "characterId": "criacao",
+      "question": "O que resume o diagnóstico final daquele período de Israel?",
+      "characterAnswer": "Que um povo sem o Senhor no centro fabrica soluções apressadas que geram nova violência. Sem liderança fiel à vontade de Deus, cada um passou a agir segundo o que achava certo aos próprios olhos.",
       "appNote": "Jz 21.25 encerra o livro com o refrão de Jz 17.6, preparando o anseio por um rei que ocupará 1 Samuel — e, na ordem cristã do cânon, a história de fidelidade de Rute, ambientada 'no tempo dos juízes' (Rt 1.1).",
       "ref": "Jz 21.25 · ONBV"
     }
@@ -18,7 +18,6 @@
       "state": "playable",
       "description": "Israel chora em Betel por quase perder uma tribo. Para dar esposas aos seiscentos benjamitas sem quebrar o juramento de Mispá, os anciãos ferem Jabes-Gileade e depois mandam os benjamitas raptar moças nas festas de Siló. Cada um volta para sua herança.",
       "avatars": [
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -28,12 +27,12 @@
     "jz_21": [
       {
         "id": "st-jz21-1",
-        "characterId": "anciaos_israel",
+        "characterId": "criacao",
         "time": "Betel e Siló · Depois da Guerra",
         "image": "assets/media/jz_21/jz21_sem_rei_silo_post.jpg",
         "mediaHint": "Anciãos de Israel sentados diante do altar em Betel com o rosto entre as mãos, enquanto ao longe moças dançam nas vinhas de Siló durante a festa anual.",
         "ref": "Jz 21.1–25 · ONBV",
-        "caption": "Acordamos cedo, construímos um altar em Betel e choramos alto: Senhor, por que falta hoje uma tribo em Israel? Nós mesmos juramos não dar nossas filhas a Benjamim."
+        "caption": "Os israelitas levantaram um altar em Betel e choraram amargamente: 'Senhor, por que falta hoje uma tribo em Israel?'"
       }
     ]
   },
@@ -41,43 +40,98 @@
     "jz_21": [
       {
         "id": "post-jz21-sem-rei-silo",
-        "type": "image",
-        "characterId": "anciaos_israel",
-        "time": "Betel e Siló · Depois da Guerra",
-        "ref": "Jz 21.1–25 · ONBV",
-        "badge": "Juízes 21 · Siló · Um Povo sem Rei",
-        "image": "assets/media/jz_21/jz21_sem_rei_silo_post.jpg",
-        "mediaHint": "Anciãos de Israel sentados diante do altar em Betel com o rosto entre as mãos, enquanto ao longe moças dançam nas vinhas de Siló durante a festa anual.",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Betel · Luto pela Tribo Irmã",
+        "ref": "Jz 21.1–12 · ONBV",
+        "badge": "Juízes 21 · Parte 1/2 · “Que não falte uma tribo”",
+        "image": null,
+        "mediaHint": "Anciãos chorando diante do altar de pedra em Betel com os vinhedos de Siló ao fundo.",
         "featuredCharacters": [
-          "anciaos_israel"
+          "fineias"
         ],
-        "likes": 877,
+        "likes": 790,
         "captionParts": [
           {
             "type": "text",
-            "value": "Para salvar Benjamim sem quebrar o nosso juramento, encontramos saídas que hoje me envergonham: Jabes-Gileade e as moças de Siló. Cada um voltou para sua tribo e para sua herança. E repito o que todos nós sabemos: "
+            "value": "Em Betel, o povo levantou a voz e chorou amargamente diante do altar: “Ó Senhor, por que aconteceu isto em Israel, que falte hoje uma tribo entre nós?” Arrependidos do juramento precipitado que quase extinguiu Benjamim, os anciãos buscaram um caminho para preservar a descendência da tribo irmã."
+          }
+        ],
+        "verse": {
+          "id": "jz-21-1-12",
+          "ref": "Juízes 21.1–12",
+          "book": "jz",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.21.NVI"
+        },
+        "contextNote": "A mesma dor que levou à guerra agora move Israel a tentar salvar a sobrevivência de Benjamim — ainda que por meios confusos e imperfeitos.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_21/jz21_pranto_tribo_frame.jpg",
+            "label": "1/2 · Pranto amargo em Betel: uma tribo inteira quase desapareceu! (Jz 21.1–7)"
+          },
+          {
+            "image": "assets/media/jz_21/jz21_sem_rei_silo_post.jpg",
+            "label": "2/2 · Busca desesperada de sobreviventes para restaurar Benjamim (Jz 21.8–12)"
+          }
+        ]
+      },
+      {
+        "id": "post-jz21-paz-rimom-silo",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Rocha de Rimom e Vinhas de Siló",
+        "ref": "Jz 21.13–25 · ONBV",
+        "badge": "Juízes 21 · Parte 2/2 · Paz proclamada e encerramento",
+        "image": null,
+        "mediaHint": "Mensageiros levando palavras de paz aos benjamitas na rocha de Rimom enquanto famílias de Israel retornam às suas terras sob a luz dourada do entardecer.",
+        "featuredCharacters": [
+          "fineias"
+        ],
+        "likes": 824,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A congregação enviou mensageiros à rocha de Rimom proclamando paz aos seiscentos filhos de Benjamim. A tribo retornou à sua herança, reconstruiu suas cidades e cada israelita voltou para sua família — deixando ecoar o lamento que fecha esta época: não havia rei em Israel, e "
           },
           {
             "type": "term",
             "key": "cadaUmAchava",
-            "value": "cada um fazia o que achava que estava certo"
+            "value": "cada um fazia o que lhe parecia certo"
+          },
+          {
+            "type": "text",
+            "value": "."
           }
         ],
         "verse": {
-          "id": "jz-21-1-25",
-          "ref": "Juízes 21.1–25",
+          "id": "jz-21-13-25",
+          "ref": "Juízes 21.13–25",
           "book": "jz",
           "chapter": 21,
-          "fromVerse": 1,
+          "fromVerse": 13,
           "toVerse": 25,
           "externalUrl": "https://www.bible.com/pt/bible/129/JDG.21.NVI"
         },
-        "contextNote": "As festas anuais de Siló (Jz 21.19) apontam para o santuário onde, em breve, Ana orará por um filho e Samuel crescerá diante do Senhor (1 Sm 1).",
+        "contextNote": "O último versículo de Juízes (Jz 21.25) prepara o coração do leitor tanto para a ternura fiel de Rute quanto para a busca de um rei segundo o coração de Deus em Samuel.",
         "comments": [
           {
             "characterId": "criacao",
             "role": "Crônicas da Aliança",
             "text": "Os benjamitas fizeram como os anciãos sugeriram, voltaram à sua herança, reconstruíram as cidades e foram morar nelas."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/jz_21/jz21_paz_rimom_silo_post.jpg",
+            "label": "1/2 · Mensageiros levam paz aos seiscentos sobreviventes na rocha de Rimom (Jz 21.13–18)"
+          },
+          {
+            "image": "assets/media/jz_21/jz21_vinhas_silo_frame.jpg",
+            "label": "2/2 · Festa nas vinhas de Siló e lamento final: não havia rei em Israel (Jz 21.19–25)"
           }
         ]
       }
@@ -90,13 +144,13 @@
       "seriesTitle": "Tempo dos Juízes · Quando Não Havia Rei",
       "nextLabel": "Voltar a Jz 1",
       "nextReelId": "reel-jz01-1",
-      "characterId": "anciaos_israel",
+      "characterId": "criacao",
       "videoAsset": "assets/media/jz_21/videos/jz21_sem_rei_silo_reel.mp4",
       "posterAsset": "assets/media/jz_21/jz21_sem_rei_silo_post.jpg",
       "mediaHint": "Anciãos de Israel sentados diante do altar em Betel com o rosto entre as mãos, enquanto ao longe moças dançam nas vinhas de Siló durante a festa anual.",
       "durationLabel": "0:35",
       "likes": 951,
-      "caption": "Não temos rei em Israel, e cada um de nós faz o que acha certo. Até quando?",
+      "caption": "Naqueles dias não havia rei em Israel, e cada um fazia o que achava certo aos próprios olhos.",
       "subtitle": "“Naquele tempo não havia rei em Israel. Cada um fazia o que achava que estava certo.” — Jz 21.25",
       "ref": "Jz 21.1–25 · ONBV",
       "comments": []

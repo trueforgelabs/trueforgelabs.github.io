@@ -31,7 +31,7 @@
         "characterId": "ezequias",
         "time": "Quarto do Rei · Relógio de Sol de Acaz",
         "image": "assets/media/2rs_20/2rs20_sombra_volta_post.jpg",
-        "mediaHint": "O rei Ezequias doente no leito com o rosto voltado para a parede, chorando, enquanto pela janela a sombra recua nos degraus do relógio de sol de Acaz.",
+        "mediaHint": "Plano aberto pela janela do quarto: a sombra recua nos degraus do relógio de sol, no pátio iluminado. Isaías ora de braços erguidos. Ezequias, apoiado no leito, arregala os olhos. Aparência canônica: Ezequias, Isaías.",
         "ref": "2 Rs 20.1–21 · ONBV",
         "caption": "Isaías me disse: ponha seus negócios em ordem, você vai morrer. Virei o rosto para a parede e orei."
       }
@@ -41,13 +41,13 @@
     "2rs_20": [
       {
         "id": "post-2rs20-sombra-volta",
-        "type": "image",
+        "type": "carousel",
         "characterId": "ezequias",
         "time": "Quarto do Rei · Relógio de Sol de Acaz",
-        "ref": "2 Rs 20.1–21 · ONBV",
-        "badge": "2 Reis 20 · Jerusalém · Mais Quinze Anos",
-        "image": "assets/media/2rs_20/2rs20_sombra_volta_post.jpg",
-        "mediaHint": "O rei Ezequias doente no leito com o rosto voltado para a parede, chorando, enquanto pela janela a sombra recua nos degraus do relógio de sol de Acaz.",
+        "ref": "2 Rs 20.1–11 · ONBV",
+        "badge": "2 Reis 20 · Parte 1/2 · Mais Quinze Anos",
+        "image": null,
+        "mediaHint": "Plano médio no quarto real: Isaías, de pé, com o rosto pesaroso, fala a Ezequias, com uns 39 anos, pálido e suado no leito. Servos choram junto à porta. Aparência canônica: Ezequias, Isaías.",
         "featuredCharacters": [
           "ezequias",
           "isaias"
@@ -55,8 +55,13 @@
         "likes": 840,
         "captionParts": [
           {
+            "type": "mention",
+            "characterId": "isaias",
+            "value": "@isaias.profeta"
+          },
+          {
             "type": "text",
-            "value": "Chorei amargamente: Senhor, lembra de como andei diante de ti com fidelidade. Isaías ainda não tinha saído do pátio quando voltou: o Senhor ouviu a sua oração e viu as suas lágrimas. Pedi um sinal, e "
+            "value": " me disse para pôr meus negócios em ordem, porque eu ia morrer. Virei o rosto para a parede e chorei amargamente. Ele ainda não tinha saído do pátio quando voltou: o Senhor ouviu a sua oração e viu as suas lágrimas. Pedi um sinal, e "
           },
           {
             "type": "term",
@@ -69,20 +74,148 @@
           }
         ],
         "verse": {
-          "id": "2rs-20-1-21",
-          "ref": "2 Reis 20.1–21",
+          "id": "2rs-20-1-11",
+          "ref": "2 Reis 20.1–11",
           "book": "2rs",
           "chapter": 20,
           "fromVerse": 1,
-          "toVerse": 21,
+          "toVerse": 11,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.20.NVI"
         },
-        "contextNote": "Ezequias mostra tudo aos enviados de Merodaque-Baladã, e Isaías anuncia que os tesouros e alguns descendentes do rei serão levados para a Babilônia (2 Rs 20.12–18).",
+        "contextNote": "A cura vem pela promessa do Senhor e também por uma pasta de figos aplicada sobre a ferida (2 Rs 20.7).",
         "comments": [
           {
             "characterId": "isaias",
-            "role": "Profeta do Senhor",
+            "role": "Profeta",
+            "text": "Eu estava no meio do pátio quando o Senhor me mandou voltar. Nunca subi aquela escada com tanta pressa."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_20/2rs20_isaias_anuncia_a_morte_frame.jpg",
+            "label": "1/5 · “Ponha seus negócios em ordem” (2 Rs 20.1)",
+            "mediaHint": "Plano médio no quarto real: Isaías, de pé, com o rosto pesaroso, fala a Ezequias, com uns 39 anos, pálido e suado no leito. Servos choram junto à porta. Aparência canônica: Ezequias, Isaías.",
+            "featuredCharacters": [
+              "ezequias",
+              "isaias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_20/2rs20_ezequias_chora_frame.jpg",
+            "label": "2/5 · O rosto para a parede (2 Rs 20.2–3)",
+            "mediaHint": "Close intimista: Ezequias, deitado, com o rosto virado para a parede e lágrimas escorrendo. Uma mão apoiada na pedra. Aparência canônica: Ezequias.",
+            "featuredCharacters": [
+              "ezequias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_20/2rs20_isaias_volta_frame.jpg",
+            "label": "3/5 · A volta de Isaías (2 Rs 20.4–6)",
+            "mediaHint": "Plano aberto no pátio do palácio: Isaías para de repente, com o olhar para o alto, já dando meia-volta para a escada. O manto acompanha o giro. Aparência canônica: Isaías.",
+            "featuredCharacters": [
+              "isaias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_20/2rs20_pasta_de_figos_frame.jpg",
+            "label": "4/5 · A pasta de figos (2 Rs 20.7)",
+            "mediaHint": "Detalhe à beira do leito: as mãos de um servo aplicam a pasta de figos sobre um pano na perna de Ezequias. Isaías observa. Tigela fumegante ao lado. Aparência canônica: Ezequias, Isaías.",
+            "featuredCharacters": [
+              "ezequias",
+              "isaias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_20/2rs20_sombra_volta_post.jpg",
+            "label": "5/5 · Dez pontos para trás (2 Rs 20.8–11)",
+            "mediaHint": "Plano aberto pela janela do quarto: a sombra recua nos degraus do relógio de sol, no pátio iluminado. Isaías ora de braços erguidos. Ezequias, apoiado no leito, arregala os olhos. Aparência canônica: Ezequias, Isaías.",
+            "featuredCharacters": [
+              "ezequias",
+              "isaias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs20-tesouros-mostrados",
+        "type": "carousel",
+        "characterId": "ezequias",
+        "time": "Palácio de Jerusalém · Sala do Tesouro",
+        "ref": "2 Rs 20.12–21 · ONBV",
+        "badge": "2 Reis 20 · Parte 2/2 · Eu Lhes Mostrei Tudo",
+        "image": null,
+        "mediaHint": "Plano aberto: Ezequias, saudável e orgulhoso, abre as portas de uma sala repleta de ouro, especiarias e armas. Três enviados babilônios trocam um olhar rápido enquanto sorriem. Aparência canônica: Ezequias.",
+        "featuredCharacters": [
+          "ezequias",
+          "isaias"
+        ],
+        "likes": 856,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Vieram de longe, da Babilônia, com presentes e saudações, porque souberam da minha doença. Eu lhes mostrei a prata, o ouro, as especiarias e as armas. Não houve nada que eu não mostrasse. "
+          },
+          {
+            "type": "mention",
+            "characterId": "isaias",
+            "value": "@isaias.profeta"
+          },
+          {
+            "type": "text",
+            "value": " me disse que um dia tudo aquilo seria levado para a Babilônia, e com ele alguns dos meus descendentes. Pensei: pelo menos haverá paz nos meus dias."
+          }
+        ],
+        "verse": {
+          "id": "2rs-20-12-21",
+          "ref": "2 Reis 20.12–21",
+          "book": "2rs",
+          "chapter": 20,
+          "fromVerse": 12,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.20.NVI"
+        },
+        "contextNote": "Daniel e seus amigos, jovens nobres de Judá, estão entre os que depois servem no palácio da Babilônia (Dn 1.3–6).",
+        "comments": [
+          {
+            "characterId": "isaias",
+            "role": "Profeta",
             "text": "Virá o tempo em que tudo o que existe neste palácio será levado para a Babilônia. Não ficará coisa alguma, diz o Senhor."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_20/2rs20_tesouros_mostrados_frame.jpg",
+            "label": "1/4 · A sala do tesouro (2 Rs 20.12–13)",
+            "mediaHint": "Plano aberto: Ezequias, saudável e orgulhoso, abre as portas de uma sala repleta de ouro, especiarias e armas. Três enviados babilônios trocam um olhar rápido enquanto sorriem. Aparência canônica: Ezequias.",
+            "featuredCharacters": [
+              "ezequias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_20/2rs20_isaias_interroga_o_rei_frame.jpg",
+            "label": "2/4 · “O que eles viram?” (2 Rs 20.14–15)",
+            "mediaHint": "Plano médio num corredor: Isaías, mais velho e severo, faz a pergunta. Ezequias responde com as chaves do tesouro ainda na mão. Aparência canônica: Ezequias, Isaías.",
+            "featuredCharacters": [
+              "ezequias",
+              "isaias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_20/2rs20_profecia_da_babilonia_frame.jpg",
+            "label": "3/4 · Tudo para a Babilônia (2 Rs 20.16–19)",
+            "mediaHint": "Plano médio com a visão atrás de Isaías: silhuetas de jovens príncipes e carroças de ouro indo para uma cidade de torres. Ezequias escuta, de olhos baixos. Aparência canônica: Ezequias, Isaías.",
+            "featuredCharacters": [
+              "ezequias",
+              "isaias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_20/2rs20_tunel_de_ezequias_frame.jpg",
+            "label": "4/4 · O túnel (2 Rs 20.20–21)",
+            "mediaHint": "Interior de um túnel de pedra à luz de tochas: operários, vindos dos dois lados, encontram-se, e a água começa a correr entre os pés deles. Ezequias, na entrada, observa. Aparência canônica: Ezequias.",
+            "featuredCharacters": [
+              "ezequias"
+            ]
           }
         ]
       }
@@ -98,7 +231,7 @@
       "characterId": "ezequias",
       "videoAsset": "assets/media/2rs_20/videos/2rs20_sombra_volta_reel.mp4",
       "posterAsset": "assets/media/2rs_20/2rs20_sombra_volta_post.jpg",
-      "mediaHint": "O rei Ezequias doente no leito com o rosto voltado para a parede, chorando, enquanto pela janela a sombra recua nos degraus do relógio de sol de Acaz.",
+      "mediaHint": "Plano aberto pela janela do quarto: a sombra recua nos degraus do relógio de sol, no pátio iluminado. Isaías ora de braços erguidos. Ezequias, apoiado no leito, arregala os olhos. Aparência canônica: Ezequias, Isaías.",
       "durationLabel": "0:34",
       "likes": 910,
       "caption": "Chorei com o rosto para a parede, e o Senhor fez a sombra voltar.",

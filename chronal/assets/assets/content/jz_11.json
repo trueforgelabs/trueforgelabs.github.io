@@ -59,8 +59,7 @@
       "description": "Expulso pelos irmãos, Jefté é chamado de volta pelos anciãos de Gileade. Ele argumenta com o rei de Amom com a história de Israel, faz um voto precipitado e vence. Ao voltar a Mispá, quem sai a recebê-lo dançando é sua filha única.",
       "avatars": [
         "jefte",
-        "filha_jefte",
-        "anciaos_israel"
+        "filha_jefte"
       ],
       "playable": true
     }
@@ -81,23 +80,126 @@
   "postsByEra": {
     "jz_11": [
       {
-        "id": "post-jz11-voto-jefte",
-        "type": "image",
+        "id": "post-jz11-chamado-jefte",
+        "type": "carousel",
         "characterId": "jefte",
-        "time": "Mispá de Gileade · Retorno da Batalha",
-        "ref": "Jz 11.1–40 · ONBV",
-        "badge": "Juízes 11 · Guerreiro Valente · Um Voto Precipitado",
-        "image": "assets/media/jz_11/jz11_voto_jefte_post.jpg",
-        "mediaHint": "Jefté rasgando as roupas diante da porta de casa em Mispá, enquanto sua filha jovem, com tamborim na mão, para de dançar ao ver o rosto angustiado do pai.",
+        "time": "Terra de Tobe → Mispá em Gileade",
+        "ref": "Jz 11.1–11 · ONBV",
+        "badge": "Juízes 11 · Parte 1/3 · O rejeitado chamado de volta",
+        "image": null,
+        "mediaHint": "Os anciãos de Gileade chegando à terra de Tobe para implorar ao valente Jefté que volte e comande a defesa contra os amonitas.",
+        "featuredCharacters": [
+          "jefte"
+        ],
+        "likes": 824,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Meus próprios meios-irmãos me expulsaram da casa do meu pai por causa da minha origem, e fui viver exilado em Tobe. Agora que Amom ameaça destruir Gileade, os mesmos líderes vieram bater à minha porta pedindo que eu os comande! Aceitei sob juramento diante do Senhor em Mispá."
+          }
+        ],
+        "verse": {
+          "id": "jz-11-1-11",
+          "ref": "Juízes 11.1–11",
+          "book": "jz",
+          "chapter": 11,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.11.NVI"
+        },
+        "contextNote": "Assim como José e Davi, Jefté começa rejeitado pela própria família antes de ser buscado na hora da crise.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_11/jz11_exilio_tobe_frame.jpg",
+            "label": "1/2 · Rejeitado pelos irmãos, Jefté vive em Tobe cercado de homens valentes (Jz 11.1–3)",
+            "featuredCharacters": [
+              "jefte"
+            ]
+          },
+          {
+            "image": "assets/media/jz_11/jz11_chamado_jefte_post.jpg",
+            "label": "2/2 · Anciãos de Gileade imploram ajuda e fazem pacto em Mispá (Jz 11.4–11)",
+            "featuredCharacters": [
+              "jefte"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-jz11-mensageiros-amom",
+        "type": "carousel",
+        "characterId": "jefte",
+        "time": "Fronteira do Arnom · Diplomacia",
+        "ref": "Jz 11.12–28 · ONBV",
+        "badge": "Juízes 11 · Parte 2/3 · Tentativa de paz com Amom",
+        "image": null,
+        "mediaHint": "Mensageiros de Jefté apresentando argumentos históricos pacíficos diante do rei dos amonitas antes da batalha.",
+        "featuredCharacters": [
+          "jefte"
+        ],
+        "likes": 792,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Antes de levantar espada, tentei a paz! Enviei mensageiros ao rei dos amonitas lembrando trezentos anos de história: Israel nunca tomou terra de Moabe nem de Amom, mas recebeu aquela região quando o rei amorreu Siom nos atacou. Que o Senhor seja o Juiz entre nós — mas o rei de Amom não quis ouvir."
+          }
+        ],
+        "verse": {
+          "id": "jz-11-12-28",
+          "ref": "Juízes 11.12–28",
+          "book": "jz",
+          "chapter": 11,
+          "fromVerse": 12,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.11.NVI"
+        },
+        "contextNote": "O discurso diplomático de Jefté (Jz 11.15–27) revela notável domínio da história do Êxodo e de Números 21.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_11/jz11_mensageiros_amom_post.jpg",
+            "label": "1/2 · Embaixadores de Jefté defendem a paz com história e razão (Jz 11.12–22)",
+            "featuredCharacters": [
+              "jefte"
+            ]
+          },
+          {
+            "image": "assets/media/jz_11/jz11_senhor_juiz_frame.jpg",
+            "label": "2/2 · Que o Senhor, o Juiz, decida hoje entre Israel e Amom! (Jz 11.23–28)",
+            "featuredCharacters": [
+              "jefte"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-jz11-voto-jefte",
+        "type": "carousel",
+        "characterId": "jefte",
+        "time": "Mispá · Retorno da Vitória",
+        "ref": "Jz 11.29–40 · ONBV",
+        "badge": "Juízes 11 · Parte 3/3 · O voto precipitado",
+        "image": null,
+        "mediaHint": "Jefté caindo de joelhos em dor ao ver sua única filha saindo à porta de casa com tamborim para celebrar a vitória.",
         "featuredCharacters": [
           "jefte",
           "filha_jefte"
         ],
-        "likes": 1107,
+        "likes": 908,
         "captionParts": [
           {
             "type": "text",
-            "value": "O Senhor entregou os amonitas nas minhas mãos. Mas quando voltei para casa, quem saiu primeiro pela porta dançando com tamborins foi "
+            "value": "O Espírito do Senhor já estava sobre mim para vencer os amonitas — mas, por insegurança, fiz um "
+          },
+          {
+            "type": "term",
+            "key": "votoDeJefte",
+            "value": "voto precipitado"
+          },
+          {
+            "type": "text",
+            "value": " prometendo consagrar o primeiro que saísse pela porta da minha casa. Ao voltar vitorioso, foi minha única filha, "
           },
           {
             "type": "mention",
@@ -106,28 +208,19 @@
           },
           {
             "type": "text",
-            "value": ", minha única filha. Rasguei as roupas. Fiz um "
-          },
-          {
-            "type": "term",
-            "key": "votoDeJefte",
-            "value": "voto ao Senhor"
-          },
-          {
-            "type": "text",
-            "value": " e não posso voltar atrás."
+            "value": ", quem veio me receber tocando tamborim! Rasguei minhas vestes em dor que nunca esquecerei."
           }
         ],
         "verse": {
-          "id": "jz-11-1-40",
-          "ref": "Juízes 11.1–40",
+          "id": "jz-11-29-40",
+          "ref": "Juízes 11.29–40",
           "book": "jz",
           "chapter": 11,
-          "fromVerse": 1,
+          "fromVerse": 29,
           "toVerse": 40,
           "externalUrl": "https://www.bible.com/pt/bible/129/JDG.11.NVI"
         },
-        "contextNote": "Na carta ao rei de Amom (Jz 11.14–27), Jefté recapitula com precisão a rota do Êxodo de Números 20–21, mostrando que Israel não tomou terras de Amom nem de Moabe.",
+        "contextNote": "A vitória já era garantida pelo Espírito de Deus (v. 29); o voto imprudente mostra o preço trágico de tentar negociar com Deus.",
         "comments": [
           {
             "characterId": "filha_jefte",
@@ -142,9 +235,26 @@
             ]
           },
           {
-            "characterId": "anciaos_israel",
-            "role": "Anciãos de Gileade",
-            "text": "Nós o chamamos para ser nosso chefe, e o Senhor deu a vitória. Choramos com você, Jefté."
+            "characterId": "criacao",
+            "role": "Luto em Gileade",
+            "text": "Os líderes que haviam chamado Jefté para comandá-los celebraram a vitória, mas choraram diante do peso daquele voto precipitado."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/jz_11/jz11_voto_imprudente_frame.jpg",
+            "label": "1/2 · Antes da batalha contra Amom, Jefté faz um voto precipitado (Jz 11.29–33)",
+            "featuredCharacters": [
+              "jefte"
+            ]
+          },
+          {
+            "image": "assets/media/jz_11/jz11_voto_jefte_post.jpg",
+            "label": "2/2 · Sua única filha sai ao encontro com tamborins e lágrimas (Jz 11.34–40)",
+            "featuredCharacters": [
+              "jefte",
+              "filha_jefte"
+            ]
           }
         ]
       }

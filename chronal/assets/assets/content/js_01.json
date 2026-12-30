@@ -19,7 +19,6 @@
       "description": "Após a morte de Moisés, o Senhor confirma Josué como líder de Israel, ordena que medite na Lei dia e noite e prepara o povo para atravessar o Jordão em três dias.",
       "avatars": [
         "josue",
-        "nova_geracao",
         "criacao"
       ],
       "playable": true
@@ -44,55 +43,77 @@
         "id": "post-js01-chamado-josue",
         "type": "image",
         "characterId": "josue",
-        "time": "Acampamento de Sitim · Margem Oriental do Jordão",
-        "ref": "Js 1.1–18 · ONBV",
-        "badge": "Josué 1 · Chamado · Travessia Iminente",
+        "time": "Campinas de Moabe · Beira do Jordão",
+        "ref": "Js 1.1–9 · ONBV",
+        "badge": "Josué 1 · Parte 1/2 · Seja Forte e Corajoso!",
         "image": "assets/media/js_01/js01_chamado_josue_post.jpg",
         "mediaHint": "Josué em pé diante das tendas de Israel ao amanhecer em Sitim, segurando o rolo da Lei enquanto olha para o rio Jordão e as colinas de Canaã ao horizonte.",
         "featuredCharacters": [
-          "josue",
-          "nova_geracao"
+          "josue"
         ],
-        "likes": 837,
+        "likes": 945,
         "captionParts": [
           {
             "type": "text",
-            "value": "O silêncio depois da despedida de Moisés parecia imenso, mas o Senhor falou comigo hoje e ordenou: preparem as provisões, pois em três dias vamos atravessar este Jordão! Ele me disse para que eu "
+            "value": "Moisés, meu mestre, partiu — e o Senhor falou comigo: levante-se e atravesse este Jordão com todo o povo! Três vezes Ele me firmou: "
           },
           {
             "type": "term",
             "key": "seForteECorajoso",
-            "value": "seja forte e muito corajoso"
+            "value": "seja forte e corajoso"
           },
           {
             "type": "text",
-            "value": ". Já avisei os líderes e convoquei "
-          },
-          {
-            "type": "mention",
-            "characterId": "nova_geracao",
-            "value": "@filhos.deserto"
-          },
-          {
-            "type": "text",
-            "value": " — todos responderam a uma só voz que caminharemos unidos!"
+            "value": "! Medite dia e noite no livro da Lei, porque eu estarei com você por onde quer que andar."
           }
         ],
         "verse": {
-          "id": "js-01-1-18",
-          "ref": "Josué 1.1–18",
+          "id": "js-01-1-9",
+          "ref": "Josué 1.1–9",
           "book": "js",
           "chapter": 1,
           "fromVerse": 1,
-          "toVerse": 18,
+          "toVerse": 9,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.1.NVI"
         },
         "contextNote": "Josué 1 faz a transição direta de Deuteronômio 34: o sucessor de Moisés recebe a mesma promessa de presença divina e o compromisso das tribos da Transjordânia.",
+        "comments": []
+      },
+      {
+        "id": "post-js01-tribos-unidade",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Acampamento de Sitim",
+        "ref": "Js 1.10–18 · ONBV",
+        "badge": "Josué 1 · Parte 2/2 · Preparando a Travessia",
+        "image": "assets/media/js_01/js01_tribos_unidade_post.jpg",
+        "mediaHint": "No vasto acampamento de Israel diante do Jordão, Josué reúne os oficiais e os guerreiros de Rúben, Gade e Manassés que juram marchar à frente dos irmãos em perfeita unidade.",
+        "featuredCharacters": [
+          "josue",
+          "calebe"
+        ],
+        "likes": 820,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ordenei aos oficiais que percorressem o acampamento: preparem provisões, pois em três dias cruzaremos o Jordão! Lembrei às tribos de Rúben, Gade e metade de Manassés o pacto feito com Moisés — e todos responderam a uma só voz: tudo o que você ordenar, faremos!"
+          }
+        ],
+        "verse": {
+          "id": "js-01-10-18",
+          "ref": "Josué 1.10–18",
+          "book": "js",
+          "chapter": 1,
+          "fromVerse": 10,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.1.NVI"
+        },
+        "contextNote": "A solidariedade das tribos transjordanas mostra a unidade renovada da nova geração de Israel.",
         "comments": [
           {
-            "characterId": "nova_geracao",
-            "role": "Filhos da Promessa",
-            "text": "Tudo o que você nos ordenar nós faremos, e aonde nos enviar nós iremos! Que o Senhor esteja com você assim como esteve com Moisés!",
+            "characterId": "calebe",
+            "role": "Fiel de coração inteiro",
+            "text": "Tudo o que você nos ordenar faremos, Josué, e aonde nos enviar iremos! Que o Senhor esteja com você assim como esteve com Moisés!",
             "replies": [
               {
                 "characterId": "josue",

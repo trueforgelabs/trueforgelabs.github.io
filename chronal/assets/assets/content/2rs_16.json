@@ -30,7 +30,7 @@
         "characterId": "criacao",
         "time": "Damasco e Templo de Jerusalém",
         "image": "assets/media/2rs_16/2rs16_altar_de_damasco_post.jpg",
-        "mediaHint": "O rei Acaz em Damasco examinando um grande altar pagão e entregando a planta desenhada a um mensageiro, enquanto em Jerusalém o altar de bronze é empurrado para o lado.",
+        "mediaHint": "Plano médio num templo de Damasco: Acaz, fascinado, mede com um cordão um grande altar ornado de touros. Um desenhista registra a planta. Tiglate-Pileser, rei da Assíria (uns 55 anos, barba assíria longa e quadrada, tiara cônica e manto franjado) conversa ao fundo. Aparência canônica: Acaz.",
         "ref": "2 Rs 16.1–20 · ONBV",
         "caption": "Acaz foi a Damasco encontrar-se com o rei da Assíria. Lá viu um altar e mandou a planta, com todas as medidas, ao sacerdote em Jerusalém."
       }
@@ -39,20 +39,84 @@
   "postsByEra": {
     "2rs_16": [
       {
-        "id": "post-2rs16-altar-de-damasco",
-        "type": "image",
+        "id": "post-2rs16-acaz-no-vale",
+        "type": "carousel",
         "characterId": "criacao",
-        "time": "Damasco e Templo de Jerusalém",
-        "ref": "2 Rs 16.1–20 · ONBV",
-        "badge": "2 Reis 16 · Judá · Servo da Assíria",
-        "image": "assets/media/2rs_16/2rs16_altar_de_damasco_post.jpg",
-        "mediaHint": "O rei Acaz em Damasco examinando um grande altar pagão e entregando a planta desenhada a um mensageiro, enquanto em Jerusalém o altar de bronze é empurrado para o lado.",
-        "featuredCharacters": [],
-        "likes": 1292,
+        "time": "Jerusalém · Altos das Colinas",
+        "ref": "2 Rs 16.1–4 · ONBV",
+        "badge": "2 Reis 16 · Parte 1/3 · O Rei que Queimou o Filho",
+        "image": null,
+        "mediaHint": "Plano médio: Acaz, de 20 anos, recostado no trono de Davi, olha com tédio um sacerdote que lhe estende o rolo da Lei e volta o rosto para um ídolo de bronze sobre a mesa. Aparência canônica: Acaz.",
+        "featuredCharacters": [
+          "acaz"
+        ],
+        "likes": 625,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "acaz",
+            "value": "@rei.acaz"
+          },
+          {
+            "type": "text",
+            "value": " tinha vinte anos quando começou a reinar em Jerusalém. Não seguiu o exemplo de Davi. Imitou os reis de Israel e os costumes das nações que o Senhor tinha expulsado: ofereceu o próprio filho no fogo e queimou incenso nas colinas e debaixo das grandes árvores."
+          }
+        ],
+        "verse": {
+          "id": "2rs-16-1-4",
+          "ref": "2 Reis 16.1–4",
+          "book": "2rs",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 4,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.16.NVI"
+        },
+        "contextNote": "Oferecer filhos em sacrifício era proibido pela Lei (Lv 18.21).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_16/2rs16_acaz_assume_frame.jpg",
+            "label": "1/3 · Acaz começa a reinar (2 Rs 16.1–2)",
+            "mediaHint": "Plano médio: Acaz, de 20 anos, recostado no trono de Davi, olha com tédio um sacerdote que lhe estende o rolo da Lei e volta o rosto para um ídolo de bronze sobre a mesa. Aparência canônica: Acaz.",
+            "featuredCharacters": [
+              "acaz"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_16/2rs16_sacrificio_no_vale_frame.jpg",
+            "label": "2/3 · Fumaça no vale (2 Rs 16.3)",
+            "mediaHint": "Plano aberto noturno, sem mostrar a vítima: Acaz, de costas, diante de um grande altar em chamas num vale. Perto dele, um manto de criança vazio na mão de uma mulher que chora. Aparência canônica: Acaz.",
+            "featuredCharacters": [
+              "acaz"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_16/2rs16_incenso_nas_colinas_frame.jpg",
+            "label": "3/3 · Debaixo das grandes árvores (2 Rs 16.4)",
+            "mediaHint": "Plano médio: Acaz queima incenso debaixo de uma árvore enorme, no alto de uma colina, entre postes-ídolos. Jerusalém e o templo aparecem pequenos ao fundo. Aparência canônica: Acaz.",
+            "featuredCharacters": [
+              "acaz"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs16-servo-e-filho",
+        "type": "carousel",
+        "characterId": "acaz",
+        "time": "Jerusalém Cercada · Damasco",
+        "ref": "2 Rs 16.5–9 · ONBV",
+        "badge": "2 Reis 16 · Parte 2/3 · Seu Servo e Seu Filho",
+        "image": null,
+        "mediaHint": "Do alto do muro, por trás de Acaz: os exércitos do rei Rezim da Síria (uns 45 anos, barba cacheada preta, tiara síria) e Peca (uns 40 anos, nariz quebrado, capa militar marrom) acampados em volta de Jerusalém, com estandartes diferentes. Acaz aperta a pedra do parapeito. Aparência canônica: Acaz.",
+        "featuredCharacters": [
+          "acaz"
+        ],
+        "likes": 708,
         "captionParts": [
           {
             "type": "text",
-            "value": "Ameaçado pela Síria e por Israel, Acaz não buscou o Senhor. Mandou ao rei da Assíria a prata e o ouro do templo, com a mensagem: "
+            "value": "Dois reis cercaram a minha cidade. Não consultei o Senhor. Mandei uma mensagem ao rei da Assíria: "
           },
           {
             "type": "term",
@@ -61,20 +125,134 @@
           },
           {
             "type": "text",
-            "value": ". Depois copiou um altar de Damasco e afastou o altar de bronze do Senhor para o lado."
+            "value": ", venha me salvar! Junto foi a prata e o ouro do templo. Ele veio. Damasco caiu, e o rei Rezim morreu. Achei que tinha feito um bom negócio."
           }
         ],
         "verse": {
-          "id": "2rs-16-1-20",
-          "ref": "2 Reis 16.1–20",
+          "id": "2rs-16-5-9",
+          "ref": "2 Reis 16.5–9",
           "book": "2rs",
           "chapter": 16,
-          "fromVerse": 1,
+          "fromVerse": 5,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.16.NVI"
+        },
+        "contextNote": "Isaías procurou Acaz nesses dias e disse que não tivesse medo dos dois reis (Is 7.3–9).",
+        "comments": [
+          {
+            "characterId": "isaias",
+            "role": "Profeta",
+            "text": "Eu disse a ele: tenha calma e não tenha medo. Ele já tinha escolhido em quem confiar."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_16/2rs16_cerco_de_rezim_e_peca_frame.jpg",
+            "label": "1/3 · Jerusalém cercada (2 Rs 16.5–6)",
+            "mediaHint": "Do alto do muro, por trás de Acaz: os exércitos do rei Rezim da Síria (uns 45 anos, barba cacheada preta, tiara síria) e Peca (uns 40 anos, nariz quebrado, capa militar marrom) acampados em volta de Jerusalém, com estandartes diferentes. Acaz aperta a pedra do parapeito. Aparência canônica: Acaz.",
+            "featuredCharacters": [
+              "acaz"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_16/2rs16_tributo_de_acaz_frame.jpg",
+            "label": "2/3 · O ouro do templo (2 Rs 16.7–8)",
+            "mediaHint": "Plano médio no templo: Acaz supervisiona homens que enchem arcas com prata e ouro. Ele entrega uma carta selada a um mensageiro já de capa de viagem. Aparência canônica: Acaz.",
+            "featuredCharacters": [
+              "acaz"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_16/2rs16_queda_de_damasco_frame.jpg",
+            "label": "3/3 · A queda de Damasco (2 Rs 16.9)",
+            "mediaHint": "Plano aberto: torres de cerco assírias diante de Damasco em chamas. Tiglate-Pileser, rei da Assíria (uns 55 anos, barba assíria longa e quadrada, tiara cônica e manto franjado) assiste do carro à saída dos habitantes, em fila, para o exílio."
+          }
+        ]
+      },
+      {
+        "id": "post-2rs16-altar-de-damasco",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Damasco e Templo de Jerusalém",
+        "ref": "2 Rs 16.10–20 · ONBV",
+        "badge": "2 Reis 16 · Parte 3/3 · O Altar Copiado",
+        "image": null,
+        "mediaHint": "Plano médio num templo de Damasco: Acaz, fascinado, mede com um cordão um grande altar ornado de touros. Um desenhista registra a planta. Tiglate-Pileser, rei da Assíria (uns 55 anos, barba assíria longa e quadrada, tiara cônica e manto franjado) conversa ao fundo. Aparência canônica: Acaz.",
+        "featuredCharacters": [
+          "acaz"
+        ],
+        "likes": 1292,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em Damasco, "
+          },
+          {
+            "type": "mention",
+            "characterId": "acaz",
+            "value": "@rei.acaz"
+          },
+          {
+            "type": "text",
+            "value": " viu um altar que o encantou e mandou a planta, com todas as medidas, ao sacerdote Urias. Quando voltou, o altar novo estava pronto, e ele mesmo ofereceu os sacrifícios. O altar de bronze do Senhor foi posto de lado. Depois o rei desmontou as pias e tirou o grande tanque de cima dos bois."
+          }
+        ],
+        "verse": {
+          "id": "2rs-16-10-20",
+          "ref": "2 Reis 16.10–20",
+          "book": "2rs",
+          "chapter": 16,
+          "fromVerse": 10,
           "toVerse": 20,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.16.NVI"
         },
-        "contextNote": "Acaz chega a queimar o próprio filho em sacrifício (2 Rs 16.3), prática proibida em Lv 18.21.",
-        "comments": []
+        "contextNote": "O tanque de bronze e as pias tinham sido feitos no tempo de Salomão (1 Rs 7.23–39).",
+        "comments": [
+          {
+            "characterId": "acaz",
+            "role": "Rei de Judá",
+            "text": "O altar antigo podia ficar ali do lado. Eu ainda o usaria quando quisesse orientação."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_16/2rs16_altar_de_damasco_post.jpg",
+            "label": "1/5 · O altar de Damasco (2 Rs 16.10)",
+            "mediaHint": "Plano médio num templo de Damasco: Acaz, fascinado, mede com um cordão um grande altar ornado de touros. Um desenhista registra a planta. Tiglate-Pileser, rei da Assíria (uns 55 anos, barba assíria longa e quadrada, tiara cônica e manto franjado) conversa ao fundo. Aparência canônica: Acaz.",
+            "featuredCharacters": [
+              "acaz"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_16/2rs16_urias_constroi_o_altar_frame.jpg",
+            "label": "2/5 · Urias constrói (2 Rs 16.11)",
+            "mediaHint": "Plano médio no pátio do templo: o sacerdote Urias (uns 55 anos, barba branca curta, vestes sacerdotais de linho), com a planta desenrolada, orienta pedreiros que levantam o altar novo. Um levita jovem olha, incomodado."
+          },
+          {
+            "image": "assets/media/2rs_16/2rs16_acaz_oferece_sacrificio_frame.jpg",
+            "label": "3/5 · O rei no altar (2 Rs 16.12–13)",
+            "mediaHint": "Contra-plongée: Acaz, de manto real, sobe os degraus do altar novo e derrama a oferta de bebida. Fumaça escura sobe na frente do templo. Aparência canônica: Acaz.",
+            "featuredCharacters": [
+              "acaz"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_16/2rs16_altar_de_bronze_de_lado_frame.jpg",
+            "label": "4/5 · O altar de bronze de lado (2 Rs 16.14–16)",
+            "mediaHint": "Plano aberto: homens empurram sobre rolos o velho altar de bronze para o lado norte. Acaz aponta o lugar, e o sacerdote Urias (uns 55 anos, barba branca curta, vestes sacerdotais de linho) abaixa a cabeça, obedecendo. Aparência canônica: Acaz.",
+            "featuredCharacters": [
+              "acaz"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_16/2rs16_tanque_desmontado_frame.jpg",
+            "label": "5/5 · O tanque sem os bois (2 Rs 16.17–20)",
+            "mediaHint": "Plano aberto: o grande tanque de bronze, suspenso por cordas, é baixado sobre um piso de pedra. Os doze bois de bronze ficam enfileirados e vazios. Acaz assiste, junto de um emissário assírio. Aparência canônica: Acaz.",
+            "featuredCharacters": [
+              "acaz"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -88,7 +266,7 @@
       "characterId": "criacao",
       "videoAsset": "assets/media/2rs_16/videos/2rs16_altar_de_damasco_reel.mp4",
       "posterAsset": "assets/media/2rs_16/2rs16_altar_de_damasco_post.jpg",
-      "mediaHint": "O rei Acaz em Damasco examinando um grande altar pagão e entregando a planta desenhada a um mensageiro, enquanto em Jerusalém o altar de bronze é empurrado para o lado.",
+      "mediaHint": "Plano médio num templo de Damasco: Acaz, fascinado, mede com um cordão um grande altar ornado de touros. Um desenhista registra a planta. Tiglate-Pileser, rei da Assíria (uns 55 anos, barba assíria longa e quadrada, tiara cônica e manto franjado) conversa ao fundo. Aparência canônica: Acaz.",
       "durationLabel": "0:30",
       "likes": 746,
       "caption": "Acaz copiou um altar de Damasco e pôs o altar do Senhor de lado.",

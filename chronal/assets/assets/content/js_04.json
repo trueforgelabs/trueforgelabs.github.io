@@ -19,8 +19,6 @@
       "description": "Josué escolhe um representante de cada tribo para retirar doze pedras do meio do Jordão e erguer um memorial em Gilgal, para que futuras gerações conheçam o poder do Senhor.",
       "avatars": [
         "josue",
-        "levitas_arca",
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -42,59 +40,120 @@
   "postsByEra": {
     "js_04": [
       {
-        "id": "post-js04-doze-pedras",
+        "id": "post-js04-recolhendo-pedras",
         "type": "image",
         "characterId": "josue",
-        "time": "Gilgal · Margem Ocidental do Jordão",
-        "ref": "Js 4.1–24 · ONBV",
-        "badge": "Josué 4 · Doze Pedras · Memorial em Gilgal",
-        "image": "assets/media/js_04/js04_doze_pedras_post.jpg",
-        "mediaHint": "Doze homens das tribos de Israel carregando grandes pedras lisas do leito seco do Jordão sobre os ombros e empilhando um memorial em Gilgal sob o sol dourado.",
+        "time": "Leito Seco do Jordão",
+        "ref": "Js 4.1–9 · ONBV",
+        "badge": "Josué 4 · Parte 1/3 · Doze Homens, Doze Pedras",
+        "image": "assets/media/js_04/js04_recolhendo_pedras_post.jpg",
+        "mediaHint": "No leito seco do Jordão perto dos sacerdotes que seguram a Arca, um representante de cada uma das doze tribos ergue uma grande pedra sobre os ombros enquanto Josué empilha outras doze no meio do rio.",
         "featuredCharacters": [
-          "josue",
-          "levitas_arca",
-          "anciaos_israel"
+          "josue"
         ],
-        "likes": 888,
+        "likes": 815,
         "captionParts": [
           {
             "type": "text",
-            "value": "Assim que os "
-          },
-          {
-            "type": "mention",
-            "characterId": "levitas_arca",
-            "value": "@levitas.arca"
-          },
-          {
-            "type": "text",
-            "value": " subiram da margem, as águas voltaram a transbordar como antes! Mas aqui em Gilgal ficaram as doze pedras tiradas do fundo do rio. Quando as crianças perguntarem "
+            "value": "Assim que toda a nação terminou de passar, chamei doze homens — um de cada tribo — para pegar doze grandes pedras bem onde estavam os pés dos sacerdotes com a arca e levá-las nos ombros até o acampamento. Também ergui doze "
           },
           {
             "type": "term",
             "key": "pedrasMemoria",
-            "value": "que significam estas pedras"
+            "value": "pedras de memorial"
           },
           {
             "type": "text",
-            "value": ", contaremos a cada geração o que o Senhor fez por nós!"
+            "value": " no próprio leito do rio."
           }
         ],
         "verse": {
-          "id": "js-04-1-24",
-          "ref": "Josué 4.1–24",
+          "id": "js-04-1-9",
+          "ref": "Josué 4.1–9",
           "book": "js",
           "chapter": 4,
           "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.4.NVI"
+        },
+        "contextNote": "Cada tribo carrega uma pedra, simbolizando que toda a nação unida testemunhou a fidelidade do Senhor.",
+        "comments": []
+      },
+      {
+        "id": "post-js04-aguas-voltam",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Margem Ocidental · Jordão",
+        "ref": "Js 4.10–18 · ONBV",
+        "badge": "Josué 4 · Parte 2/3 · As Águas Voltam ao Leito",
+        "image": "assets/media/js_04/js04_aguas_voltam_post.jpg",
+        "mediaHint": "Assim que os sacerdotes com a Arca pisam a margem seca de Canaã sob o olhar de Josué e de toda a multidão, a imensa correnteza do Jordão desaba de volta enchendo o rio até as bordas.",
+        "featuredCharacters": [
+          "josue"
+        ],
+        "likes": 845,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os sacerdotes permaneceram no meio do rio até que a última família e os guerreiros de Rúben, Gade e Manassés atravessassem. Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " ordenou que subissem, mal seus pés tocaram a margem seca e as águas do Jordão voltaram a correr transbordando como antes!"
+          }
+        ],
+        "verse": {
+          "id": "js-04-10-18",
+          "ref": "Josué 4.10–18",
+          "book": "js",
+          "chapter": 4,
+          "fromVerse": 10,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.4.NVI"
+        },
+        "contextNote": "Naquele dia o Senhor engrandeceu Josué aos olhos de todo Israel, assim como havia honrado Moisés (Js 4.14).",
+        "comments": []
+      },
+      {
+        "id": "post-js04-doze-pedras",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Gilgal · Fronteira de Jericó",
+        "ref": "Js 4.19–24 · ONBV",
+        "badge": "Josué 4 · Parte 3/3 · Para Que os Filhos Perguntem",
+        "image": "assets/media/js_04/js04_doze_pedras_post.jpg",
+        "mediaHint": "Doze homens das tribos de Israel carregando grandes pedras lisas do leito seco do Jordão sobre os ombros e empilhando um memorial em Gilgal sob o sol dourado.",
+        "featuredCharacters": [
+          "josue",
+          "calebe"
+        ],
+        "likes": 910,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Levantamos as doze pedras em Gilgal, no décimo dia do primeiro mês! Quando no futuro nossos filhos perguntarem o que significam estas pedras, contaremos que o Senhor secou o Jordão diante de nós como fez no mar Vermelho — para que todos os povos da terra saibam que a mão do Senhor é poderosa!"
+          }
+        ],
+        "verse": {
+          "id": "js-04-19-24",
+          "ref": "Josué 4.19–24",
+          "book": "js",
+          "chapter": 4,
+          "fromVerse": 19,
           "toVerse": 24,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.4.NVI"
         },
         "contextNote": "Além das doze pedras erguidas em Gilgal, Josué também levantou doze pedras no próprio leito do Jordão onde os sacerdotes haviam permanecido.",
         "comments": [
           {
-            "characterId": "anciaos_israel",
-            "role": "Guardiões da memória",
-            "text": "Vamos ensinar essa história de pai para filho. Nenhuma geração em Israel terá desculpa para esquecer a mão poderosa do Senhor!",
+            "characterId": "calebe",
+            "role": "Fiel de coração inteiro",
+            "text": "Vou ensinar essa história aos meus filhos e netos. Nenhuma geração em Israel terá desculpa para esquecer a mão poderosa do Senhor!",
             "replies": []
           }
         ]

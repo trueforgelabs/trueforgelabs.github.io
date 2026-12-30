@@ -30,7 +30,7 @@
         "characterId": "josias",
         "time": "Coluna Real · Templo de Jerusalém",
         "image": "assets/media/2rs_23/2rs23_reforma_de_josias_post.jpg",
-        "mediaHint": "O rei Josias de pé junto à coluna do templo lendo um rolo diante de uma multidão, enquanto ao fundo, no vale do Cedrom, objetos de culto a Baal queimam numa grande fogueira.",
+        "mediaHint": "Plano médio: Josias, de pé junto à coluna de bronze, com uma mão no rolo e a outra erguida. O povo ergue as mãos junto com ele. Aparência canônica: Josias.",
         "ref": "2 Rs 23.1–37 · ONBV",
         "caption": "Mandei chamar todas as autoridades de Judá e de Jerusalém. Subi ao templo e li para todo o povo, do menor ao maior, o Livro da Aliança."
       }
@@ -40,13 +40,13 @@
     "2rs_23": [
       {
         "id": "post-2rs23-reforma-de-josias",
-        "type": "image",
+        "type": "carousel",
         "characterId": "josias",
         "time": "Coluna Real · Templo de Jerusalém",
-        "ref": "2 Rs 23.1–37 · ONBV",
-        "badge": "2 Reis 23 · Judá · A Grande Reforma",
-        "image": "assets/media/2rs_23/2rs23_reforma_de_josias_post.jpg",
-        "mediaHint": "O rei Josias de pé junto à coluna do templo lendo um rolo diante de uma multidão, enquanto ao fundo, no vale do Cedrom, objetos de culto a Baal queimam numa grande fogueira.",
+        "ref": "2 Rs 23.1–3 · ONBV",
+        "badge": "2 Reis 23 · Parte 1/5 · De Todo o Coração",
+        "image": null,
+        "mediaHint": "Plano aberto no pátio do templo: Josias, de 26 anos, no alto dos degraus, lê o rolo para uma multidão com crianças nos ombros dos pais e idosos apoiados em bastões. Aparência canônica: Josias.",
         "featuredCharacters": [
           "josias"
         ],
@@ -54,7 +54,219 @@
         "captionParts": [
           {
             "type": "text",
-            "value": "Fiquei de pé junto à coluna e fiz uma aliança diante do Senhor: obedecer de todo o coração e de toda a alma. Queimei no Cedrom os objetos de Baal e derrubei o altar de Betel, como o homem de Deus tinha anunciado. Depois, celebramos "
+            "value": "Subi ao templo com os sacerdotes, os profetas e todo o povo, dos mais jovens aos mais velhos. Li em voz alta cada palavra do Livro da Aliança. Depois fiquei de pé junto à coluna e prometi diante do Senhor obedecer de todo o coração e de toda a alma. E o povo prometeu comigo."
+          }
+        ],
+        "verse": {
+          "id": "2rs-23-1-3",
+          "ref": "2 Reis 23.1–3",
+          "book": "2rs",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 3,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.23.NVI"
+        },
+        "contextNote": "Joás também tinha sido coroado junto à coluna do templo, lugar do rei nas cerimônias (2 Rs 11.14).",
+        "comments": [
+          {
+            "characterId": "safa",
+            "role": "Secretário do rei",
+            "text": "Fui eu que li o rolo ao rei. Naquele dia, foi ele quem o leu a todos nós."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_23/2rs23_josias_le_a_alianca_frame.jpg",
+            "label": "1/2 · O rei lê para todos (2 Rs 23.1–2)",
+            "mediaHint": "Plano aberto no pátio do templo: Josias, de 26 anos, no alto dos degraus, lê o rolo para uma multidão com crianças nos ombros dos pais e idosos apoiados em bastões. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_23/2rs23_reforma_de_josias_post.jpg",
+            "label": "2/2 · A promessa (2 Rs 23.3)",
+            "mediaHint": "Plano médio: Josias, de pé junto à coluna de bronze, com uma mão no rolo e a outra erguida. O povo ergue as mãos junto com ele. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs23-idolos-no-cedrom",
+        "type": "carousel",
+        "characterId": "josias",
+        "time": "Vale do Cedrom · Jerusalém",
+        "ref": "2 Rs 23.4–14 · ONBV",
+        "badge": "2 Reis 23 · Parte 2/5 · Cinzas no Cedrom",
+        "image": null,
+        "mediaHint": "Plano aberto: o sumo sacerdote Hilquias (uns 60 anos, barba branca longa, vestes de sumo sacerdote) e guardas descem os degraus do templo carregando ídolos e utensílios de Baal. Atravessam a cena rumo a uma grande fogueira no vale do Cedrom. Josias dirige. Aparência canônica: Josias.",
+        "featuredCharacters": [
+          "josias"
+        ],
+        "likes": 637,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mandei tirar do templo tudo o que servia a Baal, a Aserá, ao sol, à lua e às estrelas, e queimei no vale do Cedrom. Derrubei os altares do terraço de Acaz e os que "
+          },
+          {
+            "type": "mention",
+            "characterId": "manasses_rei",
+            "value": "@manasses.juda"
+          },
+          {
+            "type": "text",
+            "value": " pôs nos pátios. Profanei Tofete, para que ninguém mais queimasse ali um filho ou uma filha. Até os altares do tempo de "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": " vieram abaixo."
+          }
+        ],
+        "verse": {
+          "id": "2rs-23-4-14",
+          "ref": "2 Reis 23.4–14",
+          "book": "2rs",
+          "chapter": 23,
+          "fromVerse": 4,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.23.NVI"
+        },
+        "contextNote": "Os altares ao leste de Jerusalém tinham sido construídos por Salomão para Asterote, Camos e Moloque (1 Rs 11.5–8).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_23/2rs23_idolos_retirados_frame.jpg",
+            "label": "1/5 · Fora do templo (2 Rs 23.4–7)",
+            "mediaHint": "Plano aberto: o sumo sacerdote Hilquias (uns 60 anos, barba branca longa, vestes de sumo sacerdote) e guardas descem os degraus do templo carregando ídolos e utensílios de Baal. Atravessam a cena rumo a uma grande fogueira no vale do Cedrom. Josias dirige. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_23/2rs23_altares_derrubados_frame.jpg",
+            "label": "2/5 · De Geba a Berseba (2 Rs 23.8–9)",
+            "mediaHint": "Plano aberto numa porta de cidade: soldados derrubam com malhos altares idólatras. Sacerdotes das cidades de Judá, com trouxas, tomam a estrada de Jerusalém. Josias acompanha a cavalo. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_23/2rs23_tofete_profanado_frame.jpg",
+            "label": "3/5 · Tofete (2 Rs 23.10)",
+            "mediaHint": "Plano médio no vale de Hinom: Josias, com lágrimas nos olhos, vê o altar de Tofete ser coberto de entulho. Ao lado, uma mãe aperta o filho pequeno nos braços. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_23/2rs23_carros_do_sol_frame.jpg",
+            "label": "4/5 · Os carros do sol (2 Rs 23.11–12)",
+            "mediaHint": "Plano aberto na entrada do templo: carros dourados dedicados ao sol queimam numa fogueira, e homens conduzem os cavalos para fora. Josias dá as ordens. No terraço do palácio, altares caem aos pedaços. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_23/2rs23_altares_de_salomao_frame.jpg",
+            "label": "5/5 · Os altares de Salomão (2 Rs 23.13–14)",
+            "mediaHint": "Plano aberto no monte ao leste: colunas antigas de pedra, gastas por três séculos, tombam no pó. Josias, em silhueta, olha o templo do outro lado do vale. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs23-altar-de-betel",
+        "type": "carousel",
+        "characterId": "josias",
+        "time": "Betel · Encosta das Sepulturas",
+        "ref": "2 Rs 23.15–20 · ONBV",
+        "badge": "2 Reis 23 · Parte 3/5 · O Túmulo do Homem de Deus",
+        "image": null,
+        "mediaHint": "Plano aberto: o antigo altar de Betel é despedaçado e reduzido a pó, com fogo sobre as pedras restantes. Josias, na encosta, aponta para as sepulturas cavadas na rocha. Aparência canônica: Josias.",
+        "featuredCharacters": [
+          "josias"
+        ],
+        "likes": 720,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em Betel, derrubei o altar que "
+          },
+          {
+            "type": "mention",
+            "characterId": "jeroboao",
+            "value": "@jeroboao.nebate"
+          },
+          {
+            "type": "text",
+            "value": " levantou. Queimei sobre ele ossos tirados das sepulturas, para que nunca mais fosse usado. Então vi um monumento e perguntei de quem era. Do homem de Deus que veio de Judá e anunciou o que o senhor acaba de fazer! Mandei que ninguém mexesse nos ossos dele."
+          }
+        ],
+        "verse": {
+          "id": "2rs-23-15-20",
+          "ref": "2 Reis 23.15–20",
+          "book": "2rs",
+          "chapter": 23,
+          "fromVerse": 15,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.23.NVI"
+        },
+        "contextNote": "O homem de Deus tinha anunciado até o nome: um menino chamado Josias, da família de Davi (1 Rs 13.2).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_23/2rs23_altar_de_betel_frame.jpg",
+            "label": "1/3 · O altar de Betel (2 Rs 23.15–16)",
+            "mediaHint": "Plano aberto: o antigo altar de Betel é despedaçado e reduzido a pó, com fogo sobre as pedras restantes. Josias, na encosta, aponta para as sepulturas cavadas na rocha. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_23/2rs23_tumulo_do_homem_de_deus_frame.jpg",
+            "label": "2/3 · “De quem é este monumento?” (2 Rs 23.17–18)",
+            "mediaHint": "Plano médio: Josias, com a mão pousada numa lápide antiga, ouve um morador idoso de Betel e entende. Os soldados atrás dele baixam as ferramentas. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_23/2rs23_altos_de_samaria_frame.jpg",
+            "label": "3/3 · Os altos de Samaria (2 Rs 23.19–20)",
+            "mediaHint": "Plano aberto: Josias, no carro, volta para o sul ao pôr do sol. Atrás dele, nas colinas de Samaria, santuários derrubados soltam a última fumaça. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs23-pascoa-de-josias",
+        "type": "carousel",
+        "characterId": "josias",
+        "time": "Jerusalém · Décimo Oitavo Ano",
+        "ref": "2 Rs 23.21–28 · ONBV",
+        "badge": "2 Reis 23 · Parte 4/5 · Como Não Houve Desde os Juízes",
+        "image": null,
+        "mediaHint": "Plano aberto ao anoitecer: Jerusalém inteira celebrando, com famílias em volta de cordeiros assados e pães sem fermento nas ruas e nos terraços. Josias se senta no meio do povo. Aparência canônica: Josias.",
+        "featuredCharacters": [
+          "josias"
+        ],
+        "likes": 803,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mandei todo o povo celebrar a Páscoa do Senhor, como está escrito no Livro da Aliança. Foi "
           },
           {
             "type": "term",
@@ -63,20 +275,130 @@
           },
           {
             "type": "text",
-            "value": "."
+            "value": ". Tirei também os médiuns e os ídolos do lar. Eu queria que o Senhor encontrasse em nós um povo inteiro voltado para ele."
           }
         ],
         "verse": {
-          "id": "2rs-23-1-37",
-          "ref": "2 Reis 23.1–37",
+          "id": "2rs-23-21-28",
+          "ref": "2 Reis 23.21–28",
           "book": "2rs",
           "chapter": 23,
-          "fromVerse": 1,
+          "fromVerse": 21,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.23.NVI"
+        },
+        "contextNote": "Mesmo assim, o Senhor não desiste do juízo sobre Judá, por causa das maldades de Manassés (2 Rs 23.26–27).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_23/2rs23_pascoa_de_josias_frame.jpg",
+            "label": "1/3 · A grande Páscoa (2 Rs 23.21–23)",
+            "mediaHint": "Plano aberto ao anoitecer: Jerusalém inteira celebrando, com famílias em volta de cordeiros assados e pães sem fermento nas ruas e nos terraços. Josias se senta no meio do povo. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_23/2rs23_idolos_do_lar_frame.jpg",
+            "label": "2/3 · Os ídolos do lar (2 Rs 23.24–25)",
+            "mediaHint": "Plano médio numa casa comum: uma família entrega estatuetas a um oficial, e uma criança solta a última num cesto. Josias, à porta, espera com paciência. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_23/2rs23_sombra_sobre_juda_frame.jpg",
+            "label": "3/3 · A ira que permanece (2 Rs 23.26–28)",
+            "mediaHint": "Plano aberto: Josias, sozinho no terraço, olha a cidade iluminada e em festa. No horizonte do norte, nuvens de tempestade cobrem o céu. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs23-morte-em-megido",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Megido · Ribla",
+        "ref": "2 Rs 23.29–37 · ONBV",
+        "badge": "2 Reis 23 · Parte 5/5 · O Rei que Não Voltou Vivo",
+        "image": null,
+        "mediaHint": "Plano aberto: carros de Judá e do Egito se chocam na planície de Megido. Josias, de 39 anos, cai para trás no carro, amparado pelo condutor. Ao fundo, o faraó Neco (uns 45 anos, coroa azul de guerra, couraça dourada) no carro dourado. Aparência canônica: Josias.",
+        "featuredCharacters": [
+          "josias",
+          "jeoaquim"
+        ],
+        "likes": 886,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O faraó Neco marchava para o Eufrates, e "
+          },
+          {
+            "type": "mention",
+            "characterId": "josias",
+            "value": "@josias.juda"
+          },
+          {
+            "type": "text",
+            "value": " foi enfrentá-lo em Megido. Voltou morto, num carro. O povo escolheu Jeoacaz, seu filho, mas o faraó o prendeu depois de três meses. Pôs no trono outro filho de Josias, Eliaquim, e mudou o nome dele para "
+          },
+          {
+            "type": "mention",
+            "characterId": "jeoaquim",
+            "value": "@rei.jeoaquim"
+          },
+          {
+            "type": "text",
+            "value": ". Judá agora pagava imposto ao Egito."
+          }
+        ],
+        "verse": {
+          "id": "2rs-23-29-37",
+          "ref": "2 Reis 23.29–37",
+          "book": "2rs",
+          "chapter": 23,
+          "fromVerse": 29,
           "toVerse": 37,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.23.NVI"
         },
-        "contextNote": "Mesmo assim, o Senhor não desiste do juízo por causa de Manassés (2 Rs 23.26). Josias morre em Megido diante do faraó Neco, e o Egito escolhe Jeoaquim como rei (23.29–34).",
-        "comments": []
+        "contextNote": "Crônicas conta que Jeremias compôs um lamento pela morte de Josias (2 Cr 35.25).",
+        "comments": [
+          {
+            "characterId": "jeoaquim",
+            "role": "Rei de Judá",
+            "text": "O faraó escolheu até o meu nome. O imposto, eu cobrei de cada um."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_23/2rs23_batalha_de_megido_frame.jpg",
+            "label": "1/4 · A batalha de Megido (2 Rs 23.29)",
+            "mediaHint": "Plano aberto: carros de Judá e do Egito se chocam na planície de Megido. Josias, de 39 anos, cai para trás no carro, amparado pelo condutor. Ao fundo, o faraó Neco (uns 45 anos, coroa azul de guerra, couraça dourada) no carro dourado. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_23/2rs23_luto_por_josias_frame.jpg",
+            "label": "2/4 · A volta para Jerusalém (2 Rs 23.30)",
+            "mediaHint": "Plano aberto sob chuva fina: o carro com o corpo coberto de Josias atravessa a porta de Jerusalém. O povo chora dos dois lados. Jeoacaz, filho de Josias (23 anos, barba nova, manto real simples) caminha atrás."
+          },
+          {
+            "image": "assets/media/2rs_23/2rs23_jeoacaz_preso_frame.jpg",
+            "label": "3/4 · Preso em Ribla (2 Rs 23.31–33)",
+            "mediaHint": "Plano médio: Jeoacaz, filho de Josias (23 anos, barba nova, manto real simples), acorrentado, ajoelhado diante do faraó Neco (uns 45 anos, coroa azul de guerra, couraça dourada), na fortaleza de Ribla. Escribas egípcios contam prata e ouro de Judá."
+          },
+          {
+            "image": "assets/media/2rs_23/2rs23_jeoaquim_entronizado_frame.jpg",
+            "label": "4/4 · Um nome novo (2 Rs 23.34–37)",
+            "mediaHint": "Sala do trono de Jerusalém: Jeoaquim, de 25 anos, recebe a coroa da mão de um oficial egípcio. Junto à porta, cobradores tomam moedas de gente pobre. Aparência canônica: Jeoaquim.",
+            "featuredCharacters": [
+              "jeoaquim"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -90,7 +412,7 @@
       "characterId": "josias",
       "videoAsset": "assets/media/2rs_23/videos/2rs23_reforma_de_josias_reel.mp4",
       "posterAsset": "assets/media/2rs_23/2rs23_reforma_de_josias_post.jpg",
-      "mediaHint": "O rei Josias de pé junto à coluna do templo lendo um rolo diante de uma multidão, enquanto ao fundo, no vale do Cedrom, objetos de culto a Baal queimam numa grande fogueira.",
+      "mediaHint": "Plano médio: Josias, de pé junto à coluna de bronze, com uma mão no rolo e a outra erguida. O povo ergue as mãos junto com ele. Aparência canônica: Josias.",
       "durationLabel": "0:37",
       "likes": 1033,
       "caption": "Li a aliança ao povo e me voltei para o Senhor de todo o coração.",

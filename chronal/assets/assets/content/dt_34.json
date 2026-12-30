@@ -21,8 +21,7 @@
         "criacao",
         "moises",
         "josue",
-        "eleazar",
-        "anciaos_israel"
+        "eleazar"
       ],
       "playable": true
     }
@@ -43,25 +42,58 @@
   "postsByEra": {
     "dt_34": [
       {
+        "id": "post-dt34-subida-nebo",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Planícies de Moabe → Cume do Nebo",
+        "ref": "Dt 34.1–4 · ONBV",
+        "badge": "Deuteronômio 34 · Parte 1/3 · O Panorama da Promessa",
+        "image": "assets/media/dt_34/dt34_subida_nebo_post.jpg",
+        "mediaHint": "O venerável Moisés sobe sozinho ao cume do monte Nebo (Pisga), de onde o Senhor lhe mostra toda a terra prometida desde Gileade e Dã até o mar Mediterrâneo e Jericó.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 965,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " subiu das planícies de Moabe ao cume do monte Nebo, em frente a Jericó. De lá o Senhor lhe mostrou toda a terra — de Gileade e Dã até o mar Ocidental e o vale das palmeiras — dizendo: esta é a terra que jurei a Abraão, Isaque e Jacó; deixei que você a visse com os próprios olhos!"
+          }
+        ],
+        "verse": {
+          "id": "dt-34-1-4",
+          "ref": "Deuteronômio 34.1–4",
+          "book": "dt",
+          "chapter": 34,
+          "fromVerse": 1,
+          "toVerse": 4,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.34.NVI"
+        },
+        "contextNote": "Do alto do Nebo em dias claros avista-se realmente o vale do Jordão, Jericó e as montanhas da Judeia.",
+        "comments": []
+      },
+      {
         "id": "post-dt34-monte-nebo",
         "type": "image",
         "characterId": "criacao",
-        "time": "Monte Nebo · Campinas de Moabe",
-        "ref": "Dt 34.1–12 · ONBV",
-        "badge": "Deuteronômio 34 · Encerramento da Torá · Monte Nebo",
+        "time": "Vale em Moabe · Trinta Dias de Luto",
+        "ref": "Dt 34.5–8 · ONBV",
+        "badge": "Deuteronômio 34 · Parte 2/3 · O Próprio Deus o Sepultou",
         "image": "assets/media/dt_34/dt34_monte_nebo_post.jpg",
-        "mediaHint": "Panorama épico e reverente do Monte Nebo ao entardecer: Moisés contemplando de longe toda a Terra Prometida sob luz dourada celestial, enquanto no vale abaixo Josué e todo Israel observam em silêncio e respeito.",
+        "mediaHint": "No silêncio dourado do alto do monte Nebo, encerra-se em paz a vida de Moisés aos 120 anos sem que seus olhos escurecessem nem seu vigor se perdesse, sepultado pelo próprio Senhor num vale desconhecido.",
         "featuredCharacters": [
-          "moises",
-          "josue",
-          "eleazar",
-          "anciaos_israel"
+          "moises"
         ],
-        "likes": 1348,
+        "likes": 1012,
         "captionParts": [
           {
             "type": "text",
-            "value": "Das campinas de Moabe, "
+            "value": "Ali na terra de Moabe descansou "
           },
           {
             "type": "mention",
@@ -70,8 +102,36 @@
           },
           {
             "type": "text",
-            "value": " subiu sozinho ao Monte Nebo, ao cume do Pisga, em frente a Jericó. Ali o próprio Senhor lhe mostrou toda a terra prometida a Abraão, Isaque e Jacó — de Gileade até Dã, Judá até o mar ocidental e a planície das palmeiras de Jericó. Com cento e vinte anos, sem que seus olhos se escurecessem nem seu vigor se abatesse, morreu Moisés, servo do Senhor, e o próprio Deus o sepultou no vale de Moabe onde ninguém conhece sua sepultura. Por trinta dias chorou Israel; então "
-          },
+            "value": ", servo do Senhor, aos cento e vinte anos — com a vista clara e o vigor intacto! O próprio Deus o sepultou num vale que ninguém conhece até hoje, para que seu túmulo jamais virasse ídolo. Israel chorou por ele trinta dias nas campinas de Moabe."
+          }
+        ],
+        "verse": {
+          "id": "dt-34-5-8",
+          "ref": "Deuteronômio 34.5–8",
+          "book": "dt",
+          "chapter": 34,
+          "fromVerse": 5,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.34.NVI"
+        },
+        "contextNote": "O túmulo secreto impediu qualquer culto supersticioso às relíquias de Moisés.",
+        "comments": []
+      },
+      {
+        "id": "post-dt34-luto-josue",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Campinas de Moabe · Nova Era",
+        "ref": "Dt 34.9–12 · ONBV",
+        "badge": "Deuteronômio 34 · Parte 3/3 · Face a Face Com o Senhor",
+        "image": "assets/media/dt_34/dt34_luto_trinta_dias_josue_post.jpg",
+        "mediaHint": "Diante do acampamento pronto para cruzar o Jordão, Josué cheio do espírito de sabedoria assume a liderança de Israel em homenagem eterna ao profeta que o Senhor conheceu face a face.",
+        "featuredCharacters": [
+          "josue",
+          "moises"
+        ],
+        "likes": 998,
+        "captionParts": [
           {
             "type": "mention",
             "characterId": "josue",
@@ -79,12 +139,21 @@
           },
           {
             "type": "text",
-            "value": ", cheio do espírito de sabedoria, assumiu a liderança — enquanto ressoa para sempre o testemunho sobre o profeta "
+            "value": ", filho de Num, ficou cheio do espírito de sabedoria porque "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " lhe impusera as mãos, e todo Israel passou a ouvi-lo. Nunca mais se levantou em Israel um profeta como Moisés, a quem o Senhor conheceu "
           },
           {
             "type": "term",
             "key": "faceAFace",
-            "value": "com quem o Senhor tratou face a face"
+            "value": "face a face"
           },
           {
             "type": "text",
@@ -92,11 +161,11 @@
           }
         ],
         "verse": {
-          "id": "dt-34-1-12",
-          "ref": "Deuteronômio 34.1–12",
+          "id": "dt-34-9-12",
+          "ref": "Deuteronômio 34.9–12",
           "book": "dt",
           "chapter": 34,
-          "fromVerse": 1,
+          "fromVerse": 9,
           "toVerse": 12,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.34.NVI"
         },
@@ -115,9 +184,9 @@
             ]
           },
           {
-            "characterId": "anciaos_israel",
-            "role": "Líderes das doze tribos",
-            "text": "Nunca mais se levantou entre nós alguém como Moisés, com quem o Senhor falou face a face. Honraremos sua memória cumprindo tudo o que o Senhor nos ordenou!",
+            "characterId": "calebe",
+            "role": "Fiel de coração inteiro",
+            "text": "Nunca mais se levantou entre nós alguém como Moisés, com quem o Senhor falou face a face. Honrarei sua memória cumprindo tudo o que o Senhor ordenou!",
             "replies": []
           }
         ]

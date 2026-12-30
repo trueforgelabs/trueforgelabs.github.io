@@ -67,22 +67,141 @@
   "postsByEra": {
     "jz_06": [
       {
-        "id": "post-jz06-gideao-lagar",
-        "type": "image",
-        "characterId": "gideao",
-        "time": "Lagar de Joás · Ofra de Abiezer",
-        "ref": "Jz 6.1–40 · ONBV",
-        "badge": "Juízes 6 · O Chamado · Lã e Orvalho",
-        "image": "assets/media/jz_06/jz06_gideao_lagar_post.jpg",
-        "mediaHint": "Gideão escondido num lagar de pedra malhando trigo, olhando assustado para uma figura luminosa sentada debaixo de um carvalho, com a luz da manhã entrando pelas frestas.",
+        "id": "post-jz06-opressao-midia",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Montanhas de Israel · Sete Anos de Opressão",
+        "ref": "Jz 6.1–10 · ONBV",
+        "badge": "Juízes 6 · Parte 1/4 · Invasão de Midiã e o profeta",
+        "image": null,
+        "mediaHint": "Camelos e invasores midianitas descendo sobre as lavouras de Israel como nuvens de gafanhotos enquanto famílias se abrigam nas cavernas e clamam ao Senhor.",
         "featuredCharacters": [
           "gideao"
         ],
-        "likes": 922,
+        "likes": 810,
         "captionParts": [
           {
             "type": "text",
-            "value": "Ele me chamou de homem valente enquanto eu me escondia! Pedi um sinal e o fogo saiu da rocha e consumiu a oferta. À noite derrubei o altar de Baal do meu pai e agora me chamam Jerubaal. Ainda assim, pedi mais uma prova: o "
+            "value": "Por sete longos anos, a cada época de colheita, os midianitas e amalequitas invadiam a terra com inúmeros camelos e devastavam tudo como gafanhotos! Israel precisou esconder-se em cavernas nas montanhas e clamou ao Senhor — que enviou um profeta lembrando que o mesmo Deus do Êxodo ainda ouvia o seu povo."
+          }
+        ],
+        "verse": {
+          "id": "jz-06-1-10",
+          "ref": "Juízes 6.1–10",
+          "book": "jz",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.6.NVI"
+        },
+        "contextNote": "Antes de levantar o libertador Gideão, Deus envia um profeta anônimo (Jz 6.8–10) para tratar a raiz espiritual da crise.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_06/jz06_opressao_midia_post.jpg",
+            "label": "1/2 · Midianitas como gafanhotos saqueiam as colheitas de Israel (Jz 6.1–6)"
+          },
+          {
+            "image": "assets/media/jz_06/jz06_profeta_clamor_frame.jpg",
+            "label": "2/2 · Israel clama em cavernas e Deus envia um profeta antes do libertador (Jz 6.7–10)"
+          }
+        ]
+      },
+      {
+        "id": "post-jz06-gideao-lagar",
+        "type": "carousel",
+        "characterId": "gideao",
+        "time": "Lagar de Joás · Ofra de Abiezer",
+        "ref": "Jz 6.11–24 · ONBV",
+        "badge": "Juízes 6 · Parte 2/4 · Homem valente no lagar",
+        "image": null,
+        "mediaHint": "Gideão malhando trigo escondido num lagar olhando para o Anjo sob o carvalho.",
+        "featuredCharacters": [
+          "gideao"
+        ],
+        "likes": 936,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os midianitas invadiam nossas colheitas como nuvens de gafanhotos! Eu estava escondido malhando trigo num lagar quando o Anjo do Senhor me chamou de “homem valente”. Como, se sou o menor da família mais pobre de Manassés? Mas o fogo brotou da rocha consumindo minha oferta, e ergui ali um altar: o Senhor é Paz!"
+          }
+        ],
+        "verse": {
+          "id": "jz-06-11-24",
+          "ref": "Juízes 6.11–24",
+          "book": "jz",
+          "chapter": 6,
+          "fromVerse": 11,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.6.NVI"
+        },
+        "contextNote": "Deus enxerga em Gideão não o medo do momento, mas o libertador que ele se tornará pela presença divina ('Eu estarei contigo', Jz 6.16).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_06/jz06_gideao_lagar_post.jpg",
+            "label": "1/2 · O Anjo do Senhor chama Gideão escondido no lagar de uvas (Jz 6.11–18)",
+            "featuredCharacters": [
+              "gideao"
+            ]
+          },
+          {
+            "image": "assets/media/jz_06/jz06_fogo_rocha_frame.jpg",
+            "label": "2/2 · O fogo brota da rocha consumindo a oferta e Gideão ergue altar de paz (Jz 6.19–24)",
+            "featuredCharacters": [
+              "gideao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-jz06-derruba-baal",
+        "type": "image",
+        "characterId": "gideao",
+        "time": "Colina de Ofra · Madrugada",
+        "ref": "Jz 6.25–32 · ONBV",
+        "badge": "Juízes 6 · Parte 3/4 · Derrubando o altar de Baal",
+        "image": "assets/media/jz_06/jz06_derruba_altar_baal_post.jpg",
+        "mediaHint": "Gideão e dez servos derrubando o altar de Baal e o poste de Aserá sob o luar.",
+        "featuredCharacters": [
+          "gideao"
+        ],
+        "likes": 884,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Naquela mesma noite o Senhor pediu fidelidade primeiro dentro da minha própria casa: reuni dez servos de madrugada, derrubei o altar de Baal do meu pai e cortei o poste sagrado, erguendo o altar do Senhor no lugar! De manhã a cidade quis me matar, mas meu pai Joás os calou: “Se Baal é deus, que defenda a si mesmo!” — e passaram a me chamar Jerubaal!"
+          }
+        ],
+        "verse": {
+          "id": "jz-06-25-32",
+          "ref": "Juízes 6.25–32",
+          "book": "jz",
+          "chapter": 6,
+          "fromVerse": 25,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.6.NVI"
+        },
+        "contextNote": "A libertação exterior contra Midiã começa pela reforma espiritual interior dentro da própria família de Gideão.",
+        "comments": []
+      },
+      {
+        "id": "post-jz06-velo-la",
+        "type": "image",
+        "characterId": "gideao",
+        "time": "Eira de Ofra · Amanhecer",
+        "ref": "Jz 6.33–40 · ONBV",
+        "badge": "Juízes 6 · Parte 4/4 · O sinal do velo de lã",
+        "image": "assets/media/jz_06/jz06_velo_la_orvalho_post.jpg",
+        "mediaHint": "Gideão ajoelhado na eira seca espremendo uma tigela inteira de orvalho do velo de lã ao amanhecer.",
+        "featuredCharacters": [
+          "gideao"
+        ],
+        "likes": 948,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Com Midiã acampado no vale de Jezreel, toquei a trombeta — mas o peso da missão ainda fazia meu coração tremer. Pedi paciência ao Senhor com um "
           },
           {
             "type": "term",
@@ -91,26 +210,20 @@
           },
           {
             "type": "text",
-            "value": " molhado, depois seco. E Deus respondeu as duas vezes."
+            "value": " na eira: na primeira manhã espremi uma tigela cheia de orvalho enquanto o chão ficou seco; na segunda, o chão amanheceu molhado e a lã completamente seca. Deus confirmou duas vezes!"
           }
         ],
         "verse": {
-          "id": "jz-06-1-40",
-          "ref": "Juízes 6.1–40",
+          "id": "jz-06-33-40",
+          "ref": "Juízes 6.33–40",
           "book": "jz",
           "chapter": 6,
-          "fromVerse": 1,
+          "fromVerse": 33,
           "toVerse": 40,
           "externalUrl": "https://www.bible.com/pt/bible/129/JDG.6.NVI"
         },
-        "contextNote": "O altar que Gideão ergue em Ofra recebe o nome 'O Senhor é paz' (Yahweh Shalom, Jz 6.24), em contraste com o altar de Baal que ele derruba na mesma noite.",
-        "comments": [
-          {
-            "characterId": "criacao",
-            "role": "Crônicas da Aliança",
-            "text": "Gideão tomou dez servos e, de noite, por medo da família e dos homens da cidade, derrubou o altar de Baal e o poste sagrado de Aserá."
-          }
-        ]
+        "contextNote": "A paciência de Deus com as duas provas do velo mostra misericórdia com a fragilidade humana de quem está aprendendo a confiar.",
+        "comments": []
       }
     ]
   },

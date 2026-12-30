@@ -19,7 +19,6 @@
       "description": "Muito tempo depois, já bem idoso, Josué convoca os anciãos, juízes e líderes de Israel para relembrar que foi o Senhor quem lutou por eles e adverti-los a amar a Deus de coração inteiro sem se misturar aos ídolos.",
       "avatars": [
         "josue",
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -41,58 +40,80 @@
   "postsByEra": {
     "js_23": [
       {
+        "id": "post-js23-fidelidade-lei",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Assembleia dos Líderes · Velhice de Josué",
+        "ref": "Js 23.1–8 · ONBV",
+        "badge": "Josué 23 · Parte 1/2 · Apeguem-se ao Senhor",
+        "image": "assets/media/js_23/js23_fidelidade_lei_post.jpg",
+        "mediaHint": "Já bem idoso e de barba branca, Josué fala solenemente aos anciãos, juízes e oficiais reunidos em círculo, relembrando todas as maravilhas do Senhor e apontando o rolo da Lei.",
+        "featuredCharacters": [
+          "josue"
+        ],
+        "likes": 840,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Estou muito velho e avançado em anos. Reuni os anciãos, juízes e oficiais de todo Israel para lembrar o essencial: vocês viram com os próprios olhos o que o Senhor fez por nós! Sejam firmes em guardar a Lei de Moisés, não se misturem aos ídolos das nações e apeguem-se sempre ao Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "js-23-1-8",
+          "ref": "Josué 23.1–8",
+          "book": "js",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.23.NVI"
+        },
+        "contextNote": "O penúltimo discurso de Josué dirige-se especialmente à liderança civil e espiritual que assumirá o país.",
+        "comments": []
+      },
+      {
         "id": "post-js23-aviso-lideres",
         "type": "image",
         "characterId": "josue",
-        "time": "Timnate-Sera · Reunião dos Líderes",
-        "ref": "Js 23.1–16 · ONBV",
-        "badge": "Josué 23 · Despedida aos Líderes · Amar ao Senhor",
+        "time": "Assembleia dos Líderes · Israel",
+        "ref": "Js 23.9–16 · ONBV",
+        "badge": "Josué 23 · Parte 2/2 · Amem o Senhor de Todo o Coração",
         "image": "assets/media/js_23/js23_aviso_lideres_post.jpg",
         "mediaHint": "Josué muito idoso, apoiado em seu cajado, falando com ternura e firmeza aos anciãos, juízes e chefes de Israel reunidos sob a sombra de uma grande árvore.",
         "featuredCharacters": [
           "josue",
-          "anciaos_israel"
+          "fineias"
         ],
-        "likes": 1211,
+        "likes": 895,
         "captionParts": [
           {
             "type": "text",
-            "value": "Já estou perto de partir, e hoje chamei os "
-          },
-          {
-            "type": "mention",
-            "characterId": "anciaos_israel",
-            "value": "@anciaos.israel"
-          },
-          {
-            "type": "text",
-            "value": " para falar direto ao coração: vocês sabem de toda a alma que nenhuma boa promessa do Senhor falhou! Portanto, "
+            "value": "Tomem muito cuidado em "
           },
           {
             "type": "term",
             "key": "amarAoSenhor",
-            "value": "tenham muito cuidado para amar o Senhor"
+            "value": "amar o Senhor"
           },
           {
             "type": "text",
-            "value": " e jamais se curvam aos ídolos das nações!"
+            "value": ", o seu Deus! Hoje estou perto de seguir o caminho de toda a terra, e vocês sabem no fundo do coração que não falhou uma só palavra de todas as boas promessas de Deus — mas assim como Ele cumpriu cada bênção, também cumprirá suas advertências se quebrarem a aliança."
           }
         ],
         "verse": {
-          "id": "js-23-1-16",
-          "ref": "Josué 23.1–16",
+          "id": "js-23-9-16",
+          "ref": "Josué 23.9–16",
           "book": "js",
           "chapter": 23,
-          "fromVerse": 1,
+          "fromVerse": 9,
           "toVerse": 16,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.23.NVI"
         },
         "contextNote": "Josué 23 prepara a grande assembleia nacional de renovação da aliança em Siquém no episódio final.",
         "comments": [
           {
-            "characterId": "anciaos_israel",
-            "role": "Juízes e oficiais",
-            "text": "Suas palavras ficam gravadas em nós, Josué. Nunca esqueceremos que foi o Senhor quem lutou por nós em cada batalha!",
+            "characterId": "fineias",
+            "role": "Sacerdote · Filho de Eleazar",
+            "text": "Suas palavras ficam gravadas em mim, Josué. Nunca esqueceremos que foi o Senhor quem lutou por nós em cada batalha!",
             "replies": []
           }
         ]

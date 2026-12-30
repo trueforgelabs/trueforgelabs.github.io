@@ -47,6 +47,7 @@
       "name": "Selá",
       "handle": "@sela.juda",
       "avatar": "assets/characters/sela/avatar.jpg",
+      "diedIn": "gn_50",
       "sheetAsset": "assets/characters/sela/sheet.jpg",
       "status": "Terceiro filho de Judá · Gn 38",
       "statusType": "active",
@@ -60,6 +61,7 @@
       "name": "Perez",
       "handle": "@perez.juda",
       "avatar": "assets/characters/perez/avatar.jpg",
+      "diedIn": "gn_50",
       "sheetAsset": "assets/characters/perez/sheet.jpg",
       "status": "Filho de Judá e Tamar · Gn 38",
       "statusType": "active",
@@ -73,6 +75,7 @@
       "name": "Zerá",
       "handle": "@zera.juda",
       "avatar": "assets/characters/zera/avatar.jpg",
+      "diedIn": "gn_50",
       "sheetAsset": "assets/characters/zera/sheet.jpg",
       "status": "Filho de Judá e Tamar · Gn 38",
       "statusType": "active",
@@ -160,12 +163,12 @@
     "gn_38": [
       {
         "id": "post-gn38-afastamento-juda",
-        "type": "image",
+        "type": "carousel",
         "characterId": "criacao",
         "time": "Adulão · Longe da família",
         "ref": "Gn 38.1–19 · ONBV",
         "badge": "Gênesis 38 · Parte 1/3 · Promessa quebrada",
-        "image": "assets/media/gn_38/gn38_tamar_penhor_post.jpg",
+        "image": null,
         "mediaHint": "Mesa de madeira simples iluminada por luz lateral suave mostrando o selo pessoal, o cordão e o cajado de Judá diante de Tamar (aparência canônica) com expressão decidida e digna.",
         "featuredCharacters": [
           "juda",
@@ -245,7 +248,23 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/GEN.38.NVI"
         },
         "contextNote": "Por que Gênesis 38 aparece bem no meio da história de José? Porque contrasta a degradação moral de Judá em Canaã com a integridade de José no Egito (Gn 39) — e prepara o arrependimento que fará de Judá o verdadeiro líder dos irmãos em Gn 44!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/gn_38/gn38_juda_adulao_frame.jpg",
+            "label": "1/2 · Judá afasta-se dos irmãos e quebra sua promessa à viúva Tamar (Gn 38.1–11)",
+            "featuredCharacters": [
+              "juda"
+            ]
+          },
+          {
+            "image": "assets/media/gn_38/gn38_tamar_penhor_post.jpg",
+            "label": "2/2 · Tamar disfarçada exige o selo, o cordão e o cajado como penhor (Gn 38.12–19)",
+            "featuredCharacters": [
+              "juda"
+            ]
+          }
+        ]
       },
       {
         "id": "post-gn38-confissao-juda",

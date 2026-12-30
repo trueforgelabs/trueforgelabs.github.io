@@ -3,9 +3,9 @@
   "terms": {
     "direitoDeZelofeade": {
       "word": "herança entre os irmãos do nosso pai",
-      "characterId": "filhas_zelofeade",
-      "question": "Como foi ver finalmente cumprida em Canaã a promessa que vocês conquistaram lá nas campinas de Moabe?",
-      "characterAnswer": "Foi a confirmação de que a justiça do Senhor não fica só no papel! Maalá, Noa, Hogla, Milca e Tirza — todas nós cinco recebemos nossa parte na terra, e o nome do nosso pai Zelofeade viverá para sempre em Manassés!",
+      "characterId": "tirza_zelofeade",
+      "question": "Como foi ver finalmente cumprida em Canaã a promessa que você e suas irmãs conquistaram nas campinas de Moabe?",
+      "characterAnswer": "Foi a confirmação de que a justiça do Senhor não fica só no papel! Eu e minhas irmãs Maalá, Noa, Hogla e Milca — todas nós cinco recebemos nossa parte na terra, e o nome do nosso pai Zelofeade viverá para sempre em Manassés!",
       "appNote": "O cumprimento de Números 27.1–11 em Josué 17.3–6 garante o direito hereditário das cinco irmãs na distribuição efetiva da terra.",
       "ref": "Js 17.3–6 · ONBV"
     }
@@ -18,7 +18,11 @@
       "state": "playable",
       "description": "A meia tribo de Manassés recebe sua herança a oeste do Jordão. As filhas de Zelofeade comparecem diante de Eleazar e Josué para receber a herança prometida por Moisés, e Josué desafia a casa de José a desmatar e conquistar mais espaço.",
       "avatars": [
-        "filhas_zelofeade",
+        "maala",
+        "noa",
+        "hogla",
+        "milca_zelofeade",
+        "tirza_zelofeade",
         "eleazar",
         "josue",
         "criacao"
@@ -30,12 +34,12 @@
     "js_17": [
       {
         "id": "st-js17-1",
-        "characterId": "filhas_zelofeade",
+        "characterId": "tirza_zelofeade",
         "time": "Território de Manassés · Canaã",
         "image": "assets/media/js_17/js17_manasses_zelofeade_post.jpg",
         "mediaHint": "As cinco filhas de Zelofeade — Maalá, Noa, Hogla, Milca e Tirza — recebendo com dignidade e gratidão sua escritura de herança diante de Josué e Eleazar.",
         "ref": "Js 17.1–18 · ONBV",
-        "caption": "Lembram do dia em que fomos falar com Moisés no deserto pedindo que o nome do nosso pai não desaparecesse? Hoje nos apresentamos diante de Eleazar e Josué — e recebemos nossa herança no meio dos nossos tios em Manassés!"
+        "caption": "Lembram do dia em que eu e minhas irmãs fomos falar com Moisés no deserto pedindo que o nome do nosso pai não desaparecesse? Hoje nos apresentamos diante de Eleazar e Josué — e recebemos nossa herança em Manassés!"
       }
     ]
   },
@@ -44,22 +48,22 @@
       {
         "id": "post-js17-manasses-zelofeade",
         "type": "image",
-        "characterId": "filhas_zelofeade",
-        "time": "Território de Manassés · Canaã",
-        "ref": "Js 17.1–18 · ONBV",
-        "badge": "Josué 17 · Filhas de Zelofeade · Direito Cumprido",
+        "characterId": "maala",
+        "time": "Assembleia de Partilha · Canaã",
+        "ref": "Js 17.1–6 · ONBV",
+        "badge": "Josué 17 · Parte 1/2 · O Direito das Filhas de Zelofeade",
         "image": "assets/media/js_17/js17_manasses_zelofeade_post.jpg",
         "mediaHint": "As cinco filhas de Zelofeade — Maalá, Noa, Hogla, Milca e Tirza — recebendo com dignidade e gratidão sua escritura de herança diante de Josué e Eleazar.",
         "featuredCharacters": [
-          "filhas_zelofeade",
-          "eleazar",
-          "josue"
+          "maala",
+          "josue",
+          "eleazar"
         ],
-        "likes": 1109,
+        "likes": 865,
         "captionParts": [
           {
             "type": "text",
-            "value": "Hoje fomos diante de "
+            "value": "Eu e minhas quatro irmãs nos apresentamos diante de "
           },
           {
             "type": "mention",
@@ -77,25 +81,25 @@
           },
           {
             "type": "text",
-            "value": " lembrar a ordem do Senhor dada a Moisés — e recebemos nossa "
+            "value": " para lembrar a ordem do Senhor dada a Moisés: "
           },
           {
             "type": "term",
             "key": "direitoDeZelofeade",
-            "value": "herança entre os irmãos do nosso pai"
+            "value": "nossa herança entre os irmãos de nosso pai"
           },
           {
             "type": "text",
-            "value": "! A justiça de Deus foi cumprida até o fim!"
+            "value": "! Josué cumpriu a palavra com justiça e nos entregou terras próprias em Manassés!"
           }
         ],
         "verse": {
-          "id": "js-17-1-18",
-          "ref": "Josué 17.1–18",
+          "id": "js-17-1-6",
+          "ref": "Josué 17.1–6",
           "book": "js",
           "chapter": 17,
           "fromVerse": 1,
-          "toVerse": 18,
+          "toVerse": 6,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.17.NVI"
         },
         "contextNote": "Quando a casa de José reclama que uma só porção é pequena, Josué responde com firmeza: se são numerosos, subam às florestas, desmatem as montanhas e expulsem os cananeus apesar dos carros de ferro.",
@@ -107,6 +111,37 @@
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-js17-floresta-jose",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Montes Arborizados de Manassés",
+        "ref": "Js 17.7–18 · ONBV",
+        "badge": "Josué 17 · Parte 2/2 · Desmatem as Florestas!",
+        "image": "assets/media/js_17/js17_floresta_jose_post.jpg",
+        "mediaHint": "O idoso Josué aponta com firmeza para as vastas colinas cobertas de florestas de carvalhos e cedros incentivando os líderes reclamantes da casa de José a desbravarem seu grande território sem temer os carros de ferro.",
+        "featuredCharacters": [
+          "josue"
+        ],
+        "likes": 812,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os descendentes de José reclamaram pedindo mais espaço porque eram muitos e temiam os carros de ferro dos cananeus nos vales. Respondi direto: se vocês são um povo tão numeroso e forte, subam às montanhas arborizadas e desmatem a floresta! Vocês expulsarão os cananeus, mesmo com os carros de ferro deles!"
+          }
+        ],
+        "verse": {
+          "id": "js-17-7-18",
+          "ref": "Josué 17.7–18",
+          "book": "js",
+          "chapter": 17,
+          "fromVerse": 7,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.17.NVI"
+        },
+        "contextNote": "Josué corrige até a própria tribo (Efraim/José), chamando-os da reclamação para a iniciativa e a coragem.",
+        "comments": []
       }
     ]
   },
@@ -117,13 +152,13 @@
       "seriesTitle": "Herança em Canaã · Manassés",
       "nextLabel": "Ir para Js 18",
       "nextReelId": "reel-js18-1",
-      "characterId": "filhas_zelofeade",
+      "characterId": "tirza_zelofeade",
       "videoAsset": "assets/media/js_17/videos/js17_manasses_zelofeade_reel.mp4",
       "posterAsset": "assets/media/js_17/js17_manasses_zelofeade_post.jpg",
       "mediaHint": "As cinco filhas de Zelofeade — Maalá, Noa, Hogla, Milca e Tirza — recebendo com dignidade e gratidão sua escritura de herança diante de Josué e Eleazar.",
       "durationLabel": "0:32",
       "likes": 1103,
-      "caption": "No deserto pedimos justiça, e em Canaã recebemos a promessa cumprida: o nome do nosso pai viverá em Manassés!",
+      "caption": "No deserto eu e minhas irmãs pedimos justiça, e em Canaã recebemos a promessa cumprida: o nome do nosso pai viverá em Manassés!",
       "subtitle": "“Eles lhes deram uma herança entre os irmãos do pai delas, segundo a ordem do Senhor.” — Js 17.4",
       "ref": "Js 17.1–18 · ONBV",
       "comments": []

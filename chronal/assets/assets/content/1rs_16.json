@@ -11,7 +11,8 @@
       "lifecycle": "present",
       "era": "1rs_16",
       "bio": "Filho de Onri, rei de Israel em Samaria. Casei com Jezabel, filha do rei de Sidom, e construí um templo para Baal. Chamei Elias de perturbador de Israel e cobicei a vinha de Nabote.",
-      "lineage": "Filho de Onri · Rei de Israel"
+      "lineage": "Filho de Onri · Rei de Israel",
+      "diedIn": "1rs_22"
     },
     "jezabel": {
       "id": "jezabel",
@@ -37,7 +38,8 @@
       "lifecycle": "present",
       "era": "1rs_16",
       "bio": "Comandante do exército que se tornou rei de Israel, comprou o monte de Samaria para erguer a nova capital e fundou a dinastia de Acabe.",
-      "lineage": "Pai do rei Acabe · Fundador de Samaria · Rei de Israel (1 Rs 16.16–28)"
+      "lineage": "Pai do rei Acabe · Fundador de Samaria · Rei de Israel (1 Rs 16.16–28)",
+      "diedIn": "1rs_16"
     },
     "etbaal": {
       "id": "etbaal",
@@ -94,23 +96,100 @@
   "postsByEra": {
     "1rs_16": [
       {
-        "id": "post-1rs16-onri-acabe",
-        "type": "image",
-        "characterId": "acabe",
-        "time": "Palácio de Samaria",
-        "ref": "1 Rs 16.1–34 · ONBV",
-        "badge": "1 Reis 16 · Samaria · Um Templo para Baal",
-        "image": "assets/media/1rs_16/1rs16_onri_acabe_post.jpg",
-        "mediaHint": "Acabe e Jezabel no palácio de marfim em Samaria, diante de um novo templo de Baal com uma coluna sagrada, enquanto sacerdotes de Baal carregam incenso.",
+        "id": "post-1rs16-zinri-tirza",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Palácio de Tirza · Reino do Norte",
+        "ref": "1 Rs 16.1–20 · ONBV",
+        "badge": "1 Reis 16 · Parte 1/2 · Golpes e os Sete Dias de Zinri",
+        "image": null,
+        "mediaHint": "À noite diante da cidadela cercada de Tirza, o comandante Onri e seu exército observam chamas e fumaça erguendo-se da torre interna do palácio real incendiado pelo desesperado usurpador Zinri após apenas sete dias no poder.",
         "featuredCharacters": [
-          "acabe",
-          "jezabel"
+          "onri"
         ],
-        "likes": 1292,
+        "likes": 748,
         "captionParts": [
           {
             "type": "text",
-            "value": "Fiz aliança com Sidom casando com "
+            "value": "A instabilidade devorou o reino do norte: o profeta Jeú anunciou o fim da dinastia de Baasa, e logo o oficial Zinri matou o rei Elá enquanto este se embriagava em Tirza. Mas o golpe durou apenas sete dias! O exército aclamou o comandante "
+          },
+          {
+            "type": "mention",
+            "characterId": "onri",
+            "value": "@onri.israel"
+          },
+          {
+            "type": "text",
+            "value": ", que cercou Tirza — e Zinri, vendo a cidade tomada, ateou fogo ao próprio palácio real sobre si."
+          }
+        ],
+        "verse": {
+          "id": "1rs-16-1-20",
+          "ref": "1 Reis 16.1–20",
+          "book": "1rs",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.16.NVI"
+        },
+        "contextNote": "Em menos de cinquenta anos desde a divisão do reino, Israel passou por quatro dinastias marcadas por golpes militares.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_16/1rs16_jeu_profecia_frame.jpg",
+            "label": "1/3 · Profeta Jeú anuncia juízo sobre a casa de Baasa (1 Rs 16.1–7)"
+          },
+          {
+            "image": "assets/media/1rs_16/1rs16_golpe_zinri_frame.jpg",
+            "label": "2/3 · Golpe de Zinri contra o embriagado Elá em Tirza (1 Rs 16.8–14)"
+          },
+          {
+            "image": "assets/media/1rs_16/1rs16_zinri_tirza_post.jpg",
+            "label": "3/3 · Onri cerca Tirza e o palácio arde após sete dias (1 Rs 16.15–20)",
+            "featuredCharacters": [
+              "onri"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs16-onri-acabe",
+        "type": "carousel",
+        "characterId": "acabe",
+        "time": "Monte de Samaria · Palácio Real",
+        "ref": "1 Rs 16.21–34 · ONBV",
+        "badge": "1 Reis 16 · Parte 2/2 · Samaria, Acabe e Jezabel",
+        "image": null,
+        "mediaHint": "No terraço elevado do novo palácio de pedra e marfim construído sobre a colina de Samaria, o rei Acabe em manto púrpura e a imponente rainha Jezabel observam a construção do templo de Baal dominando a capital.",
+        "featuredCharacters": [
+          "acabe",
+          "jezabel",
+          "onri",
+          "etbaal"
+        ],
+        "likes": 825,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "onri",
+            "value": "@onri.israel"
+          },
+          {
+            "type": "text",
+            "value": " comprou a colina de Semer e ergueu nossa nova capital fortificada: Samaria! Quando assumi o trono, selei aliança com "
+          },
+          {
+            "type": "mention",
+            "characterId": "etbaal",
+            "value": "@etbaal.sidom"
+          },
+          {
+            "type": "text",
+            "value": ", rei de Sidom, casando-me com sua filha "
           },
           {
             "type": "mention",
@@ -119,7 +198,7 @@
           },
           {
             "type": "text",
-            "value": ", filha do rei Etbaal. Construí em Samaria um templo e um altar para "
+            "value": ". Trouxe para o coração de Samaria um templo e um altar dedicados a "
           },
           {
             "type": "term",
@@ -128,15 +207,15 @@
           },
           {
             "type": "text",
-            "value": " e levantei um poste de Aserá. Dizem que fiz mais para provocar o Senhor do que todos os reis antes de mim. Eu só queria um reino próspero."
+            "value": " e um poste de Aserá, superando todos os reis que vieram antes de mim."
           }
         ],
         "verse": {
-          "id": "1rs-16-1-34",
-          "ref": "1 Reis 16.1–34",
+          "id": "1rs-16-21-34",
+          "ref": "1 Reis 16.21–34",
           "book": "1rs",
           "chapter": 16,
-          "fromVerse": 1,
+          "fromVerse": 21,
           "toVerse": 34,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.16.NVI"
         },
@@ -146,6 +225,25 @@
             "characterId": "jezabel",
             "role": "Rainha de Israel",
             "text": "Em Sidom, Baal é honrado em todo canto. Aqui também será."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_16/1rs16_construcao_samaria_frame.jpg",
+            "label": "1/2 · Onri compra o monte de Semer e ergue Samaria (1 Rs 16.21–28)",
+            "featuredCharacters": [
+              "onri"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_16/1rs16_onri_acabe_post.jpg",
+            "label": "2/2 · Acabe casa com Jezabel e levanta o templo de Baal (1 Rs 16.29–34)",
+            "featuredCharacters": [
+              "acabe",
+              "jezabel",
+              "onri",
+              "etbaal"
+            ]
           }
         ]
       }

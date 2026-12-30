@@ -43,20 +43,20 @@
         "id": "post-1sm24-caverna-engedi",
         "type": "image",
         "characterId": "davi",
-        "time": "Caverna de En-Gedi · Rochas das Cabras Selvagens",
-        "ref": "1 Sm 24.1–22 · ONBV",
-        "badge": "1 Samuel 24 · En-Gedi · O Ungido do Senhor",
+        "time": "Caverna de En-Gedi",
+        "ref": "1 Sm 24.1–8 · ONBV",
+        "badge": "1 Samuel 24 · Parte 1/2 · Na Penumbra da Caverna",
         "image": "assets/media/1sm_24/1sm24_caverna_engedi_post.jpg",
-        "mediaHint": "Davi agachado na penumbra de uma caverna em En-Gedi, cortando silenciosamente a ponta do manto de Saul, que está de costas perto da entrada iluminada.",
+        "mediaHint": "Na penumbra de uma grande caverna de calcário em En-Gedi, Davi agachado cortando silenciosamente a ponta do manto carmesim de Saul enquanto contém seus homens.",
         "featuredCharacters": [
           "davi",
           "saul"
         ],
-        "likes": 988,
+        "likes": 878,
         "captionParts": [
           {
             "type": "text",
-            "value": "Cortei só a ponta do manto de "
+            "value": "Estávamos escondidos no fundo da caverna de En-Gedi quando "
           },
           {
             "type": "mention",
@@ -65,24 +65,65 @@
           },
           {
             "type": "text",
-            "value": ", e até isso pesou na minha consciência. Não vou estender a mão contra "
+            "value": " entrou sozinho lá dentro! Meus homens sussurraram que era a minha chance de matá-lo. Eu apenas cortei em silêncio a ponta do manto dele — e até disso minha consciência me acusou, pois jamais levantarei a mão contra o "
           },
           {
             "type": "term",
             "key": "ungidoDoSenhor",
-            "value": "o ungido do Senhor"
+            "value": "ungido do Senhor"
           },
           {
             "type": "text",
-            "value": ". Lá fora, mostrei o pedaço do manto e perguntei: por que o rei persegue um cachorro morto, uma pulga? O rei chorou e disse que sou mais justo do que ele."
+            "value": "."
           }
         ],
         "verse": {
-          "id": "1sm-24-1-22",
-          "ref": "1 Samuel 24.1–22",
+          "id": "1sm-24-1-8",
+          "ref": "1 Samuel 24.1–8",
           "book": "1sm",
           "chapter": 24,
           "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.24.NVI"
+        },
+        "contextNote": "Davi recusa conquistar o trono pelo caminho da vingança, entregando o julgamento exclusivamente nas mãos de Deus.",
+        "comments": []
+      },
+      {
+        "id": "post-1sm24-pedaco-manto",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Desfiladeiro de En-Gedi",
+        "ref": "1 Sm 24.9–22 · ONBV",
+        "badge": "1 Samuel 24 · Parte 2/2 · O Pedaço do Manto",
+        "image": null,
+        "mediaHint": "No desfiladeiro ensolarado fora da caverna de En-Gedi, Davi curvado em respeito erguendo na mão o pedaço do manto carmesim diante do rei Saul comovido.",
+        "featuredCharacters": [
+          "davi",
+          "saul"
+        ],
+        "likes": 864,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Saí da caverna e chamei "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " de longe, mostrando na mão o pedaço do seu manto. Veja, meu pai: eu pude matá-lo e o poupei! Que o Senhor julgue entre nós dois. O rei chorou em alta voz e reconheceu diante de todos que o reino será firme em minhas mãos."
+          }
+        ],
+        "verse": {
+          "id": "1sm-24-9-22",
+          "ref": "1 Samuel 24.9–22",
+          "book": "1sm",
+          "chapter": 24,
+          "fromVerse": 9,
           "toVerse": 22,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.24.NVI"
         },
@@ -92,6 +133,24 @@
             "characterId": "saul",
             "role": "Rei de Israel",
             "text": "É a sua voz, Davi, meu filho? Você é mais justo do que eu. Agora sei que você será rei."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_24/1sm24_pedaco_manto_post.jpg",
+            "label": "1/2 · Davi ergue o pedaço do manto provando sua inocência a Saul (1 Sm 24.9–15)",
+            "featuredCharacters": [
+              "davi",
+              "saul"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_24/1sm24_choro_saul_engedi_frame.jpg",
+            "label": "2/2 · Saul chora emocionado reconhecendo que Davi será rei (1 Sm 24.16–22)",
+            "featuredCharacters": [
+              "saul",
+              "davi"
+            ]
           }
         ]
       }

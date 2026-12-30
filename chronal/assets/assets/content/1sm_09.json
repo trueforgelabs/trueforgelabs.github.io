@@ -11,7 +11,11 @@
       "lifecycle": "present",
       "era": "1sm_09",
       "bio": "Filho de Quis, benjamita de Gibeá, mais alto do que todo o povo. Saí procurando as jumentas do meu pai e voltei ungido rei por Samuel. Venci Amom e os filisteus, mas não aprendi a obedecer.",
-      "lineage": "Tribo de Benjamim · Filho de Quis"
+      "lineage": "Tribo de Benjamim · Filho de Quis",
+      "avatarsFrom": {
+        "1sm_18": "assets/characters/saul/avatar_50.jpg"
+      },
+      "diedIn": "1sm_31"
     },
     "quis": {
       "id": "quis",
@@ -68,31 +72,31 @@
     "1sm_09": [
       {
         "id": "post-1sm09-jumentas-quis",
-        "type": "image",
+        "type": "carousel",
         "characterId": "saul",
-        "time": "Terra de Zufe · Perto de Ramá",
-        "ref": "1 Sm 9.1–27 · ONBV",
-        "badge": "1 Samuel 9 · Ramá · O Encontro com o Vidente",
-        "image": "assets/media/1sm_09/1sm09_jumentas_quis_post.jpg",
-        "mediaHint": "Saul, jovem muito alto e de boa aparência, caminhando com um servo pelas colinas de Benjamim, enquanto Samuel o espera à porta da cidade com o olhar fixo nele.",
+        "time": "Colinas de Benjamim e Efraim",
+        "ref": "1 Sm 9.1–14 · ONBV",
+        "badge": "1 Samuel 9 · Parte 1/2 · Em Busca das Jumentas",
+        "image": null,
+        "mediaHint": "O alto e jovem Saul caminhando com seu servo pelas colinas rochosas rumo à cidade de Ramá, perguntando às jovens com cântaros de água pelo vidente.",
         "featuredCharacters": [
           "saul",
-          "samuel"
+          "quis"
         ],
-        "likes": 1033,
+        "likes": 688,
         "captionParts": [
           {
             "type": "text",
-            "value": "Fui procurar jumentas e encontrei um banquete esperando por mim! "
+            "value": "As jumentas do meu pai "
           },
           {
             "type": "mention",
-            "characterId": "samuel",
-            "value": "@samuel.profeta"
+            "characterId": "quis",
+            "value": "@quis.benjamim"
           },
           {
             "type": "text",
-            "value": " me deu o lugar de honra, guardou para mim a melhor porção e disse que as jumentas já tinham sido achadas. Todos o chamam de "
+            "value": " sumiram, e eu atravessei montes e vales sem encontrar rastro delas. Já queria voltar para casa, mas o meu servo lembrou de um "
           },
           {
             "type": "term",
@@ -101,15 +105,72 @@
           },
           {
             "type": "text",
-            "value": ", e ele já sabia quem eu era antes de eu abrir a boca. Mas por que eu, da menor tribo e da família mais humilde de Benjamim?"
+            "value": " respeitado na cidade próxima. Subimos a colina perguntando às moças que tiravam água onde encontrá-lo."
           }
         ],
         "verse": {
-          "id": "1sm-09-1-27",
-          "ref": "1 Samuel 9.1–27",
+          "id": "1sm-09-1-14",
+          "ref": "1 Samuel 9.1–14",
           "book": "1sm",
           "chapter": 9,
           "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.9.NVI"
+        },
+        "contextNote": "A busca comum por animais perdidos é conduzida pela providência de Deus até o encontro com Samuel.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_09/1sm09_jumentas_quis_post.jpg",
+            "label": "1/2 · Saul e o servo buscam as jumentas perdidas pelas colinas (1 Sm 9.1–10)",
+            "featuredCharacters": [
+              "saul"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_09/1sm09_mocas_poco_frame.jpg",
+            "label": "2/2 · Moças na subida da cidade indicam o vidente Samuel (1 Sm 9.11–14)",
+            "featuredCharacters": [
+              "saul"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm09-encontro-samuel",
+        "type": "carousel",
+        "characterId": "saul",
+        "time": "Porta e Alto de Ramá",
+        "ref": "1 Sm 9.15–27 · ONBV",
+        "badge": "1 Samuel 9 · Parte 2/2 · O Convidado de Honra",
+        "image": null,
+        "mediaHint": "O idoso Samuel recebendo o jovem alto Saul à entrada da cidade e honrando-o à mesa no banquete no alto de Ramá.",
+        "featuredCharacters": [
+          "saul",
+          "samuel"
+        ],
+        "likes": 735,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mal cheguei à porta da cidade e encontrei "
+          },
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": ". Ele já sabia das jumentas encontradas e me colocou no lugar de honra do banquete com uma porção reservada só para mim! Eu só consegui perguntar: por que eu, da menor família da menor tribo de Israel?"
+          }
+        ],
+        "verse": {
+          "id": "1sm-09-15-27",
+          "ref": "1 Samuel 9.15–27",
+          "book": "1sm",
+          "chapter": 9,
+          "fromVerse": 15,
           "toVerse": 27,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.9.NVI"
         },
@@ -119,6 +180,24 @@
             "characterId": "samuel",
             "role": "Vidente de Ramá",
             "text": "O Senhor me falou ontem: amanhã a esta hora enviarei a você um homem de Benjamim. Ele governará o meu povo."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_09/1sm09_encontro_samuel_post.jpg",
+            "label": "1/2 · Encontro no portão: Samuel reconhece o escolhido de Deus (1 Sm 9.15–21)",
+            "featuredCharacters": [
+              "samuel",
+              "saul"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_09/1sm09_banquete_honra_frame.jpg",
+            "label": "2/2 · Saul recebe o lugar de honra no banquete e conversa no terraço (1 Sm 9.22–27)",
+            "featuredCharacters": [
+              "samuel",
+              "saul"
+            ]
           }
         ]
       }

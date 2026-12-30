@@ -59,7 +59,7 @@
         "characterId": "jeu",
         "time": "Estrada de Jezreel · Carro de Guerra",
         "image": "assets/media/2rs_09/2rs09_jeu_ungido_post.jpg",
-        "mediaHint": "Jeú de pé num carro de guerra em disparada levantando poeira pela estrada de Jezreel, enquanto um vigia aponta da torre e Jezabel observa da janela do palácio.",
+        "mediaHint": "Close em sala fechada, com luz de uma janela alta: o óleo escorre pelo cabelo e pela barba de Jeú, que está de cabeça baixa e olhos abertos. As mãos do jovem profeta (uns 20 anos, cabelo curto, túnica presa no cinto para correr) seguram o vaso, tremendo. Aparência canônica: Jeú.",
         "ref": "2 Rs 9.1–37 · ONBV",
         "caption": "O jovem profeta me chamou para dentro da casa, derramou óleo sobre minha cabeça e saiu correndo. Lá fora meus oficiais tocaram a trombeta: Jeú é rei!"
       }
@@ -69,31 +69,111 @@
     "2rs_09": [
       {
         "id": "post-2rs09-jeu-ungido",
-        "type": "image",
+        "type": "carousel",
         "characterId": "jeu",
-        "time": "Estrada de Jezreel · Carro de Guerra",
-        "ref": "2 Rs 9.1–37 · ONBV",
-        "badge": "2 Reis 9 · Jezreel · A Palavra de Elias se Cumpre",
-        "image": "assets/media/2rs_09/2rs09_jeu_ungido_post.jpg",
-        "mediaHint": "Jeú de pé num carro de guerra em disparada levantando poeira pela estrada de Jezreel, enquanto um vigia aponta da torre e Jezabel observa da janela do palácio.",
+        "time": "Ramote-Gileade · Quartel",
+        "ref": "2 Rs 9.1–13 · ONBV",
+        "badge": "2 Reis 9 · Parte 1/3 · Óleo e Trombeta",
+        "image": null,
+        "mediaHint": "Plano médio numa casa simples: Eliseu, já de barba grisalha, entrega um vaso de óleo ao jovem profeta (uns 20 anos, cabelo curto, túnica presa no cinto para correr) e aponta para a estrada, com expressão grave. Aparência canônica: Eliseu (mesmo rosto do retrato, agora calvo).",
         "featuredCharacters": [
-          "jeu",
-          "jezabel"
+          "eliseu",
+          "jeu"
         ],
         "likes": 1033,
         "captionParts": [
           {
             "type": "text",
-            "value": "O vigia de Jezreel me reconheceu de longe: só pode ser Jeú, ele dirige furiosamente! Atirei em Jorão e lancei o corpo dele no campo de "
+            "value": "Um jovem profeta entrou no meio dos comandantes e disse que tinha uma mensagem para mim. Lá dentro, derramou óleo sobre a minha cabeça: eu seria rei de Israel e acabaria com a casa de "
           },
           {
             "type": "mention",
-            "characterId": "nabote",
-            "value": "@nabote.jezreel"
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
           },
           {
             "type": "text",
-            "value": ". Na janela, "
+            "value": ". Depois abriu a porta e saiu correndo. Meus companheiros o chamaram de louco. Quando contei, estenderam as capas nos degraus: Jeú é rei!"
+          }
+        ],
+        "verse": {
+          "id": "2rs-09-1-13",
+          "ref": "2 Reis 9.1–13",
+          "book": "2rs",
+          "chapter": 9,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.9.NVI"
+        },
+        "contextNote": "Elias já tinha recebido a ordem de ungir Jeú rei de Israel (1 Rs 19.16).",
+        "comments": [
+          {
+            "characterId": "eliseu",
+            "role": "Profeta",
+            "text": "Mandei o rapaz ungir, abrir a porta e sair o mais rápido possível. Pelo menos nisso ele me obedeceu à risca."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_09/2rs09_eliseu_envia_o_jovem_frame.jpg",
+            "label": "1/5 · O vaso de óleo (2 Rs 9.1–3)",
+            "mediaHint": "Plano médio numa casa simples: Eliseu, já de barba grisalha, entrega um vaso de óleo ao jovem profeta (uns 20 anos, cabelo curto, túnica presa no cinto para correr) e aponta para a estrada, com expressão grave. Aparência canônica: Eliseu (mesmo rosto do retrato, agora calvo).",
+            "featuredCharacters": [
+              "eliseu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_09/2rs09_jovem_procura_jeu_frame.jpg",
+            "label": "2/5 · “Para o senhor, comandante” (2 Rs 9.4–5)",
+            "mediaHint": "Pátio do quartel em Ramote-Gileade: Jeú e outros comandantes sentados em volta de uma mesa com armas. O jovem profeta (uns 20 anos, cabelo curto, túnica presa no cinto para correr), empoeirado, aponta para ele. Olhares curiosos. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_09/2rs09_jeu_ungido_post.jpg",
+            "label": "3/5 · O óleo sobre a cabeça (2 Rs 9.6–10)",
+            "mediaHint": "Close em sala fechada, com luz de uma janela alta: o óleo escorre pelo cabelo e pela barba de Jeú, que está de cabeça baixa e olhos abertos. As mãos do jovem profeta (uns 20 anos, cabelo curto, túnica presa no cinto para correr) seguram o vaso, tremendo. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_09/2rs09_comandantes_perguntam_frame.jpg",
+            "label": "4/5 · “O que esse louco queria?” (2 Rs 9.11–12)",
+            "mediaHint": "Plano médio no pátio: comandantes riem e apontam para a porta escancarada por onde o jovem fugiu. Jeú, com óleo brilhando na barba, fica sério. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_09/2rs09_jeu_aclamado_rei_frame.jpg",
+            "label": "5/5 · As capas nos degraus (2 Rs 9.13)",
+            "mediaHint": "Contra-plongée de uma escadaria de pedra coberta de capas militares: Jeú no alto, homens tocando trombeta dos dois lados e espadas erguidas. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs09-jeu-dirige-furiosamente",
+        "type": "carousel",
+        "characterId": "jeu",
+        "time": "Estrada de Jezreel · Carro de Guerra",
+        "ref": "2 Rs 9.14–29 · ONBV",
+        "badge": "2 Reis 9 · Parte 2/3 · Ele Dirige Furiosamente",
+        "image": null,
+        "mediaHint": "Plano aberto lateral, com muito movimento: Jeú de pé no carro de guerra em disparada, rédeas curtas, cavalos espumando e poeira enorme atrás. Bidcar, ajudante de Jeú (uns 35 anos, cabeça raspada, couraça de escamas) se agarra à borda. Aparência canônica: Jeú.",
+        "featuredCharacters": [
+          "jeu",
+          "acazias_juda"
+        ],
+        "likes": 779,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O vigia de Jezreel me reconheceu de longe pelo jeito de dirigir. Os dois mensageiros que o rei mandou não voltaram. Então Jorão veio pessoalmente, com o rei de Judá, e me perguntou se eu vinha em paz. Que paz, enquanto continuam as maldades de "
           },
           {
             "type": "mention",
@@ -102,7 +182,111 @@
           },
           {
             "type": "text",
-            "value": ", de olhos pintados, me chamou de Zinri. Mandei jogá-la para baixo. Quando voltamos para enterrá-la, só restavam o crânio, os pés e as mãos, "
+            "value": "? Minha flecha o alcançou, e mandei lançar o corpo no campo de "
+          },
+          {
+            "type": "mention",
+            "characterId": "nabote",
+            "value": "@nabote.jezreel"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2rs-09-14-29",
+          "ref": "2 Reis 9.14–29",
+          "book": "2rs",
+          "chapter": 9,
+          "fromVerse": 14,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.9.NVI"
+        },
+        "contextNote": "O corpo de Jorão é jogado justamente na propriedade de Nabote, conforme a palavra do Senhor (2 Rs 9.25–26).",
+        "comments": [
+          {
+            "characterId": "acazias_juda",
+            "role": "Rei de Judá",
+            "text": "Eu tinha ido visitar um parente ferido. Só ouvi o grito: há traição, Acazias!"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_09/2rs09_jeu_dirige_furiosamente_frame.jpg",
+            "label": "1/6 · A caminho de Jezreel (2 Rs 9.14–16)",
+            "mediaHint": "Plano aberto lateral, com muito movimento: Jeú de pé no carro de guerra em disparada, rédeas curtas, cavalos espumando e poeira enorme atrás. Bidcar, ajudante de Jeú (uns 35 anos, cabeça raspada, couraça de escamas) se agarra à borda. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_09/2rs09_vigia_de_jezreel_frame.jpg",
+            "label": "2/6 · O vigia na torre (2 Rs 9.17–20)",
+            "mediaHint": "Vista do alto da torre de Jezreel, por trás do vigia que aponta: na planície, uma nuvem de poeira se aproxima, e dois cavaleiros enviados já seguem atrás dela."
+          },
+          {
+            "image": "assets/media/2rs_09/2rs09_encontro_na_vinha_frame.jpg",
+            "label": "3/6 · No campo de Nabote (2 Rs 9.21–22)",
+            "mediaHint": "Plano aberto com três carros frente a frente num campo que foi vinha: o rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas), com o ombro enfaixado, ergue a mão. Acazias está ao lado, em outro carro. Jeú não abaixa o olhar. Aparência canônica: Jeú, Acazias.",
+            "featuredCharacters": [
+              "jeu",
+              "acazias_juda"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_09/2rs09_flecha_contra_jorao_frame.jpg",
+            "label": "4/6 · A flecha (2 Rs 9.23–24)",
+            "mediaHint": "Plano médio de Jeú de lado, com o arco totalmente esticado, no instante em que solta a corda. Ao longe, o carro do rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas) foge de costas, com o manto azul ao vento. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_09/2rs09_palavra_sobre_nabote_frame.jpg",
+            "label": "5/6 · A profecia lembrada (2 Rs 9.25–26)",
+            "mediaHint": "Plano médio ao entardecer: Jeú, sério, fala a Bidcar, ajudante de Jeú (uns 35 anos, cabeça raspada, couraça de escamas) e aponta para o campo de Nabote. Um manto azul caído entre videiras secas indica o que aconteceu. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_09/2rs09_fuga_de_acazias_frame.jpg",
+            "label": "6/6 · A fuga de Acazias (2 Rs 9.27–29)",
+            "mediaHint": "Plano aberto numa subida estreita perto de Ibleão: Acazias, de 23 anos, curvado e ferido no carro, tenta escapar enquanto arqueiros o perseguem. Aparência canônica: Acazias.",
+            "featuredCharacters": [
+              "acazias_juda"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs09-jezabel-na-janela",
+        "type": "carousel",
+        "characterId": "jeu",
+        "time": "Jezreel · Portão do Palácio",
+        "ref": "2 Rs 9.30–37 · ONBV",
+        "badge": "2 Reis 9 · Parte 3/3 · Quem Está do Meu Lado?",
+        "image": null,
+        "mediaHint": "Close no espelho de bronze: Jezabel, já idosa e altiva, passa tinta preta nos olhos com a mão firme. Joias sobre a mesa de marfim. Pela janela, poeira na estrada. Aparência canônica: Jezabel.",
+        "featuredCharacters": [
+          "jezabel",
+          "jeu"
+        ],
+        "likes": 862,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ela pintou os olhos, arrumou os cabelos e me esperou na janela. "
+          },
+          {
+            "type": "mention",
+            "characterId": "jezabel",
+            "value": "@jezabel.sidom"
+          },
+          {
+            "type": "text",
+            "value": " me chamou de Zinri, assassino do seu senhor. Gritei: quem está do meu lado? Os homens do palácio a jogaram para baixo. Quando mandei enterrá-la, só restavam a caveira, os pés e as mãos, "
           },
           {
             "type": "term",
@@ -115,20 +299,56 @@
           }
         ],
         "verse": {
-          "id": "2rs-09-1-37",
-          "ref": "2 Reis 9.1–37",
+          "id": "2rs-09-30-37",
+          "ref": "2 Reis 9.30–37",
           "book": "2rs",
           "chapter": 9,
-          "fromVerse": 1,
+          "fromVerse": 30,
           "toVerse": 37,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.9.NVI"
         },
-        "contextNote": "O corpo de Jorão é jogado justamente na propriedade de Nabote, conforme a palavra do Senhor (2 Rs 9.25–26).",
+        "contextNote": "Zinri matou o rei Elá e reinou apenas sete dias (1 Rs 16.10–15). Jezabel usa o nome como insulto.",
         "comments": [
           {
             "characterId": "jezabel",
-            "role": "Rainha-mãe de Israel",
+            "role": "Rainha-mãe",
             "text": "Como vai, Zinri? Você assassinou o seu senhor!"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_09/2rs09_jezabel_se_pinta_frame.jpg",
+            "label": "1/4 · Diante do espelho (2 Rs 9.30)",
+            "mediaHint": "Close no espelho de bronze: Jezabel, já idosa e altiva, passa tinta preta nos olhos com a mão firme. Joias sobre a mesa de marfim. Pela janela, poeira na estrada. Aparência canônica: Jezabel.",
+            "featuredCharacters": [
+              "jezabel"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_09/2rs09_jezabel_na_janela_frame.jpg",
+            "label": "2/4 · “Como vai, Zinri?” (2 Rs 9.31)",
+            "mediaHint": "Contra-plongée do pátio: Jezabel na janela alta, coroada e desafiadora, olha para baixo. Em primeiro plano, de costas, Jeú no carro. Aparência canônica: Jezabel, Jeú.",
+            "featuredCharacters": [
+              "jezabel",
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_09/2rs09_servos_na_janela_frame.jpg",
+            "label": "3/4 · “Joguem essa mulher!” (2 Rs 9.32–33)",
+            "mediaHint": "Mesmo pátio, visto de lado: dois homens do palácio aparecem atrás de Jezabel e agarram os braços dela. Jeú ergue a mão, dando a ordem. A queda não aparece. Aparência canônica: Jezabel, Jeú.",
+            "featuredCharacters": [
+              "jezabel",
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_09/2rs09_palavra_de_elias_cumprida_frame.jpg",
+            "label": "4/4 · O que restou (2 Rs 9.34–37)",
+            "mediaHint": "Pátio ao anoitecer: servos com uma padiola vazia param, assustados, diante de uma coroa caída no chão e de cães que se afastam nas sombras. Jeú, à porta do palácio, entende. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
           }
         ]
       }
@@ -143,8 +363,8 @@
       "nextReelId": "reel-2rs10-1",
       "characterId": "jeu",
       "videoAsset": "assets/media/2rs_09/videos/2rs09_jeu_ungido_reel.mp4",
-      "posterAsset": "assets/media/2rs_09/2rs09_jeu_ungido_post.jpg",
-      "mediaHint": "Jeú de pé num carro de guerra em disparada levantando poeira pela estrada de Jezreel, enquanto um vigia aponta da torre e Jezabel observa da janela do palácio.",
+      "posterAsset": "assets/media/2rs_09/2rs09_jeu_dirige_furiosamente_frame.jpg",
+      "mediaHint": "Plano aberto lateral, com muito movimento: Jeú de pé no carro de guerra em disparada, rédeas curtas, cavalos espumando e poeira enorme atrás. Bidcar, ajudante de Jeú (uns 35 anos, cabeça raspada, couraça de escamas) se agarra à borda. Aparência canônica: Jeú.",
       "durationLabel": "0:31",
       "likes": 1059,
       "caption": "Pelo meu jeito de guiar, o vigia me reconheceu: é Jeú, ele dirige furiosamente!",

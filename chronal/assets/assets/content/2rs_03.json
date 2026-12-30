@@ -30,7 +30,7 @@
         "characterId": "eliseu",
         "time": "Deserto de Edom · Acampamento dos Três Reis",
         "image": "assets/media/2rs_03/2rs03_vale_de_cisternas_post.jpg",
-        "mediaHint": "Um vale seco cheio de cisternas recém-cavadas se enchendo de água ao amanhecer, com o sol tingindo a água de vermelho e três estandartes de reis acampados ao redor.",
+        "mediaHint": "Plano aberto ao amanhecer: a água desce do lado de Edom e enche cova após cova. Soldados se ajoelham para beber, e animais correm. Josafá ergue as mãos, agradecido. Aparência canônica: Josafá.",
         "ref": "2 Rs 3.1–27 · ONBV",
         "caption": "Os três reis vieram até mim sem água para os homens e os animais. Eu disse: tragam-me um tocador de harpa. Enquanto ele tocava, o poder do Senhor veio sobre mim."
       }
@@ -39,22 +39,116 @@
   "postsByEra": {
     "2rs_03": [
       {
+        "id": "post-2rs03-moabe-se-revolta",
+        "type": "carousel",
+        "characterId": "josafa",
+        "time": "Samaria · Deserto de Edom",
+        "ref": "2 Rs 3.1–12 · ONBV",
+        "badge": "2 Reis 3 · Parte 1/3 · Três Reis sem Água",
+        "image": null,
+        "mediaHint": "Plano médio num pátio de Samaria: o rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas) manda operários derrubarem com cordas a coluna de pedra de Baal. Ao fundo, bem visível, um bezerro de ouro continua no seu altar.",
+        "featuredCharacters": [
+          "josafa",
+          "eliseu"
+        ],
+        "likes": 804,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei de Israel me chamou para a guerra contra Moabe, e eu respondi: conte comigo. Marchamos sete dias pelo deserto com o rei de Edom, até acabar a água. Enquanto o rei de Israel se desesperava, eu perguntei o que devia ter perguntado antes de sair: não há aqui um profeta do Senhor? Havia: "
+          },
+          {
+            "type": "mention",
+            "characterId": "eliseu",
+            "value": "@eliseu.profeta"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2rs-03-1-12",
+          "ref": "2 Reis 3.1–12",
+          "book": "2rs",
+          "chapter": 3,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.3.NVI"
+        },
+        "contextNote": "Josafá já tinha feito a mesma pergunta antes da batalha em Ramote-Gileade, ao lado de Acabe (1 Rs 22.7).",
+        "comments": [
+          {
+            "characterId": "eliseu",
+            "role": "Profeta",
+            "text": "Eu estava no acampamento o tempo todo. Ninguém tinha perguntado."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_03/2rs03_jorao_derruba_coluna_frame.jpg",
+            "label": "1/5 · Jorão derruba a coluna de Baal (2 Rs 3.1–3)",
+            "mediaHint": "Plano médio num pátio de Samaria: o rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas) manda operários derrubarem com cordas a coluna de pedra de Baal. Ao fundo, bem visível, um bezerro de ouro continua no seu altar."
+          },
+          {
+            "image": "assets/media/2rs_03/2rs03_messa_recusa_tributo_frame.jpg",
+            "label": "2/5 · Moabe não paga mais (2 Rs 3.4–6)",
+            "mediaHint": "Plano aberto nos planaltos de Moabe cobertos de ovelhas: o rei Messa de Moabe (uns 50 anos, barba grisalha trançada, manto ocre e turbante alto) rasga o acordo do tributo diante de um cobrador israelita. Pastores com fardos de lã assistem."
+          },
+          {
+            "image": "assets/media/2rs_03/2rs03_alianca_dos_reis_frame.jpg",
+            "label": "3/5 · “Conte comigo” (2 Rs 3.7–8)",
+            "mediaHint": "Mesa de campanha com mapa de couro: o rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas) traça com o dedo o caminho do deserto, e Josafá, mais velho e nobre, concorda com a mão sobre o mapa. Aparência canônica: Josafá.",
+            "featuredCharacters": [
+              "josafa"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_03/2rs03_exercito_sem_agua_frame.jpg",
+            "label": "4/5 · Sete dias sem água (2 Rs 3.9–10)",
+            "mediaHint": "Plano aberto sob sol a pino: soldados caídos, odres vazios, cavalos de cabeça baixa. O rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas) grita com os braços ao céu. Josafá e o rei de Edom (uns 40 anos, barba ruiva, manto cor de terra vermelha) olham para o horizonte seco. Aparência canônica: Josafá.",
+            "featuredCharacters": [
+              "josafa"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_03/2rs03_reis_procuram_eliseu_frame.jpg",
+            "label": "5/5 · À procura do profeta (2 Rs 3.11–12)",
+            "mediaHint": "Plano aberto: os três reis, o rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas), Josafá e o rei de Edom (uns 40 anos, barba ruiva, manto cor de terra vermelha), caminham a pé entre as tendas até a tenda simples de Eliseu, que os espera sentado à entrada. Aparência canônica: Josafá, Eliseu (mesmo rosto do retrato, agora calvo).",
+            "featuredCharacters": [
+              "josafa",
+              "eliseu"
+            ]
+          }
+        ]
+      },
+      {
         "id": "post-2rs03-vale-de-cisternas",
-        "type": "image",
+        "type": "carousel",
         "characterId": "eliseu",
         "time": "Deserto de Edom · Acampamento dos Três Reis",
-        "ref": "2 Rs 3.1–27 · ONBV",
-        "badge": "2 Reis 3 · Deserto de Edom · Água sem Chuva",
-        "image": "assets/media/2rs_03/2rs03_vale_de_cisternas_post.jpg",
-        "mediaHint": "Um vale seco cheio de cisternas recém-cavadas se enchendo de água ao amanhecer, com o sol tingindo a água de vermelho e três estandartes de reis acampados ao redor.",
+        "ref": "2 Rs 3.13–20 · ONBV",
+        "badge": "2 Reis 3 · Parte 2/3 · Água sem Chuva",
+        "image": null,
+        "mediaHint": "Plano médio tenso: Eliseu, de pé, aponta o dedo para o rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas), que recua ofendido. Josafá, entre os dois, abaixa a cabeça com respeito. Aparência canônica: Eliseu (mesmo rosto do retrato, agora calvo), Josafá.",
         "featuredCharacters": [
-          "eliseu"
+          "eliseu",
+          "josafa"
         ],
         "likes": 811,
         "captionParts": [
           {
             "type": "text",
-            "value": "Se não fosse por respeito a Josafá, rei de Judá, eu nem olharia para o rei de Israel. Mas o Senhor mandou: "
+            "value": "Se não fosse por respeito a "
+          },
+          {
+            "type": "mention",
+            "characterId": "josafa",
+            "value": "@josafa.juda"
+          },
+          {
+            "type": "text",
+            "value": ", eu nem olharia para o rei de Israel. Pedi um músico, e o poder do Senhor veio sobre mim: "
           },
           {
             "type": "term",
@@ -67,16 +161,110 @@
           }
         ],
         "verse": {
-          "id": "2rs-03-1-27",
-          "ref": "2 Reis 3.1–27",
+          "id": "2rs-03-13-20",
+          "ref": "2 Reis 3.13–20",
           "book": "2rs",
           "chapter": 3,
-          "fromVerse": 1,
+          "fromVerse": 13,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.3.NVI"
+        },
+        "contextNote": "A água chega na hora do sacrifício da manhã, oferecido no templo em Jerusalém (2 Rs 3.20).",
+        "comments": [
+          {
+            "characterId": "josafa",
+            "role": "Rei de Judá",
+            "text": "Mandei os meus homens cavarem com o céu limpo e a garganta seca. Foi a ordem mais estranha que já dei."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_03/2rs03_eliseu_repreende_jorao_frame.jpg",
+            "label": "1/4 · “Nada tenho a ver com você” (2 Rs 3.13–14)",
+            "mediaHint": "Plano médio tenso: Eliseu, de pé, aponta o dedo para o rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas), que recua ofendido. Josafá, entre os dois, abaixa a cabeça com respeito. Aparência canônica: Eliseu (mesmo rosto do retrato, agora calvo), Josafá.",
+            "featuredCharacters": [
+              "eliseu",
+              "josafa"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_03/2rs03_musico_toca_frame.jpg",
+            "label": "2/4 · O músico e a palavra (2 Rs 3.15–16)",
+            "mediaHint": "Interior da tenda à luz de lamparina: um músico jovem toca harpa, e Eliseu, de olhos fechados, ergue o rosto, banhado por uma luz suave. Os reis são silhuetas na entrada. Aparência canônica: Eliseu (mesmo rosto do retrato, agora calvo).",
+            "featuredCharacters": [
+              "eliseu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_03/2rs03_cavando_cisternas_frame.jpg",
+            "label": "3/4 · O vale cheio de covas (2 Rs 3.17–19)",
+            "mediaHint": "Vista do alto ao pôr do sol: centenas de soldados cavam covas num vale totalmente seco, com pás e as próprias mãos. Céu sem uma nuvem. Escala enorme."
+          },
+          {
+            "image": "assets/media/2rs_03/2rs03_vale_de_cisternas_post.jpg",
+            "label": "4/4 · A água chega (2 Rs 3.20)",
+            "mediaHint": "Plano aberto ao amanhecer: a água desce do lado de Edom e enche cova após cova. Soldados se ajoelham para beber, e animais correm. Josafá ergue as mãos, agradecido. Aparência canônica: Josafá.",
+            "featuredCharacters": [
+              "josafa"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs03-vermelhas-como-sangue",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Fronteira de Moabe · Quir-Haresete",
+        "ref": "2 Rs 3.21–27 · ONBV",
+        "badge": "2 Reis 3 · Parte 3/3 · O Engano do Sol",
+        "image": null,
+        "mediaHint": "Sobre o ombro de sentinelas moabitas, do alto da fronteira: o sol nascente tinge de vermelho as poças do vale. Os soldados apontam, assombrados.",
+        "featuredCharacters": [],
+        "likes": 640,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O sol da manhã bateu nas águas, e os moabitas gritaram: sangue! Pensaram que os três reis tinham se matado e correram para o saque. Encontraram o exército de pé. Cercado na última fortaleza, o rei de Moabe ofereceu em sacrifício, sobre o muro, o filho que reinaria em seu lugar. Israel se retirou dali."
+          }
+        ],
+        "verse": {
+          "id": "2rs-03-21-27",
+          "ref": "2 Reis 3.21–27",
+          "book": "2rs",
+          "chapter": 3,
+          "fromVerse": 21,
           "toVerse": 27,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.3.NVI"
         },
-        "contextNote": "O sacrifício do filho do rei de Moabe sobre o muro provoca 'grande indignação contra Israel', e os aliados se retiram (2 Rs 3.27).",
-        "comments": []
+        "contextNote": "O sacrifício do filho do rei de Moabe provoca “grande indignação contra Israel”, e os aliados voltam para casa (2 Rs 3.27).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_03/2rs03_aguas_vermelhas_frame.jpg",
+            "label": "1/5 · As águas vermelhas (2 Rs 3.21–22)",
+            "mediaHint": "Sobre o ombro de sentinelas moabitas, do alto da fronteira: o sol nascente tinge de vermelho as poças do vale. Os soldados apontam, assombrados."
+          },
+          {
+            "image": "assets/media/2rs_03/2rs03_moabitas_surpreendidos_frame.jpg",
+            "label": "2/5 · A corrida para o saque (2 Rs 3.23–24)",
+            "mediaHint": "Plano aberto: moabitas desordenados, com sacos nas mãos em vez de escudos, param de repente diante da linha israelita que se levanta entre as tendas com lanças prontas."
+          },
+          {
+            "image": "assets/media/2rs_03/2rs03_terra_devastada_frame.jpg",
+            "label": "3/5 · A terra coberta de pedras (2 Rs 3.25)",
+            "mediaHint": "Plano aberto de Moabe: soldados jogam pedras num campo verde, tapam um poço e derrubam uma árvore de frutas. Ao fundo, a fortaleza de Quir-Haresete ainda de pé."
+          },
+          {
+            "image": "assets/media/2rs_03/2rs03_investida_dos_setecentos_frame.jpg",
+            "label": "4/5 · A última investida (2 Rs 3.26)",
+            "mediaHint": "Plano médio em movimento: o rei Messa de Moabe (uns 50 anos, barba grisalha trançada, manto ocre e turbante alto), à frente de um grupo compacto de espadas, tenta romper a linha do rei de Edom (uns 40 anos, barba ruiva, manto cor de terra vermelha) e é barrado por uma parede de escudos."
+          },
+          {
+            "image": "assets/media/2rs_03/2rs03_sacrificio_no_muro_frame.jpg",
+            "label": "5/5 · O sacrifício no muro (2 Rs 3.27)",
+            "mediaHint": "Contra-plongée, à distância: no alto do muro, a silhueta do rei Messa de Moabe (uns 50 anos, barba grisalha trançada, manto ocre e turbante alto) ao lado do filho jovem vestido como príncipe e a fumaça de um altar. Nada explícito. Embaixo, os soldados israelitas desviam o rosto, horrorizados."
+          }
+        ]
       }
     ]
   },
@@ -90,7 +278,7 @@
       "characterId": "eliseu",
       "videoAsset": "assets/media/2rs_03/videos/2rs03_vale_de_cisternas_reel.mp4",
       "posterAsset": "assets/media/2rs_03/2rs03_vale_de_cisternas_post.jpg",
-      "mediaHint": "Um vale seco cheio de cisternas recém-cavadas se enchendo de água ao amanhecer, com o sol tingindo a água de vermelho e três estandartes de reis acampados ao redor.",
+      "mediaHint": "Plano aberto ao amanhecer: a água desce do lado de Edom e enche cova após cova. Soldados se ajoelham para beber, e animais correm. Josafá ergue as mãos, agradecido. Aparência canônica: Josafá.",
       "durationLabel": "0:33",
       "likes": 813,
       "caption": "Mandei cavar cisternas, e sem vento nem chuva o vale seco se encheu de água.",

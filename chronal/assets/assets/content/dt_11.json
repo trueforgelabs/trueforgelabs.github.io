@@ -19,8 +19,6 @@
       "description": "Moisés compara o Egito irrigado à força dos pés com Canaã que bebe a chuva do céu sob os olhos constantes de Deus — colocando diante de Israel a bênção no Monte Gerizim e a maldição no Monte Ebal.",
       "avatars": [
         "moises",
-        "nova_geracao",
-        "levitas_arca",
         "criacao"
       ],
       "playable": true
@@ -46,49 +44,78 @@
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Dois Caminhos",
-        "ref": "Dt 11.1–32 · ONBV",
-        "badge": "Deuteronômio 11 · Chuvas do Céu & Dois Montes",
+        "ref": "Dt 11.1–17 · ONBV",
+        "badge": "Deuteronômio 11 · Parte 1/2 · Terra Sob os Olhos do Senhor",
         "image": "assets/media/dt_11/dt11_chuva_canaa_post.jpg",
         "mediaHint": "Panorama dos montes Gerizim (verdejante) e Ebal em Siquém sob céu aberto com raios de sol atravessando nuvens de chuva benéfica.",
         "featuredCharacters": [
-          "moises",
-          "nova_geracao",
-          "levitas_arca"
+          "moises"
         ],
         "likes": 874,
         "captionParts": [
           {
             "type": "text",
-            "value": "A terra para onde vocês atravessam o Jordão não depende de valas cavadas como no Egito: ela bebe a chuva que cai do céu, e "
+            "value": "Canaã não é como o Egito irrigado pelo pé: é terra de montes e vales que bebe a chuva do céu, terra sobre a qual os "
           },
           {
             "type": "term",
             "key": "olhosDoSenhor",
-            "value": "os olhos do Senhor estão sobre ela continuamente, do começo ao fim do ano"
+            "value": "olhos do Senhor"
           },
           {
             "type": "text",
-            "value": "! Guardem estas palavras no coração, ensinem-nas aos filhos para que seus dias sejam como os dias dos céus sobre a terra. Eis que hoje ponho diante de vocês a bênção e a maldição — quando entrarem na terra, pronunciarão a bênção sobre o Monte Gerizim e a maldição sobre o Monte Ebal!"
+            "value": " estão continuamente, do princípio ao fim do ano!"
           }
         ],
         "verse": {
-          "id": "dt-11-1-32",
-          "ref": "Deuteronômio 11.1–32",
+          "id": "dt-11-1-17",
+          "ref": "Deuteronômio 11.1–17",
           "book": "dt",
           "chapter": 11,
           "fromVerse": 1,
-          "toVerse": 32,
+          "toVerse": 17,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.11.NVI"
         },
         "contextNote": "Dt 11.26–32 faz a ponte perfeita entre os princípios do coração (Dt 5–11) e o código prático de vida comunitária (Dt 12–26).",
         "comments": [
           {
-            "characterId": "nova_geracao",
-            "role": "Herdeiros da Promessa",
+            "characterId": "josue",
+            "role": "Sucessor de Moisés",
             "text": "Saber que os olhos do Senhor acompanham a terra do primeiro ao último dia do ano transforma até o trabalho no campo em oração!",
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-dt11-bencao-maldicao",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Dois Caminhos",
+        "ref": "Dt 11.18–32 · ONBV",
+        "badge": "Deuteronômio 11 · Parte 2/2 · Escrevam na Porta e Ensinem aos Filhos",
+        "image": "assets/media/dt_11/dt11_bencao_maldicao_post.jpg",
+        "mediaHint": "Pais israelitas ensinando as palavras da Lei aos filhos junto aos umbrais de sua casa, com os montes gêmeos Gerizim e Ebal erguendo-se ao horizonte como lembrança da escolha diária.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 864,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Gravem estas palavras no coração, falem delas em casa e no caminho, escrevam nos umbrais das portas! Hoje ponho diante de vocês a bênção no monte Gerizim e a maldição no monte Ebal — escolham amar ao Senhor!"
+          }
+        ],
+        "verse": {
+          "id": "dt-11-18-32",
+          "ref": "Deuteronômio 11.18–32",
+          "book": "dt",
+          "chapter": 11,
+          "fromVerse": 18,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.11.NVI"
+        },
+        "contextNote": "Cada ensinamento em Moabe traduz o amor a Deus em justiça prática na vida diária.",
+        "comments": []
       }
     ]
   },

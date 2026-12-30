@@ -54,32 +54,99 @@
   "postsByEra": {
     "2sm_06": [
       {
+        "id": "post-2sm06-perez-uza",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Eira de Nacom · Quiriate-Jearim",
+        "ref": "2 Sm 6.1–11 · ONBV",
+        "badge": "2 Samuel 6 · Parte 1/2 · A Santidade da Arca",
+        "image": null,
+        "mediaHint": "Na estrada rural saída da casa de Abinadabe, bois tropeçam puxando o carro novo com a arca da aliança de ouro enquanto Davi e músicos com harpas e tamborins param em súbito temor diante do juízo sobre Uzá.",
+        "featuredCharacters": [
+          "davi",
+          "abinadabe_uza"
+        ],
+        "likes": 764,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Com trinta mil homens e instrumentos de festa, "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " foi buscar a arca da aliança na casa de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abinadabe_uza",
+            "value": "@abinadabe.arca"
+          },
+          {
+            "type": "text",
+            "value": " sobre um carro puxado por bois. Quando os bois tropeçaram e Uzá estendeu a mão para segurar a arca, o juízo de Deus lembrou a todos que o Santo não se transporta de qualquer maneira. A arca ficou três meses abençoando a casa de Obede-Edom."
+          }
+        ],
+        "verse": {
+          "id": "2sm-06-1-11",
+          "ref": "2 Samuel 6.1–11",
+          "book": "2sm",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.6.NVI"
+        },
+        "contextNote": "A lei de Números 4.15 ordenava que a arca fosse carregada nos ombros dos levitas coatitas por meio das varas, nunca em carro de bois.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_06/2sm06_perez_uza_post.jpg",
+            "label": "1/2 · Os bois tropeçam na eira e o temor detém o carro da Arca (2 Sm 6.1–8)",
+            "featuredCharacters": [
+              "davi",
+              "abinadabe_uza"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_06/2sm06_casa_obede_edom_frame.jpg",
+            "label": "2/2 · A Arca abençoa a casa de Obede-Edom por três meses (2 Sm 6.9–11)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          }
+        ]
+      },
+      {
         "id": "post-2sm06-arca-danca",
-        "type": "image",
+        "type": "carousel",
         "characterId": "davi",
-        "time": "Cidade de Davi · Entrada da Arca",
-        "ref": "2 Sm 6.1–23 · ONBV",
-        "badge": "2 Samuel 6 · Jerusalém · Alegria diante do Senhor",
-        "image": "assets/media/2sm_06/2sm06_arca_danca_post.jpg",
-        "mediaHint": "Davi vestindo um colete sacerdotal de linho, dançando de braços abertos à frente da arca da aliança levada nos ombros pelos levitas, enquanto Mical observa da janela do palácio.",
+        "time": "Portas da Cidade de Davi · Jerusalém",
+        "ref": "2 Sm 6.12–23 · ONBV",
+        "badge": "2 Samuel 6 · Parte 2/2 · Dançando Diante do Senhor",
+        "image": null,
+        "mediaHint": "Procissão jubilosa entrando pelas portas de Jerusalém: levitas carregando a arca de ouro nos ombros por suas varas, enquanto Davi vestido com um simples colete de linho dança com toda alegria diante da arca e Mical observa com desprezo da janela alta do palácio.",
         "featuredCharacters": [
           "davi",
           "mical"
         ],
-        "likes": 922,
+        "likes": 948,
         "captionParts": [
           {
             "type": "text",
-            "value": "Dancei diante do Senhor com todas as minhas forças, vestindo um "
+            "value": "Desta vez os levitas carregaram a arca nos ombros, oferecendo sacrifício a cada seis passos! Vesti um simples "
           },
           {
             "type": "term",
             "key": "coleteDeLinho",
-            "value": "colete sacerdotal de linho"
+            "value": "colete de linho"
           },
           {
             "type": "text",
-            "value": ", ao som de trombetas e gritos de alegria. "
+            "value": " e dancei com todas as forças diante do Senhor enquanto o povo celebrava com trombetas e pão de passas. "
           },
           {
             "type": "mention",
@@ -88,15 +155,15 @@
           },
           {
             "type": "text",
-            "value": " me desprezou e disse que eu me exibi como um qualquer. Respondi: foi diante do Senhor que eu dancei, e vou me tornar ainda mais humilde aos meus próprios olhos!"
+            "value": " me desprezou da janela, mas diante de Deus eu me farei ainda mais humilde!"
           }
         ],
         "verse": {
-          "id": "2sm-06-1-23",
-          "ref": "2 Samuel 6.1–23",
+          "id": "2sm-06-12-23",
+          "ref": "2 Samuel 6.12–23",
           "book": "2sm",
           "chapter": 6,
-          "fromVerse": 1,
+          "fromVerse": 12,
           "toVerse": 23,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.6.NVI"
         },
@@ -106,6 +173,24 @@
             "characterId": "mical",
             "role": "Filha de Saul",
             "text": "Que bela figura fez hoje o rei de Israel, tirando a roupa diante das servas, como um homem qualquer!"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_06/2sm06_arca_danca_post.jpg",
+            "label": "1/2 · Levitas trazem a Arca nos ombros e Davi dança em júbilo (2 Sm 6.12–16)",
+            "featuredCharacters": [
+              "davi",
+              "mical"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_06/2sm06_confronto_mical_frame.jpg",
+            "label": "2/2 · Bênção ao povo e conversa tensa entre Davi e Mical (2 Sm 6.17–23)",
+            "featuredCharacters": [
+              "davi",
+              "mical"
+            ]
           }
         ]
       }

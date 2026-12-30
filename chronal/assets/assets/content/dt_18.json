@@ -19,9 +19,7 @@
       "description": "Moisés confirma a provisão dos levitas cuja herança é o próprio Senhor, rejeita adivinhações e ocultismo, e proclama a grande promessa do Profeta semelhante a ele que falará as palavras de Deus.",
       "avatars": [
         "moises",
-        "levitas_arca",
         "eleazar",
-        "nova_geracao",
         "criacao"
       ],
       "playable": true
@@ -43,59 +41,80 @@
   "postsByEra": {
     "dt_18": [
       {
-        "id": "post-dt18-profeta-semelhante",
+        "id": "post-dt18-heranca-levitas",
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Palavra Viva",
-        "ref": "Dt 18.1–22 · ONBV",
-        "badge": "Deuteronômio 18 · Levitas & O Profeta Prometido",
-        "image": "assets/media/dt_18/dt18_profeta_prometido_post.jpg",
-        "mediaHint": "Moisés falando solenemente diante dos levitas e da nova geração sob raios de luz atravessando nuvens sobre Moabe, transmitindo esperança profética.",
+        "ref": "Dt 18.1–14 · ONBV",
+        "badge": "Deuteronômio 18 · Parte 1/2 · O Senhor é a Herança de Levi",
+        "image": "assets/media/dt_18/dt18_heranca_levitas_post.jpg",
+        "mediaHint": "Moisés ensina Israel a sustentar com generosidade os levitas que ministram no santuário e rejeitar práticas ocultistas de adivinhação e feitiçaria.",
         "featuredCharacters": [
           "moises",
-          "levitas_arca",
-          "eleazar",
-          "nova_geracao"
+          "eleazar"
         ],
         "likes": 1044,
         "captionParts": [
           {
             "type": "text",
-            "value": "Os sacerdotes e "
-          },
-          {
-            "type": "mention",
-            "characterId": "levitas_arca",
-            "value": "@levitas.arca"
-          },
+            "value": "Os sacerdotes e levitas não têm terras porque o próprio Senhor é a herança deles — sustentem-nos com gratidão! E jamais recorram a adivinhos, agoureiros ou consultas aos mortos: o Deus vivo fala diretamente ao Seu povo."
+          }
+        ],
+        "verse": {
+          "id": "dt-18-1-14",
+          "ref": "Deuteronômio 18.1–14",
+          "book": "dt",
+          "chapter": 18,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.18.NVI"
+        },
+        "contextNote": "Moisés prepara a nova geração nas campinas de Moabe para viver a aliança na terra prometida.",
+        "comments": []
+      },
+      {
+        "id": "post-dt18-profeta-semelhante",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Palavra Viva",
+        "ref": "Dt 18.15–22 · ONBV",
+        "badge": "Deuteronômio 18 · Parte 2/2 · Um Profeta Semelhante a Mim",
+        "image": "assets/media/dt_18/dt18_profeta_prometido_post.jpg",
+        "mediaHint": "Moisés falando solenemente diante dos levitas e da nova geração sob raios de luz atravessando nuvens sobre Moabe, transmitindo esperança profética.",
+        "featuredCharacters": [
+          "moises",
+          "eleazar"
+        ],
+        "likes": 1034,
+        "captionParts": [
           {
             "type": "text",
-            "value": " não têm quinhão de terra porque o próprio Senhor é a herança deles — e todo levita que vier servir ao santuário terá porção igual! Jamais imitem adivinhos, feiticeiros ou quem consulta mortos: vocês serão íntegros diante do Senhor! Pois "
+            "value": "O Senhor me prometeu algo que atravessa os séculos: levantarei do meio dos seus irmãos um "
           },
           {
             "type": "term",
             "key": "profetaComoEu",
-            "value": "um profeta do meio de ti, de teus irmãos, como eu, te levantará o Senhor"
+            "value": "profeta semelhante a você"
           },
           {
             "type": "text",
-            "value": ": Ele porá as suas palavras na boca dele, e a Ele vocês ouvirão!"
+            "value": " e porei minhas palavras na boca dele — a Ele vocês deverão ouvir!"
           }
         ],
         "verse": {
-          "id": "dt-18-1-22",
-          "ref": "Deuteronômio 18.1–22",
+          "id": "dt-18-15-22",
+          "ref": "Deuteronômio 18.15–22",
           "book": "dt",
           "chapter": 18,
-          "fromVerse": 1,
+          "fromVerse": 15,
           "toVerse": 22,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.18.NVI"
         },
         "contextNote": "Dt 18.9–22 contrapõe a tentativa pagã de manipular o futuro pela magia à confiança na revelação livre de Deus por meio da palavra profética.",
         "comments": [
           {
-            "characterId": "levitas_arca",
-            "role": "Guardiões do Santuário",
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
             "text": "Nenhuma terra se compara a ouvir que o próprio Senhor é a nossa herança — e que a sua voz profética continuará guiando Israel!",
             "replies": []
           }

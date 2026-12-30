@@ -41,48 +41,139 @@
     "1sm_22": [
       {
         "id": "post-1sm22-caverna-adulao",
-        "type": "image",
+        "type": "carousel",
         "characterId": "davi",
-        "time": "Caverna de Adulão · Sefelá de Judá",
-        "ref": "1 Sm 22.1–23 · ONBV",
-        "badge": "1 Samuel 22 · Adulão · Os Quatrocentos",
-        "image": "assets/media/1sm_22/1sm22_caverna_adulao_post.jpg",
-        "mediaHint": "Davi de pé na entrada de uma caverna rochosa em Adulão, cercado por homens maltrapilhos armados, enquanto um sacerdote fugitivo, Abiatar, chega correndo com um colete sacerdotal.",
+        "time": "Caverna de Adulão · Judá",
+        "ref": "1 Sm 22.1–10 · ONBV",
+        "badge": "1 Samuel 22 · Parte 1/2 · Refúgio dos Aflitos",
+        "image": null,
+        "mediaHint": "Davi barbado de pé na entrada rochosa da caverna de Adulão, cercado por seus familiares e cerca de quatrocentos homens aflitos e armados que se unem a ele.",
         "featuredCharacters": [
           "davi",
-          "saul"
+          "jesse"
         ],
-        "likes": 914,
+        "likes": 819,
         "captionParts": [
           {
             "type": "text",
-            "value": "Quatrocentos homens sem lugar no reino de Saul agora são meus companheiros nesta "
+            "value": "Fugi para a "
           },
           {
             "type": "term",
             "key": "cavernaAdulao",
-            "value": "caverna"
+            "value": "caverna de Adulão"
           },
           {
             "type": "text",
-            "value": ". Hoje Abiatar chegou trazendo a pior notícia: o rei matou oitenta e cinco sacerdotes em Nobe por minha causa. Fique comigo, eu disse a ele. Quem quer a sua vida quer também a minha."
+            "value": ", e minha família inteira desceu até lá — levei meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "jesse",
+            "value": "@jesse.belem"
+          },
+          {
+            "type": "text",
+            "value": " e minha mãe para ficarem seguros em Moabe. Logo se juntaram a mim uns quatrocentos homens endividados, oprimidos e amargurados. Com eles formei minha companhia no deserto."
           }
         ],
         "verse": {
-          "id": "1sm-22-1-23",
-          "ref": "1 Samuel 22.1–23",
+          "id": "1sm-22-1-10",
+          "ref": "1 Samuel 22.1–10",
           "book": "1sm",
           "chapter": 22,
           "fromVerse": 1,
-          "toVerse": 23,
+          "toVerse": 10,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.22.NVI"
         },
-        "contextNote": "Doegue, o edomita, executa os sacerdotes que os soldados israelitas se recusaram a tocar (1 Sm 22.17–18), cumprindo de forma trágica o juízo sobre a casa de Eli (1 Sm 2.31–33).",
+        "contextNote": "A caverna de Adulão tornou-se o berço dos valentes de Davi; a tradição liga os Salmos 57 e 142 a este período.",
         "comments": [
           {
             "characterId": "saul",
             "role": "Rei de Israel",
             "text": "Ninguém de vocês se preocupa comigo! Nem me avisaram que meu próprio filho fez aliança com o filho de Jessé!"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_22/1sm22_caverna_adulao_post.jpg",
+            "label": "1/2 · Quatrocentos aflitos e endividados se reúnem a Davi em Adulão (1 Sm 22.1–5)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_22/1sm22_saul_tamargueira_frame.jpg",
+            "label": "2/2 · Debaixo da tamargueira em Gibeá, Doegue denuncia Nobe a Saul (1 Sm 22.6–10)",
+            "featuredCharacters": [
+              "saul"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm22-abiatar-foge-nobe",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "De Nobe ao Refúgio de Davi",
+        "ref": "1 Sm 22.11–23 · ONBV",
+        "badge": "1 Samuel 22 · Parte 2/2 · Tragédia em Nobe",
+        "image": null,
+        "mediaHint": "O jovem sacerdote Abiatar, único sobrevivente de Nobe com túnica empoeirada e o éfode nos braços, correndo até Davi no bosque de Herete em busca de abrigo.",
+        "featuredCharacters": [
+          "saul",
+          "davi"
+        ],
+        "likes": 708,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Delatado por Doegue, o edomita, "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " mandou massacrar os oitenta e cinco sacerdotes de Nobe. Apenas Abiatar escapou e correu até "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": ". Com o coração partido pela culpa, Davi o acolheu: fique comigo, pois quem busca a sua vida busca a minha — comigo você estará seguro."
+          }
+        ],
+        "verse": {
+          "id": "1sm-22-11-23",
+          "ref": "1 Samuel 22.11–23",
+          "book": "1sm",
+          "chapter": 22,
+          "fromVerse": 11,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.22.NVI"
+        },
+        "contextNote": "Doegue, o edomita, executa os sacerdotes que os soldados israelitas se recusaram a tocar (1 Sm 22.17–18), cumprindo de forma trágica o juízo sobre a casa de Eli (1 Sm 2.31–33).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_22/1sm22_julgamento_aimeleque_frame.jpg",
+            "label": "1/2 · Sacerdote Aimeleque defende a lealdade de Davi diante de Saul (1 Sm 22.11–19)",
+            "featuredCharacters": [
+              "saul"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_22/1sm22_abiatar_foge_nobe_post.jpg",
+            "label": "2/2 · Abiatar escapa levando o éfode e encontra abrigo com Davi (1 Sm 22.20–23)",
+            "featuredCharacters": [
+              "davi"
+            ]
           }
         ]
       }

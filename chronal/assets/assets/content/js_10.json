@@ -19,7 +19,6 @@
       "description": "Cinco reis amorreus atacam Gibeom por ter feito paz com Israel. Josué marcha a noite inteira em socorro deles; o Senhor lança pedras de granizo do céu e detém o sol sobre Gibeom até a vitória completa no sul.",
       "avatars": [
         "josue",
-        "gibeonitas",
         "criacao"
       ],
       "playable": true
@@ -41,59 +40,190 @@
   "postsByEra": {
     "js_10": [
       {
-        "id": "post-js10-sol-parado",
-        "type": "image",
+        "id": "post-js10-marcha-granizo",
+        "type": "carousel",
         "characterId": "josue",
-        "time": "Gibeom e Vale de Aijalom",
-        "ref": "Js 10.1–43 · ONBV",
-        "badge": "Josué 10 · Cinco Reis · O Sol Parado",
-        "image": "assets/media/js_10/js10_sol_parado_post.jpg",
-        "mediaHint": "Josué de pé sobre um rochedo acima de Gibeom com os braços erguidos para o céu dourado enquanto o sol permanece alto sobre o vale de Aijalom e a lua brilha à distância.",
+        "time": "Gilgal → Gibeom · Madrugada",
+        "ref": "Js 10.1–11 · ONBV",
+        "badge": "Josué 10 · Parte 1/4 · Marcha Noturna e Chuva de Pedras",
+        "image": null,
+        "mediaHint": "Cinco reis amorreus cercam Gibeom; Josué marcha a noite inteira e o Senhor envia uma chuva de grandes pedras de granizo do céu sobre o exército inimigo.",
         "featuredCharacters": [
-          "josue",
-          "gibeonitas"
+          "josue"
         ],
-        "likes": 990,
+        "likes": 880,
         "captionParts": [
           {
             "type": "text",
-            "value": "Honramos nossa aliança com os "
+            "value": "Cinco reis amorreus liderados por Adoni-Zedeque de Jerusalém cercaram Gibeom por ter feito paz conosco! Fiel ao pacto, marchei a noite inteira desde Gilgal. Caímos sobre eles de surpresa, e na descida de Bete-Horom o Senhor lançou grandes pedras de granizo do céu!"
+          }
+        ],
+        "verse": {
+          "id": "js-10-1-11",
+          "ref": "Josué 10.1–11",
+          "book": "js",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.10.NVI"
+        },
+        "contextNote": "A fidelidade de Israel ao juramento feito a Gibeom desencadeia a campanha que decide todo o sul de Canaã.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/js_10/js10_cinco_reis_cerco_frame.jpg",
+            "label": "1/2 · Cinco reis amorreus cercam Gibeom e mensageiros pedem socorro (Js 10.1–6)",
+            "featuredCharacters": [
+              "josue"
+            ]
           },
           {
-            "type": "mention",
-            "characterId": "gibeonitas",
-            "value": "@gibeonitas"
-          },
+            "image": "assets/media/js_10/js10_marcha_noite_granizo_post.jpg",
+            "label": "2/2 · Marcha noturna de Josué e chuva de pedras do céu (Js 10.7–11)",
+            "featuredCharacters": [
+              "josue"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-js10-sol-parado",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Vale de Aijalom · Gibeom",
+        "ref": "Js 10.12–15 · ONBV",
+        "badge": "Josué 10 · Parte 2/4 · Sol, Detém-te em Gibeom!",
+        "image": "assets/media/js_10/js10_sol_parado_post.jpg",
+        "mediaHint": "No cume rochoso diante do vale de Aijalom, Josué ergue os braços ao céu ordenando que o sol se detenha sobre Gibeom e a lua sobre Aijalom, enquanto o céu permanece luminoso.",
+        "featuredCharacters": [
+          "josue"
+        ],
+        "likes": 1025,
+        "captionParts": [
           {
             "type": "text",
-            "value": " marchando a noite inteira contra cinco reis! O Senhor pelejou por nós com granizo do céu e, quando clamei “"
+            "value": "Naquele dia memorável, clamei ao Senhor diante de todo Israel: "
           },
           {
             "type": "term",
             "key": "solDetemTe",
-            "value": "Sol, pare sobre Gibeom"
+            "value": "Sol, detenha-se sobre Gibeom"
           },
           {
             "type": "text",
-            "value": "”, o sol se deteve no meio do céu até a vitória total sobre o sul de Canaã!"
+            "value": ", e você, ó lua, sobre o vale de Aijalom! O sol parou no meio do céu por quase um dia inteiro — nunca houve dia como aquele, em que o Senhor ouviu a voz de um homem!"
           }
         ],
         "verse": {
-          "id": "js-10-1-43",
-          "ref": "Josué 10.1–43",
+          "id": "js-10-12-15",
+          "ref": "Josué 10.12–15",
           "book": "js",
           "chapter": 10,
-          "fromVerse": 1,
-          "toVerse": 43,
+          "fromVerse": 12,
+          "toVerse": 15,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.10.NVI"
         },
         "contextNote": "A campanha do sul (Js 10) quebra a coalizão liderada por Adoni-Zedeque de Jerusalém e assegura o controle das cidades estratégicas do sul de Canaã.",
         "comments": [
           {
-            "characterId": "gibeonitas",
-            "role": "Aliados de Israel",
-            "text": "Quando vimos o exército chegar de madrugada subindo de Gilgal e o próprio céu lutar por vocês, entendemos de vez que fizemos a melhor escolha da nossa história!",
+            "characterId": "criacao",
+            "role": "Aliança em Gibeom",
+            "text": "Quando o exército de Josué marchou toda a noite desde Gilgal e o próprio céu lutou por Israel, Gibeom comprovou que fizera a melhor escolha da sua história.",
             "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-js10-caverna-maqueda",
+        "type": "carousel",
+        "characterId": "josue",
+        "time": "Caverna de Maquedá",
+        "ref": "Js 10.16–27 · ONBV",
+        "badge": "Josué 10 · Parte 3/4 · Os Cinco Reis em Maquedá",
+        "image": null,
+        "mediaHint": "Os cinco reis amorreus escondidos na caverna de Maquedá têm a entrada rolada com grandes pedras e depois são trazidos diante dos comandantes de Israel.",
+        "featuredCharacters": [
+          "josue"
+        ],
+        "likes": 790,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os cinco reis fugiram e se esconderam numa caverna em Maquedá. Mandei rolar grandes pedras na boca da caverna até concluir a batalha e depois os trouxe diante dos nossos comandantes: não tenham medo nem desanimem, porque assim fará o Senhor a todos os inimigos que combatermos!"
+          }
+        ],
+        "verse": {
+          "id": "js-10-16-27",
+          "ref": "Josué 10.16–27",
+          "book": "js",
+          "chapter": 10,
+          "fromVerse": 16,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.10.NVI"
+        },
+        "contextNote": "A vitória sobre a coalizão dos cinco reis quebrou definitivamente a resistência organizada no sul de Canaã.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/js_10/js10_caverna_maqueda_frame.jpg",
+            "label": "1/2 · Grandes pedras fecham a entrada da caverna de Maquedá (Js 10.16–21)",
+            "featuredCharacters": [
+              "josue"
+            ]
+          },
+          {
+            "image": "assets/media/js_10/js10_cinco_reis_julgados_frame.jpg",
+            "label": "2/2 · Vitória selada diante dos comandantes de Israel (Js 10.22–27)",
+            "featuredCharacters": [
+              "josue"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-js10-campanha-sul",
+        "type": "carousel",
+        "characterId": "josue",
+        "time": "Maquedá, Laquis, Hebrom e Debir",
+        "ref": "Js 10.28–43 · ONBV",
+        "badge": "Josué 10 · Parte 4/4 · Todo o Sul Conquistado",
+        "image": null,
+        "mediaHint": "Avanço relâmpago de Josué tomando as cidades fortificadas do sul (Laquis, Eglom, Hebrom e Debir) e retornando em paz ao acampamento de Gilgal.",
+        "featuredCharacters": [
+          "josue"
+        ],
+        "likes": 765,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Numa só campanha tomamos Maquedá, Libna, Laquis, Eglom, Hebrom e Debir — das montanhas ao Neguebe! Não foi pela nossa força, mas porque o Senhor, Deus de Israel, lutava por nós. Voltamos então com todo o exército em paz para Gilgal."
+          }
+        ],
+        "verse": {
+          "id": "js-10-28-43",
+          "ref": "Josué 10.28–43",
+          "book": "js",
+          "chapter": 10,
+          "fromVerse": 28,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.10.NVI"
+        },
+        "contextNote": "O relato resume a conquista das fortalezas estratégicas do sul em sequência rápida.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/js_10/js10_cidades_sul_frame.jpg",
+            "label": "1/2 · Queda de Laquis, Hebrom e Debir no sul de Canaã (Js 10.28–39)",
+            "featuredCharacters": [
+              "josue"
+            ]
+          },
+          {
+            "image": "assets/media/js_10/js10_retorno_gilgal_frame.jpg",
+            "label": "2/2 · Retorno vitorioso de todo o exército a Gilgal (Js 10.40–43)",
+            "featuredCharacters": [
+              "josue"
+            ]
           }
         ]
       }

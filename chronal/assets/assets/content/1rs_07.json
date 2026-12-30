@@ -39,22 +39,71 @@
   "postsByEra": {
     "1rs_07": [
       {
-        "id": "post-1rs07-mar-fundido",
-        "type": "image",
+        "id": "post-1rs07-palacio-salomao",
+        "type": "carousel",
         "characterId": "salomao",
-        "time": "Vale do Jordão · Fundição de Bronze",
-        "ref": "1 Rs 7.1–51 · ONBV",
-        "badge": "1 Reis 7 · O Templo · Jaquim e Boaz",
-        "image": "assets/media/1rs_07/1rs07_mar_fundido_post.jpg",
-        "mediaHint": "Artesãos de Tiro despejando bronze derretido em moldes de argila no vale do Jordão, com as colunas Jaquim e Boaz já erguidas na entrada do templo e o grande Mar de bronze sobre doze bois.",
+        "time": "Complexo Real · Jerusalém",
+        "ref": "1 Rs 7.1–12 · ONBV",
+        "badge": "1 Reis 7 · Parte 1/3 · O Palácio da Floresta do Líbano",
+        "image": null,
+        "mediaHint": "No imponente complexo do palácio real de Salomão em Jerusalém, fileiras monumentais de colunas de cedro do Líbano sustentam o teto entalhado do Salão do Trono e o grande pátio de pedras lavradas sob luz dourada.",
         "featuredCharacters": [
-          "salomao"
+          "salomao",
+          "hirao"
         ],
-        "likes": 959,
+        "likes": 790,
         "captionParts": [
           {
             "type": "text",
-            "value": "Na entrada do templo erguemos duas colunas de bronze: "
+            "value": "Durante treze anos ergui também o complexo real em Jerusalém: o Salão da Floresta do Líbano com fileiras de colunas de cedro, o Pórtico das Colunas e o Salão do Trono onde julgo as causas do povo, além do pátio interno de grandes pedras lavradas e vigas de cedro."
+          }
+        ],
+        "verse": {
+          "id": "1rs-07-1-12",
+          "ref": "1 Reis 7.1–12",
+          "book": "1rs",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.7.NVI"
+        },
+        "contextNote": "O palácio de Salomão levou treze anos, quase o dobro do templo (1 Rs 6.38; 7.1), detalhe que o texto registra sem comentário.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_07/1rs07_palacio_salomao_post.jpg",
+            "label": "1/2 · Salão da Floresta do Líbano com colunas de cedro (1 Rs 7.1–6)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_07/1rs07_portico_trono_frame.jpg",
+            "label": "2/2 · Pórtico do Trono e pátio de grandes pedras lavradas (1 Rs 7.7–12)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs07-mar-fundido",
+        "type": "carousel",
+        "characterId": "salomao",
+        "time": "Pátio do Templo · Jerusalém",
+        "ref": "1 Rs 7.13–32 · ONBV",
+        "badge": "1 Reis 7 · Parte 2/3 · Jaquim, Boaz e o Mar de Bronze",
+        "image": null,
+        "mediaHint": "No amplo pátio ensolarado diante do Templo de Salomão, o rei Salomão e artesãos admiram as duas colossais colunas de bronze Jaquim e Boaz no pórtico e o imenso Mar de bronze reluzente sustentado sobre doze bois de bronze voltados aos quatro pontos cardeais.",
+        "featuredCharacters": [
+          "salomao",
+          "hirao"
+        ],
+        "likes": 912,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Trouxe de Tiro o mestre artesão Hirão, cheio de perícia no bronze! Diante do pórtico do Templo ele levantou as duas colunas monumentais, "
           },
           {
             "type": "term",
@@ -63,20 +112,107 @@
           },
           {
             "type": "text",
-            "value": ". No pátio, o Mar fundido, um tanque gigantesco sobre doze bois, três olhando para cada lado. Era tanto bronze que nem se pesou."
+            "value": ", coroadas com lírios e romãs, e fundiu o imenso Mar de bronze sustentado sobre doze bois de bronze — três voltados para cada direção do horizonte."
           }
         ],
         "verse": {
-          "id": "1rs-07-1-51",
-          "ref": "1 Reis 7.1–51",
+          "id": "1rs-07-13-32",
+          "ref": "1 Reis 7.13–32",
           "book": "1rs",
           "chapter": 7,
-          "fromVerse": 1,
+          "fromVerse": 13,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.7.NVI"
+        },
+        "contextNote": "Jaquim ('Ele estabelece') e Boaz ('Nele há força') proclamavam na própria entrada do Templo que a estabilidade do reino vinha de Deus.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_07/1rs07_fundicao_jordao_frame.jpg",
+            "label": "1/3 · Fundição do bronze em moldes de barro no vale do Jordão (1 Rs 7.13–14, 46)"
+          },
+          {
+            "image": "assets/media/1rs_07/1rs07_jaquim_boaz_frame.jpg",
+            "label": "2/3 · Capitéis de lírios e romãs das colunas Jaquim e Boaz (1 Rs 7.15–22)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_07/1rs07_mar_fundido_post.jpg",
+            "label": "3/3 · O grande Mar de bronze sobre doze bois no pátio (1 Rs 7.23–32)",
+            "featuredCharacters": [
+              "salomao",
+              "hirao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs07-utensilios-templo",
+        "type": "carousel",
+        "characterId": "salomao",
+        "time": "Santuário do Templo · Jerusalém",
+        "ref": "1 Rs 7.33–51 · ONBV",
+        "badge": "1 Reis 7 · Parte 3/3 · Bronze e Ouro Consagrados",
+        "image": null,
+        "mediaHint": "No interior luminoso do Lugar Santo do Templo, dez candelabros de ouro puro brilham ao lado da mesa dos pães e do altar de incenso dourado, enquanto sacerdotes organizam os tesouros sagrados deixados por Davi.",
+        "featuredCharacters": [
+          "salomao",
+          "zadoque"
+        ],
+        "likes": 824,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No vale do Jordão fundimos tanto bronze que ninguém pôde pesar! Concluímos as dez pias móveis com rodas entalhadas, o altar de incenso, a mesa dos pães e dez candelabros de ouro puro diante do santuário. Por fim, trouxe toda a prata, o ouro e os objetos consagrados por meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " para os tesouros da Casa do Senhor."
+          }
+        ],
+        "verse": {
+          "id": "1rs-07-33-51",
+          "ref": "1 Reis 7.33–51",
+          "book": "1rs",
+          "chapter": 7,
+          "fromVerse": 33,
           "toVerse": 51,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.7.NVI"
         },
-        "contextNote": "O palácio de Salomão levou treze anos, quase o dobro do templo (1 Rs 6.38; 7.1), detalhe que o texto registra sem comentário.",
-        "comments": []
+        "contextNote": "A profusão de dez candelabros e dez bacias (em vez de um só no tabernáculo) expressava a plenitude da adoração na terra prometida.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_07/1rs07_pias_rodas_bronze_frame.jpg",
+            "label": "1/3 · Dez pias móveis de bronze sobre rodas no pátio (1 Rs 7.33–39)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_07/1rs07_mesa_paes_ouro_frame.jpg",
+            "label": "2/3 · Altar de incenso e mesa dourada dos pães consagrados (1 Rs 7.40–48)",
+            "featuredCharacters": [
+              "salomao",
+              "zadoque"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_07/1rs07_utensilios_templo_post.jpg",
+            "label": "3/3 · Dez candelabros de ouro e tesouros de Davi (1 Rs 7.49–51)",
+            "featuredCharacters": [
+              "salomao",
+              "zadoque"
+            ]
+          }
+        ]
       }
     ]
   },

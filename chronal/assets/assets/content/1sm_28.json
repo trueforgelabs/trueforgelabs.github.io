@@ -56,22 +56,22 @@
     "1sm_28": [
       {
         "id": "post-1sm28-medium-endor",
-        "type": "image",
+        "type": "carousel",
         "characterId": "saul",
-        "time": "En-Dor · Noite antes da Batalha",
-        "ref": "1 Sm 28.1–25 · ONBV",
-        "badge": "1 Samuel 28 · En-Dor · O Silêncio de Deus",
-        "image": "assets/media/1sm_28/1sm28_medium_endor_post.jpg",
-        "mediaHint": "Saul disfarçado com uma capa simples, prostrado no chão de uma casa escura em En-Dor, enquanto uma mulher assustada aponta para uma figura idosa envolta em manto que surge da terra.",
+        "time": "Casa Oculta em En-Dor · Noite",
+        "ref": "1 Sm 28.1–14 · ONBV",
+        "badge": "1 Samuel 28 · Parte 1/2 · Desespero na Noite",
+        "image": null,
+        "mediaHint": "À noite na casa escura de pedra em En-Dor à luz de lamparina, o alto rei Saul disfarçado com capa simples diante da médium espantada ao reconhecer o rei e o vulto de um ancião de manto.",
         "featuredCharacters": [
           "saul",
           "feiticeira_endor"
         ],
-        "likes": 1136,
+        "likes": 768,
         "captionParts": [
           {
             "type": "text",
-            "value": "Pedi à "
+            "value": "O exército filisteu acampou em Suném, meu coração tremeu — e Deus não me respondeu por sonhos, Urim nem profetas. Disfarçado na calada da noite, procurei "
           },
           {
             "type": "mention",
@@ -80,7 +80,7 @@
           },
           {
             "type": "text",
-            "value": " que chamasse Samuel. Quando ela gritou, entendi que era ele. Eu disse: Deus me abandonou e não me responde. "
+            "value": " em En-Dor, quebrando o decreto que eu mesmo fizera. Quando ela viu subir um ancião envolto num manto, soube na hora que era "
           },
           {
             "type": "mention",
@@ -89,7 +89,62 @@
           },
           {
             "type": "text",
-            "value": " respondeu que o Senhor já tinha tirado o reino da minha mão — e que "
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "1sm-28-1-14",
+          "ref": "1 Samuel 28.1–14",
+          "book": "1sm",
+          "chapter": 28,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.28.NVI"
+        },
+        "contextNote": "A lei de Deuteronômio 18.10–12 proibia consultar mortos ou médiuns; a ida a En-Dor marca o fundo espiritual de Saul.",
+        "comments": [
+          {
+            "characterId": "feiticeira_endor",
+            "role": "Médium de En-Dor",
+            "text": "Por que o senhor me enganou? O senhor é Saul! Eu arrisquei a minha vida por obedecê-lo. Pelo menos coma alguma coisa antes de partir."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_28/1sm28_silencio_ceus_frame.jpg",
+            "label": "1/2 · Vendo o acampamento filisteu em Suném, Saul se apavora no silêncio de Deus (1 Sm 28.1–6)",
+            "featuredCharacters": [
+              "saul"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_28/1sm28_medium_endor_post.jpg",
+            "label": "2/2 · Disfarçado na calada da noite, Saul consulta a médium de En-Dor (1 Sm 28.7–14)",
+            "featuredCharacters": [
+              "saul",
+              "feiticeira_endor"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm28-terror-saul-endor",
+        "type": "carousel",
+        "characterId": "saul",
+        "time": "En-Dor · Antes da Madrugada",
+        "ref": "1 Sm 28.15–25 · ONBV",
+        "badge": "1 Samuel 28 · Parte 2/2 · Amanhã Comigo",
+        "image": null,
+        "mediaHint": "Saul abatido e exausto caído no chão de terra da casa em En-Dor após a sentença, enquanto a mulher prepara pães ázimos e carne para reanimá-lo antes da madrugada.",
+        "featuredCharacters": [
+          "saul",
+          "feiticeira_endor"
+        ],
+        "likes": 724,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A palavra que ouvi me derrubou estendido no chão sem forças: o reino já passou a Davi, e "
           },
           {
             "type": "term",
@@ -98,24 +153,46 @@
           },
           {
             "type": "text",
-            "value": " Caí no chão sem forças."
+            "value": ". Eu estava sem comer o dia inteiro; "
+          },
+          {
+            "type": "mention",
+            "characterId": "feiticeira_endor",
+            "value": "@medium.endor"
+          },
+          {
+            "type": "text",
+            "value": " e meus servos insistiram até eu comer um pedaço de carne e pão ázimo antes de sair de volta para a noite."
           }
         ],
         "verse": {
-          "id": "1sm-28-1-25",
-          "ref": "1 Samuel 28.1–25",
+          "id": "1sm-28-15-25",
+          "ref": "1 Samuel 28.15–25",
           "book": "1sm",
           "chapter": 28,
-          "fromVerse": 1,
+          "fromVerse": 15,
           "toVerse": 25,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.28.NVI"
         },
         "contextNote": "A mulher de En-Dor mostra compaixão inesperada: mata um bezerro e assa pão para dar forças ao rei antes da última noite (1 Sm 28.21–25).",
-        "comments": [
+        "comments": [],
+        "slides": [
           {
-            "characterId": "feiticeira_endor",
-            "role": "Médium de En-Dor",
-            "text": "Por que o senhor me enganou? O senhor é Saul! Eu arrisquei a minha vida por obedecê-lo. Pelo menos coma alguma coisa antes de partir."
+            "image": "assets/media/1sm_28/1sm28_terror_saul_endor_post.jpg",
+            "label": "1/2 · Palavra solene de juízo derruba Saul sem forças no chão (1 Sm 28.15–20)",
+            "featuredCharacters": [
+              "saul",
+              "samuel",
+              "feiticeira_endor"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_28/1sm28_ultima_refeicao_saul_frame.jpg",
+            "label": "2/2 · A última refeição na casa de En-Dor antes da noite de Gilboa (1 Sm 28.21–25)",
+            "featuredCharacters": [
+              "saul",
+              "feiticeira_endor"
+            ]
           }
         ]
       }

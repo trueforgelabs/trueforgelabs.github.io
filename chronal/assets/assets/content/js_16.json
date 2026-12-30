@@ -41,58 +41,70 @@
   "postsByEra": {
     "js_16": [
       {
-        "id": "post-js16-heranca-efraim",
+        "id": "post-js16-casa-jose",
         "type": "image",
         "characterId": "criacao",
-        "time": "Montanhas de Efraim · Canaã Central",
-        "ref": "Js 16.1–10 · ONBV",
-        "badge": "Josué 16 · Casa de José · Fronteiras de Efraim",
-        "image": "assets/media/js_16/js16_heranca_efraim_post.jpg",
-        "mediaHint": "Colinas férteis e olivais na região montanhosa central de Efraim, estendendo-se do vale do Jordão em direção ao mar Mediterrâneo sob céu límpido.",
+        "time": "De Jericó a Betel · Terras de José",
+        "ref": "Js 16.1–4 · ONBV",
+        "badge": "Josué 16 · Parte 1/2 · A Herança dos Filhos de José",
+        "image": "assets/media/js_16/js16_casa_jose_post.jpg",
+        "mediaHint": "Colinas verdejantes de oliveiras e terraços subindo das águas de Jericó em direção a Betel e às montanhas centrais destinadas a Efraim e Manassés.",
         "featuredCharacters": [
-          "josue",
-          "eleazar"
+          "josue"
         ],
-        "likes": 1092,
+        "likes": 730,
         "captionParts": [
           {
             "type": "text",
-            "value": "No sorteio conduzido por "
-          },
-          {
-            "type": "mention",
-            "characterId": "josue",
-            "value": "@josue"
-          },
-          {
-            "type": "text",
-            "value": " e "
-          },
-          {
-            "type": "mention",
-            "characterId": "eleazar",
-            "value": "@eleazar.sacerdote"
-          },
-          {
-            "type": "text",
-            "value": ", os "
+            "value": "Depois de Judá, a sorte caiu para a "
           },
           {
             "type": "term",
             "key": "casaDeJose",
-            "value": "descendentes de José"
+            "value": "casa de José"
           },
           {
             "type": "text",
-            "value": " recebem sua herança no coração de Canaã, com as fronteiras de Efraim traçadas de Jericó até o grande mar."
+            "value": " — os descendentes de Manassés e Efraim receberam o coração montanhoso e fértil da terra prometida, subindo de Jericó por Betel até o mar."
           }
         ],
         "verse": {
-          "id": "js-16-1-10",
-          "ref": "Josué 16.1–10",
+          "id": "js-16-1-4",
+          "ref": "Josué 16.1–4",
           "book": "js",
           "chapter": 16,
           "fromVerse": 1,
+          "toVerse": 4,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.16.NVI"
+        },
+        "contextNote": "A dupla porção dos dois filhos de José cumpre a bênção de Jacó em Gn 48.22.",
+        "comments": []
+      },
+      {
+        "id": "post-js16-heranca-efraim",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Montanhas de Efraim e Gezer",
+        "ref": "Js 16.5–10 · ONBV",
+        "badge": "Josué 16 · Parte 2/2 · Território de Efraim",
+        "image": "assets/media/js_16/js16_heranca_efraim_post.jpg",
+        "mediaHint": "Colinas férteis e olivais na região montanhosa central de Efraim, estendendo-se do vale do Jordão em direção ao mar Mediterrâneo sob céu límpido.",
+        "featuredCharacters": [
+          "josue"
+        ],
+        "likes": 748,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "As famílias de Efraim receberam suas fronteiras e cidades centrais nas colinas — mas não expulsaram os cananeus que moravam em Gezer, mantendo-os apenas sob trabalho forçado."
+          }
+        ],
+        "verse": {
+          "id": "js-16-5-10",
+          "ref": "Josué 16.5–10",
+          "book": "js",
+          "chapter": 16,
+          "fromVerse": 5,
           "toVerse": 10,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.16.NVI"
         },

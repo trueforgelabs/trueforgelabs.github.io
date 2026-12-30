@@ -41,33 +41,34 @@
   "postsByEra": {
     "2sm_18": [
       {
-        "id": "post-2sm18-carvalho-absalao",
-        "type": "image",
-        "characterId": "davi",
-        "time": "Porta de Maanaim · Quarto sobre a Porta",
-        "ref": "2 Sm 18.1–33 · ONBV",
-        "badge": "2 Samuel 18 · Maanaim · Quem Me Dera Morrer em Seu Lugar",
-        "image": "assets/media/2sm_18/2sm18_carvalho_absalao_post.jpg",
-        "mediaHint": "Davi subindo as escadas do quarto sobre a porta de Maanaim, com as mãos no rosto, chorando, enquanto um mensageiro etíope permanece parado na entrada.",
+        "id": "post-2sm18-floresta-efraim",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Floresta de Efraim",
+        "ref": "2 Sm 18.1–18 · ONBV",
+        "badge": "2 Samuel 18 · Parte 1/2 · O Carvalho na Floresta",
+        "image": null,
+        "mediaHint": "Entre os galhos baixos e densos de um grande carvalho na floresta de Efraim, o príncipe Absalão fica preso pelos longos cabelos enquanto sua mula escapa abaixo e Joabe se aproxima decidido com seus homens.",
         "featuredCharacters": [
-          "davi",
           "absalao",
-          "joabe"
+          "joabe",
+          "abisai",
+          "davi"
         ],
-        "likes": 766,
+        "likes": 795,
         "captionParts": [
           {
             "type": "text",
-            "value": "Pedi a "
+            "value": "Antes da batalha, "
           },
           {
             "type": "mention",
-            "characterId": "joabe",
-            "value": "@joabe.comandante"
+            "characterId": "davi",
+            "value": "@davi.belem"
           },
           {
             "type": "text",
-            "value": " diante de todos: tratem com brandura o jovem "
+            "value": " suplicou diante de todos que poupassem o jovem "
           },
           {
             "type": "mention",
@@ -76,29 +77,118 @@
           },
           {
             "type": "text",
-            "value": ", por amor de mim. Venceram a batalha na floresta de Efraim — mas meu filho ficou preso pelos cabelos num carvalho, e Joabe cravou três dardos no seu coração. "
+            "value": ". Na mata fechada de Efraim, a mula de Absalão passou sob um grande carvalho e os longos cabelos dele ficaram presos nos galhos. Desobedecendo à ordem do rei, "
           },
           {
-            "type": "term",
-            "key": "meuFilhoAbsalao",
-            "value": "Meu filho Absalão, meu filho, meu filho Absalão!"
+            "type": "mention",
+            "characterId": "joabe",
+            "value": "@joabe.comandante"
+          },
+          {
+            "type": "text",
+            "value": " encerrou a rebelião ali mesmo e tocou a trombeta de cessar-fogo."
           }
         ],
         "verse": {
-          "id": "2sm-18-1-33",
-          "ref": "2 Samuel 18.1–33",
+          "id": "2sm-18-1-18",
+          "ref": "2 Samuel 18.1–18",
           "book": "2sm",
           "chapter": 18,
           "fromVerse": 1,
-          "toVerse": 33,
+          "toVerse": 18,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.18.NVI"
         },
-        "contextNote": "A vitória do exército de Davi virou luto, e os soldados entraram na cidade 'como quem tem vergonha por ter fugido da batalha' (2 Sm 19.2–3).",
+        "contextNote": "A mesma cabeleira de que Absalão tanto se orgulhava (2 Sm 14.26) tornou-se o laço de sua queda.",
         "comments": [
           {
             "characterId": "joabe",
             "role": "Comandante do exército",
             "text": "Eu não ia perder tempo com ele. Enquanto Absalão vivesse, o reino não teria paz."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_18/2sm18_ordem_poupar_frame.jpg",
+            "label": "1/2 · No portão de Maanaim, Davi suplica: poupem o jovem Absalão! (2 Sm 18.1–5)",
+            "featuredCharacters": [
+              "davi",
+              "joabe",
+              "abisai"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_18/2sm18_floresta_efraim_post.jpg",
+            "label": "2/2 · Absalão preso pelos cabelos no carvalho da floresta de Efraim (2 Sm 18.6–18)",
+            "featuredCharacters": [
+              "absalao",
+              "joabe"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm18-carvalho-absalao",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Portão de Maanaim",
+        "ref": "2 Sm 18.19–33 · ONBV",
+        "badge": "2 Samuel 18 · Parte 2/2 · Meu Filho Absalão!",
+        "image": null,
+        "mediaHint": "Na sala alta de pedra sobre o portão de Maanaim ao entardecer, o idoso rei Davi caminha trêmulo cobrindo o rosto em lágrimas amargas ao saber da morte de Absalão pelo mensageiro etíope.",
+        "featuredCharacters": [
+          "davi",
+          "absalao"
+        ],
+        "likes": 932,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Esperei ansioso no portão pelos dois corredores, perguntando só uma coisa: o jovem "
+          },
+          {
+            "type": "mention",
+            "characterId": "absalao",
+            "value": "@absalao.principe"
+          },
+          {
+            "type": "text",
+            "value": " está bem? Quando entendi a resposta do segundo mensageiro, subi tremendo para o quarto acima do portão e chorei: ó "
+          },
+          {
+            "type": "term",
+            "key": "meuFilhoAbsalao",
+            "value": "meu filho Absalão"
+          },
+          {
+            "type": "text",
+            "value": ", quem me dera ter morrido em seu lugar!"
+          }
+        ],
+        "verse": {
+          "id": "2sm-18-19-33",
+          "ref": "2 Samuel 18.19–33",
+          "book": "2sm",
+          "chapter": 18,
+          "fromVerse": 19,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.18.NVI"
+        },
+        "contextNote": "A vitória do exército de Davi virou luto, e os soldados entraram na cidade 'como quem tem vergonha por ter fugido da batalha' (2 Sm 19.2–3).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_18/2sm18_dois_corredores_frame.jpg",
+            "label": "1/2 · Aimaás e o corredor etíope disparam com a notícia para o rei (2 Sm 18.19–27)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_18/2sm18_carvalho_absalao_post.jpg",
+            "label": "2/2 · Pranto amargo sobre o portão: meu filho Absalão! (2 Sm 18.28–33)",
+            "featuredCharacters": [
+              "davi"
+            ]
           }
         ]
       }

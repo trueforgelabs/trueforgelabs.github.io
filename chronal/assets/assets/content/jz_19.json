@@ -54,22 +54,22 @@
   "postsByEra": {
     "jz_19": [
       {
-        "id": "post-jz19-noite-gibea",
-        "type": "image",
+        "id": "post-jz19-jornada-belem",
+        "type": "carousel",
         "characterId": "criacao",
-        "time": "Praça de Gibeá · Território de Benjamim",
-        "ref": "Jz 19.1–30 · ONBV",
-        "badge": "Juízes 19 · Gibeá · O Crime que Abalou Israel",
-        "image": "assets/media/jz_19/jz19_noite_gibea_post.jpg",
-        "mediaHint": "Ilustração sombria e contida: um levita com um jumento parado ao anoitecer numa praça vazia de Gibeá, com portas fechadas ao redor e um único ancião se aproximando com uma lanterna.",
+        "time": "Belém de Judá → Praça de Gibeá",
+        "ref": "Jz 19.1–15 · ONBV",
+        "badge": "Juízes 19 · Parte 1/2 · Jornada até Gibeá",
+        "image": null,
+        "mediaHint": "O levita de Efraim viajando ao entardecer por estradas montanhosas de Judá com sua concubina, seu servo e dois jumentos em direção a Gibeá.",
         "featuredCharacters": [
           "levita_efraim"
         ],
-        "likes": 803,
+        "likes": 692,
         "captionParts": [
           {
             "type": "text",
-            "value": "Naquele tempo "
+            "value": "Naqueles dias em que "
           },
           {
             "type": "term",
@@ -78,7 +78,7 @@
           },
           {
             "type": "text",
-            "value": ". Em Gibeá de Benjamim, homens perversos cercaram a casa que acolheu "
+            "value": ", um "
           },
           {
             "type": "mention",
@@ -87,24 +87,84 @@
           },
           {
             "type": "text",
-            "value": " e sua concubina. Ela foi violentada a noite inteira e caiu morta à porta, com as mãos na soleira. Todo Israel exclamou: nunca se viu nada assim desde que saímos do Egito!"
+            "value": " viajou até Belém de Judá para buscar sua concubina de volta. Recusando passar a noite em Jebus por ser cidade estrangeira, seguiu ao pôr do sol até Gibeá de Benjamim — onde ninguém abriu a porta para acolhê-los na praça."
           }
         ],
         "verse": {
-          "id": "jz-19-1-30",
-          "ref": "Juízes 19.1–30",
+          "id": "jz-19-1-15",
+          "ref": "Juízes 19.1–15",
           "book": "jz",
           "chapter": 19,
           "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.19.NVI"
+        },
+        "contextNote": "O contraste é intencional e doloroso: o viajante evitou uma cidade cananeia esperando hospitalidade fraterna em uma cidade israelita.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_19/jz19_sogro_belem_frame.jpg",
+            "label": "1/2 · Cinco dias de hospitalidade em Belém na casa do sogro (Jz 19.1–9)"
+          },
+          {
+            "image": "assets/media/jz_19/jz19_jornada_belem_post.jpg",
+            "label": "2/2 · Partida ao entardecer evitando Jebus até chegar a Gibeá (Jz 19.10–15)"
+          }
+        ]
+      },
+      {
+        "id": "post-jz19-noite-gibea",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Praça de Gibeá · Benjamim",
+        "ref": "Jz 19.16–30 · ONBV",
+        "badge": "Juízes 19 · Parte 2/2 · A noite sombria em Gibeá",
+        "image": null,
+        "mediaHint": "Entardecer azul silencioso na praça de Gibeá quando um ancião trabalhador acolhe o levita de Efraim e seus acompanhantes.",
+        "featuredCharacters": [
+          "levita_efraim"
+        ],
+        "likes": 740,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Apenas um ancião forasteiro voltando do trabalho no campo acolheu o "
+          },
+          {
+            "type": "mention",
+            "characterId": "levita_efraim",
+            "value": "@levita.efraim"
+          },
+          {
+            "type": "text",
+            "value": " em sua casa. A violência brutal daquela noite em Gibeá — espelho sombrio de Sodoma no coração de Israel — chocou profundamente todas as doze tribos e abalou a consciência da nação inteira."
+          }
+        ],
+        "verse": {
+          "id": "jz-19-16-30",
+          "ref": "Juízes 19.16–30",
+          "book": "jz",
+          "chapter": 19,
+          "fromVerse": 16,
           "toVerse": 30,
           "externalUrl": "https://www.bible.com/pt/bible/129/JDG.19.NVI"
         },
-        "contextNote": "O levita oferece a concubina para se proteger, e o texto mostra sua frieza ao encontrá-la ('Levante-se, vamos embora', v. 28). Jz 19 é um dos 'textos de terror' que expõem a degradação de Israel.",
+        "contextNote": "Jz 19 mostra até onde chega a degradação moral quando uma sociedade abandona a aliança e a justiça.",
         "comments": [
           {
             "characterId": "levita_efraim",
             "role": "Levita das montanhas de Efraim",
             "text": "Cortei o corpo dela em doze partes e enviei a todo o território de Israel. Que cada tribo veja o que Benjamim permitiu e decida o que fazer."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/jz_19/jz19_acolhida_velho_frame.jpg",
+            "label": "1/2 · Um velho trabalhador acolhe os viajantes na praça de Gibeá (Jz 19.16–21)"
+          },
+          {
+            "image": "assets/media/jz_19/jz19_noite_gibea_post.jpg",
+            "label": "2/2 · A noite sombria em Gibeá que chocou todas as doze tribos (Jz 19.22–30)"
           }
         ]
       }

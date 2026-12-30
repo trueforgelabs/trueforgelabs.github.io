@@ -3,9 +3,9 @@
   "terms": {
     "justicaPrimogenito": {
       "word": "reconhecerá o direito do primogênito sem favoritismo",
-      "characterId": "anciaos_israel",
+      "characterId": "criacao",
       "question": "O que une leis tão diferentes como o crime sem autor conhecido, a mulher cativa, o primogênito e o filho rebelde?",
-      "characterAnswer": "Um fio só: frear abusos privados e proteger quem está vulnerável! Um marido não pode deserdar o filho da esposa preterida por capricho; uma mulher cativa tem direito a um mês inteiro de luto pelos pais e jamais pode ser vendida como mercadoria; e nem pais podem punir um filho por conta própria sem levar o caso ao juízo público dos anciãos!",
+      "characterAnswer": "Um único princípio: frear abusos privados e proteger quem está vulnerável. Um pai não podia deserdar o primogênito por capricho, a mulher cativa não podia ser vendida como mercadoria, e nem conflitos familiares podiam ser punidos sem o juízo público dos anciãos.",
       "appNote": "Dt 21.10–21 substitui o poder patriarcal ilimitado do mundo antigo por limites legais claros, tempo de luto respeitado e julgamento comunitário público.",
       "ref": "Dt 21.10–19 · ONBV"
     }
@@ -19,8 +19,6 @@
       "description": "Moisés trata da responsabilidade comunitária diante de um crime sem autor conhecido, da dignidade garantida à mulher cativa, da proteção do filho da esposa menos amada, da autoridade pública dos anciãos e do sepultamento digno no mesmo dia.",
       "avatars": [
         "moises",
-        "anciaos_israel",
-        "levitas_arca",
         "criacao"
       ],
       "playable": true
@@ -30,12 +28,12 @@
     "dt_21": [
       {
         "id": "st-dt21-1",
-        "characterId": "anciaos_israel",
+        "characterId": "criacao",
         "time": "Vale de Águas Correntes · Consciência Comunitária",
         "image": "assets/media/dt_21/dt21_responsabilidade_post.jpg",
         "mediaHint": "Anciãos de uma cidade lavando as mãos sobre um vale de águas correntes na presença dos sacerdotes levitas, orando pelo perdão e pela proteção da vida humana.",
         "ref": "Dt 21.1–23 · ONBV",
-        "caption": "Em Israel ninguém pode dar de ombros quando uma vida se perde no campo! A cidade mais próxima assume responsabilidade moral diante de Deus e ora pela paz da terra."
+        "caption": "Em Israel ninguém podia ignorar uma vida perdida no campo: os anciãos da cidade mais próxima assumiam responsabilidade diante de Deus e oravam pela paz da terra."
       }
     ]
   },
@@ -46,54 +44,74 @@
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Vida & Família",
-        "ref": "Dt 21.1–23 · ONBV",
-        "badge": "Deuteronômio 21 · Responsabilidade & Limites",
+        "ref": "Dt 21.1–14 · ONBV",
+        "badge": "Deuteronômio 21 · Parte 1/2 · Responsabilidade Pela Vida e Dignidade",
         "image": "assets/media/dt_21/dt21_responsabilidade_post.jpg",
         "mediaHint": "Anciãos reunidos com os sacerdotes junto a um ribeiro de águas correntes em oração solene pela sacralidade da vida humana.",
         "featuredCharacters": [
-          "moises",
-          "anciaos_israel",
-          "levitas_arca"
+          "moises"
         ],
         "likes": 768,
         "captionParts": [
           {
             "type": "text",
-            "value": "A vida humana é tão preciosa diante do Senhor que, se alguém for achado morto no campo sem autor conhecido, os "
-          },
-          {
-            "type": "mention",
-            "characterId": "anciaos_israel",
-            "value": "@anciaos.israel"
-          },
+            "value": "Se um desconhecido for achado morto no campo, os anciãos da cidade mais próxima lavam as mãos sobre um ribeiro pedindo perdão por sangue inocente! E até a mulher cativa de guerra tem direito a um mês de luto digno e jamais pode ser vendida como mercadoria."
+          }
+        ],
+        "verse": {
+          "id": "dt-21-1-14",
+          "ref": "Deuteronômio 21.1–14",
+          "book": "dt",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.21.NVI"
+        },
+        "contextNote": "Moisés prepara a nova geração nas campinas de Moabe para viver a aliança na terra prometida.",
+        "comments": []
+      },
+      {
+        "id": "post-dt21-justica-primogenito",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Vida & Família",
+        "ref": "Dt 21.15–23 · ONBV",
+        "badge": "Deuteronômio 21 · Parte 2/2 · Justiça ao Primogênito e Sepultamento no Mesmo Dia",
+        "image": "assets/media/dt_21/dt21_justica_primogenito_post.jpg",
+        "mediaHint": "Um pai israelita reparte sua herança com imparcialidade honrando o direito legal do primogênito independentemente de favoritismos pessoais.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 758,
+        "captionParts": [
           {
             "type": "text",
-            "value": " da cidade mais próxima deverão vir ao vale com os sacerdotes declarar inocência e clamar pelo perdão sobre o povo. Dentro da família, a lei também protege os vulneráveis: a cativa terá um mês de luto e nunca será vendida por prata; o pai "
+            "value": "Um pai não pode favorecer um filho negando a "
           },
           {
             "type": "term",
             "key": "justicaPrimogenito",
-            "value": "reconhecerá o direito do primogênito sem favoritismo"
+            "value": "justiça ao primogênito"
           },
           {
             "type": "text",
-            "value": "; e nenhum condenado ficará exposto durante a noite, mas será sepultado com dignidade no mesmo dia!"
+            "value": " da esposa menos amada! E até o corpo de quem foi executado deve ser sepultado dignamente antes do pôr do sol para não profanar a terra."
           }
         ],
         "verse": {
-          "id": "dt-21-1-23",
-          "ref": "Deuteronômio 21.1–23",
+          "id": "dt-21-15-23",
+          "ref": "Deuteronômio 21.15–23",
           "book": "dt",
           "chapter": 21,
-          "fromVerse": 1,
+          "fromVerse": 15,
           "toVerse": 23,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.21.NVI"
         },
         "contextNote": "A exigência de sepultamento antes do anoitecer em Dt 21.22–23 ressoa séculos depois no sepultamento apressado de Jesus antes do sábado (Jo 19.31; Gl 3.13).",
         "comments": [
           {
-            "characterId": "levitas_arca",
-            "role": "Guardiões do Santuário",
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
             "text": "Cada vida importa diante do Criador — até o desconhecido caído numa estrada vazia tem quem clame por justiça diante de Deus.",
             "replies": []
           }

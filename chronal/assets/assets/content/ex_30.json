@@ -50,12 +50,12 @@
     "ex_30": [
       {
         "id": "post-ex30-incenso-resgate",
-        "type": "image",
+        "type": "carousel",
         "characterId": "arao",
         "time": "Lugar Santo · Oração contínua e igualdade",
         "ref": "Êx 30.1–16 · ONBV",
         "badge": "Êxodo 30 · Parte 1/2 · Altar de Incenso e Resgate",
-        "image": "assets/media/ex_30/ex30_altar_incenso_post.jpg",
+        "image": null,
         "mediaHint": "Arão (aparência canônica) oferecendo incenso perfumado sobre o altar de ouro diante do Véu enquanto a fragrância luminosa sobe em silêncio reverente.",
         "featuredCharacters": [
           "arao",
@@ -96,16 +96,32 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.30.NVI"
         },
         "contextNote": "Repare na beleza social de Êxodo 30.15: ninguém podia comprar status privilegiado diante de Deus pagando mais, e ninguém ficava excluído por ter pouco!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_30/ex30_altar_incenso_post.jpg",
+            "label": "1/2 · Altar de incenso de ouro diante do véu, queimando manhã e tarde (Êx 30.1–10)",
+            "featuredCharacters": [
+              "arao"
+            ]
+          },
+          {
+            "image": "assets/media/ex_30/ex30_meio_siclo_frame.jpg",
+            "label": "2/2 · Meio siclo igual para ricos e pobres: todos têm igual valor (Êx 30.11–16)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          }
+        ]
       },
       {
         "id": "post-ex30-bacia-oleo-incenso",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Átrio e Santuário · Pureza e perfume exclusivo",
         "ref": "Êx 30.17–38 · ONBV",
         "badge": "Êxodo 30 · Parte 2/2 · Bacia, Óleo e Incenso",
-        "image": "assets/media/ex_30/ex30_bacia_oleo_post.jpg",
+        "image": null,
         "mediaHint": "A grande Bacia de Bronze cheia de água límpida entre o altar e a Tenda, acompanhada de frascos de mirra, canela, cálamo, cássia e especiarias finas para o óleo sagrado e o incenso.",
         "featuredCharacters": [
           "moises",
@@ -128,7 +144,24 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.30.NVI"
         },
         "contextNote": "Visão (ouro e cores), audição (sinos do manto), tato (lavagem na bacia) e olfato (óleo perfumado e incenso): a adoração no Tabernáculo envolvia todos os sentidos humanos!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_30/ex30_bacia_oleo_post.jpg",
+            "label": "1/2 · Bacia de bronze entre a tenda e o altar para lavar mãos e pés (Êx 30.17–21)",
+            "featuredCharacters": [
+              "moises",
+              "arao"
+            ]
+          },
+          {
+            "image": "assets/media/ex_30/ex30_especiarias_uncao_frame.jpg",
+            "label": "2/2 · Preparo aromático do óleo sagrado da unção e do incenso puro (Êx 30.22–38)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          }
+        ]
       }
     ]
   },

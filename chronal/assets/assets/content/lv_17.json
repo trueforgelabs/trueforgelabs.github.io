@@ -41,40 +41,71 @@
   "postsByEra": {
     "lv_17": [
       {
-        "id": "post-lv17-altar-unico-sangue",
+        "id": "post-lv17-altar-unico",
         "type": "image",
         "characterId": "moises",
-        "time": "Sinai · O sentido da expiação",
-        "ref": "Lv 17.1–16 · ONBV",
-        "badge": "Levítico 17 · Capítulo completo · Valor da Vida",
-        "image": "assets/media/lv_17/lv17_vida_no_sangue_post.jpg",
-        "mediaHint": "Cena solene à entrada da Tenda do Encontro: Moisés e Arão (aparências canônicas) ensinando ao povo a reverência pela vida e a centralidade do único altar dedicado ao Senhor.",
+        "time": "Pátio do Tabernáculo · Altar Único",
+        "ref": "Lv 17.1–9 · ONBV",
+        "badge": "Levítico 17 · Parte 1/2 · Um Só Altar Para o Deus Único",
+        "image": "assets/media/lv_17/lv17_altar_unico_post.jpg",
+        "mediaHint": "No pátio do Tabernáculo, famílias trazem suas ofertas de paz exclusivamente à entrada da Tenda do Encontro diante de Moisés e Arão, abandonando cultos secretos no campo aberto.",
         "featuredCharacters": [
           "moises",
           "arao"
         ],
-        "likes": 890,
+        "likes": 765,
         "captionParts": [
           {
             "type": "text",
-            "value": "Chamando todo o acampamento a uma vida consagrada, Deus proíbe sacrifícios escondidos no campo aberto para ídolos e reúne toda adoração à entrada da Tenda do Encontro. Então revela a verdade que dá sentido a todo o altar: "
+            "value": "Ninguém deve mais oferecer sacrifícios escondidos no campo a ídolos do deserto: toda oferta pertence somente à entrada da Tenda do Encontro, diante do Deus vivo!"
+          }
+        ],
+        "verse": {
+          "id": "lv-17-1-9",
+          "ref": "Levítico 17.1–9",
+          "book": "lv",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.17.NVI"
+        },
+        "contextNote": "Centralizar o altar protegia Israel do sincretismo pagão nas tendas isoladas.",
+        "comments": []
+      },
+      {
+        "id": "post-lv17-altar-unico-sangue",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Sinai · Valor da Vida",
+        "ref": "Lv 17.10–16 · ONBV",
+        "badge": "Levítico 17 · Parte 2/2 · A Vida Está no Sangue",
+        "image": "assets/media/lv_17/lv17_vida_no_sangue_post.jpg",
+        "mediaHint": "Cena solene à entrada da Tenda do Encontro: Moisés e Arão (aparências canônicas) ensinando ao povo a reverência pela vida e a centralidade do único altar dedicado ao Senhor.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 860,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Por que é proibido comer sangue, tanto ao israelita quanto ao estrangeiro? Porque a "
           },
           {
             "type": "term",
             "key": "vidaEstaNoSangue",
-            "value": "“A vida da carne está no sangue, e eu o dei a vocês sobre o altar”"
+            "value": "vida de toda criatura está no sangue"
           },
           {
             "type": "text",
-            "value": "!"
+            "value": " — e eu o dei sobre o altar para fazer expiação pelas vidas de vocês!"
           }
         ],
         "verse": {
-          "id": "lv-17-1-16",
-          "ref": "Levítico 17.1–16",
+          "id": "lv-17-10-16",
+          "ref": "Levítico 17.10–16",
           "book": "lv",
           "chapter": 17,
-          "fromVerse": 1,
+          "fromVerse": 10,
           "toVerse": 16,
           "externalUrl": "https://www.bible.com/pt/bible/129/LEV.17.NVI"
         },

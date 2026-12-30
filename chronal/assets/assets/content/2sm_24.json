@@ -40,49 +40,122 @@
   "postsByEra": {
     "2sm_24": [
       {
-        "id": "post-2sm24-eira-arauna",
-        "type": "image",
+        "id": "post-2sm24-censo-joabe",
+        "type": "carousel",
         "characterId": "davi",
-        "time": "Eira de Araúna · Monte de Jerusalém",
-        "ref": "2 Sm 24.1–25 · ONBV",
-        "badge": "2 Samuel 24 · Jerusalém · Um Sacrifício que Custa",
-        "image": "assets/media/2sm_24/2sm24_eira_arauna_post.jpg",
-        "mediaHint": "Davi pagando com moedas de prata a Araúna, o jebuseu, numa eira no alto do monte de Jerusalém, com um altar sendo erguido e um anjo de espada embainhando-a no céu.",
+        "time": "Palácio Real de Jerusalém",
+        "ref": "2 Sm 24.1–14 · ONBV",
+        "badge": "2 Samuel 24 · Parte 1/2 · Nas Mãos do Senhor",
+        "image": null,
+        "mediaHint": "No salão de cedro do palácio de Jerusalém, Joabe entrega relutante os rolos do censo ao idoso rei Davi, que logo depois cai de joelhos em arrependimento diante do profeta Gade escolhendo cair nas mãos misericordiosas do Senhor.",
         "featuredCharacters": [
           "davi",
           "joabe"
         ],
-        "likes": 988,
+        "likes": 792,
         "captionParts": [
           {
             "type": "text",
-            "value": "Escolhi cair nas mãos do Senhor, porque a sua misericórdia é grande. A praga parou junto à eira de Araúna. Ele quis me dar tudo de graça, mas respondi: "
+            "value": "Contei os homens de guerra de Dã a Berseba contra o conselho de "
           },
           {
-            "type": "term",
-            "key": "naoDeGraca",
-            "value": "não desejo oferecer ao Senhor, o meu Deus, sacrifício daquilo que não me custou nada"
+            "type": "mention",
+            "characterId": "joabe",
+            "value": "@joabe.comandante"
           },
           {
             "type": "text",
-            "value": " Comprei a eira e os bois por cinquenta peças de prata e ergui ali um altar ao Senhor."
+            "value": ". Assim que recebi o número, minha consciência me acusou: pequei gravemente confiando em números! Quando o profeta Gade me apresentou três castigos, respondi: é melhor cair nas mãos do Senhor, pois a sua misericórdia é imensa."
           }
         ],
         "verse": {
-          "id": "2sm-24-1-25",
-          "ref": "2 Samuel 24.1–25",
+          "id": "2sm-24-1-14",
+          "ref": "2 Samuel 24.1–14",
           "book": "2sm",
           "chapter": 24,
           "fromVerse": 1,
-          "toVerse": 25,
+          "toVerse": 14,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.24.NVI"
         },
-        "contextNote": "2 Samuel termina com um altar no lugar onde será construído o templo, apontando para 1 Reis e para o filho de Davi que edificará a casa do Senhor.",
+        "contextNote": "Confiar na contagem militar em vez da promessa divina fere o princípio de que a segurança de Israel vem do Senhor.",
         "comments": [
           {
             "characterId": "joabe",
             "role": "Comandante do exército",
             "text": "Que o Senhor multiplique o povo cem vezes! Mas por que o rei quer fazer isso?"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_24/2sm24_censo_joabe_post.jpg",
+            "label": "1/2 · Joabe tenta deter Davi mas percorre Israel nove meses (2 Sm 24.1–9)",
+            "featuredCharacters": [
+              "davi",
+              "joabe"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_24/2sm24_escolha_gade_frame.jpg",
+            "label": "2/2 · Profeta Gade apresenta as três opções e Davi confia em Deus (2 Sm 24.10–14)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm24-eira-arauna",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Eira de Araúna · Monte Moriá",
+        "ref": "2 Sm 24.15–25 · ONBV",
+        "badge": "2 Samuel 24 · Parte 2/2 · O Que Me Custa",
+        "image": null,
+        "mediaHint": "Na eira alta de pedra de Araúna no monte Moriá sobre Jerusalém, o idoso rei Davi ergue um altar de pedra bruta oferecendo sacrifício enquanto a praga cessa e o céu se abre em luz serena sobre a cidade.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 954,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando vi o anjo junto à eira de Araúna, clamei ao Senhor: fui eu quem pecou, poupa estas ovelhas! Araúna quis me dar a eira, os bois e a lenha sem cobrar nada, mas eu insisti em pagar o preço justo: "
+          },
+          {
+            "type": "term",
+            "key": "naoDeGraca",
+            "value": "não oferecerei ao Senhor o que não me custa nada"
+          },
+          {
+            "type": "text",
+            "value": ". Ali ergui o altar, e o Senhor ouviu a súplica e deteve a praga!"
+          }
+        ],
+        "verse": {
+          "id": "2sm-24-15-25",
+          "ref": "2 Samuel 24.15–25",
+          "book": "2sm",
+          "chapter": 24,
+          "fromVerse": 15,
+          "toVerse": 25,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.24.NVI"
+        },
+        "contextNote": "2 Samuel termina com um altar no lugar onde será construído o templo, apontando para 1 Reis e para o filho de Davi que edificará a casa do Senhor.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_24/2sm24_anjo_jerusalem_frame.jpg",
+            "label": "1/2 · O anjo detém a mão junto à eira de Araúna sobre Jerusalém (2 Sm 24.15–17)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_24/2sm24_eira_arauna_post.jpg",
+            "label": "2/2 · Davi compra a eira de Araúna, ergue o altar e a praga cessa (2 Sm 24.18–25)",
+            "featuredCharacters": [
+              "davi"
+            ]
           }
         ]
       }

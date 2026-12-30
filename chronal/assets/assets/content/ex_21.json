@@ -49,12 +49,12 @@
     "ex_21": [
       {
         "id": "post-ex21-dignidade-servos",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Sinai · Limites à servidão",
         "ref": "Êx 21.1–11 · ONBV",
         "badge": "Êxodo 21 · Parte 1/3 · Alforria no 7º ano",
-        "image": "assets/media/ex_21/ex21_justica_alianca_post.jpg",
+        "image": null,
         "mediaHint": "Cena comunitária luminosa em Israel: um servo hebreu recebendo liberdade no sétimo ano com dignidade diante dos juízes, enquanto Moisés registra as ordenanças civis da Aliança.",
         "featuredCharacters": [
           "moises"
@@ -85,16 +85,32 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.21.NVI"
         },
         "contextNote": "Diferente da escravidão racial moderna, a servidão hebraica aqui era trabalho contratual temporário para pagar dívidas — e Deus imediatamente impõe prazo máximo de seis anos e proteções rigorosas contra abuso!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_21/ex21_justica_alianca_post.jpg",
+            "label": "1/2 · Liberdade no sétimo ano e proteção legal aos servos hebreus (Êx 21.1–6)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/ex_21/ex21_protecao_mulheres_frame.jpg",
+            "label": "2/2 · Leis de amparo e dignidade garantindo direitos familiares (Êx 21.7–11)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          }
+        ]
       },
       {
         "id": "post-ex21-vida-proporcionalidade",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Sinai · Proteção à vida e justiça",
-        "ref": "Êx 21.12–36 · ONBV",
+        "ref": "Êx 21.12–32 · ONBV",
         "badge": "Êxodo 21 · Parte 2/3 · Freio contra a vingança",
-        "image": "assets/media/ex_21/ex21_tribunal_justica_post.jpg",
+        "image": null,
         "mediaHint": "Anciãos e juízes israelitas sentados à porta do acampamento mediando com equidade uma causa entre vizinhos sob orientação de Moisés.",
         "featuredCharacters": [
           "moises"
@@ -117,15 +133,38 @@
         ],
         "verse": {
           "id": "ex-21-12-36",
-          "ref": "Êxodo 21.12–36",
+          "ref": "Êxodo 21.12–32",
           "book": "ex",
           "chapter": 21,
           "fromVerse": 12,
-          "toVerse": 36,
+          "toVerse": 32,
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.21.NVI"
         },
         "contextNote": "Repare em Êxodo 21.26–27: ferir até um único dente de um servo garantia sua liberdade imediata — algo impensável em qualquer outro código jurídico do antigo Oriente Médio!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_21/ex21_tribunal_justica_post.jpg",
+            "label": "1/3 · Proteção da vida humana e refúgio para mortes acidentais (Êx 21.12–17)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/ex_21/ex21_freio_vinganca_frame.jpg",
+            "label": "2/3 · Justiça proporcional: limite firme contra vinganças desmedidas (Êx 21.18–27)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/ex_21/ex21_responsabilidade_civil_frame.jpg",
+            "label": "3/3 · Responsabilidade civil do dono diante de acidentes evitáveis (Êx 21.28–32)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          }
+        ]
       },
       {
         "id": "post-ex21-etica-comunitaria",
@@ -148,11 +187,11 @@
         ],
         "verse": {
           "id": "ex-21-33-34",
-          "ref": "Êxodo 21.33–34",
+          "ref": "Êxodo 21.33–36",
           "book": "ex",
           "chapter": 21,
           "fromVerse": 33,
-          "toVerse": 34,
+          "toVerse": 36,
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.21.NVI"
         },
         "contextNote": "No próximo capítulo (Êx 22), o Livro da Aliança aprofunda a restituição de bens e traz algumas das leis mais belas da Bíblia em defesa do estrangeiro, da viúva, do órfão e do pobre.",

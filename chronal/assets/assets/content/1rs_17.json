@@ -68,23 +68,87 @@
   "postsByEra": {
     "1rs_17": [
       {
-        "id": "post-1rs17-corvos-sarepta",
-        "type": "image",
+        "id": "post-1rs17-seca-querite",
+        "type": "carousel",
         "characterId": "elias",
-        "time": "Sarepta · Casa da Viúva",
-        "ref": "1 Rs 17.1–24 · ONBV",
-        "badge": "1 Reis 17 · Querite e Sarepta · O Jarro Não Esvaziou",
-        "image": "assets/media/1rs_17/1rs17_corvos_sarepta_post.jpg",
-        "mediaHint": "Elias segurando no colo o filho da viúva de Sarepta na porta do quarto de cima, enquanto a mãe corre de braços abertos; ao lado, um jarro de farinha e uma botija de azeite.",
+        "time": "Samaria e Ribeiro de Querite",
+        "ref": "1 Rs 17.1–7 · ONBV",
+        "badge": "1 Reis 17 · Parte 1/3 · A Seca e os Corvos em Querite",
+        "image": null,
+        "mediaHint": "Elias anuncia a seca diante do rei Acabe em Samaria e depois recebe pão e carne trazidos por corvos junto ao ribeiro de Querite.",
+        "featuredCharacters": [
+          "elias",
+          "acabe"
+        ],
+        "likes": 945,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Entrei na presença de "
+          },
+          {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
+            "type": "text",
+            "value": " e anunciei pelo Senhor vivo a quem sirvo: não cairá orvalho nem chuva nos próximos anos, senão pela minha palavra! O Senhor me escondeu a leste do Jordão, no ribeiro de Querite, onde corvos me traziam pão e carne de manhã e de tarde até o riacho secar."
+          }
+        ],
+        "verse": {
+          "id": "1rs-17-1-7",
+          "ref": "1 Reis 17.1–7",
+          "book": "1rs",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.17.NVI"
+        },
+        "contextNote": "A seca desafia Baal no seu próprio domínio: o deus que supostamente controlava a chuva não consegue mandar uma gota (1 Rs 17.1).",
+        "comments": [
+          {
+            "characterId": "acabe",
+            "role": "Rei de Israel",
+            "text": "Procurei esse profeta em todos os reinos. Ninguém sabe onde ele se esconde."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_17/1rs17_elias_seca_acabe_frame.jpg",
+            "label": "1/2 · Elias anuncia a seca diante de Acabe em Samaria (1 Rs 17.1)",
+            "featuredCharacters": [
+              "elias",
+              "acabe"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_17/1rs17_corvos_querite_post.jpg",
+            "label": "2/2 · Corvos alimentam Elias no ribeiro de Querite (1 Rs 17.2–7)",
+            "featuredCharacters": [
+              "elias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs17-corvos-sarepta",
+        "type": "carousel",
+        "characterId": "elias",
+        "time": "Portão e Casa · Sarepta",
+        "ref": "1 Rs 17.8–16 · ONBV",
+        "badge": "1 Reis 17 · Parte 2/3 · A Farinha e o Azeite de Sarepta",
+        "image": null,
+        "mediaHint": "Elias encontra a viúva catando gravetos no portão de Sarepta e depois abençoa a vasilha de farinha e a botija de azeite que nunca secam.",
         "featuredCharacters": [
           "elias",
           "viuva_sarepta"
         ],
-        "likes": 729,
+        "likes": 968,
         "captionParts": [
           {
             "type": "text",
-            "value": "Pedi um pedaço de pão à "
+            "value": "Quando o ribeiro secou, o Senhor me enviou a Sarepta, na terra de Sidom. No portão da cidade encontrei a "
           },
           {
             "type": "mention",
@@ -93,38 +157,109 @@
           },
           {
             "type": "text",
-            "value": ". Ela disse que só tinha um punhado de farinha e um pouco de azeite para o último pão. Falei: não tenha medo, faça primeiro um pãozinho para mim. O Senhor diz que a "
+            "value": " juntando dois gravetos para preparar a última refeição com seu filho. Pedi que não temesse e confiasse na palavra do Senhor: a "
           },
           {
             "type": "term",
             "key": "farinhaNaoAcabara",
-            "value": "farinha da vasilha não acabará"
+            "value": "farinha da vasilha não acabaria"
           },
           {
             "type": "text",
-            "value": " até o dia em que Ele mandar chuva."
+            "value": " nem o azeite faltaria — e o milagre nos sustentou dia após dia!"
           }
         ],
         "verse": {
-          "id": "1rs-17-1-24",
-          "ref": "1 Reis 17.1–24",
+          "id": "1rs-17-8-16",
+          "ref": "1 Reis 17.8–16",
           "book": "1rs",
           "chapter": 17,
-          "fromVerse": 1,
+          "fromVerse": 8,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.17.NVI"
+        },
+        "contextNote": "Deus escolhe sustentar Elias na própria terra natal de Jezabel (Sidom), provando que Baal não tem domínio nem em seu próprio território.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_17/1rs17_viuva_gravetos_frame.jpg",
+            "label": "1/2 · Encontro com a viúva catando gravetos no portão (1 Rs 17.8–12)",
+            "featuredCharacters": [
+              "elias",
+              "viuva_sarepta"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_17/1rs17_corvos_sarepta_post.jpg",
+            "label": "2/2 · A farinha e o azeite que nunca se esgotam (1 Rs 17.13–16)",
+            "featuredCharacters": [
+              "elias",
+              "viuva_sarepta"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs17-filho-viuva",
+        "type": "carousel",
+        "characterId": "elias",
+        "time": "Quarto Superior · Sarepta",
+        "ref": "1 Rs 17.17–24 · ONBV",
+        "badge": "1 Reis 17 · Parte 3/3 · O Menino Vive!",
+        "image": null,
+        "mediaHint": "Elias clama ao Senhor no quarto superior e desce as escadas entregando o menino vivo nos braços da viúva.",
+        "featuredCharacters": [
+          "elias",
+          "viuva_sarepta"
+        ],
+        "likes": 984,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A doença parou a respiração do filho da "
+          },
+          {
+            "type": "mention",
+            "characterId": "viuva_sarepta",
+            "value": "@viuva.sarepta"
+          },
+          {
+            "type": "text",
+            "value": "! Tomei o menino nos braços, subi com ele ao quarto de cima e clamei três vezes ao Senhor para que a vida voltasse ao corpo dele. O Senhor ouviu minha voz: o menino respirou de novo e desci as escadas entregando-o vivo nos braços da mãe!"
+          }
+        ],
+        "verse": {
+          "id": "1rs-17-17-24",
+          "ref": "1 Reis 17.17–24",
+          "book": "1rs",
+          "chapter": 17,
+          "fromVerse": 17,
           "toVerse": 24,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.17.NVI"
         },
-        "contextNote": "A seca desafia Baal no seu próprio domínio: o deus que supostamente controlava a chuva não consegue mandar uma gota (1 Rs 17.1).",
+        "contextNote": "Esta é a primeira ressurreição registrada na Bíblia, confirmando que o Deus de Israel tem poder sobre a própria morte — mesmo fora das fronteiras de Israel.",
         "comments": [
           {
             "characterId": "viuva_sarepta",
             "role": "Viúva de Sarepta",
             "text": "Agora sei que o senhor é um homem de Deus e que a palavra do Senhor na sua boca é verdade!"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_17/1rs17_oracao_quarto_frame.jpg",
+            "label": "1/2 · Elias clama ao Senhor no quarto superior (1 Rs 17.17–22)",
+            "featuredCharacters": [
+              "elias"
+            ]
           },
           {
-            "characterId": "acabe",
-            "role": "Rei de Israel",
-            "text": "Procurei esse profeta em todos os reinos. Ninguém sabe onde ele se esconde."
+            "image": "assets/media/1rs_17/1rs17_filho_viuva_post.jpg",
+            "label": "2/2 · O menino volta à vida nos braços da mãe (1 Rs 17.23–24)",
+            "featuredCharacters": [
+              "elias",
+              "viuva_sarepta"
+            ]
           }
         ]
       }

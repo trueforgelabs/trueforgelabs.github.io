@@ -74,12 +74,12 @@
     "ex_18": [
       {
         "id": "post-ex18-chegada-jetro-zipora",
-        "type": "image",
+        "type": "carousel",
         "characterId": "jetro",
         "time": "Deserto do Sinai · Reencontro e gratidão",
         "ref": "Êx 18.1–12 · ONBV",
         "badge": "Êxodo 18 · Parte 1/2 · Adoração de um estrangeiro",
-        "image": "assets/media/ex_18/ex18_reencontro_jetro_post.jpg",
+        "image": null,
         "mediaHint": "Reencontro afetuoso à entrada da tenda no Sinai: Moisés inclinando-se e beijando Jetro enquanto abraça Zípora e seus dois filhos Gérson e Eliézer, seguido de refeição comunitária com Arão e os anciãos.",
         "featuredCharacters": [
           "jetro",
@@ -140,16 +140,34 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.18.NVI"
         },
         "contextNote": "Repare na hospitalidade ecumênica da graça: Jetro, um sacerdote estrangeiro de Midiã, torna-se o primeiro a oferecer sacrifícios e partir o pão diante de Deus junto ao Monte Sinai com Arão e os anciãos!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_18/ex18_reencontro_jetro_post.jpg",
+            "label": "1/2 · Reencontro afetuoso de Moisés com Jetro, Zípora e os dois filhos (Êx 18.1–7)",
+            "featuredCharacters": [
+              "moises",
+              "zipora"
+            ]
+          },
+          {
+            "image": "assets/media/ex_18/ex18_sacrificio_jetro_frame.jpg",
+            "label": "2/2 · Jetro bendiz ao Senhor e oferece sacrifício com Arão e anciãos (Êx 18.8–12)",
+            "featuredCharacters": [
+              "moises",
+              "arao"
+            ]
+          }
+        ]
       },
       {
         "id": "post-ex18-conselho-delegacao",
-        "type": "image",
+        "type": "carousel",
         "characterId": "jetro",
         "time": "Acampamento do Sinai · Liderança compartilhada",
         "ref": "Êx 18.13–27 · ONBV",
         "badge": "Diálogo · Parte 2/2 · “O que fazes não é bom”",
-        "image": "assets/media/ex_18/ex18_conselho_jetro_post.jpg",
+        "image": null,
         "mediaHint": "Moisés ouvindo atentamente o conselho sábio de Jetro (aparências canônicas) diante da multidão de israelitas que aguardava atendimento desde a manhã até o cair da tarde.",
         "featuredCharacters": [
           "jetro",
@@ -207,6 +225,22 @@
                 "role": "Humildade para ouvir (Êx 18.24–27)",
                 "text": "Ouvi a voz do meu sogro e fiz exatamente como ele aconselhou! A carga foi repartida, o povo voltou em paz às suas tendas — e Jetro voltou para a sua terra deixando um legado permanente na organização de Israel."
               }
+            ]
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/ex_18/ex18_fila_julgamento_frame.jpg",
+            "label": "1/2 · Moisés julga sozinho uma fila interminável da manhã até a noite (Êx 18.13–16)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/ex_18/ex18_conselho_jetro_post.jpg",
+            "label": "2/2 · Sábio conselho de Jetro: delegar juízes íntegros sobre o povo (Êx 18.17–27)",
+            "featuredCharacters": [
+              "moises"
             ]
           }
         ]

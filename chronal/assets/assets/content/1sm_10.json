@@ -19,8 +19,7 @@
       "description": "Samuel unge Saul em segredo e lhe dá três sinais, que se cumprem: Saul profetiza com um grupo de profetas. Em Mispá, a sorte cai sobre Benjamim, sobre a família de Matri e sobre Saul, que está escondido entre a bagagem. O povo grita: 'Viva o rei!'.",
       "avatars": [
         "saul",
-        "samuel",
-        "anciaos_israel"
+        "samuel"
       ],
       "playable": true
     }
@@ -41,32 +40,87 @@
   "postsByEra": {
     "1sm_10": [
       {
+        "id": "post-1sm10-uncao-saul",
+        "type": "carousel",
+        "characterId": "samuel",
+        "time": "Saída de Ramá · Amanhecer",
+        "ref": "1 Sm 10.1–16 · ONBV",
+        "badge": "1 Samuel 10 · Parte 1/2 · Azeite em Segredo",
+        "image": null,
+        "mediaHint": "Ao amanhecer fora da cidade, o idoso Samuel derramando azeite de um pequeno frasco de barro sobre a cabeça inclinada do alto jovem Saul.",
+        "featuredCharacters": [
+          "samuel",
+          "saul"
+        ],
+        "likes": 790,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao romper da manhã, pedi que o servo fosse adiante e derramei o azeite sobre a cabeça de "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": ": o Senhor o ungiu como líder da sua herança. Cada sinal que lhe anunciei se cumpriu naquele mesmo dia — até o Espírito do Senhor vir sobre ele entre os profetas."
+          }
+        ],
+        "verse": {
+          "id": "1sm-10-1-16",
+          "ref": "1 Samuel 10.1–16",
+          "book": "1sm",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.10.NVI"
+        },
+        "contextNote": "A unção com azeite simbolizava separação e capacitação pelo Espírito para servir como líder sob a autoridade de Deus.",
+        "comments": [
+          {
+            "characterId": "samuel",
+            "role": "Profeta de Israel",
+            "text": "O Espírito do Senhor veio sobre você, Saul. Faça o que a sua mão encontrar para fazer, porque Deus está com você."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_10/1sm10_uncao_saul_post.jpg",
+            "label": "1/2 · Samuel unge Saul em segredo e dá três sinais no caminho (1 Sm 10.1–8)",
+            "featuredCharacters": [
+              "samuel",
+              "saul"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_10/1sm10_saul_profetas_frame.jpg",
+            "label": "2/2 · Novo coração: Saul profetiza entre os profetas com instrumentos (1 Sm 10.9–16)",
+            "featuredCharacters": [
+              "saul"
+            ]
+          }
+        ]
+      },
+      {
         "id": "post-1sm10-viva-o-rei",
-        "type": "image",
+        "type": "carousel",
         "characterId": "saul",
-        "time": "Mispá · Sorteio do Rei",
-        "ref": "1 Sm 10.1–27 · ONBV",
-        "badge": "1 Samuel 10 · Mispá · O Primeiro Rei",
-        "image": "assets/media/1sm_10/1sm10_viva_o_rei_post.jpg",
-        "mediaHint": "Saul sendo puxado de trás de uma pilha de bagagens no acampamento de Mispá, enquanto Samuel o apresenta ao povo e todos erguem os braços gritando.",
+        "time": "Assembleia de Mispá",
+        "ref": "1 Sm 10.17–27 · ONBV",
+        "badge": "1 Samuel 10 · Parte 2/2 · Viva o Rei!",
+        "image": null,
+        "mediaHint": "Em Mispá, Saul sendo conduzido ao meio da multidão e destacando-se dos ombros para cima acima de todo o povo enquanto o idoso Samuel o apresenta.",
         "featuredCharacters": [
           "saul",
           "samuel"
         ],
-        "likes": 1070,
+        "likes": 765,
         "captionParts": [
           {
             "type": "text",
-            "value": "Quando a sorte caiu sobre o meu nome, eu estava escondido no meio da "
-          },
-          {
-            "type": "term",
-            "key": "bagagem",
-            "value": "bagagem"
-          },
-          {
-            "type": "text",
-            "value": ". Me trouxeram para o meio do povo — eu era o mais alto de todos. "
+            "value": "Quando "
           },
           {
             "type": "mention",
@@ -75,29 +129,51 @@
           },
           {
             "type": "text",
-            "value": " perguntou: vocês estão vendo o homem que o Senhor escolheu? E todos gritaram: viva o rei!"
+            "value": " sorteou as tribos diante do Senhor em Mispá e caiu sobre o meu nome, o peso me atingiu de uma vez e eu me escondi atrás da "
+          },
+          {
+            "type": "term",
+            "key": "bagagem",
+            "value": "bagagem"
+          },
+          {
+            "type": "text",
+            "value": ". Me puxaram para o meio do povo — e pela primeira vez ecoou o grito: viva o rei!"
           }
         ],
         "verse": {
-          "id": "1sm-10-1-27",
-          "ref": "1 Samuel 10.1–27",
+          "id": "1sm-10-17-27",
+          "ref": "1 Samuel 10.17–27",
           "book": "1sm",
           "chapter": 10,
-          "fromVerse": 1,
+          "fromVerse": 17,
           "toVerse": 27,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.10.NVI"
         },
         "contextNote": "Samuel escreve 'os direitos e deveres do rei' num rolo e o deposita diante do Senhor (1 Sm 10.25), uma monarquia limitada pela palavra de Deus.",
         "comments": [
           {
-            "characterId": "anciaos_israel",
-            "role": "Povo de Israel",
-            "text": "Viva o rei! Agora temos alguém à nossa frente como as outras nações!"
+            "characterId": "criacao",
+            "role": "Aclamação em Mispá",
+            "text": "Quando Samuel apresentou Saul diante da assembleia, o povo rompeu em gritos de aclamação: 'Viva o rei!'"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_10/1sm10_escondido_bagagens_frame.jpg",
+            "label": "1/2 · Sorteio em Mispá: encontram o alto Saul entre as bagagens (1 Sm 10.17–23)",
+            "featuredCharacters": [
+              "samuel",
+              "saul"
+            ]
           },
           {
-            "characterId": "samuel",
-            "role": "Profeta de Israel",
-            "text": "O Espírito do Senhor veio sobre você, Saul. Faça o que a sua mão encontrar para fazer, porque Deus está com você."
+            "image": "assets/media/1sm_10/1sm10_viva_o_rei_post.jpg",
+            "label": "2/2 · Viva o rei! Samuel escreve as leis do reino no livro (1 Sm 10.24–27)",
+            "featuredCharacters": [
+              "samuel",
+              "saul"
+            ]
           }
         ]
       }

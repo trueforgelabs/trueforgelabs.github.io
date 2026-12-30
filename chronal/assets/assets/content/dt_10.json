@@ -1,19 +1,5 @@
 {
-  "characters": {
-    "levitas_arca": {
-      "id": "levitas_arca",
-      "name": "Levitas da Arca",
-      "handle": "@levitas.arca",
-      "avatar": "assets/characters/levitas_arca/avatar.jpg",
-      "sheetAsset": "assets/characters/levitas_arca/sheet.jpg",
-      "status": "O Senhor é nossa herança",
-      "statusType": "active",
-      "lifecycle": "present",
-      "era": "dt_10",
-      "bio": "Separados da tribo de Levi para carregar a Arca da Aliança, ministrar diante do Senhor, guardar o rolo da Lei e ensinar os caminhos de Deus a todo o povo.",
-      "lineage": "Tribo de Levi · Guardiões do Santuário"
-    }
-  },
+  "characters": {},
   "terms": {
     "quePedeOSenhor": {
       "word": "temer o Senhor, andar nos seus caminhos, amá-lo e amar o estrangeiro",
@@ -33,9 +19,7 @@
       "description": "Deus restaura a aliança com duas novas tábuas guardadas na Arca, separa a tribo de Levi e resume tudo o que pede de Israel: temê-lo, amá-lo, circuncidar o coração e amar o órfão, a viúva e o estrangeiro.",
       "avatars": [
         "moises",
-        "levitas_arca",
         "eleazar",
-        "nova_geracao",
         "criacao"
       ],
       "playable": true
@@ -45,78 +29,97 @@
     "dt_10": [
       {
         "id": "st-dt10-1",
-        "characterId": "levitas_arca",
+        "characterId": "criacao",
         "time": "Campinas de Moabe · Guardiões da Arca",
         "image": "assets/media/dt_10/dt10_arca_coracao_post.jpg",
         "mediaHint": "Levitas vestidos de linho branco carregando reverentemente a Arca da Aliança revestida de ouro sobre varais de madeira de acácia, sob luz suave e poeira dourada.",
         "ref": "Dt 10.1–22 · ONBV",
-        "caption": "Não recebemos lote de terra como as outras tribos — e não trocaríamos nossa porção por nada! O próprio Senhor é a nossa herança enquanto carregamos a Arca e servimos ao povo!"
+        "caption": "A tribo de Levi não recebeu lote de terra como as outras tribos: o próprio Senhor é a sua herança enquanto carregam a Arca e ministram diante do povo."
       }
     ]
   },
   "postsByEra": {
     "dt_10": [
       {
-        "id": "post-dt10-que-pede-senhor",
+        "id": "post-dt10-novas-tabuas-arca",
         "type": "image",
         "characterId": "moises",
-        "time": "Campinas de Moabe · Coração Renovado",
-        "ref": "Dt 10.1–22 · ONBV",
-        "badge": "Deuteronômio 10 · Segundas Tábuas & Compaixão",
+        "time": "Monte Sinai · Novas Tábuas",
+        "ref": "Dt 10.1–11 · ONBV",
+        "badge": "Deuteronômio 10 · Parte 1/2 · As Novas Tábuas Guardadas na Arca",
         "image": "assets/media/dt_10/dt10_arca_coracao_post.jpg",
-        "mediaHint": "As duas tábuas de pedra restauradas repousando diante da Arca da Aliança, enquanto Moisés e os levitas falam sobre justiça ao órfão, à viúva e ao estrangeiro.",
+        "mediaHint": "Moisés guarda as duas novas tábuas dos Dez Mandamentos dentro da arca de madeira de acácia como sinal da aliança restaurada e perdoada.",
         "featuredCharacters": [
-          "moises",
-          "levitas_arca",
-          "eleazar",
-          "nova_geracao"
+          "moises"
         ],
-        "likes": 1012,
+        "likes": 845,
         "captionParts": [
           {
             "type": "text",
-            "value": "O Deus que julgou o pecado também reescreveu as Dez Palavras em duas novas tábuas e as guardou dentro da Arca — entregue aos cuidados dos "
-          },
-          {
-            "type": "mention",
-            "characterId": "levitas_arca",
-            "value": "@levitas.arca"
-          },
+            "value": "Deus nos deu um novo começo: mandei fazer uma arca de madeira de acácia, subi com duas novas tábuas onde o Senhor escreveu novamente os Dez Mandamentos, e as guardei dentro da arca — onde permanecem até hoje como sinal de perdão!"
+          }
+        ],
+        "verse": {
+          "id": "dt-10-1-11",
+          "ref": "Deuteronômio 10.1–11",
+          "book": "dt",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.10.NVI"
+        },
+        "contextNote": "A renovação das tábuas prova que a graça de Deus restaura alianças quebradas.",
+        "comments": []
+      },
+      {
+        "id": "post-dt10-que-pede-senhor",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Coração Circuncidado",
+        "ref": "Dt 10.12–22 · ONBV",
+        "badge": "Deuteronômio 10 · Parte 2/2 · O Que o Senhor Pede de Você?",
+        "image": "assets/media/dt_10/dt10_amor_estrangeiro_orfao_post.jpg",
+        "mediaHint": "Moisés ensina a essência da fé diante de famílias cuidando do órfão, da viúva e do estrangeiro: amar ao Senhor e amar o estrangeiro porque Israel foi estrangeiro no Egito.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 968,
+        "captionParts": [
           {
             "type": "text",
-            "value": "! Agora, Israel, que é que o Senhor pede de ti? Apenas isto: "
+            "value": "Agora, ó Israel, o "
           },
           {
             "type": "term",
             "key": "quePedeOSenhor",
-            "value": "temer o Senhor, andar nos seus caminhos, amá-lo e amar o estrangeiro"
+            "value": "que pede o Senhor"
           },
           {
             "type": "text",
-            "value": ". Os céus e os céus dos céus pertencem a Ele — e ainda assim Ele defende a causa do órfão e da viúva e dá pão e veste ao imigrante! Circuncidem, pois, o coração e não endureçam mais a cerviz!"
+            "value": " de você? Apenas que o tema, ande nos seus caminhos, o ame e o sirva de todo o coração! Ele faz justiça ao órfão e à viúva e ama o estrangeiro dando-lhe pão e roupa — amem também o estrangeiro!"
           }
         ],
         "verse": {
-          "id": "dt-10-1-22",
-          "ref": "Deuteronômio 10.1–22",
+          "id": "dt-10-12-22",
+          "ref": "Deuteronômio 10.12–22",
           "book": "dt",
           "chapter": 10,
-          "fromVerse": 1,
+          "fromVerse": 12,
           "toVerse": 22,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.10.NVI"
         },
         "contextNote": "A 'circuncisão do coração' (Dt 10.16) mostra desde a Torá que o sinal externo da aliança sempre apontou para uma transformação interior de sensibilidade e obediência.",
         "comments": [
           {
-            "characterId": "levitas_arca",
-            "role": "Guardiões do Santuário",
-            "text": "Carregar a Arca com as tábuas restauradas nos lembra todo dia que o Deus que habita no meio de nós é o Deus da segunda chance!",
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
+            "text": "Carregar a Arca com as tábuas restauradas me lembra todos os dias que o Deus que habita no meio de nós é o Deus da segunda chance!",
             "replies": []
           },
           {
-            "characterId": "nova_geracao",
-            "role": "Herdeiros da Promessa",
-            "text": "Amaremos o estrangeiro que chegar às nossas cidades, porque o sangue da nossa memória sabe exatamente o que é ser imigrante numa terra estranha.",
+            "characterId": "calebe",
+            "role": "Fiel de coração inteiro",
+            "text": "Amaremos o estrangeiro que chegar às nossas cidades, porque a nossa memória sabe exatamente o que é ser imigrante numa terra estranha.",
             "replies": []
           }
         ]

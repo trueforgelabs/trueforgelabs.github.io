@@ -41,23 +41,32 @@
   "postsByEra": {
     "js_14": [
       {
-        "id": "post-js14-calebe-hebrom",
+        "id": "post-js14-sorteio-gilgal",
         "type": "image",
-        "characterId": "calebe",
-        "time": "Gilgal · Partilha de Judá",
-        "ref": "Js 14.1–15 · ONBV",
-        "badge": "Josué 14 · Calebe aos 85 Anos · Hebrom",
-        "image": "assets/media/js_14/js14_calebe_hebrom_post.jpg",
-        "mediaHint": "Calebe aos 85 anos, forte e vigoroso, com barba branca e semblante determinado, apontando para as colinas de Hebrom enquanto fala diante de Josué em Gilgal.",
+        "characterId": "criacao",
+        "time": "Gilgal · Josué e Eleazar",
+        "ref": "Js 14.1–5 · ONBV",
+        "badge": "Josué 14 · Parte 1/2 · O Sorteio Diante do Senhor",
+        "image": "assets/media/js_14/js14_sorteio_gilgal_post.jpg",
+        "mediaHint": "Diante da tenda em Gilgal, o sacerdote Eleazar, o idoso Josué e os chefes das doze tribos iniciam o sorteio sagrado das heranças de Canaã sobre mapas de couro.",
         "featuredCharacters": [
-          "calebe",
-          "josue"
+          "josue",
+          "eleazar"
         ],
-        "likes": 1058,
+        "likes": 765,
         "captionParts": [
           {
             "type": "text",
-            "value": "Esperei quarenta e cinco anos por este dia! Hoje me apresentei diante do meu velho amigo "
+            "value": "Em Gilgal, o sacerdote "
+          },
+          {
+            "type": "mention",
+            "characterId": "eleazar",
+            "value": "@eleazar.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": ", "
           },
           {
             "type": "mention",
@@ -66,24 +75,65 @@
           },
           {
             "type": "text",
-            "value": " e pedi: "
+            "value": " e os chefes das famílias de Israel iniciaram o sorteio da herança a oeste do Jordão para as nove tribos e meia, exatamente como o Senhor ordenara a Moisés."
+          }
+        ],
+        "verse": {
+          "id": "js-14-1-5",
+          "ref": "Josué 14.1–5",
+          "book": "js",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.14.NVI"
+        },
+        "contextNote": "O sorteio diante de Deus evitava disputas políticas entre as tribos: cada família recebia sua porção das mãos do Senhor.",
+        "comments": []
+      },
+      {
+        "id": "post-js14-calebe-hebrom",
+        "type": "image",
+        "characterId": "calebe",
+        "time": "Gilgal → Montes de Hebrom",
+        "ref": "Js 14.6–15 · ONBV",
+        "badge": "Josué 14 · Parte 2/2 · Dá-me Este Monte!",
+        "image": "assets/media/js_14/js14_calebe_hebrom_post.jpg",
+        "mediaHint": "Calebe aos 85 anos, forte e vigoroso, com barba branca e semblante determinado, apontando para as colinas de Hebrom enquanto fala diante de Josué em Gilgal.",
+        "featuredCharacters": [
+          "calebe",
+          "josue"
+        ],
+        "likes": 998,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Tenho hoje oitenta e cinco anos, "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": ", e estou tão forte quanto no dia em que Moisés nos enviou como espias há quarenta e cinco anos! Pois agora "
           },
           {
             "type": "term",
             "key": "daMeEsteMonte",
-            "value": "dê-me a região montanhosa"
+            "value": "dá-me este monte"
           },
           {
             "type": "text",
-            "value": " de Hebrom! Aos oitenta e cinco anos continuo forte para a batalha, porque sempre segui o Senhor de todo o coração!"
+            "value": " de Hebrom onde moram os gigantes anaquins! Se o Senhor estiver comigo, eu os expulsarei — e Josué me abençoou entregando Hebrom por herança!"
           }
         ],
         "verse": {
-          "id": "js-14-1-15",
-          "ref": "Josué 14.1–15",
+          "id": "js-14-6-15",
+          "ref": "Josué 14.6–15",
           "book": "js",
           "chapter": 14,
-          "fromVerse": 1,
+          "fromVerse": 6,
           "toVerse": 15,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.14.NVI"
         },

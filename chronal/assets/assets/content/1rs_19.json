@@ -68,33 +68,127 @@
   "postsByEra": {
     "1rs_19": [
       {
-        "id": "post-1rs19-brisa-suave",
+        "id": "post-1rs19-zimbro-anjo",
         "type": "image",
         "characterId": "elias",
-        "time": "Caverna do Horebe",
-        "ref": "1 Rs 19.1–21 · ONBV",
-        "badge": "1 Reis 19 · Horebe · O Senhor na Brisa",
-        "image": "assets/media/1rs_19/1rs19_brisa_suave_post.jpg",
-        "mediaHint": "Elias na entrada de uma caverna no monte Horebe, com o rosto coberto pelo manto, enquanto ao fundo pedras se partem por um vendaval, um terremoto e um fogo que já se apagam.",
+        "time": "Deserto de Berseba · Debaixo do Zimbro",
+        "ref": "1 Rs 19.1–8 · ONBV",
+        "badge": "1 Reis 19 · Parte 1/3 · O Pão do Anjo no Deserto",
+        "image": "assets/media/1rs_19/1rs19_zimbro_anjo_post.jpg",
+        "mediaHint": "No deserto árido de Berseba debaixo de um zimbro solitário, o exausto profeta Elias é tocado com ternura por um anjo luminoso que aponta pão assado sobre pedras quentes e uma botija de água fresca.",
         "featuredCharacters": [
           "elias",
-          "eliseu",
           "jezabel"
         ],
-        "likes": 803,
+        "likes": 962,
         "captionParts": [
           {
             "type": "text",
-            "value": "Um anjo me tocou duas vezes: levante-se e coma. Caminhei quarenta dias até o Horebe. Veio um vento que partia as rochas, um terremoto e um fogo, mas o Senhor não estava neles. Depois, "
+            "value": "Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "jezabel",
+            "value": "@jezabel.sidom"
+          },
+          {
+            "type": "text",
+            "value": " mandou um mensageiro jurando tirar minha vida até o dia seguinte, o medo tomou conta de mim. Caminhei um dia inteiro deserto adentro, deitei exausto debaixo de um zimbro e pedi para morrer. Mas o anjo do Senhor me tocou com cuidado, serviu pão assado sobre pedras e água — e com a força daquela refeição caminhei quarenta dias até o monte Horebe."
+          }
+        ],
+        "verse": {
+          "id": "1rs-19-1-8",
+          "ref": "1 Reis 19.1–8",
+          "book": "1rs",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.19.NVI"
+        },
+        "contextNote": "Deus trata primeiro o esgotamento físico de Elias (descanso e comida) antes de renovar sua missão no monte Horebe (Sinai).",
+        "comments": [
+          {
+            "characterId": "jezabel",
+            "role": "Rainha de Israel",
+            "text": "Que os deuses me castiguem se amanhã a esta hora eu não fizer com você o que você fez com os meus profetas!"
+          }
+        ]
+      },
+      {
+        "id": "post-1rs19-brisa-suave",
+        "type": "carousel",
+        "characterId": "elias",
+        "time": "Caverna do Monte Horebe",
+        "ref": "1 Rs 19.9–14 · ONBV",
+        "badge": "1 Reis 19 · Parte 2/3 · A Brisa Suave em Horebe",
+        "image": null,
+        "mediaHint": "Vento, terremoto e fogo passam pela caverna de Horebe, seguidos pelo sussurro sereno da brisa suave.",
+        "featuredCharacters": [
+          "elias"
+        ],
+        "likes": 995,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na boca da caverna no monte Horebe passou primeiro um vento violento que fendia rochas, depois um terremoto e depois um fogo — mas o Senhor não estava em nenhum deles. Veio então uma "
           },
           {
             "type": "term",
             "key": "brisaSuave",
-            "value": "um som de brisa suave"
+            "value": "brisa suave"
           },
           {
             "type": "text",
-            "value": ". Ouvi: ainda há sete mil que não dobraram os joelhos a Baal. Vá ungir "
+            "value": ". Cobri o rosto com a minha capa e saí à entrada da caverna para ouvir a voz serena que renovou minha missão: o que você faz aqui, Elias?"
+          }
+        ],
+        "verse": {
+          "id": "1rs-19-9-14",
+          "ref": "1 Reis 19.9–14",
+          "book": "1rs",
+          "chapter": 19,
+          "fromVerse": 9,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.19.NVI"
+        },
+        "contextNote": "No mesmo monte onde Deus falara a Moisés em trovões (Êx 19), Ele revela a Elias que sua obra avança também no silêncio e na constância.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_19/1rs19_vento_terremoto_frame.jpg",
+            "label": "1/2 · Vento, terremoto e fogo diante do monte Horebe (1 Rs 19.9–12)",
+            "featuredCharacters": [
+              "elias"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_19/1rs19_brisa_suave_post.jpg",
+            "label": "2/2 · Elias cobre o rosto ouvindo a brisa suave (1 Rs 19.12–14)",
+            "featuredCharacters": [
+              "elias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs19-chamado-eliseu",
+        "type": "image",
+        "characterId": "elias",
+        "time": "Campos de Abel-Meolá · Vale do Jordão",
+        "ref": "1 Rs 19.15–21 · ONBV",
+        "badge": "1 Reis 19 · Parte 3/3 · A Capa Sobre Eliseu",
+        "image": "assets/media/1rs_19/1rs19_chamado_eliseu_post.jpg",
+        "mediaHint": "Nos campos dourados recém-arados de Abel-Meolá com doze juntas de bois trabalhando à distância, o profeta Elias ao passar lança sua icônica capa peluda sobre os ombros do jovem lavrador Eliseu, filho de Safate.",
+        "featuredCharacters": [
+          "elias",
+          "eliseu",
+          "safate"
+        ],
+        "likes": 932,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor me lembrou que não estou sozinho — sete mil joelhos em Israel jamais se dobraram a Baal — e me mandou voltar com novas unções! Nos campos de Abel-Meolá encontrei "
           },
           {
             "type": "mention",
@@ -103,25 +197,29 @@
           },
           {
             "type": "text",
-            "value": "."
+            "value": ", filho de "
+          },
+          {
+            "type": "mention",
+            "characterId": "safate",
+            "value": "@safate.abel"
+          },
+          {
+            "type": "text",
+            "value": ", arando a terra com a décima segunda junta de bois. Passei por ele e lancei minha capa sobre seus ombros: ele deixou o arado, despediu-se dos pais, deu uma festa ao povo e passou a me servir sem olhar para trás!"
           }
         ],
         "verse": {
-          "id": "1rs-19-1-21",
-          "ref": "1 Reis 19.1–21",
+          "id": "1rs-19-15-21",
+          "ref": "1 Reis 19.15–21",
           "book": "1rs",
           "chapter": 19,
-          "fromVerse": 1,
+          "fromVerse": 15,
           "toVerse": 21,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.19.NVI"
         },
         "contextNote": "Elias acha que é o único fiel restante (1 Rs 19.10, 14), mas Deus revela sete mil que não se curvaram a Baal — texto citado por Paulo em Rm 11.2–4.",
         "comments": [
-          {
-            "characterId": "jezabel",
-            "role": "Rainha de Israel",
-            "text": "Que os deuses me castiguem se amanhã a esta hora eu não fizer com você o que você fez com os meus profetas!"
-          },
           {
             "characterId": "eliseu",
             "role": "Filho de Safate",

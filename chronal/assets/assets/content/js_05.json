@@ -19,7 +19,6 @@
       "description": "Em Gilgal, a nova geração é circuncidada, celebra a primeira Páscoa em Canaã e come dos frutos da terra; o maná cessa. Josué encontra o Comandante do exército do Senhor.",
       "avatars": [
         "josue",
-        "nova_geracao",
         "criacao"
       ],
       "playable": true
@@ -41,32 +40,98 @@
   "postsByEra": {
     "js_05": [
       {
+        "id": "post-js05-pascoa-gilgal",
+        "type": "carousel",
+        "characterId": "acsa",
+        "time": "Gilgal · Primeira Colheita em Canaã",
+        "ref": "Js 5.1–12 · ONBV",
+        "badge": "Josué 5 · Parte 1/2 · Fim do Maná e Páscoa em Gilgal",
+        "image": null,
+        "mediaHint": "Famílias de Israel celebrando a Páscoa em Gilgal nas planícies de Jericó, partilhando pães sem fermento e grãos tostados colhidos pela primeira vez em Canaã enquanto Calebe, Acsa e Josué celebram.",
+        "featuredCharacters": [
+          "acsa",
+          "calebe",
+          "josue",
+          "eleazar"
+        ],
+        "likes": 864,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Hoje celebramos nossa primeira Páscoa dentro da Terra Prometida! Depois que "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " renovou a aliança em Gilgal, sentamos em família ao lado de meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "calebe",
+            "value": "@calebe.juda"
+          },
+          {
+            "type": "text",
+            "value": " para comer pães sem fermento e grãos tostados da própria colheita de Canaã. Na manhã seguinte, olhamos o chão do acampamento — pela primeira vez em quarenta anos, o maná não caiu. Chegamos em casa!"
+          }
+        ],
+        "verse": {
+          "id": "js-05-1-12",
+          "ref": "Josué 5.1–12",
+          "book": "js",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.5.NVI"
+        },
+        "contextNote": "O nome 'Gilgal' remete a 'rolar para longe' (o opróbrio do Egito). O fim do maná exatamente no dia seguinte à primeira refeição da colheita de Canaã marca o encerramento definitivo da etapa do deserto.",
+        "comments": [
+          {
+            "characterId": "calebe",
+            "role": "Tribo de Judá",
+            "text": "Quarenta anos esperando para ver minha filha provar o pão desta terra! Cada lágrima do deserto valeu a pena!",
+            "replies": []
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/js_05/js05_circuncisao_gilgal_frame.jpg",
+            "label": "1/2 · Renovação da aliança em Gilgal: o opróbrio do Egito removido (Js 5.1–9)",
+            "featuredCharacters": [
+              "josue"
+            ]
+          },
+          {
+            "image": "assets/media/js_05/js05_pascoa_gilgal_post.jpg",
+            "label": "2/2 · Primeira Páscoa em Canaã e o fim do maná (Js 5.10–12)",
+            "featuredCharacters": [
+              "acsa",
+              "calebe"
+            ]
+          }
+        ]
+      },
+      {
         "id": "post-js05-comandante-senhor",
         "type": "image",
         "characterId": "josue",
         "time": "Gilgal · Diante de Jericó",
-        "ref": "Js 5.1–15 · ONBV",
-        "badge": "Josué 5 · Fim do Maná · O Comandante do Senhor",
+        "ref": "Js 5.13–15 · ONBV",
+        "badge": "Josué 5 · Parte 2/2 · O Comandante do Senhor",
         "image": "assets/media/js_05/js05_comandante_senhor_post.jpg",
         "mediaHint": "Josué ajoelhado descalço no solo poeirento próximo às muralhas de Jericó diante de uma figura majestosa com espada desembainhada brilhando ao entardecer.",
         "featuredCharacters": [
-          "josue",
-          "nova_geracao"
+          "josue"
         ],
         "likes": 905,
         "captionParts": [
           {
             "type": "text",
-            "value": "Em Gilgal renovamos a aliança, celebramos a Páscoa com "
-          },
-          {
-            "type": "mention",
-            "characterId": "nova_geracao",
-            "value": "@filhos.deserto"
-          },
-          {
-            "type": "text",
-            "value": " e provamos o pão da própria terra prometida — o maná cessou hoje! Agora há pouco, diante de Jericó, me prostrei ante o "
+            "value": "Ao anoitecer, perto das muralhas fechadas de Jericó, ergui os olhos e vi um guerreiro de pé diante de mim com a espada desembainhada. Perguntei se era dos nossos ou dos inimigos — e ouvi a resposta que mudou tudo: não era de nenhum partido, mas o "
           },
           {
             "type": "term",
@@ -75,27 +140,20 @@
           },
           {
             "type": "text",
-            "value": ". A direção desta batalha está nas mãos dEle!"
+            "value": "! Tirei as sandálias e me prostrei com o rosto em terra: esta batalha pertence a Ele!"
           }
         ],
         "verse": {
-          "id": "js-05-1-15",
-          "ref": "Josué 5.1–15",
+          "id": "js-05-13-15",
+          "ref": "Josué 5.13–15",
           "book": "js",
           "chapter": 5,
-          "fromVerse": 1,
+          "fromVerse": 13,
           "toVerse": 15,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.5.NVI"
         },
         "contextNote": "O nome 'Gilgal' remete a 'rolar para longe' (o opróbrio do Egito). O fim do maná marca a transição definitiva do deserto para a terra produtiva.",
-        "comments": [
-          {
-            "characterId": "nova_geracao",
-            "role": "Filhos da Promessa",
-            "text": "Nunca vamos esquecer o sabor do primeiro pão colhido em Canaã depois de uma vida inteira comendo maná no deserto!",
-            "replies": []
-          }
-        ]
+        "comments": []
       }
     ]
   },

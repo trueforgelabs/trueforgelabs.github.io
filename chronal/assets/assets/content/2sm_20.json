@@ -40,22 +40,97 @@
   "postsByEra": {
     "2sm_20": [
       {
-        "id": "post-2sm20-revolta-seba",
-        "type": "image",
+        "id": "post-2sm20-perseguicao-seba",
+        "type": "carousel",
         "characterId": "joabe",
-        "time": "Abel-Bete-Maaca · Diante da Muralha",
-        "ref": "2 Sm 20.1–26 · ONBV",
-        "badge": "2 Samuel 20 · Abel · A Mulher Sábia da Muralha",
-        "image": "assets/media/2sm_20/2sm20_revolta_seba_post.jpg",
-        "mediaHint": "Uma mulher sábia falando do alto da muralha de Abel-Bete-Maaca com Joabe lá embaixo, ao lado de uma rampa de cerco, com soldados prontos para derrubar o muro.",
+        "time": "Estrada de Gibeom",
+        "ref": "2 Sm 20.1–13 · ONBV",
+        "badge": "2 Samuel 20 · Parte 1/2 · Nova Rebelião no Norte",
+        "image": null,
+        "mediaHint": "Na estrada empoeirada junto à grande pedra de Gibeom, Joabe e Abisai à frente dos valentes de Davi avançando rápido em perseguição ao rebelde Seba que tocou a trombeta contra o rei.",
         "featuredCharacters": [
-          "joabe"
+          "joabe",
+          "abisai",
+          "davi"
         ],
-        "likes": 840,
+        "likes": 705,
         "captionParts": [
           {
             "type": "text",
-            "value": "Encontrei Amasa no caminho, segurei sua barba como para beijá-lo — e resolvi o problema da liderança do exército. Cercamos Seba em Abel-Bete-Maaca. Uma "
+            "value": "Mal "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " voltou ao palácio, Seba de Benjamim tocou a trombeta dividindo Israel de novo! O rei chamou "
+          },
+          {
+            "type": "mention",
+            "characterId": "abisai",
+            "value": "@abisai.valente"
+          },
+          {
+            "type": "text",
+            "value": " para persegui-lo antes que tomasse cidades muradas. Em Gibeom retomei o comando absoluto das tropas e marchamos sem parar rumo ao norte."
+          }
+        ],
+        "verse": {
+          "id": "2sm-20-1-13",
+          "ref": "2 Samuel 20.1–13",
+          "book": "2sm",
+          "chapter": 20,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.20.NVI"
+        },
+        "contextNote": "A tensão tribal entre Judá e as tribos do norte já prenuncia a futura divisão do reino após Salomão.",
+        "comments": [
+          {
+            "characterId": "davi",
+            "role": "Rei de Israel",
+            "text": "Seba nos fará mais mal do que Absalão. Persigam-no antes que ele escape para cidades fortificadas."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_20/2sm20_trombeta_seba_frame.jpg",
+            "label": "1/2 · Seba toca a trombeta da revolta levando tribos do norte (2 Sm 20.1–3)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_20/2sm20_perseguicao_seba_post.jpg",
+            "label": "2/2 · Perseguição rápida e morte traiçoeira de Amasa em Gibeom (2 Sm 20.4–13)",
+            "featuredCharacters": [
+              "joabe",
+              "abisai"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm20-revolta-seba",
+        "type": "carousel",
+        "characterId": "joabe",
+        "time": "Muralhas de Abel-Bete-Maaca",
+        "ref": "2 Sm 20.14–26 · ONBV",
+        "badge": "2 Samuel 20 · Parte 2/2 · A Mulher Sábia na Muralha",
+        "image": null,
+        "mediaHint": "Diante da alta muralha de pedra cercada de Abel-Bete-Maaca, uma mulher israelita sábia e serena conversa do alto da ameia com o comandante Joabe lá embaixo, negociando a paz para salvar a cidade inteira.",
+        "featuredCharacters": [
+          "joabe",
+          "davi"
+        ],
+        "likes": 828,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Cercamos Abel-Bete-Maaca levantando rampa de assalto contra a muralha. Então uma "
           },
           {
             "type": "term",
@@ -64,24 +139,34 @@
           },
           {
             "type": "text",
-            "value": " gritou do muro: por que você quer destruir uma cidade que é mãe em Israel? Combinamos: me entreguem Seba, e eu vou embora."
+            "value": " gritou lá de cima: por que destruir uma cidade pacífica e antiga em Israel? Respondi que só queríamos o rebelde Seba. Com sabedoria, ela convenceu toda a cidade, encerrou a revolta sem destruir um só lar — e toquei a trombeta de volta para Jerusalém!"
           }
         ],
         "verse": {
-          "id": "2sm-20-1-26",
-          "ref": "2 Samuel 20.1–26",
+          "id": "2sm-20-14-26",
+          "ref": "2 Samuel 20.14–26",
           "book": "2sm",
           "chapter": 20,
-          "fromVerse": 1,
+          "fromVerse": 14,
           "toVerse": 26,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.20.NVI"
         },
         "contextNote": "O grito de Seba, 'cada um para a sua tenda, ó Israel!' (2 Sm 20.1), será repetido na divisão do reino após Salomão (1 Rs 12.16).",
-        "comments": [
+        "comments": [],
+        "slides": [
           {
-            "characterId": "davi",
-            "role": "Rei de Israel",
-            "text": "Seba nos fará mais mal do que Absalão. Persigam-no antes que ele escape para cidades fortificadas."
+            "image": "assets/media/2sm_20/2sm20_cerco_abel_frame.jpg",
+            "label": "1/2 · Exército de Joabe levanta rampa de cerco contra Abel (2 Sm 20.14–15)",
+            "featuredCharacters": [
+              "joabe"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_20/2sm20_revolta_seba_post.jpg",
+            "label": "2/2 · A mulher sábia negocia do alto do muro e salva a cidade (2 Sm 20.16–26)",
+            "featuredCharacters": [
+              "joabe"
+            ]
           }
         ]
       }

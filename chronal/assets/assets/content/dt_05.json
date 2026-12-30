@@ -1,25 +1,11 @@
 {
-  "characters": {
-    "nova_geracao": {
-      "id": "nova_geracao",
-      "name": "Nova Geração de Israel",
-      "handle": "@filhos.deserto",
-      "avatar": "assets/characters/nova_geracao/avatar.jpg",
-      "sheetAsset": "assets/characters/nova_geracao/sheet.jpg",
-      "status": "Prontos para atravessar o Jordão",
-      "statusType": "active",
-      "lifecycle": "present",
-      "era": "dt_05",
-      "bio": "Filhos e filhas que cresceram sob a coluna de nuvem e o maná do deserto — agora reunidos nas campinas de Moabe para ouvir a despedida de Moisés e entrar na Terra Prometida.",
-      "lineage": "Herdeiros da Promessa · Doze Tribos"
-    }
-  },
+  "characters": {},
   "terms": {
     "conoscoHoje": {
       "word": "conosco, todos os que estamos hoje aqui vivos",
-      "characterId": "nova_geracao",
-      "question": "Muitos de vocês eram crianças ou nem tinham nascido no Sinai — o que sentiram ao ouvir Moisés dizer que a aliança é com vocês hoje?",
-      "characterAnswer": "Foi como se a história deixasse de ser só uma memória dos nossos avós e se tornasse a nossa própria decisão! A aliança não é um documento antigo guardado num baú: cada geração precisa ouvir a voz do Senhor de novo e responder sim com o próprio coração!",
+      "characterId": "criacao",
+      "question": "Muitos naquela geração eram crianças ou nem tinham nascido no Sinai — por que Moisés disse que a aliança era com eles hoje?",
+      "characterAnswer": "Porque a aliança nunca foi um documento antigo trancado no passado: cada nova geração precisa ouvir a voz do Senhor de novo e responder com o próprio coração, tornando viva a promessa no seu tempo.",
       "appNote": "Note a diferença intencional no 4º mandamento em Dt 5.15 comparado a Êx 20.11: além de celebrar a Criação, o sábado em Deuteronômio celebra a libertação da escravidão no Egito, garantindo descanso a servos, estrangeiros e animais.",
       "ref": "Dt 5.2–15 · ONBV"
     }
@@ -33,9 +19,7 @@
       "description": "Moisés inaugura o segundo discurso reafirmando que a aliança do Sinai é viva hoje para a nova geração, proclama novamente os Dez Mandamentos — ligando o sábado à libertação do Egito — e recorda seu papel de mediador.",
       "avatars": [
         "moises",
-        "nova_geracao",
         "eleazar",
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -45,12 +29,12 @@
     "dt_05": [
       {
         "id": "st-dt05-1",
-        "characterId": "nova_geracao",
+        "characterId": "criacao",
         "time": "Campinas de Moabe · Aliança Viva Hoje",
         "image": "assets/media/dt_05/dt05_dez_mandamentos_post.jpg",
         "mediaHint": "Jovens pais, mães e filhos da nova geração de Israel ouvindo emocionados Moisés proclamar os Dez Mandamentos nas campinas de Moabe sob céu luminoso.",
         "ref": "Dt 5.1–33 · ONBV",
-        "caption": "Quando Moisés olhou nos nossos olhos e disse: 'Não foi só com nossos pais — é conosco, todos os que estamos hoje aqui vivos!', percebemos que o Sinai está acontecendo dentro do nosso coração agora!"
+        "caption": "Moisés olhou nos olhos da nova geração e declarou: 'Não foi só com os nossos pais — o Senhor fez esta aliança conosco, todos os que estamos hoje aqui vivos!'"
       }
     ]
   },
@@ -67,9 +51,7 @@
         "mediaHint": "Moisés diante da assembleia vibrante da nova geração de Israel erguendo as mãos ao proclamar os Dez Mandamentos sob luz solar clara nas campinas de Moabe.",
         "featuredCharacters": [
           "moises",
-          "nova_geracao",
-          "eleazar",
-          "anciaos_israel"
+          "eleazar"
         ],
         "likes": 1024,
         "captionParts": [
@@ -99,9 +81,9 @@
         "contextNote": "O Decálogo em Dt 5 fundamenta o descanso semanal na memória social da libertação: quem foi liberto da opressão não pode reproduzir opressão sobre servos ou estrangeiros.",
         "comments": [
           {
-            "characterId": "nova_geracao",
-            "role": "Herdeiros da Promessa",
-            "text": "Essa parte sobre o sábado mexeu demais conosco: descansar não é só parar de trabalhar — é lembrar que ninguém mais é escravo no meio do nosso povo!",
+            "characterId": "josue",
+            "role": "Auxiliar fiel de Moisés",
+            "text": "Essa lembrança do sábado mexe fundo comigo: descansar não é só parar de trabalhar — é recordar que ninguém mais é escravo no meio do nosso povo!",
             "replies": []
           }
         ]
@@ -109,22 +91,20 @@
       {
         "id": "post-dt05-coracao-sempre",
         "type": "image",
-        "characterId": "nova_geracao",
+        "characterId": "criacao",
         "time": "Campinas de Moabe · Eco do Sinai",
         "ref": "Dt 5.1–33 · ONBV",
         "badge": "Deuteronômio 5 · Parte 2/2 · O Desejo de Deus",
         "image": "assets/media/dt_05/dt05_mediador_fogo_post.jpg",
         "mediaHint": "Famílias da nova geração conversando em torno de Moisés ao fim da tarde, relembrando a montanha envolta em nuvem e fogo onde Deus expressou o anseio de que o coração deles permanecesse fiel.",
         "featuredCharacters": [
-          "nova_geracao",
-          "moises",
-          "anciaos_israel"
+          "moises"
         ],
         "likes": 884,
         "captionParts": [
           {
             "type": "text",
-            "value": "Ouvir "
+            "value": "A nova geração ouviu emocionada "
           },
           {
             "type": "mention",
@@ -133,7 +113,7 @@
           },
           {
             "type": "text",
-            "value": " contar o que o Senhor lhe disse em segredo no monte nos emocionou profundamente: 'Quem dera tivessem sempre este coração para me temer e guardar meus mandamentos, para que tudo vá bem com eles e com seus filhos para sempre!' Não é peso — é o desejo de um Pai pelo nosso bem!"
+            "value": " recordar o que o Senhor declarou no monte: 'Quem dera tivessem sempre este coração para me temer e guardar meus mandamentos, para que tudo vá bem com eles e com seus filhos para sempre!' Não era um peso, mas o desejo de um Pai pelo bem do seu povo."
           }
         ],
         "verse": {

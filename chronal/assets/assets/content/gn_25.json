@@ -129,12 +129,12 @@
     "gn_25": [
       {
         "id": "post-gn25-morte-abraao",
-        "type": "image",
+        "type": "carousel",
         "characterId": "isaque",
         "time": "Hebrom · 175 anos de fé",
         "ref": "Gn 25.1–18 · ONBV",
         "badge": "Gênesis 25 · Parte 1/3 · Legado de Abraão",
-        "image": "assets/media/gn_25/gn25_adeus_abraao_post.jpg",
+        "image": null,
         "mediaHint": "Cena solene em Macpela sob o céu dourado de Hebrom: Isaque e Ismael (aparências canônicas) de pé lado a lado prestando tributo silencioso no sepultamento de Abraão.",
         "featuredCharacters": [
           "abraao",
@@ -192,16 +192,34 @@
             "text": "Mesmo seguindo caminhos distantes no deserto, jamais esqueci o pai que me colocou diante de Deus. Descanse em paz, meu pai.",
             "replies": []
           }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/gn_25/gn25_legado_filhos_frame.jpg",
+            "label": "1/2 · Abraão reparte presentes aos filhos e deixa sua herança a Isaque (Gn 25.1–6)",
+            "featuredCharacters": [
+              "abraao",
+              "isaque"
+            ]
+          },
+          {
+            "image": "assets/media/gn_25/gn25_adeus_abraao_post.jpg",
+            "label": "2/2 · Isaque e Ismael se reúnem para sepultar Abraão em Macpela (Gn 25.7–18)",
+            "featuredCharacters": [
+              "isaque",
+              "ismael"
+            ]
+          }
         ]
       },
       {
         "id": "post-gn25-nascimento-gemeos",
-        "type": "image",
+        "type": "carousel",
         "characterId": "rebeca",
         "time": "Neguebe · Oração de vinte anos",
         "ref": "Gn 25.19–28 · ONBV",
         "badge": "Gênesis 25 · Parte 2/3 · Esaú e Jacó",
-        "image": "assets/media/gn_25/gn25_gemeos_nascimento_post.jpg",
+        "image": null,
         "mediaHint": "Interior luminoso da tenda: Rebeca (aparência canônica) embalando os bebês gêmeos Esaú e Jacó ao lado de Isaque (aparência canônica), enquanto a luz entra suave pela abertura da tenda.",
         "featuredCharacters": [
           "rebeca",
@@ -262,7 +280,27 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/GEN.25.NVI"
         },
         "contextNote": "O versículo 28 planta a semente de todo o drama familiar dos capítulos 27–33: Isaque preferia Esaú, Rebeca preferia Jacó. Em Gênesis, favoritismo parental sempre cobra um preço alto.",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/gn_25/gn25_oracao_rebeca_frame.jpg",
+            "label": "1/2 · Isaque ora por Rebeca e Deus revela duas nações em seu ventre (Gn 25.19–23)",
+            "featuredCharacters": [
+              "isaque",
+              "rebeca"
+            ]
+          },
+          {
+            "image": "assets/media/gn_25/gn25_gemeos_nascimento_post.jpg",
+            "label": "2/2 · Nascem Esaú e Jacó — o caçador dos campos e o homem das tendas (Gn 25.24–28)",
+            "featuredCharacters": [
+              "isaque",
+              "rebeca",
+              "esau",
+              "jaco"
+            ]
+          }
+        ]
       },
       {
         "id": "post-gn25-prato-lentilhas",

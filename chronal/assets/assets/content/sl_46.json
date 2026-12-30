@@ -3,9 +3,9 @@
   "terms": {
     "salmo46": {
       "word": "Deus é o nosso refúgio e fortaleza",
-      "characterId": "coraitas",
-      "question": "Como ficar quieto no meio do caos?",
-      "characterAnswer": "Parando de lutar sozinho. Nós olhamos para a terra tremendo e para as nações em guerra, e então ouvimos a voz dele: eu sou Deus. Isso basta para aquietar o coração.",
+      "characterId": "criacao",
+      "question": "Como ficar quieto no meio do caos descrito no salmo?",
+      "characterAnswer": "Parando de lutar apoiado apenas na força humana. Diante da terra tremendo e das nações em guerra, a voz de Deus lembrando quem Ele é basta para aquietar o coração.",
       "appNote": "Martinho Lutero se inspirou no Sl 46 para compor o hino 'Castelo Forte'. Jerusalém não tinha rio; o rio de Deus (46.4) lembra o rio do Éden e o de Ez 47.",
       "ref": "Sl 46 · ONBV"
     }
@@ -17,9 +17,7 @@
       "ref": "Sl 46.1–11",
       "state": "playable",
       "description": "Mesmo que a terra trema e os montes caiam no mar, o povo não teme: Deus é refúgio e força. Um rio alegra a cidade de Deus. As nações se agitam, mas ele fala e a terra se derrete. Ele faz cessar as guerras e diz: aquietem-se e saibam que eu sou Deus.",
-      "avatars": [
-        "coraitas"
-      ],
+      "avatars": [],
       "playable": true
     }
   ],
@@ -27,12 +25,12 @@
     "sl_46": [
       {
         "id": "st-sl46-1",
-        "characterId": "coraitas",
+        "characterId": "criacao",
         "time": "Cidade Cercada",
         "image": "assets/media/sl_46/sl46_salmo_46_post.jpg",
         "mediaHint": "A cidade de Jerusalém firme no alto do monte, com um rio tranquilo correndo por ela, enquanto ao redor montanhas desabam no mar revolto.",
         "ref": "Sl 46.1–11 · ONBV",
-        "caption": "Nós não temeremos, ainda que a terra trema e os montes caiam no mar."
+        "caption": "Mesmo que a terra trema e os montes caiam no mar, Deus permanece como refúgio e fortaleza do seu povo."
       }
     ]
   },
@@ -41,17 +39,19 @@
       {
         "id": "post-sl46-salmo-46",
         "type": "image",
-        "characterId": "coraitas",
+        "characterId": "criacao",
         "time": "Cidade Cercada",
         "ref": "Sl 46.1–11 · ONBV",
         "badge": "Salmos 46 · Salmo dos Coraítas · Fortaleza",
         "image": "assets/media/sl_46/sl46_salmo_46_post.jpg",
         "mediaHint": "A cidade de Jerusalém firme no alto do monte, com um rio tranquilo correndo por ela, enquanto ao redor montanhas desabam no mar revolto.",
-        "featuredCharacters": [
-          "coraitas"
-        ],
+        "featuredCharacters": [],
         "likes": 1202,
         "captionParts": [
+          {
+            "type": "text",
+            "value": "Diante de reinos em tumulto e montes abalados, o cântico dos filhos de Corá celebra a paz da cidade de Deus: “"
+          },
           {
             "type": "term",
             "key": "salmo46",
@@ -59,7 +59,7 @@
           },
           {
             "type": "text",
-            "value": ", ajuda sempre presente na angústia. Há um rio que alegra a cidade de Deus. Ele quebra o arco e despedaça a lança. E nos diz: fiquem quietos e saibam que eu sou Deus!"
+            "value": ".” Ele despedaça as armas de guerra e ordena: “Fiquem quietos e saibam que eu sou Deus!”"
           }
         ],
         "verse": {
@@ -83,13 +83,13 @@
       "seriesTitle": "Salmos · Segundo Livro",
       "nextLabel": "Ir para Sl 47",
       "nextReelId": "reel-sl47-1",
-      "characterId": "coraitas",
+      "characterId": "criacao",
       "videoAsset": "assets/media/sl_46/videos/sl46_salmo_46_reel.mp4",
       "posterAsset": "assets/media/sl_46/sl46_salmo_46_post.jpg",
       "mediaHint": "A cidade de Jerusalém firme no alto do monte, com um rio tranquilo correndo por ela, enquanto ao redor montanhas desabam no mar revolto.",
       "durationLabel": "0:36",
       "likes": 776,
-      "caption": "Deus é o nosso refúgio. Mesmo que a terra trema, nós não temeremos.",
+      "caption": "Deus é refúgio e fortaleza: mesmo que a terra trema, o seu povo não precisa temer.",
       "subtitle": "“Deus é o nosso refúgio e fortaleza” — Sl 46.1",
       "ref": "Sl 46.1–11 · ONBV",
       "comments": []

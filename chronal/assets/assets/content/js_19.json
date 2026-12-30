@@ -20,7 +20,6 @@
       "avatars": [
         "josue",
         "eleazar",
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -42,68 +41,81 @@
   "postsByEra": {
     "js_19": [
       {
+        "id": "post-js19-seis-tribos",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Silo → Do Neguebe à Galileia",
+        "ref": "Js 19.1–48 · ONBV",
+        "badge": "Josué 19 · Parte 1/2 · Simeão, Zebulom, Issacar, Aser, Naftali e Dã",
+        "image": "assets/media/js_19/js19_seis_tribos_post.jpg",
+        "mediaHint": "Diante da tenda em Siló, os chefes das seis tribos restantes recebem seus rolos de herança sob o olhar de Josué e Eleazar, completando o mapa de todas as doze tribos.",
+        "featuredCharacters": [
+          "josue",
+          "eleazar"
+        ],
+        "likes": 755,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Uma a uma em Siló, as seis tribos restantes receberam suas terras: Simeão no sul dentro de Judá; Zebulom, Issacar, Aser e Naftali nas férteis terras do norte e da Galileia; e Dã, que depois buscou território ainda mais ao norte em Lesém."
+          }
+        ],
+        "verse": {
+          "id": "js-19-1-48",
+          "ref": "Josué 19.1–48",
+          "book": "js",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 48,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.19.NVI"
+        },
+        "contextNote": "Com essas seis sortes, cada uma das doze tribos de Jacó tem agora seu lar definido na terra prometida.",
+        "comments": []
+      },
+      {
         "id": "post-js19-heranca-josue",
         "type": "image",
         "characterId": "josue",
-        "time": "Siló e Timnate-Sera · Montanhas de Efraim",
-        "ref": "Js 19.1–51 · ONBV",
-        "badge": "Josué 19 · Conclusão da Partilha · Timnate-Sera",
+        "time": "Timnate-Sera · Montanhas de Efraim",
+        "ref": "Js 19.49–51 · ONBV",
+        "badge": "Josué 19 · Parte 2/2 · O Líder Recebe Por Último",
         "image": "assets/media/js_19/js19_heranca_josue_post.jpg",
         "mediaHint": "Josué idoso diante do Tabernáculo em Siló encerrando o sorteio das tribos ao lado de Eleazar, com a colina humilde de Timnate-Sera ao fundo.",
         "featuredCharacters": [
           "josue",
-          "eleazar",
-          "anciaos_israel"
+          "calebe"
         ],
-        "likes": 1143,
+        "likes": 912,
         "captionParts": [
           {
             "type": "text",
-            "value": "Terminamos a divisão diante do Senhor em Siló com "
-          },
-          {
-            "type": "mention",
-            "characterId": "eleazar",
-            "value": "@eleazar.sacerdote"
-          },
-          {
-            "type": "text",
-            "value": " e os "
-          },
-          {
-            "type": "mention",
-            "characterId": "anciaos_israel",
-            "value": "@anciaos.israel"
-          },
-          {
-            "type": "text",
-            "value": "! Somente "
+            "value": "Somente depois que cada tribo recebeu sua terra, Israel me deu a cidade que pedi nas montanhas de Efraim: Timnate-Sera! Um verdadeiro servo do povo é o "
           },
           {
             "type": "term",
             "key": "ultimoAReceber",
-            "value": "depois que terminaram de repartir a terra"
+            "value": "último a receber"
           },
           {
             "type": "text",
-            "value": " entre todas as tribos recebi Timnate-Sera para reconstruir e morar."
+            "value": " — reconstruí a cidade e ali fui morar em paz."
           }
         ],
         "verse": {
-          "id": "js-19-1-51",
-          "ref": "Josué 19.1–51",
+          "id": "js-19-49-51",
+          "ref": "Josué 19.49–51",
           "book": "js",
           "chapter": 19,
-          "fromVerse": 1,
+          "fromVerse": 49,
           "toVerse": 51,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.19.NVI"
         },
         "contextNote": "Simeão recebe sua herança dentro do território de Judá, cumprindo a profecia de Jacó (Gn 49.7) de que Simeão seria espalhado em Israel.",
         "comments": [
           {
-            "characterId": "anciaos_israel",
-            "role": "Chefes das tribos",
-            "text": "Você serviu este povo desde a juventude e só pensou na própria casa depois que todas as tribos tinham a sua. Que o Senhor abençoe Timnate-Sera!",
+            "characterId": "calebe",
+            "role": "Fiel de coração inteiro",
+            "text": "Você serviu este povo desde a juventude, Josué, e só pensou na própria casa depois que todas as tribos tinham a sua. Que o Senhor abençoe Timnate-Sera!",
             "replies": []
           }
         ]

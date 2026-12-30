@@ -47,7 +47,7 @@
         "characterId": "eliseu",
         "time": "Damasco · Quarenta Camelos",
         "image": "assets/media/2rs_08/2rs08_hazael_damasco_post.jpg",
-        "mediaHint": "Eliseu chorando, de olhar fixo em Hazael, um oficial sírio constrangido, numa sala em Damasco, enquanto quarenta camelos carregados de presentes esperam do lado de fora.",
+        "mediaHint": "Close dos dois rostos frente a frente: Eliseu encara Hazael fixamente, e uma lágrima desce. Hazael desvia os olhos, constrangido. Aparência canônica: Eliseu (mesmo rosto do retrato, agora calvo), Hazael.",
         "ref": "2 Rs 8.1–29 · ONBV",
         "caption": "Hazael chegou com quarenta camelos carregados dos melhores produtos de Damasco. Olhei para ele até que ele ficou constrangido, e chorei."
       }
@@ -56,14 +56,93 @@
   "postsByEra": {
     "2rs_08": [
       {
+        "id": "post-2rs08-volta-da-sunamita",
+        "type": "carousel",
+        "characterId": "sunamita",
+        "time": "Palácio de Samaria",
+        "ref": "2 Rs 8.1–6 · ONBV",
+        "badge": "2 Reis 8 · Parte 1/4 · Esta é a Mulher, Ó Rei!",
+        "image": null,
+        "mediaHint": "Plano aberto numa planície perto do mar: a sunamita, com o véu ao vento, conduz a família e animais carregados. O menino da sunamita (uns 6 anos, cabelo cacheado castanho, túnica amarela) caminha de mão dada com ela. Campos secos ficam para trás. Aparência canônica: a sunamita.",
+        "featuredCharacters": [
+          "sunamita",
+          "geazi"
+        ],
+        "likes": 659,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "eliseu",
+            "value": "@eliseu.profeta"
+          },
+          {
+            "type": "text",
+            "value": " me avisou da fome, e vivi sete anos na terra dos filisteus com a minha família. Quando voltei, minha casa e meu campo tinham outro dono. Entrei para suplicar ao rei no momento exato em que "
+          },
+          {
+            "type": "mention",
+            "characterId": "geazi",
+            "value": "@geazi.servo"
+          },
+          {
+            "type": "text",
+            "value": " contava a história do meu filho. O rei me devolveu tudo, até a renda das colheitas."
+          }
+        ],
+        "verse": {
+          "id": "2rs-08-1-6",
+          "ref": "2 Reis 8.1–6",
+          "book": "2rs",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.8.NVI"
+        },
+        "contextNote": "Geazi tinha ficado leproso (2 Rs 5.27), mas o rei ainda quer ouvir dele as obras de Eliseu.",
+        "comments": [
+          {
+            "characterId": "geazi",
+            "role": "Antigo servo de Eliseu",
+            "text": "Eu estava no meio da história quando ela entrou pela porta com o menino."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_08/2rs08_partida_para_filistia_frame.jpg",
+            "label": "1/3 · Sete anos longe (2 Rs 8.1–2)",
+            "mediaHint": "Plano aberto numa planície perto do mar: a sunamita, com o véu ao vento, conduz a família e animais carregados. O menino da sunamita (uns 6 anos, cabelo cacheado castanho, túnica amarela) caminha de mão dada com ela. Campos secos ficam para trás. Aparência canônica: a sunamita.",
+            "featuredCharacters": [
+              "sunamita"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_08/2rs08_geazi_conta_ao_rei_frame.jpg",
+            "label": "2/3 · No momento exato (2 Rs 8.3–5)",
+            "mediaHint": "Sala do trono de Samaria: Geazi, com as mãos brancas de lepra e coberto por um manto, mantém distância e aponta para a porta. A sunamita entra com o filho, agora com uns 14 anos. O rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas) se inclina no trono, admirado. Aparência canônica: a sunamita, Geazi.",
+            "featuredCharacters": [
+              "sunamita",
+              "geazi"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_08/2rs08_terras_devolvidas_frame.jpg",
+            "label": "3/3 · Tudo devolvido (2 Rs 8.6)",
+            "mediaHint": "Plano aberto em Suném: a sunamita e o filho, de uns 14 anos, param diante da antiga casa com o quarto no terraço. Um oficial do rei entrega a ela um documento selado. Aparência canônica: a sunamita.",
+            "featuredCharacters": [
+              "sunamita"
+            ]
+          }
+        ]
+      },
+      {
         "id": "post-2rs08-hazael-damasco",
-        "type": "image",
+        "type": "carousel",
         "characterId": "eliseu",
         "time": "Damasco · Quarenta Camelos",
-        "ref": "2 Rs 8.1–29 · ONBV",
-        "badge": "2 Reis 8 · Damasco · O Futuro Rei da Síria",
-        "image": "assets/media/2rs_08/2rs08_hazael_damasco_post.jpg",
-        "mediaHint": "Eliseu chorando, de olhar fixo em Hazael, um oficial sírio constrangido, numa sala em Damasco, enquanto quarenta camelos carregados de presentes esperam do lado de fora.",
+        "ref": "2 Rs 8.7–15 · ONBV",
+        "badge": "2 Reis 8 · Parte 2/4 · O Futuro Rei da Síria",
+        "image": null,
+        "mediaHint": "Plano aberto numa rua de Damasco: uma fila de camelos carregados some na distância. À frente, Hazael, bem-vestido, inclina-se diante de Eliseu. Aparência canônica: Eliseu (mesmo rosto do retrato, agora calvo), Hazael.",
         "featuredCharacters": [
           "eliseu",
           "hazael"
@@ -90,25 +169,219 @@
           }
         ],
         "verse": {
-          "id": "2rs-08-1-29",
-          "ref": "2 Reis 8.1–29",
+          "id": "2rs-08-7-15",
+          "ref": "2 Reis 8.7–15",
           "book": "2rs",
           "chapter": 8,
-          "fromVerse": 1,
-          "toVerse": 29,
+          "fromVerse": 7,
+          "toVerse": 15,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.8.NVI"
         },
-        "contextNote": "Jeorão de Judá se casa com uma filha de Acabe e segue os reis de Israel, mas o Senhor não destrói Judá por causa da promessa a Davi (2 Rs 8.18–19).",
+        "contextNote": "Elias já tinha recebido a ordem de ungir Hazael rei da Síria (1 Rs 19.15).",
         "comments": [
           {
             "characterId": "hazael",
             "role": "Oficial da Síria",
             "text": "Como o seu servo, que não passa de um cão, poderia fazer essas barbaridades?"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_08/2rs08_quarenta_camelos_frame.jpg",
+            "label": "1/5 · Quarenta camelos (2 Rs 8.7–9)",
+            "mediaHint": "Plano aberto numa rua de Damasco: uma fila de camelos carregados some na distância. À frente, Hazael, bem-vestido, inclina-se diante de Eliseu. Aparência canônica: Eliseu (mesmo rosto do retrato, agora calvo), Hazael.",
+            "featuredCharacters": [
+              "eliseu",
+              "hazael"
+            ]
           },
           {
-            "characterId": "sunamita",
-            "role": "Mulher de Suném",
-            "text": "O rei me devolveu a casa, o campo e tudo o que o campo produziu enquanto eu estava fora."
+            "image": "assets/media/2rs_08/2rs08_hazael_damasco_post.jpg",
+            "label": "2/5 · O olhar do profeta (2 Rs 8.10–11)",
+            "mediaHint": "Close dos dois rostos frente a frente: Eliseu encara Hazael fixamente, e uma lágrima desce. Hazael desvia os olhos, constrangido. Aparência canônica: Eliseu (mesmo rosto do retrato, agora calvo), Hazael.",
+            "featuredCharacters": [
+              "eliseu",
+              "hazael"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_08/2rs08_visao_de_eliseu_frame.jpg",
+            "label": "3/5 · O que ele vai fazer (2 Rs 8.12–13)",
+            "mediaHint": "Plano médio com a visão atrás de Eliseu, em tons de brasa: silhuetas de fortalezas em chamas e famílias em fuga. Em primeiro plano, Hazael põe a mão no peito, negando. Aparência canônica: Eliseu (mesmo rosto do retrato, agora calvo), Hazael.",
+            "featuredCharacters": [
+              "eliseu",
+              "hazael"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_08/2rs08_hazael_volta_ao_rei_frame.jpg",
+            "label": "4/5 · Meia verdade (2 Rs 8.14)",
+            "mediaHint": "Quarto real de Damasco: Hazael, sorrindo, inclina-se junto ao leito do rei Ben-Hadade da Síria (uns 60 anos, barba cinza cacheada, tiara síria e manto carmesim), que suspira aliviado. A sombra de Hazael cobre a parede inteira. Aparência canônica: Hazael.",
+            "featuredCharacters": [
+              "hazael"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_08/2rs08_cobertor_molhado_frame.jpg",
+            "label": "5/5 · O cobertor molhado (2 Rs 8.15)",
+            "mediaHint": "Detalhe em luz fria: as mãos de Hazael torcem um cobertor encharcado sobre uma bacia. No fundo desfocado, o leito do rei adormecido e uma coroa sobre a mesa. O crime fica apenas sugerido. Aparência canônica: Hazael.",
+            "featuredCharacters": [
+              "hazael"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs08-casa-de-acabe-em-juda",
+        "type": "carousel",
+        "characterId": "jeorao_juda",
+        "time": "Jerusalém · Edom",
+        "ref": "2 Rs 8.16–24 · ONBV",
+        "badge": "2 Reis 8 · Parte 3/4 · A Lâmpada de Davi",
+        "image": null,
+        "mediaHint": "Salão real de Jerusalém: Jeorão, de coroa, dá a mão a Atalia, altiva e coberta de joias. Atrás, um servo coloca um ídolo pequeno num nicho, e um sacerdote idoso baixa os olhos. Aparência canônica: Jeorão, Atalia.",
+        "featuredCharacters": [
+          "jeorao_juda",
+          "atalia",
+          "acazias_juda"
+        ],
+        "likes": 825,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Comecei a reinar em Jerusalém aos trinta e dois anos e tomei por esposa "
+          },
+          {
+            "type": "mention",
+            "characterId": "atalia",
+            "value": "@atalia.rainha"
+          },
+          {
+            "type": "text",
+            "value": ", da casa de Acabe. Andei como os reis de Israel. Edom se levantou contra mim, cercou os meus carros em Zair, e só escapei no escuro da noite. Libna também se rebelou. Se Judá não caiu, não foi por mim, mas pela promessa feita a "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "2rs-08-16-24",
+          "ref": "2 Reis 8.16–24",
+          "book": "2rs",
+          "chapter": 8,
+          "fromVerse": 16,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.8.NVI"
+        },
+        "contextNote": "Jeorão faz o que é mau, mas o Senhor não destrói Judá por causa da aliança com Davi (2 Rs 8.18–19).",
+        "comments": [
+          {
+            "characterId": "atalia",
+            "role": "Rainha em Jerusalém",
+            "text": "Trouxe comigo os costumes da casa de meu pai. Ele não reclamou."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_08/2rs08_casamento_com_atalia_frame.jpg",
+            "label": "1/3 · A filha de Acabe em Jerusalém (2 Rs 8.16–19)",
+            "mediaHint": "Salão real de Jerusalém: Jeorão, de coroa, dá a mão a Atalia, altiva e coberta de joias. Atrás, um servo coloca um ídolo pequeno num nicho, e um sacerdote idoso baixa os olhos. Aparência canônica: Jeorão, Atalia.",
+            "featuredCharacters": [
+              "jeorao_juda",
+              "atalia"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_08/2rs08_fuga_de_zair_frame.jpg",
+            "label": "2/3 · A fuga na noite (2 Rs 8.20–22)",
+            "mediaHint": "Plano aberto noturno no deserto: carros de Judá rompem o cerco de tochas dos edomitas. Jeorão, em seu carro, olha para trás com medo. Aparência canônica: Jeorão.",
+            "featuredCharacters": [
+              "jeorao_juda"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_08/2rs08_acazias_sucede_frame.jpg",
+            "label": "3/3 · O filho no trono (2 Rs 8.23–24)",
+            "mediaHint": "Sala do trono de Jerusalém: Acazias, de 22 anos, senta-se inseguro no trono do pai. Atalia, de pé atrás dele, pousa a mão no encosto como quem manda. Aparência canônica: Acazias, Atalia.",
+            "featuredCharacters": [
+              "acazias_juda",
+              "atalia"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs08-visita-em-jezreel",
+        "type": "carousel",
+        "characterId": "acazias_juda",
+        "time": "Ramote · Jezreel",
+        "ref": "2 Rs 8.25–29 · ONBV",
+        "badge": "2 Reis 8 · Parte 4/4 · A Visita ao Rei Ferido",
+        "image": null,
+        "mediaHint": "Plano aberto da batalha diante dos muros de Ramote: o rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas) cai para trás em seu carro, atingido no ombro. Acazias o ampara. Ao longe, Hazael comanda os arqueiros sírios. Aparência canônica: Acazias, Hazael.",
+        "featuredCharacters": [
+          "acazias_juda",
+          "hazael"
+        ],
+        "likes": 908,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Reinei em Jerusalém aos vinte e dois anos e segui os conselhos da casa da minha mãe, "
+          },
+          {
+            "type": "mention",
+            "characterId": "atalia",
+            "value": "@atalia.rainha"
+          },
+          {
+            "type": "text",
+            "value": ". Fui à guerra contra "
+          },
+          {
+            "type": "mention",
+            "characterId": "hazael",
+            "value": "@hazael.damasco"
+          },
+          {
+            "type": "text",
+            "value": " em Ramote ao lado do rei Jorão. Ele voltou ferido para Jezreel, e eu fui visitá-lo. Parecia só uma visita de família."
+          }
+        ],
+        "verse": {
+          "id": "2rs-08-25-29",
+          "ref": "2 Reis 8.25–29",
+          "book": "2rs",
+          "chapter": 8,
+          "fromVerse": 25,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.8.NVI"
+        },
+        "contextNote": "A visita deixa os reis de Israel e de Judá no mesmo lugar quando Jeú chega (2 Rs 9.16).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_08/2rs08_batalha_em_ramote_frame.jpg",
+            "label": "1/2 · A batalha em Ramote (2 Rs 8.25–28)",
+            "mediaHint": "Plano aberto da batalha diante dos muros de Ramote: o rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas) cai para trás em seu carro, atingido no ombro. Acazias o ampara. Ao longe, Hazael comanda os arqueiros sírios. Aparência canônica: Acazias, Hazael.",
+            "featuredCharacters": [
+              "acazias_juda",
+              "hazael"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_08/2rs08_visita_em_jezreel_frame.jpg",
+            "label": "2/2 · Em Jezreel (2 Rs 8.29)",
+            "mediaHint": "Quarto do palácio de Jezreel, com vista para uma vinha: o rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas), enfaixado, conversa com Acazias, sentado à beira da cama. Os dois sorriem, sem desconfiar de nada. Aparência canônica: Acazias.",
+            "featuredCharacters": [
+              "acazias_juda"
+            ]
           }
         ]
       }
@@ -124,7 +397,7 @@
       "characterId": "eliseu",
       "videoAsset": "assets/media/2rs_08/videos/2rs08_hazael_damasco_reel.mp4",
       "posterAsset": "assets/media/2rs_08/2rs08_hazael_damasco_post.jpg",
-      "mediaHint": "Eliseu chorando, de olhar fixo em Hazael, um oficial sírio constrangido, numa sala em Damasco, enquanto quarenta camelos carregados de presentes esperam do lado de fora.",
+      "mediaHint": "Close dos dois rostos frente a frente: Eliseu encara Hazael fixamente, e uma lágrima desce. Hazael desvia os olhos, constrangido. Aparência canônica: Eliseu (mesmo rosto do retrato, agora calvo), Hazael.",
       "durationLabel": "0:30",
       "likes": 1018,
       "caption": "Olhei para o futuro rei da Síria e chorei pelo meu povo.",

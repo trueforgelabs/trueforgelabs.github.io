@@ -40,14 +40,45 @@
   "postsByEra": {
     "jz_15": [
       {
-        "id": "post-jz15-queixada-jumento",
+        "id": "post-jz15-raposas-trigais",
         "type": "image",
         "characterId": "sansao",
+        "time": "Planícies da Filístia · Entardecer",
+        "ref": "Jz 15.1–8 · ONBV",
+        "badge": "Juízes 15 · Parte 1/2 · Fogo nas searas dos filisteus",
+        "image": "assets/media/jz_15/jz15_raposas_trigais_post.jpg",
+        "mediaHint": "Sansão no alto de uma colina ao entardecer enquanto raposas com tochas acendem fogo pelos trigais da Filístia.",
+        "featuredCharacters": [
+          "sansao"
+        ],
+        "likes": 1164,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na colheita do trigo, descobri que meu sogro havia entregue minha esposa a outro homem! Decidi acertar as contas com os opressores: soltei raposas com tochas acesas pelas searas de trigo, vinhas e olivais dos filisteus — e toda a colheita inimiga virou fumaça!"
+          }
+        ],
+        "verse": {
+          "id": "jz-15-1-8",
+          "ref": "Juízes 15.1–8",
+          "book": "jz",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.15.NVI"
+        },
+        "contextNote": "O golpe na economia agrícola filisteia provoca uma escalada aberta que empurra Sansão para o confronto direto com os opressores.",
+        "comments": []
+      },
+      {
+        "id": "post-jz15-queixada-jumento",
+        "type": "carousel",
+        "characterId": "sansao",
         "time": "Ramate-Leí · Território de Judá",
-        "ref": "Jz 15.1–20 · ONBV",
-        "badge": "Juízes 15 · Leí · A Fonte do que Clamou",
-        "image": "assets/media/jz_15/jz15_queixada_jumento_post.jpg",
-        "mediaHint": "Sansão erguendo uma queixada de jumento sobre um campo de batalha em Leí, com cordas rompidas caindo dos braços e campos de trigo queimados ao longe.",
+        "ref": "Jz 15.9–20 · ONBV",
+        "badge": "Juízes 15 · Parte 2/2 · A queixada e a fonte",
+        "image": null,
+        "mediaHint": "Sansão rompendo as cordas novas e erguendo uma queixada de jumento em Ramate-Leí.",
         "featuredCharacters": [
           "sansao"
         ],
@@ -55,7 +86,7 @@
         "captionParts": [
           {
             "type": "text",
-            "value": "Com uma "
+            "value": "Três mil homens de Judá me entregaram amarrado com cordas novas aos filisteus! Mas o Espírito do Senhor veio sobre mim, as cordas se desfizeram como linho queimado e com uma simples "
           },
           {
             "type": "term",
@@ -64,24 +95,40 @@
           },
           {
             "type": "text",
-            "value": " fiz montões e montões de inimigos. Mas logo depois achei que ia morrer de sede e clamei ao Senhor. Ele abriu a terra em Leí e brotou água! Chamei a fonte de En-Hacoré — a fonte do que clamou."
+            "value": " derrotei mil inimigos! Depois, quase morrendo de sede, clamei ao Senhor — e Ele fez brotar água viva ali em En-Hacoré!"
           }
         ],
         "verse": {
-          "id": "jz-15-1-20",
-          "ref": "Juízes 15.1–20",
+          "id": "jz-15-9-20",
+          "ref": "Juízes 15.9–20",
           "book": "jz",
           "chapter": 15,
-          "fromVerse": 1,
+          "fromVerse": 9,
           "toVerse": 20,
           "externalUrl": "https://www.bible.com/pt/bible/129/JDG.15.NVI"
         },
-        "contextNote": "Os homens de Judá, três mil deles, preferem entregar Sansão aos filisteus a enfrentar os dominadores (Jz 15.11) — sinal de como Israel havia se acomodado à opressão.",
+        "contextNote": "A sede extrema logo após a vitória lembra a Sansão que sua força e até sua sobrevivência dependem inteiramente de Deus.",
         "comments": [
           {
             "characterId": "criacao",
             "role": "Crônicas da Aliança",
             "text": "Sansão julgou Israel durante vinte anos, no tempo em que os filisteus dominavam a terra."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/jz_15/jz15_cordas_novas_frame.jpg",
+            "label": "1/2 · Homens de Judá entregam Sansão amarrado com cordas novas em Leí (Jz 15.9–13)",
+            "featuredCharacters": [
+              "sansao"
+            ]
+          },
+          {
+            "image": "assets/media/jz_15/jz15_queixada_jumento_post.jpg",
+            "label": "2/2 · Cordas rompidas como linho queimado, vitória e fonte de água viva (Jz 15.14–20)",
+            "featuredCharacters": [
+              "sansao"
+            ]
           }
         ]
       }

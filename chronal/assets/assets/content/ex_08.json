@@ -59,12 +59,12 @@
     "ex_08": [
       {
         "id": "post-ex08-praga-ras",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Egito · 2ª Praga · Rãs",
         "ref": "Êx 8.1–15 · ONBV",
         "badge": "Êxodo 8 · Parte 1/3 · 2ª Praga · Rãs",
-        "image": "assets/media/ex_08/ex08_ras_egito_post.jpg",
+        "image": null,
         "mediaHint": "Palácio e ruas do Egito cobertos de rãs enquanto Moisés e Arão (aparências canônicas) falam com o Faraó do Êxodo (aparência canônica) que promete pela primeira vez deixar o povo ir.",
         "featuredCharacters": [
           "moises",
@@ -106,7 +106,26 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.8.NVI"
         },
         "contextNote": "Heqet, deusa egípcia da fertilidade, tinha cabeça de rã! Ao transformar rãs em praga insuportável — e removê-las exatamente na hora escolhida pelo Faraó — Deus ridiculariza o panteão egípcio.",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_08/ex08_ras_egito_post.jpg",
+            "label": "1/2 · Rãs cobrem casas, fornos e o próprio palácio de Faraó (Êx 8.1–7)",
+            "featuredCharacters": [
+              "moises",
+              "arao",
+              "farao_exodo"
+            ]
+          },
+          {
+            "image": "assets/media/ex_08/ex08_farao_pede_oracao_frame.jpg",
+            "label": "2/2 · Faraó implora oração, mas volta a endurecer o coração (Êx 8.8–15)",
+            "featuredCharacters": [
+              "moises",
+              "farao_exodo"
+            ]
+          }
+        ]
       },
       {
         "id": "post-ex08-praga-piolhos",
@@ -157,12 +176,12 @@
       },
       {
         "id": "post-ex08-praga-moscas-gosen",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Egito e Gósen · 4ª Praga · Moscas",
         "ref": "Êx 8.20–32 · ONBV",
         "badge": "Diálogo · Parte 3/3 · 4ª Praga · Gósen preservada",
-        "image": "assets/media/ex_08/ex08_gosen_poupada_post.jpg",
+        "image": null,
         "mediaHint": "Divisão luminosa visível no horizonte: enxames escuros de moscas castigando o Egito à esquerda enquanto a terra verde de Gósen à direita permanece inteiramente límpida e em paz.",
         "featuredCharacters": [
           "moises",
@@ -219,6 +238,24 @@
                 "role": "Promessa quebrada outra vez (Êx 8.28–32)",
                 "text": "Está bem, eu deixo vocês irem sacrificar ao seu Deus no deserto — só não vão muito longe! Agora orem por mim para que estas moscas sumam da minha terra!"
               }
+            ]
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/ex_08/ex08_enxame_egito_frame.jpg",
+            "label": "1/2 · Enxames densos de moscas invadem todo o Egito (Êx 8.20–24)",
+            "featuredCharacters": [
+              "moises",
+              "farao_exodo"
+            ]
+          },
+          {
+            "image": "assets/media/ex_08/ex08_gosen_poupada_post.jpg",
+            "label": "2/2 · Gósen permanece intacta e Faraó tenta negociar no palácio (Êx 8.25–32)",
+            "featuredCharacters": [
+              "moises",
+              "farao_exodo"
             ]
           }
         ]

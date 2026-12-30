@@ -19,7 +19,6 @@
       "description": "Jabim, rei de Hazor, reúne uma imensa coalizão de reis do norte junto às águas de Merom com numerosos cavalos e carros de guerra. O Senhor entrega todos nas mãos de Josué, e a terra descansa da guerra.",
       "avatars": [
         "josue",
-        "nova_geracao",
         "calebe",
         "criacao"
       ],
@@ -42,50 +41,102 @@
   "postsByEra": {
     "js_11": [
       {
-        "id": "post-js11-hazor-norte",
+        "id": "post-js11-aguas-merom",
         "type": "image",
         "characterId": "josue",
-        "time": "Águas de Merom e Hazor · Norte de Canaã",
-        "ref": "Js 11.1–23 · ONBV",
-        "badge": "Josué 11 · Coalizão do Norte · Queda de Hazor",
-        "image": "assets/media/js_11/js11_hazor_norte_post.jpg",
-        "mediaHint": "Exército israelita avançando ao amanhecer sobre as colinas verdes próximas às águas de Merom, com Hazor ao fundo e o sol rompendo as nuvens sobre o norte de Canaã.",
+        "time": "Águas de Merom · Norte de Canaã",
+        "ref": "Js 11.1–9 · ONBV",
+        "badge": "Josué 11 · Parte 1/3 · Não Temas os Carros de Guerra!",
+        "image": "assets/media/js_11/js11_aguas_merom_post.jpg",
+        "mediaHint": "Junto às águas de Merom no norte, um exército imenso de reis liderados por Jabim de Hazor com cavalos e carros de guerra é surpreendido de repente pelo avanço corajoso de Josué.",
         "featuredCharacters": [
-          "josue",
-          "nova_geracao",
-          "calebe"
+          "josue"
         ],
-        "likes": 1007,
+        "likes": 845,
         "captionParts": [
           {
             "type": "text",
-            "value": "No norte, os reis se uniram em um exército "
+            "value": "No norte, Jabim de Hazor reuniu uma multidão como a areia da praia, com cavalos e carros de guerra junto às águas de Merom! O Senhor me garantiu: "
           },
           {
             "type": "term",
             "key": "naoTemasCarros",
-            "value": "tão numeroso quanto a areia da praia"
+            "value": "não tenha medo deles"
           },
           {
             "type": "text",
-            "value": ", mas o Senhor nos deu vitória nas águas de Merom e tomamos Hazor! Com "
-          },
-          {
-            "type": "mention",
-            "characterId": "nova_geracao",
-            "value": "@filhos.deserto"
-          },
-          {
-            "type": "text",
-            "value": ", cumprimos tudo o que o Senhor tinha ordenado a Moisés — e agora a terra descansa da guerra!"
+            "value": "! Caímos sobre eles de surpresa e inutilizamos seus cavalos e queimamos seus carros de guerra como Deus ordenou."
           }
         ],
         "verse": {
-          "id": "js-11-1-23",
-          "ref": "Josué 11.1–23",
+          "id": "js-11-1-9",
+          "ref": "Josué 11.1–9",
           "book": "js",
           "chapter": 11,
           "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.11.NVI"
+        },
+        "contextNote": "Queimar os carros de guerra impedia Israel de confiar em tecnologia militar em vez de confiar no Senhor (cf. Sl 20.7).",
+        "comments": []
+      },
+      {
+        "id": "post-js11-hazor-norte",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Fortaleza de Hazor · Galileia",
+        "ref": "Js 11.10–15 · ONBV",
+        "badge": "Josué 11 · Parte 2/3 · Queda de Hazor",
+        "image": "assets/media/js_11/js11_hazor_norte_post.jpg",
+        "mediaHint": "Exército israelita avançando ao amanhecer sobre as colinas verdes próximas às águas de Merom, com Hazor ao fundo e o sol rompendo as nuvens sobre o norte de Canaã.",
+        "featuredCharacters": [
+          "josue"
+        ],
+        "likes": 860,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Voltei então contra Hazor, a maior e principal capital de todos aqueles reinos do norte, e a incendiamos! As demais cidades construídas nas colinas permanecem intactas para morarmos nelas — não deixei de cumprir nada do que o Senhor ordenara a Moisés."
+          }
+        ],
+        "verse": {
+          "id": "js-11-10-15",
+          "ref": "Josué 11.10–15",
+          "book": "js",
+          "chapter": 11,
+          "fromVerse": 10,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.11.NVI"
+        },
+        "contextNote": "Escavações arqueológicas em Tel Hazor confirmam a dimensão monumental dessa antiga capital cananeia.",
+        "comments": []
+      },
+      {
+        "id": "post-js11-terra-descansou",
+        "type": "image",
+        "characterId": "josue",
+        "time": "De Monte Halaque ao Hermom",
+        "ref": "Js 11.16–23 · ONBV",
+        "badge": "Josué 11 · Parte 3/3 · A Terra Descansou da Guerra",
+        "image": "assets/media/js_11/js11_terra_descansou_post.jpg",
+        "mediaHint": "Panorama luminoso e pacífico dos vales e colinas verdes de Canaã desde o sul até o monte Hermom nevado ao norte, onde Josué e Calebe contemplam o fim dos longos anos de guerra.",
+        "featuredCharacters": [
+          "josue",
+          "calebe"
+        ],
+        "likes": 895,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Foram muitos anos de campanha, desde as montanhas do sul até os vales aos pés do monte Hermom, vencendo até os gigantes anaquins em Hebrom e Debir! Enfim, a terra inteira descansou da guerra, pronta para ser repartida entre as tribos de Israel."
+          }
+        ],
+        "verse": {
+          "id": "js-11-16-23",
+          "ref": "Josué 11.16–23",
+          "book": "js",
+          "chapter": 11,
+          "fromVerse": 16,
           "toVerse": 23,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.11.NVI"
         },

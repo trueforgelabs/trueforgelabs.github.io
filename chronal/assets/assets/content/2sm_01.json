@@ -41,24 +41,33 @@
   "postsByEra": {
     "2sm_01": [
       {
-        "id": "post-2sm01-lamento-arco",
-        "type": "image",
+        "id": "post-2sm01-mensageiro-gilboa",
+        "type": "carousel",
         "characterId": "davi",
-        "time": "Ziclague · Notícia de Gilboa",
-        "ref": "2 Sm 1.1–27 · ONBV",
-        "badge": "2 Samuel 1 · Ziclague · Como Caíram os Valentes",
-        "image": "assets/media/2sm_01/2sm01_lamento_arco_post.jpg",
-        "mediaHint": "Davi rasgando as próprias roupas diante de um mensageiro amalequita que segura a coroa e o bracelete de Saul, com seus homens de luto ao redor em Ziclague.",
+        "time": "Ziclague · Três Dias Depois",
+        "ref": "2 Sm 1.1–16 · ONBV",
+        "badge": "2 Samuel 1 · Parte 1/2 · A Coroa de Gilboa",
+        "image": null,
+        "mediaHint": "Em Ziclague, um mensageiro amalequita com vestes rasgadas ajoelhado diante de Davi oferecendo a coroa e o bracelete de Saul, enquanto Davi e seus homens rasgam as vestes em pranto.",
         "featuredCharacters": [
           "davi",
-          "jonatas",
-          "saul"
+          "saul",
+          "jonatas"
         ],
-        "likes": 737,
+        "likes": 798,
         "captionParts": [
           {
             "type": "text",
-            "value": "Compus um lamento para Saul e para meu irmão "
+            "value": "Um jovem amalequita chegou correndo do monte Gilboa com a coroa e o bracelete de "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " achando que receberia recompensa. Rasguei minhas vestes e chorei em jejum até a tarde por Saul e pelo meu irmão "
           },
           {
             "type": "mention",
@@ -67,7 +76,56 @@
           },
           {
             "type": "text",
-            "value": ", e mandei ensiná-lo aos homens de Judá: é o "
+            "value": ". Como ele não teve temor de estender a mão contra o ungido do Senhor?"
+          }
+        ],
+        "verse": {
+          "id": "2sm-01-1-16",
+          "ref": "2 Samuel 1.1–16",
+          "book": "2sm",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.1.NVI"
+        },
+        "contextNote": "A reação de Davi confirma sua integridade: longe de celebrar a queda do rival, ele chora sinceramente e pune quem se vangloriou de matá-lo.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_01/2sm01_mensageiro_gilboa_post.jpg",
+            "label": "1/2 · Mensageiro amalequita traz a coroa de Saul a Ziclague (2 Sm 1.1–10)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_01/2sm01_luto_justica_frame.jpg",
+            "label": "2/2 · Pranto, vestes rasgadas e juízo contra quem feriu o ungido (2 Sm 1.11–16)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm01-lamento-arco",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Ziclague · Luto",
+        "ref": "2 Sm 1.17–27 · ONBV",
+        "badge": "2 Samuel 1 · Parte 2/2 · O Cântico do Arco",
+        "image": null,
+        "mediaHint": "Davi com as vestes rasgadas erguendo a harpa em luto ao entardecer em Ziclague, entoando o Cântico do Arco em memória de Saul e Jônatas.",
+        "featuredCharacters": [
+          "davi",
+          "jonatas",
+          "saul"
+        ],
+        "likes": 912,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Compus o "
           },
           {
             "type": "term",
@@ -76,15 +134,33 @@
           },
           {
             "type": "text",
-            "value": ". Como caíram os valentes! O seu amor por mim, Jônatas, era mais precioso do que o amor de mulheres."
+            "value": " e ordenei que fosse ensinado a todo Judá: como caíram os valentes! "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "jonatas",
+            "value": "@jonatas.principe"
+          },
+          {
+            "type": "text",
+            "value": " não se separaram na vida nem na morte. Que tristeza sinto por você, meu irmão Jônatas — seu amor por mim foi mais maravilhoso que tudo."
           }
         ],
         "verse": {
-          "id": "2sm-01-1-27",
-          "ref": "2 Samuel 1.1–27",
+          "id": "2sm-01-17-27",
+          "ref": "2 Samuel 1.17–27",
           "book": "2sm",
           "chapter": 1,
-          "fromVerse": 1,
+          "fromVerse": 17,
           "toVerse": 27,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.1.NVI"
         },
@@ -94,6 +170,24 @@
             "characterId": "jonatas",
             "role": "Em memória",
             "text": "Fizemos aliança diante do Senhor. Que a minha descendência encontre bondade na sua casa."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_01/2sm01_lamento_arco_post.jpg",
+            "label": "1/2 · Davi entoa o Cântico do Arco ao entardecer (2 Sm 1.17–22)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_01/2sm01_memoria_jonatas_frame.jpg",
+            "label": "2/2 · Memória honrosa de Saul e Jônatas, inseparáveis na vida (2 Sm 1.23–27)",
+            "featuredCharacters": [
+              "davi",
+              "jonatas",
+              "saul"
+            ]
           }
         ]
       }

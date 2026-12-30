@@ -60,7 +60,6 @@
       "avatars": [
         "aca",
         "josue",
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -82,18 +81,65 @@
   "postsByEra": {
     "js_07": [
       {
+        "id": "post-js07-derrota-ai",
+        "type": "carousel",
+        "characterId": "josue",
+        "time": "Ai → Acampamento de Gilgal",
+        "ref": "Js 7.1–15 · ONBV",
+        "badge": "Josué 7 · Parte 1/2 · Derrota em Ai e clamor diante da Arca",
+        "slides": [
+          {
+            "image": "assets/media/js_07/js07_derrota_ai_post.jpg",
+            "label": "1/2 · A derrota inesperada diante da pequena cidade de Ai (Js 7.1–5)",
+            "mediaHint": "Os três mil homens enviados contra Ai recuando atônitos pelas encostas rochosas enquanto o coração do povo se derrete como água.",
+            "featuredCharacters": [
+              "josue"
+            ]
+          },
+          {
+            "image": "assets/media/js_07/js07_aca_vale_acor_post.jpg",
+            "label": "2/2 · Josué e os anciãos prostrados diante da Arca (Js 7.6–15)",
+            "mediaHint": "Josué prostrado com as vestes rasgadas e terra sobre a cabeça diante da Arca em Gilgal clamando ao Senhor até o entardecer.",
+            "featuredCharacters": [
+              "josue",
+              "eleazar"
+            ]
+          }
+        ],
+        "featuredCharacters": [
+          "josue",
+          "eleazar"
+        ],
+        "likes": 884,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Logo após Jericó, sofremos uma derrota chocante diante da pequena cidade de Ai e trinta e seis irmãos caíram! Rasguei minhas vestes, pus terra sobre a cabeça e fiquei prostrado com os anciãos diante da Arca até a tarde. Então o Senhor me levantou e revelou a ferida oculta: Israel pecou tomando coisas consagradas e escondendo-as entre as próprias bagagens."
+          }
+        ],
+        "verse": {
+          "id": "js-07-1-15",
+          "ref": "Josué 7.1–15",
+          "book": "js",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.7.NVI"
+        },
+        "contextNote": "Após a vitória milagrosa em Jericó, a autoconfiança diante de Ai e o pecado oculto mostram que nenhuma conquista se sustenta sem fidelidade interior.",
+        "comments": []
+      },
+      {
         "id": "post-js07-aca-vale-acor",
-        "type": "image",
+        "type": "carousel",
         "characterId": "aca",
         "time": "Acampamento de Gilgal · Vale de Acor",
-        "ref": "Js 7.1–26 · ONBV",
-        "badge": "Josué 7 · Derrota em Ai · Cobiça Descoberta",
-        "image": "assets/media/js_07/js07_aca_vale_acor_post.jpg",
+        "ref": "Js 7.16–26 · ONBV",
+        "badge": "Josué 7 · Parte 2/2 · O despojo na tenda e o Vale de Acor",
         "mediaHint": "Josué prostrado com vestes rasgadas diante da Arca da Aliança em Gilgal enquanto o acampamento de Israel entristece após a derrota em Ai.",
         "featuredCharacters": [
           "aca",
-          "josue",
-          "anciaos_israel"
+          "josue"
         ],
         "likes": 939,
         "captionParts": [
@@ -108,16 +154,7 @@
           },
           {
             "type": "text",
-            "value": " e dos "
-          },
-          {
-            "type": "mention",
-            "characterId": "anciaos_israel",
-            "value": "@anciaos.israel"
-          },
-          {
-            "type": "text",
-            "value": ": eu cobicei o que era consagrado ao Senhor em Jericó e enterrei tudo na minha tenda. Minha desobediência "
+            "value": " e dos anciãos de Israel: eu cobicei o que era consagrado ao Senhor em Jericó e enterrei tudo na minha tenda. Minha desobediência "
           },
           {
             "type": "term",
@@ -130,11 +167,11 @@
           }
         ],
         "verse": {
-          "id": "js-07-1-26",
-          "ref": "Josué 7.1–26",
+          "id": "js-07-16-26",
+          "ref": "Josué 7.16–26",
           "book": "js",
           "chapter": 7,
-          "fromVerse": 1,
+          "fromVerse": 16,
           "toVerse": 26,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.7.NVI"
         },
@@ -145,6 +182,26 @@
             "role": "Líder de Israel",
             "text": "Quando vi nossos homens fugindo de Ai, rasguei minhas vestes diante da Arca. Que todo Israel guarde esta lição para sempre: não podemos vencer batalha nenhuma com infidelidade escondida no acampamento.",
             "replies": []
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/js_07/js07_despojo_tenda_aca_post.jpg",
+            "label": "1/2 · O manto babilônico, a prata e o ouro desenterrados (Js 7.16–23)",
+            "mediaHint": "Mensageiros cavando no chão de terra da tenda de Acã e trazendo à luz o rico manto da Babilônia, peças de prata e a barra de ouro diante de Josué.",
+            "featuredCharacters": [
+              "aca",
+              "josue"
+            ]
+          },
+          {
+            "image": "assets/media/js_07/js07_vale_acor_pedras_post.jpg",
+            "label": "2/2 · O monte de pedras no Vale de Acor (Js 7.24–26)",
+            "mediaHint": "Cena solene no Vale de Acor ao entardecer: um grande monte de pedras erguido como marco de advertência enquanto Israel retoma a consagração diante de Josué.",
+            "featuredCharacters": [
+              "josue",
+              "aca"
+            ]
           }
         ]
       }

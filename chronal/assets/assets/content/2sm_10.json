@@ -41,23 +41,59 @@
   "postsByEra": {
     "2sm_10": [
       {
+        "id": "post-2sm10-barbas-rasgadas",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Rabá de Amom → Jericó",
+        "ref": "2 Sm 10.1–5 · ONBV",
+        "badge": "2 Samuel 10 · Parte 1/3 · Embaixadores Humilhados",
+        "image": "assets/media/2sm_10/2sm10_barbas_rasgadas_post.jpg",
+        "mediaHint": "Na estrada empoeirada voltando da cidade de Amom, os embaixadores de paz de Davi caminham profundamente envergonhados com metade da barba raspada e as vestes cortadas pela metade após o insulto do jovem rei Hanum.",
+        "featuredCharacters": [
+          "davi"
+        ],
+        "likes": 735,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " enviou embaixadores para consolar Hanum, novo rei de Amom, pela morte de seu pai. Mas os conselheiros de Hanum o convenceram de que eram espiões — ele raspou metade da barba dos enviados e cortou suas vestes pela metade! Com cuidado, Davi mandou que ficassem em Jericó até a barba crescer de novo."
+          }
+        ],
+        "verse": {
+          "id": "2sm-10-1-5",
+          "ref": "2 Samuel 10.1–5",
+          "book": "2sm",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.10.NVI"
+        },
+        "contextNote": "No Antigo Oriente Próximo, raspar a barba de embaixadores era uma afronta diplomática extrema que equivalia a declarar guerra.",
+        "comments": []
+      },
+      {
         "id": "post-2sm10-guerra-amom",
         "type": "image",
         "characterId": "joabe",
-        "time": "Portas de Rabá · Campo de Batalha",
-        "ref": "2 Sm 10.1–19 · ONBV",
-        "badge": "2 Samuel 10 · Rabá · Sejamos Fortes",
+        "time": "Portas de Rabá · Duas Frentes",
+        "ref": "2 Sm 10.6–14 · ONBV",
+        "badge": "2 Samuel 10 · Parte 2/3 · Sejamos Fortes Pelo Nosso Povo",
         "image": "assets/media/2sm_10/2sm10_guerra_amom_post.jpg",
         "mediaHint": "Joabe e Abisai lado a lado diante de dois exércitos inimigos, os arameus de um lado e os amonitas à porta de Rabá do outro, com Joabe apontando a direção para o irmão.",
         "featuredCharacters": [
           "joabe",
           "abisai"
         ],
-        "likes": 1070,
+        "likes": 865,
         "captionParts": [
           {
             "type": "text",
-            "value": "Combinei com "
+            "value": "Os amonitas contrataram milhares de mercenários arameus e nos cercaram pela frente e pela retaguarda! Combinei com "
           },
           {
             "type": "mention",
@@ -66,7 +102,7 @@
           },
           {
             "type": "text",
-            "value": ": se os arameus forem fortes demais para mim, você me ajuda; se os amonitas forem fortes demais para você, eu vou ajudá-lo. "
+            "value": ": se os arameus forem fortes demais para mim, você me ajuda; se os amonitas forem fortes demais para você, eu corro para socorrê-lo. "
           },
           {
             "type": "term",
@@ -75,16 +111,16 @@
           },
           {
             "type": "text",
-            "value": " Os arameus fugiram diante de mim, e os amonitas correram para dentro da cidade."
+            "value": " Os arameus fugiram diante de mim, e os amonitas recuaram para dentro da cidade!"
           }
         ],
         "verse": {
-          "id": "2sm-10-1-19",
-          "ref": "2 Samuel 10.1–19",
+          "id": "2sm-10-6-14",
+          "ref": "2 Samuel 10.6–14",
           "book": "2sm",
           "chapter": 10,
-          "fromVerse": 1,
-          "toVerse": 19,
+          "fromVerse": 6,
+          "toVerse": 14,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.10.NVI"
         },
         "contextNote": "A frase de Joabe 'seja feita a vontade do Senhor' (2 Sm 10.12) mostra que, apesar de sua dureza, ele também reconhecia o Senhor nas batalhas.",
@@ -95,6 +131,38 @@
             "text": "Os amonitas fugiram de mim para dentro de Rabá. Na próxima primavera, voltaremos para terminar esta guerra."
           }
         ]
+      },
+      {
+        "id": "post-2sm10-helam-vitoria",
+        "type": "image",
+        "characterId": "davi",
+        "time": "Helã · Além do Jordão",
+        "ref": "2 Sm 10.15–19 · ONBV",
+        "badge": "2 Samuel 10 · Parte 3/3 · Vitória em Helã",
+        "image": "assets/media/2sm_10/2sm10_helam_vitoria_post.jpg",
+        "mediaHint": "Na planície aberta de Helã além do Jordão, o próprio rei Davi conduz todo o exército de Israel à vitória decisiva sobre o grande contingente de carros arameus de Hadadezer, levando os reis vizinhos a firmarem paz com Israel.",
+        "featuredCharacters": [
+          "davi",
+          "joabe"
+        ],
+        "likes": 782,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando os arameus juntaram ainda mais tropas de além do Eufrates sob o comando de Sobaque, reuni todo Israel, atravessei o Jordão e os enfrentei em Helã! O Senhor nos deu vitória completa, e todos os reis vassalos de Hadadezer firmaram paz conosco."
+          }
+        ],
+        "verse": {
+          "id": "2sm-10-15-19",
+          "ref": "2 Samuel 10.15–19",
+          "book": "2sm",
+          "chapter": 10,
+          "fromVerse": 15,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.10.NVI"
+        },
+        "contextNote": "A derrota arameia isola Amom para o cerco decisivo da primavera seguinte (2 Sm 11.1).",
+        "comments": []
       }
     ]
   },

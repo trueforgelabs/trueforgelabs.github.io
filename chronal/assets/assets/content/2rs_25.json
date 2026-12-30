@@ -31,7 +31,7 @@
         "characterId": "zedequias",
         "time": "Jerusalém em Chamas · Quinto Mês",
         "image": "assets/media/2rs_25/2rs25_queda_jerusalem_post.jpg",
-        "mediaHint": "O templo de Jerusalém em chamas visto à distância, com os muros derrubados e uma fila de exilados acorrentados descendo a encosta em direção à Babilônia sob um céu vermelho.",
+        "mediaHint": "Plano aberto sob céu vermelho: o templo de Jerusalém em chamas. Nebuzaradã, comandante da guarda (uns 45 anos, barba quadrada, elmo de bronze e capa preta), a cavalo, no pátio, com a tocha ainda na mão. Cinzas caem como neve.",
         "ref": "2 Rs 25.1–30 · ONBV",
         "caption": "A fome tomou a cidade. Naquela noite, abrimos um buraco no muro e fugimos pela porta entre os muros duplos, perto do jardim do rei."
       }
@@ -40,23 +40,107 @@
   "postsByEra": {
     "2rs_25": [
       {
-        "id": "post-2rs25-queda-jerusalem",
-        "type": "image",
+        "id": "post-2rs25-fuga-de-zedequias",
+        "type": "carousel",
         "characterId": "zedequias",
-        "time": "Jerusalém em Chamas · Quinto Mês",
-        "ref": "2 Rs 25.1–30 · ONBV",
-        "badge": "2 Reis 25 · Jerusalém · O Templo Destruído",
-        "image": "assets/media/2rs_25/2rs25_queda_jerusalem_post.jpg",
-        "mediaHint": "O templo de Jerusalém em chamas visto à distância, com os muros derrubados e uma fila de exilados acorrentados descendo a encosta em direção à Babilônia sob um céu vermelho.",
+        "time": "Jerusalém · Planícies de Jericó",
+        "ref": "2 Rs 25.1–7 · ONBV",
+        "badge": "2 Reis 25 · Parte 1/4 · O Último Pão",
+        "image": null,
+        "mediaHint": "Vista do alto: Jerusalém cercada por acampamentos, rampas de terra e torres. Nabucodonosor, na colina em frente, mede a cidade com o olhar. Aparência canônica: Nabucodonosor.",
         "featuredCharacters": [
-          "zedequias",
-          "nabucodonosor"
+          "nabucodonosor",
+          "zedequias"
         ],
+        "likes": 628,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O cerco durou até o décimo primeiro ano do meu reinado, e o último alimento acabou. De noite, abrimos um buraco no muro e fugimos. Eles me alcançaram nas planícies de Jericó, e todos os meus homens me abandonaram. Em Ribla, executaram os meus filhos diante de mim e depois vazaram os meus olhos. Foi a última coisa que vi."
+          }
+        ],
+        "verse": {
+          "id": "2rs-25-1-7",
+          "ref": "2 Reis 25.1–7",
+          "book": "2rs",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.25.NVI"
+        },
+        "contextNote": "Ezequiel tinha dito que o príncipe seria levado à Babilônia, mas não a veria (Ez 12.13).",
+        "comments": [
+          {
+            "characterId": "jeremias",
+            "role": "Profeta",
+            "text": "Eu disse a ele que, se saísse e se entregasse, viveria, e a cidade não seria queimada."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_25/2rs25_cerco_de_jerusalem_frame.jpg",
+            "label": "1/5 · As rampas de ataque (2 Rs 25.1–2)",
+            "mediaHint": "Vista do alto: Jerusalém cercada por acampamentos, rampas de terra e torres. Nabucodonosor, na colina em frente, mede a cidade com o olhar. Aparência canônica: Nabucodonosor.",
+            "featuredCharacters": [
+              "nabucodonosor"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_25/2rs25_ultimo_pao_frame.jpg",
+            "label": "2/5 · O último alimento (2 Rs 25.3)",
+            "mediaHint": "Close: mãos magras de uma mãe partem o último pedaço de pão entre três crianças numa casa escura. Um pote de farinha virado, vazio."
+          },
+          {
+            "image": "assets/media/2rs_25/2rs25_fuga_pela_brecha_frame.jpg",
+            "label": "3/5 · A brecha no muro (2 Rs 25.4)",
+            "mediaHint": "Plano médio noturno: Zedequias, de 32 anos, encapuzado, passa por um buraco no muro, perto do jardim do rei, seguido pelos filhos e por soldados com tochas abafadas. Aparência canônica: Zedequias.",
+            "featuredCharacters": [
+              "zedequias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_25/2rs25_zedequias_capturado_frame.jpg",
+            "label": "4/5 · Sozinho em Jericó (2 Rs 25.5)",
+            "mediaHint": "Plano aberto na planície ao amanhecer: Zedequias, de joelhos, cercado por cavaleiros babilônios. Ao longe, seus soldados fogem em todas as direções. Aparência canônica: Zedequias.",
+            "featuredCharacters": [
+              "zedequias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_25/2rs25_zedequias_em_ribla_frame.jpg",
+            "label": "5/5 · O julgamento em Ribla (2 Rs 25.6–7)",
+            "mediaHint": "Plano médio: Zedequias, acorrentado, estende as mãos para os filhos, que são afastados por guardas. Nabucodonosor, no trono, é uma silhueta. A execução e o ferimento não aparecem. Aparência canônica: Zedequias, Nabucodonosor.",
+            "featuredCharacters": [
+              "zedequias",
+              "nabucodonosor"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs25-queda-jerusalem",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Jerusalém em Chamas · Quinto Mês",
+        "ref": "2 Rs 25.8–17 · ONBV",
+        "badge": "2 Reis 25 · Parte 2/4 · O Templo Destruído",
+        "image": null,
+        "mediaHint": "Plano aberto sob céu vermelho: o templo de Jerusalém em chamas. Nebuzaradã, comandante da guarda (uns 45 anos, barba quadrada, elmo de bronze e capa preta), a cavalo, no pátio, com a tocha ainda na mão. Cinzas caem como neve.",
+        "featuredCharacters": [],
         "likes": 1025,
         "captionParts": [
           {
             "type": "text",
-            "value": "Os babilônios me alcançaram nas planícies de Jericó, e todos os meus homens me abandonaram. Executaram os meus filhos diante dos meus olhos e depois vazaram os meus olhos. Fui levado acorrentado para a Babilônia. A última coisa que vi foi o fim da minha casa; depois, "
+            "value": "No quinto mês, Nebuzaradã, comandante da guarda de "
+          },
+          {
+            "type": "mention",
+            "characterId": "nabucodonosor",
+            "value": "@nabucodonosor.babilonia"
+          },
+          {
+            "type": "text",
+            "value": ", entrou em Jerusalém. E "
           },
           {
             "type": "term",
@@ -65,24 +149,173 @@
           },
           {
             "type": "text",
-            "value": "."
+            "value": ", com o palácio e todas as grandes casas. Os muros caíram. As colunas e o tanque de bronze que "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": " tinha feito foram cortados em pedaços, e ninguém conseguiu calcular o peso."
           }
         ],
         "verse": {
-          "id": "2rs-25-1-30",
-          "ref": "2 Reis 25.1–30",
+          "id": "2rs-25-8-17",
+          "ref": "2 Reis 25.8–17",
           "book": "2rs",
           "chapter": 25,
-          "fromVerse": 1,
-          "toVerse": 30,
+          "fromVerse": 8,
+          "toVerse": 17,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.25.NVI"
         },
-        "contextNote": "Gedalias, nomeado governador em Mispá, é assassinado, e o povo foge para o Egito (2 Rs 25.22–26). Mesmo no exílio, a linhagem de Davi continua viva em Joaquim.",
+        "contextNote": "O templo destruído tinha sido construído por Salomão cerca de quatro séculos antes (1 Rs 6).",
         "comments": [
           {
             "characterId": "nabucodonosor",
             "role": "Rei da Babilônia",
-            "text": "Nebuzaradã, o comandante da minha guarda, pôs fogo no templo, no palácio e em todas as casas importantes de Jerusalém."
+            "text": "Nebuzaradã cumpriu a minha ordem. Não deixou de pé nenhuma casa importante."
+          },
+          {
+            "characterId": "jeremias",
+            "role": "Profeta",
+            "text": "Avisei por quarenta anos. Não me alegrou estar certo."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_25/2rs25_queda_jerusalem_post.jpg",
+            "label": "1/3 · O fogo no templo (2 Rs 25.8–9)",
+            "mediaHint": "Plano aberto sob céu vermelho: o templo de Jerusalém em chamas. Nebuzaradã, comandante da guarda (uns 45 anos, barba quadrada, elmo de bronze e capa preta), a cavalo, no pátio, com a tocha ainda na mão. Cinzas caem como neve."
+          },
+          {
+            "image": "assets/media/2rs_25/2rs25_muros_derrubados_frame.jpg",
+            "label": "2/3 · Os muros caem (2 Rs 25.10–12)",
+            "mediaHint": "Plano aberto: soldados babilônios derrubam os muros com alavancas. Uma fila de cativos sai pela porta. Alguns pobres, com enxadas, ficam para trás nas vinhas, olhando."
+          },
+          {
+            "image": "assets/media/2rs_25/2rs25_bronze_em_pedacos_frame.jpg",
+            "label": "3/3 · O bronze de Salomão (2 Rs 25.13–17)",
+            "mediaHint": "Plano médio: homens serram uma coluna de bronze tombada, com capitel de romãs. O grande tanque aparece partido ao fundo, e carroças cedem sob o peso."
+          }
+        ]
+      },
+      {
+        "id": "post-2rs25-gedalias-em-mispa",
+        "type": "carousel",
+        "characterId": "gedalias",
+        "time": "Mispá · Governo de Judá",
+        "ref": "2 Rs 25.18–26 · ONBV",
+        "badge": "2 Reis 25 · Parte 3/4 · Vivam na Terra",
+        "image": null,
+        "mediaHint": "Plano aberto: Nebuzaradã, comandante da guarda (uns 45 anos, barba quadrada, elmo de bronze e capa preta) apresenta a Nabucodonosor, em Ribla, o sumo sacerdote Seraías e outros prisioneiros amarrados. Sacerdotes de cabeça erguida. A execução não aparece. Aparência canônica: Nabucodonosor.",
+        "featuredCharacters": [
+          "nabucodonosor",
+          "gedalias"
+        ],
+        "likes": 794,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei da Babilônia me nomeou governador dos que ficaram. Em Mispá, recebi os chefes que ainda resistiam e prometi: vivam na terra, submetam-se ao rei da Babilônia, e tudo irá bem. Entre eles estava Ismael, da família real. Eu o recebi como aos outros."
+          }
+        ],
+        "verse": {
+          "id": "2rs-25-18-26",
+          "ref": "2 Reis 25.18–26",
+          "book": "2rs",
+          "chapter": 25,
+          "fromVerse": 18,
+          "toVerse": 26,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.25.NVI"
+        },
+        "contextNote": "Ismael mata Gedalias no sétimo mês, e o povo foge para o Egito (2 Rs 25.25–26). Joanã tinha avisado Gedalias, que não acreditou (Jr 40.13–16).",
+        "comments": [
+          {
+            "characterId": "jeremias",
+            "role": "Profeta",
+            "text": "Eu fiquei com ele em Mispá. Era um homem bom, que não sabia desconfiar."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_25/2rs25_sacerdotes_em_ribla_frame.jpg",
+            "label": "1/4 · Prisioneiros para Ribla (2 Rs 25.18–21)",
+            "mediaHint": "Plano aberto: Nebuzaradã, comandante da guarda (uns 45 anos, barba quadrada, elmo de bronze e capa preta) apresenta a Nabucodonosor, em Ribla, o sumo sacerdote Seraías e outros prisioneiros amarrados. Sacerdotes de cabeça erguida. A execução não aparece. Aparência canônica: Nabucodonosor.",
+            "featuredCharacters": [
+              "nabucodonosor"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_25/2rs25_gedalias_em_mispa_frame.jpg",
+            "label": "2/4 · A promessa de Gedalias (2 Rs 25.22–24)",
+            "mediaHint": "Plano médio num pátio em Mispá: Gedalias, de braços abertos, fala a chefes de guerra empoeirados. Ismael, filho de Netanias (uns 30 anos, olhar frio, manto nobre rasgado na barra), no fundo, é o único que não sorri. Aparência canônica: Gedalias.",
+            "featuredCharacters": [
+              "gedalias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_25/2rs25_traicao_de_ismael_frame.jpg",
+            "label": "3/4 · O jantar em Mispá (2 Rs 25.25)",
+            "mediaHint": "Plano médio à mesa: Gedalias oferece pão a Ismael, filho de Netanias (uns 30 anos, olhar frio, manto nobre rasgado na barra). Debaixo da mesa se vê a mão de Ismael num punhal, e dez homens esperam encostados à parede. O ataque não aparece. Aparência canônica: Gedalias.",
+            "featuredCharacters": [
+              "gedalias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_25/2rs25_fuga_para_o_egito_frame.jpg",
+            "label": "4/4 · A fuga para o Egito (2 Rs 25.26)",
+            "mediaHint": "Plano aberto: famílias e soldados de Judá seguem com pressa pela estrada do deserto rumo ao sul. Ao longe, um posto de fronteira do Egito. Rostos virados para trás."
+          }
+        ]
+      },
+      {
+        "id": "post-2rs25-joaquim-libertado",
+        "type": "carousel",
+        "characterId": "joaquim_rei",
+        "time": "Babilônia · Mesa do Rei",
+        "ref": "2 Rs 25.27–30 · ONBV",
+        "badge": "2 Reis 25 · Parte 4/4 · Roupas Novas",
+        "image": null,
+        "mediaHint": "Contraluz: a porta da cela se abre, e Joaquim, agora com 55 anos, barba grisalha e roupa gasta, protege os olhos da luz. Aparência canônica: Joaquim (Jeconias).",
+        "featuredCharacters": [
+          "joaquim_rei"
+        ],
+        "likes": 877,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Passei trinta e sete anos no exílio. Entrei na prisão aos dezoito e já era velho quando a porta se abriu. O novo rei da Babilônia me tratou com bondade, trocou as minhas roupas de prisioneiro e me deu um lugar à sua mesa todos os dias. A casa de Davi ainda respirava."
+          }
+        ],
+        "verse": {
+          "id": "2rs-25-27-30",
+          "ref": "2 Reis 25.27–30",
+          "book": "2rs",
+          "chapter": 25,
+          "fromVerse": 27,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.25.NVI"
+        },
+        "contextNote": "Joaquim, também chamado Jeconias, está na genealogia de Jesus (Mt 1.11–12).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_25/2rs25_joaquim_sai_da_prisao_frame.jpg",
+            "label": "1/2 · A porta da prisão (2 Rs 25.27)",
+            "mediaHint": "Contraluz: a porta da cela se abre, e Joaquim, agora com 55 anos, barba grisalha e roupa gasta, protege os olhos da luz. Aparência canônica: Joaquim (Jeconias).",
+            "featuredCharacters": [
+              "joaquim_rei"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_25/2rs25_mesa_do_rei_da_babilonia_frame.jpg",
+            "label": "2/2 · À mesa do rei (2 Rs 25.28–30)",
+            "mediaHint": "Plano aberto num salão rico da Babilônia: Joaquim, de roupas novas, senta-se à mesa ao lado de Evil-Merodaque, rei da Babilônia (uns 40 anos, barba cacheada, tiara e manto azul-real), acima dos outros reis cativos. Ele segura o pão com as duas mãos, emocionado. Aparência canônica: Joaquim (Jeconias).",
+            "featuredCharacters": [
+              "joaquim_rei"
+            ]
           }
         ]
       }
@@ -98,7 +331,7 @@
       "characterId": "zedequias",
       "videoAsset": "assets/media/2rs_25/videos/2rs25_queda_jerusalem_reel.mp4",
       "posterAsset": "assets/media/2rs_25/2rs25_queda_jerusalem_post.jpg",
-      "mediaHint": "O templo de Jerusalém em chamas visto à distância, com os muros derrubados e uma fila de exilados acorrentados descendo a encosta em direção à Babilônia sob um céu vermelho.",
+      "mediaHint": "Plano aberto sob céu vermelho: o templo de Jerusalém em chamas. Nebuzaradã, comandante da guarda (uns 45 anos, barba quadrada, elmo de bronze e capa preta), a cavalo, no pátio, com a tocha ainda na mão. Cinzas caem como neve.",
       "durationLabel": "0:31",
       "likes": 1115,
       "caption": "O templo queimou, e a última coisa que vi foi a queda da minha casa.",

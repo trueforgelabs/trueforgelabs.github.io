@@ -82,33 +82,55 @@
   "postsByEra": {
     "js_15": [
       {
+        "id": "post-js15-fronteiras-juda",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Território de Judá · Do Mar Morto ao Mediterrâneo",
+        "ref": "Js 15.1–12 · ONBV",
+        "badge": "Josué 15 · Parte 1/3 · As Fronteiras da Tribo de Judá",
+        "image": "assets/media/js_15/js15_fronteiras_juda_post.jpg",
+        "mediaHint": "Panorama das serras, vales e planícies de Judá estendendo-se do mar Salgado até o mar Mediterrâneo, marcados por marcos de pedra de fronteira.",
+        "featuredCharacters": [
+          "calebe"
+        ],
+        "likes": 730,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A primeira sorte da partilha em Canaã caiu sobre a tribo de Judá, estendendo-se do extremo sul perto de Edom e do mar Salgado até as margens do grande mar Mediterrâneo."
+          }
+        ],
+        "verse": {
+          "id": "js-15-1-12",
+          "ref": "Josué 15.1–12",
+          "book": "js",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.15.NVI"
+        },
+        "contextNote": "Judá recebe a porção mais extensa do sul, território onde mais tarde se erguerão Belém, Hebrom e Jerusalém.",
+        "comments": []
+      },
+      {
         "id": "post-js15-acsa-fontes",
         "type": "image",
         "characterId": "acsa",
-        "time": "Hebrom e Neguebe · Território de Judá",
-        "ref": "Js 15.1–63 · ONBV",
-        "badge": "Josué 15 · Herança de Judá · Fontes de Acsa",
+        "time": "Hebrom e Debir · Terras de Calebe",
+        "ref": "Js 15.13–19 · ONBV",
+        "badge": "Josué 15 · Parte 2/3 · Dá-me Fontes de Água!",
         "image": "assets/media/js_15/js15_acsa_fontes_post.jpg",
         "mediaHint": "Acsa descendo do jumento diante de seu pai Calebe em uma colina ensolarada do Neguebe, com Otniel ao lado e nascentes cristalinas brilhando no vale ao fundo.",
         "featuredCharacters": [
           "acsa",
-          "otniel",
-          "calebe"
+          "calebe",
+          "otniel"
         ],
-        "likes": 1075,
+        "likes": 915,
         "captionParts": [
           {
             "type": "text",
-            "value": "Depois que "
-          },
-          {
-            "type": "mention",
-            "characterId": "otniel",
-            "value": "@otniel.quenez"
-          },
-          {
-            "type": "text",
-            "value": " conquistou Quiriate-Sefer com bravura, fui até meu pai "
+            "value": "Meu pai "
           },
           {
             "type": "mention",
@@ -117,25 +139,34 @@
           },
           {
             "type": "text",
-            "value": " pedir uma bênção completa: além da terra do Neguebe, pedi "
+            "value": " expulsou os gigantes de Hebrom e ofereceu minha mão a quem conquistasse Quiriate-Sefer — e o bravo "
+          },
+          {
+            "type": "mention",
+            "characterId": "otniel",
+            "value": "@otniel.quenez"
+          },
+          {
+            "type": "text",
+            "value": " venceu! Mas a terra que recebi era seca no sul; desci do jumento diante do meu pai e pedi uma bênção a mais: "
           },
           {
             "type": "term",
             "key": "fontesDeAgua",
-            "value": "fontes de água"
+            "value": "dá-me fontes de água"
           },
           {
             "type": "text",
-            "value": " — e ele me concedeu as fontes superiores e inferiores!"
+            "value": "! E ele me deu as fontes superiores e inferiores!"
           }
         ],
         "verse": {
-          "id": "js-15-1-63",
-          "ref": "Josué 15.1–63",
+          "id": "js-15-13-19",
+          "ref": "Josué 15.13–19",
           "book": "js",
           "chapter": 15,
-          "fromVerse": 1,
-          "toVerse": 63,
+          "fromVerse": 13,
+          "toVerse": 19,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.15.NVI"
         },
         "contextNote": "Josué 15 detalha o extenso território de Judá e apresenta Otniel, que mais tarde se tornaria o primeiro juiz de Israel.",
@@ -153,6 +184,37 @@
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-js15-cidades-juda",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Serras, Planície e Neguebe de Judá",
+        "ref": "Js 15.20–63 · ONBV",
+        "badge": "Josué 15 · Parte 3/3 · Cidades de Judá e Jerusalém",
+        "image": "assets/media/js_15/js15_cidades_juda_post.jpg",
+        "mediaHint": "Vista ensolarada de aldeias agrícolas, vinhedos e cidades amuralhadas nas colinas de Judá com a fortaleza jebuseia de Jerusalém ao fundo ainda por conquistar.",
+        "featuredCharacters": [
+          "calebe"
+        ],
+        "likes": 725,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mais de cem cidades entre o Neguebe, a Sefelá, as montanhas e o deserto foram entregues às famílias de Judá — mas os jebuseus ainda permaneceram habitando em Jerusalém ao lado dos judeus."
+          }
+        ],
+        "verse": {
+          "id": "js-15-20-63",
+          "ref": "Josué 15.20–63",
+          "book": "js",
+          "chapter": 15,
+          "fromVerse": 20,
+          "toVerse": 63,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.15.NVI"
+        },
+        "contextNote": "A fortaleza jebuseia de Jerusalém só seria tomada séculos depois pelo rei Davi (2 Sm 5.6–7).",
+        "comments": []
       }
     ]
   },

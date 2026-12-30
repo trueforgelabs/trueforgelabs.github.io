@@ -1,19 +1,5 @@
 {
-  "characters": {
-    "anciaos_israel": {
-      "id": "anciaos_israel",
-      "name": "Anciãos de Israel",
-      "handle": "@anciaos.israel",
-      "avatar": "assets/characters/anciaos_israel/avatar.jpg",
-      "sheetAsset": "assets/characters/anciaos_israel/sheet.jpg",
-      "status": "Guardiões da memória e da justiça",
-      "statusType": "active",
-      "lifecycle": "present",
-      "era": "dt_01",
-      "bio": "Líderes experientes escolhidos em cada tribo para julgar com equidade, guardar a aliança e conduzir as famílias de Israel às portas de Canaã.",
-      "lineage": "Chefes e Juízes das Doze Tribos de Israel"
-    }
-  },
+  "characters": {},
   "terms": {
     "carregouComoPai": {
       "word": "carregou vocês como um pai carrega o filho",
@@ -35,7 +21,6 @@
         "moises",
         "josue",
         "calebe",
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -61,66 +46,38 @@
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Além do Jordão",
-        "ref": "Dt 1.1–46 · ONBV",
-        "badge": "Deuteronômio 1 · 1º Discurso · Memória de Cades",
+        "ref": "Dt 1.1–25 · ONBV",
+        "badge": "Deuteronômio 1 · Parte 1/2 · Já Ficaram Muito Tempo Neste Monte",
         "image": "assets/media/dt_01/dt01_moabe_discurso_post.jpg",
         "mediaHint": "Moisés falando do alto de uma elevação rochosa em Moabe diante de Josué, Calebe, anciãos e famílias israelitas, apontando em direção ao vale do Jordão e às colinas de Canaã.",
         "featuredCharacters": [
           "moises",
           "josue",
-          "calebe",
-          "anciaos_israel"
+          "calebe"
         ],
         "likes": 948,
         "captionParts": [
           {
             "type": "text",
-            "value": "São apenas onze dias de caminhada de Horebe até Cades-Barneia — e levamos quarenta anos para chegar aqui. Hoje, diante dos "
-          },
-          {
-            "type": "mention",
-            "characterId": "anciaos_israel",
-            "value": "@anciaos.israel"
-          },
-          {
-            "type": "text",
-            "value": ", de "
-          },
-          {
-            "type": "mention",
-            "characterId": "calebe",
-            "value": "@calebe.juda"
-          },
-          {
-            "type": "text",
-            "value": " e de "
-          },
-          {
-            "type": "mention",
-            "characterId": "josue",
-            "value": "@josue"
-          },
-          {
-            "type": "text",
-            "value": ", eu lembro a cada família: não tenham pavor das muralhas lá na frente! No deserto inteiro o Senhor "
+            "value": "Nas campinas de Moabe, reuni a nova geração para relembrar nossa caminhada desde o Horebe: como nomeei juízes justos e como o Senhor nos "
           },
           {
             "type": "term",
             "key": "carregouComoPai",
-            "value": "carregou vocês como um pai carrega o filho"
+            "value": "carregou nos braços como um pai"
           },
           {
             "type": "text",
-            "value": ". A incredulidade atrasou a geração passada; agora a promessa está bem diante dos seus olhos!"
+            "value": " carrega o filho pelo deserto!"
           }
         ],
         "verse": {
-          "id": "dt-01-1-46",
-          "ref": "Deuteronômio 1.1–46",
+          "id": "dt-01-1-25",
+          "ref": "Deuteronômio 1.1–25",
           "book": "dt",
           "chapter": 1,
           "fromVerse": 1,
-          "toVerse": 46,
+          "toVerse": 25,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.1.NVI"
         },
         "contextNote": "Deuteronômio significa 'Segunda Lei' (repetição solene da aliança à nova geração). O 1º discurso (Dt 1–4) revisita a história recente para despertar confiança e obediência.",
@@ -138,12 +95,63 @@
             ]
           },
           {
-            "characterId": "anciaos_israel",
-            "role": "Juízes das tribos",
-            "text": "Guardamos no peito aquela regra que recebemos desde o começo: ouvir o pequeno tanto quanto o grande, sem jamais torcer o juízo por medo de ninguém.",
+            "characterId": "calebe",
+            "role": "Fiel de coração inteiro",
+            "text": "Guardo no peito aquela regra que Moisés nos ensinou desde o começo: ouvir o pequeno tanto quanto o grande, sem jamais torcer o juízo por medo de ninguém.",
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-dt01-licao-cades",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Além do Jordão",
+        "ref": "Dt 1.26–46 · ONBV",
+        "badge": "Deuteronômio 1 · Parte 2/2 · A Lição Amarga de Cades",
+        "image": "assets/media/dt_01/dt01_licao_cades_post.jpg",
+        "mediaHint": "Moisés aponta solenemente o horizonte do deserto lembrando à nova geração a incredulidade de Cades-Barneia e a fidelidade de Calebe e Josué.",
+        "featuredCharacters": [
+          "moises",
+          "josue",
+          "calebe"
+        ],
+        "likes": 938,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Lembrei também o dia em que o medo paralisou nossos pais em Cades-Barneia diante das cidades muradas — só "
+          },
+          {
+            "type": "mention",
+            "characterId": "calebe",
+            "value": "@calebe.juda"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " creram! Não repitam o medo que custou quarenta anos: o Senhor vai adiante de vocês!"
+          }
+        ],
+        "verse": {
+          "id": "dt-01-26-46",
+          "ref": "Deuteronômio 1.26–46",
+          "book": "dt",
+          "chapter": 1,
+          "fromVerse": 26,
+          "toVerse": 46,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.1.NVI"
+        },
+        "contextNote": "Cada ensinamento em Moabe traduz o amor a Deus em justiça prática na vida diária.",
+        "comments": []
       }
     ]
   },

@@ -3,9 +3,9 @@
   "terms": {
     "alegriaDianteDeDeus": {
       "word": "alegrar-se diante do Senhor com toda a família e o levita",
-      "characterId": "levitas_arca",
-      "question": "Por que Deus proibiu oferecer sacrifícios em qualquer monte ou árvore frondosa quando chegarem a Canaã?",
-      "characterAnswer": "Para proteger a unidade e a pureza da nossa fé! Se cada colina tivesse seu próprio altar improvisado, logo misturaríamos o culto ao Senhor com as práticas cruéis da idolatria — que chegavam ao horror de queimar filhos e filhas no fogo! Um só lugar escolhido por Deus nos mantém unidos, alegres e fiéis.",
+      "characterId": "criacao",
+      "question": "Por que Deus proibiu oferecer sacrifícios em qualquer monte ou árvore frondosa quando Israel chegasse a Canaã?",
+      "characterAnswer": "Para proteger a unidade e a pureza da adoração. Se cada colina tivesse seu altar improvisado, o culto ao Senhor logo se misturaria às práticas idólatras de Canaã. Um só santuário escolhido por Deus mantinha o povo unido, alegre e fiel.",
       "appNote": "Dt 12.7, 12, 18 repete o verbo 'alegrar-se' como marca do culto bíblico autêntico — sempre incluindo os levitas que não possuíam terras próprias.",
       "ref": "Dt 12.5–12, 31 · ONBV"
     }
@@ -19,7 +19,6 @@
       "description": "Iniciando as leis de vida em Canaã, Moisés ordena centralizar a adoração no lugar que o Senhor escolher para habitar seu Nome, celebrando em alegria com famílias e levitas e rejeitando ritos cruéis.",
       "avatars": [
         "moises",
-        "levitas_arca",
         "eleazar",
         "criacao"
       ],
@@ -30,12 +29,12 @@
     "dt_12": [
       {
         "id": "st-dt12-1",
-        "characterId": "levitas_arca",
+        "characterId": "criacao",
         "time": "Campinas de Moabe · Unidade de Culto",
         "image": "assets/media/dt_12/dt12_lugar_adoracao_post.jpg",
         "mediaHint": "Famílias israelitas reunidas em refeição alegre e reverente diante do santuário sob céu dourado, partilhando pão e frutas com os levitas.",
         "ref": "Dt 12.1–32 · ONBV",
-        "caption": "No lugar que o Senhor escolher, a adoração nunca é triste nem isolada: filhos, filhas, servos e levitas se alegram juntos diante da presença do nosso Deus!"
+        "caption": "No lugar escolhido pelo Senhor, a adoração é comunitária e alegre: filhos, filhas, servos e levitas celebram juntos diante da presença de Deus."
       }
     ]
   },
@@ -46,38 +45,37 @@
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Código da Aliança",
-        "ref": "Dt 12.1–32 · ONBV",
-        "badge": "Deuteronômio 12 · Adoração & Alegria",
+        "ref": "Dt 12.1–19 · ONBV",
+        "badge": "Deuteronômio 12 · Parte 1/2 · Alegria em Família Diante de Deus",
         "image": "assets/media/dt_12/dt12_lugar_adoracao_post.jpg",
         "mediaHint": "Cena comunitária luminosa: famílias das doze tribos e levitas celebrando juntos diante do santuário, contrastando paz e alegria com a destruição de altares idólatras.",
         "featuredCharacters": [
           "moises",
-          "levitas_arca",
           "eleazar"
         ],
         "likes": 812,
         "captionParts": [
           {
             "type": "text",
-            "value": "Quando o Senhor lhes der descanso em Canaã, não ofereçam sacrifícios em qualquer colina como faziam as nações! Busquem o lugar que o Senhor escolher para pôr o seu Nome — e ali venham "
+            "value": "Na terra prometida, derrubem os altares espalhados pelas colinas e busquem o lugar que o Senhor escolher para pôr o Seu nome — ali celebrem com "
           },
           {
             "type": "term",
             "key": "alegriaDianteDeDeus",
-            "value": "alegrar-se diante do Senhor com toda a família e o levita"
+            "value": "alegria diante de Deus"
           },
           {
             "type": "text",
-            "value": ". Nas cidades vocês podem comer livremente do fruto do trabalho, respeitando sempre o sangue porque o sangue é a vida. E jamais imitem os ritos cruéis das nações, que chegaram a sacrificar seus próprios filhos no fogo!"
+            "value": " com filhos, servos e o levita da cidade!"
           }
         ],
         "verse": {
-          "id": "dt-12-1-32",
-          "ref": "Deuteronômio 12.1–32",
+          "id": "dt-12-1-19",
+          "ref": "Deuteronômio 12.1–19",
           "book": "dt",
           "chapter": 12,
           "fromVerse": 1,
-          "toVerse": 32,
+          "toVerse": 19,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.12.NVI"
         },
         "contextNote": "Dt 12 inaugura o Código Deuteronômico (Dt 12–26), estruturando culto, justiça, economia e compaixão social para a vida sedentária na Terra Prometida.",
@@ -89,6 +87,38 @@
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-dt12-nao-imitar",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Código da Aliança",
+        "ref": "Dt 12.20–32 · ONBV",
+        "badge": "Deuteronômio 12 · Parte 2/2 · Liberdade na Mesa e Adoração Pura",
+        "image": "assets/media/dt_12/dt12_nao_imitar_post.jpg",
+        "mediaHint": "Famílias israelitas em uma aldeia distante preparando sua refeição cotidiana em gratidão enquanto Moisés adverte para jamais copiar cultos cruéis das nações.",
+        "featuredCharacters": [
+          "moises",
+          "eleazar"
+        ],
+        "likes": 802,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nas cidades distantes vocês podem preparar seu alimento cotidiano em paz — apenas sem consumir sangue — e jamais imitem os ritos pagãos das nações perguntando como eles adoravam seus deuses!"
+          }
+        ],
+        "verse": {
+          "id": "dt-12-20-32",
+          "ref": "Deuteronômio 12.20–32",
+          "book": "dt",
+          "chapter": 12,
+          "fromVerse": 20,
+          "toVerse": 32,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.12.NVI"
+        },
+        "contextNote": "Cada ensinamento em Moabe traduz o amor a Deus em justiça prática na vida diária.",
+        "comments": []
       }
     ]
   },

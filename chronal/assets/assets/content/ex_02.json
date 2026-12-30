@@ -194,12 +194,12 @@
     "ex_02": [
       {
         "id": "post-ex02-cesto-nilo",
-        "type": "image",
+        "type": "carousel",
         "characterId": "miria",
         "time": "Margens do Nilo · A pequena arca",
         "ref": "Êx 2.1–10 · ONBV",
         "badge": "Êxodo 2 · Parte 1/3 · Tirado das águas",
-        "image": "assets/media/ex_02/ex02_cesto_nilo_post.jpg",
+        "image": null,
         "mediaHint": "Manhã dourada nas margens do Nilo: a filha do Faraó (aparência canônica) segurando emocionada o recém-nascido Moisés retirado do cesto de papiro vedado com betume enquanto a jovem Miriã se aproxima corajosa.",
         "featuredCharacters": [
           "moises",
@@ -250,16 +250,33 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.2.NVI"
         },
         "contextNote": "Que obra-prima da ironia divina: o próprio palácio do Faraó que decretou a morte dos meninos hebreus acaba sustentando, educando e protegendo o futuro libertador de Israel!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_02/ex02_cesto_nilo_post.jpg",
+            "label": "1/2 · Joquebede coloca o cesto no Nilo sob o olhar de Miriã (Êx 2.1–4)",
+            "featuredCharacters": [
+              "miria"
+            ]
+          },
+          {
+            "image": "assets/media/ex_02/ex02_filha_farao_resgate_frame.jpg",
+            "label": "2/2 · A filha de Faraó resgata o bebê e o chama Moisés (Êx 2.5–10)",
+            "featuredCharacters": [
+              "miria",
+              "moises"
+            ]
+          }
+        ]
       },
       {
         "id": "post-ex02-fuga-midia",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Egito → Poço de Midiã · Quarenta anos de deserto",
         "ref": "Êx 2.11–22 · ONBV",
         "badge": "Diálogo · Parte 2/3 · Do palácio ao poço",
-        "image": "assets/media/ex_02/ex02_poco_midia_post.jpg",
+        "image": null,
         "mediaHint": "Poço ensolarado em Midiã: Moisés (aparência canônica, deixando as roupas egípcias pela simplicidade do deserto) conversando acolhido na tenda de Jetro (aparência canônica) e Zípora (aparência canônica).",
         "featuredCharacters": [
           "moises",
@@ -317,6 +334,23 @@
                 "role": "Um novo lar em Midiã (Êx 2.21–22)",
                 "text": "Moisés concordou em morar conosco, dei-lhe minha filha Zípora por esposa, e quando nasceu o primeiro filho ele o chamou Gérson — pois disse: “Tornei-me estrangeiro em terra estranha.”"
               }
+            ]
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/ex_02/ex02_fuga_egito_frame.jpg",
+            "label": "1/2 · Moisés defende um hebreu e foge para o deserto de Midiã (Êx 2.11–15)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/ex_02/ex02_poco_midia_post.jpg",
+            "label": "2/2 · No poço de Midiã, acolhida de Jetro e casamento com Zípora (Êx 2.16–22)",
+            "featuredCharacters": [
+              "moises",
+              "zipora"
             ]
           }
         ]

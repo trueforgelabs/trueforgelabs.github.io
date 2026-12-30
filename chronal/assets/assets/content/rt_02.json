@@ -59,38 +59,19 @@
         "type": "image",
         "characterId": "boaz",
         "time": "Campos de Cevada · Belém",
-        "ref": "Rt 2.1–23 · ONBV",
-        "badge": "Rute 2 · Respigar na Colheita · Sob as Asas do Senhor",
+        "ref": "Rt 2.1–7 · ONBV",
+        "badge": "Rute 2 · Parte 1/4 · Quem é Essa Moça?",
         "image": "assets/media/rt_02/rt02_campos_boaz_post.jpg",
         "mediaHint": "Rute recolhendo espigas de cevada atrás dos ceifeiros num campo dourado de Belém, enquanto Boaz, de pé à sombra do abrigo, conversa com o capataz e a observa.",
         "featuredCharacters": [
           "boaz",
-          "rute",
-          "noemi"
+          "rute"
         ],
-        "likes": 774,
+        "likes": 878,
         "captionParts": [
           {
             "type": "text",
-            "value": "Ouvi tudo o que "
-          },
-          {
-            "type": "mention",
-            "characterId": "rute",
-            "value": "@rute.moabita"
-          },
-          {
-            "type": "text",
-            "value": " fez pela sogra dela, "
-          },
-          {
-            "type": "mention",
-            "characterId": "noemi",
-            "value": "@noemi.belem"
-          },
-          {
-            "type": "text",
-            "value": ". Pedi que ficasse no meu campo, bebesse das nossas vasilhas e comesse com os ceifeiros. E combinei com os rapazes: deixem cair algumas espigas dos feixes para ela, de propósito. É o mínimo para quem veio se abrigar sob as asas do Senhor. Nossa Lei manda deixar o "
+            "value": "Cheguei de Belém saudando meus ceifeiros em nome do Senhor e logo notei uma jovem estrangeira trabalhando sem descanso atrás dos segadores para "
           },
           {
             "type": "term",
@@ -99,19 +80,78 @@
           },
           {
             "type": "text",
-            "value": " para o estrangeiro e a viúva."
+            "value": " espigas sobradas. Perguntei ao capataz quem ela era e soube que se tratava de "
+          },
+          {
+            "type": "mention",
+            "characterId": "rute",
+            "value": "@rute.moabita"
+          },
+          {
+            "type": "text",
+            "value": ", que deixou tudo em Moabe para cuidar da minha parenta "
+          },
+          {
+            "type": "mention",
+            "characterId": "noemi",
+            "value": "@noemi.belem"
+          },
+          {
+            "type": "text",
+            "value": "."
           }
         ],
         "verse": {
-          "id": "rt-02-1-23",
-          "ref": "Rute 2.1–23",
+          "id": "rt-02-1-7",
+          "ref": "Rute 2.1–7",
           "book": "rt",
           "chapter": 2,
           "fromVerse": 1,
-          "toVerse": 23,
+          "toVerse": 7,
           "externalUrl": "https://www.bible.com/pt/bible/129/RUT.2.NVI"
         },
-        "contextNote": "Noemi identifica Boaz como 'um dos nossos resgatadores' (Rt 2.20): o parente próximo que tinha o direito e o dever de resgatar terras e pessoas da família (Lv 25.25).",
+        "contextNote": "A Lei de Levítico 19.9–10 garantia aos pobres e estrangeiros o direito de recolher as espigas deixadas pelos ceifeiros.",
+        "comments": []
+      },
+      {
+        "id": "post-rt02-protecao-boaz",
+        "type": "image",
+        "characterId": "boaz",
+        "time": "Lavoura de Boaz · Belém",
+        "ref": "Rt 2.8–13 · ONBV",
+        "badge": "Rute 2 · Parte 2/4 · Debaixo das Asas do Senhor",
+        "image": "assets/media/rt_02/rt02_protecao_boaz_post.jpg",
+        "mediaHint": "Entre feixes dourados de cevada nos campos de Belém, o generoso Boaz fala com bondade protetora à humilde Rute que se curva agradecida diante dele, apontando as servas e os jarros de água fresca.",
+        "featuredCharacters": [
+          "boaz",
+          "rute"
+        ],
+        "likes": 915,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Falei diretamente com "
+          },
+          {
+            "type": "mention",
+            "characterId": "rute",
+            "value": "@rute.moabita"
+          },
+          {
+            "type": "text",
+            "value": ": fique colhendo junto às minhas servas, dei ordem aos rapazes para ninguém tocá-la e beba à vontade da água que eles tirarem! Ela se inclinou emocionada perguntando por que eu era tão bom com uma estrangeira — respondi que o Senhor Deus de Israel, sob cujas asas ela veio buscar refúgio, a recompense por inteiro!"
+          }
+        ],
+        "verse": {
+          "id": "rt-02-8-13",
+          "ref": "Rute 2.8–13",
+          "book": "rt",
+          "chapter": 2,
+          "fromVerse": 8,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.2.NVI"
+        },
+        "contextNote": "A imagem de 'refugiar-se sob as asas do Senhor' (Rt 2.12) reaparece em Rute 3.9 quando ela pede a Boaz que estenda sua 'asa/capa' sobre ela.",
         "comments": [
           {
             "characterId": "rute",
@@ -124,7 +164,109 @@
                 "text": "Que o Senhor, o Deus de Israel, a recompense ricamente por tudo o que você fez, minha filha!"
               }
             ]
+          }
+        ]
+      },
+      {
+        "id": "post-rt02-refeicao-espigas",
+        "type": "image",
+        "characterId": "rute",
+        "time": "Sombra dos Ceifeiros · Meio-Dia",
+        "ref": "Rt 2.14–17 · ONBV",
+        "badge": "Rute 2 · Parte 3/4 · Grãos Tostados e Feixes de Propósito",
+        "image": "assets/media/rt_02/rt02_refeicao_espigas_post.jpg",
+        "mediaHint": "Ao meio-dia à sombra de uma oliveira junto aos campos de cevada, Boaz oferece grãos tostados e pão a Rute sentada com os ceifeiros, enquanto ao fundo os trabalhadores deixam cair feixes extras de cevada de propósito para ela colher.",
+        "featuredCharacters": [
+          "rute",
+          "boaz"
+        ],
+        "likes": 864,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na hora do almoço, "
           },
+          {
+            "type": "mention",
+            "characterId": "boaz",
+            "value": "@boaz.belem"
+          },
+          {
+            "type": "text",
+            "value": " me chamou para sentar com os ceifeiros, molhar pão no vinagre e me serviu tantos grãos tostados que comi até me fartar e ainda sobrou para levar a "
+          },
+          {
+            "type": "mention",
+            "characterId": "noemi",
+            "value": "@noemi.belem"
+          },
+          {
+            "type": "text",
+            "value": "! Sem que eu soubesse, ele ordenou aos segadores que deixassem cair espigas de propósito no meu caminho — bati a cevada até o entardecer e juntei quase vinte quilos!"
+          }
+        ],
+        "verse": {
+          "id": "rt-02-14-17",
+          "ref": "Rute 2.14–17",
+          "book": "rt",
+          "chapter": 2,
+          "fromVerse": 14,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.2.NVI"
+        },
+        "contextNote": "Um efa de cevada (Rt 2.17) pesava cerca de 13 a 20 kg — sustento para semanas, prova da generosidade abundante de Boaz.",
+        "comments": []
+      },
+      {
+        "id": "post-rt02-cevada-noemi",
+        "type": "image",
+        "characterId": "noemi",
+        "time": "Casa de Noemi · Entardecer em Belém",
+        "ref": "Rt 2.18–23 · ONBV",
+        "badge": "Rute 2 · Parte 4/4 · Ele é Nosso Resgatador!",
+        "image": "assets/media/rt_02/rt02_cevada_noemi_post.jpg",
+        "mediaHint": "Na acolhedora casa simples de pedra em Belém ao pôr do sol, Rute despeja sobre um pano um monte generoso de cevada debulhada e entrega sobras de grãos tostados à maravilhada Noemi, cujo rosto se ilumina de esperança ao ouvir o nome de Boaz.",
+        "featuredCharacters": [
+          "noemi",
+          "rute",
+          "boaz"
+        ],
+        "likes": 892,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "rute",
+            "value": "@rute.moabita"
+          },
+          {
+            "type": "text",
+            "value": " entrou em casa carregando todo aquele cesto de cevada e ainda me deu o que guardou do almoço, meu coração disparou! Onde você colheu hoje? Quando ela disse o nome de "
+          },
+          {
+            "type": "mention",
+            "characterId": "boaz",
+            "value": "@boaz.belem"
+          },
+          {
+            "type": "text",
+            "value": ", louvei ao Senhor que não retirou sua bondade dos vivos nem dos mortos: esse homem é um dos nossos parentes resgatadores!"
+          }
+        ],
+        "verse": {
+          "id": "rt-02-18-23",
+          "ref": "Rute 2.18–23",
+          "book": "rt",
+          "chapter": 2,
+          "fromVerse": 18,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.2.NVI"
+        },
+        "contextNote": "Noemi identifica Boaz como 'um dos nossos resgatadores' (Rt 2.20): o parente próximo que tinha o direito e o dever de resgatar terras e pessoas da família (Lv 25.25).",
+        "comments": [
           {
             "characterId": "noemi",
             "role": "Sogra de Rute",

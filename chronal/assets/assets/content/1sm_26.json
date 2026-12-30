@@ -42,41 +42,23 @@
     "1sm_26": [
       {
         "id": "post-1sm26-lanca-jarro",
-        "type": "image",
+        "type": "carousel",
         "characterId": "davi",
-        "time": "Acampamento de Saul · Colina de Haquila",
-        "ref": "1 Sm 26.1–25 · ONBV",
-        "badge": "1 Samuel 26 · Haquila · Mais uma Vez Poupado",
-        "image": "assets/media/1sm_26/1sm26_lanca_jarro_post.jpg",
-        "mediaHint": "Davi e Abisai passando na ponta dos pés pelo acampamento adormecido de Saul à noite, com a lança do rei fincada no chão ao lado da sua cabeça e Abner dormindo ao redor.",
+        "time": "Colina de Haquilá · Madrugada",
+        "ref": "1 Sm 26.1–12 · ONBV",
+        "badge": "1 Samuel 26 · Parte 1/2 · A Lança e o Jarro",
+        "image": null,
+        "mediaHint": "Sob o luar azulado no acampamento adormecido de Saul, Davi contendo o braço de Abisai enquanto apanha silenciosamente a lança fincada no chão e o jarro de água junto à cabeça do rei.",
         "featuredCharacters": [
           "davi",
           "saul",
           "abner"
         ],
-        "likes": 1062,
+        "likes": 875,
         "captionParts": [
           {
             "type": "text",
-            "value": "Abisai pediu: deixe-me cravar o rei no chão com a lança dele, de um só golpe! Eu não deixei. Levamos só "
-          },
-          {
-            "type": "term",
-            "key": "lancaEJarro",
-            "value": "a lança e o jarro de água"
-          },
-          {
-            "type": "text",
-            "value": " e subimos o monte. Gritei para "
-          },
-          {
-            "type": "mention",
-            "characterId": "abner",
-            "value": "@abner.comandante"
-          },
-          {
-            "type": "text",
-            "value": ": você é o maior homem de Israel e não guardou o seu rei? "
+            "value": "Desci à noite com Abisai até o centro do acampamento de "
           },
           {
             "type": "mention",
@@ -85,15 +67,104 @@
           },
           {
             "type": "text",
-            "value": " reconheceu minha voz e me abençoou."
+            "value": ". O Senhor fizera cair um sono profundo sobre o rei, "
+          },
+          {
+            "type": "mention",
+            "characterId": "abner",
+            "value": "@abner.comandante"
+          },
+          {
+            "type": "text",
+            "value": " e todos os três mil soldados. Abisai quis cravar a lança no chão de uma só vez, mas eu o impedi: pegamos apenas a "
+          },
+          {
+            "type": "term",
+            "key": "lancaEJarro",
+            "value": "lança e o jarro de água"
+          },
+          {
+            "type": "text",
+            "value": " junto à cabeça dele e saímos."
           }
         ],
         "verse": {
-          "id": "1sm-26-1-25",
-          "ref": "1 Samuel 26.1–25",
+          "id": "1sm-26-1-12",
+          "ref": "1 Samuel 26.1–12",
           "book": "1sm",
           "chapter": 26,
           "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.26.NVI"
+        },
+        "contextNote": "Pela segunda vez, Davi prova que respeita a autoridade instituída por Deus mesmo sofrendo perseguição injusta.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_26/1sm26_infiltracao_noite_frame.jpg",
+            "label": "1/2 · À noite, Davi e Abisai descem ao acampamento adormecido de Saul (1 Sm 26.1–7)",
+            "featuredCharacters": [
+              "davi",
+              "abisai",
+              "saul"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_26/1sm26_lanca_jarro_post.jpg",
+            "label": "2/2 · Davi impede Abisai e leva apenas a lança e o jarro de água (1 Sm 26.8–12)",
+            "featuredCharacters": [
+              "davi",
+              "abisai",
+              "saul"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm26-voz-na-colina",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Cume Oposto de Haquilá · Amanhecer",
+        "ref": "1 Sm 26.13–25 · ONBV",
+        "badge": "1 Samuel 26 · Parte 2/2 · Adeus a Saul",
+        "image": null,
+        "mediaHint": "Ao amanhecer no topo da colina oposta, Davi erguendo alto a lança real de Saul e gritando através do vale para Abner e o rei no acampamento abaixo.",
+        "featuredCharacters": [
+          "davi",
+          "saul",
+          "abner"
+        ],
+        "likes": 841,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Do alto do monte oposto, acordei "
+          },
+          {
+            "type": "mention",
+            "characterId": "abner",
+            "value": "@abner.comandante"
+          },
+          {
+            "type": "text",
+            "value": " erguendo a lança real: onde está a lança do rei e o jarro de água? "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " reconheceu minha voz, confessou que agira como insensato e me abençoou. Cada um seguiu seu caminho — e nunca mais nos vimos."
+          }
+        ],
+        "verse": {
+          "id": "1sm-26-13-25",
+          "ref": "1 Samuel 26.13–25",
+          "book": "1sm",
+          "chapter": 26,
+          "fromVerse": 13,
           "toVerse": 25,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.26.NVI"
         },
@@ -108,6 +179,25 @@
             "characterId": "abner",
             "role": "Comandante do exército",
             "text": "Quem é você que grita para o rei?"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_26/1sm26_voz_na_colina_post.jpg",
+            "label": "1/2 · Do alto da colina oposta, Davi acorda Abner exibindo a lança (1 Sm 26.13–20)",
+            "featuredCharacters": [
+              "davi",
+              "abner",
+              "saul"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_26/1sm26_despedida_saul_frame.jpg",
+            "label": "2/2 · Última bênção de Saul antes de seguirem caminhos opostos (1 Sm 26.21–25)",
+            "featuredCharacters": [
+              "saul",
+              "davi"
+            ]
           }
         ]
       }

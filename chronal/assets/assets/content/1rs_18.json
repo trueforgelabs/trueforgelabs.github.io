@@ -34,8 +34,7 @@
       "avatars": [
         "elias",
         "acabe",
-        "obadias_mordomo",
-        "anciaos_israel"
+        "obadias_mordomo"
       ],
       "playable": true
     }
@@ -56,55 +55,224 @@
   "postsByEra": {
     "1rs_18": [
       {
-        "id": "post-1rs18-monte-carmelo",
-        "type": "image",
+        "id": "post-1rs18-obadias-acabe",
+        "type": "carousel",
         "characterId": "elias",
-        "time": "Monte Carmelo · Hora do Sacrifício da Tarde",
-        "ref": "1 Rs 18.1–46 · ONBV",
-        "badge": "1 Reis 18 · Carmelo · O Deus que Responde com Fogo",
-        "image": "assets/media/1rs_18/1rs18_monte_carmelo_post.jpg",
-        "mediaHint": "Fogo descendo do céu sobre o altar encharcado de Elias no monte Carmelo, consumindo o novilho, as pedras e a água da valeta, enquanto profetas de Baal caem para trás e o povo se prostra.",
+        "time": "Estrada Seca de Samaria",
+        "ref": "1 Rs 18.1–19 · ONBV",
+        "badge": "1 Reis 18 · Parte 1/3 · O Encontro Com Acabe",
+        "image": null,
+        "mediaHint": "Numa estrada árida e rachada pela seca nas colinas de Samaria, o intrépido profeta Elias de manto peludo enfrenta face a face o rei Acabe em sua carruagem real, enquanto o mordomo Obadias acompanha tenso ao lado.",
         "featuredCharacters": [
           "elias",
+          "obadias_mordomo",
           "acabe",
-          "obadias_mordomo"
+          "jezabel"
         ],
-        "likes": 766,
+        "likes": 862,
         "captionParts": [
           {
             "type": "text",
-            "value": "Perguntei ao povo: até quando vocês vão ficar "
+            "value": "No terceiro ano de seca extrema, o Senhor mandou que eu me apresentasse a "
           },
           {
-            "type": "term",
-            "key": "oscilarEntreDois",
-            "value": "oscilando entre dois caminhos"
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
           },
           {
             "type": "text",
-            "value": "? Os profetas de Baal gritaram e se cortaram do amanhecer ao meio-dia, e ninguém respondeu. Reconstruí o altar com doze pedras, encharquei tudo de água três vezes e orei. O fogo do Senhor caiu e lambeu até a água da valeta. O povo gritou: o Senhor é Deus!"
+            "value": ". No caminho encontrei o fiel mordomo "
+          },
+          {
+            "type": "mention",
+            "characterId": "obadias_mordomo",
+            "value": "@obadias.palacio"
+          },
+          {
+            "type": "text",
+            "value": ", que arriscou a vida escondendo cem profetas da fúria de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jezabel",
+            "value": "@jezabel.sidom"
+          },
+          {
+            "type": "text",
+            "value": ". Quando o rei me viu e gritou 'perturbador de Israel!', respondi direto: quem perturbou Israel foi você seguindo Baal! Reúna todo o povo e os quatrocentos e cinquenta profetas de Baal no monte Carmelo!"
           }
         ],
         "verse": {
-          "id": "1rs-18-1-46",
-          "ref": "1 Reis 18.1–46",
+          "id": "1rs-18-1-19",
+          "ref": "1 Reis 18.1–19",
           "book": "1rs",
           "chapter": 18,
           "fromVerse": 1,
-          "toVerse": 46,
+          "toVerse": 19,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.18.NVI"
         },
-        "contextNote": "Depois do fogo, Elias ora sete vezes no alto do Carmelo até ver uma nuvem do tamanho da mão de um homem, e corre à frente do carro de Acabe até Jezreel (1 Rs 18.41–46).",
+        "contextNote": "Obadias demonstra que mesmo dentro da corte mais corrupta de Israel havia servos secretos fiéis ao Senhor.",
         "comments": [
           {
             "characterId": "obadias_mordomo",
             "role": "Administrador do palácio",
             "text": "O senhor não sabe que escondi cem profetas do Senhor em cavernas? Se eu disser ao rei que Elias está aqui e o Espírito levar você, ele me mata!"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_18/1rs18_obadias_caverna_frame.jpg",
+            "label": "1/3 · Obadias leva pão e água aos cem profetas na caverna (1 Rs 18.1–6)",
+            "featuredCharacters": [
+              "obadias_mordomo"
+            ]
           },
           {
-            "characterId": "anciaos_israel",
-            "role": "Povo de Israel",
-            "text": "O Senhor é Deus! O Senhor é Deus!"
+            "image": "assets/media/1rs_18/1rs18_encontro_obadias_frame.jpg",
+            "label": "2/3 · Obadias encontra Elias na estrada seca (1 Rs 18.7–15)",
+            "featuredCharacters": [
+              "obadias_mordomo",
+              "elias"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_18/1rs18_obadias_acabe_post.jpg",
+            "label": "3/3 · Elias enfrenta Acabe convocando o Carmelo (1 Rs 18.16–19)",
+            "featuredCharacters": [
+              "elias",
+              "acabe",
+              "obadias_mordomo"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs18-monte-carmelo",
+        "type": "carousel",
+        "characterId": "elias",
+        "time": "Alto do Monte Carmelo",
+        "ref": "1 Rs 18.20–39 · ONBV",
+        "badge": "1 Reis 18 · Parte 2/3 · Fogo do Céu no Carmelo",
+        "image": null,
+        "mediaHint": "No cume dramático do monte Carmelo diante de uma imensa multidão prostrada de joelhos, uma coluna resplandecente de fogo desce do céu consumindo o altar de doze pedras encharcado de água enquanto o profeta Elias ergue os braços em adoração.",
+        "featuredCharacters": [
+          "elias",
+          "acabe"
+        ],
+        "likes": 1042,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Perguntei a todo Israel: até quando vocês vão "
+          },
+          {
+            "type": "term",
+            "key": "oscilarEntreDois",
+            "value": "oscilar entre duas opiniões"
+          },
+          {
+            "type": "text",
+            "value": "? Os profetas de Baal gritaram até a tarde — e nenhum som, nenhuma resposta. Reconstruí o altar do Senhor com doze pedras, mandei derramar doze jarros de água até encher o rego e fiz uma oração simples. Na hora, o fogo do Senhor caiu do céu, consumiu o holocausto, a lenha, as pedras e lambeu toda a água! Todo o povo caiu com o rosto em terra clamando: só o Senhor é Deus!"
+          }
+        ],
+        "verse": {
+          "id": "1rs-18-20-39",
+          "ref": "1 Reis 18.20–39",
+          "book": "1rs",
+          "chapter": 18,
+          "fromVerse": 20,
+          "toVerse": 39,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.18.NVI"
+        },
+        "contextNote": "Baal era venerado pelos cananeus como o deus da tempestade e do relâmpago — o fogo do céu sobre um altar encharcado expôs sua total impotência.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Clamor no Carmelo",
+            "text": "Ao ver o fogo cair do céu e consumir o altar encharcado, todo o povo caiu com o rosto em terra clamando: 'O Senhor é Deus! O Senhor é Deus!'"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_18/1rs18_profetas_baal_frame.jpg",
+            "label": "1/3 · Profetas de Baal clamam em vão o dia inteiro (1 Rs 18.20–29)",
+            "featuredCharacters": [
+              "elias"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_18/1rs18_agua_no_altar_frame.jpg",
+            "label": "2/3 · Doze jarros de água encharcam o altar do Senhor (1 Rs 18.30–35)",
+            "featuredCharacters": [
+              "elias"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_18/1rs18_monte_carmelo_post.jpg",
+            "label": "3/3 · O fogo desce do céu e o povo clama: só o Senhor é Deus! (1 Rs 18.36–39)",
+            "featuredCharacters": [
+              "elias",
+              "acabe"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs18-nuvem-chuva",
+        "type": "carousel",
+        "characterId": "elias",
+        "time": "Cume do Carmelo até Jezreel",
+        "ref": "1 Rs 18.40–46 · ONBV",
+        "badge": "1 Reis 18 · Parte 3/3 · Uma Nuvem do Tamanho de Uma Mão",
+        "image": null,
+        "mediaHint": "Sob nuvens escuras de tempestade que avançam sobre o mar Mediterrâneo ao fundo e chuva torrencial caindo sobre a planície de Jezreel, o profeta Elias com a túnica presa ao cinto corre vigorosamente adiante da carruagem veloz do rei Acabe.",
+        "featuredCharacters": [
+          "elias",
+          "acabe"
+        ],
+        "likes": 925,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois que os falsos profetas de Baal foram julgados no ribeiro de Quisom, subi ao topo do Carmelo, inclinei o rosto entre os joelhos e orei sete vezes até meu servo avistar sobre o mar uma nuvem pequena como a mão de um homem! Em minutos o céu escureceu de vento e chuva pesada — a mão do Senhor veio sobre mim, prendi meu manto e corri adiante da carruagem de "
+          },
+          {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
+            "type": "text",
+            "value": " até a entrada de Jezreel!"
+          }
+        ],
+        "verse": {
+          "id": "1rs-18-40-46",
+          "ref": "1 Reis 18.40–46",
+          "book": "1rs",
+          "chapter": 18,
+          "fromVerse": 40,
+          "toVerse": 46,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.18.NVI"
+        },
+        "contextNote": "Depois do fogo, Elias ora sete vezes no alto do Carmelo até ver uma nuvem do tamanho da mão de um homem, e corre à frente do carro de Acabe até Jezreel (1 Rs 18.41–46).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_18/1rs18_pequena_nuvem_frame.jpg",
+            "label": "1/2 · Uma nuvem do tamanho da mão de um homem sobre o mar (1 Rs 18.40–44)",
+            "featuredCharacters": [
+              "elias"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_18/1rs18_nuvem_chuva_post.jpg",
+            "label": "2/2 · Tempestade e Elias correndo adiante da carruagem de Acabe (1 Rs 18.45–46)",
+            "featuredCharacters": [
+              "elias",
+              "acabe"
+            ]
           }
         ]
       }

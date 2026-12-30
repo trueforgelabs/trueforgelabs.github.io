@@ -57,43 +57,83 @@
   "postsByEra": {
     "2sm_19": [
       {
-        "id": "post-2sm19-volta-rei",
-        "type": "image",
-        "characterId": "barzilai",
-        "time": "Vau do Jordão · Retorno do Rei",
-        "ref": "2 Sm 19.1–43 · ONBV",
-        "badge": "2 Samuel 19 · Jordão · Despedida de Barzilai",
-        "image": "assets/media/2sm_19/2sm19_volta_rei_post.jpg",
-        "mediaHint": "O idoso Barzilai se despedindo de Davi com um abraço na margem do Jordão, enquanto Mefibosete, com barba por fazer, e Simei, prostrado, esperam sua vez de falar com o rei.",
+        "id": "post-2sm19-joabe-desperta-rei",
+        "type": "carousel",
+        "characterId": "joabe",
+        "time": "Portão de Maanaim",
+        "ref": "2 Sm 19.1–15 · ONBV",
+        "badge": "2 Samuel 19 · Parte 1/3 · Fale ao Coração do Povo",
+        "image": null,
+        "mediaHint": "No salão de Maanaim, o firme comandante Joabe fala francamente ao enlutado rei Davi e depois o acompanha ao assento junto ao portão da cidade, onde os soldados vitoriosos voltam a se reunir com esperança.",
         "featuredCharacters": [
-          "barzilai",
-          "davi",
-          "mefibosete",
-          "simei"
+          "joabe",
+          "davi"
         ],
-        "likes": 803,
+        "likes": 765,
         "captionParts": [
           {
             "type": "text",
-            "value": "O rei me convidou para morar com ele em Jerusalém. Respondi: "
-          },
-          {
-            "type": "term",
-            "key": "quantosAnos",
-            "value": "Quantos serão os dias dos anos da minha vida"
-          },
-          {
-            "type": "text",
-            "value": " Já não distingo o bom do ruim nem sinto o gosto da comida. Pedi que levasse meu servo Quimã e me deixasse morrer na minha cidade, perto do túmulo dos meus pais. Vi "
+            "value": "Os soldados que arriscaram a vida por "
           },
           {
             "type": "mention",
-            "characterId": "mefibosete",
-            "value": "@mefibosete"
+            "characterId": "davi",
+            "value": "@davi.belem"
           },
           {
             "type": "text",
-            "value": " com os pés e a barba sem cuidado desde o dia em que o rei saiu — e "
+            "value": " entraram na cidade envergonhados como derrotados por causa do pranto interminável dele. Entrei no quarto e falei duro: levante-se agora e fale ao coração dos seus homens, ou até o amanhecer não restará ninguém ao seu lado! O rei ouviu, sentou-se no portão — e todo o povo correu à sua presença."
+          }
+        ],
+        "verse": {
+          "id": "2sm-19-1-15",
+          "ref": "2 Samuel 19.1–15",
+          "book": "2sm",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.19.NVI"
+        },
+        "contextNote": "A franqueza áspera de Joabe salva o trono de uma debandada imediata, mesmo agravando a tensão entre os dois.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_19/2sm19_joabe_desperta_rei_post.jpg",
+            "label": "1/2 · Joabe desperta Davi e o rei volta a sentar-se no portão (2 Sm 19.1–8)",
+            "featuredCharacters": [
+              "joabe",
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_19/2sm19_tribos_chamam_davi_frame.jpg",
+            "label": "2/2 · As tribos de Israel e Judá se mobilizam para trazer o rei (2 Sm 19.9–15)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm19-perdao-jordao",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Margens do Rio Jordão",
+        "ref": "2 Sm 19.16–30 · ONBV",
+        "badge": "2 Samuel 19 · Parte 2/3 · Perdão e Reencontro",
+        "image": null,
+        "mediaHint": "À beira do rio Jordão, o idoso rei Davi perdoa Simei prostrado no chão enquanto contém Abisai, e logo ao lado acolhe o fiel Mefibosete, barbado e descalço em sinal de luto desde a fuga do rei.",
+        "featuredCharacters": [
+          "davi",
+          "simei",
+          "abisai",
+          "mefibosete"
+        ],
+        "likes": 856,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na volta pelo Jordão, "
           },
           {
             "type": "mention",
@@ -102,19 +142,37 @@
           },
           {
             "type": "text",
-            "value": " implorando perdão."
+            "value": " lançou-se aos meus pés pedindo perdão. Contive "
+          },
+          {
+            "type": "mention",
+            "characterId": "abisai",
+            "value": "@abisai.valente"
+          },
+          {
+            "type": "text",
+            "value": " outra vez: hoje é dia de restauração em Israel, ninguém morrerá! Logo veio "
+          },
+          {
+            "type": "mention",
+            "characterId": "mefibosete",
+            "value": "@mefibosete"
+          },
+          {
+            "type": "text",
+            "value": ", sem aparar a barba nem lavar as vestes desde que saí de Jerusalém, provando sua lealdade: fique Ziba com tudo, basta o rei ter voltado em paz!"
           }
         ],
         "verse": {
-          "id": "2sm-19-1-43",
-          "ref": "2 Samuel 19.1–43",
+          "id": "2sm-19-16-30",
+          "ref": "2 Samuel 19.16–30",
           "book": "2sm",
           "chapter": 19,
-          "fromVerse": 1,
-          "toVerse": 43,
+          "fromVerse": 16,
+          "toVerse": 30,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.19.NVI"
         },
-        "contextNote": "A disputa entre os homens de Judá e de Israel sobre quem tem mais direito ao rei (2 Sm 19.41–43) prepara a revolta de Seba e, mais tarde, a divisão do reino.",
+        "contextNote": "A generosidade de Davi na reconciliação busca curar as feridas da guerra civil sem derramar mais sangue.",
         "comments": [
           {
             "characterId": "mefibosete",
@@ -125,6 +183,92 @@
             "characterId": "simei",
             "role": "Benjamita de Baurim",
             "text": "Que o meu senhor não leve em conta o meu crime! Sou o primeiro da casa de José a descer para receber o rei."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_19/2sm19_perdao_jordao_post.jpg",
+            "label": "1/2 · Simei pede perdão no Jordão e Davi mostra misericórdia (2 Sm 19.16–23)",
+            "featuredCharacters": [
+              "davi",
+              "simei",
+              "abisai"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_19/2sm19_reencontro_mefibosete_frame.jpg",
+            "label": "2/2 · Mefibosete desce sem cuidar dos pés nem da barba por lealdade (2 Sm 19.24–30)",
+            "featuredCharacters": [
+              "mefibosete",
+              "davi"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm19-volta-rei",
+        "type": "carousel",
+        "characterId": "barzilai",
+        "time": "Travessia do Rio Jordão",
+        "ref": "2 Sm 19.31–43 · ONBV",
+        "badge": "2 Samuel 19 · Parte 3/3 · O Abraço em Barzilai",
+        "image": null,
+        "mediaHint": "Junto à balsa de madeira na margem ensolarada do rio Jordão, o idoso rei Davi abraça e beija com profunda gratidão o venerável Barzilai de oitenta anos, de longas barbas brancas, enquanto o povo celebra a volta do rei.",
+        "featuredCharacters": [
+          "barzilai",
+          "davi"
+        ],
+        "likes": 908,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Desci de Rogelim para atravessar o Jordão com meu rei "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": ". Ele me convidou para morar no palácio em Jerusalém, mas aos oitenta anos perguntei: "
+          },
+          {
+            "type": "term",
+            "key": "quantosAnos",
+            "value": "quantos anos ainda vou viver"
+          },
+          {
+            "type": "text",
+            "value": " para ser peso ao meu senhor? Deixe-me voltar para descansar junto à sepultura de meus pais, e leve Quimã consigo. O rei me abraçou, me abençoou — e seguiu rumo a Gilgal."
+          }
+        ],
+        "verse": {
+          "id": "2sm-19-31-43",
+          "ref": "2 Samuel 19.31–43",
+          "book": "2sm",
+          "chapter": 19,
+          "fromVerse": 31,
+          "toVerse": 43,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.19.NVI"
+        },
+        "contextNote": "A disputa entre os homens de Judá e de Israel sobre quem tem mais direito ao rei (2 Sm 19.41–43) prepara a revolta de Seba e, mais tarde, a divisão do reino.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_19/2sm19_volta_rei_post.jpg",
+            "label": "1/2 · Despedida afetuosa do octogenário Barzilai no Jordão (2 Sm 19.31–39)",
+            "featuredCharacters": [
+              "davi",
+              "barzilai"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_19/2sm19_disputa_juda_israel_frame.jpg",
+            "label": "2/2 · Tensão acesa entre homens de Judá e Israel na escolta (2 Sm 19.40–43)",
+            "featuredCharacters": [
+              "davi"
+            ]
           }
         ]
       }

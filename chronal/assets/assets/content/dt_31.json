@@ -20,8 +20,6 @@
       "avatars": [
         "moises",
         "josue",
-        "levitas_arca",
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -46,22 +44,20 @@
         "id": "post-dt31-josue-livro-lei",
         "type": "image",
         "characterId": "moises",
-        "time": "Campinas de Moabe · Transição & Rolo da Lei",
-        "ref": "Dt 31.1–30 · ONBV",
-        "badge": "Deuteronômio 31 · Posse de Josué & O Livro da Lei",
+        "time": "Campinas de Moabe · 120 Anos",
+        "ref": "Dt 31.1–13 · ONBV",
+        "badge": "Deuteronômio 31 · Parte 1/2 · Seja Forte e Corajoso, Josué!",
         "image": "assets/media/dt_31/dt31_posse_josue_post.jpg",
-        "mediaHint": "Moisés entregando o rolo completo da Lei aos sacerdotes levitas ao lado da Arca e abençoando Josué diante da coluna de nuvem na porta da Tenda.",
+        "mediaHint": "Aos cento e vinte anos diante de todo Israel, Moisés encoraja publicamente Josué ('Seja forte e corajoso!') e confia o livro da Lei aos sacerdotes para ser lido a cada sete anos.",
         "featuredCharacters": [
           "moises",
-          "josue",
-          "levitas_arca",
-          "anciaos_israel"
+          "josue"
         ],
-        "likes": 1076,
+        "likes": 945,
         "captionParts": [
           {
             "type": "text",
-            "value": "Hoje completo cento e vinte anos e já não atravessarei este Jordão. Mas o Senhor mesmo atravessa adiante de vocês! Diante de todo Israel eu digo a você, "
+            "value": "Completei cento e vinte anos e já não atravessarei o Jordão — mas o próprio Senhor vai adiante de vocês! Chamei "
           },
           {
             "type": "mention",
@@ -70,42 +66,65 @@
           },
           {
             "type": "text",
-            "value": ": "
+            "value": " diante de todo Israel: seja "
           },
           {
             "type": "term",
             "key": "forteECorajoso",
-            "value": "sê forte e corajoso; o Senhor vai adiante de ti e não te desamparará"
+            "value": "forte e corajoso"
           },
           {
             "type": "text",
-            "value": "! Escrevi esta Lei por inteiro e a entreguei aos "
-          },
-          {
-            "type": "mention",
-            "characterId": "levitas_arca",
-            "value": "@levitas.arca"
-          },
-          {
-            "type": "text",
-            "value": " e aos "
-          },
-          {
-            "type": "mention",
-            "characterId": "anciaos_israel",
-            "value": "@anciaos.israel"
-          },
-          {
-            "type": "text",
-            "value": ", para guardá-la ao lado da Arca e lê-la em voz alta a cada sete anos diante de homens, mulheres, crianças e estrangeiros! E na Tenda, da coluna de nuvem, o Senhor nos deu uma última missão: ensinar a todos um Cântico que jamais será esquecido!"
+            "value": "! O Senhor jamais o deixará nem o abandonará! E entreguei o livro da Lei para ser lido a cada sete anos na Festa dos Tabernáculos."
           }
         ],
         "verse": {
-          "id": "dt-31-1-30",
-          "ref": "Deuteronômio 31.1–30",
+          "id": "dt-31-1-13",
+          "ref": "Deuteronômio 31.1–13",
           "book": "dt",
           "chapter": 31,
           "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.31.NVI"
+        },
+        "contextNote": "A leitura pública da Lei a cada sete anos envolvia homens, mulheres, crianças e estrangeiros (Dt 31.12).",
+        "comments": []
+      },
+      {
+        "id": "post-dt31-entrega-rolo-cantico",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Tenda do Encontro · Rolo ao Lado da Arca",
+        "ref": "Dt 31.14–30 · ONBV",
+        "badge": "Deuteronômio 31 · Parte 2/2 · O Livro ao Lado da Arca",
+        "image": "assets/media/dt_31/dt31_entrega_rolo_lei_post.jpg",
+        "mediaHint": "Na Tenda do Encontro envolta pela coluna de nuvem, Moisés deposita o rolo completo da Lei ao lado da Arca da Aliança e prepara o cântico testemunha para todas as gerações.",
+        "featuredCharacters": [
+          "moises",
+          "josue"
+        ],
+        "likes": 892,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor apareceu na coluna de nuvem à porta da Tenda comissionando "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " e me mandou ensinar um cântico que jamais será esquecido pelos lábios dos filhos de Israel! Entreguei o livro completo da Lei aos levitas para ficar guardado ao lado da arca da aliança."
+          }
+        ],
+        "verse": {
+          "id": "dt-31-14-30",
+          "ref": "Deuteronômio 31.14–30",
+          "book": "dt",
+          "chapter": 31,
+          "fromVerse": 14,
           "toVerse": 30,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.31.NVI"
         },
@@ -118,8 +137,8 @@
             "replies": []
           },
           {
-            "characterId": "levitas_arca",
-            "role": "Guardiões do Santuário",
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
             "text": "Guardaremos o rolo da Lei ao lado da Arca com zelo absoluto — e a cada sete anos, cada criança e estrangeiro ouvirá cada palavra em voz alta!",
             "replies": []
           }

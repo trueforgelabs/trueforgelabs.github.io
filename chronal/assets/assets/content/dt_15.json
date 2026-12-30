@@ -19,8 +19,6 @@
       "description": "A cada sete anos, as dívidas entre irmãos são perdoadas; Moisés adverte contra fechar a mão quando o sétimo ano se aproxima e ordena libertar servos hebreus suprindo-os generosamente.",
       "avatars": [
         "moises",
-        "anciaos_israel",
-        "nova_geracao",
         "criacao"
       ],
       "playable": true
@@ -46,49 +44,78 @@
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Justiça Econômica",
-        "ref": "Dt 15.1–23 · ONBV",
-        "badge": "Deuteronômio 15 · Perdão de Dívidas & Liberdade",
+        "ref": "Dt 15.1–11 · ONBV",
+        "badge": "Deuteronômio 15 · Parte 1/2 · Ano da Remissão e Mão Aberta",
         "image": "assets/media/dt_15/dt15_mao_aberta_post.jpg",
         "mediaHint": "Cena emocionante de solidariedade: um chefe de família oferecendo sacas de grãos, ovelhas e provisões a um servo hebreu que parte livre com sua família ao amanhecer.",
         "featuredCharacters": [
-          "moises",
-          "anciaos_israel",
-          "nova_geracao"
+          "moises"
         ],
         "likes": 958,
         "captionParts": [
           {
             "type": "text",
-            "value": "No fim de cada sete anos, façam remissão das dívidas entre irmãos — para que a pobreza não esmague ninguém permanentemente! Nunca endureçam o coração calculando a chegada do sétimo ano; antes, "
+            "value": "A cada sete anos, perdoem as dívidas entre irmãos! E não endureçam o coração quando o sétimo ano se aproximar: abram com generosidade a "
           },
           {
             "type": "term",
             "key": "maoAberta",
-            "value": "abrirás livremente a tua mão para o teu irmão necessitado"
+            "value": "mão aberta"
           },
           {
             "type": "text",
-            "value": ". E quando um irmão ou irmã hebreia completar seis anos de serviço e sair livre no sétimo, não o despidam de mãos vazias: supram-no com fartura! Lembrem-se de que nós também fomos escravos no Egito e o Senhor nos resgatou!"
+            "value": " ao pobre e ao necessitado na sua terra!"
           }
         ],
         "verse": {
-          "id": "dt-15-1-23",
-          "ref": "Deuteronômio 15.1–23",
+          "id": "dt-15-1-11",
+          "ref": "Deuteronômio 15.1–11",
           "book": "dt",
           "chapter": 15,
           "fromVerse": 1,
-          "toVerse": 23,
+          "toVerse": 11,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.15.NVI"
         },
         "contextNote": "A proteção de Dt 15.12–15 inclui explicitamente 'irmão ou irmã hebreia' com igual direito à liberdade e a um capital inicial para recomeçar a vida com dignidade.",
         "comments": [
           {
-            "characterId": "anciaos_israel",
-            "role": "Juízes das tribos",
+            "characterId": "calebe",
+            "role": "Fiel de coração inteiro",
             "text": "Um povo liberto da escravidão não pode transformar a dívida em prisão sem fim. A cada sete anos, o recomeço volta a respirar em Israel!",
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-dt15-liberdade-generosa",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Justiça Econômica",
+        "ref": "Dt 15.12–23 · ONBV",
+        "badge": "Deuteronômio 15 · Parte 2/2 · Não Mande Embora de Mãos Vazias!",
+        "image": "assets/media/dt_15/dt15_liberdade_generosa_post.jpg",
+        "mediaHint": "No sétimo ano de alforria, um senhor israelita entrega generosamente ovelhas, grãos e azeite ao servo recém-liberto para que comece sua nova vida livre com dignidade.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 948,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando um irmão ou irmã que trabalhou para você completar seis anos e sair livre no sétimo, jamais o despeça de mãos vazias! Dê generosamente do seu rebanho, da eira e do vinho — lembrando que vocês também foram escravos no Egito!"
+          }
+        ],
+        "verse": {
+          "id": "dt-15-12-23",
+          "ref": "Deuteronômio 15.12–23",
+          "book": "dt",
+          "chapter": 15,
+          "fromVerse": 12,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.15.NVI"
+        },
+        "contextNote": "Cada ensinamento em Moabe traduz o amor a Deus em justiça prática na vida diária.",
+        "comments": []
       }
     ]
   },

@@ -71,7 +71,7 @@
         "characterId": "nabucodonosor",
         "time": "Portas de Jerusalém · Oitavo Ano de Nabucodonosor",
         "image": "assets/media/2rs_24/2rs24_primeiro_exilio_post.jpg",
-        "mediaHint": "Nabucodonosor a cavalo diante das portas de Jerusalém observando a longa fila de exilados — o jovem rei Joaquim, oficiais e artesãos — e carroças com os utensílios de ouro do templo.",
+        "mediaHint": "Plano aberto: fila de exilados até o horizonte, com artesãos carregando ferramentas, soldados desarmados e famílias. À frente, Joaquim. Nabucodonosor, a cavalo, observa junto às portas. Aparência canônica: Joaquim (Jeconias), Nabucodonosor.",
         "ref": "2 Rs 24.1–20 · ONBV",
         "caption": "O rei Joaquim, sua mãe e seus oficiais saíram da cidade e se entregaram a mim. Era o oitavo ano do meu reinado."
       }
@@ -80,49 +80,225 @@
   "postsByEra": {
     "2rs_24": [
       {
+        "id": "post-2rs24-jeoaquim-se-rebela",
+        "type": "carousel",
+        "characterId": "jeoaquim",
+        "time": "Jerusalém · Três Anos de Imposto",
+        "ref": "2 Rs 24.1–7 · ONBV",
+        "badge": "2 Reis 24 · Parte 1/3 · De um Senhor para Outro",
+        "image": null,
+        "mediaHint": "Plano médio: Jeoaquim entrega as chaves da cidade a Nabucodonosor, jovem e imponente a cavalo. Bandeiras babilônicas ocupam o céu. Aparência canônica: Jeoaquim, Nabucodonosor.",
+        "featuredCharacters": [
+          "jeoaquim",
+          "nabucodonosor"
+        ],
+        "likes": 921,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Primeiro paguei ao Egito. Depois veio "
+          },
+          {
+            "type": "mention",
+            "characterId": "nabucodonosor",
+            "value": "@nabucodonosor.babilonia"
+          },
+          {
+            "type": "text",
+            "value": ", e paguei à Babilônia por três anos. Cansei e me rebelei. Então vieram os bandos: caldeus, sírios, moabitas, amonitas. Os profetas tinham avisado, e eu não quis ouvir."
+          }
+        ],
+        "verse": {
+          "id": "2rs-24-1-7",
+          "ref": "2 Reis 24.1–7",
+          "book": "2rs",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.24.NVI"
+        },
+        "contextNote": "O texto atribui a queda aos pecados de Manassés e ao sangue inocente que ele derramou, que o Senhor não perdoou (2 Rs 24.3–4).",
+        "comments": [
+          {
+            "characterId": "jeremias",
+            "role": "Profeta",
+            "text": "Ditei a ele as palavras do Senhor num rolo. Ele o queimou, pedaço por pedaço, no braseiro."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_24/2rs24_jeoaquim_se_rende_frame.jpg",
+            "label": "1/3 · Rendido à Babilônia (2 Rs 24.1)",
+            "mediaHint": "Plano médio: Jeoaquim entrega as chaves da cidade a Nabucodonosor, jovem e imponente a cavalo. Bandeiras babilônicas ocupam o céu. Aparência canônica: Jeoaquim, Nabucodonosor.",
+            "featuredCharacters": [
+              "jeoaquim",
+              "nabucodonosor"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_24/2rs24_bandos_contra_juda_frame.jpg",
+            "label": "2/3 · Os bandos (2 Rs 24.2–4)",
+            "mediaHint": "Plano aberto: grupos armados de roupas diferentes, caldeus, sírios, moabitas e amonitas, descem por vales distintos sobre as aldeias de Judá. Camponeses fogem com seus rebanhos."
+          },
+          {
+            "image": "assets/media/2rs_24/2rs24_egito_recua_frame.jpg",
+            "label": "3/3 · O Egito recua (2 Rs 24.5–7)",
+            "mediaHint": "Plano aberto na fronteira do ribeiro do Egito: o faraó Neco (uns 45 anos, coroa azul de guerra, couraça dourada), de costas, vira o carro de volta para casa. Do outro lado, uma linha sem fim de soldados babilônios toma posição."
+          }
+        ]
+      },
+      {
         "id": "post-2rs24-primeiro-exilio",
-        "type": "image",
+        "type": "carousel",
         "characterId": "nabucodonosor",
         "time": "Portas de Jerusalém · Oitavo Ano de Nabucodonosor",
-        "ref": "2 Rs 24.1–20 · ONBV",
-        "badge": "2 Reis 24 · Jerusalém · O Rei Levado para a Babilônia",
-        "image": "assets/media/2rs_24/2rs24_primeiro_exilio_post.jpg",
-        "mediaHint": "Nabucodonosor a cavalo diante das portas de Jerusalém observando a longa fila de exilados — o jovem rei Joaquim, oficiais e artesãos — e carroças com os utensílios de ouro do templo.",
+        "ref": "2 Rs 24.8–16 · ONBV",
+        "badge": "2 Reis 24 · Parte 2/3 · O Rei Levado para a Babilônia",
+        "image": null,
+        "mediaHint": "Plano médio no terraço do palácio: Joaquim, de 18 anos, com a coroa folgada, ao lado da mãe, Neústa (uns 40 anos, véu roxo), vê o cerco se fechar em volta de Jerusalém. Aparência canônica: Joaquim (Jeconias).",
         "featuredCharacters": [
-          "nabucodonosor",
-          "zedequias"
+          "joaquim_rei",
+          "nabucodonosor"
         ],
         "likes": 988,
         "captionParts": [
           {
             "type": "text",
-            "value": "Levei de Jerusalém o rei Joaquim, os príncipes, os melhores soldados, os artesãos e os ferreiros: dez mil prisioneiros. Só ficaram na terra os pobres. Pus no trono Matanias, tio do rei, e "
+            "value": "O rei "
+          },
+          {
+            "type": "mention",
+            "characterId": "joaquim_rei",
+            "value": "@joaquim.juda"
+          },
+          {
+            "type": "text",
+            "value": " tinha dezoito anos e três meses de trono quando cerquei a cidade. Saiu com a mãe e os oficiais e se entregou. Levei os príncipes, os melhores soldados, os artesãos e os ferreiros: dez mil prisioneiros. Mandei cortar em pedaços os vasos de ouro do templo. Só ficaram na terra os pobres."
+          }
+        ],
+        "verse": {
+          "id": "2rs-24-8-16",
+          "ref": "2 Reis 24.8–16",
+          "book": "2rs",
+          "chapter": 24,
+          "fromVerse": 8,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.24.NVI"
+        },
+        "contextNote": "Entre os levados nesse exílio estava o profeta Ezequiel (Ez 1.1–2).",
+        "comments": [
+          {
+            "characterId": "joaquim_rei",
+            "role": "Rei de Judá",
+            "text": "Eu tinha dezoito anos. Saí pela porta ao lado da minha mãe, e ela não chorou diante deles."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_24/2rs24_joaquim_cercado_frame.jpg",
+            "label": "1/4 · O rei de dezoito anos (2 Rs 24.8–10)",
+            "mediaHint": "Plano médio no terraço do palácio: Joaquim, de 18 anos, com a coroa folgada, ao lado da mãe, Neústa (uns 40 anos, véu roxo), vê o cerco se fechar em volta de Jerusalém. Aparência canônica: Joaquim (Jeconias).",
+            "featuredCharacters": [
+              "joaquim_rei"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_24/2rs24_rendicao_de_joaquim_frame.jpg",
+            "label": "2/4 · A rendição (2 Rs 24.11–12)",
+            "mediaHint": "Plano aberto diante da porta: Joaquim, a mãe de véu roxo e os oficiais, sem armas, caminham até Nabucodonosor, que os espera sentado sob um toldo. Aparência canônica: Joaquim (Jeconias), Nabucodonosor.",
+            "featuredCharacters": [
+              "joaquim_rei",
+              "nabucodonosor"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_24/2rs24_vasos_cortados_frame.jpg",
+            "label": "3/4 · O ouro de Salomão (2 Rs 24.13)",
+            "mediaHint": "Interior do templo: soldados babilônios cortam com machados grandes vasos de ouro. Fragmentos brilham no chão. As lâmpadas apagadas pendem ao fundo."
+          },
+          {
+            "image": "assets/media/2rs_24/2rs24_primeiro_exilio_post.jpg",
+            "label": "4/4 · Dez mil prisioneiros (2 Rs 24.14–16)",
+            "mediaHint": "Plano aberto: fila de exilados até o horizonte, com artesãos carregando ferramentas, soldados desarmados e famílias. À frente, Joaquim. Nabucodonosor, a cavalo, observa junto às portas. Aparência canônica: Joaquim (Jeconias), Nabucodonosor.",
+            "featuredCharacters": [
+              "joaquim_rei",
+              "nabucodonosor"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs24-zedequias-no-trono",
+        "type": "carousel",
+        "characterId": "zedequias",
+        "time": "Jerusalém · Cidade Esvaziada",
+        "ref": "2 Rs 24.17–20 · ONBV",
+        "badge": "2 Reis 24 · Parte 3/3 · Um Nome Dado pelo Inimigo",
+        "image": null,
+        "mediaHint": "Plano médio: Nabucodonosor põe a coroa em Zedequias, de 21 anos, ajoelhado. A mão do rei babilônio pesa sobre a cabeça dele. Aparência canônica: Zedequias, Nabucodonosor.",
+        "featuredCharacters": [
+          "zedequias",
+          "nabucodonosor"
+        ],
+        "likes": 757,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu me chamava Matanias. O rei da Babilônia me pôs no trono no lugar do meu sobrinho "
+          },
+          {
+            "type": "mention",
+            "characterId": "joaquim_rei",
+            "value": "@joaquim.juda"
+          },
+          {
+            "type": "text",
+            "value": " e "
           },
           {
             "type": "term",
             "key": "zedequiasNome",
-            "value": "mudei o nome dele para Zedequias"
+            "value": "mudou o meu nome para Zedequias"
           },
           {
             "type": "text",
-            "value": "."
+            "value": ". Eu tinha vinte e um anos e uma cidade sem soldados e sem artesãos. Fiz o que era mau aos olhos do Senhor. E, no fim, me rebelei contra quem me coroou."
           }
         ],
         "verse": {
-          "id": "2rs-24-1-20",
-          "ref": "2 Reis 24.1–20",
+          "id": "2rs-24-17-20",
+          "ref": "2 Reis 24.17–20",
           "book": "2rs",
           "chapter": 24,
-          "fromVerse": 1,
+          "fromVerse": 17,
           "toVerse": 20,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.24.NVI"
         },
-        "contextNote": "O texto atribui a queda aos pecados de Manassés e ao sangue inocente que ele derramou, que o Senhor não quis perdoar (2 Rs 24.3–4).",
+        "contextNote": "Zedequias é filho de Josias e irmão de Jeoacaz: os dois são filhos de Hamutal (2 Rs 23.31; 24.18).",
         "comments": [
           {
-            "characterId": "zedequias",
-            "role": "Rei de Judá",
-            "text": "O rei da Babilônia me pôs no trono. Mas Jerusalém ainda é a cidade de Davi."
+            "characterId": "jeremias",
+            "role": "Profeta",
+            "text": "Eu pedi que ele se submetesse à Babilônia e vivesse. Ele me ouvia em segredo e tinha medo dos seus oficiais."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_24/2rs24_zedequias_coroado_frame.jpg",
+            "label": "1/2 · Matanias vira Zedequias (2 Rs 24.17–18)",
+            "mediaHint": "Plano médio: Nabucodonosor põe a coroa em Zedequias, de 21 anos, ajoelhado. A mão do rei babilônio pesa sobre a cabeça dele. Aparência canônica: Zedequias, Nabucodonosor.",
+            "featuredCharacters": [
+              "zedequias",
+              "nabucodonosor"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_24/2rs24_zedequias_se_rebela_frame.jpg",
+            "label": "2/2 · A rebelião (2 Rs 24.19–20)",
+            "mediaHint": "Plano médio na sala do trono meio vazia: Zedequias, com uns 30 anos, rasga o tratado com a Babilônia, animado por oficiais jovens. Um conselheiro idoso fecha os olhos. Aparência canônica: Zedequias.",
+            "featuredCharacters": [
+              "zedequias"
+            ]
           }
         ]
       }
@@ -138,7 +314,7 @@
       "characterId": "nabucodonosor",
       "videoAsset": "assets/media/2rs_24/videos/2rs24_primeiro_exilio_reel.mp4",
       "posterAsset": "assets/media/2rs_24/2rs24_primeiro_exilio_post.jpg",
-      "mediaHint": "Nabucodonosor a cavalo diante das portas de Jerusalém observando a longa fila de exilados — o jovem rei Joaquim, oficiais e artesãos — e carroças com os utensílios de ouro do templo.",
+      "mediaHint": "Plano aberto: fila de exilados até o horizonte, com artesãos carregando ferramentas, soldados desarmados e famílias. À frente, Joaquim. Nabucodonosor, a cavalo, observa junto às portas. Aparência canônica: Joaquim (Jeconias), Nabucodonosor.",
       "durationLabel": "0:30",
       "likes": 1074,
       "caption": "Levei dez mil prisioneiros de Jerusalém para a Babilônia.",

@@ -58,12 +58,12 @@
     "ex_25": [
       {
         "id": "post-ex25-ofertas-arca",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Cume do Sinai · Coração voluntário",
         "ref": "Êx 25.1–22 · ONBV",
         "badge": "Êxodo 25 · Parte 1/2 · Arca da Aliança",
-        "image": "assets/media/ex_25/ex25_arca_alianca_post.jpg",
+        "image": null,
         "mediaHint": "A Arca da Aliança desenhada em esplendor dourado e madeira de acácia com dois querubins voltados um para o outro sobre o propiciatório, revelada a Moisés na nuvem do Sinai.",
         "featuredCharacters": [
           "moises"
@@ -103,16 +103,32 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.25.NVI"
         },
         "contextNote": "Repare no simbolismo das varas permanentes na Arca (v. 15): o Deus de Israel não é um ídolo preso a um templo fixo — Ele é um Deus peregrino que caminha junto com seu povo no deserto!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_25/ex25_ofertas_coracao_frame.jpg",
+            "label": "1/2 · Ofertas voluntárias de ouro, tecidos e cedro para o santuário (Êx 25.1–9)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/ex_25/ex25_arca_alianca_post.jpg",
+            "label": "2/2 · O projeto da Arca da Aliança e o propiciatório com querubins (Êx 25.10–22)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          }
+        ]
       },
       {
         "id": "post-ex25-mesa-menora",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Cume do Sinai · Pão e Luz",
         "ref": "Êx 25.23–40 · ONBV",
         "badge": "Êxodo 25 · Parte 2/2 · A Mesa e a Menorá",
-        "image": "assets/media/ex_25/ex25_mesa_menora_post.jpg",
+        "image": null,
         "mediaHint": "Visão detalhada e serena da Mesa dos Pães da Presença e do Candelabro de ouro batido (Menorá) de sete lâmpadas esculpido em cálices de flores de amendoeira brilhando em luz cálida.",
         "featuredCharacters": [
           "moises"
@@ -134,7 +150,23 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.25.NVI"
         },
         "contextNote": "A amendoeira era a primeira árvore a florescer na primavera em Israel, simbolizando vigilância e vida nova. O Tabernáculo inteiro é desenhado como um pequeno Éden restaurado no meio do deserto!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_25/ex25_mesa_paes_frame.jpg",
+            "label": "1/2 · A mesa de acácia revestida de ouro para os pães da presença (Êx 25.23–30)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/ex_25/ex25_mesa_menora_post.jpg",
+            "label": "2/2 · A Menorá de ouro batido com sete braços e flores de amendoeira (Êx 25.31–40)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          }
+        ]
       }
     ]
   },

@@ -30,7 +30,7 @@
         "characterId": "jeu",
         "time": "Templo de Baal · Samaria",
         "image": "assets/media/2rs_10/2rs10_zelo_de_jeu_post.jpg",
-        "mediaHint": "Soldados de Jeú derrubando a coluna sagrada do templo de Baal em Samaria, enquanto Jeú observa de braços cruzados ao lado de Jonadabe, filho de Recabe.",
+        "mediaHint": "Plano aberto: soldados puxam com cordas a coluna sagrada de Baal, que tomba sobre uma fogueira. O templo começa a ruir. Jeú observa de braços cruzados ao lado de Jonadabe, filho de Recabe (uns 50 anos, barba longa, roupa austera de pastor nômade). Aparência canônica: Jeú.",
         "ref": "2 Rs 10.1–36 · ONBV",
         "caption": "Anunciei um grande sacrifício a Baal e reuni todos os seus profetas, sacerdotes e adoradores. Ninguém podia faltar."
       }
@@ -39,22 +39,245 @@
   "postsByEra": {
     "2rs_10": [
       {
+        "id": "post-2rs10-cartas-para-samaria",
+        "type": "carousel",
+        "characterId": "jeu",
+        "time": "Jezreel · Samaria",
+        "ref": "2 Rs 10.1–11 · ONBV",
+        "badge": "2 Reis 10 · Parte 1/4 · Duas Cartas",
+        "image": null,
+        "mediaHint": "Plano médio em Jezreel: Jeú, inclinado sobre a mesa, com as mãos sujas de poeira da estrada, dita a um escriba. Capacete e espada servem de peso sobre o papiro. Aparência canônica: Jeú.",
+        "featuredCharacters": [
+          "jeu"
+        ],
+        "likes": 733,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Escrevi aos responsáveis pelos setenta filhos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
+            "type": "text",
+            "value": ": escolham o melhor deles e lutem! Ninguém quis lutar. Escrevi de novo, pedindo as cabeças até o dia seguinte. Quando chegaram os cestos, mandei deixá-los à porta da cidade. Eu matei meu senhor; mas quem fez isto? O Senhor cumpriu o que "
+          },
+          {
+            "type": "mention",
+            "characterId": "elias",
+            "value": "@elias.tesbita"
+          },
+          {
+            "type": "text",
+            "value": " anunciou."
+          }
+        ],
+        "verse": {
+          "id": "2rs-10-1-11",
+          "ref": "2 Reis 10.1–11",
+          "book": "2rs",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.10.NVI"
+        },
+        "contextNote": "Os filhos de Acabe tinham sido criados pelas próprias autoridades que os entregaram (2 Rs 10.6).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_10/2rs10_jeu_escreve_carta_frame.jpg",
+            "label": "1/5 · A primeira carta (2 Rs 10.1–3)",
+            "mediaHint": "Plano médio em Jezreel: Jeú, inclinado sobre a mesa, com as mãos sujas de poeira da estrada, dita a um escriba. Capacete e espada servem de peso sobre o papiro. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_10/2rs10_lideres_com_medo_frame.jpg",
+            "label": "2/5 · O medo dos líderes (2 Rs 10.4–5)",
+            "mediaHint": "Sala em Samaria: anciãos e tutores ricos em volta de uma carta aberta, com os rostos pálidos. Atrás deles, em outra sala, jovens príncipes conversam sem saber de nada."
+          },
+          {
+            "image": "assets/media/2rs_10/2rs10_cestos_para_jezreel_frame.jpg",
+            "label": "3/5 · A segunda carta (2 Rs 10.6–7)",
+            "mediaHint": "Plano aberto noturno: homens encapuzados conduzem jumentos com cestos grandes, fechados e cobertos de pano, na estrada de Jezreel. Só os rostos culpados contam o que há neles."
+          },
+          {
+            "image": "assets/media/2rs_10/2rs10_jeu_na_porta_frame.jpg",
+            "label": "4/5 · À porta da cidade (2 Rs 10.8–10)",
+            "mediaHint": "Plano aberto de manhã: Jeú, de pé diante da porta de Jezreel, fala à multidão com os braços abertos. Dois montes de cestos cobertos, dos dois lados, são vistos só de relance. O povo tapa a boca. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_10/2rs10_fim_da_casa_em_jezreel_frame.jpg",
+            "label": "5/5 · O fim da casa de Acabe em Jezreel (2 Rs 10.11)",
+            "mediaHint": "Interior do palácio de Jezreel saqueado e escuro: Jeú atravessa sozinho um salão com um trono tombado e estandartes de Acabe no chão. Soldados guardam as portas. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs10-suba-no-meu-carro",
+        "type": "carousel",
+        "characterId": "jeu",
+        "time": "Bete-Equede · Estrada de Samaria",
+        "ref": "2 Rs 10.12–17 · ONBV",
+        "badge": "2 Reis 10 · Parte 2/4 · Dê-me a Sua Mão",
+        "image": null,
+        "mediaHint": "Plano aberto junto a um poço numa estalagem de pastores: viajantes nobres de Judá são cercados por soldados. Jeú, montado no carro, aponta para eles. Só a prisão é mostrada. Aparência canônica: Jeú.",
+        "featuredCharacters": [
+          "jeu"
+        ],
+        "likes": 816,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No caminho, encontrei quarenta e dois parentes do rei Acazias. Iam visitar os filhos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
+            "type": "text",
+            "value": " e de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jezabel",
+            "value": "@jezabel.sidom"
+          },
+          {
+            "type": "text",
+            "value": ". Nenhum chegou. Depois veio Jonadabe, filho de Recabe. Perguntei se ele era leal a mim como eu a ele. Dê-me a sua mão! Suba e venha ver o meu zelo pelo Senhor."
+          }
+        ],
+        "verse": {
+          "id": "2rs-10-12-17",
+          "ref": "2 Reis 10.12–17",
+          "book": "2rs",
+          "chapter": 10,
+          "fromVerse": 12,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.10.NVI"
+        },
+        "contextNote": "Os descendentes de Jonadabe são elogiados, séculos depois, por obedecerem ao que ele mandou (Jr 35.18–19).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_10/2rs10_poco_de_bete_equede_frame.jpg",
+            "label": "1/2 · No poço de Bete-Equede (2 Rs 10.12–14)",
+            "mediaHint": "Plano aberto junto a um poço numa estalagem de pastores: viajantes nobres de Judá são cercados por soldados. Jeú, montado no carro, aponta para eles. Só a prisão é mostrada. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_10/2rs10_jonadabe_no_carro_frame.jpg",
+            "label": "2/2 · Jonadabe sobe no carro (2 Rs 10.15–17)",
+            "mediaHint": "Close em duas mãos que se agarram, com Jeú puxando Jonadabe, filho de Recabe (uns 50 anos, barba longa, roupa austera de pastor nômade) para dentro do carro de guerra em movimento. Samaria no horizonte. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          }
+        ]
+      },
+      {
         "id": "post-2rs10-zelo-de-jeu",
-        "type": "image",
+        "type": "carousel",
         "characterId": "jeu",
         "time": "Templo de Baal · Samaria",
-        "ref": "2 Rs 10.1–36 · ONBV",
-        "badge": "2 Reis 10 · Samaria · O Fim do Culto a Baal",
-        "image": "assets/media/2rs_10/2rs10_zelo_de_jeu_post.jpg",
-        "mediaHint": "Soldados de Jeú derrubando a coluna sagrada do templo de Baal em Samaria, enquanto Jeú observa de braços cruzados ao lado de Jonadabe, filho de Recabe.",
+        "ref": "2 Rs 10.18–28 · ONBV",
+        "badge": "2 Reis 10 · Parte 3/4 · O Grande Sacrifício a Baal",
+        "image": null,
+        "mediaHint": "Vista do alto, no interior do templo de Baal: multidão de ponta a ponta entre colunas e incenso. Jeú, à entrada, sorri com falsidade ao recebê-los. Aparência canônica: Jeú.",
         "featuredCharacters": [
           "jeu"
         ],
         "likes": 1070,
         "captionParts": [
           {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
             "type": "text",
-            "value": "Chamei Jonadabe para o meu carro: venha ver como tenho sido zeloso para com o Senhor! Acabe serviu pouco a Baal; eu fingi que serviria muito mais. Quando o templo de Baal ficou lotado, meus guardas entraram. Derrubamos o templo, e ele virou sanitário público. Mas "
+            "value": " serviu pouco a Baal; eu disse que serviria muito mais. Chamei todos os profetas, sacerdotes e adoradores de Baal, e nenhum faltou. Mandei dar vestes especiais a cada um e conferi se não havia ali ninguém que adorasse o Senhor. Oitenta homens esperavam do lado de fora. Naquele dia derrubamos o templo de Baal, e ele virou sanitário público."
+          }
+        ],
+        "verse": {
+          "id": "2rs-10-18-28",
+          "ref": "2 Reis 10.18–28",
+          "book": "2rs",
+          "chapter": 10,
+          "fromVerse": 18,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.10.NVI"
+        },
+        "contextNote": "O templo de Baal em Samaria tinha sido construído por Acabe (1 Rs 16.32).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_10/2rs10_templo_de_baal_lotado_frame.jpg",
+            "label": "1/4 · O templo lotado (2 Rs 10.18–21)",
+            "mediaHint": "Vista do alto, no interior do templo de Baal: multidão de ponta a ponta entre colunas e incenso. Jeú, à entrada, sorri com falsidade ao recebê-los. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_10/2rs10_vestes_de_baal_frame.jpg",
+            "label": "2/4 · As vestes especiais (2 Rs 10.22–23)",
+            "mediaHint": "Plano médio: o encarregado entrega túnicas bordadas aos adoradores numa fila. Jeú e Jonadabe, filho de Recabe (uns 50 anos, barba longa, roupa austera de pastor nômade) passam olhando cada rosto com atenção. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_10/2rs10_oitenta_guardas_frame.jpg",
+            "label": "3/4 · Oitenta homens à porta (2 Rs 10.24–25)",
+            "mediaHint": "Plano aberto do lado de fora: oitenta guardas de espada desembainhada cercam as portas do templo. Jeú faz o sinal com a mão. Fumaça do sacrifício sobe por cima do telhado. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_10/2rs10_zelo_de_jeu_post.jpg",
+            "label": "4/4 · A coluna derrubada (2 Rs 10.26–28)",
+            "mediaHint": "Plano aberto: soldados puxam com cordas a coluna sagrada de Baal, que tomba sobre uma fogueira. O templo começa a ruir. Jeú observa de braços cruzados ao lado de Jonadabe, filho de Recabe (uns 50 anos, barba longa, roupa austera de pastor nômade). Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs10-bezerros-de-ouro",
+        "type": "carousel",
+        "characterId": "jeu",
+        "time": "Betel e Dã · Gileade",
+        "ref": "2 Rs 10.29–36 · ONBV",
+        "badge": "2 Reis 10 · Parte 4/4 · O Zelo pela Metade",
+        "image": null,
+        "mediaHint": "Plano médio em Betel: Jeú, de manto real, para diante do bezerro de ouro cheio de ofertas. O brilho dourado cobre metade do rosto dele. A espada continua na bainha. Aparência canônica: Jeú.",
+        "featuredCharacters": [
+          "jeu",
+          "hazael"
+        ],
+        "likes": 652,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor me disse que meus filhos ocupariam o trono de Israel até a quarta geração. Eu acabei com Baal, mas deixei "
           },
           {
             "type": "term",
@@ -63,20 +286,53 @@
           },
           {
             "type": "text",
-            "value": " continuaram em pé."
+            "value": ". Não segui o Senhor de todo o coração. No meu tempo, "
+          },
+          {
+            "type": "mention",
+            "characterId": "hazael",
+            "value": "@hazael.damasco"
+          },
+          {
+            "type": "text",
+            "value": " tomou de Israel as terras a leste do Jordão."
           }
         ],
         "verse": {
-          "id": "2rs-10-1-36",
-          "ref": "2 Reis 10.1–36",
+          "id": "2rs-10-29-36",
+          "ref": "2 Reis 10.29–36",
           "book": "2rs",
           "chapter": 10,
-          "fromVerse": 1,
+          "fromVerse": 29,
           "toVerse": 36,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.10.NVI"
         },
-        "contextNote": "Nos dias de Jeú, o Senhor começa a diminuir o território de Israel, e Hazael conquista toda a terra de Gileade (2 Rs 10.32–33).",
-        "comments": []
+        "contextNote": "Nos dias de Jeú, o Senhor começa a diminuir o território de Israel, e Hazael conquista toda a região de Gileade (2 Rs 10.32–33).",
+        "comments": [
+          {
+            "characterId": "hazael",
+            "role": "Rei da Síria",
+            "text": "Gileade, Gade, Rúben, Manassés. Tomei tudo a leste do Jordão."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_10/2rs10_jeu_e_o_bezerro_frame.jpg",
+            "label": "1/2 · O bezerro de Betel (2 Rs 10.29–31)",
+            "mediaHint": "Plano médio em Betel: Jeú, de manto real, para diante do bezerro de ouro cheio de ofertas. O brilho dourado cobre metade do rosto dele. A espada continua na bainha. Aparência canônica: Jeú.",
+            "featuredCharacters": [
+              "jeu"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_10/2rs10_hazael_conquista_gileade_frame.jpg",
+            "label": "2/2 · Hazael avança (2 Rs 10.32–36)",
+            "mediaHint": "Plano aberto no planalto a leste do Jordão: Hazael, a cavalo, com tiara de rei, conduz tropas sírias por aldeias israelitas de onde sai fumaça. O rio Jordão aparece ao longe como fronteira nova. Aparência canônica: Hazael.",
+            "featuredCharacters": [
+              "hazael"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -90,7 +346,7 @@
       "characterId": "jeu",
       "videoAsset": "assets/media/2rs_10/videos/2rs10_zelo_de_jeu_reel.mp4",
       "posterAsset": "assets/media/2rs_10/2rs10_zelo_de_jeu_post.jpg",
-      "mediaHint": "Soldados de Jeú derrubando a coluna sagrada do templo de Baal em Samaria, enquanto Jeú observa de braços cruzados ao lado de Jonadabe, filho de Recabe.",
+      "mediaHint": "Plano aberto: soldados puxam com cordas a coluna sagrada de Baal, que tomba sobre uma fogueira. O templo começa a ruir. Jeú observa de braços cruzados ao lado de Jonadabe, filho de Recabe (uns 50 anos, barba longa, roupa austera de pastor nômade). Aparência canônica: Jeú.",
       "durationLabel": "0:32",
       "likes": 1100,
       "caption": "Venha ver o meu zelo pelo Senhor! Não restou vestígio de Baal em Israel.",

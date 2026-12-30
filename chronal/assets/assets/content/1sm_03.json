@@ -41,22 +41,22 @@
     "1sm_03": [
       {
         "id": "post-1sm03-chamado-samuel",
-        "type": "image",
+        "type": "carousel",
         "characterId": "samuel",
-        "time": "Santuário de Siló · Antes do Amanhecer",
-        "ref": "1 Sm 3.1–21 · ONBV",
-        "badge": "1 Samuel 3 · Siló · O Chamado Noturno",
-        "image": "assets/media/1sm_03/1sm03_chamado_samuel_post.jpg",
-        "mediaHint": "O menino Samuel deitado perto da arca no santuário escuro de Siló, com a lâmpada de Deus ainda acesa, sentando-se surpreso ao ouvir uma voz.",
+        "time": "Santuário de Siló · Noite",
+        "ref": "1 Sm 3.1–10 · ONBV",
+        "badge": "1 Samuel 3 · Parte 1/2 · Voz na Madrugada",
+        "image": null,
+        "mediaHint": "O menino Samuel sentado acordado à noite no santuário de Siló sob o brilho suave da lâmpada de azeite ainda acesa, escutando o chamado do Senhor.",
         "featuredCharacters": [
           "samuel",
           "eli"
         ],
-        "likes": 811,
+        "likes": 895,
         "captionParts": [
           {
             "type": "text",
-            "value": "A lâmpada de Deus ainda não tinha se apagado quando ouvi pela quarta vez: Samuel! Samuel! Respondi como "
+            "value": "A lâmpada de Deus ainda não tinha se apagado quando ouvi chamar meu nome. Corri três vezes até "
           },
           {
             "type": "mention",
@@ -65,24 +65,82 @@
           },
           {
             "type": "text",
-            "value": " me ensinou: "
+            "value": " achando que era ele! Na terceira vez ele entendeu que era o Senhor e me ensinou o que responder: "
           },
           {
             "type": "term",
             "key": "faleSeuServo",
-            "value": "Fale, o seu servo está ouvindo!"
+            "value": "Fale, pois o seu servo está ouvindo"
           },
           {
             "type": "text",
-            "value": " O que ouvi naquela noite sobre a casa de Eli me deixou com medo de contar."
+            "value": "."
           }
         ],
         "verse": {
-          "id": "1sm-03-1-21",
-          "ref": "1 Samuel 3.1–21",
+          "id": "1sm-03-1-10",
+          "ref": "1 Samuel 3.1–10",
           "book": "1sm",
           "chapter": 3,
           "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.3.NVI"
+        },
+        "contextNote": "Naqueles dias a palavra do Senhor era rara em Israel; Deus rompe o silêncio falando a um menino no santuário.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_03/1sm03_corrida_eli_frame.jpg",
+            "label": "1/2 · Samuel corre três vezes até Eli achando que ele chamou (1 Sm 3.1–8)",
+            "featuredCharacters": [
+              "samuel",
+              "eli"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_03/1sm03_chamado_samuel_post.jpg",
+            "label": "2/2 · Fala, Senhor, porque o teu servo ouve! (1 Sm 3.9–10)",
+            "featuredCharacters": [
+              "samuel"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm03-palavra-silencio",
+        "type": "carousel",
+        "characterId": "samuel",
+        "time": "Santuário de Siló · Amanhecer",
+        "ref": "1 Sm 3.11–21 · ONBV",
+        "badge": "1 Samuel 3 · Parte 2/2 · Profeta em Todo Israel",
+        "image": null,
+        "mediaHint": "Ao amanhecer, o menino Samuel abrindo as portas do santuário de Siló e relatando com temor ao idoso Eli a mensagem severa que recebeu do Senhor.",
+        "featuredCharacters": [
+          "samuel",
+          "eli"
+        ],
+        "likes": 762,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Fiquei deitado até o amanhecer com medo de contar a visão para "
+          },
+          {
+            "type": "mention",
+            "characterId": "eli",
+            "value": "@eli.silo"
+          },
+          {
+            "type": "text",
+            "value": ". Mas ele me pediu que não escondesse nada. Contei tudo o que o Senhor tinha falado — e, desde então, o Senhor nunca deixou nenhuma das palavras que me deu cair por terra."
+          }
+        ],
+        "verse": {
+          "id": "1sm-03-11-21",
+          "ref": "1 Samuel 3.11–21",
+          "book": "1sm",
+          "chapter": 3,
+          "fromVerse": 11,
           "toVerse": 21,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.3.NVI"
         },
@@ -92,6 +150,23 @@
             "characterId": "eli",
             "role": "Sacerdote de Siló",
             "text": "Não esconda nada de mim, meu filho. Ele é o Senhor; que faça o que achar melhor."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_03/1sm03_palavra_silencio_post.jpg",
+            "label": "1/2 · De manhã, Samuel abre as portas e revela tudo a Eli (1 Sm 3.11–18)",
+            "featuredCharacters": [
+              "samuel",
+              "eli"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_03/1sm03_profeta_reconhecido_frame.jpg",
+            "label": "2/2 · Todo Israel de Dã a Berseba reconhece Samuel como profeta (1 Sm 3.19–21)",
+            "featuredCharacters": [
+              "samuel"
+            ]
           }
         ]
       }

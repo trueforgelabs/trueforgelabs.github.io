@@ -42,24 +42,24 @@
   "postsByEra": {
     "2sm_03": [
       {
-        "id": "post-2sm03-morte-abner",
-        "type": "image",
+        "id": "post-2sm03-volta-mical",
+        "type": "carousel",
         "characterId": "davi",
-        "time": "Porta de Hebrom · Funeral de Abner",
-        "ref": "2 Sm 3.1–39 · ONBV",
-        "badge": "2 Samuel 3 · Hebrom · Um Grande Homem Caiu",
-        "image": "assets/media/2sm_03/2sm03_morte_abner_post.jpg",
-        "mediaHint": "Davi caminhando atrás do caixão de Abner em Hebrom, de roupas rasgadas e pano de saco, enquanto Joabe observa de longe com o rosto fechado.",
+        "time": "Hebrom e Baurim",
+        "ref": "2 Sm 3.1–16 · ONBV",
+        "badge": "2 Samuel 3 · Parte 1/3 · O Acordo e a Volta de Mical",
+        "image": null,
+        "mediaHint": "Numa estrada poeirenta perto de Baurim, Abner escoltando a princesa Mical de volta ao rei Davi enquanto Paltiel a segue chorando à distância.",
         "featuredCharacters": [
           "davi",
           "abner",
-          "joabe"
+          "mical"
         ],
-        "likes": 811,
+        "likes": 728,
         "captionParts": [
           {
             "type": "text",
-            "value": "Joabe chamou "
+            "value": "A casa de Davi se fortalecia enquanto a casa de Saul enfraquecia. Quando "
           },
           {
             "type": "mention",
@@ -68,38 +68,213 @@
           },
           {
             "type": "text",
-            "value": " de volta para a porta da cidade e o feriu no ventre para vingar Asael. Eu sou inocente desse sangue! Segui o caixão chorando e disse aos meus oficiais: "
+            "value": " me enviou proposta de aliança para unir todo Israel, pus uma única condição: que me devolvessem minha esposa "
           },
           {
-            "type": "term",
-            "key": "grandeHomemCaiu",
-            "value": "um grande homem e um grande líder caiu hoje em Israel"
+            "type": "mention",
+            "characterId": "mical",
+            "value": "@mical.princesa"
           },
           {
             "type": "text",
-            "value": " Os filhos de Zeruia são duros demais para mim."
+            "value": ", arrancada de mim nos dias de perseguição."
           }
         ],
         "verse": {
-          "id": "2sm-03-1-39",
-          "ref": "2 Samuel 3.1–39",
+          "id": "2sm-03-1-16",
+          "ref": "2 Samuel 3.1–16",
           "book": "2sm",
           "chapter": 3,
           "fromVerse": 1,
-          "toVerse": 39,
+          "toVerse": 16,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.3.NVI"
         },
-        "contextNote": "Abner devolve Mical a Davi, tirando-a de Paltiel, que segue chorando atrás dela até Baurim (2 Sm 3.15–16).",
+        "contextNote": "Trazer Mical de volta reafirmava o vínculo legítimo de Davi com a casa real anterior, facilitando a reunificação das tribos.",
+        "comments": [
+          {
+            "characterId": "mical",
+            "role": "Filha de Saul",
+            "text": "Tiraram-me de Paltiel, que me seguiu chorando até Baurim, e me devolveram a Davi como parte de um acordo."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_03/2sm03_abner_alianca_frame.jpg",
+            "label": "1/2 · Abner rompe com Is-Bosete e propõe aliança a Davi (2 Sm 3.1–12)",
+            "featuredCharacters": [
+              "abner",
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_03/2sm03_volta_mical_post.jpg",
+            "label": "2/2 · Mical é devolvida a Davi enquanto Paltiel chora na estrada (2 Sm 3.13–16)",
+            "featuredCharacters": [
+              "mical",
+              "abner"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm03-traicao-portao",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Portão de Hebrom",
+        "ref": "2 Sm 3.17–27 · ONBV",
+        "badge": "2 Samuel 3 · Parte 2/3 · Emboscada no Portão",
+        "image": null,
+        "mediaHint": "À sombra do arco de pedra do portão de Hebrom, Joabe chamando Abner de lado fingindo conversa particular enquanto esconde uma adaga, logo após o banquete de paz com Davi.",
+        "featuredCharacters": [
+          "joabe",
+          "abner",
+          "davi",
+          "abisai"
+        ],
+        "likes": 742,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Depois de conversar com os líderes de Israel e Benjamim, "
+          },
+          {
+            "type": "mention",
+            "characterId": "abner",
+            "value": "@abner.comandante"
+          },
+          {
+            "type": "text",
+            "value": " jantou em paz com "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " em Hebrom e partiu para reunir as tribos. Mas "
+          },
+          {
+            "type": "mention",
+            "characterId": "joabe",
+            "value": "@joabe.comandante"
+          },
+          {
+            "type": "text",
+            "value": " mandou buscá-lo sem o rei saber, chamou-o de lado no portão da cidade e ali vingou a morte de Asael."
+          }
+        ],
+        "verse": {
+          "id": "2sm-03-17-27",
+          "ref": "2 Samuel 3.17–27",
+          "book": "2sm",
+          "chapter": 3,
+          "fromVerse": 17,
+          "toVerse": 27,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.3.NVI"
+        },
+        "contextNote": "Hebrom era uma cidade de refúgio (Js 20.7), tornando o assassinato à traição no seu portão ainda mais chocante.",
         "comments": [
           {
             "characterId": "joabe",
             "role": "Comandante de Davi",
             "text": "Abner veio para enganar o senhor e espionar seus movimentos! O sangue do meu irmão Asael precisava de resposta."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_03/2sm03_banquete_abner_frame.jpg",
+            "label": "1/2 · Davi recebe Abner em banquete de paz em Hebrom (2 Sm 3.17–21)",
+            "featuredCharacters": [
+              "davi",
+              "abner"
+            ]
           },
           {
-            "characterId": "mical",
-            "role": "Filha de Saul",
-            "text": "Tiraram-me de Paltiel, que me seguiu chorando até Baurim, e me devolveram a Davi como parte de um acordo."
+            "image": "assets/media/2sm_03/2sm03_traicao_portao_post.jpg",
+            "label": "2/2 · Joabe chama Abner à parte no portão para vingar Asael (2 Sm 3.22–27)",
+            "featuredCharacters": [
+              "joabe",
+              "abner"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm03-morte-abner",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Sepultura de Abner · Hebrom",
+        "ref": "2 Sm 3.28–39 · ONBV",
+        "badge": "2 Samuel 3 · Parte 3/3 · Caiu um Grande Líder",
+        "image": null,
+        "mediaHint": "Davi seguindo em pranto atrás do esquife de Abner em Hebrom, acompanhado pelo povo em luto e por Joabe obrigado a vestir pano de saco.",
+        "featuredCharacters": [
+          "davi",
+          "joabe",
+          "abner"
+        ],
+        "likes": 824,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Sou inocente diante do Senhor do sangue de "
+          },
+          {
+            "type": "mention",
+            "characterId": "abner",
+            "value": "@abner.comandante"
+          },
+          {
+            "type": "text",
+            "value": "! Ordenei que "
+          },
+          {
+            "type": "mention",
+            "characterId": "joabe",
+            "value": "@joabe.comandante"
+          },
+          {
+            "type": "text",
+            "value": " vestisse pano de saco e caminhei atrás do esquife chorando em jejum até o pôr do sol. Não percebem que hoje um "
+          },
+          {
+            "type": "term",
+            "key": "grandeHomemCaiu",
+            "value": "grande homem e líder caiu"
+          },
+          {
+            "type": "text",
+            "value": " em Israel?"
+          }
+        ],
+        "verse": {
+          "id": "2sm-03-28-39",
+          "ref": "2 Samuel 3.28–39",
+          "book": "2sm",
+          "chapter": 3,
+          "fromVerse": 28,
+          "toVerse": 39,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.3.NVI"
+        },
+        "contextNote": "Abner devolve Mical a Davi, tirando-a de Paltiel, que segue chorando atrás dela até Baurim (2 Sm 3.15–16).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_03/2sm03_morte_abner_post.jpg",
+            "label": "1/2 · Cortejo fúnebre em Hebrom: Davi chora atrás do esquife (2 Sm 3.28–34)",
+            "featuredCharacters": [
+              "davi",
+              "joabe"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_03/2sm03_jejum_davi_frame.jpg",
+            "label": "2/2 · Davi recusa pão até o pôr do sol: caiu um grande líder! (2 Sm 3.35–39)",
+            "featuredCharacters": [
+              "davi"
+            ]
           }
         ]
       }

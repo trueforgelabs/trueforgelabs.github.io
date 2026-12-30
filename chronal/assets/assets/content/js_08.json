@@ -19,9 +19,6 @@
       "description": "Purificado o acampamento, o Senhor orienta Josué numa emboscada estratégica contra Ai e concede a vitória. Em seguida, Josué ergue um altar no monte Ebal e lê toda a Lei diante das tribos nos montes Ebal e Gerizim.",
       "avatars": [
         "josue",
-        "levitas_arca",
-        "nova_geracao",
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -43,69 +40,143 @@
   "postsByEra": {
     "js_08": [
       {
-        "id": "post-js08-monte-ebal",
-        "type": "image",
+        "id": "post-js08-emboscada-ai",
+        "type": "carousel",
         "characterId": "josue",
-        "time": "Ai e Montes Ebal e Gerizim · Siquém",
-        "ref": "Js 8.1–35 · ONBV",
-        "badge": "Josué 8 · Emboscada em Ai · Leitura da Lei",
-        "image": "assets/media/js_08/js08_monte_ebal_post.jpg",
-        "mediaHint": "Josué erguendo a lança sobre as colinas de Ai e, em seguida, lendo o rolo da Lei diante de um altar de pedras não lavradas no monte Ebal, com as tribos reunidas entre Ebal e Gerizim.",
+        "time": "Arredores de Ai · Noite e Amanhecer",
+        "ref": "Js 8.1–17 · ONBV",
+        "badge": "Josué 8 · Parte 1/3 · A Emboscada Atrás de Ai",
+        "image": null,
+        "mediaHint": "Josué posiciona guerreiros em emboscada à noite atrás de Ai e de manhã atrai o rei de Ai para fora da cidade fingindo recuo.",
         "featuredCharacters": [
-          "josue",
-          "levitas_arca",
-          "nova_geracao",
-          "anciaos_israel"
+          "josue"
         ],
-        "likes": 956,
+        "likes": 825,
         "captionParts": [
           {
             "type": "text",
-            "value": "Depois da vitória sobre Ai, subimos com "
+            "value": "Purificado o acampamento, o Senhor me animou: não tema, suba contra Ai! Posicionei uma emboscada atrás da cidade durante a noite e, ao amanhecer, avancei pela frente fingindo recuo — o rei de Ai saiu com todos os homens deixando a cidade aberta atrás deles!"
+          }
+        ],
+        "verse": {
+          "id": "js-08-1-17",
+          "ref": "Josué 8.1–17",
+          "book": "js",
+          "chapter": 8,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.8.NVI"
+        },
+        "contextNote": "Diferente do capítulo 7, agora Josué age sob direção explícita de Deus e com todo o povo unido.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/js_08/js08_emboscada_noite_frame.jpg",
+            "label": "1/2 · Guerreiros ocultam-se de noite a oeste de Ai (Js 8.1–9)",
+            "featuredCharacters": [
+              "josue"
+            ]
           },
           {
-            "type": "mention",
-            "characterId": "levitas_arca",
-            "value": "@levitas.arca"
-          },
+            "image": "assets/media/js_08/js08_emboscada_ai_post.jpg",
+            "label": "2/2 · Fuga simulada atrai o exército de Ai para o vale (Js 8.10–17)",
+            "featuredCharacters": [
+              "josue"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-js08-lanca-estendida",
+        "type": "carousel",
+        "characterId": "josue",
+        "time": "Colina Diante de Ai",
+        "ref": "Js 8.18–29 · ONBV",
+        "badge": "Josué 8 · Parte 2/3 · A Lança Estendida",
+        "image": null,
+        "mediaHint": "Josué ergue sua lança sobre a colina dando o sinal à emboscada que toma e incendeia Ai, garantindo a vitória completa.",
+        "featuredCharacters": [
+          "josue"
+        ],
+        "likes": 810,
+        "captionParts": [
           {
             "type": "text",
-            "value": " até o monte Ebal para gravar a Lei nas pedras e oferecer sacrifícios. Posicionamos "
+            "value": "O Senhor me disse: estenda a lança em direção a Ai! Ergui a mão e não a abaixei enquanto a emboscada entrava na cidade e fazia subir a coluna de fumaça ao céu. Quando os homens de Ai olharam para trás, viram-se cercados — e Ai foi tomada por completo!"
+          }
+        ],
+        "verse": {
+          "id": "js-08-18-29",
+          "ref": "Josué 8.18–29",
+          "book": "js",
+          "chapter": 8,
+          "fromVerse": 18,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.8.NVI"
+        },
+        "contextNote": "A lança estendida de Josué ecoa as mãos erguidas de Moisés em Refidim (Êx 17.11).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/js_08/js08_lanca_estendida_frame.jpg",
+            "label": "1/2 · Josué mantém a lança erguida enquanto sobe fumaça de Ai (Js 8.18–23)",
+            "featuredCharacters": [
+              "josue"
+            ]
+          },
+          {
+            "image": "assets/media/js_08/js08_vitoria_ai_frame.jpg",
+            "label": "2/2 · Vitória completa sobre Ai e fim da campanha central (Js 8.24–29)",
+            "featuredCharacters": [
+              "josue"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-js08-monte-ebal",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Entre os Montes Ebal e Gerizim",
+        "ref": "Js 8.30–35 · ONBV",
+        "badge": "Josué 8 · Parte 3/3 · A Lei Lida Entre Ebal e Gerizim",
+        "image": "assets/media/js_08/js08_monte_ebal_post.jpg",
+        "mediaHint": "No vale natural entre os montes Ebal e Gerizim, Josué escreve a Lei em pedras junto ao altar e lê cada bênção e maldição para todas as famílias reunidas.",
+        "featuredCharacters": [
+          "josue",
+          "eleazar"
+        ],
+        "likes": 935,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em pleno coração de Canaã, ergui um altar de pedras não lavradas no monte Ebal, escrevi a Lei sobre as pedras e reuni todo o povo — homens, mulheres, crianças e estrangeiros — entre os montes "
           },
           {
             "type": "term",
             "key": "ebalEGerizim",
-            "value": "metade diante do monte Gerizim e metade diante do monte Ebal"
+            "value": "Ebal e Gerizim"
           },
           {
             "type": "text",
-            "value": ", e eu li cada palavra da bênção e da maldição diante de "
-          },
-          {
-            "type": "mention",
-            "characterId": "nova_geracao",
-            "value": "@filhos.deserto"
-          },
-          {
-            "type": "text",
-            "value": "!"
+            "value": ", lendo cada palavra sem omitir nenhuma!"
           }
         ],
         "verse": {
-          "id": "js-08-1-35",
-          "ref": "Josué 8.1–35",
+          "id": "js-08-30-35",
+          "ref": "Josué 8.30–35",
           "book": "js",
           "chapter": 8,
-          "fromVerse": 1,
+          "fromVerse": 30,
           "toVerse": 35,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.8.NVI"
         },
         "contextNote": "Josué cumpre fielmente a instrução de Moisés em Deuteronômio 27, incluindo mulheres, crianças e estrangeiros na leitura pública da Lei.",
         "comments": [
           {
-            "characterId": "anciaos_israel",
-            "role": "Juízes e líderes",
-            "text": "Ouvir toda a Lei ecoar entre os dois montes diante da Arca renovou o temor do Senhor em cada família de Israel.",
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
+            "text": "Ouvir toda a Lei ecoar entre Gerizim e Ebal diante da Arca renovou o temor do Senhor em cada família de Israel.",
             "replies": []
           }
         ]

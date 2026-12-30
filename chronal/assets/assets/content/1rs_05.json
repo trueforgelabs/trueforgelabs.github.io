@@ -54,32 +54,70 @@
   "postsByEra": {
     "1rs_05": [
       {
-        "id": "post-1rs05-cedros-libano",
+        "id": "post-1rs05-alianca-hirao",
         "type": "image",
+        "characterId": "salomao",
+        "time": "Palácio de Tiro · Embaixada",
+        "ref": "1 Rs 5.1–9 · ONBV",
+        "badge": "1 Reis 5 · Parte 1/2 · Aliança Com Hirão de Tiro",
+        "image": "assets/media/1rs_05/1rs05_alianca_hirao_post.jpg",
+        "mediaHint": "Na corte fenícia de Tiro com vista para o Mediterrâneo, mensageiros de Salomão entregam o rolo real selado ao amigo rei Hirão, que se alegra celebrando o pacto de paz para erguer o Templo.",
+        "featuredCharacters": [
+          "salomao",
+          "hirao"
+        ],
+        "likes": 765,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "hirao",
+            "value": "@hirao.tiro"
+          },
+          {
+            "type": "text",
+            "value": " enviou embaixadores para saudar meu reinado, mandei a ele meu maior propósito: meu pai não pôde construir a Casa do Senhor por causa das guerras, mas agora temos paz em todas as fronteiras! Pedi cedros do Líbano cortados pelos mestres sidônios — e Hirão louvou ao Senhor e fechou aliança comigo."
+          }
+        ],
+        "verse": {
+          "id": "1rs-05-1-9",
+          "ref": "1 Reis 5.1–9",
+          "book": "1rs",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.5.NVI"
+        },
+        "contextNote": "A cooperação internacional com Tiro cumpria a amizade iniciada com Davi (2 Sm 5.11) e uniu a engenharia fenícia à vocação espiritual de Israel.",
+        "comments": [
+          {
+            "characterId": "salomao",
+            "role": "Rei de Israel",
+            "text": "Meu pai não pôde construir por causa das guerras. Agora o Senhor me deu paz em todas as fronteiras, e vou construir a casa do seu nome."
+          }
+        ]
+      },
+      {
+        "id": "post-1rs05-cedros-libano",
+        "type": "carousel",
         "characterId": "hirao",
-        "time": "Porto de Tiro · Jangadas de Cedro",
-        "ref": "1 Rs 5.1–18 · ONBV",
-        "badge": "1 Reis 5 · Tiro · Madeira para o Templo",
-        "image": "assets/media/1rs_05/1rs05_cedros_libano_post.jpg",
-        "mediaHint": "Hirão, rei de Tiro, no porto observando enormes toras de cedro do Líbano amarradas em jangadas descendo pela costa, com montanhas nevadas ao fundo.",
+        "time": "Montanhas do Líbano e Costa de Tiro",
+        "ref": "1 Rs 5.10–18 · ONBV",
+        "badge": "1 Reis 5 · Parte 2/2 · Cedros e Pedras Para o Templo",
+        "image": null,
+        "mediaHint": "Lenhadores nas florestas do Líbano derrubam cedros gigantes, canteiros lavram blocos brancos e jangadas de troncos navegam pelo mar até o porto de Israel.",
         "featuredCharacters": [
           "hirao",
           "salomao"
         ],
-        "likes": 885,
+        "likes": 824,
         "captionParts": [
           {
             "type": "text",
-            "value": "Bendito seja o Senhor, que deu a Davi um filho sábio! Mandei meus servos descerem os cedros e ciprestes do Líbano até o mar e amarrá-los em "
-          },
-          {
-            "type": "term",
-            "key": "jangadas",
-            "value": "jangadas"
-          },
-          {
-            "type": "text",
-            "value": " até o lugar que "
+            "value": "Cumprimos o acordo com "
           },
           {
             "type": "mention",
@@ -88,24 +126,44 @@
           },
           {
             "type": "text",
-            "value": " indicou. Ele paga com trigo e azeite puro, ano após ano."
+            "value": ": milhares de trabalhadores sobem em turnos às florestas do Líbano derrubando cedros e ciprestes, enquanto pedreiros lavram blocos imensos de pedra branca nas montanhas. Descemos os troncos até o mar e os enviamos presos em "
+          },
+          {
+            "type": "term",
+            "key": "jangadas",
+            "value": "jangadas"
+          },
+          {
+            "type": "text",
+            "value": " até o porto que ele indicou, em troca de trigo e azeite puro para a minha corte!"
           }
         ],
         "verse": {
-          "id": "1rs-05-1-18",
-          "ref": "1 Reis 5.1–18",
+          "id": "1rs-05-10-18",
+          "ref": "1 Reis 5.10–18",
           "book": "1rs",
           "chapter": 5,
-          "fromVerse": 1,
+          "fromVerse": 10,
           "toVerse": 18,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.5.NVI"
         },
         "contextNote": "Davi já havia recebido cedros de Hirão para o seu palácio (2 Sm 5.11); agora a aliança comercial serve ao templo.",
-        "comments": [
+        "comments": [],
+        "slides": [
           {
-            "characterId": "salomao",
-            "role": "Rei de Israel",
-            "text": "Meu pai não pôde construir por causa das guerras. Agora o Senhor me deu paz em todas as fronteiras, e vou construir a casa do seu nome."
+            "image": "assets/media/1rs_05/1rs05_lenhadores_libano_frame.jpg",
+            "label": "1/2 · Lenhadores no Líbano e blocos de pedra lavrada (1 Rs 5.13–18)",
+            "featuredCharacters": [
+              "hirao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_05/1rs05_cedros_libano_post.jpg",
+            "label": "2/2 · Jangadas de cedro navegando pelo Mediterrâneo (1 Rs 5.9–11)",
+            "featuredCharacters": [
+              "hirao",
+              "salomao"
+            ]
           }
         ]
       }

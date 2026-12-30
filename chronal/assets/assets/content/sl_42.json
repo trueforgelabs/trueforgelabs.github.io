@@ -1,25 +1,11 @@
 {
-  "characters": {
-    "coraitas": {
-      "id": "coraitas",
-      "name": "Os Coraítas",
-      "handle": "@coraitas.cantores",
-      "avatar": "assets/characters/coraitas/avatar.jpg",
-      "sheetAsset": "assets/characters/coraitas/sheet.jpg",
-      "status": "Porteiros e cantores do templo",
-      "statusType": "active",
-      "lifecycle": "present",
-      "era": "sl_42",
-      "bio": "Somos descendentes de Corá, levitas da família de Coate. Nosso antepassado se rebelou contra Moisés, mas os filhos dele não morreram. Nós guardamos as portas e cantamos na casa do Senhor.",
-      "lineage": "Família de Corá · Levitas"
-    }
-  },
+  "characters": {},
   "terms": {
     "salmo42": {
       "word": "Como a corça procura ansiosamente um riacho, assim a minha alma tem sede pelo Senhor",
-      "characterId": "coraitas",
-      "question": "Por que falar com a própria alma?",
-      "characterAnswer": "Porque a tristeza queria mandar em mim. Então eu falei com ela: espere em Deus. Eu não neguei a dor, mas não deixei que ela tivesse a última palavra.",
+      "characterId": "criacao",
+      "question": "Por que o salmista conversa com a própria alma?",
+      "characterAnswer": "Porque a tristeza ameaçava dominá-lo longe do templo. Em vez de negar a dor ou se render a ela, ele dirige a palavra à própria alma e a chama a esperar em Deus.",
       "appNote": "O Sl 42 abre o Segundo Livro dos Salmos. Os coraítas eram levitas, porteiros e cantores do templo (1 Cr 9.19; 2 Cr 20.19). Os filhos de Corá não morreram na rebelião do pai (Nm 26.11).",
       "ref": "Sl 42 · ONBV"
     }
@@ -31,9 +17,7 @@
       "ref": "Sl 42.1–11",
       "state": "playable",
       "description": "Longe do templo, o salmista tem sede de Deus como a corça tem sede de água. Ele se lembra de quando ia à casa de Deus com a multidão em festa. Ouve os outros perguntarem: onde está o seu Deus? E fala com a própria alma: por que você está triste? Espere em Deus.",
-      "avatars": [
-        "coraitas"
-      ],
+      "avatars": [],
       "playable": true
     }
   ],
@@ -41,12 +25,12 @@
     "sl_42": [
       {
         "id": "st-sl42-1",
-        "characterId": "coraitas",
+        "characterId": "criacao",
         "time": "Longe do Templo · Terra do Jordão",
         "image": "assets/media/sl_42/sl42_salmo_42_post.jpg",
         "mediaHint": "Uma corça ofegante na beira de um riacho seco no deserto, olhando para montanhas distantes onde a água desce em cachoeiras.",
         "ref": "Sl 42.1–11 · ONBV",
-        "caption": "Nós cantávamos na casa de Deus. Agora, longe dela, a minha alma tem sede."
+        "caption": "Longe da casa de Deus, o salmista dos filhos de Corá canta a sede profunda da sua alma pelo Deus vivo."
       }
     ]
   },
@@ -55,17 +39,19 @@
       {
         "id": "post-sl42-salmo-42",
         "type": "image",
-        "characterId": "coraitas",
+        "characterId": "criacao",
         "time": "Longe do Templo · Terra do Jordão",
         "ref": "Sl 42.1–11 · ONBV",
         "badge": "Salmos 42 · Salmo dos Coraítas · Sede de Deus",
         "image": "assets/media/sl_42/sl42_salmo_42_post.jpg",
         "mediaHint": "Uma corça ofegante na beira de um riacho seco no deserto, olhando para montanhas distantes onde a água desce em cachoeiras.",
-        "featuredCharacters": [
-          "coraitas"
-        ],
+        "featuredCharacters": [],
         "likes": 1054,
         "captionParts": [
+          {
+            "type": "text",
+            "value": "Longe da casa de Deus, o salmista dos filhos de Corá entoa seu lamento: “"
+          },
           {
             "type": "term",
             "key": "salmo42",
@@ -73,7 +59,7 @@
           },
           {
             "type": "text",
-            "value": ", ó meu Deus. Quando poderei estar de novo na sua presença? As minhas lágrimas são o meu alimento dia e noite. Por que você está tão triste, ó minha alma? Espere em Deus! Eu ainda vou louvá-lo."
+            "value": ".” Em meio às lágrimas, ele fala à própria alma e renova a esperança em Deus."
           }
         ],
         "verse": {
@@ -97,13 +83,13 @@
       "seriesTitle": "Salmos · Segundo Livro",
       "nextLabel": "Ir para Sl 43",
       "nextReelId": "reel-sl43-1",
-      "characterId": "coraitas",
+      "characterId": "criacao",
       "videoAsset": "assets/media/sl_42/videos/sl42_salmo_42_reel.mp4",
       "posterAsset": "assets/media/sl_42/sl42_salmo_42_post.jpg",
       "mediaHint": "Uma corça ofegante na beira de um riacho seco no deserto, olhando para montanhas distantes onde a água desce em cachoeiras.",
       "durationLabel": "0:32",
       "likes": 1212,
-      "caption": "Como a corça tem sede de água, a minha alma tem sede de Deus.",
+      "caption": "Como a corça tem sede de água, o salmista dos filhos de Corá clama pela presença de Deus.",
       "subtitle": "“Como a corça procura ansiosamente um riacho, assim a minha alma tem sede pelo Senhor” — Sl 42.1",
       "ref": "Sl 42.1–11 · ONBV",
       "comments": []

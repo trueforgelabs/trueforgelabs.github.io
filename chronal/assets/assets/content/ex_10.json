@@ -59,12 +59,12 @@
     "ex_10": [
       {
         "id": "post-ex10-gafanhotos",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Egito · 8ª Praga · Gafanhotos",
         "ref": "Êx 10.1–20 · ONBV",
         "badge": "Êxodo 10 · Parte 1/3 · 8ª Praga · Gafanhotos",
-        "image": "assets/media/ex_10/ex10_gafanhotos_post.jpg",
+        "image": null,
         "mediaHint": "Horizonte escurecido por nuvens densas de gafanhotos vindos do vento leste sobre o Egito enquanto Moisés ergue o cajado e os oficiais egípcios suplicam desesperados ao Faraó.",
         "featuredCharacters": [
           "moises",
@@ -106,7 +106,33 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.10.NVI"
         },
         "contextNote": "Repare no propósito geracional logo em Êxodo 10.2: Deus realizou aqueles sinais também “para que contes aos teus filhos e aos filhos dos teus filhos” — a fé bíblica é transmitida de geração em geração pela memória viva!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_10/ex10_servos_farao_frame.jpg",
+            "label": "1/3 · Oficiais imploram a Faraó: ainda não vê que o Egito está destruído? (Êx 10.1–11)",
+            "featuredCharacters": [
+              "moises",
+              "arao",
+              "farao_exodo"
+            ]
+          },
+          {
+            "image": "assets/media/ex_10/ex10_gafanhotos_post.jpg",
+            "label": "2/3 · Vento leste traz nuvem de gafanhotos que escurece toda a terra (Êx 10.12–15)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/ex_10/ex10_vento_oeste_frame.jpg",
+            "label": "3/3 · Vento oeste varre os gafanhotos para o mar Vermelho (Êx 10.16–20)",
+            "featuredCharacters": [
+              "moises",
+              "farao_exodo"
+            ]
+          }
+        ]
       },
       {
         "id": "post-ex10-trevas-densas",

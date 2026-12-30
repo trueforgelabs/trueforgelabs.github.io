@@ -55,31 +55,110 @@
     "1sm_14": [
       {
         "id": "post-1sm14-penhasco-micmas",
-        "type": "image",
+        "type": "carousel",
         "characterId": "jonatas",
-        "time": "Penhasco de Micmás · Bozez e Sené",
-        "ref": "1 Sm 14.1–52 · ONBV",
-        "badge": "1 Samuel 14 · Micmás · Com Muitos ou com Poucos",
-        "image": "assets/media/1sm_14/1sm14_penhasco_micmas_post.jpg",
-        "mediaHint": "Jônatas escalando com as mãos e os pés um penhasco rochoso entre duas pedras pontiagudas, seguido por seu escudeiro, enquanto sentinelas filisteias olham lá de cima.",
+        "time": "Desfiladeiro de Micmás",
+        "ref": "1 Sm 14.1–15 · ONBV",
+        "badge": "1 Samuel 14 · Parte 1/4 · Escalada entre os Rochedos",
+        "image": null,
+        "mediaHint": "Jônatas escalando com mãos e pés o penhasco rochoso íngreme entre os dois rochedos de Micmás, seguido por seu escudeiro leal rumo ao posto filisteu.",
+        "featuredCharacters": [
+          "jonatas"
+        ],
+        "likes": 892,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Nada impede o Senhor de salvar, seja com muitos ou com poucos! Combinei um sinal com meu escudeiro: se os filisteus gritassem 'subam', subiríamos. Escalámos o penhasco com mãos e pés, derrubamos vinte homens — e Deus mandou um tremor de pânico sobre todo o acampamento deles."
+          }
+        ],
+        "verse": {
+          "id": "1sm-14-1-15",
+          "ref": "1 Samuel 14.1–15",
+          "book": "1sm",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.14.NVI"
+        },
+        "contextNote": "Os rochedos Bozez ('escorregadio') e Sené ('espinhoso') tornavam a subida quase impossível, destacando a coragem e fé de Jônatas.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_14/1sm14_sinal_jonatas_frame.jpg",
+            "label": "1/2 · Fé ousada de Jônatas com seu escudeiro: nada impede o Senhor (1 Sm 14.1–7)",
+            "featuredCharacters": [
+              "jonatas"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_14/1sm14_penhasco_micmas_post.jpg",
+            "label": "2/2 · Escalando o penhasco íngreme de Micmás de mãos e pés (1 Sm 14.8–15)",
+            "featuredCharacters": [
+              "jonatas"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm14-panico-filisteus",
+        "type": "image",
+        "characterId": "saul",
+        "time": "Colina de Gibeá",
+        "ref": "1 Sm 14.16–23 · ONBV",
+        "badge": "1 Samuel 14 · Parte 2/4 · O Senhor Livra Israel",
+        "image": "assets/media/1sm_14/1sm14_panico_filisteus_post.jpg",
+        "mediaHint": "Do alto de Gibeá, sentinelas e o rei Saul avistam o vasto acampamento filisteu em confusão total enquanto os israelitas avançam unidos pelo vale.",
+        "featuredCharacters": [
+          "saul",
+          "jonatas"
+        ],
+        "likes": 731,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Minhas sentinelas em Gibeá viram o exército filisteu se derretendo em confusão uns contra os outros! Quando fizemos a chamada, só faltavam "
+          },
+          {
+            "type": "mention",
+            "characterId": "jonatas",
+            "value": "@jonatas.principe"
+          },
+          {
+            "type": "text",
+            "value": " e seu escudeiro. Descemos imediatamente à batalha, e até os hebreus escondidos nas montanhas saíram para perseguir o inimigo."
+          }
+        ],
+        "verse": {
+          "id": "1sm-14-16-23",
+          "ref": "1 Samuel 14.16–23",
+          "book": "1sm",
+          "chapter": 14,
+          "fromVerse": 16,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.14.NVI"
+        },
+        "contextNote": "A confusão sobrenatural no acampamento filisteu ecoa a vitória de Gideão sobre os midianitas (Jz 7.22).",
+        "comments": []
+      },
+      {
+        "id": "post-1sm14-favo-mel-bosque",
+        "type": "carousel",
+        "characterId": "jonatas",
+        "time": "Bosque de Efraim",
+        "ref": "1 Sm 14.24–35 · ONBV",
+        "badge": "1 Samuel 14 · Parte 3/4 · O Favo de Mel e o Voto Impensado",
+        "image": null,
+        "mediaHint": "Jônatas exausto no bosque estendendo a ponta do cajado até um favo de mel silvestre escorrendo sobre as pedras, enquanto soldados famintos observam ao redor.",
         "featuredCharacters": [
           "jonatas",
           "saul"
         ],
-        "likes": 1218,
+        "likes": 758,
         "captionParts": [
           {
             "type": "text",
-            "value": "Os filisteus zombaram: subam aqui! Era o sinal que eu esperava. Subimos, a terra tremeu e o acampamento entrou em pânico. Depois, sem saber do juramento do meu pai, provei um pouco de "
-          },
-          {
-            "type": "term",
-            "key": "melNaFloresta",
-            "value": "mel"
-          },
-          {
-            "type": "text",
-            "value": " e meus olhos brilharam. Meu pai "
+            "value": "Eu não sabia do juramento precipitado que meu pai "
           },
           {
             "type": "mention",
@@ -88,15 +167,82 @@
           },
           {
             "type": "text",
-            "value": " quis me matar — o povo não deixou."
+            "value": " impôs proibindo o exército de comer até a noite. Exausto na perseguição, molhei a ponta do cajado no "
+          },
+          {
+            "type": "term",
+            "key": "melNaFloresta",
+            "value": "mel silvestre"
+          },
+          {
+            "type": "text",
+            "value": " do bosque e meus olhos se iluminaram. Como esse voto enfraqueceu o nosso povo!"
           }
         ],
         "verse": {
-          "id": "1sm-14-1-52",
-          "ref": "1 Samuel 14.1–52",
+          "id": "1sm-14-24-35",
+          "ref": "1 Samuel 14.24–35",
           "book": "1sm",
           "chapter": 14,
-          "fromVerse": 1,
+          "fromVerse": 24,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.14.NVI"
+        },
+        "contextNote": "O jejum forçado de Saul quase levou o exército faminto a comer carne com sangue ao cair da noite, violando a lei de Levítico 17.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_14/1sm14_favo_mel_bosque_post.jpg",
+            "label": "1/2 · Jônatas prova o mel silvestre desconhecendo o voto de Saul (1 Sm 14.24–30)",
+            "featuredCharacters": [
+              "jonatas"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_14/1sm14_pedra_altar_frame.jpg",
+            "label": "2/2 · Exército exausto e primeiro altar de Saul na grande pedra (1 Sm 14.31–35)",
+            "featuredCharacters": [
+              "saul"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm14-resgate-jonatas",
+        "type": "carousel",
+        "characterId": "saul",
+        "time": "Acampamento de Israel · Noite",
+        "ref": "1 Sm 14.36–52 · ONBV",
+        "badge": "1 Samuel 14 · Parte 4/4 · O Povo Resgata Jônatas",
+        "image": null,
+        "mediaHint": "Os soldados de Israel interpondo-se firmes diante do rei Saul para resgatar o corajoso Jônatas da sentença de morte após o sorteio das sortes.",
+        "featuredCharacters": [
+          "saul",
+          "jonatas",
+          "ner"
+        ],
+        "likes": 745,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deus ficou em silêncio quando consultei se devíamos atacar à noite. Tirei a sorte e caiu sobre meu próprio filho "
+          },
+          {
+            "type": "mention",
+            "characterId": "jonatas",
+            "value": "@jonatas.principe"
+          },
+          {
+            "type": "text",
+            "value": ". Eu estava disposto a cumprir meu juramento até o fim — mas os soldados se ergueram em uma só voz e o resgataram: nenhum fio de cabelo cairia daquele que operou o livramento com Deus."
+          }
+        ],
+        "verse": {
+          "id": "1sm-14-36-52",
+          "ref": "1 Samuel 14.36–52",
+          "book": "1sm",
+          "chapter": 14,
+          "fromVerse": 36,
           "toVerse": 52,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.14.NVI"
         },
@@ -112,6 +258,24 @@
                 "role": "Filho do rei",
                 "text": "Só provei um pouco de mel, pai. Se é para morrer, estou aqui."
               }
+            ]
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_14/1sm14_sorteio_jonatas_frame.jpg",
+            "label": "1/2 · A sorte cai sobre Jônatas diante de Saul inflexível (1 Sm 14.36–44)",
+            "featuredCharacters": [
+              "saul",
+              "jonatas"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_14/1sm14_resgate_jonatas_post.jpg",
+            "label": "2/2 · O povo intervém e resgata Jônatas, herói da vitória (1 Sm 14.45–52)",
+            "featuredCharacters": [
+              "jonatas",
+              "saul"
             ]
           }
         ]

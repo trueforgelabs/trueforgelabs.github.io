@@ -44,29 +44,20 @@
         "id": "post-1sm31-monte-gilboa",
         "type": "image",
         "characterId": "criacao",
-        "time": "Monte Gilboa · Fim da Batalha",
-        "ref": "1 Sm 31.1–13 · ONBV",
-        "badge": "1 Samuel 31 · Gilboa · Fim do Primeiro Rei",
+        "time": "Encostas do Monte Gilboa",
+        "ref": "1 Sm 31.1–7 · ONBV",
+        "badge": "1 Samuel 31 · Parte 1/2 · A Queda no Monte Gilboa",
         "image": "assets/media/1sm_31/1sm31_monte_gilboa_post.jpg",
         "mediaHint": "Encosta do monte Gilboa ao entardecer após a batalha, com o estandarte de Israel caído, a coroa de Saul no chão e homens de Jabes-Gileade caminhando à noite rumo às muralhas de Bete-Seã.",
         "featuredCharacters": [
           "saul",
           "jonatas"
         ],
-        "likes": 1247,
+        "likes": 892,
         "captionParts": [
           {
             "type": "text",
-            "value": "No monte Gilboa caíram "
-          },
-          {
-            "type": "mention",
-            "characterId": "saul",
-            "value": "@saul.rei"
-          },
-          {
-            "type": "text",
-            "value": ", "
+            "value": "A batalha no monte Gilboa foi feroz e decisiva: caíram "
           },
           {
             "type": "mention",
@@ -75,25 +66,25 @@
           },
           {
             "type": "text",
-            "value": " e os irmãos dele. O primeiro rei de Israel morreu atirando-se sobre a própria espada. Os filisteus penduraram os corpos no muro de Bete-Seã, mas os valentes de "
+            "value": " e seus irmãos ao lado de seu pai. Gravemente ferido pelos arqueiros filisteus e vendo o fim próximo, "
           },
           {
-            "type": "term",
-            "key": "jabesGileade",
-            "value": "Jabes-Gileade"
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
           },
           {
             "type": "text",
-            "value": " caminharam a noite inteira para resgatá-los."
+            "value": " atirou-se sobre a própria espada. No vale, as cidades de Israel ficaram desertas diante do avanço filisteu."
           }
         ],
         "verse": {
-          "id": "1sm-31-1-13",
-          "ref": "1 Samuel 31.1–13",
+          "id": "1sm-31-1-7",
+          "ref": "1 Samuel 31.1–7",
           "book": "1sm",
           "chapter": 31,
           "fromVerse": 1,
-          "toVerse": 13,
+          "toVerse": 7,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.31.NVI"
         },
         "contextNote": "O fim de Saul cumpre a palavra de Samuel em En-Dor (1 Sm 28.19). 1 Cr 10 reconta a mesma batalha.",
@@ -104,6 +95,65 @@
             "text": "Lutei ao lado do meu pai até o fim. Que o Senhor guarde o meu amigo Davi e a aliança que fizemos."
           }
         ]
+      },
+      {
+        "id": "post-1sm31-resgate-jabes",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Bete-Seã → Jabes-Gileade · Noite",
+        "ref": "1 Sm 31.8–13 · ONBV",
+        "badge": "1 Samuel 31 · Parte 2/2 · Gratidão dos Valentes de Jabes",
+        "image": "assets/media/1sm_31/1sm31_resgate_jabes_post.jpg",
+        "mediaHint": "Sob o luar silencioso junto às muralhas sombrias de Bete-Seã, os corajosos homens de Jabes-Gileade que nunca esqueceram o livramento de Saul resgatam com reverência os corpos do rei e de seus filhos para sepultá-los com honra e sete dias de jejum.",
+        "featuredCharacters": [
+          "saul",
+          "jonatas"
+        ],
+        "likes": 878,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No dia seguinte os filisteus exibiram a armadura no templo de Astarote e expuseram os corpos nos muros de Bete-Seã. Mas os valentes de "
+          },
+          {
+            "type": "term",
+            "key": "jabesGileade",
+            "value": "Jabes-Gileade"
+          },
+          {
+            "type": "text",
+            "value": " nunca esqueceram quem os salvou anos antes: marcharam a noite inteira, resgataram "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "jonatas",
+            "value": "@jonatas.principe"
+          },
+          {
+            "type": "text",
+            "value": ", deram-lhes sepultura digna debaixo da tamargueira e jejuaram sete dias."
+          }
+        ],
+        "verse": {
+          "id": "1sm-31-8-13",
+          "ref": "1 Samuel 31.8–13",
+          "book": "1sm",
+          "chapter": 31,
+          "fromVerse": 8,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.31.NVI"
+        },
+        "contextNote": "A lealdade de Jabes-Gileade (retribuindo 1 Sm 11) encerra o livro de 1 Samuel com um gesto luminoso de honra em meio à tragédia.",
+        "comments": []
       }
     ]
   },

@@ -43,23 +43,37 @@
     "2sm_17": [
       {
         "id": "post-2sm17-conselho-husai",
-        "type": "image",
+        "type": "carousel",
         "characterId": "husai",
-        "time": "Conselho de Absalão · Jerusalém",
-        "ref": "2 Sm 17.1–29 · ONBV",
-        "badge": "2 Samuel 17 · Jerusalém · O Senhor Frustra o Conselho",
-        "image": "assets/media/2sm_17/2sm17_conselho_husai_post.jpg",
-        "mediaHint": "Husai falando com gestos amplos diante de Absalão e dos anciãos, enquanto Aitofel, sentado de braços cruzados, percebe que seu conselho foi rejeitado.",
+        "time": "Salão do Conselho · Palácio de Jerusalém",
+        "ref": "2 Sm 17.1–14 · ONBV",
+        "badge": "2 Samuel 17 · Parte 1/2 · O Conselho Frustrado",
+        "image": null,
+        "mediaHint": "No salão de cedro do palácio de Jerusalém, o sábio idoso Husai argumenta com gestos dramáticos diante de Absalão e dos líderes de Israel, vencendo o olhar gélido e derrotado de Aitofel ao adiar o ataque contra Davi.",
         "featuredCharacters": [
           "husai",
           "aitofel",
           "absalao"
         ],
-        "likes": 729,
+        "likes": 865,
         "captionParts": [
           {
+            "type": "mention",
+            "characterId": "aitofel",
+            "value": "@aitofel.conselheiro"
+          },
+          {
             "type": "text",
-            "value": "Lembrei a "
+            "value": " propôs atacar "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " naquela mesma noite com doze mil homens — e o plano era letal! Quando "
           },
           {
             "type": "mention",
@@ -68,33 +82,129 @@
           },
           {
             "type": "text",
-            "value": " que o pai dele é um guerreiro como uma ursa a quem roubaram os filhotes. Disse: reúna todo Israel, de Dã a Berseba, e vá você mesmo à frente! Eles preferiram o meu conselho, porque "
+            "value": " pediu minha opinião, lembrei que o rei e seus valentes são ferozes como ursa privada dos filhotes e sugeri reunir todo Israel primeiro. O Senhor respondeu à oração de Davi: o conselho de Aitofel foi "
           },
           {
             "type": "term",
             "key": "conselhoFrustrado",
-            "value": "o Senhor fez com que o conselho de Aitofel não fosse aceito"
+            "value": "frustrado"
           },
           {
             "type": "text",
-            "value": " Mandei avisar o rei para atravessar o Jordão sem demora."
+            "value": "!"
           }
         ],
         "verse": {
-          "id": "2sm-17-1-29",
-          "ref": "2 Samuel 17.1–29",
+          "id": "2sm-17-1-14",
+          "ref": "2 Samuel 17.1–14",
           "book": "2sm",
           "chapter": 17,
           "fromVerse": 1,
-          "toVerse": 29,
+          "toVerse": 14,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.17.NVI"
         },
-        "contextNote": "Barzilai, Sobi (filho do rei amonita) e Maquir (que abrigara Mefibosete) levam camas, utensílios e comida a Davi em Maanaim (2 Sm 17.27–29).",
+        "contextNote": "A oração de Davi no monte das Oliveiras (2 Sm 15.31) cumpre-se exatamente aqui através da coragem serena de Husai.",
         "comments": [
           {
             "characterId": "aitofel",
             "role": "Conselheiro de Absalão",
             "text": "Se não atacarem agora, tudo estará perdido. Vou para casa em Gilo pôr minha casa em ordem."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_17/2sm17_plano_aitofel_frame.jpg",
+            "label": "1/2 · Aitofel propõe ataque noturno imediato contra Davi (2 Sm 17.1–4)",
+            "featuredCharacters": [
+              "aitofel",
+              "absalao"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_17/2sm17_conselho_husai_post.jpg",
+            "label": "2/2 · Husai frustra o plano de Aitofel com discurso persuasivo (2 Sm 17.5–14)",
+            "featuredCharacters": [
+              "husai",
+              "aitofel",
+              "absalao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm17-poco-maanaim",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Baurim, Jordão e Maanaim",
+        "ref": "2 Sm 17.15–29 · ONBV",
+        "badge": "2 Samuel 17 · Parte 2/2 · Travessia na Madrugada",
+        "image": null,
+        "mediaHint": "Na madrugada à margem do rio Jordão, o idoso rei Davi e seus guerreiros atravessam as águas rasas guiados pelo aviso dos jovens mensageiros que escaparam escondidos num poço coberto de grãos em Baurim, rumo à generosa acolhida de Barzilai em Maanaim.",
+        "featuredCharacters": [
+          "davi",
+          "husai",
+          "barzilai"
+        ],
+        "likes": 812,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Avisados às pressas por "
+          },
+          {
+            "type": "mention",
+            "characterId": "husai",
+            "value": "@husai.arquita"
+          },
+          {
+            "type": "text",
+            "value": ", os filhos dos sacerdotes escaparam dos soldados de Absalão escondendo-se num poço coberto com pano e grãos em Baurim e levaram o alerta até "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": ". Antes do amanhecer, todo o povo cruzou o Jordão a salvo até Maanaim, onde "
+          },
+          {
+            "type": "mention",
+            "characterId": "barzilai",
+            "value": "@barzilai.gileade"
+          },
+          {
+            "type": "text",
+            "value": " e amigos leais os acolheram com camas, pão, mel, ovelhas e queijo."
+          }
+        ],
+        "verse": {
+          "id": "2sm-17-15-29",
+          "ref": "2 Samuel 17.15–29",
+          "book": "2sm",
+          "chapter": 17,
+          "fromVerse": 15,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.17.NVI"
+        },
+        "contextNote": "Barzilai, Sobi (filho do rei amonita) e Maquir (que abrigara Mefibosete) levam camas, utensílios e comida a Davi em Maanaim (2 Sm 17.27–29).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_17/2sm17_poco_baurim_frame.jpg",
+            "label": "1/2 · Mensageiros escondidos num poço coberto de grãos em Baurim (2 Sm 17.15–21)",
+            "featuredCharacters": [
+              "husai"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_17/2sm17_poco_maanaim_post.jpg",
+            "label": "2/2 · Travessia do Jordão na madrugada e acolhida de Barzilai (2 Sm 17.22–29)",
+            "featuredCharacters": [
+              "davi",
+              "barzilai"
+            ]
           }
         ]
       }

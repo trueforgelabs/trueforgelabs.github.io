@@ -19,7 +19,6 @@
       "description": "Uma fome de três anos é ligada ao massacre dos gibeonitas por Saul. Davi entrega sete descendentes de Saul aos gibeonitas, mas poupa Mefibosete. Rispa vela os corpos de seus filhos de dia e de noite; Davi então sepulta os ossos de Saul e Jônatas em Benjamim. Seguem-se batalhas contra gigantes filisteus.",
       "avatars": [
         "davi",
-        "gibeonitas",
         "mefibosete",
         "abisai"
       ],
@@ -30,12 +29,12 @@
     "2sm_21": [
       {
         "id": "st-2sm21-1",
-        "characterId": "gibeonitas",
+        "characterId": "criacao",
         "time": "Rocha de Gibeá · Colheita da Cevada",
         "image": "assets/media/2sm_21/2sm21_rispa_vigia_post.jpg",
         "mediaHint": "Rispa sentada sobre uma rocha forrada de pano de saco, espantando aves de rapina sob o sol, guardando sete corpos envoltos ao fundo, desde a colheita até a chegada da chuva.",
         "ref": "2 Sm 21.1–22 · ONBV",
-        "caption": "Os gibeonitas pediram justiça pelo sangue que Saul derramou ao quebrar o juramento que Israel fez a nós nos dias de Josué. Não queríamos prata nem ouro."
+        "caption": "Os gibeonitas pediram justiça pelo sangue derramado por Saul ao quebrar o antigo juramento feito por Israel nos dias de Josué — não queriam prata nem ouro."
       }
     ]
   },
@@ -43,23 +42,22 @@
     "2sm_21": [
       {
         "id": "post-2sm21-rispa-vigia",
-        "type": "image",
+        "type": "carousel",
         "characterId": "criacao",
-        "time": "Rocha de Gibeá · Colheita da Cevada",
-        "ref": "2 Sm 21.1–22 · ONBV",
-        "badge": "2 Samuel 21 · Gibeá · Fidelidade de uma Mãe",
-        "image": "assets/media/2sm_21/2sm21_rispa_vigia_post.jpg",
-        "mediaHint": "Rispa sentada sobre uma rocha forrada de pano de saco, espantando aves de rapina sob o sol, guardando sete corpos envoltos ao fundo, desde a colheita até a chegada da chuva.",
+        "time": "Colina de Gibeá · Início das Chuvas",
+        "ref": "2 Sm 21.1–14 · ONBV",
+        "badge": "2 Samuel 21 · Parte 1/2 · A Vigília de Rispa",
+        "image": null,
+        "mediaHint": "Sobre uma rocha na colina de Gibeá ao cair das primeiras chuvas sob nuvens cinzentas, a mãe Rispa coberta em pano de saco vigia fielmente de dia e de noite, comovendo o rei Davi a dar sepultura honrosa aos ossos de Saul e Jônatas.",
         "featuredCharacters": [
           "davi",
-          "gibeonitas",
-          "abisai"
+          "mefibosete"
         ],
-        "likes": 877,
+        "likes": 842,
         "captionParts": [
           {
             "type": "text",
-            "value": "Durante a colheita da cevada, Rispa, mãe de dois dos enforcados, forrou uma rocha com pano de saco e ficou ali até a chuva cair, afastando as aves de dia e os animais de noite. Quando "
+            "value": "Após três anos de fome por causa de uma antiga quebra de juramento contra os gibeonitas, "
           },
           {
             "type": "mention",
@@ -68,30 +66,101 @@
           },
           {
             "type": "text",
-            "value": " soube, mandou buscar os ossos de Saul e Jônatas em Jabes e os sepultou no túmulo de Quis. Depois disso, "
+            "value": " poupou "
+          },
+          {
+            "type": "mention",
+            "characterId": "mefibosete",
+            "value": "@mefibosete"
+          },
+          {
+            "type": "text",
+            "value": " pelo voto feito a Jônatas. Comovido pela vigília fiel de Rispa sobre a rocha até caírem as chuvas, Davi reuniu os ossos de Saul e Jônatas e os sepultou com honra no túmulo de Quis — e "
           },
           {
             "type": "term",
             "key": "deusAtendeu",
-            "value": "Deus atendeu às orações pela terra"
+            "value": "Deus atendeu"
+          },
+          {
+            "type": "text",
+            "value": " às orações pela terra."
           }
         ],
         "verse": {
-          "id": "2sm-21-1-22",
-          "ref": "2 Samuel 21.1–22",
+          "id": "2sm-21-1-14",
+          "ref": "2 Samuel 21.1–14",
           "book": "2sm",
           "chapter": 21,
           "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.21.NVI"
+        },
+        "contextNote": "A coragem silenciosa de Rispa transforma um episódio sombrio em gesto de honra e reconciliação nacional.",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Reclamação de Gibeom",
+            "text": "Os gibeonitas recusaram prata ou ouro, exigindo reparação pelo sangue derramado quando Saul tentou exterminá-los apesar do juramento antigo de Israel."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_21/2sm21_fome_gibeonitas_frame.jpg",
+            "label": "1/2 · Três anos de seca e reparação exigida pelos gibeonitas (2 Sm 21.1–9)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_21/2sm21_rispa_vigia_post.jpg",
+            "label": "2/2 · Vigília comovente de Rispa sob a chuva e sepultamento digno (2 Sm 21.10–14)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm21-gigantes-gate",
+        "type": "image",
+        "characterId": "abisai",
+        "time": "Campos de Gobe · Filisteia",
+        "ref": "2 Sm 21.15–22 · ONBV",
+        "badge": "2 Samuel 21 · Parte 2/2 · A Lâmpada de Israel",
+        "image": "assets/media/2sm_21/2sm21_gigantes_gate_post.jpg",
+        "mediaHint": "No campo de batalha em Gobe, o valente Abisai se interpõe com escudo e lança diante do idoso e exausto rei Davi para enfrentar um gigante filisteu de armadura de bronze, salvando a vida do rei.",
+        "featuredCharacters": [
+          "abisai",
+          "davi"
+        ],
+        "likes": 818,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na batalha contra os filisteus, nosso rei "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " ficou exausto — e o gigante Isbi-Benobe avançou com lança de bronze para matá-lo! Corri na frente e abati o gigante. Depois daquele susto, todos nós juramos ao rei: o senhor nunca mais sairá conosco à batalha, para que não se apague a lâmpada de Israel!"
+          }
+        ],
+        "verse": {
+          "id": "2sm-21-15-22",
+          "ref": "2 Samuel 21.15–22",
+          "book": "2sm",
+          "chapter": 21,
+          "fromVerse": 15,
           "toVerse": 22,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.21.NVI"
         },
         "contextNote": "2 Sm 21–24 forma um apêndice com episódios de diferentes momentos do reinado de Davi, não em ordem cronológica.",
         "comments": [
-          {
-            "characterId": "gibeonitas",
-            "role": "Gibeonitas",
-            "text": "Saul quis nos exterminar, apesar do juramento de Israel. Pedimos justiça, não riqueza."
-          },
           {
             "characterId": "abisai",
             "role": "Sobrinho do rei",

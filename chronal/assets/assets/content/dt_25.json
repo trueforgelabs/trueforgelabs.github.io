@@ -19,8 +19,11 @@
       "description": "Moisés fixa um limite máximo às punições para preservar a dignidade humana, ordena não amordaçar o boi na eira, assegura a continuidade familiar pelo levirato, exige balanças exatas e recorda a covardia de Amaleque.",
       "avatars": [
         "moises",
-        "anciaos_israel",
-        "filhas_zelofeade",
+        "maala",
+        "noa",
+        "hogla",
+        "milca_zelofeade",
+        "tirza_zelofeade",
         "criacao"
       ],
       "playable": true
@@ -30,12 +33,12 @@
     "dt_25": [
       {
         "id": "st-dt25-1",
-        "characterId": "anciaos_israel",
+        "characterId": "criacao",
         "time": "Mercados e Eiras de Canaã · Integridade",
         "image": "assets/media/dt_25/dt25_balanca_boi_post.jpg",
         "mediaHint": "Mercado honesto numa vila de Canaã com balança de bronze perfeitamente nivelada e, ao fundo, um boi livre e bem alimentado debulhando trigo dourado na eira.",
         "ref": "Dt 25.1–19 · ONBV",
-        "caption": "Nada de dois pesos na bolsa — um grande para comprar e um pequeno para vender! Balança exata, punição com limite humano e compaixão até pelo boi que pisa o trigo!"
+        "caption": "Nada de dois pesos na bolsa — um grande para comprar e um pequeno para vender. Balança justa, punição com limite e cuidado até pelo boi que pisa o trigo."
       }
     ]
   },
@@ -46,49 +49,88 @@
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Justiça Cotidiana",
-        "ref": "Dt 25.1–19 · ONBV",
-        "badge": "Deuteronômio 25 · Dignidade, Levirato & Pesos Exatos",
+        "ref": "Dt 25.1–10 · ONBV",
+        "badge": "Deuteronômio 25 · Parte 1/2 · Dignidade, Limite e Não Amordace o Boi",
         "image": "assets/media/dt_25/dt25_balanca_boi_post.jpg",
         "mediaHint": "Comerciante israelita medindo grãos com pesos idênticos numa balança justa enquanto na eira ao lado um boi pisa o trigo sem mordaça.",
         "featuredCharacters": [
           "moises",
-          "anciaos_israel",
-          "filhas_zelofeade"
+          "maala",
+          "noa",
+          "hogla",
+          "milca_zelofeade",
+          "tirza_zelofeade"
         ],
         "likes": 814,
         "captionParts": [
           {
             "type": "text",
-            "value": "Mesmo quando houver condenação justa, nunca ultrapassem quarenta açoites — para que seu irmão não seja humilhado diante dos seus olhos! Tenham compaixão até dos animais que trabalham conosco: "
+            "value": "Mesmo na punição judicial, nunca humilhem o irmão — há um limite máximo de quarenta açoites! E tenham compaixão até do animal que trabalha: "
           },
           {
             "type": "term",
             "key": "naoAmordacesOBoi",
-            "value": "não amordaces o boi enquanto pisa o grão"
+            "value": "não amordacem o boi"
           },
           {
             "type": "text",
-            "value": ". Cuidem para que o nome do irmão que morreu sem filhos não se apague em Israel; tenham na bolsa apenas peso exato e medida justa; e nunca se esqueçam da covardia de Amaleque atacando os cansados e exaustos na retaguarda quando saíamos do Egito!"
+            "value": " enquanto ele debulha o grão! E levantem descendência ao irmão que morreu sem filhos."
           }
         ],
         "verse": {
-          "id": "dt-25-1-19",
-          "ref": "Deuteronômio 25.1–19",
+          "id": "dt-25-1-10",
+          "ref": "Deuteronômio 25.1–10",
           "book": "dt",
           "chapter": 25,
           "fromVerse": 1,
-          "toVerse": 19,
+          "toVerse": 10,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.25.NVI"
         },
         "contextNote": "O instituto do levirato em Dt 25.5–10 garantia amparo econômico à viúva e preservação do patrimônio familiar — contexto essencial para compreender o livro de Rute.",
         "comments": [
           {
-            "characterId": "filhas_zelofeade",
-            "role": "Marco de justiça e coragem",
+            "characterId": "hogla",
+            "role": "Filha de Zelofeade",
             "text": "Preservar o nome das famílias e exigir pesos honestos no comércio mostra quanto o Senhor valoriza cada lar de Israel!",
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-dt25-pesos-honestos",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Justiça Cotidiana",
+        "ref": "Dt 25.11–19 · ONBV",
+        "badge": "Deuteronômio 25 · Parte 2/2 · Balanças Exatas no Mercado",
+        "image": "assets/media/dt_25/dt25_pesos_honestos_post.jpg",
+        "mediaHint": "Numa feira animada de cidade israelita, um comerciante íntegro usa pesos de pedra idênticos e honestos na balança de bronze diante de uma mãe e seu filho comprando grãos.",
+        "featuredCharacters": [
+          "moises",
+          "maala",
+          "noa",
+          "hogla",
+          "milca_zelofeade",
+          "tirza_zelofeade"
+        ],
+        "likes": 804,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Não guardem dois pesos diferentes na bolsa — um pesado para comprar e outro leve para vender! Usem medidas exatas e justas para que seus dias se prolonguem em paz na terra, lembrando a covardia de Amaleque contra os fracos no deserto."
+          }
+        ],
+        "verse": {
+          "id": "dt-25-11-19",
+          "ref": "Deuteronômio 25.11–19",
+          "book": "dt",
+          "chapter": 25,
+          "fromVerse": 11,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.25.NVI"
+        },
+        "contextNote": "Cada ensinamento em Moabe traduz o amor a Deus em justiça prática na vida diária.",
+        "comments": []
       }
     ]
   },

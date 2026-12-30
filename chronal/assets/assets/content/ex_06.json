@@ -73,12 +73,12 @@
     "ex_06": [
       {
         "id": "post-ex06-sete-promessas",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Gósen · “Eu sou o Senhor!”",
         "ref": "Êx 6.1–13 · ONBV",
         "badge": "Êxodo 6 · Parte 1/2 · Promessa inabalável",
-        "image": "assets/media/ex_06/ex06_promessas_redencao_post.jpg",
+        "image": null,
         "mediaHint": "Luz dourada intensa descendo sobre o acampamento em Gósen: Moisés (aparência canônica) anunciando as promessas de libertação a trabalhadores israelitas cansados e cabisbaixos.",
         "featuredCharacters": [
           "moises",
@@ -119,16 +119,32 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.6.NVI"
         },
         "contextNote": "Repare na ênfase de Êxodo 6.3: os patriarcas conheciam o nome *YHWH* (já presente em Gênesis), mas agora Israel conhecerá na prática o significado pleno desse nome — o Deus Redentor que age poderosamente na história!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_06/ex06_promessas_redencao_post.jpg",
+            "label": "1/2 · Sete promessas do Senhor: eu os livrarei com braço forte (Êx 6.1–8)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/ex_06/ex06_povo_desanimado_frame.jpg",
+            "label": "2/2 · Espírito quebrantado pela escravidão dificulta ouvir a promessa (Êx 6.9–13)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          }
+        ]
       },
       {
         "id": "post-ex06-genealogia-levi",
-        "type": "image",
+        "type": "carousel",
         "characterId": "arao",
         "time": "Linhagem de Israel · Os enviados de Deus",
         "ref": "Êx 6.14–30 · ONBV",
         "badge": "Êxodo 6 · Parte 2/2 · Raízes de Moisés e Arão",
-        "image": "assets/media/ex_06/ex06_genealogia_levi_post.jpg",
+        "image": null,
         "mediaHint": "Moisés e Arão (aparências canônicas) caminhando juntos pela avenida das esfinges rumo ao palácio real, serenos e decididos antes do início das dez pragas.",
         "featuredCharacters": [
           "arao",
@@ -160,7 +176,25 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.6.NVI"
         },
         "contextNote": "As genealogias bíblicas nunca são preenchimento vazio: aqui ela apresenta desde já Nadabe, Abiú, Eleazar, Itamar e Fineias — a futura casa sacerdotal de Israel — e marca a virada para os dez sinais no Egito!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_06/ex06_genealogia_levi_post.jpg",
+            "label": "1/2 · As famílias de Rúben, Simeão e Levi no Egito (Êx 6.14–25)",
+            "featuredCharacters": [
+              "moises",
+              "arao"
+            ]
+          },
+          {
+            "image": "assets/media/ex_06/ex06_envio_farao_frame.jpg",
+            "label": "2/2 · Moisés e Arão confirmados para voltar diante de Faraó (Êx 6.26–30)",
+            "featuredCharacters": [
+              "moises",
+              "arao"
+            ]
+          }
+        ]
       }
     ]
   },

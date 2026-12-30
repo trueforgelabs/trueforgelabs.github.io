@@ -43,12 +43,11 @@
     "nm_20": [
       {
         "id": "post-nm20-meriba-rocha",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Deserto de Zim · Cades e Meribá",
         "ref": "Nm 20.1–13 · ONBV",
         "badge": "Números 20 · Parte 1/2 · Luto e Meribá",
-        "image": "assets/media/nm_20/nm20_aguas_meriba_post.jpg",
         "mediaHint": "Cena dramática diante de um grande paredão rochoso em Cades: Moisés ferindo a rocha com o cajado enquanto um jorro abundante de água cristalina brota para a multidão e os rebanhos.",
         "featuredCharacters": [
           "moises",
@@ -99,16 +98,35 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.20.NVI"
         },
         "contextNote": "No primeiro episódio da rocha (Êx 17.6), Deus mandou ferir a rocha; em Meribá (Nm 20.8), mandou apenas falar a ela. Mesmo diante da falha do líder, a água jorrou para matar a sede do povo.",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/nm_20/nm20_aguas_meriba_post.jpg",
+            "label": "1/2 · Moisés fere a rocha e a água jorra em Meribá (Nm 20.1–11)",
+            "mediaHint": "Moisés ferindo a rocha com o cajado enquanto um jorro abundante de água cristalina brota para a multidão e os rebanhos.",
+            "featuredCharacters": [
+              "moises",
+              "arao"
+            ]
+          },
+          {
+            "image": "assets/media/nm_20/nm20_sentenca_meriba_post.jpg",
+            "label": "2/2 · O peso da desobediência: não atravessarão o Jordão (Nm 20.12–13)",
+            "mediaHint": "Cena silenciosa e solene: Moisés e Arão com a cabeça baixa diante da Tenda ouvindo a palavra do Senhor após Meribá.",
+            "featuredCharacters": [
+              "moises",
+              "arao"
+            ]
+          }
+        ]
       },
       {
         "id": "post-nm20-edom-monte-hor",
-        "type": "image",
+        "type": "carousel",
         "characterId": "eleazar",
         "time": "Fronteira de Edom → Monte Hor",
         "ref": "Nm 20.14–29 · ONBV",
         "badge": "Números 20 · Parte 2/2 · Adeus a Arão",
-        "image": "assets/media/nm_20/nm20_monte_hor_eleazar_post.jpg",
         "mediaHint": "Cena comovente no topo do Monte Hor: Moisés abraça Arão pela última vez enquanto Eleazar recebe o peitoral das doze tribos e toda a congregação olha do vale abaixo.",
         "featuredCharacters": [
           "eleazar",
@@ -156,6 +174,27 @@
             "role": "Líder de Israel",
             "text": "Perder Miriã e Arão no mesmo ano pesa como pedra no peito — mas sei que o sacerdócio está em mãos fiéis com você, Eleazar.",
             "replies": []
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/nm_20/nm20_edom_recusa_post.jpg",
+            "label": "1/2 · Edom fecha a Estrada Real e Israel desvia em paz (Nm 20.14–21)",
+            "mediaHint": "Mensageiros de Israel diante de soldados edomitas bloqueando a estrada nas montanhas rochosas enquanto Moisés conduz o povo por outro caminho.",
+            "featuredCharacters": [
+              "moises",
+              "eleazar"
+            ]
+          },
+          {
+            "image": "assets/media/nm_20/nm20_monte_hor_eleazar_post.jpg",
+            "label": "2/2 · A despedida de Arão no topo do Monte Hor (Nm 20.22–29)",
+            "mediaHint": "No alto do Monte Hor, Moisés abraça Arão pela última vez enquanto Eleazar recebe as vestes sacerdotais e o peitoral.",
+            "featuredCharacters": [
+              "eleazar",
+              "moises",
+              "arao"
+            ]
           }
         ]
       }

@@ -11,7 +11,8 @@
       "lifecycle": "present",
       "era": "1sm_17",
       "bio": "Gigante de Gate, com quase três metros de altura e armadura de bronze. Desafiei o exército de Israel durante quarenta dias no vale de Elá. Ninguém tinha coragem de descer — até que um rapaz desceu com uma funda.",
-      "lineage": "Gate · Filisteia"
+      "lineage": "Gate · Filisteia",
+      "diedIn": "1sm_17"
     },
     "abner": {
       "id": "abner",
@@ -24,7 +25,8 @@
       "lifecycle": "present",
       "era": "1sm_17",
       "bio": "Filho de Ner e primo do rei Saul. Comandei o exército de Israel; fui eu que levei ao rei o jovem que voltava do vale de Elá com a cabeça do gigante na mão.",
-      "lineage": "Tribo de Benjamim · Filho de Ner"
+      "lineage": "Tribo de Benjamim · Filho de Ner",
+      "diedIn": "2sm_03"
     }
   },
   "terms": {
@@ -69,20 +71,154 @@
   "postsByEra": {
     "1sm_17": [
       {
-        "id": "post-1sm17-davi-golias",
-        "type": "image",
-        "characterId": "davi",
-        "time": "Vale de Elá · Entre Socó e Azeca",
-        "ref": "1 Sm 17.1–58 · ONBV",
-        "badge": "1 Samuel 17 · Vale de Elá · A Guerra é do Senhor",
-        "image": "assets/media/1sm_17/1sm17_davi_golias_post.jpg",
-        "mediaHint": "O jovem Davi girando uma funda no leito seco do vale de Elá diante do gigante Golias em armadura de bronze, com os dois exércitos assistindo das encostas opostas.",
+        "id": "post-1sm17-desafio-golias",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Vale de Elá · Socó e Azeca",
+        "ref": "1 Sm 17.1–16 · ONBV",
+        "badge": "1 Samuel 17 · Parte 1/4 · Quarenta Dias de Desafio",
+        "image": null,
+        "mediaHint": "No vale de Elá, o gigante filisteu Golias em pesada armadura de escamas de bronze, elmo e lança enorme gritando seu desafio diante das fileiras aterrorizadas de Israel.",
         "featuredCharacters": [
-          "davi",
           "golias",
           "saul"
         ],
-        "likes": 729,
+        "likes": 812,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os exércitos de Israel e dos filisteus acamparam em montes opostos no vale de Elá. Manhã e tarde, durante quarenta dias, "
+          },
+          {
+            "type": "mention",
+            "characterId": "golias",
+            "value": "@golias.gate"
+          },
+          {
+            "type": "text",
+            "value": " descia vestido de bronze da cabeça aos pés e desafiava um combate singular — enquanto "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " e todo Israel tremiam de pavor."
+          }
+        ],
+        "verse": {
+          "id": "1sm-17-1-16",
+          "ref": "1 Samuel 17.1–16",
+          "book": "1sm",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.17.NVI"
+        },
+        "contextNote": "Golias media 'seis côvados e um palmo' (~2,9 m) e carregava uma armadura de bronze que pesava cerca de 57 kg.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_17/1sm17_dois_exercicios_ela_frame.jpg",
+            "label": "1/2 · Filisteus e Israel acampados frente a frente no vale de Elá (1 Sm 17.1–3)",
+            "featuredCharacters": [
+              "saul"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_17/1sm17_desafio_golias_post.jpg",
+            "label": "2/2 · Golias de Gate desafia Israel por quarenta dias sem resposta (1 Sm 17.4–16)",
+            "featuredCharacters": [
+              "golias",
+              "saul"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm17-davi-acampamento",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Acampamento de Israel · Vale de Elá",
+        "ref": "1 Sm 17.17–31 · ONBV",
+        "badge": "1 Samuel 17 · Parte 2/4 · Quem é Esse Filisteu?",
+        "image": null,
+        "mediaHint": "O jovem pastor Davi chegando ao acampamento de Israel no vale de Elá trazendo pães e queijos enviados por Jessé, ouvindo indignado o desafio do gigante ao fundo.",
+        "featuredCharacters": [
+          "davi",
+          "jesse",
+          "golias"
+        ],
+        "likes": 796,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Deixei as ovelhas com um guarda porque meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "jesse",
+            "value": "@jesse.belem"
+          },
+          {
+            "type": "text",
+            "value": " me mandou trazer grãos torrados, pães e queijos para os meus irmãos no vale de Elá. Bem na hora, "
+          },
+          {
+            "type": "mention",
+            "characterId": "golias",
+            "value": "@golias.gate"
+          },
+          {
+            "type": "text",
+            "value": " saiu berrando ofensas e os soldados fugiram! Meu irmão Eliabe brigou comigo, mas eu só perguntei: quem é esse filisteu para desafiar o exército do Deus vivo?"
+          }
+        ],
+        "verse": {
+          "id": "1sm-17-17-31",
+          "ref": "1 Samuel 17.17–31",
+          "book": "1sm",
+          "chapter": 17,
+          "fromVerse": 17,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.17.NVI"
+        },
+        "contextNote": "Ouvindo a indignação corajosa do jovem pastor, os soldados levaram a notícia diretamente até a tenda do rei Saul.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_17/1sm17_davi_acampamento_post.jpg",
+            "label": "1/2 · Davi chega ao acampamento com pães e queijos para os irmãos (1 Sm 17.17–25)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_17/1sm17_eliabe_indignado_frame.jpg",
+            "label": "2/2 · Quem é este filisteu para desafiar o exército do Deus vivo? (1 Sm 17.26–31)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm17-cinco-pedras-riacho",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Leito do Ribeiro · Vale de Elá",
+        "ref": "1 Sm 17.32–44 · ONBV",
+        "badge": "1 Samuel 17 · Parte 3/4 · Cinco Pedras Lisas",
+        "image": null,
+        "mediaHint": "Davi deixando de lado a armadura pesada e abaixando-se no leito seco do ribeiro de Elá para escolher cinco pedras lisas com seu cajado e funda de pastor.",
+        "featuredCharacters": [
+          "davi",
+          "saul",
+          "golias"
+        ],
+        "likes": 884,
         "captionParts": [
           {
             "type": "text",
@@ -95,7 +231,65 @@
           },
           {
             "type": "text",
-            "value": " me vestiu com a armadura dele, mas eu nem conseguia andar. Tirei tudo, peguei cinco pedras lisas do riacho e a minha funda. "
+            "value": " tentou vestir em mim a própria armadura de bronze, mas eu não conseguia dar um passo! O mesmo Senhor que me livrou do leão e do urso no pasto me livrará agora. Tirei o bronze, peguei meu cajado, minha funda e cinco pedras lisas do riacho."
+          }
+        ],
+        "verse": {
+          "id": "1sm-17-32-44",
+          "ref": "1 Samuel 17.32–44",
+          "book": "1sm",
+          "chapter": 17,
+          "fromVerse": 32,
+          "toVerse": 44,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.17.NVI"
+        },
+        "contextNote": "Fundeiros antigos eram tropas de precisão letal capazes de arremessar pedras a mais de 150 km/h (cf. Jz 20.16).",
+        "comments": [
+          {
+            "characterId": "golias",
+            "role": "Campeão de Gate",
+            "text": "Sou eu algum cachorro, para você vir contra mim com pedaços de pau? Venha, e darei sua carne às aves!"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_17/1sm17_armadura_saul_frame.jpg",
+            "label": "1/2 · Davi prova a pesada armadura de Saul e prefere sua funda (1 Sm 17.32–39)",
+            "featuredCharacters": [
+              "davi",
+              "saul"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_17/1sm17_cinco_pedras_riacho_post.jpg",
+            "label": "2/2 · Cinco pedras lisas escolhidas no ribeiro do vale de Elá (1 Sm 17.40–44)",
+            "featuredCharacters": [
+              "davi",
+              "golias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm17-davi-golias",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Vale de Elá · O Confronto",
+        "ref": "1 Sm 17.45–58 · ONBV",
+        "badge": "1 Samuel 17 · Parte 4/4 · A Guerra é do Senhor",
+        "image": null,
+        "mediaHint": "O jovem Davi correndo pelo vale de Elá girando sua funda contra o gigante Golias em armadura de bronze, com ambos os exércitos assistindo das encostas.",
+        "featuredCharacters": [
+          "davi",
+          "golias",
+          "saul",
+          "abner"
+        ],
+        "likes": 985,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Corri ao encontro de "
           },
           {
             "type": "mention",
@@ -104,7 +298,7 @@
           },
           {
             "type": "text",
-            "value": " me desprezou, e eu respondi: você vem com espada e lança, mas eu venho "
+            "value": " gritando: você vem contra mim com espada e lança, mas eu venho "
           },
           {
             "type": "term",
@@ -113,29 +307,43 @@
           },
           {
             "type": "text",
-            "value": "! Uma pedra bastou."
+            "value": "! Uma única pedra da funda derrubou o gigante com o rosto em terra — e toda Israel avançou em triunfo."
           }
         ],
         "verse": {
-          "id": "1sm-17-1-58",
-          "ref": "1 Samuel 17.1–58",
+          "id": "1sm-17-45-58",
+          "ref": "1 Samuel 17.45–58",
           "book": "1sm",
           "chapter": 17,
-          "fromVerse": 1,
+          "fromVerse": 45,
           "toVerse": 58,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.17.NVI"
         },
         "contextNote": "A pergunta final de Saul a Abner, 'de quem é filho este jovem?' (1 Sm 17.55), prepara a entrada de Davi na corte e na família real.",
         "comments": [
           {
-            "characterId": "golias",
-            "role": "Campeão de Gate",
-            "text": "Sou eu algum cachorro, para você vir contra mim com pedaços de pau? Venha, e darei sua carne às aves!"
-          },
-          {
             "characterId": "abner",
             "role": "Comandante do exército",
             "text": "Juro pela sua vida, ó rei, que eu não sei de quem ele é filho. Mas vou trazê-lo à sua presença."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_17/1sm17_davi_golias_post.jpg",
+            "label": "1/2 · Em nome do Senhor dos Exércitos: a pedra certeira derruba Golias (1 Sm 17.45–50)",
+            "featuredCharacters": [
+              "davi",
+              "golias"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_17/1sm17_vitoria_ela_frame.jpg",
+            "label": "2/2 · Fuga filisteia e Davi levado diante do admirado rei Saul (1 Sm 17.51–58)",
+            "featuredCharacters": [
+              "davi",
+              "saul",
+              "abner"
+            ]
           }
         ]
       }

@@ -42,25 +42,24 @@
   "postsByEra": {
     "nm_14": [
       {
-        "id": "post-nm14-cades-quarenta-anos",
+        "id": "post-nm14-pranto-rebeliao",
         "type": "image",
-        "characterId": "moises",
-        "time": "Cades-Barneia · Noite de Lamento",
-        "ref": "Nm 14.1–45 · ONBV",
-        "badge": "Números 14 · Capítulo completo · Perdão e consequência",
-        "image": "assets/media/nm_14/nm14_rebeliao_cades_post.jpg",
-        "mediaHint": "Cena de grande tensão em Cades: Moisés e Arão prostrados em oração, Josué e Calebe firmes diante da multidão, e um clarão glorioso irrompendo da Tenda do Encontro.",
+        "characterId": "criacao",
+        "time": "Cades · Noite de Crise",
+        "ref": "Nm 14.1–10 · ONBV",
+        "badge": "Números 14 · Parte 1/3 · Josué e Calebe Rasgam as Vestes",
+        "image": "assets/media/nm_14/nm14_josue_calebe_rasgam_vestes_post.jpg",
+        "mediaHint": "Em Cades, a multidão apavorada quer escolher um líder para voltar ao Egito e ameaça apedrejar Josué e Calebe, que rasgam as vestes clamando fé até a glória do Senhor aparecer na Tenda.",
         "featuredCharacters": [
-          "moises",
-          "calebe",
           "josue",
-          "arao"
+          "calebe",
+          "moises"
         ],
-        "likes": 895,
+        "likes": 860,
         "captionParts": [
           {
             "type": "text",
-            "value": "A noite inteira o acampamento chorou querendo eleger um chefe para voltar ao Egito! Quando ameaçaram apedrejar "
+            "value": "O povo chorou a noite toda querendo voltar para o Egito! "
           },
           {
             "type": "mention",
@@ -78,25 +77,75 @@
           },
           {
             "type": "text",
-            "value": ", a glória do Senhor brilhou na Tenda. Intercedi lembrando a misericórdia fiel do Senhor — Ele perdoou o povo para não destruí-lo, declarou que "
+            "value": " rasgaram as vestes implorando que não se rebelassem contra Deus — mas a multidão pegou pedras para apedrejá-los, até a glória resplandecente do Senhor surgir diante de todos na Tenda!"
+          }
+        ],
+        "verse": {
+          "id": "nm-14-1-10",
+          "ref": "Números 14.1–10",
+          "book": "nm",
+          "chapter": 14,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.14.NVI"
+        },
+        "contextNote": "A crise de Cades-Barneia foi o ponto de virada que definiu toda a geração do deserto.",
+        "comments": []
+      },
+      {
+        "id": "post-nm14-cades-quarenta-anos",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Tenda do Encontro · Intercessão",
+        "ref": "Nm 14.11–25 · ONBV",
+        "badge": "Números 14 · Parte 2/3 · Perdoa Conforme o Teu Grande Amor",
+        "image": "assets/media/nm_14/nm14_rebeliao_cades_post.jpg",
+        "mediaHint": "Moisés intercede apaixonadamente diante da glória do Senhor apelando à Sua misericórdia, e Deus perdoa o povo destacando o espírito diferente de Calebe.",
+        "featuredCharacters": [
+          "moises",
+          "calebe"
+        ],
+        "likes": 935,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Clamei ao Senhor apelando ao Seu próprio caráter compassivo e lento para irar-se! Ele respondeu: perdoo conforme o seu pedido — mas essa geração incrédula não verá a terra, exceto "
+          },
+          {
+            "type": "mention",
+            "characterId": "calebe",
+            "value": "@calebe.juda"
+          },
+          {
+            "type": "text",
+            "value": ", que tem um "
           },
           {
             "type": "term",
             "key": "espiritoDiferente",
-            "value": "“meu servo Calebe tem um espírito diferente”"
+            "value": "espírito diferente"
           },
           {
             "type": "text",
-            "value": ", mas decretou quarenta anos no deserto até a nova geração entrar em Canaã!"
+            "value": " e me seguiu de todo o coração, e "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": "!"
           }
         ],
         "verse": {
-          "id": "nm-14-1-45",
-          "ref": "Números 14.1–45",
+          "id": "nm-14-11-25",
+          "ref": "Números 14.11–25",
           "book": "nm",
           "chapter": 14,
-          "fromVerse": 1,
-          "toVerse": 45,
+          "fromVerse": 11,
+          "toVerse": 25,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.14.NVI"
         },
         "contextNote": "A derrota precipitada em Hormá (v. 40–45) prova que obediência atrasada movida por teimosia sem a presença de Deus não substitui a fé na hora certa.",
@@ -112,6 +161,82 @@
             "role": "Sucessor de Moisés",
             "text": "A ironia que me parte o coração: as crianças que o povo disse que morreriam no deserto são exatamente quem o Senhor vai carregar nos braços até Canaã.",
             "replies": []
+          }
+        ]
+      },
+      {
+        "id": "post-nm14-quarenta-anos-deserto",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Deserto de Parã · Quarenta Anos",
+        "ref": "Nm 14.26–45 · ONBV",
+        "badge": "Números 14 · Parte 3/3 · Quarenta Anos no Deserto",
+        "image": null,
+        "mediaHint": "Um ano de caminhada no deserto para cada dia de exploração, e a tentativa tardia e desobediente de invadir sem a Arca terminando em recuo.",
+        "featuredCharacters": [
+          "moises",
+          "josue",
+          "calebe"
+        ],
+        "likes": 810,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um ano de deserto para cada um dos quarenta dias em que exploraram Canaã: o decreto foi firme. Daquela geração incrédula, apenas "
+          },
+          {
+            "type": "mention",
+            "characterId": "calebe",
+            "value": "@calebe.juda"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " entrariam na Terra Prometida junto às crianças. No dia seguinte, homens obstinados tentaram subir as colinas sem a Arca e contra o aviso de "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " — e foram derrotados pelos amalequitas e cananeus até Hormá."
+          }
+        ],
+        "verse": {
+          "id": "nm-14-26-45",
+          "ref": "Números 14.26–45",
+          "book": "nm",
+          "chapter": 14,
+          "fromVerse": 26,
+          "toVerse": 45,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.14.NVI"
+        },
+        "contextNote": "A derrota precipitada em Hormá (v. 40–45) prova que obediência atrasada movida por teimosia sem a presença de Deus não substitui a fé na hora certa.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/nm_14/nm14_retorno_deserto_post.jpg",
+            "label": "1/2 · Um ano por dia: o povo volta para o deserto por quarenta anos (Nm 14.26–38)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/nm_14/nm14_ataque_sem_arca_frame.jpg",
+            "label": "2/2 · Tentativa tardia sem a Arca termina em derrota nas montanhas (Nm 14.39–45)",
+            "featuredCharacters": [
+              "moises"
+            ]
           }
         ]
       }

@@ -55,22 +55,22 @@
     "1rs_10": [
       {
         "id": "post-1rs10-rainha-saba",
-        "type": "image",
+        "type": "carousel",
         "characterId": "rainha_saba",
-        "time": "Sala do Trono de Marfim · Jerusalém",
-        "ref": "1 Rs 10.1–29 · ONBV",
-        "badge": "1 Reis 10 · Sabá · Nem a Metade Me Contaram",
-        "image": "assets/media/1rs_10/1rs10_rainha_saba_post.jpg",
-        "mediaHint": "A rainha de Sabá, com vestes de seda e joias, diante do trono de marfim revestido de ouro de Salomão, com seis degraus guardados por leões e camelos carregados de especiarias no pátio.",
+        "time": "Salão do Trono · Jerusalém",
+        "ref": "1 Rs 10.1–13 · ONBV",
+        "badge": "1 Reis 10 · Parte 1/2 · Nem a Metade Me Contaram",
+        "image": null,
+        "mediaHint": "No magnífico salão de audiências do palácio de Salomão em Jerusalém, a régia Rainha de Sabá apresenta baús de especiarias, ouro e pedras preciosas vindos de sua caravana enquanto dialoga admirada com o rei Salomão.",
         "featuredCharacters": [
           "rainha_saba",
           "salomao"
         ],
-        "likes": 1070,
+        "likes": 962,
         "captionParts": [
           {
             "type": "text",
-            "value": "Fiz a "
+            "value": "Cruzei o deserto com caravanas de camelos carregados de ouro, especiarias e pedras preciosas para testar "
           },
           {
             "type": "mention",
@@ -79,33 +79,107 @@
           },
           {
             "type": "text",
-            "value": " todas as perguntas que guardava no coração, e nenhuma ficou sem resposta. Vi a sua casa, a comida da mesa, os oficiais, as roupas, os holocaustos no templo — e fiquei sem fôlego. "
+            "value": " com perguntas difíceis. Ele respondeu a tudo sem hesitar! Quando vi sua sabedoria, o palácio, a ordem dos servos e os holocaustos no Templo, fiquei sem fôlego: "
           },
           {
             "type": "term",
             "key": "nemAMetade",
-            "value": "não me contaram nem a metade!"
+            "value": "nem a metade"
           },
           {
             "type": "text",
-            "value": " Bendito seja o Senhor, o seu Deus!"
+            "value": " do que existe aqui me tinham contado! Bendito seja o Senhor seu Deus!"
           }
         ],
         "verse": {
-          "id": "1rs-10-1-29",
-          "ref": "1 Reis 10.1–29",
+          "id": "1rs-10-1-13",
+          "ref": "1 Reis 10.1–13",
           "book": "1rs",
           "chapter": 10,
           "fromVerse": 1,
-          "toVerse": 29,
+          "toVerse": 13,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.10.NVI"
         },
-        "contextNote": "A riqueza de Salomão (1 Rs 10.14–29) inclui muitos cavalos e ouro vindos do Egito — coisas que Dt 17.16–17 advertia um rei a não acumular.",
+        "contextNote": "A visita da Rainha de Sabá (sul da Arábia / atual Iêmen) ilustra a promessa de 1 Rs 8.41–43: nações distantes bendizem o Deus de Israel.",
         "comments": [
           {
             "characterId": "salomao",
             "role": "Rei de Israel",
             "text": "Dei à rainha de Sabá tudo o que ela desejou e pediu, além dos presentes que dei por minha generosidade real."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_10/1rs10_caravana_saba_frame.jpg",
+            "label": "1/2 · Caravana de camelos de Sabá chegando a Jerusalém (1 Rs 10.1–2)",
+            "featuredCharacters": [
+              "rainha_saba"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_10/1rs10_rainha_saba_post.jpg",
+            "label": "2/2 · A Rainha de Sabá diante da sabedoria de Salomão (1 Rs 10.3–13)",
+            "featuredCharacters": [
+              "rainha_saba",
+              "salomao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs10-trono-marfim",
+        "type": "carousel",
+        "characterId": "salomao",
+        "time": "Salão do Trono · Jerusalém",
+        "ref": "1 Rs 10.14–29 · ONBV",
+        "badge": "1 Reis 10 · Parte 2/2 · O Trono de Marfim e Ouro",
+        "image": null,
+        "mediaHint": "No resplandecente salão real de Jerusalém, o rei Salomão senta-se no monumental trono de marfim revestido de ouro puro elevado sobre seis degraus flanqueados por doze leões dourados, com escudos de ouro cintilando nas paredes de cedro.",
+        "featuredCharacters": [
+          "salomao",
+          "hirao"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A cada ano chegam centenas de talentos de ouro, madeira de sândalo, marfim e especiarias nos navios de Társis junto com a frota de "
+          },
+          {
+            "type": "mention",
+            "characterId": "hirao",
+            "value": "@hirao.tiro"
+          },
+          {
+            "type": "text",
+            "value": ". Mandei fazer escudos de ouro puro, taças de ouro e um grande trono de marfim revestido de ouro sobre seis degraus com doze leões esculpidos — em Jerusalém, a prata se tornou tão comum quanto as pedras."
+          }
+        ],
+        "verse": {
+          "id": "1rs-10-14-29",
+          "ref": "1 Reis 10.14–29",
+          "book": "1rs",
+          "chapter": 10,
+          "fromVerse": 14,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.10.NVI"
+        },
+        "contextNote": "A riqueza de Salomão (1 Rs 10.14–29) inclui muitos cavalos e ouro vindos do Egito — coisas que Dt 17.16–17 advertia um rei a não acumular.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_10/1rs10_trono_marfim_post.jpg",
+            "label": "1/2 · O trono de marfim e ouro com doze leões (1 Rs 10.14–20)",
+            "featuredCharacters": [
+              "salomao"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_10/1rs10_escudos_carros_frame.jpg",
+            "label": "2/2 · Escudos de ouro, prata como pedra e carros de guerra (1 Rs 10.21–29)",
+            "featuredCharacters": [
+              "salomao"
+            ]
           }
         ]
       }

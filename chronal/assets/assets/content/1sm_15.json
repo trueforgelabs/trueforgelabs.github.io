@@ -40,40 +40,148 @@
   "postsByEra": {
     "1sm_15": [
       {
-        "id": "post-1sm15-obedecer-melhor",
+        "id": "post-1sm15-despojo-amaleque",
         "type": "image",
+        "characterId": "saul",
+        "time": "Vale de Amaleque · Neguebe",
+        "ref": "1 Sm 15.1–9 · ONBV",
+        "badge": "1 Samuel 15 · Parte 1/3 · Obediência Pela Metade",
+        "image": "assets/media/1sm_15/1sm15_despojo_amaleque_post.jpg",
+        "mediaHint": "No vale árido do Neguebe, Saul e seus soldados poupando o melhor dos rebanhos de ovelhas e bois amalequitas e conduzindo o rei Agague cativo.",
+        "featuredCharacters": [
+          "saul",
+          "samuel"
+        ],
+        "likes": 672,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Recebi de "
+          },
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": " a ordem clara do Senhor contra Amaleque: destruir tudo sem poupar nada. Vencemos de Havilá até Sur — mas poupamos o rei Agague vivo e guardamos o melhor das ovelhas e dos bois, destruindo apenas o que não tinha valor."
+          }
+        ],
+        "verse": {
+          "id": "1sm-15-1-9",
+          "ref": "1 Samuel 15.1–9",
+          "book": "1sm",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.15.NVI"
+        },
+        "contextNote": "Os amalequitas haviam emboscado Israel de forma covarde no deserto após o Êxodo (Êx 17.8–16; Dt 25.17–19).",
+        "comments": []
+      },
+      {
+        "id": "post-1sm15-confronto-gilgal",
+        "type": "carousel",
         "characterId": "samuel",
-        "time": "Gilgal · Depois da Batalha contra Amaleque",
-        "ref": "1 Sm 15.1–35 · ONBV",
-        "badge": "1 Samuel 15 · Gilgal · O Rei Rejeitado",
-        "image": "assets/media/1sm_15/1sm15_obedecer_melhor_post.jpg",
-        "mediaHint": "Samuel virando as costas para partir enquanto Saul, desesperado, agarra e rasga a borda do manto do profeta; ao fundo, ovelhas e bois do despojo amalequita.",
+        "time": "Gilgal · Manhã",
+        "ref": "1 Sm 15.10–23 · ONBV",
+        "badge": "1 Samuel 15 · Parte 2/3 · Obedecer é Melhor",
+        "image": null,
+        "mediaHint": "O idoso Samuel confrontando Saul em Gilgal com rebanhos de ovelhas e bois amalequitas ao fundo, declarando que obedecer é melhor do que sacrificar.",
         "featuredCharacters": [
           "samuel",
           "saul"
         ],
-        "likes": 1255,
+        "likes": 865,
         "captionParts": [
           {
             "type": "text",
-            "value": "Saul me recebeu dizendo: cumpri a ordem do Senhor! Perguntei: então que balido de ovelhas é esse? Ele culpou o povo e disse que era para sacrifícios. Respondi: "
+            "value": "Chorei a noite inteira quando o Senhor me falou da desobediência de "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": ". Ele me recebeu dizendo que havia cumprido tudo — mas que balido de ovelhas e mugido de bois era aquele nos meus ouvidos? "
           },
           {
             "type": "term",
             "key": "obedecerMelhor",
-            "value": "Obedecer é muito melhor do que sacrificar."
+            "value": "Obedecer é melhor do que sacrificar"
           },
           {
             "type": "text",
-            "value": " Quando me virei para ir embora, ele rasgou a borda do meu manto. Assim o Senhor rasgou dele o reino."
+            "value": "! Por rejeitar a palavra do Senhor, Ele o rejeitou como rei."
           }
         ],
         "verse": {
-          "id": "1sm-15-1-35",
-          "ref": "1 Samuel 15.1–35",
+          "id": "1sm-15-10-23",
+          "ref": "1 Samuel 15.10–23",
           "book": "1sm",
           "chapter": 15,
-          "fromVerse": 1,
+          "fromVerse": 10,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.15.NVI"
+        },
+        "contextNote": "O princípio proclamado por Samuel ecoa nos profetas posteriores (Os 6.6; Mq 6.6–8) e no ensino de Jesus (Mt 9.13).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_15/1sm15_samuel_chora_noite_frame.jpg",
+            "label": "1/2 · Samuel clama em pranto a noite inteira pela desobediência de Saul (1 Sm 15.10–12)",
+            "featuredCharacters": [
+              "samuel"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_15/1sm15_confronto_gilgal_post.jpg",
+            "label": "2/2 · Balido de ovelhas em Gilgal: obedecer é melhor que sacrificar! (1 Sm 15.13–23)",
+            "featuredCharacters": [
+              "samuel",
+              "saul"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm15-obedecer-melhor",
+        "type": "carousel",
+        "characterId": "samuel",
+        "time": "Gilgal · Despedida",
+        "ref": "1 Sm 15.24–35 · ONBV",
+        "badge": "1 Samuel 15 · Parte 3/3 · O Manto Rasgado",
+        "image": null,
+        "mediaHint": "O idoso Samuel virando as costas para partir enquanto Saul, desesperado, agarra e rasga a borda do manto escuro do profeta em Gilgal.",
+        "featuredCharacters": [
+          "samuel",
+          "saul"
+        ],
+        "likes": 842,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando me virei para partir, "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " agarrou a barra do meu manto e ela se rasgou na sua mão. Assim hoje o Senhor rasgou o reino de Israel de você e o deu a um próximo melhor do que você. Voltei para Ramá de coração partido e nunca mais tornei a vê-lo."
+          }
+        ],
+        "verse": {
+          "id": "1sm-15-24-35",
+          "ref": "1 Samuel 15.24–35",
+          "book": "1sm",
+          "chapter": 15,
+          "fromVerse": 24,
           "toVerse": 35,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.15.NVI"
         },
@@ -89,6 +197,23 @@
                 "role": "Profeta de Israel",
                 "text": "O Senhor, a Glória de Israel, não mente nem se arrepende como um homem."
               }
+            ]
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_15/1sm15_obedecer_melhor_post.jpg",
+            "label": "1/2 · O manto rasgado de Samuel sela a ruptura do reino (1 Sm 15.24–31)",
+            "featuredCharacters": [
+              "samuel",
+              "saul"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_15/1sm15_samuel_luto_rama_frame.jpg",
+            "label": "2/2 · Samuel julga Agague e volta a Ramá em profundo luto por Saul (1 Sm 15.32–35)",
+            "featuredCharacters": [
+              "samuel"
             ]
           }
         ]

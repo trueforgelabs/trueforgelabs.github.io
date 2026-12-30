@@ -3,9 +3,9 @@
   "terms": {
     "somenteAJustica": {
       "word": "a justiça, somente a justiça seguirás",
-      "characterId": "anciaos_israel",
+      "characterId": "criacao",
       "question": "Por que Moisés colocou as regras dos juízes logo depois do calendário das três grandes festas alegres de Israel?",
-      "characterAnswer": "Porque adoração sem justiça é vazia! Não adianta celebrar a Páscoa, as Semanas e os Tabernáculos no santuário se nas portas da cidade o rico compra sentenças com suborno. Quem se alegra diante do Senhor precisa garantir tribunais limpos e imparciais!",
+      "characterAnswer": "Porque adoração sem justiça é vazia. Não adiantava celebrar a Páscoa, as Semanas e os Tabernáculos no santuário se nas portas das cidades o rico comprasse sentenças com suborno. Quem se alegra diante do Senhor precisa garantir tribunais limpos e imparciais.",
       "appNote": "A frase hebraica de Dt 16.20 ('Tzedek, tzedek tirdof' — 'Justiça, justiça perseguirás') é uma das máximas jurídicas mais célebres da história da humanidade.",
       "ref": "Dt 16.18–20 · ONBV"
     }
@@ -19,8 +19,6 @@
       "description": "Moisés estabelece a celebração anual da Páscoa, de Pentecostes e dos Tabernáculos com inclusão de todos — e institui juízes íntegros sob o lema imortal: 'A justiça, somente a justiça seguirás!'",
       "avatars": [
         "moises",
-        "anciaos_israel",
-        "levitas_arca",
         "criacao"
       ],
       "playable": true
@@ -30,70 +28,90 @@
     "dt_16": [
       {
         "id": "st-dt16-1",
-        "characterId": "anciaos_israel",
+        "characterId": "criacao",
         "time": "Portas das Cidades · Tribunal Justo",
         "image": "assets/media/dt_16/dt16_festas_justica_post.jpg",
         "mediaHint": "Anciãos juízes sentados às portas de pedra da cidade ouvindo atentamente causas do povo com balanças equilibradas, enquanto ao fundo famílias celebram a festa das tendas com ramos verdes.",
         "ref": "Dt 16.1–22 · ONBV",
-        "caption": "O suborno cega os olhos dos sábios e distorce as palavras dos justos! Nas portas de todas as nossas cidades, nosso juramento é um só: a justiça, somente a justiça!"
+        "caption": "'O suborno cega os olhos dos sábios e distorce as palavras dos justos!' Nas portas de todas as cidades, o chamado de Deus era claro: justiça, somente justiça."
       }
     ]
   },
   "postsByEra": {
     "dt_16": [
       {
-        "id": "post-dt16-festas-justica",
+        "id": "post-dt16-tres-festas-alegria",
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Calendário & Tribunais",
-        "ref": "Dt 16.1–22 · ONBV",
-        "badge": "Deuteronômio 16 · Três Festas & Justiça",
-        "image": "assets/media/dt_16/dt16_festas_justica_post.jpg",
-        "mediaHint": "Celebração luminosa da Festa dos Tabernáculos com tendas de ramos verdes à noite e juízes íntegros julgando às portas da cidade sob a luz do dia.",
+        "ref": "Dt 16.1–17 · ONBV",
+        "badge": "Deuteronômio 16 · Parte 1/2 · Páscoa, Semanas e Tabernáculos",
+        "image": "assets/media/dt_16/dt16_tres_festas_alegria_post.jpg",
+        "mediaHint": "Famílias inteiras subindo felizes com cestos de colheita e ofertas voluntárias para celebrar as três grandes festas anuais com pobres, órfãos e estrangeiros.",
         "featuredCharacters": [
-          "moises",
-          "anciaos_israel",
-          "levitas_arca"
+          "moises"
         ],
         "likes": 896,
         "captionParts": [
           {
             "type": "text",
-            "value": "Três vezes por ano todo o povo se reunirá diante do Senhor: na Páscoa e Pães Asmos, lembrando a noite da libertação; na Festa das Semanas, trazendo ofertas voluntárias; e na Festa dos Tabernáculos, sete dias de pura alegria com filhos, servos, levitas, estrangeiros, órfãos e viúvas! E em todas as cidades, "
-          },
-          {
-            "type": "mention",
-            "characterId": "anciaos_israel",
-            "value": "@anciaos.israel"
-          },
+            "value": "Três vezes por ano todos se reúnem em festa diante do Senhor — Páscoa, Semanas e Tabernáculos! Ningúem fique de fora da alegria: filhos, servos, levitas, estrangeiros, órfãos e viúvas celebram juntos cada um conforme a bênção que recebeu!"
+          }
+        ],
+        "verse": {
+          "id": "dt-16-1-17",
+          "ref": "Deuteronômio 16.1–17",
+          "book": "dt",
+          "chapter": 16,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.16.NVI"
+        },
+        "contextNote": "Moisés prepara a nova geração nas campinas de Moabe para viver a aliança na terra prometida.",
+        "comments": []
+      },
+      {
+        "id": "post-dt16-festas-justica",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Calendário & Tribunais",
+        "ref": "Dt 16.18–22 · ONBV",
+        "badge": "Deuteronômio 16 · Parte 2/2 · Somente a Justiça Seguirás!",
+        "image": "assets/media/dt_16/dt16_festas_justica_post.jpg",
+        "mediaHint": "Celebração luminosa da Festa dos Tabernáculos com tendas de ramos verdes à noite e juízes íntegros julgando às portas da cidade sob a luz do dia.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 886,
+        "captionParts": [
           {
             "type": "text",
-            "value": ", estabeleçam juízes que não façam acepção de pessoas nem aceitem suborno — pois o suborno cega os sábios! "
+            "value": "Em todas as cidades, nomeiem juízes que não torçam o direito, não façam acepção de pessoas e jamais aceitem suborno — pois o suborno cega até os sábios! "
           },
           {
             "type": "term",
             "key": "somenteAJustica",
-            "value": "A justiça, somente a justiça seguirás"
+            "value": "Somente a justiça"
           },
           {
             "type": "text",
-            "value": ", para viveres e possuíres a terra!"
+            "value": " seguirão para viver em paz na terra!"
           }
         ],
         "verse": {
-          "id": "dt-16-1-22",
-          "ref": "Deuteronômio 16.1–22",
+          "id": "dt-16-18-22",
+          "ref": "Deuteronômio 16.18–22",
           "book": "dt",
           "chapter": 16,
-          "fromVerse": 1,
+          "fromVerse": 18,
           "toVerse": 22,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.16.NVI"
         },
         "contextNote": "As três festas de peregrinação ('Shalosh Regalim') uniam memória histórica (Páscoa), colheita de trigo (Semanas/Pentecostes) e colheita final com alegria inclusiva (Tabernáculos).",
         "comments": [
           {
-            "characterId": "levitas_arca",
-            "role": "Guardiões do Santuário",
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
             "text": "Festa diante do altar e retidão nas portas da cidade: essas duas colunas sustentam a paz de todo o povo!",
             "replies": []
           }

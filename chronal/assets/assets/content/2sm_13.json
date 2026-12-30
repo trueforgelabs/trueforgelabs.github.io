@@ -11,7 +11,8 @@
       "lifecycle": "present",
       "era": "2sm_13",
       "bio": "Filho mais velho de Davi, nascido em Hebrom. Deixei uma paixão doentia virar violência contra minha meia-irmã — e o ódio que se seguiu destruiu a minha casa.",
-      "lineage": "Filho de Davi e Ainoã"
+      "lineage": "Filho de Davi e Ainoã",
+      "diedIn": "2sm_13"
     },
     "tamar_davi": {
       "id": "tamar_davi",
@@ -37,7 +38,8 @@
       "lifecycle": "present",
       "era": "2sm_13",
       "bio": "Filho de Davi com Maaca, a mais bela figura de Israel, de cabelos tão pesados que eu os cortava uma vez por ano. Vinguei minha irmã, voltei do exílio e me fiz rei em Hebrom contra meu próprio pai.",
-      "lineage": "Filho de Davi e Maaca"
+      "lineage": "Filho de Davi e Maaca",
+      "diedIn": "2sm_18"
     }
   },
   "terms": {
@@ -83,22 +85,23 @@
     "2sm_13": [
       {
         "id": "post-2sm13-tamar-absalao",
-        "type": "image",
+        "type": "carousel",
         "characterId": "tamar_davi",
-        "time": "Casa de Absalão · Jerusalém",
-        "ref": "2 Sm 13.1–39 · ONBV",
-        "badge": "2 Samuel 13 · Tamar · Desolada na Casa do Irmão",
-        "image": "assets/media/2sm_13/2sm13_tamar_absalao_post.jpg",
-        "mediaHint": "Ilustração contida: Tamar caminhando com a túnica real de mangas compridas rasgada e cinza na cabeça, com as mãos sobre o rosto, enquanto Absalão a recebe à porta de sua casa.",
+        "time": "Ruas do Palácio · Jerusalém",
+        "ref": "2 Sm 13.1–19 · ONBV",
+        "badge": "2 Samuel 13 · Parte 1/3 · O Clamor de Tamar",
+        "image": null,
+        "mediaHint": "No pátio de pedra do palácio de Jerusalém, a princesa Tamar com sua túnica longa ornamentada rasgada e cinzas sobre a cabeça caminha em pranto amargo com as mãos no rosto após ser expulsa da casa de Amnom.",
         "featuredCharacters": [
           "tamar_davi",
+          "amnom",
           "absalao"
         ],
-        "likes": 1181,
+        "likes": 742,
         "captionParts": [
           {
             "type": "text",
-            "value": "Eu supliquei a "
+            "value": "Fui servir meu irmão "
           },
           {
             "type": "mention",
@@ -107,7 +110,7 @@
           },
           {
             "type": "text",
-            "value": ": não faça essa loucura em Israel! Ele não me ouviu, e depois me odiou mais do que tinha me desejado. Meu pai ficou furioso, mas não fez nada. Hoje vivo "
+            "value": " achando que ele estava doente, a pedido do rei. Ele me violentou mesmo diante das minhas súplicas e depois mandou trancar a porta na minha cara. Rasguei minha túnica real, pus cinzas na cabeça e caminhei "
           },
           {
             "type": "term",
@@ -116,7 +119,160 @@
           },
           {
             "type": "text",
-            "value": " na casa de "
+            "value": " em pranto pelas ruas de Jerusalém."
+          }
+        ],
+        "verse": {
+          "id": "2sm-13-1-19",
+          "ref": "2 Samuel 13.1–19",
+          "book": "2sm",
+          "chapter": 13,
+          "fromVerse": 1,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.13.NVI"
+        },
+        "contextNote": "A tragédia na família de Davi começa a cumprir a dura palavra de Natã: 'a espada jamais se apartará da sua casa' (2 Sm 12.10).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_13/2sm13_armadilha_amnom_frame.jpg",
+            "label": "1/3 · Amnom finge doença seguindo o mau conselho de Jonadabe (2 Sm 13.1–8)",
+            "featuredCharacters": [
+              "amnom",
+              "tamar_davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_13/2sm13_tamar_expulsa_frame.jpg",
+            "label": "2/3 · Tamar implora em vão e é expulsa com a porta trancada (2 Sm 13.9–17)",
+            "featuredCharacters": [
+              "tamar_davi",
+              "amnom"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_13/2sm13_tamar_absalao_post.jpg",
+            "label": "3/3 · Túnica rasgada, cinzas na cabeça e o acolhimento de Absalão (2 Sm 13.18–19)",
+            "featuredCharacters": [
+              "tamar_davi",
+              "absalao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm13-baal-hazor",
+        "type": "carousel",
+        "characterId": "absalao",
+        "time": "Baal-Hazor · Dois Anos Depois",
+        "ref": "2 Sm 13.20–29 · ONBV",
+        "badge": "2 Samuel 13 · Parte 2/3 · Silêncio e Vingança",
+        "image": null,
+        "mediaHint": "Sob as tendas da festa da tosquia em Baal-Hazor, Absalão de longos cabelos escuros sentado frio e sombrio dando o sinal silencioso a seus servos diante do banquete dos príncipes, enquanto os irmãos fogem assustados em suas mulas.",
+        "featuredCharacters": [
+          "absalao",
+          "amnom",
+          "tamar_davi",
+          "davi"
+        ],
+        "likes": 715,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Acolhi minha irmã "
+          },
+          {
+            "type": "mention",
+            "characterId": "tamar_davi",
+            "value": "@tamar.princesa"
+          },
+          {
+            "type": "text",
+            "value": " em minha casa enquanto nosso pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " nada fez para punir "
+          },
+          {
+            "type": "mention",
+            "characterId": "amnom",
+            "value": "@amnom.principe"
+          },
+          {
+            "type": "text",
+            "value": ". Guardei silêncio por dois anos inteiros até a festa da tosquia em Baal-Hazor — quando o vinho subiu à cabeça dele, meus servos fizeram a justiça que o palácio negou."
+          }
+        ],
+        "verse": {
+          "id": "2sm-13-20-29",
+          "ref": "2 Samuel 13.20–29",
+          "book": "2sm",
+          "chapter": 13,
+          "fromVerse": 20,
+          "toVerse": 29,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.13.NVI"
+        },
+        "contextNote": "A omissão disciplinar de Davi diante do crime de Amnom alimentou o rancor mortal no coração de Absalão.",
+        "comments": [
+          {
+            "characterId": "absalao",
+            "role": "Irmão de Tamar",
+            "text": "Fique calada por enquanto, minha irmã; ele é seu irmão. Não se aflija. Eu não esqueço."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_13/2sm13_dois_anos_silencio_frame.jpg",
+            "label": "1/2 · Tamar desolada na casa de Absalão por dois anos de silêncio (2 Sm 13.20–24)",
+            "featuredCharacters": [
+              "absalao",
+              "tamar_davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_13/2sm13_baal_hazor_post.jpg",
+            "label": "2/2 · O banquete da tosquia em Baal-Hazor e a fuga dos príncipes (2 Sm 13.25–29)",
+            "featuredCharacters": [
+              "absalao",
+              "amnom"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm13-fuga-gesur",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Palácio de Jerusalém",
+        "ref": "2 Sm 13.30–39 · ONBV",
+        "badge": "2 Samuel 13 · Parte 3/3 · Luto e Exílio em Gesur",
+        "image": null,
+        "mediaHint": "No salão do palácio real de Jerusalém, o rei Davi abraça em lágrimas os príncipes que voltam vivos de Baal-Hazor, chorando a perda de Amnom enquanto ao longe na estrada Absalão parte para o exílio em Gesur.",
+        "featuredCharacters": [
+          "davi",
+          "absalao",
+          "amnom"
+        ],
+        "likes": 768,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Primeiro chegou o boato de que todos os meus filhos tinham morrido — rasguei minhas vestes e me lancei ao chão! Quando meus filhos voltaram chorando pela encosta, chorei por "
+          },
+          {
+            "type": "mention",
+            "characterId": "amnom",
+            "value": "@amnom.principe"
+          },
+          {
+            "type": "text",
+            "value": ", enquanto "
           },
           {
             "type": "mention",
@@ -125,29 +281,41 @@
           },
           {
             "type": "text",
-            "value": ", que não diz uma palavra a Amnom — nem boa, nem má."
+            "value": " fugia para Gesur por três longos anos e meu coração de pai se partia de saudade."
           }
         ],
         "verse": {
-          "id": "2sm-13-1-39",
-          "ref": "2 Samuel 13.1–39",
+          "id": "2sm-13-30-39",
+          "ref": "2 Samuel 13.30–39",
           "book": "2sm",
           "chapter": 13,
-          "fromVerse": 1,
+          "fromVerse": 30,
           "toVerse": 39,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.13.NVI"
         },
         "contextNote": "A 'espada' anunciada por Natã (2 Sm 12.10) começa a se cumprir na própria família de Davi: violência, assassinato e rebelião entre seus filhos.",
         "comments": [
           {
-            "characterId": "absalao",
-            "role": "Irmão de Tamar",
-            "text": "Fique calada por enquanto, minha irmã; ele é seu irmão. Não se aflija. Eu não esqueço."
-          },
-          {
             "characterId": "davi",
             "role": "Rei e pai",
             "text": "Fiquei muito irado quando soube. Mas Amnom era o meu primogênito."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_13/2sm13_fuga_gesur_post.jpg",
+            "label": "1/2 · Os príncipes retornam chorando aos braços de Davi (2 Sm 13.30–36)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_13/2sm13_exilio_gesur_frame.jpg",
+            "label": "2/2 · Absalão exilado em Gesur enquanto o coração do pai sofre (2 Sm 13.37–39)",
+            "featuredCharacters": [
+              "absalao",
+              "davi"
+            ]
           }
         ]
       }

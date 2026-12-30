@@ -24,7 +24,13 @@
       "lifecycle": "present",
       "era": "1sm_16",
       "bio": "Caçula de Jessé, pastor ruivo de Belém. Toquei harpa para o rei Saul, venci Golias em nome do Senhor dos Exércitos e fugi pelas cavernas do deserto sem jamais erguer a mão contra o ungido do Senhor.",
-      "lineage": "Tribo de Judá · Filho de Jessé"
+      "lineage": "Tribo de Judá · Filho de Jessé",
+      "avatarsFrom": {
+        "1sm_21": "assets/characters/davi/avatar_25.jpg",
+        "2sm_02": "assets/characters/davi/avatar_35.jpg",
+        "2sm_15": "assets/characters/davi/avatar_65.jpg"
+      },
+      "diedIn": "1rs_02"
     }
   },
   "terms": {
@@ -70,20 +76,24 @@
     "1sm_16": [
       {
         "id": "post-1sm16-uncao-davi",
-        "type": "image",
+        "type": "carousel",
         "characterId": "samuel",
-        "time": "Belém · Casa de Jessé",
-        "ref": "1 Sm 16.1–23 · ONBV",
-        "badge": "1 Samuel 16 · Belém · A Unção do Pastor",
-        "image": "assets/media/1sm_16/1sm16_uncao_davi_post.jpg",
-        "mediaHint": "Samuel derramando óleo de um chifre sobre a cabeça do jovem Davi, ruivo, de túnica de pastor, enquanto Jessé e sete irmãos mais velhos observam surpresos.",
+        "time": "Casa de Jessé · Belém",
+        "ref": "1 Sm 16.1–13 · ONBV",
+        "badge": "1 Samuel 16 · Parte 1/2 · O Senhor Vê o Coração",
+        "image": null,
+        "mediaHint": "Em Belém, o idoso Samuel derramando óleo de um chifre sobre a cabeça do jovem pastor ruivo Davi diante de Jessé e dos sete irmãos admirados.",
         "featuredCharacters": [
           "samuel",
           "jesse",
           "davi"
         ],
-        "likes": 1292,
+        "likes": 942,
         "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor me mandou a Belém, à casa de "
+          },
           {
             "type": "mention",
             "characterId": "jesse",
@@ -91,7 +101,16 @@
           },
           {
             "type": "text",
-            "value": " me apresentou sete filhos. Nenhum era o escolhido. Perguntei: são só esses? Faltava o caçula, que estava com as ovelhas. Quando "
+            "value": ". Quando vi Eliabe, alto e forte, achei que era ele — mas Deus me corrigiu: "
+          },
+          {
+            "type": "term",
+            "key": "oSenhorVeOCoracao",
+            "value": "o Senhor vê o coração"
+          },
+          {
+            "type": "text",
+            "value": ". Passaram sete filhos, e nenhum era o escolhido. Mandamos chamar o caçula lá no pasto, "
           },
           {
             "type": "mention",
@@ -100,24 +119,19 @@
           },
           {
             "type": "text",
-            "value": " entrou, ruivo e de olhos vivos, o Senhor disse: é este! Derramei o óleo sobre ele, porque "
-          },
-          {
-            "type": "term",
-            "key": "oSenhorVeOCoracao",
-            "value": "o Senhor examina os pensamentos e as intenções do coração"
+            "value": ", e o Espírito do Senhor se apoderou dele desde aquele instante!"
           }
         ],
         "verse": {
-          "id": "1sm-16-1-23",
-          "ref": "1 Samuel 16.1–23",
+          "id": "1sm-16-1-13",
+          "ref": "1 Samuel 16.1–13",
           "book": "1sm",
           "chapter": 16,
           "fromVerse": 1,
-          "toVerse": 23,
+          "toVerse": 13,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.16.NVI"
         },
-        "contextNote": "Saul é perturbado por um espírito maligno, e Davi entra no palácio como harpista e escudeiro do rei (1 Sm 16.14–23), sem que Saul saiba da unção.",
+        "contextNote": "Davi é bisneto de Boaz e Rute — a graça vista em Belém no livro de Rute floresce agora na escolha do novo rei.",
         "comments": [
           {
             "characterId": "davi",
@@ -128,6 +142,91 @@
             "characterId": "jesse",
             "role": "Pai de Davi",
             "text": "Nem me lembrei de chamar o meu caçula. O Senhor lembrou."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_16/1sm16_filhos_jesse_frame.jpg",
+            "label": "1/2 · Em Belém, Deus rejeita a aparência dos sete irmãos mais velhos (1 Sm 16.1–10)",
+            "featuredCharacters": [
+              "samuel"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_16/1sm16_uncao_davi_post.jpg",
+            "label": "2/2 · Davi vem do campo e é ungido rei no meio dos irmãos (1 Sm 16.11–13)",
+            "featuredCharacters": [
+              "samuel",
+              "davi"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm16-harpa-para-saul",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Palácio de Saul · Gibeá",
+        "ref": "1 Sm 16.14–23 · ONBV",
+        "badge": "1 Samuel 16 · Parte 2/2 · A Harpa no Palácio",
+        "image": null,
+        "mediaHint": "O jovem pastor Davi tocando sua pequena lira de madeira à luz de lamparinas no salão de pedra enquanto o perturbado rei Saul encontra alívio.",
+        "featuredCharacters": [
+          "davi",
+          "saul",
+          "jesse"
+        ],
+        "likes": 856,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "jesse",
+            "value": "@jesse.belem"
+          },
+          {
+            "type": "text",
+            "value": " preparou pão, vinho e um cabrito e me enviou à corte de "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": ". Sempre que a angústia aperta o coração do rei, eu pego minha harpa e toco diante dele — e o alívio volta a repousar sobre a sala."
+          }
+        ],
+        "verse": {
+          "id": "1sm-16-14-23",
+          "ref": "1 Samuel 16.14–23",
+          "book": "1sm",
+          "chapter": 16,
+          "fromVerse": 14,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.16.NVI"
+        },
+        "contextNote": "Saul é perturbado por um espírito maligno, e Davi entra no palácio como harpista e escudeiro do rei (1 Sm 16.14–23), sem que Saul saiba da unção.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_16/1sm16_tormento_saul_frame.jpg",
+            "label": "1/2 · Angústia sobre Saul no palácio e busca por um músico fiel (1 Sm 16.14–19)",
+            "featuredCharacters": [
+              "saul"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_16/1sm16_harpa_para_saul_post.jpg",
+            "label": "2/2 · Davi toca a harpa no palácio trazendo paz ao rei Saul (1 Sm 16.20–23)",
+            "featuredCharacters": [
+              "davi",
+              "saul"
+            ]
           }
         ]
       }

@@ -110,41 +110,22 @@
     "jz_04": [
       {
         "id": "post-jz04-debora-tabor",
-        "type": "image",
+        "type": "carousel",
         "characterId": "debora",
-        "time": "Palmeira de Débora · Entre Ramá e Betel",
-        "ref": "Jz 4.1–24 · ONBV",
-        "badge": "Juízes 4 · Profetisa e Juíza · Monte Tabor",
-        "image": "assets/media/jz_04/jz04_debora_tabor_post.jpg",
-        "mediaHint": "Débora sentada sob uma grande palmeira nas montanhas de Efraim, apontando para o norte em direção ao monte Tabor, enquanto Baraque, armado, escuta de pé ao lado de anciãos.",
+        "time": "Palmeira de Débora · Efraim",
+        "ref": "Jz 4.1–10 · ONBV",
+        "badge": "Juízes 4 · Parte 1/3 · Débora convoca Baraque",
+        "image": null,
+        "mediaHint": "Débora sentada sob sua palmeira transmitindo a ordem do Senhor a Baraque.",
         "featuredCharacters": [
           "debora",
-          "baraque",
-          "jael"
+          "baraque"
         ],
-        "likes": 848,
+        "likes": 914,
         "captionParts": [
           {
             "type": "text",
-            "value": "Debaixo da "
-          },
-          {
-            "type": "term",
-            "key": "palmeiraDeDebora",
-            "value": "palmeira de Débora"
-          },
-          {
-            "type": "text",
-            "value": ", o povo sobe para ouvir o juízo do Senhor. Hoje chamei "
-          },
-          {
-            "type": "mention",
-            "characterId": "baraque",
-            "value": "@baraque.naftali"
-          },
-          {
-            "type": "text",
-            "value": " e disse: o Senhor está indo na frente! Os carros de "
+            "value": "Há vinte anos Jabim e os novecentos carros de ferro de "
           },
           {
             "type": "mention",
@@ -153,28 +134,37 @@
           },
           {
             "type": "text",
-            "value": " não resistiram ao Quisom. E a honra da vitória, como eu tinha dito, ficou nas mãos de uma mulher: "
+            "value": " oprimem o nosso povo! De debaixo da "
           },
           {
-            "type": "mention",
-            "characterId": "jael",
-            "value": "@jael.queneia"
+            "type": "term",
+            "key": "palmeiraDeDebora",
+            "value": "palmeira de Débora"
           },
           {
             "type": "text",
-            "value": "."
+            "value": ", mandei chamar "
+          },
+          {
+            "type": "mention",
+            "characterId": "baraque",
+            "value": "@baraque.naftali"
+          },
+          {
+            "type": "text",
+            "value": " para reunir dez mil homens no Monte Tabor. Ele só aceitou ir se eu fosse junto — avisei que a honra final ficaria nas mãos de uma mulher, e subimos juntos!"
           }
         ],
         "verse": {
-          "id": "jz-04-1-24",
-          "ref": "Juízes 4.1–24",
+          "id": "jz-04-1-10",
+          "ref": "Juízes 4.1–10",
           "book": "jz",
           "chapter": 4,
           "fromVerse": 1,
-          "toVerse": 24,
+          "toVerse": 10,
           "externalUrl": "https://www.bible.com/pt/bible/129/JDG.4.NVI"
         },
-        "contextNote": "Jz 4 narra em prosa a vitória que Jz 5 celebra em poesia. Jabim de Hazor ressurge após a derrota de Js 11, mostrando como a conquista ficou inacabada.",
+        "contextNote": "Débora atua simultaneamente como profetisa e juíza, trazendo direção clara em um tempo de medo generalizado.",
         "comments": [
           {
             "characterId": "baraque",
@@ -187,16 +177,137 @@
                 "text": "Não foram os seus dez mil, Baraque. Foi o Senhor indo à sua frente!"
               }
             ]
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/jz_04/jz04_palmeira_debora_frame.jpg",
+            "label": "1/2 · Profetisa Débora julga Israel debaixo de sua palmeira (Jz 4.1–5)",
+            "featuredCharacters": [
+              "debora"
+            ]
           },
           {
-            "characterId": "jael",
-            "role": "Mulher de Héber, o queneu",
-            "text": "Ele chegou à minha tenda pedindo água. Dei leite, cobri-o com um tapete — e quando dormiu, fiz o que precisava ser feito."
+            "image": "assets/media/jz_04/jz04_debora_tabor_post.jpg",
+            "label": "2/2 · Débora convoca Baraque e sobe com ele ao monte Tabor (Jz 4.6–10)",
+            "featuredCharacters": [
+              "debora",
+              "baraque"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-jz04-descida-tabor",
+        "type": "image",
+        "characterId": "baraque",
+        "time": "Monte Tabor → Vale do Quisom",
+        "ref": "Jz 4.11–16 · ONBV",
+        "badge": "Juízes 4 · Parte 2/3 · Descida do Tabor e o Quisom",
+        "image": "assets/media/jz_04/jz04_descida_tabor_quisom_post.jpg",
+        "mediaHint": "Baraque e os dez mil descendo o Monte Tabor enquanto a chuva repentina faz o rio Quisom transbordar e atolar os carros de ferro de Sísera.",
+        "featuredCharacters": [
+          "baraque",
+          "debora",
+          "sisera"
+        ],
+        "likes": 892,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando "
           },
+          {
+            "type": "mention",
+            "characterId": "debora",
+            "value": "@debora.profetisa"
+          },
+          {
+            "type": "text",
+            "value": " gritou “Levante-se, porque hoje o Senhor entregou Sísera nas suas mãos!”, descemos o Monte Tabor com dez mil homens! A tormenta do Senhor paralisou os carros de ferro no vale do Quisom, e "
+          },
+          {
+            "type": "mention",
+            "characterId": "sisera",
+            "value": "@sisera.harosete"
+          },
+          {
+            "type": "text",
+            "value": " teve de abandonar seu carro e fugir a pé!"
+          }
+        ],
+        "verse": {
+          "id": "jz-04-11-16",
+          "ref": "Juízes 4.11–16",
+          "book": "jz",
+          "chapter": 4,
+          "fromVerse": 11,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.4.NVI"
+        },
+        "contextNote": "Os temidos carros de ferro eram imbatíveis em terreno seco, mas se tornaram uma armadilha na lama da cheia do rio Quisom.",
+        "comments": [
           {
             "characterId": "sisera",
             "role": "Comandante de Jabim",
             "text": "Pulei do meu carro e fugi a pé... achei que a tenda de um aliado fosse segura."
+          }
+        ]
+      },
+      {
+        "id": "post-jz04-tenda-jael",
+        "type": "image",
+        "characterId": "jael",
+        "time": "Carvalho de Zaananim · Tenda dos Queneus",
+        "ref": "Jz 4.17–24 · ONBV",
+        "badge": "Juízes 4 · Parte 3/3 · A tenda de Jael",
+        "image": "assets/media/jz_04/jz04_tenda_jael_post.jpg",
+        "mediaHint": "Jael acolhendo Sísera exausto à porta de sua tenda com uma tigela de leite enquanto Baraque se aproxima ao longe.",
+        "featuredCharacters": [
+          "jael",
+          "baraque",
+          "sisera"
+        ],
+        "likes": 878,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "sisera",
+            "value": "@sisera.harosete"
+          },
+          {
+            "type": "text",
+            "value": " chegou correndo exausto à minha tenda pedindo água e abrigo, dei-lhe leite coalhado e o cobri com uma manta até cair em sono profundo. Com a própria estaca da tenda pus fim a vinte anos de tirania — e quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "baraque",
+            "value": "@baraque.naftali"
+          },
+          {
+            "type": "text",
+            "value": " chegou, mostrei que o Senhor já havia cumprido a palavra de Débora!"
+          }
+        ],
+        "verse": {
+          "id": "jz-04-17-24",
+          "ref": "Juízes 4.17–24",
+          "book": "jz",
+          "chapter": 4,
+          "fromVerse": 17,
+          "toVerse": 24,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.4.NVI"
+        },
+        "contextNote": "A palavra profética de Débora em Jz 4.9 se cumpre literalmente: a vitória decisiva contra o comandante inimigo vem pelas mãos de Jael.",
+        "comments": [
+          {
+            "characterId": "jael",
+            "role": "Mulher de Héber, o queneu",
+            "text": "Ele chegou à minha tenda pedindo água. Dei leite, cobri-o com um tapete — e quando dormiu, fiz o que precisava ser feito."
           }
         ]
       }

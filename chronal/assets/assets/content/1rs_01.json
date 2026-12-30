@@ -11,7 +11,8 @@
       "lifecycle": "present",
       "era": "1rs_01",
       "bio": "Quarto filho de Davi, nascido de Hagite. Meu pai nunca me contrariou. Quando ele envelheceu, preparei carros e cavaleiros e me declarei rei junto à pedra de Zoelete.",
-      "lineage": "Filho de Davi e Hagite"
+      "lineage": "Filho de Davi e Hagite",
+      "diedIn": "1rs_02"
     },
     "benaia": {
       "id": "benaia",
@@ -97,25 +98,62 @@
   "postsByEra": {
     "1rs_01": [
       {
-        "id": "post-1rs01-uncao-salomao",
-        "type": "image",
-        "characterId": "zadoque",
-        "time": "Fonte de Giom · Jerusalém",
-        "ref": "1 Rs 1.1–53 · ONBV",
-        "badge": "1 Reis 1 · Giom · Viva o Rei Salomão",
-        "image": "assets/media/1rs_01/1rs01_uncao_salomao_post.jpg",
-        "mediaHint": "O sacerdote Zadoque derramando óleo de um chifre sobre a cabeça do jovem Salomão montado na mula do rei Davi, junto à fonte de Giom, com o profeta Natã e Benaia ao lado e o povo tocando trombetas.",
+        "id": "post-1rs01-golpe-adonias",
+        "type": "carousel",
+        "characterId": "nata",
+        "time": "En-Rogel e Palácio · Jerusalém",
+        "ref": "1 Rs 1.1–14 · ONBV",
+        "badge": "1 Reis 1 · Parte 1/4 · A Ambição de Adonias",
+        "image": null,
+        "mediaHint": "Junto à pedra de Zoelete perto de En-Rogel, o príncipe Adonias oferece um banquete festivo cercado por Joabe e convidados enquanto, no pátio do palácio de Jerusalém, o profeta Natã alerta urgentemente Bate-Seba.",
         "featuredCharacters": [
-          "zadoque",
-          "salomao",
           "nata",
-          "adonias"
+          "adonias",
+          "joabe",
+          "bate_seba",
+          "davi"
         ],
-        "likes": 737,
+        "likes": 745,
         "captionParts": [
           {
             "type": "text",
-            "value": "Tirei o chifre de azeite da Tenda e ungi "
+            "value": "Enquanto o idoso rei "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " enfraquece no leito, "
+          },
+          {
+            "type": "mention",
+            "characterId": "adonias",
+            "value": "@adonias.principe"
+          },
+          {
+            "type": "text",
+            "value": " preparou carros, cavaleiros e um grande banquete em En-Rogel com "
+          },
+          {
+            "type": "mention",
+            "characterId": "joabe",
+            "value": "@joabe.comandante"
+          },
+          {
+            "type": "text",
+            "value": " e Abiatar para se proclamar rei sem consultar ninguém. Corri avisar "
+          },
+          {
+            "type": "mention",
+            "characterId": "bate_seba",
+            "value": "@bateseba"
+          },
+          {
+            "type": "text",
+            "value": ": se não falarmos hoje com o rei, sua vida e a de "
           },
           {
             "type": "mention",
@@ -124,7 +162,166 @@
           },
           {
             "type": "text",
-            "value": " em Giom, ao lado de "
+            "value": " correm perigo!"
+          }
+        ],
+        "verse": {
+          "id": "1rs-01-1-14",
+          "ref": "1 Reis 1.1–14",
+          "book": "1rs",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.1.NVI"
+        },
+        "contextNote": "Adonias, o filho mais velho ainda vivo após Amnom e Absalão, repete o mesmo gesto de Absalão ao reunir carros e cinquenta homens (1 Rs 1.5; 2 Sm 15.1).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_01/1rs01_abisague_davi_frame.jpg",
+            "label": "1/2 · Davi envelhece e Abisague cuida do rei (1 Rs 1.1–4)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_01/1rs01_golpe_adonias_post.jpg",
+            "label": "2/2 · Banquete de Adonias em En-Rogel e alerta de Natã (1 Rs 1.5–14)",
+            "featuredCharacters": [
+              "adonias",
+              "joabe",
+              "nata"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs01-juramento-davi",
+        "type": "carousel",
+        "characterId": "bate_seba",
+        "time": "Aposentos Reais · Palácio de Cedro",
+        "ref": "1 Rs 1.15–31 · ONBV",
+        "badge": "1 Reis 1 · Parte 2/4 · O Juramento do Rei",
+        "image": null,
+        "mediaHint": "Nos aposentos de cedro do palácio de Jerusalém, a rainha-mãe Bate-Seba e o profeta Natã falam diante do envelhecido rei Davi reclinado sob mantas reais, que ergue a mão renovando solenemente seu juramento por Salomão.",
+        "featuredCharacters": [
+          "bate_seba",
+          "davi",
+          "nata",
+          "salomao"
+        ],
+        "likes": 812,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Entrei nos aposentos de "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " e o lembrei do juramento que me fez pelo Senhor: nosso filho "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": " reinaria depois dele! Enquanto eu ainda falava, "
+          },
+          {
+            "type": "mention",
+            "characterId": "nata",
+            "value": "@nata.profeta"
+          },
+          {
+            "type": "text",
+            "value": " chegou confirmando o banquete de "
+          },
+          {
+            "type": "mention",
+            "characterId": "adonias",
+            "value": "@adonias.principe"
+          },
+          {
+            "type": "text",
+            "value": ". O rei renovou seu juramento na mesma hora: hoje mesmo Salomão se assentará no meu trono!"
+          }
+        ],
+        "verse": {
+          "id": "1rs-01-15-31",
+          "ref": "1 Reis 1.15–31",
+          "book": "1rs",
+          "chapter": 1,
+          "fromVerse": 15,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.1.NVI"
+        },
+        "contextNote": "A intervenção coordenada de Bate-Seba e Natã desperta a firmeza do idoso rei para garantir a sucessão prometida pelo Senhor.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_01/1rs01_bateseba_davi_frame.jpg",
+            "label": "1/2 · Bate-Seba lembra o juramento ao idoso rei Davi (1 Rs 1.15–21)",
+            "featuredCharacters": [
+              "bate_seba",
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_01/1rs01_juramento_davi_post.jpg",
+            "label": "2/2 · Natã confirma o golpe e Davi renova o juramento (1 Rs 1.22–31)",
+            "featuredCharacters": [
+              "bate_seba",
+              "davi",
+              "nata"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs01-uncao-salomao",
+        "type": "carousel",
+        "characterId": "zadoque",
+        "time": "Fonte de Giom · Jerusalém",
+        "ref": "1 Rs 1.32–40 · ONBV",
+        "badge": "1 Reis 1 · Parte 3/4 · Viva o Rei Salomão!",
+        "image": null,
+        "mediaHint": "Junto à fonte de pedra de Giom abaixo das muralhas de Jerusalém, o sacerdote Zadoque derrama óleo do chifre sobre a cabeça do jovem Salomão montado na mula real de Davi, cercado por Natã, Benaia e uma multidão tocando trombetas e flautas.",
+        "featuredCharacters": [
+          "zadoque",
+          "salomao",
+          "nata",
+          "benaia"
+        ],
+        "likes": 935,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Seguimos à risca a ordem de "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": ": colocamos "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": " na mula do próprio rei e descemos até a fonte de Giom com "
           },
           {
             "type": "mention",
@@ -142,7 +339,77 @@
           },
           {
             "type": "text",
-            "value": ". O povo tocou trombetas e gritou tão alto que a terra estremeceu! Lá em En-Rogel, "
+            "value": ". Tirei o chifre de azeite da Tenda, ungi sua cabeça e o povo tocou trombetas gritando 'Viva o rei Salomão!' tão alto que a terra estremeceu!"
+          }
+        ],
+        "verse": {
+          "id": "1rs-01-32-40",
+          "ref": "1 Reis 1.32–40",
+          "book": "1rs",
+          "chapter": 1,
+          "fromVerse": 32,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.1.NVI"
+        },
+        "contextNote": "Davi cumpre o juramento feito a Bate-Seba (1 Rs 1.30), e a promessa de 2 Sm 7.12 começa a se realizar em Salomão.",
+        "comments": [
+          {
+            "characterId": "benaia",
+            "role": "Chefe da guarda",
+            "text": "Amém! Que o Senhor esteja com Salomão como esteve com o rei Davi, e torne o seu trono ainda maior!"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_01/1rs01_uncao_salomao_post.jpg",
+            "label": "1/2 · Zadoque unge Salomão junto à fonte de Giom (1 Rs 1.32–38)",
+            "featuredCharacters": [
+              "zadoque",
+              "salomao",
+              "nata",
+              "benaia"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_01/1rs01_trombetas_siao_frame.jpg",
+            "label": "2/2 · Trombetas e multidão em festa subindo a Sião (1 Rs 1.39–40)",
+            "featuredCharacters": [
+              "salomao",
+              "zadoque",
+              "benaia"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs01-chifres-altar",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "En-Rogel e Tenda do Altar · Sião",
+        "ref": "1 Rs 1.41–53 · ONBV",
+        "badge": "1 Reis 1 · Parte 4/4 · Os Chifres do Altar",
+        "image": null,
+        "mediaHint": "Diante do grande altar de bronze em Jerusalém, o príncipe Adonias em pânico agarra firmemente os chifres nos cantos do altar implorando pela vida, enquanto guardas de Salomão se aproximam sob o céu do entardecer.",
+        "featuredCharacters": [
+          "adonias",
+          "salomao",
+          "joabe",
+          "zadoque"
+        ],
+        "likes": 790,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O estrondo das trombetas em Giom chegou até o banquete em En-Rogel. Quando souberam que "
+          },
+          {
+            "type": "mention",
+            "characterId": "salomao",
+            "value": "@salomao.jedidias"
+          },
+          {
+            "type": "text",
+            "value": " já estava no trono real, os convidados de "
           },
           {
             "type": "mention",
@@ -151,7 +418,7 @@
           },
           {
             "type": "text",
-            "value": " ouviu o barulho, largou o banquete e correu para se agarrar "
+            "value": " se dispersaram em pânico. Com medo do novo rei, Adonias correu para se agarrar "
           },
           {
             "type": "term",
@@ -160,29 +427,42 @@
           },
           {
             "type": "text",
-            "value": "."
+            "value": " — e Salomão lhe poupou a vida com a condição de andar em retidão."
           }
         ],
         "verse": {
-          "id": "1rs-01-1-53",
-          "ref": "1 Reis 1.1–53",
+          "id": "1rs-01-41-53",
+          "ref": "1 Reis 1.41–53",
           "book": "1rs",
           "chapter": 1,
-          "fromVerse": 1,
+          "fromVerse": 41,
           "toVerse": 53,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.1.NVI"
         },
-        "contextNote": "Davi cumpre o juramento feito a Bate-Seba (1 Rs 1.30), e a promessa de 2 Sm 7.12 começa a se realizar em Salomão.",
+        "contextNote": "A clemência inicial de Salomão mostra domínio e misericórdia no início do reinado, deixando nas mãos de Adonias a escolha de permanecer fiel.",
         "comments": [
           {
             "characterId": "adonias",
             "role": "Filho de Davi",
             "text": "Que o rei Salomão me jure hoje que não matará o seu servo à espada!"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_01/1rs01_panico_enrogel_frame.jpg",
+            "label": "1/2 · Convidados de Adonias fogem em pânico de En-Rogel (1 Rs 1.41–49)",
+            "featuredCharacters": [
+              "adonias",
+              "joabe"
+            ]
           },
           {
-            "characterId": "benaia",
-            "role": "Chefe da guarda",
-            "text": "Amém! Que o Senhor esteja com Salomão como esteve com o rei Davi, e torne o seu trono ainda maior!"
+            "image": "assets/media/1rs_01/1rs01_chifres_altar_post.jpg",
+            "label": "2/2 · Adonias agarra os chifres do altar pedindo clemência (1 Rs 1.50–53)",
+            "featuredCharacters": [
+              "adonias",
+              "salomao"
+            ]
           }
         ]
       }

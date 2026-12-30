@@ -11,7 +11,8 @@
       "lifecycle": "present",
       "era": "2sm_15",
       "bio": "De Gilo. Meu conselho era recebido como se viesse do próprio Deus, primeiro por Davi e depois por Absalão. Quando preferiram outro conselho ao meu, selei meu jumento e voltei para casa.",
-      "lineage": "Gilo de Judá · Conselheiro real"
+      "lineage": "Gilo de Judá · Conselheiro real",
+      "diedIn": "2sm_17"
     },
     "husai": {
       "id": "husai",
@@ -69,38 +70,42 @@
   "postsByEra": {
     "2sm_15": [
       {
-        "id": "post-2sm15-revolta-absalao",
-        "type": "image",
-        "characterId": "davi",
-        "time": "Subida do Monte das Oliveiras",
-        "ref": "2 Sm 15.1–37 · ONBV",
-        "badge": "2 Samuel 15 · Fuga de Jerusalém · A Arca Fica",
-        "image": "assets/media/2sm_15/2sm15_revolta_absalao_post.jpg",
-        "mediaHint": "Davi subindo o monte das Oliveiras descalço, com a cabeça coberta e chorando, seguido por seus servos e pela guarda estrangeira, enquanto Jerusalém fica para trás no vale.",
+        "id": "post-2sm15-portao-absalao",
+        "type": "carousel",
+        "characterId": "absalao",
+        "time": "Portão de Jerusalém e Hebrom",
+        "ref": "2 Sm 15.1–12 · ONBV",
+        "badge": "2 Samuel 15 · Parte 1/3 · Roubando o Coração do Povo",
+        "image": null,
+        "mediaHint": "Ao amanhecer junto ao grande portão de Jerusalém com uma carruagem real e escolta atrás, o charmoso Absalão de longos cabelos abraça e acolhe israelitas que chegam para pedir justiça, conquistando seus corações enquanto Aitofel se une a ele.",
         "featuredCharacters": [
-          "davi",
-          "husai",
-          "absalao"
+          "absalao",
+          "aitofel",
+          "davi"
         ],
-        "likes": 1255,
+        "likes": 762,
         "captionParts": [
           {
+            "type": "text",
+            "value": "Toda manhã cedo eu estava no portão de Jerusalém com minha carruagem e cinquenta homens, acolhendo quem vinha buscar justiça de "
+          },
+          {
             "type": "mention",
-            "characterId": "absalao",
-            "value": "@absalao.principe"
+            "characterId": "davi",
+            "value": "@davi.belem"
           },
           {
             "type": "text",
-            "value": " passava as manhãs na porta da cidade e foi "
+            "value": " — assim fui "
           },
           {
             "type": "term",
             "key": "roubandoOCoracao",
-            "value": "conquistando o coração"
+            "value": "roubando o coração"
           },
           {
             "type": "text",
-            "value": " de Israel. Mandei Zadoque levar a arca de volta: se o Senhor quiser, Ele me fará voltar. Quando soube que "
+            "value": " de todo Israel. Em Hebrom, ao som das trombetas e com o apoio de "
           },
           {
             "type": "mention",
@@ -109,7 +114,134 @@
           },
           {
             "type": "text",
-            "value": " estava com Absalão, orei: Senhor, transforma em loucura o conselho dele. E "
+            "value": ", a conspiração ganhou força total."
+          }
+        ],
+        "verse": {
+          "id": "2sm-15-1-12",
+          "ref": "2 Samuel 15.1–12",
+          "book": "2sm",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.15.NVI"
+        },
+        "contextNote": "Absalão passou quatro anos construindo apoio político silenciosamente antes de se proclamar rei em Hebrom.",
+        "comments": [
+          {
+            "characterId": "aitofel",
+            "role": "Conselheiro de Absalão",
+            "text": "Fiz a minha escolha: o futuro está com o filho, não com o pai."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_15/2sm15_portao_absalao_post.jpg",
+            "label": "1/2 · Absalão rouba os corações no portão de Jerusalém (2 Sm 15.1–6)",
+            "featuredCharacters": [
+              "absalao",
+              "aitofel"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_15/2sm15_trombetas_hebrom_frame.jpg",
+            "label": "2/2 · Golpe em Hebrom ao som de trombetas com Aitofel (2 Sm 15.7–12)",
+            "featuredCharacters": [
+              "absalao",
+              "aitofel"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm15-fuga-cedrom",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Vale do Cedrom · Saída de Jerusalém",
+        "ref": "2 Sm 15.13–23 · ONBV",
+        "badge": "2 Samuel 15 · Parte 2/3 · A Fuga e a Lealdade de Itai",
+        "image": null,
+        "mediaHint": "Deixando para trás as muralhas de Jerusalém, o rei Davi já grisalho caminha com sua família e guardas atravessando o ribeiro do Cedrom enquanto o comandante estrangeiro Itai jura lealdade na vida ou na morte diante do povo em pranto.",
+        "featuredCharacters": [
+          "davi",
+          "joabe",
+          "abisai"
+        ],
+        "likes": 845,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Decidi deixar Jerusalém antes que "
+          },
+          {
+            "type": "mention",
+            "characterId": "absalao",
+            "value": "@absalao.principe"
+          },
+          {
+            "type": "text",
+            "value": " destruísse a cidade à espada. Tentei dispensar Itai, um estrangeiro recém-chegado de Gate, mas ele me emocionou até as lágrimas: onde o rei estiver, na vida ou na morte, ali estará o seu servo! Atravessamos o vale do Cedrom sob grande pranto."
+          }
+        ],
+        "verse": {
+          "id": "2sm-15-13-23",
+          "ref": "2 Samuel 15.13–23",
+          "book": "2sm",
+          "chapter": 15,
+          "fromVerse": 13,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.15.NVI"
+        },
+        "contextNote": "A fidelidade de Itai, o geteu (da mesma cidade de Golias), ecoa o voto de lealdade de Rute, bisavó de Davi.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_15/2sm15_saida_palacio_frame.jpg",
+            "label": "1/2 · Davi decide deixar Jerusalém às pressas com sua família (2 Sm 15.13–18)",
+            "featuredCharacters": [
+              "davi",
+              "joabe"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_15/2sm15_fuga_cedrom_post.jpg",
+            "label": "2/2 · Travessia do Cedrom em pranto e o voto fiel de Itai (2 Sm 15.19–23)",
+            "featuredCharacters": [
+              "davi",
+              "joabe"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm15-revolta-absalao",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Monte das Oliveiras",
+        "ref": "2 Sm 15.24–37 · ONBV",
+        "badge": "2 Samuel 15 · Parte 3/3 · Descalço no Monte das Oliveiras",
+        "image": null,
+        "mediaHint": "Subindo descalço e de cabeça coberta em lágrimas o monte das Oliveiras com Jerusalém ao fundo, o idoso rei Davi manda devolver a arca da aliança à cidade e comissiona seu amigo fiel Husai, de vestes rasgadas, para infiltrar-se e frustrar Aitofel.",
+        "featuredCharacters": [
+          "davi",
+          "husai",
+          "aitofel",
+          "absalao"
+        ],
+        "likes": 920,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mandei os sacerdotes levarem a arca de volta para Jerusalém: se o Senhor se agradar de mim, Ele mesmo me trará de volta. Subi descalço e chorando o monte das Oliveiras orando: ó Senhor, transforma em tolice o conselho de "
+          },
+          {
+            "type": "mention",
+            "characterId": "aitofel",
+            "value": "@aitofel.conselheiro"
+          },
+          {
+            "type": "text",
+            "value": "! Lá no cume, Deus respondeu na hora enviando meu fiel amigo "
           },
           {
             "type": "mention",
@@ -118,15 +250,15 @@
           },
           {
             "type": "text",
-            "value": " apareceu no alto do monte."
+            "value": "."
           }
         ],
         "verse": {
-          "id": "2sm-15-1-37",
-          "ref": "2 Samuel 15.1–37",
+          "id": "2sm-15-24-37",
+          "ref": "2 Samuel 15.24–37",
           "book": "2sm",
           "chapter": 15,
-          "fromVerse": 1,
+          "fromVerse": 24,
           "toVerse": 37,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.15.NVI"
         },
@@ -136,11 +268,23 @@
             "characterId": "husai",
             "role": "Amigo do rei",
             "text": "Voltarei a Jerusalém e direi a Absalão: serei seu servo, como fui de seu pai. Assim desfarei o conselho de Aitofel."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_15/2sm15_arca_devolvida_frame.jpg",
+            "label": "1/2 · Davi manda devolver a Arca para Jerusalém confiando em Deus (2 Sm 15.24–29)",
+            "featuredCharacters": [
+              "davi"
+            ]
           },
           {
-            "characterId": "aitofel",
-            "role": "Conselheiro de Absalão",
-            "text": "Fiz a minha escolha: o futuro está com o filho, não com o pai."
+            "image": "assets/media/2sm_15/2sm15_revolta_absalao_post.jpg",
+            "label": "2/2 · Descalço no Monte das Oliveiras e missão secreta de Husai (2 Sm 15.30–37)",
+            "featuredCharacters": [
+              "davi",
+              "husai"
+            ]
           }
         ]
       }

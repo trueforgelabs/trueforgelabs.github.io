@@ -30,7 +30,7 @@
         "characterId": "criacao",
         "time": "Samaria · Trono Instável",
         "image": "assets/media/2rs_15/2rs15_reis_em_queda_post.jpg",
-        "mediaHint": "Uma sequência de coroas caindo de um trono de Samaria, enquanto ao fundo o exército assírio de Tiglate-Pileser leva colunas de cativos da Galileia.",
+        "mediaHint": "Plano aberto numa praça de Samaria: a multidão recua, e uma coroa rola pelos degraus. Salum (uns 35 anos, capa cinza) a pega do chão. Atrás dele, guardas cercam o rei Zacarias (uns 30 anos), já caído e coberto pelo manto.",
         "ref": "2 Rs 15.1–38 · ONBV",
         "caption": "Em Samaria, o trono mudou de mãos cinco vezes. Zacarias reinou seis meses; Salum, só um mês."
       }
@@ -39,20 +39,132 @@
   "postsByEra": {
     "2rs_15": [
       {
+        "id": "post-2rs15-uzias-leproso",
+        "type": "carousel",
+        "characterId": "uzias",
+        "time": "Jerusalém · Casa Isolada",
+        "ref": "2 Rs 15.1–7 · ONBV",
+        "badge": "2 Reis 15 · Parte 1/4 · O Rei na Casa ao Lado",
+        "image": null,
+        "mediaHint": "Plano aberto do alto de Jerusalém: Uzias, com uns 40 anos, forte e próspero, olha a cidade movimentada. Ao longe, fumaça de sacrifícios nas colinas. Aparência canônica: Uzias.",
+        "featuredCharacters": [
+          "uzias",
+          "jotao_rei"
+        ],
+        "likes": 918,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Reinei cinquenta e dois anos, mas os últimos passei sozinho. O Senhor me feriu com lepra, e fui morar numa casa separada. De longe eu via o palácio, onde meu filho "
+          },
+          {
+            "type": "mention",
+            "characterId": "jotao_rei",
+            "value": "@jotao.juda"
+          },
+          {
+            "type": "text",
+            "value": " governava no meu lugar."
+          }
+        ],
+        "verse": {
+          "id": "2rs-15-1-7",
+          "ref": "2 Reis 15.1–7",
+          "book": "2rs",
+          "chapter": 15,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.15.NVI"
+        },
+        "contextNote": "O texto usa dois nomes para o mesmo rei, Uzias e Azarias. Crônicas conta o motivo da lepra: ele entrou no templo para queimar incenso (2 Cr 26.16–21).",
+        "comments": [
+          {
+            "characterId": "jotao_rei",
+            "role": "Regente de Judá",
+            "text": "Eu tomava as decisões no palácio. Ele perguntava por elas do outro lado da porta."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_15/2rs15_reinado_de_uzias_frame.jpg",
+            "label": "1/2 · Um bom rei (2 Rs 15.1–4)",
+            "mediaHint": "Plano aberto do alto de Jerusalém: Uzias, com uns 40 anos, forte e próspero, olha a cidade movimentada. Ao longe, fumaça de sacrifícios nas colinas. Aparência canônica: Uzias.",
+            "featuredCharacters": [
+              "uzias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_15/2rs15_uzias_isolado_frame.jpg",
+            "label": "2/2 · A casa separada (2 Rs 15.5–7)",
+            "mediaHint": "Plano médio dividido por uma soleira: dentro da casa em penumbra, Uzias, idoso, com o rosto parcialmente coberto e a pele branca de lepra; fora, a distância, Jotão jovem, com o selo real na mão, escuta. Aparência canônica: Uzias, Jotão.",
+            "featuredCharacters": [
+              "uzias",
+              "jotao_rei"
+            ]
+          }
+        ]
+      },
+      {
         "id": "post-2rs15-reis-em-queda",
-        "type": "image",
+        "type": "carousel",
         "characterId": "criacao",
         "time": "Samaria · Trono Instável",
-        "ref": "2 Rs 15.1–38 · ONBV",
-        "badge": "2 Reis 15 · Israel · Assassinatos no Trono",
-        "image": "assets/media/2rs_15/2rs15_reis_em_queda_post.jpg",
-        "mediaHint": "Uma sequência de coroas caindo de um trono de Samaria, enquanto ao fundo o exército assírio de Tiglate-Pileser leva colunas de cativos da Galileia.",
+        "ref": "2 Rs 15.8–22 · ONBV",
+        "badge": "2 Reis 15 · Parte 2/4 · Assassinatos no Trono",
+        "image": null,
+        "mediaHint": "Plano aberto numa praça de Samaria: a multidão recua, e uma coroa rola pelos degraus. Salum (uns 35 anos, capa cinza) a pega do chão. Atrás dele, guardas cercam o rei Zacarias (uns 30 anos), já caído e coberto pelo manto.",
         "featuredCharacters": [],
         "likes": 1255,
         "captionParts": [
           {
             "type": "text",
-            "value": "A promessa a Jeú se cumpriu: seus descendentes ficaram no trono até a quarta geração, e Zacarias foi o último. Depois, Salum matou Zacarias, Menaém matou Salum, Peca matou Pecaías e Oseias matou Peca. Enquanto isso, "
+            "value": "A promessa a Jeú se cumpriu: seus filhos ocuparam o trono até a quarta geração, e Zacarias foi o último. Salum o matou diante do povo e reinou um mês. Menaém matou Salum e comprou a paz com a Assíria: trinta e cinco mil quilos de prata, tirados dos ricos de Israel."
+          }
+        ],
+        "verse": {
+          "id": "2rs-15-8-22",
+          "ref": "2 Reis 15.8–22",
+          "book": "2rs",
+          "chapter": 15,
+          "fromVerse": 8,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.15.NVI"
+        },
+        "contextNote": "O profeta Oseias fala desse tempo: reis escolhidos sem consultar o Senhor (Os 8.4).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_15/2rs15_reis_em_queda_post.jpg",
+            "label": "1/3 · Zacarias, o último de Jeú (2 Rs 15.8–12)",
+            "mediaHint": "Plano aberto numa praça de Samaria: a multidão recua, e uma coroa rola pelos degraus. Salum (uns 35 anos, capa cinza) a pega do chão. Atrás dele, guardas cercam o rei Zacarias (uns 30 anos), já caído e coberto pelo manto."
+          },
+          {
+            "image": "assets/media/2rs_15/2rs15_menaem_toma_o_trono_frame.jpg",
+            "label": "2/3 · Um mês depois (2 Rs 15.13–16)",
+            "mediaHint": "Sala do trono de Samaria: Menaém (uns 50 anos, rosto duro, barba grisalha curta, armadura escura) entra pela porta arrombada com seus homens de Tirza. Salum, de capa cinza, levanta-se do trono, assustado, com a coroa torta."
+          },
+          {
+            "image": "assets/media/2rs_15/2rs15_tributo_de_menaem_frame.jpg",
+            "label": "3/3 · A prata para a Assíria (2 Rs 15.17–22)",
+            "mediaHint": "Plano aberto: Tiglate-Pileser, rei da Assíria (uns 55 anos, barba assíria longa e quadrada, tiara cônica e manto franjado), sentado num trono portátil diante do exército, vê Menaém (uns 50 anos, rosto duro, barba grisalha curta, armadura escura) se curvar entre montes de sacos de prata. Ricos de Israel, contrariados, trazem mais."
+          }
+        ]
+      },
+      {
+        "id": "post-2rs15-tiglate-pileser",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Samaria · Galileia",
+        "ref": "2 Rs 15.23–31 · ONBV",
+        "badge": "2 Reis 15 · Parte 3/4 · Os Primeiros Cativos",
+        "image": null,
+        "mediaHint": "Corredor do palácio de Samaria à noite: Peca (uns 40 anos, nariz quebrado, capa militar marrom) à frente de cinquenta homens armados avança em direção à porta iluminada do quarto real. Dois guardas tentam fechar a passagem.",
+        "featuredCharacters": [],
+        "likes": 754,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Peca entrou no palácio com cinquenta homens de Gileade e matou o rei Pecaías. No tempo dele, "
           },
           {
             "type": "term",
@@ -61,20 +173,92 @@
           },
           {
             "type": "text",
-            "value": " levava cativos de Naftali e da Galileia."
+            "value": " tomou Gileade, a Galileia e toda a terra de Naftali, e levou o povo como cativo. Depois, Oseias, filho de Elá, matou Peca e tomou o trono."
           }
         ],
         "verse": {
-          "id": "2rs-15-1-38",
-          "ref": "2 Reis 15.1–38",
+          "id": "2rs-15-23-31",
+          "ref": "2 Reis 15.23–31",
           "book": "2rs",
           "chapter": 15,
-          "fromVerse": 1,
+          "fromVerse": 23,
+          "toVerse": 31,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.15.NVI"
+        },
+        "contextNote": "Isaías promete luz justamente para essas terras de Zebulom e Naftali (Is 9.1–2), e Jesus começa ali o seu ministério (Mt 4.13–16).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_15/2rs15_peca_ataca_o_palacio_frame.jpg",
+            "label": "1/3 · Cinquenta homens de Gileade (2 Rs 15.23–26)",
+            "mediaHint": "Corredor do palácio de Samaria à noite: Peca (uns 40 anos, nariz quebrado, capa militar marrom) à frente de cinquenta homens armados avança em direção à porta iluminada do quarto real. Dois guardas tentam fechar a passagem."
+          },
+          {
+            "image": "assets/media/2rs_15/2rs15_cativos_da_galileia_frame.jpg",
+            "label": "2/3 · Cativos da Galileia (2 Rs 15.27–29)",
+            "mediaHint": "Plano aberto: longa fila de famílias da Galileia, com trouxas e crianças, deixa aldeias em chamas à beira do lago, escoltada por soldados assírios. Tiglate-Pileser, rei da Assíria (uns 55 anos, barba assíria longa e quadrada, tiara cônica e manto franjado) observa do carro."
+          },
+          {
+            "image": "assets/media/2rs_15/2rs15_oseias_toma_o_trono_frame.jpg",
+            "label": "3/3 · Oseias toma o trono (2 Rs 15.30–31)",
+            "mediaHint": "Plano médio: o rei Oseias de Israel (uns 35 anos, rosto fino, barba rala, manto cinza com faixa dourada) sobe ao trono de Samaria com a mão ainda no punho da espada, sem olhar para os cortesãos. Na parede, marcas de estandartes arrancados."
+          }
+        ]
+      },
+      {
+        "id": "post-2rs15-porta-de-cima",
+        "type": "carousel",
+        "characterId": "jotao_rei",
+        "time": "Jerusalém · Porta de Cima",
+        "ref": "2 Rs 15.32–38 · ONBV",
+        "badge": "2 Reis 15 · Parte 4/4 · Enquanto o Norte Desabava",
+        "image": null,
+        "mediaHint": "Plano aberto: Jotão, com uns 30 anos, confere com um mestre de obras a nova porta de cima do templo, de pedra clara e folhas de madeira trabalhada. Andaimes e operários. Aparência canônica: Jotão.",
+        "featuredCharacters": [
+          "jotao_rei"
+        ],
+        "likes": 837,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Enquanto o trono de Israel mudava de mãos, reinei dezesseis anos em Jerusalém e procurei fazer o que agrada ao Senhor, como meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "uzias",
+            "value": "@uzias.juda"
+          },
+          {
+            "type": "text",
+            "value": ". Reconstruí a porta de cima do templo. Os altares das colinas eu não derrubei. No fim, a Síria e Israel já se juntavam contra nós."
+          }
+        ],
+        "verse": {
+          "id": "2rs-15-32-38",
+          "ref": "2 Reis 15.32–38",
+          "book": "2rs",
+          "chapter": 15,
+          "fromVerse": 32,
           "toVerse": 38,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.15.NVI"
         },
-        "contextNote": "Azarias (Uzias) fica leproso até morrer (2 Rs 15.5); Isaías recebe sua visão 'no ano em que morreu o rei Uzias' (Is 6.1).",
-        "comments": []
+        "contextNote": "O ataque de Rezim e Peca continua no reinado de Acaz (2 Rs 16.5; Is 7.1).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_15/2rs15_jotao_constroi_a_porta_frame.jpg",
+            "label": "1/2 · A porta reconstruída (2 Rs 15.32–35)",
+            "mediaHint": "Plano aberto: Jotão, com uns 30 anos, confere com um mestre de obras a nova porta de cima do templo, de pedra clara e folhas de madeira trabalhada. Andaimes e operários. Aparência canônica: Jotão.",
+            "featuredCharacters": [
+              "jotao_rei"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_15/2rs15_rezim_e_peca_frame.jpg",
+            "label": "2/2 · Dois reis contra Judá (2 Rs 15.36–38)",
+            "mediaHint": "Plano médio numa tenda de guerra: o rei Rezim da Síria (uns 45 anos, barba cacheada preta, tiara síria) e Peca (uns 40 anos, nariz quebrado, capa militar marrom) apertam as mãos sobre um mapa em que Jerusalém está marcada com uma adaga cravada."
+          }
+        ]
       }
     ]
   },
@@ -88,7 +272,7 @@
       "characterId": "criacao",
       "videoAsset": "assets/media/2rs_15/videos/2rs15_reis_em_queda_reel.mp4",
       "posterAsset": "assets/media/2rs_15/2rs15_reis_em_queda_post.jpg",
-      "mediaHint": "Uma sequência de coroas caindo de um trono de Samaria, enquanto ao fundo o exército assírio de Tiglate-Pileser leva colunas de cativos da Galileia.",
+      "mediaHint": "Plano aberto numa praça de Samaria: a multidão recua, e uma coroa rola pelos degraus. Salum (uns 35 anos, capa cinza) a pega do chão. Atrás dele, guardas cercam o rei Zacarias (uns 30 anos), já caído e coberto pelo manto.",
       "durationLabel": "0:37",
       "likes": 705,
       "caption": "Cinco reis em poucos anos — e a Assíria levando cativos da Galileia.",

@@ -42,21 +42,18 @@
   "postsByEra": {
     "nm_08": [
       {
-        "id": "post-nm08-menora-levitas",
+        "id": "post-nm08-sete-lampadas",
         "type": "image",
         "characterId": "arao",
-        "time": "Tabernáculo · Luz e Consagração",
-        "ref": "Nm 8.1–26 · ONBV",
-        "badge": "Números 8 · Capítulo completo · Serviço e aposentadoria digna",
-        "image": "assets/media/nm_08/nm08_candelabro_levitas_post.jpg",
-        "mediaHint": "Cena luminosa: no primeiro plano, o candelabro de ouro com sete chamas vivas; no pátio, os israelitas impondo as mãos em gratidão sobre os levitas purificados.",
+        "time": "Lugar Santo · Tabernáculo",
+        "ref": "Nm 8.1–4 · ONBV",
+        "badge": "Números 8 · Parte 1/2 · As Sete Lâmpadas Iluminam a Frente",
+        "image": "assets/media/nm_08/nm08_sete_lampadas_post.jpg",
+        "mediaHint": "Dentro do Lugar Santo do Tabernáculo, o sumo sacerdote Arão acende as sete lâmpadas da Menorá de ouro batido direcionando a luz quente sobre a mesa dos pães.",
         "featuredCharacters": [
-          "arao",
-          "moises",
-          "eleazar",
-          "itamar"
+          "arao"
         ],
-        "likes": 662,
+        "likes": 830,
         "captionParts": [
           {
             "type": "text",
@@ -65,11 +62,11 @@
           {
             "type": "term",
             "key": "seteLampadas",
-            "value": "sete lâmpadas iluminando a frente do candelabro"
+            "value": "sete lâmpadas"
           },
           {
             "type": "text",
-            "value": " de ouro puro batido, exatamente conforme o modelo que o Senhor mostrou a "
+            "value": " da Menorá de ouro puro batido exatamente como o Senhor mostrou a "
           },
           {
             "type": "mention",
@@ -78,15 +75,47 @@
           },
           {
             "type": "text",
-            "value": ". Depois purificamos os levitas diante de toda a nação — e o Senhor cuidou até da velhice deles: aos cinquenta anos deixam o trabalho pesado para auxiliar os mais jovens como conselheiros!"
+            "value": ", direcionando toda a sua luz para iluminar a frente do santuário!"
           }
         ],
         "verse": {
-          "id": "nm-8-1-26",
-          "ref": "Números 8.1–26",
+          "id": "nm-08-1-4",
+          "ref": "Números 8.1–4",
           "book": "nm",
           "chapter": 8,
           "fromVerse": 1,
+          "toVerse": 4,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.8.NVI"
+        },
+        "contextNote": "A luz constante no Lugar Santo lembrava que Deus é a luz que guia Israel (Sl 27.1).",
+        "comments": []
+      },
+      {
+        "id": "post-nm08-menora-levitas",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Entrada da Tenda · Sinai",
+        "ref": "Nm 8.5–26 · ONBV",
+        "badge": "Números 8 · Parte 2/2 · Consagração e Aposentadoria dos Levitas",
+        "image": "assets/media/nm_08/nm08_candelabro_levitas_post.jpg",
+        "mediaHint": "Cena luminosa: no primeiro plano, o candelabro de ouro com sete chamas vivas; no pátio, os israelitas impondo as mãos em gratidão sobre os levitas purificados.",
+        "featuredCharacters": [
+          "arao",
+          "moises"
+        ],
+        "likes": 790,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os levitas foram purificados com água, e toda a congregação impôs as mãos sobre eles apresentando-os como oferta viva ao Senhor! Eles servem dos vinte e cinco aos cinquenta anos — e depois dessa idade descansam do trabalho pesado, ficando apenas para ajudar os irmãos mais jovens."
+          }
+        ],
+        "verse": {
+          "id": "nm-08-5-26",
+          "ref": "Números 8.5–26",
+          "book": "nm",
+          "chapter": 8,
+          "fromVerse": 5,
           "toVerse": 26,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.8.NVI"
         },

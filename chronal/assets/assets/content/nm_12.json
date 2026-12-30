@@ -41,24 +41,24 @@
   "postsByEra": {
     "nm_12": [
       {
-        "id": "post-nm12-miria-cura",
+        "id": "post-nm12-critica-tenda",
         "type": "image",
         "characterId": "miria",
-        "time": "Hazerote · Crise na Família",
-        "ref": "Nm 12.1–16 · ONBV",
-        "badge": "Números 12 · Capítulo completo · Humildade vence a inveja",
-        "image": "assets/media/nm_12/nm12_miria_restauracao_post.jpg",
-        "mediaHint": "Cena emocional diante da Tenda do Encontro: a coluna de nuvem à porta, Moisés orando fervorosamente pela cura de Miriã e todo Israel aguardando em silêncio.",
+        "time": "Hazerote · Porta da Tenda",
+        "ref": "Nm 12.1–8 · ONBV",
+        "badge": "Números 12 · Parte 1/3 · O Senhor Desce na Nuvem",
+        "image": "assets/media/nm_12/nm12_nuvem_porta_tenda_post.jpg",
+        "mediaHint": "Na porta da Tenda em Hazerote, a coluna de nuvem desce convocando Moisés, Arão e Miriã enquanto Deus defende a mansidão de seu servo fiel Moisés.",
         "featuredCharacters": [
           "miria",
-          "moises",
-          "arao"
+          "arao",
+          "moises"
         ],
-        "likes": 824,
+        "likes": 810,
         "captionParts": [
           {
             "type": "text",
-            "value": "Hoje aprendi da forma mais dura quanto a inveja machuca. Falei com "
+            "value": "Eu e "
           },
           {
             "type": "mention",
@@ -67,7 +67,7 @@
           },
           {
             "type": "text",
-            "value": " contra meu irmão "
+            "value": " criticamos "
           },
           {
             "type": "mention",
@@ -76,24 +76,108 @@
           },
           {
             "type": "text",
-            "value": " por causa de sua esposa cuxita e questionei se Deus só falava por meio dele. O Senhor ouviu, defendeu meu irmão face a face e a lepra me atingiu — mas Moisés nem hesitou e clamou: "
+            "value": " por sua esposa cuchita e questionamos se Deus falava só por meio dele. Moisés nem se defendeu — ele é o homem mais manso da terra! Mas o Senhor mesmo desceu na nuvem à porta da Tenda e o defendeu face a face."
+          }
+        ],
+        "verse": {
+          "id": "nm-12-1-8",
+          "ref": "Números 12.1–8",
+          "book": "nm",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.12.NVI"
+        },
+        "contextNote": "A mansidão de Moisés significa não brigar pela própria honra, confiando a defesa ao Senhor.",
+        "comments": []
+      },
+      {
+        "id": "post-nm12-lepra-clamor",
+        "type": "image",
+        "characterId": "miria",
+        "time": "Hazerote · Clamor de Moisés",
+        "ref": "Nm 12.9–13 · ONBV",
+        "badge": "Números 12 · Parte 2/3 · Ó Deus, Cura-a!",
+        "image": "assets/media/nm_12/nm12_miria_lepra_clamor_post.jpg",
+        "mediaHint": "Quando a nuvem se levanta, Miriã surge coberta de lepra branca como neve; Arão implora perdão e Moisés ergue as mãos clamando imediatamente pela cura da irmã.",
+        "featuredCharacters": [
+          "miria",
+          "moises",
+          "arao"
+        ],
+        "likes": 892,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando a nuvem se afastou, minha pele ficou branca de lepra como neve! "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " suplicou arrependido a "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " — e sem um segundo de rancor, meu irmão levantou a voz na mais breve e intensa "
           },
           {
             "type": "term",
             "key": "oracaoCuraMiria",
-            "value": "“Ó Deus, cura-a, peço-te!”"
+            "value": "oração de cura"
           },
           {
             "type": "text",
-            "value": " Sete dias depois fui restaurada e voltamos juntos a caminhar."
+            "value": ": ó Deus, rogo-te que a cures!"
           }
         ],
         "verse": {
-          "id": "nm-12-1-16",
-          "ref": "Números 12.1–16",
+          "id": "nm-12-9-13",
+          "ref": "Números 12.9–13",
           "book": "nm",
           "chapter": 12,
-          "fromVerse": 1,
+          "fromVerse": 9,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.12.NVI"
+        },
+        "contextNote": "A oração de Moisés em hebraico tem apenas cinco palavras ('El na refa na lah'), modelo de compaixão imediata.",
+        "comments": []
+      },
+      {
+        "id": "post-nm12-miria-cura",
+        "type": "image",
+        "characterId": "miria",
+        "time": "Fora do Acampamento · Sete Dias",
+        "ref": "Nm 12.14–16 · ONBV",
+        "badge": "Números 12 · Parte 3/3 · O Povo Espera Por Miriã",
+        "image": "assets/media/nm_12/nm12_miria_restauracao_post.jpg",
+        "mediaHint": "Após sete dias fora do acampamento, Miriã retorna curada e acolhida com honra pelo povo inteiro que pausou a marcha por amor a ela.",
+        "featuredCharacters": [
+          "miria",
+          "moises",
+          "arao"
+        ],
+        "likes": 885,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Passei sete dias recolhida fora do acampamento — e o que mais me emocionou foi ver que todo o Israel parou a marcha e esperou por mim até que eu voltasse curada e restaurada. Só então partimos de Hazerote para Parã!"
+          }
+        ],
+        "verse": {
+          "id": "nm-12-14-16",
+          "ref": "Números 12.14–16",
+          "book": "nm",
+          "chapter": 12,
+          "fromVerse": 14,
           "toVerse": 16,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.12.NVI"
         },

@@ -19,9 +19,11 @@
       "description": "Antes de subir ao Monte Nebo, Moisés abençoa carinhosamente tribo por tribo — de Rúben, Judá, Levi, Benjamim e José até Aser — encerrando com o hino inesquecível sobre os braços eternos de Deus.",
       "avatars": [
         "moises",
-        "levitas_arca",
-        "filhas_zelofeade",
-        "nova_geracao",
+        "maala",
+        "noa",
+        "hogla",
+        "milca_zelofeade",
+        "tirza_zelofeade",
         "criacao"
       ],
       "playable": true
@@ -47,70 +49,90 @@
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Última Bênção",
-        "ref": "Dt 33.1–29 · ONBV",
-        "badge": "Deuteronômio 33 · As Doze Tribos & Braços Eternos",
+        "ref": "Dt 33.1–17 · ONBV",
+        "badge": "Deuteronômio 33 · Parte 1/2 · Bênçãos Sobre Rúben, Judá, Levi e José",
         "image": "assets/media/dt_33/dt33_bencao_tribos_post.jpg",
         "mediaHint": "Cena luminosa e comovente: representantes das doze tribos inclinando a cabeça em emoção enquanto Moisés estende as mãos em bênção final sob raios solares dourados.",
         "featuredCharacters": [
           "moises",
-          "levitas_arca",
-          "filhas_zelofeade",
-          "nova_geracao"
+          "maala",
+          "noa",
+          "hogla",
+          "milca_zelofeade",
+          "tirza_zelofeade"
         ],
         "likes": 1184,
         "captionParts": [
           {
             "type": "text",
-            "value": "Antes de subir o monte, abençoo cada família pelo nome: viva Rúben; ouve, Senhor, a voz de Judá; resplandeçam o Urim e o Tumim sobre "
-          },
-          {
-            "type": "mention",
-            "characterId": "levitas_arca",
-            "value": "@levitas.arca"
-          },
+            "value": "Antes de subir ao monte Nebo, abençoei cada uma das doze tribos pelo nome! Por Judá, por Levi que ensina a Lei, por Benjamim amado que descansa seguro entre os ombros do Senhor, e pelas ricas bênçãos dos céus e dos montes sobre José!"
+          }
+        ],
+        "verse": {
+          "id": "dt-33-1-17",
+          "ref": "Deuteronômio 33.1–17",
+          "book": "dt",
+          "chapter": 33,
+          "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.33.NVI"
+        },
+        "contextNote": "Moisés prepara a nova geração nas campinas de Moabe para viver a aliança na terra prometida.",
+        "comments": []
+      },
+      {
+        "id": "post-dt33-bracos-eternos",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Última Bênção",
+        "ref": "Dt 33.18–29 · ONBV",
+        "badge": "Deuteronômio 33 · Parte 2/2 · Debaixo de Ti Estão os Braços Eternos!",
+        "image": "assets/media/dt_33/dt33_bracos_eternos_post.jpg",
+        "mediaHint": "Ao pôr do sol dourado sobre as doze tribos reunidas em silêncio emocionado, o idoso Moisés estende os dois braços em bênção final proclamando a proteção dos braços eternos de Deus.",
+        "featuredCharacters": [
+          "moises",
+          "maala",
+          "noa",
+          "hogla",
+          "milca_zelofeade",
+          "tirza_zelofeade"
+        ],
+        "likes": 1174,
+        "captionParts": [
           {
             "type": "text",
-            "value": " que ensinam a Tua Lei; habite seguro Benjamim, amado do Senhor; transbordem as bênçãos das montanhas antigas sobre a casa de José — incluindo vocês, "
-          },
-          {
-            "type": "mention",
-            "characterId": "filhas_zelofeade",
-            "value": "@filhas.zelofeade"
-          },
-          {
-            "type": "text",
-            "value": "! Alegrem-se Zebulom e Issacar; coragem a Gade, Dã e Naftali; e a Aser: como os teus dias será a tua força! Pois "
+            "value": "Zebulom, Issacar, Gade, Dã, Naftali e Aser — recebam paz e força para cada dia! Não há ninguém como o Deus de Jesurum: o Deus eterno é o teu refúgio, e por baixo estão os "
           },
           {
             "type": "term",
             "key": "bracosEternos",
-            "value": "o Deus eterno é a tua habitação, e por baixo estão os braços eternos"
+            "value": "braços eternos"
           },
           {
             "type": "text",
-            "value": ". Bem-aventurado és tu, ó Israel!"
+            "value": "! Bem-aventurado és tu, ó Israel!"
           }
         ],
         "verse": {
-          "id": "dt-33-1-29",
-          "ref": "Deuteronômio 33.1–29",
+          "id": "dt-33-18-29",
+          "ref": "Deuteronômio 33.18–29",
           "book": "dt",
           "chapter": 33,
-          "fromVerse": 1,
+          "fromVerse": 18,
           "toVerse": 29,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.33.NVI"
         },
         "contextNote": "Dt 33.1 chama Moisés pela primeira vez de 'homem de Deus' — título de intimidade e autoridade que depois marcaria profetas como Samuel, Elias e Davi.",
         "comments": [
           {
-            "characterId": "filhas_zelofeade",
-            "role": "Marco de justiça e coragem",
+            "characterId": "milca_zelofeade",
+            "role": "Filha de Zelofeade",
             "text": "Ouvir a bênção sobre a casa de José — Efraim e Manassés — enche nossos olhos de lágrimas. Levamos essa palavra conosco para a nossa herança!",
             "replies": []
           },
           {
-            "characterId": "levitas_arca",
-            "role": "Guardiões do Santuário",
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
             "text": "'Por baixo estão os braços eternos' — não existe despedida mais cheia de paz do que essa!",
             "replies": []
           }

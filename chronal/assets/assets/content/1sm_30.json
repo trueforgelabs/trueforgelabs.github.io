@@ -40,43 +40,127 @@
     "1sm_30": [
       {
         "id": "post-1sm30-ziclague-resgate",
-        "type": "image",
+        "type": "carousel",
         "characterId": "davi",
-        "time": "Ruínas de Ziclague · Ribeiro de Besor",
-        "ref": "1 Sm 30.1–31 · ONBV",
-        "badge": "1 Samuel 30 · Ziclague · Parte Igual para Todos",
-        "image": "assets/media/1sm_30/1sm30_ziclague_resgate_post.jpg",
-        "mediaHint": "Davi ajoelhado em oração diante das ruínas fumegantes de Ziclague, enquanto seus homens choram e alguns apanham pedras.",
+        "time": "Ruínas de Ziclague · Neguebe",
+        "ref": "1 Sm 30.1–15 · ONBV",
+        "badge": "1 Samuel 30 · Parte 1/2 · Forças no Senhor",
+        "image": null,
+        "mediaHint": "Davi ajoelhado buscando forças no Senhor diante das ruínas fumegantes de Ziclague, enquanto seus homens exaustos choram ao redor.",
         "featuredCharacters": [
-          "davi"
+          "davi",
+          "abigail"
         ],
-        "likes": 1210,
+        "likes": 894,
         "captionParts": [
           {
             "type": "text",
-            "value": "Meus próprios homens queriam me apedrejar. Mas "
+            "value": "Voltamos a Ziclague e encontramos tudo em cinzas — os amalequitas levaram nossas mulheres, inclusive "
+          },
+          {
+            "type": "mention",
+            "characterId": "abigail",
+            "value": "@abigail.carmelo"
+          },
+          {
+            "type": "text",
+            "value": ", e todos os nossos filhos! Choramos até não ter mais lágrimas, e meus próprios homens falaram em me apedrejar. Mas eu busquei "
           },
           {
             "type": "term",
             "key": "forcasDoSenhor",
-            "value": "recebi forças do Senhor, o meu Deus"
+            "value": "forças no Senhor"
           },
           {
             "type": "text",
-            "value": ", consultei o Senhor e Ele disse: persiga-os, você vai recuperar tudo! Recuperamos cada pessoa e cada ovelha. E decidi: quem ficou guardando a bagagem recebe a mesma parte de quem lutou."
+            "value": ", consultei o éfode e parti atrás deles guiado por um jovem egípcio abandonado no caminho."
           }
         ],
         "verse": {
-          "id": "1sm-30-1-31",
-          "ref": "1 Samuel 30.1–31",
+          "id": "1sm-30-1-15",
+          "ref": "1 Samuel 30.1–15",
           "book": "1sm",
           "chapter": 30,
           "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.30.NVI"
+        },
+        "contextNote": "No momento mais sombrio do exílio de Davi, a confiança em Deus transforma desespero em liderança firme.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_30/1sm30_ziclague_resgate_post.jpg",
+            "label": "1/2 · Ziclague em cinzas: Davi chora e busca força no Senhor (1 Sm 30.1–8)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_30/1sm30_egipcio_campo_frame.jpg",
+            "label": "2/2 · O jovem egípcio abandonado recebe pão e água e guia a perseguição (1 Sm 30.9–15)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm30-resgate-amalequitas",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Ribeiro de Besor e Judá",
+        "ref": "1 Sm 30.16–31 · ONBV",
+        "badge": "1 Samuel 30 · Parte 2/2 · Tudo Foi Recuperado",
+        "image": null,
+        "mediaHint": "Davi e seus guerreiros retornando vitoriosos pelo vale do ribeiro de Besor com Abigail, mulheres, crianças e rebanhos resgatados dos amalequitas.",
+        "featuredCharacters": [
+          "davi",
+          "abigail"
+        ],
+        "likes": 862,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Caímos sobre os amalequitas do amanhecer até a tarde seguinte e recuperamos tudo — não faltou ninguém, nem pequeno nem grande, e trouxe "
+          },
+          {
+            "type": "mention",
+            "characterId": "abigail",
+            "value": "@abigail.carmelo"
+          },
+          {
+            "type": "text",
+            "value": " de volta sã e salva! No ribeiro de Besor decretei lei justa em Israel: quem fica guardando a bagagem recebe parte igual a quem vai à batalha."
+          }
+        ],
+        "verse": {
+          "id": "1sm-30-16-31",
+          "ref": "1 Samuel 30.16–31",
+          "book": "1sm",
+          "chapter": 30,
+          "fromVerse": 16,
           "toVerse": 31,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.30.NVI"
         },
         "contextNote": "Enquanto Davi recupera sua família no sul, Saul enfrenta sua última batalha no norte, no monte Gilboa.",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_30/1sm30_resgate_amalequitas_post.jpg",
+            "label": "1/2 · Ataque surpresa e resgate de todas as famílias sem faltar ninguém (1 Sm 30.16–20)",
+            "featuredCharacters": [
+              "davi",
+              "abigail"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_30/1sm30_lei_despojo_frame.jpg",
+            "label": "2/2 · Justiça de Davi: parte igual para quem ficou cuidando da bagagem (1 Sm 30.21–31)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          }
+        ]
       }
     ]
   },

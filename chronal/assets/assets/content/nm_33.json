@@ -45,39 +45,46 @@
         "id": "post-nm33-quarenta-duas-etapas",
         "type": "image",
         "characterId": "moises",
-        "time": "Campinas de Moabe · Diário de Bordo",
-        "ref": "Nm 33.1–56 · ONBV",
-        "badge": "Números 33 · Capítulo completo · Memória da fidelidade",
+        "time": "Campinas de Moabe · Diário da Jornada",
+        "ref": "Nm 33.1–49 · ONBV",
+        "badge": "Números 33 · Parte 1/2 · Quarenta e Duas Etapas do Deserto",
         "image": "assets/media/nm_33/nm33_diario_etapas_post.jpg",
         "mediaHint": "Pergaminho ilustrado aberto diante de Moisés sob o entardecer em Moabe evocando em cenas suaves o Mar Vermelho, as palmeiras de Elim, o Monte Sinai e o rio Jordão.",
         "featuredCharacters": [
-          "moises",
-          "calebe",
-          "josue"
+          "moises"
         ],
-        "likes": 774,
+        "likes": 845,
         "captionParts": [
           {
             "type": "text",
-            "value": "A pedido do próprio Senhor, registrei hoje por escrito todas as "
+            "value": "Por ordem do Senhor, escrevi o "
           },
           {
             "type": "term",
             "key": "diarioEtapas",
-            "value": "quarenta e duas etapas desde Ramessés até o Jordão"
+            "value": "diário completo das quarenta e duas etapas"
           },
           {
             "type": "text",
-            "value": ": saímos à vista de todo o Egito no dia seguinte à Páscoa, atravessamos o mar a pé enxuto, descansamos nas setenta palmeiras de Elim, ouvimos Deus no Sinai e chegamos enfim diante de Jericó! E recebi o alerta solene para a entrada em Canaã: não façam aliança com os ídolos da terra, mas repartam a herança em justiça!"
+            "value": " — desde a saída triunfante de Ramessés, o mar Vermelho, Elim e o Sinai, até o monte Hor onde "
+          },
+          {
+            "type": "mention",
+            "characterId": "arao",
+            "value": "@arao.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " partiu, chegando enfim às campinas de Moabe!"
           }
         ],
         "verse": {
-          "id": "nm-33-1-56",
-          "ref": "Números 33.1–56",
+          "id": "nm-33-1-49",
+          "ref": "Números 33.1–49",
           "book": "nm",
           "chapter": 33,
           "fromVerse": 1,
-          "toVerse": 56,
+          "toVerse": 49,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.33.NVI"
         },
         "contextNote": "O número 42 (quarenta e duas etapas) simboliza completude da travessia — exatamente o mesmo número de gerações usado depois por Mateus na genealogia de Jesus (Mt 1.17).",
@@ -89,6 +96,38 @@
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-nm33-alerta-canaa",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Frente a Jericó · Jordão",
+        "ref": "Nm 33.50–56 · ONBV",
+        "badge": "Números 33 · Parte 2/2 · Limpem a Terra dos Ídolos",
+        "image": "assets/media/nm_33/nm33_alerta_canaa_post.jpg",
+        "mediaHint": "À margem do Jordão contemplando Jericó do outro lado do rio, o idoso Moisés entrega ao povo o solene alerta de Deus para derrubar todos os altares pagãos e repartir a terra com equidade.",
+        "featuredCharacters": [
+          "moises",
+          "josue"
+        ],
+        "likes": 785,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao atravessarem o Jordão, derrubem todas as imagens esculpidas e altares pagãos de Canaã, repartindo a terra por sorteio! Se tolerarem a idolatria ao lado de casa, ela se tornará espinho nos olhos e aguilhão nos lados."
+          }
+        ],
+        "verse": {
+          "id": "nm-33-50-56",
+          "ref": "Números 33.50–56",
+          "book": "nm",
+          "chapter": 33,
+          "fromVerse": 50,
+          "toVerse": 56,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.33.NVI"
+        },
+        "contextNote": "Esse alerta antecipa exatamente o drama que se verá no livro de Juízes (Jz 2.3).",
+        "comments": []
       }
     ]
   },

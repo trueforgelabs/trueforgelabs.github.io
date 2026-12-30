@@ -59,12 +59,12 @@
     "ex_07": [
       {
         "id": "post-ex07-cajado-magos",
-        "type": "image",
+        "type": "carousel",
         "characterId": "arao",
         "time": "Corte do Egito · 80 e 83 anos",
         "ref": "Êx 7.1–13 · ONBV",
         "badge": "Êxodo 7 · Parte 1/2 · Duelo de sinais",
-        "image": "assets/media/ex_07/ex07_cajado_serpentes_post.jpg",
+        "image": null,
         "mediaHint": "Piso de mármore pintado da corte do Faraó: Moisés e Arão enfrentando os sábios e magos egípcios enquanto a serpente do cajado de Arão engole as demais.",
         "featuredCharacters": [
           "moises",
@@ -115,16 +115,35 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.7.NVI"
         },
         "contextNote": "As dez pragas não são meros fenômenos naturais aleatórios — Êxodo 12.12 explica que cada uma delas é um juízo direto contra os falsos deuses adorados pelo Egito!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_07/ex07_envio_palacio_frame.jpg",
+            "label": "1/2 · Moisés e Arão, aos 80 e 83 anos, entram na corte de Faraó (Êx 7.1–7)",
+            "featuredCharacters": [
+              "moises",
+              "arao"
+            ]
+          },
+          {
+            "image": "assets/media/ex_07/ex07_cajado_serpentes_post.jpg",
+            "label": "2/2 · O cajado de Arão devora as serpentes dos magos egípcios (Êx 7.8–13)",
+            "featuredCharacters": [
+              "moises",
+              "arao",
+              "farao_exodo"
+            ]
+          }
+        ]
       },
       {
         "id": "post-ex07-primeira-praga-sangue",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Margens do Nilo · 1ª Praga",
         "ref": "Êx 7.14–25 · ONBV",
         "badge": "Êxodo 7 · Parte 2/2 · 1ª Praga · Sangue",
-        "image": "assets/media/ex_07/ex07_nilo_sangue_post.jpg",
+        "image": null,
         "mediaHint": "Cena épica nas margens do Nilo ao amanhecer: Arão erguendo o cajado ao lado de Moisés diante do Faraó atônito enquanto as águas do grande rio e dos canais egípcios ficam inteiramente vermelhas de sangue.",
         "featuredCharacters": [
           "moises",
@@ -175,7 +194,22 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.7.NVI"
         },
         "contextNote": "Repare na justiça poética da primeira praga: em Êxodo 1.22, o Faraó mandou lançar os bebês hebreus no Nilo — agora Deus transforma o próprio Nilo em sangue diante dos olhos do rei!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_07/ex07_nilo_sangue_post.jpg",
+            "label": "1/2 · O cajado fere o Nilo e todas as águas tornam-se sangue (Êx 7.14–21)",
+            "featuredCharacters": [
+              "moises",
+              "arao",
+              "farao_exodo"
+            ]
+          },
+          {
+            "image": "assets/media/ex_07/ex07_pocos_nilo_frame.jpg",
+            "label": "2/2 · Egípcios cavam desesperados ao redor do rio em busca de água (Êx 7.22–25)"
+          }
+        ]
       }
     ]
   },

@@ -55,23 +55,22 @@
   "postsByEra": {
     "js_02": [
       {
-        "id": "post-js02-raabe-cordao",
+        "id": "post-js02-espias-linho",
         "type": "image",
         "characterId": "raabe",
-        "time": "Muralhas de Jericó · Noite",
-        "ref": "Js 2.1–24 · ONBV",
-        "badge": "Josué 2 · Espias em Jericó · Cordão Escarlate",
-        "image": "assets/media/js_02/js02_raabe_cordao_post.jpg",
-        "mediaHint": "Raabe no terraço de sua casa embutida na muralha de Jericó à noite, ajudando dois espias israelitas a descerem por uma corda vermelha escarlate sob o luar.",
+        "time": "Terraço na Muralha · Jericó",
+        "ref": "Js 2.1–7 · ONBV",
+        "badge": "Josué 2 · Parte 1/3 · Escondidos Sob o Linho",
+        "image": "assets/media/js_02/js02_linho_terraco_post.jpg",
+        "mediaHint": "No terraço da casa de Raabe sobre a muralha de Jericó, ela esconde os dois espias israelitas sob feixes de linho enquanto soldados do rei batem à porta abaixo.",
         "featuredCharacters": [
-          "raabe",
-          "josue"
+          "raabe"
         ],
-        "likes": 854,
+        "likes": 865,
         "captionParts": [
           {
             "type": "text",
-            "value": "Os soldados do rei bateram à minha porta procurando os dois homens enviados por "
+            "value": "Dois homens de Israel entraram em Jericó enviados em segredo por "
           },
           {
             "type": "mention",
@@ -80,24 +79,96 @@
           },
           {
             "type": "text",
-            "value": ", mas eu os escondi no terraço e os ajudei a escapar pela muralha. Antes de partirem, fizeram juramento comigo: vou amarrar este "
+            "value": ". Quando os guardas do rei vieram procurá-los à minha porta, escondi os dois debaixo dos feixes de linho secando no meu terraço e despistei os perseguidores rumo aos vaus do Jordão!"
+          }
+        ],
+        "verse": {
+          "id": "js-02-1-7",
+          "ref": "Josué 2.1–7",
+          "book": "js",
+          "chapter": 2,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.2.NVI"
+        },
+        "contextNote": "Raabe arrisca a própria vida por já reconhecer a soberania do Deus de Israel antes mesmo de ver qualquer milagre em Jericó.",
+        "comments": []
+      },
+      {
+        "id": "post-js02-raabe-cordao",
+        "type": "image",
+        "characterId": "raabe",
+        "time": "Casa de Raabe · Noite em Jericó",
+        "ref": "Js 2.8–16 · ONBV",
+        "badge": "Josué 2 · Parte 2/3 · O Deus dos Céus e da Terra",
+        "image": "assets/media/js_02/js02_raabe_cordao_post.jpg",
+        "mediaHint": "À noite no terraço, Raabe confessa sua fé no Senhor aos dois espias e os ajuda a descer pela janela da muralha com uma corda.",
+        "featuredCharacters": [
+          "raabe"
+        ],
+        "likes": 948,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Subi ao terraço antes de dormirem e confessei: sabemos que o Senhor entregou esta terra a vocês! Ouvimos como Ele secou o mar Vermelho — o Senhor seu Deus é Deus em cima nos céus e embaixo na terra! Pedi que poupassem minha família e os desci pela janela da muralha por uma corda."
+          }
+        ],
+        "verse": {
+          "id": "js-02-8-16",
+          "ref": "Josué 2.8–16",
+          "book": "js",
+          "chapter": 2,
+          "fromVerse": 8,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.2.NVI"
+        },
+        "contextNote": "A confissão de fé de Raabe (Js 2.11) ecoa quase palavra por palavra Dt 4.39 e entra na linhagem messiânica (Mt 1.5).",
+        "comments": []
+      },
+      {
+        "id": "post-js02-cordao-janela",
+        "type": "image",
+        "characterId": "raabe",
+        "time": "Janela da Muralha · Jericó",
+        "ref": "Js 2.17–24 · ONBV",
+        "badge": "Josué 2 · Parte 3/3 · O Cordão Escarlate na Janela",
+        "image": "assets/media/js_02/js02_cordao_janela_familia_post.jpg",
+        "mediaHint": "Pela manhã, Raabe amarra o vibrante cordão vermelho escarlate na janela de sua casa na muralha enquanto os dois espias retornam a Josué com relato de fé.",
+        "featuredCharacters": [
+          "raabe",
+          "josue"
+        ],
+        "likes": 912,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os espias juraram proteger cada pessoa reunida dentro da minha casa, contanto que eu deixasse amarrado à janela este "
           },
           {
             "type": "term",
             "key": "cordaoEscarlate",
-            "value": "cordão vermelho na janela"
+            "value": "cordão vermelho escarlate"
           },
           {
             "type": "text",
-            "value": " e reunir meu pai, minha mãe e meus irmãos aqui dentro!"
+            "value": ". Amarrei-o na mesma hora! Eles se esconderam três dias nos montes e voltaram a "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " certos da vitória."
           }
         ],
         "verse": {
-          "id": "js-02-1-24",
-          "ref": "Josué 2.1–24",
+          "id": "js-02-17-24",
+          "ref": "Josué 2.17–24",
           "book": "js",
           "chapter": 2,
-          "fromVerse": 1,
+          "fromVerse": 17,
           "toVerse": 24,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.2.NVI"
         },

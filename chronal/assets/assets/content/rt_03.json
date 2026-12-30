@@ -41,33 +41,33 @@
   "postsByEra": {
     "rt_03": [
       {
-        "id": "post-rt03-eira-noite",
+        "id": "post-rt03-conselho-noemi",
         "type": "image",
-        "characterId": "rute",
-        "time": "Eira de Belém · Meia-Noite",
-        "ref": "Rt 3.1–18 · ONBV",
-        "badge": "Rute 3 · Na Eira · Estenda a Sua Capa",
-        "image": "assets/media/rt_03/rt03_eira_noite_post.jpg",
-        "mediaHint": "Eira iluminada pela lua em Belém, com montes de grãos de cevada; Boaz desperta surpreso e Rute, ajoelhada aos seus pés, segura a ponta da capa dele.",
+        "characterId": "noemi",
+        "time": "Casa em Belém · Fim de Tarde",
+        "ref": "Rt 3.1–5 · ONBV",
+        "badge": "Rute 3 · Parte 1/3 · O Plano de Noemi",
+        "image": "assets/media/rt_03/rt03_conselho_noemi_post.jpg",
+        "mediaHint": "No interior acolhedor da casa de pedra em Belém iluminado por uma lamparina ao anoitecer, a sábia Noemi ajeita um belo xale limpo nos ombros da atenta Rute explicando-lhe o plano corajoso para ir à eira de Boaz.",
         "featuredCharacters": [
+          "noemi",
           "rute",
-          "boaz",
-          "noemi"
+          "boaz"
         ],
-        "likes": 811,
+        "likes": 812,
         "captionParts": [
           {
             "type": "text",
-            "value": "À meia-noite ele acordou assustado: quem é você? Respondi: sou Rute, sua serva. Estenda a sua capa sobre mim, porque o senhor é o meu "
+            "value": "Precisava buscar um lar seguro para minha filha "
           },
           {
-            "type": "term",
-            "key": "resgatador",
-            "value": "resgatador"
+            "type": "mention",
+            "characterId": "rute",
+            "value": "@rute.moabita"
           },
           {
             "type": "text",
-            "value": ". "
+            "value": "! Hoje à noite "
           },
           {
             "type": "mention",
@@ -76,25 +76,66 @@
           },
           {
             "type": "text",
-            "value": " prometeu resolver tudo e me mandou de volta para "
-          },
-          {
-            "type": "mention",
-            "characterId": "noemi",
-            "value": "@noemi.belem"
-          },
-          {
-            "type": "text",
-            "value": " com a capa cheia de cevada — para eu não voltar de mãos vazias."
+            "value": " vai separar a cevada na eira. Disse a ela: lave-se, perfume-se, vista sua melhor roupa e desça à eira sem ser vista. Quando ele se deitar, descubra-lhe os pés e deite-se ali — ele mesmo dirá o que fazer! Ela respondeu com inteira confiança: farei tudo o que a senhora disser."
           }
         ],
         "verse": {
-          "id": "rt-03-1-18",
-          "ref": "Rute 3.1–18",
+          "id": "rt-03-1-5",
+          "ref": "Rute 3.1–5",
           "book": "rt",
           "chapter": 3,
           "fromVerse": 1,
-          "toVerse": 18,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.3.NVI"
+        },
+        "contextNote": "A iniciativa de Noemi busca exercer o direito legal do resgatador (goel) para proteger o futuro de Rute e preservar o nome da família.",
+        "comments": []
+      },
+      {
+        "id": "post-rt03-eira-noite",
+        "type": "image",
+        "characterId": "rute",
+        "time": "Eira de Boaz · Meia-Noite",
+        "ref": "Rt 3.6–13 · ONBV",
+        "badge": "Rute 3 · Parte 2/3 · Estenda a Sua Capa Sobre Mim",
+        "image": "assets/media/rt_03/rt03_eira_noite_post.jpg",
+        "mediaHint": "Eira iluminada pela lua em Belém, com montes de grãos de cevada; Boaz desperta surpreso e Rute, ajoelhada aos seus pés, segura a ponta da capa dele.",
+        "featuredCharacters": [
+          "rute",
+          "boaz"
+        ],
+        "likes": 968,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No meio da noite, "
+          },
+          {
+            "type": "mention",
+            "characterId": "boaz",
+            "value": "@boaz.belem"
+          },
+          {
+            "type": "text",
+            "value": " acordou surpreso ao me encontrar aos seus pés junto ao monte de grãos! Respondi sem rodeios: sou sua serva Rute — estenda a sua capa sobre mim, porque o senhor é nosso "
+          },
+          {
+            "type": "term",
+            "key": "resgatador",
+            "value": "resgatador"
+          },
+          {
+            "type": "text",
+            "value": "! Ele me abençoou dizendo que toda a cidade sabe que sou mulher virtuosa e prometeu resolver tudo logo cedo com um parente ainda mais próximo."
+          }
+        ],
+        "verse": {
+          "id": "rt-03-6-13",
+          "ref": "Rute 3.6–13",
+          "book": "rt",
+          "chapter": 3,
+          "fromVerse": 6,
+          "toVerse": 13,
           "externalUrl": "https://www.bible.com/pt/bible/129/RUT.3.NVI"
         },
         "contextNote": "Boaz elogia Rute como 'mulher virtuosa' (Rt 3.11), a mesma expressão de Pv 31.10. Na ordem hebraica dos livros, Rute vem logo depois de Provérbios 31.",
@@ -110,6 +151,57 @@
             "text": "Espere, minha filha. Esse homem não vai descansar enquanto não resolver este caso ainda hoje."
           }
         ]
+      },
+      {
+        "id": "post-rt03-seis-medidas-cevada",
+        "type": "image",
+        "characterId": "rute",
+        "time": "Eira de Boaz → Belém · Madrugada",
+        "ref": "Rt 3.14–18 · ONBV",
+        "badge": "Rute 3 · Parte 3/3 · Seis Medidas de Cevada",
+        "image": "assets/media/rt_03/rt03_seis_medidas_cevada_post.jpg",
+        "mediaHint": "Antes de o sol nascer sob o céu rosado da madrugada na eira de cevada, o honrado Boaz despeja seis medidas fartas de grãos de cevada no xale estendido de Rute para que ela não volte de mãos vazias para Noemi.",
+        "featuredCharacters": [
+          "rute",
+          "boaz",
+          "noemi"
+        ],
+        "likes": 884,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Levantei-me antes de clarear o dia para proteger nossa honra. "
+          },
+          {
+            "type": "mention",
+            "characterId": "boaz",
+            "value": "@boaz.belem"
+          },
+          {
+            "type": "text",
+            "value": " pediu que eu segurasse meu manto e despejou seis medidas fartas de cevada sobre meus ombros: você não vai voltar de mãos vazias para sua sogra! Quando contei tudo a "
+          },
+          {
+            "type": "mention",
+            "characterId": "noemi",
+            "value": "@noemi.belem"
+          },
+          {
+            "type": "text",
+            "value": ", ela sorriu em paz: espere um pouco, minha filha — aquele homem não vai descansar enquanto não resolver tudo hoje mesmo!"
+          }
+        ],
+        "verse": {
+          "id": "rt-03-14-18",
+          "ref": "Rute 3.14–18",
+          "book": "rt",
+          "chapter": 3,
+          "fromVerse": 14,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.3.NVI"
+        },
+        "contextNote": "As seis medidas de cevada respondem diretamente ao lamento de Noemi em Rt 1.21 ('voltei de mãos vazias').",
+        "comments": []
       }
     ]
   },

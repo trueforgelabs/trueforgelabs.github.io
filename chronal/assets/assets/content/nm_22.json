@@ -94,19 +94,19 @@
   "postsByEra": {
     "nm_22": [
       {
-        "id": "post-nm22-balaque-balaao-jumenta",
+        "id": "post-nm22-mensageiros-balaque",
         "type": "image",
         "characterId": "balaao",
-        "time": "De Petor às Fronteiras de Moabe",
-        "ref": "Nm 22.1–41 · ONBV",
-        "badge": "Números 22 · Capítulo completo · O vidente cego",
-        "image": "assets/media/nm_22/nm22_anjo_jumenta_post.jpg",
-        "mediaHint": "Cena inesquecível entre os muros das vinhas: o Anjo do Senhor envolto em luz dourada com espada erguida diante da jumenta e de Balaão prostrado em pavor.",
+        "time": "Petor · Junto ao Eufrates",
+        "ref": "Nm 22.1–20 · ONBV",
+        "badge": "Números 22 · Parte 1/3 · Os Enviados do Rei Balaque",
+        "image": "assets/media/nm_22/nm22_mensageiros_balaque_post.jpg",
+        "mediaHint": "Na casa do adivinho Balaão em Petor, nobres embaixadores de Moabe e Midiã chegam com presentes valiosos oferecendo prata e ouro em nome do rei Balaque para amaldiçoar Israel.",
         "featuredCharacters": [
           "balaao",
           "balaque"
         ],
-        "likes": 916,
+        "likes": 795,
         "captionParts": [
           {
             "type": "text",
@@ -119,24 +119,92 @@
           },
           {
             "type": "text",
-            "value": " enviou príncipes com grandes promessas de prata e ouro para que eu amaldiçoasse Israel. Deus já havia me avisado claramente: “Não amaldiçoe esse povo, porque é abençoado!” Mesmo assim, tentado pela honra, selei minha jumenta e parti — até que, num corredor estreito entre vinhas, "
+            "value": " de Moabe entrou em pânico ao ver o imenso acampamento de Israel nas planícies e enviou príncipes até minha casa com recompensas ricas para que eu os amaldiçoasse! Deus me proibiu de amaldiçoar um povo abençoado — mas quando vieram príncipes ainda mais honrados, insisti em perguntar outra vez..."
+          }
+        ],
+        "verse": {
+          "id": "nm-22-1-20",
+          "ref": "Números 22.1–20",
+          "book": "nm",
+          "chapter": 22,
+          "fromVerse": 1,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.22.NVI"
+        },
+        "contextNote": "A hesitação de Balaão diante da segunda comitiva revela sua cobiça por honra e riquezas (2 Pe 2.15).",
+        "comments": []
+      },
+      {
+        "id": "post-nm22-anjo-jumenta",
+        "type": "image",
+        "characterId": "balaao",
+        "time": "Caminho Estreito Entre Vinhas · Moabe",
+        "ref": "Nm 22.21–35 · ONBV",
+        "badge": "Números 22 · Parte 2/3 · A Jumenta Viu o Anjo!",
+        "image": "assets/media/nm_22/nm22_anjo_jumenta_post.jpg",
+        "mediaHint": "Num caminho murado entre vinhedos, a jumenta de Balaão para assustada e fala ao vidente cego enquanto o Anjo do Senhor de espada brilhante bloqueia a passagem diante deles.",
+        "featuredCharacters": [
+          "balaao"
+        ],
+        "likes": 998,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Três vezes minha fiel jumenta desviou e se deitou no caminho estreito — e eu, furioso, bati nela! Então o Senhor abriu a boca do animal e a "
           },
           {
             "type": "term",
             "key": "jumentaFalou",
-            "value": "minha própria jumenta abriu a boca e falou comigo"
+            "value": "jumenta falou"
           },
           {
             "type": "text",
-            "value": "! Só então vi o Anjo do Senhor com a espada na mão e ouvi o aviso: “Você só falará o que eu mandar!”"
+            "value": " comigo! Só quando meus olhos se abriram vi o Anjo do Senhor com a espada desembainhada bem na minha frente: a jumenta salvou a minha vida!"
           }
         ],
         "verse": {
-          "id": "nm-22-1-41",
-          "ref": "Números 22.1–41",
+          "id": "nm-22-21-35",
+          "ref": "Números 22.21–35",
           "book": "nm",
           "chapter": 22,
-          "fromVerse": 1,
+          "fromVerse": 21,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.22.NVI"
+        },
+        "contextNote": "A ironia é brilhante: o famoso 'vidente' que se gabava de ver visões não enxergava o Anjo que sua própria jumenta via!",
+        "comments": []
+      },
+      {
+        "id": "post-nm22-encontro-balaque",
+        "type": "image",
+        "characterId": "balaao",
+        "time": "Fronteira do Arnom · Moabe",
+        "ref": "Nm 22.36–41 · ONBV",
+        "badge": "Números 22 · Parte 3/3 · Só Posso Falar o Que Deus Puser na Boca",
+        "image": "assets/media/nm_22/nm22_encontro_balaque_post.jpg",
+        "mediaHint": "No alto da fronteira de Moabe diante das tendas de Israel ao longe no vale, o rei Balaque recebe ansioso o recém-chegado Balaão e o leva até os altos de Baal.",
+        "featuredCharacters": [
+          "balaao",
+          "balaque"
+        ],
+        "likes": 812,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "balaque",
+            "value": "@balaque.moabe"
+          },
+          {
+            "type": "text",
+            "value": " veio me encontrar na fronteira do Arnom perguntando por que demorei tanto. Avisei-o logo de início: cheguei até você, mas não tenho poder nenhum — só posso pronunciar exatamente a palavra que Deus colocar na minha boca! De manhã, ele me levou ao alto para ver Israel no vale."
+          }
+        ],
+        "verse": {
+          "id": "nm-22-36-41",
+          "ref": "Números 22.36–41",
+          "book": "nm",
+          "chapter": 22,
+          "fromVerse": 36,
           "toVerse": 41,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.22.NVI"
         },

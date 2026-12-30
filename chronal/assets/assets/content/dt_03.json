@@ -20,7 +20,6 @@
       "avatars": [
         "moises",
         "josue",
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -42,33 +41,23 @@
   "postsByEra": {
     "dt_03": [
       {
-        "id": "post-dt03-ogue-pisga",
+        "id": "post-dt03-vitoria-ogue",
         "type": "image",
         "characterId": "moises",
-        "time": "Campinas de Moabe · Diante de Bete-Peor",
-        "ref": "Dt 3.1–29 · ONBV",
-        "badge": "Deuteronômio 3 · Basã & A Súplica de Moisés",
-        "image": "assets/media/dt_03/dt03_suplica_pisga_post.jpg",
-        "mediaHint": "Moisés colocando as mãos firmes sobre os ombros de Josué enquanto ambos olham do cume de uma encosta em direção ao vale verdejante do Jordão e às montanhas de Canaã.",
+        "time": "Edrei e Basã · Sessenta Cidades",
+        "ref": "Dt 3.1–22 · ONBV",
+        "badge": "Deuteronômio 3 · Parte 1/2 · Vitória Sobre Ogue de Basã",
+        "image": "assets/media/dt_03/dt03_vitoria_ogue_basa_post.jpg",
+        "mediaHint": "Vitória sobre o gigante Ogue de Basã e suas sessenta cidades de muralhas altas, repartidas entre Rúben, Gade e meia tribo de Manassés.",
         "featuredCharacters": [
           "moises",
-          "josue",
-          "anciaos_israel"
+          "josue"
         ],
-        "likes": 914,
+        "likes": 845,
         "captionParts": [
           {
             "type": "text",
-            "value": "Depois de vencermos Ogue em Edrei e suas sessenta cidades fortificadas de Basã, e firmarmos com Rúben, Gade e meia tribo de Manassés o compromisso de lutarem ao lado dos seus irmãos até todos descansarem, eu abri o meu coração em oração para cruzar o Jordão. O Senhor me respondeu com firmeza e graça: "
-          },
-          {
-            "type": "term",
-            "key": "suplicaPisga",
-            "value": "sobe ao cume do Pisga e contempla com os teus olhos"
-          },
-          {
-            "type": "text",
-            "value": ". Então eu me volto para você, "
+            "value": "Vencemos também o temido Ogue, rei de Basã, e suas sessenta cidades muradas! Lembrei a "
           },
           {
             "type": "mention",
@@ -77,15 +66,65 @@
           },
           {
             "type": "text",
-            "value": ": seus olhos viram o que o Senhor fez aos dois reis amorreus; assim Ele fará com todos os reinos adiante. Não tenha medo!"
+            "value": ": os seus olhos viram o que o Senhor fez a esses dois reis — assim fará a todos os reinos além do Jordão, não tenha medo!"
           }
         ],
         "verse": {
-          "id": "dt-03-1-29",
-          "ref": "Deuteronômio 3.1–29",
+          "id": "dt-03-1-22",
+          "ref": "Deuteronômio 3.1–22",
           "book": "dt",
           "chapter": 3,
           "fromVerse": 1,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.3.NVI"
+        },
+        "contextNote": "A vitória sobre Ogue serve de encorajamento direto para Josué assumir a conquista de Canaã.",
+        "comments": []
+      },
+      {
+        "id": "post-dt03-ogue-pisga",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Cume do Pisga · Olhando Canaã",
+        "ref": "Dt 3.23–29 · ONBV",
+        "badge": "Deuteronômio 3 · Parte 2/2 · A Súplica no Alto do Pisga",
+        "image": "assets/media/dt_03/dt03_suplica_pisga_post.jpg",
+        "mediaHint": "O idoso Moisés suplica ao Senhor para atravessar o Jordão e recebe a permissão de contemplar toda a boa terra do alto do Pisga enquanto fortalece Josué.",
+        "featuredCharacters": [
+          "moises",
+          "josue"
+        ],
+        "likes": 935,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Naquela hora fiz minha "
+          },
+          {
+            "type": "term",
+            "key": "suplicaPisga",
+            "value": "súplica sincera"
+          },
+          {
+            "type": "text",
+            "value": ": ó Senhor, deixa-me passar e ver a boa terra além do Jordão! Mas o Senhor me respondeu com firmeza e ternura: basta! Suba ao alto do Pisga, contemple tudo com os seus olhos e fortaleça "
+          },
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": ", pois ele fará o povo herdar a terra!"
+          }
+        ],
+        "verse": {
+          "id": "dt-03-23-29",
+          "ref": "Deuteronômio 3.23–29",
+          "book": "dt",
+          "chapter": 3,
+          "fromVerse": 23,
           "toVerse": 29,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.3.NVI"
         },

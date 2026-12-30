@@ -19,8 +19,7 @@
       "description": "Registro solene das vitórias de Israel tanto a leste do Jordão, sob Moisés, quanto a oeste do Jordão, sob Josué, totalizando trinta e um reis derrotados em Canaã.",
       "avatars": [
         "criacao",
-        "josue",
-        "anciaos_israel"
+        "josue"
       ],
       "playable": true
     }
@@ -41,23 +40,63 @@
   "postsByEra": {
     "js_12": [
       {
+        "id": "post-js12-leste-jordao",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Leste do Jordão · Arnom ao Hermom",
+        "ref": "Js 12.1–6 · ONBV",
+        "badge": "Josué 12 · Parte 1/2 · Vitórias Sob Moisés a Leste",
+        "image": "assets/media/js_12/js12_leste_jordao_post.jpg",
+        "mediaHint": "Mapa panorâmico vivo das planícies de Basã e Gileade a leste do Jordão, relembrando as vitórias de Moisés sobre Seom e Ogue que abriram o caminho de Canaã.",
+        "featuredCharacters": [
+          "eleazar"
+        ],
+        "likes": 740,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O registro da conquista começa honrando o que Deus já fizera através de Moisés a leste do Jordão: as terras dos reis amorreus Seom de Hesbom e Ogue de Basã, entregues como herança a Rúben, Gade e metade de Manassés."
+          }
+        ],
+        "verse": {
+          "id": "js-12-1-6",
+          "ref": "Josué 12.1–6",
+          "book": "js",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.12.NVI"
+        },
+        "contextNote": "A continuidade entre Moisés (leste) e Josué (oeste) mostra que o verdadeiro conquistador é o próprio Senhor.",
+        "comments": []
+      },
+      {
         "id": "post-js12-balanco-conquista",
         "type": "image",
         "characterId": "criacao",
-        "time": "Canaã · Do Vale do Arnom ao Monte Hermom",
-        "ref": "Js 12.1–24 · ONBV",
-        "badge": "Josué 12 · Balanço da Conquista · 31 Reis",
+        "time": "Canaã · Trinta e Um Reinos",
+        "ref": "Js 12.7–24 · ONBV",
+        "badge": "Josué 12 · Parte 2/2 · Trinta e Um Reis Vencidos",
         "image": "assets/media/js_12/js12_balanco_conquista_post.jpg",
         "mediaHint": "Panorama épico das colinas, vales e planícies de Canaã iluminados pelo sol dourado, do rio Jordão ao Mediterrâneo, simbolizando a terra prometida conquistada.",
         "featuredCharacters": [
           "josue",
-          "anciaos_israel"
+          "eleazar"
         ],
-        "likes": 1024,
+        "likes": 795,
         "captionParts": [
           {
             "type": "text",
-            "value": "A leste do Jordão sob Moisés e a oeste sob "
+            "value": "A oeste do Jordão, de Jericó e Ai até Jerusalém, Hebrom, Laquis, Megido e Hazor, o registro enumera os "
+          },
+          {
+            "type": "term",
+            "key": "trintaEUmReis",
+            "value": "trinta e um reis"
+          },
+          {
+            "type": "text",
+            "value": " vencidos sob a liderança de "
           },
           {
             "type": "mention",
@@ -66,33 +105,24 @@
           },
           {
             "type": "text",
-            "value": ", a conquista se completa: foram "
-          },
-          {
-            "type": "term",
-            "key": "trintaEUmReis",
-            "value": "trinta e um reis ao todo"
-          },
-          {
-            "type": "text",
-            "value": " derrotados em Canaã, abrindo caminho para que cada tribo receba sua herança prometida."
+            "value": " — memória fiel de cada promessa cumprida."
           }
         ],
         "verse": {
-          "id": "js-12-1-24",
-          "ref": "Josué 12.1–24",
+          "id": "js-12-7-24",
+          "ref": "Josué 12.7–24",
           "book": "js",
           "chapter": 12,
-          "fromVerse": 1,
+          "fromVerse": 7,
           "toVerse": 24,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.12.NVI"
         },
         "contextNote": "O inventário de Josué 12 encerra a primeira metade do livro (conquista, Js 1–12) e prepara a segunda metade (distribuição da terra, Js 13–24).",
         "comments": [
           {
-            "characterId": "anciaos_israel",
-            "role": "Líderes das tribos",
-            "text": "Olhar para toda essa terra hoje nos faz lembrar daquela promessa antiga feita a Abraão. Agora é hora de repartir a herança com justiça!",
+            "characterId": "eleazar",
+            "role": "Sumo Sacerdote",
+            "text": "Olhar para toda essa terra hoje me faz lembrar da antiga promessa feita a Abraão. Agora é hora de repartir a herança com justiça!",
             "replies": []
           }
         ]

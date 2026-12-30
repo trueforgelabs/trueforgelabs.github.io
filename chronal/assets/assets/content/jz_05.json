@@ -42,23 +42,22 @@
     "jz_05": [
       {
         "id": "post-jz05-cantico-debora",
-        "type": "image",
+        "type": "carousel",
         "characterId": "debora",
-        "time": "Montanhas de Efraim · Dia da Vitória",
-        "ref": "Jz 5.1–32 · ONBV",
-        "badge": "Juízes 5 · Cântico de Vitória · Mãe em Israel",
-        "image": "assets/media/jz_05/jz05_cantico_debora_post.jpg",
-        "mediaHint": "Débora e Baraque cantando de braços erguidos diante do povo reunido, com o rio Quisom brilhando no vale e um céu estrelado rasgado pela aurora.",
+        "time": "Vale de Jezreel · Cântico de Vitória",
+        "ref": "Jz 5.1–18 · ONBV",
+        "badge": "Juízes 5 · Parte 1/2 · Bendizei ao Senhor",
+        "image": null,
+        "mediaHint": "Débora e Baraque entoando o cântico de celebração sobre o vale de Jezreel.",
         "featuredCharacters": [
           "debora",
-          "baraque",
-          "jael"
+          "baraque"
         ],
-        "likes": 885,
+        "likes": 884,
         "captionParts": [
           {
             "type": "text",
-            "value": "Cantei com "
+            "value": "Eu e "
           },
           {
             "type": "mention",
@@ -67,16 +66,72 @@
           },
           {
             "type": "text",
-            "value": " diante de todo o povo! Zebulom e Naftali arriscaram a vida, Rúben ficou discutindo junto aos rebanhos. Até "
+            "value": " cantamos diante de todo Israel: bendito seja o Senhor porque os líderes tomaram a frente e o povo se apresentou voluntariamente! Enquanto algumas tribos hesitaram longe da batalha, Zebulom e Naftali arriscaram a própria vida nas alturas do campo!"
+          }
+        ],
+        "verse": {
+          "id": "jz-05-1-18",
+          "ref": "Juízes 5.1–18",
+          "book": "jz",
+          "chapter": 5,
+          "fromVerse": 1,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.5.NVI"
+        },
+        "contextNote": "O Cântico de Débora é um dos poemas hebraicos mais antigos da Bíblia, celebrando a entrega voluntária das tribos que atenderam ao chamado.",
+        "comments": [
+          {
+            "characterId": "baraque",
+            "role": "Comandante de Israel",
+            "text": "Que este cântico ecoe nos poços onde as moças tiram água! Que todos contem os atos justos do Senhor!"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/jz_05/jz05_cantico_debora_post.jpg",
+            "label": "1/2 · Débora e Baraque entoam o cântico de celebração (Jz 5.1–9)",
+            "featuredCharacters": [
+              "debora",
+              "baraque"
+            ]
+          },
+          {
+            "image": "assets/media/jz_05/jz05_tribos_convocadas_frame.jpg",
+            "label": "2/2 · Louvor às tribos corajosas e censura às que ficaram paradas (Jz 5.10–18)",
+            "featuredCharacters": [
+              "debora"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-jz05-estrelas-quisom",
+        "type": "carousel",
+        "characterId": "debora",
+        "time": "Torrente de Quisom · Triunfo",
+        "ref": "Jz 5.19–32 · ONBV",
+        "badge": "Juízes 5 · Parte 2/2 · Dos céus pelejaram as estrelas",
+        "image": null,
+        "mediaHint": "Céu estrelado e nuvens de tempestade iluminando o rio Quisom transbordante enquanto Israel celebra a paz de quarenta anos.",
+        "featuredCharacters": [
+          "debora",
+          "jael",
+          "baraque"
+        ],
+        "likes": 860,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Os reis de Canaã vieram confiados em força e não levaram prata alguma! Dos céus "
           },
           {
             "type": "term",
             "key": "estrelasLutaram",
-            "value": "as estrelas lutaram contra Sísera"
+            "value": "as estrelas lutaram"
           },
           {
             "type": "text",
-            "value": " — e bendita seja "
+            "value": ", a antiga torrente de Quisom os arrastou, e bendita entre as mulheres seja "
           },
           {
             "type": "mention",
@@ -85,25 +140,20 @@
           },
           {
             "type": "text",
-            "value": " entre as mulheres que vivem em tendas!"
+            "value": "! Que os que amam o Senhor brilhem como o sol quando se levanta em sua força — e a terra descansou quarenta anos!"
           }
         ],
         "verse": {
-          "id": "jz-05-1-32",
-          "ref": "Juízes 5.1–32",
+          "id": "jz-05-19-32",
+          "ref": "Juízes 5.19–32",
           "book": "jz",
           "chapter": 5,
-          "fromVerse": 1,
+          "fromVerse": 19,
           "toVerse": 32,
           "externalUrl": "https://www.bible.com/pt/bible/129/JDG.5.NVI"
         },
-        "contextNote": "Jz 5 elogia as tribos que lutaram (Efraim, Benjamim, Maquir, Zebulom, Issacar, Naftali) e repreende as que se omitiram (Rúben, Gileade, Dã, Aser).",
+        "contextNote": "O contraste poético final entre a esperança frustrada no palácio inimigo e a luz do sol nascente encerra a saga de Débora com quarenta anos de paz.",
         "comments": [
-          {
-            "characterId": "baraque",
-            "role": "Comandante de Israel",
-            "text": "Que este cântico ecoe nos poços onde as moças tiram água! Que todos contem os atos justos do Senhor!"
-          },
           {
             "characterId": "jael",
             "role": "Mulher de Héber, o queneu",
@@ -115,6 +165,19 @@
                 "text": "E isso bastou nas mãos do Senhor, Jael!"
               }
             ]
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/jz_05/jz05_estrelas_quisom_post.jpg",
+            "label": "1/2 · As estrelas e a enxurrada do ribeiro de Quisom varrem os carros (Jz 5.19–23)",
+            "featuredCharacters": [
+              "debora"
+            ]
+          },
+          {
+            "image": "assets/media/jz_05/jz05_mae_sisera_janela_frame.jpg",
+            "label": "2/2 · A mãe de Sísera olha em vão pela janela: paz por quarenta anos (Jz 5.24–32)"
           }
         ]
       }

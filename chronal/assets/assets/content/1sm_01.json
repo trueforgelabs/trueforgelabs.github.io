@@ -37,7 +37,8 @@
       "lifecycle": "present",
       "era": "1sm_01",
       "bio": "Sacerdote e juiz em Siló. Pensei que Ana estivesse embriagada, mas a abençoei; criei o menino Samuel no santuário e ouvi dele o juízo sobre a minha casa, porque não corrigi meus filhos.",
-      "lineage": "Sacerdote de Siló · Descendente de Arão"
+      "lineage": "Sacerdote de Siló · Descendente de Arão",
+      "diedIn": "1sm_04"
     },
     "samuel": {
       "id": "samuel",
@@ -50,7 +51,12 @@
       "lifecycle": "present",
       "era": "1sm_01",
       "bio": "Filho de Elcana e Ana, consagrado ao Senhor desde menino em Siló. Ouvi a voz de Deus de noite no santuário, julguei Israel de Ramá e ungi os dois primeiros reis: Saul e Davi.",
-      "lineage": "Filho de Elcana e Ana · Profeta e juiz de Israel"
+      "lineage": "Filho de Elcana e Ana · Profeta e juiz de Israel",
+      "avatarsFrom": {
+        "1sm_07": "assets/characters/samuel/avatar_40.jpg",
+        "1sm_08": "assets/characters/samuel/avatar_70.jpg"
+      },
+      "diedIn": "1sm_25"
     }
   },
   "terms": {
@@ -96,23 +102,32 @@
     "1sm_01": [
       {
         "id": "post-1sm01-oracao-ana",
-        "type": "image",
+        "type": "carousel",
         "characterId": "ana",
         "time": "Santuário de Siló",
-        "ref": "1 Sm 1.1–28 · ONBV",
-        "badge": "1 Samuel 1 · Siló · Voto e Resposta",
-        "image": "assets/media/1sm_01/1sm01_oracao_ana_post.jpg",
+        "ref": "1 Sm 1.1–18 · ONBV",
+        "badge": "1 Samuel 1 · Parte 1/2 · A Oração Silenciosa",
+        "image": null,
         "mediaHint": "Ana ajoelhada à porta do santuário de Siló, com os lábios se movendo em oração silenciosa, enquanto o idoso Eli observa sentado ao lado do batente.",
         "featuredCharacters": [
           "ana",
-          "eli",
-          "samuel"
+          "elcana",
+          "eli"
         ],
         "likes": 737,
         "captionParts": [
           {
             "type": "text",
-            "value": "Fiz um "
+            "value": "Subi a Siló com "
+          },
+          {
+            "type": "mention",
+            "characterId": "elcana",
+            "value": "@elcana.efraim"
+          },
+          {
+            "type": "text",
+            "value": " e derramei minha angústia diante do Senhor sem soltar voz. Fiz um "
           },
           {
             "type": "term",
@@ -121,7 +136,7 @@
           },
           {
             "type": "text",
-            "value": ": se o Senhor me desse um filho, eu o devolveria a Ele por toda a vida. "
+            "value": ": se Ele me desse um filho, eu o entregaria a Ele por toda a vida. "
           },
           {
             "type": "mention",
@@ -130,28 +145,19 @@
           },
           {
             "type": "text",
-            "value": " me abençoou, e hoje voltei a Siló com "
-          },
-          {
-            "type": "mention",
-            "characterId": "samuel",
-            "value": "@samuel.profeta"
-          },
-          {
-            "type": "text",
-            "value": " pela mão. Pedi ao Senhor este menino, e Ele me ouviu!"
+            "value": " achou que eu estava embriagada, mas me abençoou — e saí dali em paz."
           }
         ],
         "verse": {
-          "id": "1sm-01-1-28",
-          "ref": "1 Samuel 1.1–28",
+          "id": "1sm-01-1-18",
+          "ref": "1 Samuel 1.1–18",
           "book": "1sm",
           "chapter": 1,
           "fromVerse": 1,
-          "toVerse": 28,
+          "toVerse": 18,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.1.NVI"
         },
-        "contextNote": "1 Samuel começa como Juízes e Rute terminam: uma família comum em tempo de crise espiritual, por meio da qual Deus prepara um líder para Israel.",
+        "contextNote": "A oração silenciosa de Ana surpreendeu Eli porque, na Antiguidade, orar em voz audível era o costume comum.",
         "comments": [
           {
             "characterId": "elcana",
@@ -169,6 +175,105 @@
             "characterId": "eli",
             "role": "Sacerdote de Siló",
             "text": "Vá em paz, e que o Deus de Israel lhe conceda o que você pediu."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_01/1sm01_penina_ana_frame.jpg",
+            "label": "1/2 · Dor de Ana em Siló diante das provocações de Penina (1 Sm 1.1–8)",
+            "featuredCharacters": [
+              "ana",
+              "elcana"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_01/1sm01_oracao_ana_post.jpg",
+            "label": "2/2 · Oração silenciosa de Ana no santuário e bênção de Eli (1 Sm 1.9–18)",
+            "featuredCharacters": [
+              "ana",
+              "eli"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm01-entrega-samuel",
+        "type": "carousel",
+        "characterId": "ana",
+        "time": "De Ramá a Siló",
+        "ref": "1 Sm 1.19–28 · ONBV",
+        "badge": "1 Samuel 1 · Parte 2/2 · Pedido ao Senhor",
+        "image": null,
+        "mediaHint": "Ana e Elcana chegando ao santuário de Siló levando o pequeno Samuel pela mão, com um novilho e oferendas, para entregá-lo ao idoso sacerdote Eli.",
+        "featuredCharacters": [
+          "ana",
+          "elcana",
+          "samuel",
+          "eli"
+        ],
+        "likes": 812,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor se lembrou de mim, e nasceu "
+          },
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": "! Assim que o desmamei, subi com "
+          },
+          {
+            "type": "mention",
+            "characterId": "elcana",
+            "value": "@elcana.efraim"
+          },
+          {
+            "type": "text",
+            "value": " até Siló e o coloquei diante de "
+          },
+          {
+            "type": "mention",
+            "characterId": "eli",
+            "value": "@eli.silo"
+          },
+          {
+            "type": "text",
+            "value": ". Pedi ao Senhor este menino, Ele me ouviu — e agora eu o devolvo ao Senhor para sempre."
+          }
+        ],
+        "verse": {
+          "id": "1sm-01-19-28",
+          "ref": "1 Samuel 1.19–28",
+          "book": "1sm",
+          "chapter": 1,
+          "fromVerse": 19,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.1.NVI"
+        },
+        "contextNote": "1 Samuel começa como Juízes e Rute terminam: uma família comum em tempo de crise espiritual, por meio da qual Deus prepara um líder para Israel.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_01/1sm01_nascimento_samuel_frame.jpg",
+            "label": "1/2 · Nascimento do pequeno Samuel em Ramá: pedido ao Senhor (1 Sm 1.19–23)",
+            "featuredCharacters": [
+              "ana",
+              "elcana",
+              "samuel"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_01/1sm01_entrega_samuel_post.jpg",
+            "label": "2/2 · Ana cumpre seu voto entregando o menino Samuel em Siló (1 Sm 1.24–28)",
+            "featuredCharacters": [
+              "ana",
+              "samuel",
+              "eli"
+            ]
           }
         ]
       }

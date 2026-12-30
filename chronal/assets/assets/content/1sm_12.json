@@ -19,8 +19,7 @@
       "description": "Samuel presta contas de sua liderança: não tomou boi nem jumento de ninguém. Relembra a história de Israel, pede um sinal, e o Senhor manda trovões e chuva na colheita do trigo. O povo reconhece o pecado de pedir um rei; Samuel promete não deixar de orar por eles.",
       "avatars": [
         "samuel",
-        "saul",
-        "anciaos_israel"
+        "saul"
       ],
       "playable": true
     }
@@ -41,50 +40,122 @@
   "postsByEra": {
     "1sm_12": [
       {
-        "id": "post-1sm12-despedida-samuel",
-        "type": "image",
+        "id": "post-1sm12-testemunho-samuel",
+        "type": "carousel",
         "characterId": "samuel",
-        "time": "Gilgal · Tempo da Colheita do Trigo",
-        "ref": "1 Sm 12.1–25 · ONBV",
-        "badge": "1 Samuel 12 · Gilgal · Prestação de Contas",
-        "image": "assets/media/1sm_12/1sm12_despedida_samuel_post.jpg",
-        "mediaHint": "Samuel idoso de braços abertos diante do povo em Gilgal, enquanto nuvens de tempestade e raios irrompem sobre os campos de trigo maduro.",
+        "time": "Assembleia de Gilgal",
+        "ref": "1 Sm 12.1–15 · ONBV",
+        "badge": "1 Samuel 12 · Parte 1/2 · Mãos Limpas Diante do Povo",
+        "image": null,
+        "mediaHint": "O idoso Samuel de cabelos brancos de pé diante de Israel e do rei Saul em Gilgal, apresentando sua trajetória íntegra como juiz.",
         "featuredCharacters": [
           "samuel",
-          "anciaos_israel",
           "saul"
         ],
-        "likes": 1144,
+        "likes": 712,
         "captionParts": [
           {
             "type": "text",
-            "value": "Pedi ao Senhor, e Ele trovejou em plena colheita do trigo. O povo tremeu e me pediu: ore por nós! Respondi: "
+            "value": "Aqui estou diante de vocês e de "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": ", já velho e de cabelos brancos. De quem tomei um boi ou um jumento? A quem explorei ou aceitei suborno? Todo Israel testemunhou que servi com mãos limpas. Agora, se vocês e o rei temerem ao Senhor, tudo irá bem."
+          }
+        ],
+        "verse": {
+          "id": "1sm-12-1-15",
+          "ref": "1 Samuel 12.1–15",
+          "book": "1sm",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.12.NVI"
+        },
+        "contextNote": "Samuel encerra o período dos juízes prestando contas públicas de sua integridade e lembrando a fidelidade histórica de Deus.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1sm_12/1sm12_testemunho_samuel_post.jpg",
+            "label": "1/2 · Samuel de cabelos brancos apresenta sua vida íntegra ao povo (1 Sm 12.1–5)",
+            "featuredCharacters": [
+              "samuel"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_12/1sm12_lembranca_historia_frame.jpg",
+            "label": "2/2 · Samuel relembra os livramentos de Deus desde o Egito (1 Sm 12.6–15)",
+            "featuredCharacters": [
+              "samuel"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1sm12-despedida-samuel",
+        "type": "carousel",
+        "characterId": "samuel",
+        "time": "Campos de Trigo · Gilgal",
+        "ref": "1 Sm 12.16–25 · ONBV",
+        "badge": "1 Samuel 12 · Parte 2/2 · Trovões na Colheita",
+        "image": null,
+        "mediaHint": "Samuel idoso de braços erguidos em oração em Gilgal enquanto nuvens escuras, raios e chuva irrompem subitamente sobre os campos dourados de colheita de trigo.",
+        "featuredCharacters": [
+          "samuel",
+          "saul"
+        ],
+        "likes": 828,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Clamei ao Senhor em plena estação seca da colheita do trigo, e o céu trovejando despejou chuva sobre Gilgal para que reconhecessem o erro de pedir um rei. Mas tranquilizei o povo: "
           },
           {
             "type": "term",
             "key": "longeDeMim",
-            "value": "longe de mim pecar contra o Senhor"
+            "value": "longe de mim"
           },
           {
             "type": "text",
-            "value": " de deixar de orar por vocês. Temam o Senhor, sirvam-no de todo o coração — e lembrem-se das grandes coisas que Ele fez."
+            "value": " pecar contra o Senhor deixando de orar por vocês!"
           }
         ],
         "verse": {
-          "id": "1sm-12-1-25",
-          "ref": "1 Samuel 12.1–25",
+          "id": "1sm-12-16-25",
+          "ref": "1 Samuel 12.16–25",
           "book": "1sm",
           "chapter": 12,
-          "fromVerse": 1,
+          "fromVerse": 16,
           "toVerse": 25,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.12.NVI"
         },
         "contextNote": "Samuel lista os libertadores Jerubaal (Gideão), Baraque, Jefté e ele próprio (1 Sm 12.11), costurando a história de Juízes ao novo reinado.",
         "comments": [
           {
-            "characterId": "anciaos_israel",
-            "role": "Povo de Israel",
-            "text": "Ore ao Senhor, o seu Deus, por nós, para que não morramos! Ao pedir um rei, acrescentamos mais um mal a todos os nossos pecados."
+            "characterId": "criacao",
+            "role": "Temor em Gilgal",
+            "text": "Diante dos trovões e da chuva em plena colheita do trigo, o povo pediu a Samuel que intercedesse ao Senhor, reconhecendo o mal de ter pedido um rei."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_12/1sm12_despedida_samuel_post.jpg",
+            "label": "1/2 · Trovões e chuva na colheita do trigo despertam temor (1 Sm 12.16–19)",
+            "featuredCharacters": [
+              "samuel"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_12/1sm12_jamais_deixarei_orar_frame.jpg",
+            "label": "2/2 · Promessa paterna de Samuel: jamais deixarei de orar por vocês (1 Sm 12.20–25)",
+            "featuredCharacters": [
+              "samuel"
+            ]
           }
         ]
       }

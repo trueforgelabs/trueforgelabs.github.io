@@ -59,12 +59,12 @@
     "lv_25": [
       {
         "id": "post-lv25-sabatico-jubileu",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Monte Sinai · O 50º Ano",
         "ref": "Lv 25.1–24 · ONBV",
         "badge": "Levítico 25 · Parte 1/2 · Trombeta da Liberdade",
-        "image": "assets/media/lv_25/lv25_trombeta_jubileu_post.jpg",
+        "image": null,
         "mediaHint": "Sacerdotes erguendo trombetas de chifre de carneiro sob céu dourado enquanto famílias inteiras se reencontram livres em campos descansados no Ano do Jubileu.",
         "featuredCharacters": [
           "moises",
@@ -105,7 +105,23 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/LEV.25.NVI"
         },
         "contextNote": "O Jubileu combatia na raiz a concentração eterna de terras e a pobreza geracional: a cada 50 anos o sistema econômico recomeçava com justiça e esperança para todas as famílias!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/lv_25/lv25_descanso_terra_frame.jpg",
+            "label": "1/2 · O sétimo ano de descanso completo para a terra respirar (Lv 25.1–7)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/lv_25/lv25_trombeta_jubileu_post.jpg",
+            "label": "2/2 · A trombeta do Ano do Jubileu proclama liberdade por toda a terra! (Lv 25.8–24)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          }
+        ]
       },
       {
         "id": "post-lv25-parente-resgatador",

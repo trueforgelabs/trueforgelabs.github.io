@@ -30,7 +30,7 @@
         "characterId": "criacao",
         "time": "Samaria · Nono Ano de Oseias",
         "image": "assets/media/2rs_17/2rs17_queda_samaria_post.jpg",
-        "mediaHint": "Colunas de cativos israelitas deixando Samaria em chamas, escoltados por soldados assírios, rumo ao norte pelo caminho de Hala e do rio Habor.",
+        "mediaHint": "Plano aberto: colunas de cativos israelitas, com crianças e trouxas, deixam Samaria em chamas, escoltadas por soldados assírios, rumo ao norte. Uma mulher olha para trás.",
         "ref": "2 Rs 17.1–41 · ONBV",
         "caption": "Por três anos o exército assírio cercou Samaria. No nono ano de Oseias, a cidade caiu."
       }
@@ -40,19 +40,73 @@
     "2rs_17": [
       {
         "id": "post-2rs17-queda-samaria",
-        "type": "image",
+        "type": "carousel",
         "characterId": "criacao",
         "time": "Samaria · Nono Ano de Oseias",
-        "ref": "2 Rs 17.1–41 · ONBV",
-        "badge": "2 Reis 17 · Israel · O Fim do Reino do Norte",
-        "image": "assets/media/2rs_17/2rs17_queda_samaria_post.jpg",
-        "mediaHint": "Colunas de cativos israelitas deixando Samaria em chamas, escoltados por soldados assírios, rumo ao norte pelo caminho de Hala e do rio Habor.",
+        "ref": "2 Rs 17.1–6 · ONBV",
+        "badge": "2 Reis 17 · Parte 1/3 · O Fim do Reino do Norte",
+        "image": null,
+        "mediaHint": "Plano médio: o rei Oseias de Israel (uns 35 anos, rosto fino, barba rala, manto cinza com faixa dourada), de joelhos, deposita prata aos pés de Salmaneser, rei da Assíria (uns 45 anos, barba assíria quadrada, tiara cônica e manto azul-petróleo), que nem olha para ele. Escribas assírios anotam em tabuinhas.",
         "featuredCharacters": [],
         "likes": 729,
         "captionParts": [
           {
             "type": "text",
-            "value": "Essa desgraça caiu sobre Israel porque adoraram outros deuses e seguiram os costumes das nações. O Senhor tinha mandado profetas e videntes: "
+            "value": "Oseias pagava impostos à Assíria, mas mandou mensageiros ao Egito, pedindo ajuda em segredo. Salmaneser descobriu e o pôs na prisão. Por três anos, os soldados cercaram Samaria. No nono ano de Oseias, a cidade caiu, e o povo foi levado para Hala, para o rio Habor e para as cidades dos medos."
+          }
+        ],
+        "verse": {
+          "id": "2rs-17-1-6",
+          "ref": "2 Reis 17.1–6",
+          "book": "2rs",
+          "chapter": 17,
+          "fromVerse": 1,
+          "toVerse": 6,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.17.NVI"
+        },
+        "contextNote": "O reino do norte durou cerca de duzentos anos, desde Jeroboão, filho de Nebate, até Oseias.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_17/2rs17_oseias_paga_tributo_frame.jpg",
+            "label": "1/4 · O tributo de Oseias (2 Rs 17.1–3)",
+            "mediaHint": "Plano médio: o rei Oseias de Israel (uns 35 anos, rosto fino, barba rala, manto cinza com faixa dourada), de joelhos, deposita prata aos pés de Salmaneser, rei da Assíria (uns 45 anos, barba assíria quadrada, tiara cônica e manto azul-petróleo), que nem olha para ele. Escribas assírios anotam em tabuinhas."
+          },
+          {
+            "image": "assets/media/2rs_17/2rs17_oseias_preso_frame.jpg",
+            "label": "2/4 · A traição descoberta (2 Rs 17.4)",
+            "mediaHint": "Plano médio numa cela de pedra com um feixe de luz: o rei Oseias de Israel (uns 35 anos, rosto fino, barba rala, manto cinza com faixa dourada), acorrentado, encara no chão a carta ao Egito, de selo partido. Um guarda assírio fecha a grade."
+          },
+          {
+            "image": "assets/media/2rs_17/2rs17_cerco_de_samaria_frame.jpg",
+            "label": "3/4 · Três anos de cerco (2 Rs 17.5)",
+            "mediaHint": "Plano aberto do alto: Samaria, no topo da colina, cercada por anéis de tendas, rampas e torres assírias. Nenhuma fumaça de cozinha sobe da cidade."
+          },
+          {
+            "image": "assets/media/2rs_17/2rs17_queda_samaria_post.jpg",
+            "label": "4/4 · A cidade cai (2 Rs 17.6)",
+            "mediaHint": "Plano aberto: colunas de cativos israelitas, com crianças e trouxas, deixam Samaria em chamas, escoltadas por soldados assírios, rumo ao norte. Uma mulher olha para trás."
+          }
+        ]
+      },
+      {
+        "id": "post-2rs17-por-que-samaria-caiu",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Israel · Altares nas Colinas",
+        "ref": "2 Rs 17.7–23 · ONBV",
+        "badge": "2 Reis 17 · Parte 2/3 · Eles Não Quiseram Ouvir",
+        "image": null,
+        "mediaHint": "Imagem de memória, em tons dourados: Moisés, idoso, à frente do povo que atravessa o mar aberto. Na parte de baixo, em cores frias, os pés acorrentados dos cativos seguem na direção contrária. Aparência canônica: Moisés.",
+        "featuredCharacters": [
+          "moises",
+          "jeroboao"
+        ],
+        "likes": 745,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Essa desgraça veio porque Israel pecou contra o Senhor, que o tinha tirado do Egito. Ergueram altares em cada cidade e queimaram os próprios filhos no fogo. O Senhor mandou profetas e videntes: "
           },
           {
             "type": "term",
@@ -61,20 +115,109 @@
           },
           {
             "type": "text",
-            "value": "! Eles não ouviram. Samaria caiu, e o povo foi levado para Hala, para o rio Habor e para as cidades dos medos."
+            "value": "! Eles foram teimosos como os seus antepassados. Só restou a tribo de Judá."
           }
         ],
         "verse": {
-          "id": "2rs-17-1-41",
-          "ref": "2 Reis 17.1–41",
+          "id": "2rs-17-7-23",
+          "ref": "2 Reis 17.7–23",
           "book": "2rs",
           "chapter": 17,
-          "fromVerse": 1,
-          "toVerse": 41,
+          "fromVerse": 7,
+          "toVerse": 23,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.17.NVI"
         },
         "contextNote": "Judá também não obedeceu aos mandamentos do Senhor (2 Rs 17.19), e o mesmo aviso agora vale para Jerusalém.",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_17/2rs17_lembranca_do_exodo_frame.jpg",
+            "label": "1/5 · Tirados do Egito (2 Rs 17.7–8)",
+            "mediaHint": "Imagem de memória, em tons dourados: Moisés, idoso, à frente do povo que atravessa o mar aberto. Na parte de baixo, em cores frias, os pés acorrentados dos cativos seguem na direção contrária. Aparência canônica: Moisés.",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_17/2rs17_altares_em_cada_monte_frame.jpg",
+            "label": "2/5 · Em cada monte (2 Rs 17.9–12)",
+            "mediaHint": "Plano aberto: colinas de Israel até o horizonte, cada uma com seu altar, poste-ídolo e coluna de fumaça. Uma família comum sobe com ofertas, como se fosse normal."
+          },
+          {
+            "image": "assets/media/2rs_17/2rs17_profetas_rejeitados_frame.jpg",
+            "label": "3/5 · Os profetas avisam (2 Rs 17.13–15)",
+            "mediaHint": "Plano médio num mercado: um profeta de roupa rústica clama com os braços abertos. Uns riem, outros viram as costas, e um homem atira uma fruta nele."
+          },
+          {
+            "image": "assets/media/2rs_17/2rs17_idolatria_de_israel_frame.jpg",
+            "label": "4/5 · Bezerros, estrelas e fogo (2 Rs 17.16–18)",
+            "mediaHint": "Plano aberto noturno: multidão curvada diante de dois bezerros de ouro, com os rostos virados para as estrelas. Ao longe, o clarão de um altar de Moloque, sem mostrar vítimas."
+          },
+          {
+            "image": "assets/media/2rs_17/2rs17_jeroboao_e_o_desvio_frame.jpg",
+            "label": "5/5 · O começo da queda (2 Rs 17.19–23)",
+            "mediaHint": "Imagem de memória: Jeroboão, filho de Nebate, apresenta ao povo um bezerro de ouro. A sombra do bezerro se alonga pelo chão e vira a estrada por onde seguem os exilados. Aparência canônica: Jeroboão.",
+            "featuredCharacters": [
+              "jeroboao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs17-leoes-em-samaria",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Samaria · Novos Moradores",
+        "ref": "2 Rs 17.24–41 · ONBV",
+        "badge": "2 Reis 17 · Parte 3/3 · Temer o Senhor e Servir Ídolos",
+        "image": null,
+        "mediaHint": "Plano aberto: caravanas de povos diferentes, com roupas e ídolos variados, entram pela porta quebrada de Samaria e ocupam casas vazias, onde ainda há brinquedos no chão.",
+        "featuredCharacters": [],
+        "likes": 828,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei da Assíria encheu Samaria de gente da Babilônia, de Cuta, de Ava, de Hamate e de Sefarvaim. Leões atacaram os novos moradores, e um sacerdote exilado voltou a Betel para ensinar como adorar ao Senhor. Eles aprenderam, mas não largaram os seus deuses. Adoravam o Senhor e os ídolos ao mesmo tempo."
+          }
+        ],
+        "verse": {
+          "id": "2rs-17-24-41",
+          "ref": "2 Reis 17.24–41",
+          "book": "2rs",
+          "chapter": 17,
+          "fromVerse": 24,
+          "toVerse": 41,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.17.NVI"
+        },
+        "contextNote": "Aqui está a origem da separação entre judeus e samaritanos, que ainda aparece na conversa de Jesus com a mulher junto ao poço (Jo 4.9).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_17/2rs17_novos_moradores_frame.jpg",
+            "label": "1/5 · Gente de cinco cidades (2 Rs 17.24)",
+            "mediaHint": "Plano aberto: caravanas de povos diferentes, com roupas e ídolos variados, entram pela porta quebrada de Samaria e ocupam casas vazias, onde ainda há brinquedos no chão."
+          },
+          {
+            "image": "assets/media/2rs_17/2rs17_leoes_em_samaria_frame.jpg",
+            "label": "2/5 · Os leões (2 Rs 17.25–26)",
+            "mediaHint": "Plano aberto ao anoitecer: três leões descem por uma rua de aldeia tomada pelo mato. Moradores trancam portas e sobem nos telhados com tochas. Nenhum ataque à mostra."
+          },
+          {
+            "image": "assets/media/2rs_17/2rs17_sacerdote_em_betel_frame.jpg",
+            "label": "3/5 · O sacerdote que voltou (2 Rs 17.27–28)",
+            "mediaHint": "Plano médio em Betel: um sacerdote israelita idoso, com marcas de corrente nos pulsos, ensina com um rolo aberto a um grupo de estrangeiros sentados no chão."
+          },
+          {
+            "image": "assets/media/2rs_17/2rs17_deuses_das_nacoes_frame.jpg",
+            "label": "4/5 · Um deus para cada povo (2 Rs 17.29–33)",
+            "mediaHint": "Vista ao longo de um santuário na colina: imagens de vários deuses lado a lado, cada uma com seu grupo de adoradores. Um mesmo homem ora ao Senhor com um ídolo na mão."
+          },
+          {
+            "image": "assets/media/2rs_17/2rs17_alianca_esquecida_frame.jpg",
+            "label": "5/5 · A aliança esquecida (2 Rs 17.34–41)",
+            "mediaHint": "Close: um rolo da aliança coberto de pó, no canto de um santuário, entre estatuetas novas e brilhantes. Uma criança o puxa, curiosa, e um adulto a leva embora pela mão."
+          }
+        ]
       }
     ]
   },
@@ -88,7 +231,7 @@
       "characterId": "criacao",
       "videoAsset": "assets/media/2rs_17/videos/2rs17_queda_samaria_reel.mp4",
       "posterAsset": "assets/media/2rs_17/2rs17_queda_samaria_post.jpg",
-      "mediaHint": "Colunas de cativos israelitas deixando Samaria em chamas, escoltados por soldados assírios, rumo ao norte pelo caminho de Hala e do rio Habor.",
+      "mediaHint": "Plano aberto: colunas de cativos israelitas, com crianças e trouxas, deixam Samaria em chamas, escoltadas por soldados assírios, rumo ao norte. Uma mulher olha para trás.",
       "durationLabel": "0:31",
       "likes": 787,
       "caption": "Samaria caiu, e Israel foi levado para a Assíria.",

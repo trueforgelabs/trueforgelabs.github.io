@@ -55,32 +55,19 @@
     "2sm_07": [
       {
         "id": "post-2sm07-casa-eterna",
-        "type": "image",
+        "type": "carousel",
         "characterId": "nata",
         "time": "Palácio de Cedro · Jerusalém",
-        "ref": "2 Sm 7.1–29 · ONBV",
-        "badge": "2 Samuel 7 · Aliança Davídica · Um Trono Eterno",
-        "image": "assets/media/2sm_07/2sm07_casa_eterna_post.jpg",
-        "mediaHint": "O profeta Natã conversando à noite com Davi em um palácio de cedro iluminado por lâmpadas, com a tenda da arca visível pela janela sob um céu estrelado.",
+        "ref": "2 Sm 7.1–17 · ONBV",
+        "badge": "2 Samuel 7 · Parte 1/2 · Trono Para Sempre",
+        "image": null,
+        "mediaHint": "No grandioso salão de cedro do palácio real de Jerusalém, com colunas de pedra lavrada e tapeçarias reais, o profeta Natã entrega ao rei Davi sentado em seu trono a promessa divina de uma dinastia eterna.",
         "featuredCharacters": [
           "nata",
           "davi"
         ],
-        "likes": 959,
+        "likes": 956,
         "captionParts": [
-          {
-            "type": "text",
-            "value": "Levei ao rei a palavra do Senhor: não é você quem vai construir uma casa para mim; eu é que vou construir uma casa para você! Um filho seu edificará o templo, e "
-          },
-          {
-            "type": "term",
-            "key": "tronoParaSempre",
-            "value": "o seu trono será estabelecido para sempre"
-          },
-          {
-            "type": "text",
-            "value": ". "
-          },
           {
             "type": "mention",
             "characterId": "davi",
@@ -88,15 +75,83 @@
           },
           {
             "type": "text",
-            "value": " entrou na tenda, sentou-se diante do Senhor e disse: quem sou eu, Senhor Deus?"
+            "value": " olhou para o seu palácio de cedro e quis erguer um templo para a arca. Naquela noite, porém, o Senhor virou o plano do avesso e me mandou voltar com a maior promessa da história de Israel: não é você quem edificará uma casa para mim — eu edificarei a sua casa, e o seu "
+          },
+          {
+            "type": "term",
+            "key": "tronoParaSempre",
+            "value": "trono será firme para sempre"
+          },
+          {
+            "type": "text",
+            "value": "!"
           }
         ],
         "verse": {
-          "id": "2sm-07-1-29",
-          "ref": "2 Samuel 7.1–29",
+          "id": "2sm-07-1-17",
+          "ref": "2 Samuel 7.1–17",
           "book": "2sm",
           "chapter": 7,
           "fromVerse": 1,
+          "toVerse": 17,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.7.NVI"
+        },
+        "contextNote": "A aliança davídica (2 Sm 7.12–16) é o alicerce da esperança messiânica cumprida em Jesus Cristo, o Filho de Davi.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2sm_07/2sm07_desejo_templo_frame.jpg",
+            "label": "1/2 · Davi olha seu palácio de cedro e deseja erguer uma casa à Arca (2 Sm 7.1–7)",
+            "featuredCharacters": [
+              "davi",
+              "nata"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_07/2sm07_casa_eterna_post.jpg",
+            "label": "2/2 · Natã entrega a promessa divina de um trono eterno (2 Sm 7.8–17)",
+            "featuredCharacters": [
+              "nata",
+              "davi"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2sm07-oracao-davi",
+        "type": "carousel",
+        "characterId": "davi",
+        "time": "Tenda da Arca · Sião",
+        "ref": "2 Sm 7.18–29 · ONBV",
+        "badge": "2 Samuel 7 · Parte 2/2 · Quem Sou Eu, Senhor?",
+        "image": null,
+        "mediaHint": "Dentro da tenda silenciosa iluminada por lamparinas em Sião, o rei Davi sem a coroa sentado humildemente no chão diante da cortina da arca, mãos abertas em profunda oração de gratidão.",
+        "featuredCharacters": [
+          "davi",
+          "nata"
+        ],
+        "likes": 892,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Logo depois que "
+          },
+          {
+            "type": "mention",
+            "characterId": "nata",
+            "value": "@nata.profeta"
+          },
+          {
+            "type": "text",
+            "value": " falou, entrei na tenda e me assentei diante do Senhor sem palavras. Quem sou eu, Senhor Deus, e o que é a minha família para que me trouxesses até aqui e ainda prometesses uma casa eterna? Que o teu nome seja engrandecido para sempre!"
+          }
+        ],
+        "verse": {
+          "id": "2sm-07-18-29",
+          "ref": "2 Samuel 7.18–29",
+          "book": "2sm",
+          "chapter": 7,
+          "fromVerse": 18,
           "toVerse": 29,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.7.NVI"
         },
@@ -106,6 +161,22 @@
             "characterId": "davi",
             "role": "Rei de Israel",
             "text": "Ó Senhor Deus! Quem sou eu, e quem é a minha família, para que me trouxesses até aqui?"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_07/2sm07_oracao_davi_post.jpg",
+            "label": "1/2 · Davi assenta-se diante do Senhor: quem sou eu, ó Deus? (2 Sm 7.18–24)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_07/2sm07_gratidao_promessa_frame.jpg",
+            "label": "2/2 · Súplica confiante pelo cumprimento da aliança eterna (2 Sm 7.25–29)",
+            "featuredCharacters": [
+              "davi"
+            ]
           }
         ]
       }

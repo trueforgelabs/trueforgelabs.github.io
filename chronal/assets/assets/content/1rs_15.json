@@ -40,41 +40,110 @@
     "1rs_15": [
       {
         "id": "post-1rs15-reis-divididos",
-        "type": "image",
+        "type": "carousel",
         "characterId": "criacao",
-        "time": "Jerusalém e Tirza · Reinos em Guerra",
-        "ref": "1 Rs 15.1–34 · ONBV",
-        "badge": "1 Reis 15 · Dois Reinos · Comparação de Reis",
-        "image": "assets/media/1rs_15/1rs15_reis_divididos_post.jpg",
-        "mediaHint": "Linha do tempo ilustrada com coroas de Judá e Israel lado a lado: Asa derrubando um poste de Aserá no vale do Cedrom e, no norte, Baasa tomando o trono em Tirza.",
-        "featuredCharacters": [],
-        "likes": 1255,
+        "time": "Jerusalém · Vale do Cedrom",
+        "ref": "1 Rs 15.1–15 · ONBV",
+        "badge": "1 Reis 15 · Parte 1/2 · As Reformas do Rei Asa",
+        "image": null,
+        "mediaHint": "No vale do Cedrom abaixo das muralhas de Jerusalém, o fiel rei Asa ordena que seus homens destruam e queimem o ídolo abominável de Aserá feito por sua avó Maaca, restaurando a adoração pura ao Senhor em Judá.",
+        "likes": 812,
         "captionParts": [
           {
             "type": "text",
-            "value": "Em Judá, "
+            "value": "Depois do breve reinado de Abias, filho de "
+          },
+          {
+            "type": "mention",
+            "characterId": "roboao",
+            "value": "@roboao.juda"
+          },
+          {
+            "type": "text",
+            "value": ", subiu ao trono de Judá o rei Asa — e o coração dele "
           },
           {
             "type": "term",
             "key": "asaAgradou",
-            "value": "Asa agradou ao Senhor"
+            "value": "agradou ao Senhor"
           },
           {
             "type": "text",
-            "value": ": expulsou os prostitutos cultuais, removeu os ídolos e tirou da avó o título de rainha-mãe por causa de uma imagem de Aserá. Em Israel, Nadabe andou no pecado do pai, Jeroboão, e Baasa o matou e tomou o trono."
+            "value": " durante toda a sua vida! Ele removeu os ídolos erguidos por seus antepassados, chegou a depor a própria avó Maaca do título de rainha-mãe e queimou o poste de Aserá dela junto ao ribeiro do Cedrom."
           }
         ],
         "verse": {
-          "id": "1rs-15-1-34",
-          "ref": "1 Reis 15.1–34",
+          "id": "1rs-15-1-15",
+          "ref": "1 Reis 15.1–15",
           "book": "1rs",
           "chapter": 15,
           "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.15.NVI"
+        },
+        "contextNote": "Por amor à promessa feita a Davi (1 Rs 15.4), Deus manteve 'uma lâmpada acesa em Jerusalém' mesmo em tempos de infidelidade.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_15/1rs15_asa_reforma_frame.jpg",
+            "label": "1/2 · Rei Asa inicia reformas removendo ídolos em Judá (1 Rs 15.1–12)"
+          },
+          {
+            "image": "assets/media/1rs_15/1rs15_reis_divididos_post.jpg",
+            "label": "2/2 · Destruição do ídolo de Maaca no vale do Cedrom (1 Rs 15.13–15)"
+          }
+        ]
+      },
+      {
+        "id": "post-1rs15-baasa-norte",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Fronteira de Ramá e Gibetom",
+        "ref": "1 Rs 15.16–34 · ONBV",
+        "badge": "1 Reis 15 · Parte 2/2 · Guerra Entre Irmãos e Golpe no Norte",
+        "image": null,
+        "mediaHint": "Sobre as colinas entre Judá e Israel, soldados desmantelam as pedras e vigas da fortaleza de Ramá abandonada por Baasa enquanto caravanas levam presentes reais de Asa ao norte rumo a Damasco.",
+        "likes": 718,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Houve guerra constante entre Asa de Judá e Baasa, rei do norte. Quando Baasa fortificou Ramá para cercar Jerusalém, Asa retirou prata e ouro do Templo para comprar a aliança de Ben-Hadade da Síria e forçar Baasa a recuar. No norte, Baasa havia conspirado contra Nadabe, filho de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jeroboao",
+            "value": "@jeroboao.nebate"
+          },
+          {
+            "type": "text",
+            "value": ", exterminando toda a casa de Jeroboão conforme a profecia de Aías — mas continuou nos mesmos pecados."
+          }
+        ],
+        "verse": {
+          "id": "1rs-15-16-34",
+          "ref": "1 Reis 15.16–34",
+          "book": "1rs",
+          "chapter": 15,
+          "fromVerse": 16,
           "toVerse": 34,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.15.NVI"
         },
         "contextNote": "Asa compra a aliança de Ben-Hadade, da Síria, com ouro do templo para conter Baasa (1 Rs 15.18–20), uma solução política que 2 Cr 16 critica.",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_15/1rs15_ouro_damasco_frame.jpg",
+            "label": "1/3 · Asa envia prata e ouro do Templo a Damasco (1 Rs 15.16–20)"
+          },
+          {
+            "image": "assets/media/1rs_15/1rs15_baasa_norte_post.jpg",
+            "label": "2/3 · Baasa abandona Ramá e Judá recolhe as pedras (1 Rs 15.21–24)"
+          },
+          {
+            "image": "assets/media/1rs_15/1rs15_golpe_baasa_frame.jpg",
+            "label": "3/3 · Conspiração de Baasa contra Nadabe em Gibetom (1 Rs 15.25–34)"
+          }
+        ]
       }
     ]
   },

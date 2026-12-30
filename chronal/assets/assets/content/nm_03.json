@@ -45,31 +45,39 @@
         "id": "post-nm03-levitas-resgate",
         "type": "image",
         "characterId": "eleazar",
-        "time": "Tenda do Encontro · Serviço Sagrado",
-        "ref": "Nm 3.1–51 · ONBV",
-        "badge": "Números 3 · Capítulo completo · Vocação de Levi",
+        "time": "Sinai · Clãs de Levi",
+        "ref": "Nm 3.1–39 · ONBV",
+        "badge": "Números 3 · Parte 1/2 · Gersonitas, Coatitas e Meraritas",
         "image": "assets/media/nm_03/nm03_levitas_guardioes_post.jpg",
         "mediaHint": "Cena luminosa dos levitas acampados nos quatro lados imediatos do Tabernáculo enquanto Arão, Eleazar e Itamar abençoam os chefes de Gérson, Coate e Merari.",
         "featuredCharacters": [
           "eleazar",
-          "itamar",
           "arao",
           "moises"
         ],
-        "likes": 672,
+        "likes": 765,
         "captionParts": [
           {
             "type": "text",
-            "value": "Com o peso ainda vivo da perda dos meus irmãos mais velhos, eu e "
+            "value": "O Senhor tomou os "
           },
           {
-            "type": "mention",
-            "characterId": "itamar",
-            "value": "@itamar.sacerdote"
+            "type": "term",
+            "key": "levitasPrimogenitos",
+            "value": "levitas no lugar dos primogênitos"
           },
           {
             "type": "text",
-            "value": " servimos ao lado do nosso pai "
+            "value": " de Israel! Cada clã recebeu sua tarefa precisa ao redor da Tenda: Gérson cuida das cortinas, Coate dos móveis sagrados e Merari das tábuas e colunas — enquanto "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " e "
           },
           {
             "type": "mention",
@@ -78,25 +86,16 @@
           },
           {
             "type": "text",
-            "value": ". Hoje o Senhor recebeu os "
-          },
-          {
-            "type": "term",
-            "key": "levitasPrimogenitos",
-            "value": "levitas em lugar dos primogênitos"
-          },
-          {
-            "type": "text",
-            "value": " de todo Israel: 22.000 homens e meninos de Gérson, Coate e Merari dedicados a guardar o santuário!"
+            "value": " ficam à entrada leste."
           }
         ],
         "verse": {
-          "id": "nm-3-1-51",
-          "ref": "Números 3.1–51",
+          "id": "nm-03-1-39",
+          "ref": "Números 3.1–39",
           "book": "nm",
           "chapter": 3,
           "fromVerse": 1,
-          "toVerse": 51,
+          "toVerse": 39,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.3.NVI"
         },
         "contextNote": "Os clãs levíticos formavam um anel protetor interno entre o Tabernáculo e as doze tribos, assegurando reverência contínua.",
@@ -108,6 +107,39 @@
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-nm03-resgate-primogenitos",
+        "type": "image",
+        "characterId": "eleazar",
+        "time": "Santuário · Contagem Sagrada",
+        "ref": "Nm 3.40–51 · ONBV",
+        "badge": "Números 3 · Parte 2/2 · Resgate dos Duzentos e Setenta e Três",
+        "image": "assets/media/nm_03/nm03_resgate_primogenitos_post.jpg",
+        "mediaHint": "Na tenda de registro junto ao Tabernáculo, Moisés e Eleazar pesam com precisão cinco siclos de prata por cada um dos 273 primogênitos excedentes, demonstrando que cada vida pertence ao Senhor.",
+        "featuredCharacters": [
+          "eleazar",
+          "moises",
+          "arao"
+        ],
+        "likes": 720,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na contagem de todos os primogênitos meninos de Israel, houve duzentos e setenta e três a mais que o número de levitas. Por cada um deles pagou-se o resgate de cinco siclos ao santuário — ninguém foi esquecido na conta da graça!"
+          }
+        ],
+        "verse": {
+          "id": "nm-03-40-51",
+          "ref": "Números 3.40–51",
+          "book": "nm",
+          "chapter": 3,
+          "fromVerse": 40,
+          "toVerse": 51,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.3.NVI"
+        },
+        "contextNote": "A precisão da contagem enfatiza que Deus valoriza cada vida individualmente.",
+        "comments": []
       }
     ]
   },

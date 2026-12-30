@@ -11,7 +11,10 @@
       "lifecycle": "present",
       "era": "nm_25",
       "bio": "Filho de Eleazar e neto de Arão. Quando a idolatria em Baal-Peor trouxe praga sobre o acampamento em Sitim, seu zelo corajoso pela santidade de Deus deteve a mortandade e selou uma aliança de paz.",
-      "lineage": "Filho de Eleazar · Neto de Arão"
+      "lineage": "Filho de Eleazar · Neto de Arão",
+      "avatarsFrom": {
+        "jz_20": "assets/characters/fineias/avatar_80.jpg"
+      }
     }
   },
   "terms": {
@@ -55,47 +58,61 @@
   "postsByEra": {
     "nm_25": [
       {
-        "id": "post-nm25-baal-peor-fineias",
+        "id": "post-nm25-idolatria-peor",
         "type": "image",
-        "characterId": "fineias",
+        "characterId": "criacao",
         "time": "Sitim · Campinas de Moabe",
-        "ref": "Nm 25.1–18 · ONBV",
-        "badge": "Números 25 · Capítulo completo · Proteção por dentro",
-        "image": "assets/media/nm_25/nm25_zelo_fineias_post.jpg",
-        "mediaHint": "Cena solene em Sitim: a congregação chorando à entrada da Tenda enquanto Moisés, Eleazar e Fineias recebem a palavra de paz que encerra a praga.",
+        "ref": "Nm 25.1–5 · ONBV",
+        "badge": "Números 25 · Parte 1/2 · A Armadilha de Baal-Peor",
+        "image": "assets/media/nm_25/nm25_idolatria_peor_post.jpg",
+        "mediaHint": "Nas campinas de Sitim, Israel cai na sedução dos banquetes idólatras de Baal-Peor enquanto Moisés e os fiéis choram à entrada da Tenda do Encontro.",
         "featuredCharacters": [
-          "fineias",
-          "eleazar",
-          "moises"
+          "moises",
+          "fineias"
         ],
-        "likes": 735,
+        "likes": 790,
         "captionParts": [
           {
             "type": "text",
-            "value": "O que nenhuma maldição de fora conseguiu fazer, a sedução dos banquetes de Baal-Peor quase destruiu por dentro em Sitim. Enquanto toda a comunidade chorava à entrada da Tenda diante da praga, um líder desafiou o Senhor abertamente diante de "
-          },
-          {
-            "type": "mention",
-            "characterId": "moises",
-            "value": "@moises"
-          },
+            "value": "O que a maldição de Balaão não conseguiu de fora, a sedução conseguiu por dentro em Sitim: muitos israelitas se uniram às festas imorais e aos sacrifícios de Baal-Peor, trazendo uma praga severa sobre o acampamento."
+          }
+        ],
+        "verse": {
+          "id": "nm-25-1-5",
+          "ref": "Números 25.1–5",
+          "book": "nm",
+          "chapter": 25,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.25.NVI"
+        },
+        "contextNote": "Mais tarde Nm 31.16 revela que o próprio Balaão sugeriu essa armadilha moral contra Israel.",
+        "comments": []
+      },
+      {
+        "id": "post-nm25-baal-peor-fineias",
+        "type": "image",
+        "characterId": "fineias",
+        "time": "Acampamento de Sitim",
+        "ref": "Nm 25.6–18 · ONBV",
+        "badge": "Números 25 · Parte 2/2 · O Zelo de Fineias e a Aliança de Paz",
+        "image": "assets/media/nm_25/nm25_zelo_fineias_post.jpg",
+        "mediaHint": "Enquanto a congregação chora diante da Tenda, o zeloso sacerdote Fineias age com coragem detendo a praga e recebe do Senhor uma aliança perpétua de paz.",
+        "featuredCharacters": [
+          "fineias",
+          "moises",
+          "eleazar"
+        ],
+        "likes": 868,
+        "captionParts": [
           {
             "type": "text",
-            "value": ". Agi com zelo pela honra do Senhor, a praga cessou imediatamente, e Deus declarou a meu pai "
-          },
-          {
-            "type": "mention",
-            "characterId": "eleazar",
-            "value": "@eleazar.sacerdote"
-          },
-          {
-            "type": "text",
-            "value": " e a mim: concedo-lhe a "
+            "value": "Enquanto todo o povo chorava à entrada da Tenda, um líder ousou desafiar abertamente o Senhor diante de nossos olhos! Tomei minha lança tomado de zelo santo, a praga cessou imediatamente salvando Israel — e o Senhor me concedeu Sua "
           },
           {
             "type": "term",
             "key": "aliancaDePaz",
-            "value": "minha aliança de paz"
+            "value": "aliança de paz"
           },
           {
             "type": "text",
@@ -103,11 +120,11 @@
           }
         ],
         "verse": {
-          "id": "nm-25-1-18",
-          "ref": "Números 25.1–18",
+          "id": "nm-25-6-18",
+          "ref": "Números 25.6–18",
           "book": "nm",
           "chapter": 25,
-          "fromVerse": 1,
+          "fromVerse": 6,
           "toVerse": 18,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.25.NVI"
         },

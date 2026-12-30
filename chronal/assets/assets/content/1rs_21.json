@@ -11,7 +11,8 @@
       "lifecycle": "present",
       "era": "1rs_21",
       "bio": "Morador de Jezreel, dono de uma vinha ao lado do palácio de Acabe. O rei quis comprá-la, mas a Lei do Senhor não me permitia entregar a herança dos meus pais.",
-      "lineage": "Jezreel"
+      "lineage": "Jezreel",
+      "diedIn": "1rs_21"
     }
   },
   "terms": {
@@ -59,22 +60,21 @@
         "id": "post-1rs21-vinha-nabote",
         "type": "image",
         "characterId": "nabote",
-        "time": "Vinha de Nabote · Jezreel",
-        "ref": "1 Rs 21.1–29 · ONBV",
-        "badge": "1 Reis 21 · Jezreel · A Herança que Não se Vende",
+        "time": "Vinha de Jezreel · Ao Lado do Palácio",
+        "ref": "1 Rs 21.1–7 · ONBV",
+        "badge": "1 Reis 21 · Parte 1/3 · A Herança dos Meus Pais",
         "image": "assets/media/1rs_21/1rs21_vinha_nabote_post.jpg",
-        "mediaHint": "Nabote de pé entre as fileiras de sua vinha ao lado do palácio de Jezreel, balançando a cabeça diante de Acabe, que aponta para a vinha com um saco de moedas na mão.",
+        "mediaHint": "Entre fileiras verdes e ensolaradas de parreiras em Jezreel com o palácio real ao fundo, o íntegro Nabote recusa com serenidade e firmeza a proposta de compra do rei Acabe enquanto, no palácio, Jezabel sela cartas traiçoeiras com o sinete real.",
         "featuredCharacters": [
           "nabote",
           "acabe",
-          "jezabel",
-          "elias"
+          "jezabel"
         ],
-        "likes": 877,
+        "likes": 865,
         "captionParts": [
           {
             "type": "text",
-            "value": "Respondi a "
+            "value": "O rei "
           },
           {
             "type": "mention",
@@ -83,16 +83,16 @@
           },
           {
             "type": "text",
-            "value": ": "
+            "value": " quis comprar ou trocar a minha vinha em Jezreel para fazer dela uma horta ao lado do palácio. Respondi com firmeza e respeito à Lei: o Senhor me livre de entregar a você a "
           },
           {
             "type": "term",
             "key": "herancaDosPais",
-            "value": "O Senhor me proíbe de dar essa terra que é herança dos meus pais"
+            "value": "herança dos meus pais"
           },
           {
             "type": "text",
-            "value": " Ele voltou para o palácio emburrado e não quis comer. Depois, duas testemunhas falsas disseram que amaldiçoei a Deus e o rei. Fui levado para fora da cidade. A carta saiu com o selo do rei, escrita por "
+            "value": "! O rei voltou emburrado sem querer comer — e "
           },
           {
             "type": "mention",
@@ -101,15 +101,138 @@
           },
           {
             "type": "text",
-            "value": "."
+            "value": " prometeu conseguir a vinha para ele de qualquer jeito."
           }
         ],
         "verse": {
-          "id": "1rs-21-1-29",
-          "ref": "1 Reis 21.1–29",
+          "id": "1rs-21-1-7",
+          "ref": "1 Reis 21.1–7",
           "book": "1rs",
           "chapter": 21,
           "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.21.NVI"
+        },
+        "contextNote": "Pela Lei de Levítico 25.23, a terra pertencia ao Senhor e não podia ser vendida em definitivo fora da família — a recusa de Nabote era obediência fiel, não teimosia.",
+        "comments": [
+          {
+            "characterId": "jezabel",
+            "role": "Rainha de Israel",
+            "text": "Não é você quem manda em Israel? Levante-se e coma. Eu vou dar a você a vinha de Nabote."
+          }
+        ]
+      },
+      {
+        "id": "post-1rs21-cartas-jezabel",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Assembleia de Jezreel",
+        "ref": "1 Rs 21.8–16 · ONBV",
+        "badge": "1 Reis 21 · Parte 2/3 · Cartas Seladas e Falsas Testemunhas",
+        "image": "assets/media/1rs_21/1rs21_cartas_jezabel_post.jpg",
+        "mediaHint": "Na assembleia pública de Jezreel diante de anciãos intimidados segurando a carta com o sinete real de Jezabel, duas testemunhas desonestas acusam falsamente o íntegro e chocado Nabote.",
+        "featuredCharacters": [
+          "jezabel",
+          "nabote",
+          "acabe"
+        ],
+        "likes": 790,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "jezabel",
+            "value": "@jezabel.sidom"
+          },
+          {
+            "type": "text",
+            "value": " escreveu cartas em nome de "
+          },
+          {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
+            "type": "text",
+            "value": " com o sinete real ordenando aos anciãos de Jezreel que proclamassem um jejum, colocassem "
+          },
+          {
+            "type": "mention",
+            "characterId": "nabote",
+            "value": "@nabote.jezreel"
+          },
+          {
+            "type": "text",
+            "value": " em destaque e pagassem dois homens sem caráter para acusá-lo falsamente. Inocente e indefeso, Nabote foi morto fora da cidade — e Acabe desceu para tomar posse da vinha."
+          }
+        ],
+        "verse": {
+          "id": "1rs-21-8-16",
+          "ref": "1 Reis 21.8–16",
+          "book": "1rs",
+          "chapter": 21,
+          "fromVerse": 8,
+          "toVerse": 16,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.21.NVI"
+        },
+        "contextNote": "A trama de Jezabel distorce um instrumento sagrado da Lei (duas testemunhas, Dt 19.15) para legalizar um assassinato judicial.",
+        "comments": []
+      },
+      {
+        "id": "post-1rs21-elias-vinha",
+        "type": "carousel",
+        "characterId": "elias",
+        "time": "Vinha de Nabote · Jezreel",
+        "ref": "1 Rs 21.17–29 · ONBV",
+        "badge": "1 Reis 21 · Parte 3/3 · Você Me Encontrou, Meu Inimigo!",
+        "image": null,
+        "mediaHint": "Elias confronta Acabe na vinha e depois Acabe rasga as vestes e anda humilhado em pano de saco.",
+        "featuredCharacters": [
+          "elias",
+          "acabe",
+          "jezabel",
+          "nabote"
+        ],
+        "likes": 948,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor me mandou descer ao encontro de "
+          },
+          {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
+            "type": "text",
+            "value": " no instante exato em que ele entrava na vinha de "
+          },
+          {
+            "type": "mention",
+            "characterId": "nabote",
+            "value": "@nabote.jezreel"
+          },
+          {
+            "type": "text",
+            "value": " para tomar posse! Ele tremeu ao me ver: você me encontrou, meu inimigo! Anunciei que o sangue inocente não ficaria impune — nem para ele, nem para "
+          },
+          {
+            "type": "mention",
+            "characterId": "jezabel",
+            "value": "@jezabel.sidom"
+          },
+          {
+            "type": "text",
+            "value": ". Mas quando Acabe rasgou as vestes, vestiu pano de saco e se humilhou, a misericórdia de Deus adiou a desgraça para os dias de seu filho."
+          }
+        ],
+        "verse": {
+          "id": "1rs-21-17-29",
+          "ref": "1 Reis 21.17–29",
+          "book": "1rs",
+          "chapter": 21,
+          "fromVerse": 17,
           "toVerse": 29,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.21.NVI"
         },
@@ -126,11 +249,23 @@
                 "text": "Então você me achou, meu inimigo?"
               }
             ]
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_21/1rs21_elias_vinha_post.jpg",
+            "label": "1/2 · Elias confronta Acabe na vinha de Nabote (1 Rs 21.17–26)",
+            "featuredCharacters": [
+              "elias",
+              "acabe"
+            ]
           },
           {
-            "characterId": "jezabel",
-            "role": "Rainha de Israel",
-            "text": "Não é você quem manda em Israel? Levante-se e coma. Eu vou dar a você a vinha de Nabote."
+            "image": "assets/media/1rs_21/1rs21_acabe_saco_frame.jpg",
+            "label": "2/2 · Acabe veste pano de saco e se humilha (1 Rs 21.27–29)",
+            "featuredCharacters": [
+              "acabe"
+            ]
           }
         ]
       }

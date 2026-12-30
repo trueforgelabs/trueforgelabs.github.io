@@ -40,43 +40,162 @@
     "1rs_20": [
       {
         "id": "post-1rs20-ben-hadade",
-        "type": "image",
+        "type": "carousel",
         "characterId": "acabe",
-        "time": "Muralhas de Samaria · Cerco Sírio",
-        "ref": "1 Rs 20.1–43 · ONBV",
-        "badge": "1 Reis 20 · Samaria e Afeque · Vitória Desperdiçada",
-        "image": "assets/media/1rs_20/1rs20_ben_hadade_post.jpg",
-        "mediaHint": "Acabe nas muralhas de Samaria olhando o enorme acampamento sírio com tendas de 32 reis, enquanto os jovens oficiais das províncias saem pelo portão para atacar ao meio-dia.",
+        "time": "Muralhas de Samaria",
+        "ref": "1 Rs 20.1–15 · ONBV",
+        "badge": "1 Reis 20 · Parte 1/3 · Não Se Gabe Quem Cinge a Armadura",
+        "image": null,
+        "mediaHint": "No alto das muralhas de pedra de Samaria diante do imenso acampamento sírio de tendas e carruagens de Ben-Hadade no vale, o rei Acabe cercado pelos anciãos envia sua resposta firme aos mensageiros sírios enquanto um profeta traz a promessa de vitória.",
         "featuredCharacters": [
           "acabe"
         ],
-        "likes": 840,
+        "likes": 812,
         "captionParts": [
           {
             "type": "text",
-            "value": "Ben-Hadade jurou que nem o pó de Samaria daria um punhado para cada soldado dele. Respondi: "
+            "value": "Ben-Hadade da Síria cercou Samaria com trinta e dois reis aliados exigindo minha prata, ouro, família e até saquear cada casa! Os anciãos e todo o povo ficaram firmes ao meu lado, e mandei um recado direto: "
           },
           {
             "type": "term",
             "key": "naoSeGabe",
-            "value": "O guerreiro que está preparado para a batalha não deveria se orgulhar como um guerreiro que já venceu a batalha!"
+            "value": "não se gabe quem coloca a armadura"
           },
           {
             "type": "text",
-            "value": " Um profeta me garantiu vitória, e o Senhor nos deu duas. Mas quando Ben-Hadade apareceu com corda no pescoço pedindo a vida, chamei-o de irmão e fiz aliança com ele."
+            "value": " como quem a tira depois da vitória! Então um profeta me garantiu que Deus entregaria aquela multidão hoje mesmo pelas mãos dos jovens oficiais."
           }
         ],
         "verse": {
-          "id": "1rs-20-1-43",
-          "ref": "1 Reis 20.1–43",
+          "id": "1rs-20-1-15",
+          "ref": "1 Reis 20.1–15",
           "book": "1rs",
           "chapter": 20,
           "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.20.NVI"
+        },
+        "contextNote": "Mesmo diante da idolatria de Acabe, o Senhor intervém graciosamente em duas vitórias 'para que você saiba que eu sou o Senhor' (1 Rs 20.13, 28).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_20/1rs20_mensageiros_sirios_frame.jpg",
+            "label": "1/2 · Mensageiros de Ben-Hadade exigem rendição no palácio (1 Rs 20.1–9)",
+            "featuredCharacters": [
+              "acabe"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_20/1rs20_ben_hadade_post.jpg",
+            "label": "2/2 · Acabe recusa nas muralhas e profeta promete vitória (1 Rs 20.10–15)",
+            "featuredCharacters": [
+              "acabe"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs20-batalha-afeque",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Samaria e Planície de Afeque",
+        "ref": "1 Rs 20.16–30 · ONBV",
+        "badge": "1 Reis 20 · Parte 2/3 · Deus dos Montes e dos Vales",
+        "image": null,
+        "mediaHint": "Na vasta planície de Afeque diante da cidade murada, o pequeno exército israelita avança corajosamente como dois rebanhos sobre as fileiras sírias derrotadas enquanto ao fundo a muralha de Afeque desaba.",
+        "featuredCharacters": [
+          "acabe"
+        ],
+        "likes": 768,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Enquanto Ben-Hadade bebia em suas tendas ao meio-dia, os jovens oficiais de "
+          },
+          {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
+            "type": "text",
+            "value": " atacaram e puseram todo o exército sírio em fuga! Na primavera seguinte, os sírios voltaram à planície de Afeque achando que o Deus de Israel só tinha poder nas montanhas — mas o Senhor provou que governa montes e vales, dando a Israel vitória esmagadora."
+          }
+        ],
+        "verse": {
+          "id": "1rs-20-16-30",
+          "ref": "1 Reis 20.16–30",
+          "book": "1rs",
+          "chapter": 20,
+          "fromVerse": 16,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.20.NVI"
+        },
+        "contextNote": "A teologia pagã limitava deuses a territórios específicos; a vitória na planície de Afeque afirma a soberania universal do Senhor.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_20/1rs20_ben_hadade_tendas_frame.jpg",
+            "label": "1/2 · Ben-Hadade embriagado nas tendas surpreendido ao meio-dia (1 Rs 20.16–21)",
+            "featuredCharacters": [
+              "acabe"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_20/1rs20_batalha_afeque_post.jpg",
+            "label": "2/2 · Vitória na planície de Afeque: Deus dos montes e vales (1 Rs 20.22–30)",
+            "featuredCharacters": [
+              "acabe"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs20-profeta-ferido",
+        "type": "carousel",
+        "characterId": "acabe",
+        "time": "Estrada de Afeque para Samaria",
+        "ref": "1 Rs 20.31–43 · ONBV",
+        "badge": "1 Reis 20 · Parte 3/3 · A Armadilha do Profeta Disfarçado",
+        "image": null,
+        "mediaHint": "Numa estrada poeirenta de volta a Samaria, um profeta remove subitamente a faixa sobre o rosto ferido revelando sua identidade diante da carruagem parada do rei Acabe, que empalidece ao perceber que pronunciou a própria sentença.",
+        "featuredCharacters": [
+          "acabe"
+        ],
+        "likes": 792,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando os servos de Ben-Hadade vieram de pano de saco e cordas no pescoço implorar clemência, chamei o rei inimigo de irmão, o fiz subir na minha carruagem e selei acordo de paz. Mas na estrada de volta um profeta com o rosto enfaixado me contou o caso de um prisioneiro que escapou: eu mesmo dei a sentença — e ele tirou a faixa anunciando que, por soltar quem o Senhor condenou, a minha vida responderia pela dele!"
+          }
+        ],
+        "verse": {
+          "id": "1rs-20-31-43",
+          "ref": "1 Reis 20.31–43",
+          "book": "1rs",
+          "chapter": 20,
+          "fromVerse": 31,
           "toVerse": 43,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.20.NVI"
         },
         "contextNote": "A parábola do profeta ferido (1 Rs 20.35–43) usa o mesmo método de Natã com Davi: levar o rei a pronunciar a própria sentença.",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_20/1rs20_acabe_poupa_ben_hadade_frame.jpg",
+            "label": "1/2 · Acabe poupa Ben-Hadade e o convida à sua carruagem (1 Rs 20.31–34)",
+            "featuredCharacters": [
+              "acabe"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_20/1rs20_profeta_ferido_post.jpg",
+            "label": "2/2 · O profeta ferido tira a faixa e pronuncia o juízo (1 Rs 20.35–43)",
+            "featuredCharacters": [
+              "acabe"
+            ]
+          }
+        ]
       }
     ]
   },

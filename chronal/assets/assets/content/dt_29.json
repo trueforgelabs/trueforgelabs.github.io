@@ -19,9 +19,6 @@
       "description": "Moisés inaugura o terceiro discurso convocando todos — chefes, mulheres, crianças e até o lenhador e o aguadeiro estrangeiro — para renovar a aliança em Moabe também com as gerações futuras, concluindo com a célebre sentença sobre as coisas encobertas e reveladas.",
       "avatars": [
         "moises",
-        "nova_geracao",
-        "anciaos_israel",
-        "levitas_arca",
         "criacao"
       ],
       "playable": true
@@ -47,46 +44,74 @@
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Renovação Solene",
-        "ref": "Dt 29.1–29 · ONBV",
-        "badge": "Deuteronômio 29 · Aliança com Todos & Mistério",
+        "ref": "Dt 29.1–15 · ONBV",
+        "badge": "Deuteronômio 29 · Parte 1/2 · Renovação da Aliança Com Todos em Moabe",
         "image": "assets/media/dt_29/dt29_alianca_moabe_post.jpg",
         "mediaHint": "Pais segurando crianças pela mão ao lado de anciãos e trabalhadores estrangeiros diante de Moisés sob o céu amplo de Moabe.",
         "featuredCharacters": [
-          "moises",
-          "nova_geracao",
-          "anciaos_israel",
-          "levitas_arca"
+          "moises"
         ],
         "likes": 932,
         "captionParts": [
           {
             "type": "text",
-            "value": "Hoje todos vocês estão de pé diante do Senhor: chefes, anciãos, mulheres, crianças e o estrangeiro que corta a lenha e traz a água! E não é só conosco que o Senhor sela esta aliança — é também com os que ainda não estão aqui hoje! Cuidado para que não brote nenhuma raiz de amargura pensando 'terei paz mesmo andando na teimosia do meu coração'. Pois "
+            "value": "Hoje todos estão de pé diante do Senhor em Moabe: chefes, anciãos, mulheres, crianças e até o estrangeiro que corta lenha e carrega água — fazendo aliança não só com quem está aqui, mas com todas as gerações que ainda virão!"
+          }
+        ],
+        "verse": {
+          "id": "dt-29-1-15",
+          "ref": "Deuteronômio 29.1–15",
+          "book": "dt",
+          "chapter": 29,
+          "fromVerse": 1,
+          "toVerse": 15,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.29.NVI"
+        },
+        "contextNote": "Moisés prepara a nova geração nas campinas de Moabe para viver a aliança na terra prometida.",
+        "comments": []
+      },
+      {
+        "id": "post-dt29-coisas-encobertas",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Renovação Solene",
+        "ref": "Dt 29.16–29 · ONBV",
+        "badge": "Deuteronômio 29 · Parte 2/2 · As Coisas Reveladas São Para Nós",
+        "image": "assets/media/dt_29/dt29_coisas_encobertas_post.jpg",
+        "mediaHint": "Moisés segura aberto o rolo da Lei diante de pais e filhos em Moabe ao entardecer estrelado, ensinando confiança humilde no que Deus revelou.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 922,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Cuidado para que nenhuma raiz amarga de idolatria brote em segredo no coração! As "
           },
           {
             "type": "term",
             "key": "coisasEncobertas",
-            "value": "as coisas encobertas pertencem ao Senhor, porém as reveladas pertencem a nós e a nossos filhos para sempre"
+            "value": "coisas encobertas"
           },
           {
             "type": "text",
-            "value": "!"
+            "value": " pertencem ao Senhor nosso Deus, mas as reveladas pertencem a nós e aos nossos filhos para sempre, para que pratiquemos cada palavra desta Lei!"
           }
         ],
         "verse": {
-          "id": "dt-29-1-29",
-          "ref": "Deuteronômio 29.1–29",
+          "id": "dt-29-16-29",
+          "ref": "Deuteronômio 29.16–29",
           "book": "dt",
           "chapter": 29,
-          "fromVerse": 1,
+          "fromVerse": 16,
           "toVerse": 29,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.29.NVI"
         },
         "contextNote": "Dt 29.18 ('raiz que produz fel e absinto') é retomado em Hb 12.15 como alerta contra a 'raiz de amargura' que contamina a comunidade.",
         "comments": [
           {
-            "characterId": "nova_geracao",
-            "role": "Herdeiros da Promessa",
+            "characterId": "maala",
+            "role": "Filha de Zelofeade",
             "text": "Até as crianças nos braços e o estrangeiro que carrega água fazem parte desta aliança — ninguém ficou de fora diante do Senhor!",
             "replies": []
           }

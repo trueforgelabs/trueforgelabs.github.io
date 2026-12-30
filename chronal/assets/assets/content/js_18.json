@@ -20,7 +20,6 @@
       "avatars": [
         "josue",
         "eleazar",
-        "nova_geracao",
         "criacao"
       ],
       "playable": true
@@ -43,61 +42,99 @@
     "js_18": [
       {
         "id": "post-js18-silo-tabernaculo",
-        "type": "image",
+        "type": "carousel",
         "characterId": "josue",
-        "time": "Siló · Centro de Canaã",
-        "ref": "Js 18.1–28 · ONBV",
-        "badge": "Josué 18 · Tenda em Siló · Herança de Benjamim",
-        "image": "assets/media/js_18/js18_silo_tabernaculo_post.jpg",
-        "mediaHint": "O Tabernáculo erguido em uma colina tranquila de Siló cercado pelas tendas das tribos reunidas, enquanto homens partem com pergaminhos para mapear o restante de Canaã.",
+        "time": "Santuário de Siló",
+        "ref": "Js 18.1–10 · ONBV",
+        "badge": "Josué 18 · Parte 1/2 · A Tenda em Siló e o Mapa da Terra",
+        "image": null,
+        "mediaHint": "O tabernáculo é armado em Siló no coração de Israel, e Josué envia três homens de cada uma das sete tribos restantes para mapear toda a terra em sete partes.",
         "featuredCharacters": [
           "josue",
-          "eleazar",
-          "nova_geracao"
+          "calebe"
         ],
-        "likes": 1126,
+        "likes": 845,
         "captionParts": [
           {
             "type": "text",
-            "value": "Toda a congregação se reuniu hoje em Siló e "
+            "value": "Reunimos toda a congregação em Siló e levantamos ali a "
           },
           {
             "type": "term",
             "key": "tendaEmSilo",
-            "value": "armou ali a Tenda do Encontro"
+            "value": "Tenda do Encontro"
           },
           {
             "type": "text",
-            "value": "! Enviei três homens de cada tribo restante para mapear a terra em sete partes e, diante do Senhor, já sorteamos a herança de Benjamim junto a "
-          },
-          {
-            "type": "mention",
-            "characterId": "eleazar",
-            "value": "@eleazar.sacerdote"
-          },
-          {
-            "type": "text",
-            "value": "!"
+            "value": "! Ainda havia sete tribos sem herança — perguntei até quando ficariam paradas e enviei vinte e um homens para percorrer e mapear toda a terra em sete partes, a fim de lançar sortes diante do Senhor em Siló."
           }
         ],
         "verse": {
-          "id": "js-18-1-28",
-          "ref": "Josué 18.1–28",
+          "id": "js-18-1-10",
+          "ref": "Josué 18.1–10",
           "book": "js",
           "chapter": 18,
           "fromVerse": 1,
-          "toVerse": 28,
+          "toVerse": 10,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.18.NVI"
         },
         "contextNote": "A pergunta de Josué ('Até quando vocês serão negligentes para entrar e tomar posse da terra?', Js 18.3) chama o povo da passividade para a posse concreta das promessas.",
         "comments": [
           {
-            "characterId": "nova_geracao",
-            "role": "Tribos reunidas em Siló",
+            "characterId": "calebe",
+            "role": "Fiel de coração inteiro",
             "text": "Ver a Tenda do Encontro firmada em Siló, no coração de Canaã, dá a sensação de que finalmente chegamos em casa!",
             "replies": []
           }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/js_18/js18_silo_tabernaculo_post.jpg",
+            "label": "1/2 · A Tenda do Encontro é erguida em Siló (Js 18.1–3)",
+            "featuredCharacters": [
+              "josue",
+              "calebe"
+            ]
+          },
+          {
+            "image": "assets/media/js_18/js18_mapa_sete_tribos_frame.jpg",
+            "label": "2/2 · Vinte e um enviados desenham o mapa das sete porções (Js 18.4–10)",
+            "featuredCharacters": [
+              "josue"
+            ]
+          }
         ]
+      },
+      {
+        "id": "post-js18-heranca-benjamim",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Território de Benjamim · Entre Judá e José",
+        "ref": "Js 18.11–28 · ONBV",
+        "badge": "Josué 18 · Parte 2/2 · A Porção de Benjamim",
+        "image": "assets/media/js_18/js18_heranca_benjamim_post.jpg",
+        "mediaHint": "Paisagem luminosa das colinas de Benjamim entre Jericó, Betel, Gibeom e Jerusalém, marcando a fronteira estratégica entre Judá e Efraim.",
+        "featuredCharacters": [
+          "josue"
+        ],
+        "likes": 735,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "A primeira sorte em Siló caiu para a tribo de Benjamim, posicionada exatamente entre Judá e os filhos de José — abrangendo Jericó, Betel, Gibeom, Mispá, Gibeá e as fronteiras de Jerusalém."
+          }
+        ],
+        "verse": {
+          "id": "js-18-11-28",
+          "ref": "Josué 18.11–28",
+          "book": "js",
+          "chapter": 18,
+          "fromVerse": 11,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.18.NVI"
+        },
+        "contextNote": "A posição central de Benjamim fará desse território o palco de grande parte dos livros de Juízes e 1 Samuel.",
+        "comments": []
       }
     ]
   },

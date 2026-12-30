@@ -40,44 +40,44 @@
   "postsByEra": {
     "jz_14": [
       {
-        "id": "post-jz14-enigma-leao",
+        "id": "post-jz14-sansao-leao",
         "type": "image",
         "characterId": "sansao",
-        "time": "Vinhas de Timna · A Caminho do Casamento",
-        "ref": "Jz 14.1–20 · ONBV",
-        "badge": "Juízes 14 · Timna · Do Forte Saiu Doçura",
-        "image": "assets/media/jz_14/jz14_enigma_leao_post.jpg",
-        "mediaHint": "Sansão de longas tranças retirando mel de um enxame de abelhas dentro da carcaça de um leão nas vinhas de Timna, com o sol forte do meio-dia.",
+        "time": "Vinhas de Timna",
+        "ref": "Jz 14.1–9 · ONBV",
+        "badge": "Juízes 14 · Parte 1/2 · O leão e o mel nas vinhas",
+        "image": "assets/media/jz_14/jz14_sansao_leao_post.jpg",
+        "mediaHint": "Sansão de sete tranças nas vinhas de Timna enfrentando de mãos nuas um leão jovem sob o poder do Espírito do Senhor.",
         "featuredCharacters": [
           "sansao",
           "manoa"
         ],
-        "likes": 1218,
+        "likes": 1180,
         "captionParts": [
           {
             "type": "text",
-            "value": "Na festa do casamento lancei um "
+            "value": "A caminho de Timna com meu pai "
           },
           {
-            "type": "term",
-            "key": "enigma",
-            "value": "enigma"
+            "type": "mention",
+            "characterId": "manoa",
+            "value": "@manoa.zora"
           },
           {
             "type": "text",
-            "value": " aos trinta convidados filisteus: do comedor saiu comida, e do forte saiu doçura. Eles pressionaram a minha noiva até ela arrancar a resposta de mim. Se não tivessem arado com a minha novilha, nunca teriam descoberto!"
+            "value": " e minha mãe, um leão jovem saltou rugindo contra mim no meio das vinhas! O Espírito do Senhor veio sobre mim com poder, e de mãos nuas derrubei o leão sem contar nada a ninguém. Tempos depois, ao voltar pelo mesmo caminho, encontrei um enxame de abelhas e mel dentro da carcaça!"
           }
         ],
         "verse": {
-          "id": "jz-14-1-20",
-          "ref": "Juízes 14.1–20",
+          "id": "jz-14-1-9",
+          "ref": "Juízes 14.1–9",
           "book": "jz",
           "chapter": 14,
           "fromVerse": 1,
-          "toVerse": 20,
+          "toVerse": 9,
           "externalUrl": "https://www.bible.com/pt/bible/129/JDG.14.NVI"
         },
-        "contextNote": "O texto observa que o desejo de Sansão por uma filisteia 'vinha do Senhor', que buscava ocasião contra os filisteus (Jz 14.4) — Deus age apesar das escolhas imperfeitas do seu juiz.",
+        "contextNote": "O primeiro grande sinal da força sobrenatural de Sansão ocorre em silêncio nas vinhas de Timna, atribuído explicitamente ao Espírito do Senhor (Jz 14.6).",
         "comments": [
           {
             "characterId": "manoa",
@@ -89,6 +89,63 @@
                 "role": "Nazireu de Dã",
                 "text": "Pai, pegue essa para mim, porque é dela que eu gosto!"
               }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-jz14-enigma-leao",
+        "type": "carousel",
+        "characterId": "sansao",
+        "time": "Banquete em Timna",
+        "ref": "Jz 14.10–20 · ONBV",
+        "badge": "Juízes 14 · Parte 2/2 · Do forte saiu doçura",
+        "image": null,
+        "mediaHint": "Sansão retirando favos de mel de dentro da carcaça do leão nas vinhas de Timna.",
+        "featuredCharacters": [
+          "sansao",
+          "manoa"
+        ],
+        "likes": 1218,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Na festa de sete dias lancei um "
+          },
+          {
+            "type": "term",
+            "key": "enigma",
+            "value": "enigma"
+          },
+          {
+            "type": "text",
+            "value": " aos trinta convidados filisteus: “Do comedor saiu comida, e do forte saiu doçura.” Incapazes de decifrar, eles ameaçaram minha noiva até ela arrancar a resposta de mim! Se não tivessem arado com a minha novilha, nunca teriam descoberto!"
+          }
+        ],
+        "verse": {
+          "id": "jz-14-10-20",
+          "ref": "Juízes 14.10–20",
+          "book": "jz",
+          "chapter": 14,
+          "fromVerse": 10,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.14.NVI"
+        },
+        "contextNote": "O texto observa que Deus buscava ocasião contra o domínio filisteu (Jz 14.4), agindo apesar da impulsividade de Sansão.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_14/jz14_enigma_leao_post.jpg",
+            "label": "1/2 · Banquete em Timna: Sansão desafia trinta convidados com seu enigma (Jz 14.10–14)",
+            "featuredCharacters": [
+              "sansao"
+            ]
+          },
+          {
+            "image": "assets/media/jz_14/jz14_traicao_enigma_frame.jpg",
+            "label": "2/2 · Segredo revelado antes do pôr do sol e ira de Sansão em Ascalom (Jz 14.15–20)",
+            "featuredCharacters": [
+              "sansao"
             ]
           }
         ]

@@ -18,8 +18,7 @@
       "state": "playable",
       "description": "Vinte anos depois, Samuel chama Israel ao arrependimento em Mispá. O povo joga fora os baalins e as imagens de Astarote, jejua e confessa. Os filisteus atacam, mas o Senhor troveja e os põe em pânico. Samuel ergue a pedra Ebenézer e julga Israel em circuito.",
       "avatars": [
-        "samuel",
-        "anciaos_israel"
+        "samuel"
       ],
       "playable": true
     }
@@ -40,23 +39,59 @@
   "postsByEra": {
     "1sm_07": [
       {
-        "id": "post-1sm07-ebenezer",
+        "id": "post-1sm07-arrependimento-mispa",
         "type": "image",
         "characterId": "samuel",
-        "time": "Mispá · Assembleia de Arrependimento",
-        "ref": "1 Sm 7.1–17 · ONBV",
-        "badge": "1 Samuel 7 · Mispá · A Pedra Ebenézer",
-        "image": "assets/media/1sm_07/1sm07_ebenezer_post.jpg",
-        "mediaHint": "Samuel erguendo uma grande pedra memorial entre Mispá e Sem, com o céu ainda carregado de trovões sobre as colinas e o povo de Israel ao redor.",
+        "time": "Quiriate-Jearim e Mispá",
+        "ref": "1 Sm 7.1–8 · ONBV",
+        "badge": "1 Samuel 7 · Parte 1/2 · Arrependimento em Mispá",
+        "image": "assets/media/1sm_07/1sm07_arrependimento_mispa_post.jpg",
+        "mediaHint": "No alto de Mispá, Samuel ora diante de todo Israel reunido em jejum derramando água diante do Senhor depois de remover os ídolos de Baal e Astarote, enquanto exércitos filisteus se aproximam no vale.",
         "featuredCharacters": [
-          "samuel",
-          "anciaos_israel"
+          "samuel"
         ],
-        "likes": 959,
+        "likes": 820,
         "captionParts": [
           {
             "type": "text",
-            "value": "Enquanto eu oferecia o cordeiro, os filisteus subiram contra nós. O Senhor trovejou forte sobre eles, e fugiram em pânico. Coloquei uma pedra entre Mispá e Sem e lhe dei o nome de "
+            "value": "Por vinte anos a arca ficou em Quiriate-Jearim e todo o povo suspirava pelo Senhor. Chamei Israel inteiro a Mispá: tirem os deuses estrangeiros e voltem de todo o coração! Eles jejuaram, derramaram água diante de Deus e confessaram seu pecado — mas os filisteus souberam da reunião e subiram para nos atacar!"
+          }
+        ],
+        "verse": {
+          "id": "1sm-07-1-8",
+          "ref": "1 Samuel 7.1–8",
+          "book": "1sm",
+          "chapter": 7,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.7.NVI"
+        },
+        "contextNote": "A água derramada no chão em Mispá simbolizava o derramamento do coração quebrantado diante de Deus (cf. Lm 2.19).",
+        "comments": [
+          {
+            "characterId": "criacao",
+            "role": "Súplica em Mispá",
+            "text": "Temendo o avanço dos filisteus, o povo suplicou a Samuel que não parasse de clamar ao Senhor em favor de Israel."
+          }
+        ]
+      },
+      {
+        "id": "post-1sm07-ebenezer",
+        "type": "image",
+        "characterId": "samuel",
+        "time": "Entre Mispá e Sem",
+        "ref": "1 Sm 7.9–17 · ONBV",
+        "badge": "1 Samuel 7 · Parte 2/2 · A Pedra Ebenézer",
+        "image": "assets/media/1sm_07/1sm07_ebenezer_post.jpg",
+        "mediaHint": "Samuel erguendo uma grande pedra memorial entre Mispá e Sem, com o céu ainda carregado de trovões sobre as colinas e o povo de Israel ao redor.",
+        "featuredCharacters": [
+          "samuel"
+        ],
+        "likes": 945,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Enquanto eu oferecia um cordeiro em holocausto e clamava por Israel, o Senhor fez trovoar forte dos céus sobre os filisteus e os lançou em pânico total! Ergui uma pedra memorial entre Mispá e Sem e a chamei de "
           },
           {
             "type": "term",
@@ -65,26 +100,20 @@
           },
           {
             "type": "text",
-            "value": ", porque até aqui o Senhor nos ajudou!"
+            "value": ", porque até aqui o Senhor nos ajudou! E todos os dias em que julguei Israel em Betel, Gilgal, Mispá e Ramá, houve paz."
           }
         ],
         "verse": {
-          "id": "1sm-07-1-17",
-          "ref": "1 Samuel 7.1–17",
+          "id": "1sm-07-9-17",
+          "ref": "1 Samuel 7.9–17",
           "book": "1sm",
           "chapter": 7,
-          "fromVerse": 1,
+          "fromVerse": 9,
           "toVerse": 17,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.7.NVI"
         },
         "contextNote": "1 Sm 7 inverte 1 Sm 4: o mesmo inimigo, a mesma região, mas agora com arrependimento em vez de superstição.",
-        "comments": [
-          {
-            "characterId": "anciaos_israel",
-            "role": "Anciãos de Israel",
-            "text": "Não pare de clamar ao Senhor por nós, Samuel, para que Ele nos livre dos filisteus!"
-          }
-        ]
+        "comments": []
       }
     ]
   },

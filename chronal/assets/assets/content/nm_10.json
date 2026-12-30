@@ -43,42 +43,103 @@
   "postsByEra": {
     "nm_10": [
       {
-        "id": "post-nm10-trombetas-partida",
+        "id": "post-nm10-trombetas-prata",
         "type": "image",
         "characterId": "moises",
-        "time": "Deserto do Sinai → Deserto de Parã",
-        "ref": "Nm 10.1–36 · ONBV",
-        "badge": "Números 10 · Capítulo completo · Início da marcha",
-        "image": "assets/media/nm_10/nm10_partida_sinai_post.jpg",
-        "mediaHint": "Cena épica ao amanhecer: a Arca da Aliança coberta de azul segue à frente das doze tribos marchando em ordem com estandartes ao vento, deixando o Monte Sinai para trás.",
+        "time": "Sinai · Trombetas de Prata",
+        "ref": "Nm 10.1–10 · ONBV",
+        "badge": "Números 10 · Parte 1/3 · Duas Trombetas de Prata",
+        "image": "assets/media/nm_10/nm10_trombetas_prata_post.jpg",
+        "mediaHint": "Diante do Tabernáculo, os filhos sacerdotes de Arão tocam duas longas trombetas de prata batida convocando o acampamento inteiro para se preparar para a grande partida.",
         "featuredCharacters": [
           "moises",
-          "arao",
-          "calebe",
-          "josue"
+          "arao"
         ],
-        "likes": 832,
+        "likes": 790,
         "captionParts": [
           {
             "type": "text",
-            "value": "Com o som claro das duas trombetas de prata batida, a Nuvem se ergueu do Tabernáculo e levantamos acampamento! Convidei meu cunhado Hobabe para caminhar conosco como nossos olhos no deserto e partilhar do bem que o Senhor nos prometeu. E enquanto a Arca seguia três dias à frente buscando lugar de descanso, meu clamor ecoou: "
+            "value": "O Senhor mandou forjar duas trombetas de prata batida tocadas pelos sacerdotes: toques curtos anunciam a partida de cada divisão, toques longos convocam a assembleia — e também soarão em cada festa alegre como memorial diante de Deus!"
+          }
+        ],
+        "verse": {
+          "id": "nm-10-1-10",
+          "ref": "Números 10.1–10",
+          "book": "nm",
+          "chapter": 10,
+          "fromVerse": 1,
+          "toVerse": 10,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.10.NVI"
+        },
+        "contextNote": "A comunicação sonora coordenava centenas de milhares de pessoas no deserto.",
+        "comments": []
+      },
+      {
+        "id": "post-nm10-partida-sinai",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Deserto do Sinai → Parã",
+        "ref": "Nm 10.11–28 · ONBV",
+        "badge": "Números 10 · Parte 2/3 · A Nuvem Se Ergue do Sinai!",
+        "image": "assets/media/nm_10/nm10_partida_sinai_post.jpg",
+        "mediaHint": "Depois de quase um ano no Sinai, a coluna de nuvem se ergue do Tabernáculo e Israel inicia a marcha ordenada com Judá na frente e os levitas carregando a Tenda.",
+        "featuredCharacters": [
+          "moises",
+          "arao"
+        ],
+        "likes": 895,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No vigésimo dia do segundo mês do segundo ano, a nuvem se levantou do Tabernáculo! Deixamos o monte Sinai depois de quase um ano — Judá saiu na vanguarda, os levitas desmontaram e carregaram a Tenda, e todas as doze tribos marcharam rumo a Parã!"
+          }
+        ],
+        "verse": {
+          "id": "nm-10-11-28",
+          "ref": "Números 10.11–28",
+          "book": "nm",
+          "chapter": 10,
+          "fromVerse": 11,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.10.NVI"
+        },
+        "contextNote": "A partida do Sinai marca a transição da constituição do povo (Êx 19–Nm 10) para a caminhada rumo a Canaã.",
+        "comments": []
+      },
+      {
+        "id": "post-nm10-levanta-senhor",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Estrada do Deserto · Três Dias de Marcha",
+        "ref": "Nm 10.29–36 · ONBV",
+        "badge": "Números 10 · Parte 3/3 · Levanta-te, Senhor!",
+        "image": "assets/media/nm_10/nm10_arca_marcha_sinai_post.jpg",
+        "mediaHint": "A arca da aliança vai três dias adiante buscando lugar de descanso enquanto Moisés convida seu cunhado Hobabe e proclama 'Levanta-te, Senhor!'.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 932,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Convidei meu cunhado Hobabe para caminhar conosco como nossos olhos no deserto! E sempre que a arca partia adiante buscando lugar de descanso, eu clamava: "
           },
           {
             "type": "term",
             "key": "levantaTeSenhor",
-            "value": "“Levanta-te, Senhor!”"
+            "value": "Levanta-te, Senhor"
           },
           {
             "type": "text",
-            "value": ""
+            "value": "! E quando ela pousava: Volta, Senhor, aos milhares de Israel!"
           }
         ],
         "verse": {
-          "id": "nm-10-1-36",
-          "ref": "Números 10.1–36",
+          "id": "nm-10-29-36",
+          "ref": "Números 10.29–36",
           "book": "nm",
           "chapter": 10,
-          "fromVerse": 1,
+          "fromVerse": 29,
           "toVerse": 36,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.10.NVI"
         },

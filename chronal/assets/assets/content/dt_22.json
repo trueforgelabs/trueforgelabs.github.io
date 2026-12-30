@@ -19,8 +19,11 @@
       "description": "Moisés detalha a ética do cuidado cotidiano: devolver o animal ou manto perdido sem fingir que não viu, construir parapeitos nos telhados para evitar quedas, poupar a ave mãe no ninho e defender a mulher inocente contra calúnia e violência.",
       "avatars": [
         "moises",
-        "filhas_zelofeade",
-        "anciaos_israel",
+        "maala",
+        "noa",
+        "hogla",
+        "milca_zelofeade",
+        "tirza_zelofeade",
         "criacao"
       ],
       "playable": true
@@ -46,49 +49,88 @@
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Amor nos Detalhes",
-        "ref": "Dt 22.1–30 · ONBV",
-        "badge": "Deuteronômio 22 · Vizinhança, Segurança & Proteção",
+        "ref": "Dt 22.1–12 · ONBV",
+        "badge": "Deuteronômio 22 · Parte 1/2 · Não Te Escondas do Teu Irmão!",
         "image": "assets/media/dt_22/dt22_cuidado_proximo_post.jpg",
         "mediaHint": "Construtores erguendo um parapeito seguro no terraço de uma casa em Canaã enquanto abaixo dois vizinhos ajudam juntos a levantar um jumento caído na estrada.",
         "featuredCharacters": [
           "moises",
-          "filhas_zelofeade",
-          "anciaos_israel"
+          "maala",
+          "noa",
+          "hogla",
+          "milca_zelofeade",
+          "tirza_zelofeade"
         ],
         "likes": 904,
         "captionParts": [
           {
             "type": "text",
-            "value": "A indiferença não combina com o povo do Senhor! Se encontrarem o animal ou qualquer bem perdido de um irmão — mesmo que não o conheçam —, "
+            "value": "Se vir o boi ou a ovelha do seu vizinho perdidos, leve-os de volta — "
           },
           {
             "type": "term",
             "key": "naoTeEscondas",
-            "value": "não te esconderás deles; certamente os devolverás ao teu irmão"
+            "value": "não finja que não viu"
           },
           {
             "type": "text",
-            "value": ". Ajudem a levantar o animal caído no caminho; façam parapeito no terraço da casa nova para que ninguém caia; poupem a ave mãe no ninho; usem borlas nos quatro cantos do manto; e defendam com rigor a honra e a inocência da mulher contra toda calúnia ou violência!"
+            "value": "! Proteja a mãe pássaro no ninho e construa parapeito no terraço da sua casa nova para ninguém cair!"
           }
         ],
         "verse": {
-          "id": "dt-22-1-30",
-          "ref": "Deuteronômio 22.1–30",
+          "id": "dt-22-1-12",
+          "ref": "Deuteronômio 22.1–12",
           "book": "dt",
           "chapter": 22,
           "fromVerse": 1,
-          "toVerse": 30,
+          "toVerse": 12,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.22.NVI"
         },
         "contextNote": "Dt 22.8 ('parapeito no terraço') é o primeiro código de segurança preventiva em arquitetura registrado na literatura antiga.",
         "comments": [
           {
-            "characterId": "filhas_zelofeade",
-            "role": "Marco de justiça e coragem",
+            "characterId": "noa",
+            "role": "Filha de Zelofeade",
             "text": "Ver a lei punir o marido caluniador e declarar a absoluta inocência da mulher atacada no campo nos mostra que Deus protege a honra e a vida de cada filha de Israel!",
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-dt22-protecao-honra",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Amor nos Detalhes",
+        "ref": "Dt 22.13–30 · ONBV",
+        "badge": "Deuteronômio 22 · Parte 2/2 · Protegendo a Honra e a Inocência",
+        "image": "assets/media/dt_22/dt22_protecao_honra_post.jpg",
+        "mediaHint": "Diante dos anciãos no portão da cidade, juízes defendem com rigor uma jovem acusada injustamente pelo marido, aplicando multa pesada ao caluniador.",
+        "featuredCharacters": [
+          "moises",
+          "maala",
+          "noa",
+          "hogla",
+          "milca_zelofeade",
+          "tirza_zelofeade"
+        ],
+        "likes": 894,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No casamento, a honra da mulher é defendida publicamente no portão: se um marido caluniar injustamente a esposa, os anciãos o punem e protegem a dignidade dela — e toda violência contra uma inocente no campo recai inteiramente sobre o agressor!"
+          }
+        ],
+        "verse": {
+          "id": "dt-22-13-30",
+          "ref": "Deuteronômio 22.13–30",
+          "book": "dt",
+          "chapter": 22,
+          "fromVerse": 13,
+          "toVerse": 30,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.22.NVI"
+        },
+        "contextNote": "Cada ensinamento em Moabe traduz o amor a Deus em justiça prática na vida diária.",
+        "comments": []
       }
     ]
   },

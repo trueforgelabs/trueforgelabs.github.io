@@ -67,32 +67,23 @@
   "postsByEra": {
     "1rs_22": [
       {
-        "id": "post-1rs22-micaias-ramote",
-        "type": "image",
-        "characterId": "micaias",
-        "time": "Porta de Samaria · Conselho de Guerra",
-        "ref": "1 Rs 22.1–53 · ONBV",
-        "badge": "1 Reis 22 · Ramote-Gileade · Ovelhas sem Pastor",
-        "image": "assets/media/1rs_22/1rs22_micaias_ramote_post.jpg",
-        "mediaHint": "O profeta Micaías de pé diante de Acabe e Josafá sentados em tronos à porta de Samaria, enquanto quatrocentos profetas gesticulam e um deles ergue chifres de ferro.",
+        "id": "post-1rs22-falsos-profetas",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Eira do Portão de Samaria",
+        "ref": "1 Rs 22.1–14 · ONBV",
+        "badge": "1 Reis 22 · Parte 1/4 · Quatrocentos Profetas e Chifres de Ferro",
+        "image": null,
+        "mediaHint": "Na grande eira aberta diante do portão de Samaria, os reis Acabe de Israel e Josafá de Judá sentados lado a lado em tronos com mantos reais assistem Zedequias brandir chifres de ferro em meio a uma multidão de profetas aduladores.",
         "featuredCharacters": [
-          "micaias",
-          "acabe"
+          "acabe",
+          "micaias"
         ],
-        "likes": 914,
+        "likes": 790,
         "captionParts": [
           {
             "type": "text",
-            "value": "Quatrocentos profetas disseram ao rei: suba, e vencerá! Eu contei o que vi: Israel espalhado pelos montes "
-          },
-          {
-            "type": "term",
-            "key": "ovelhasSemPastor",
-            "value": "como ovelhas sem pastor"
-          },
-          {
-            "type": "text",
-            "value": ". Um deles me deu um tapa na cara, e "
+            "value": "Depois de três anos sem guerra com a Síria, "
           },
           {
             "type": "mention",
@@ -101,24 +92,243 @@
           },
           {
             "type": "text",
-            "value": " mandou me prender a pão e água até ele voltar. Respondi: se você voltar em paz, o Senhor não falou por mim."
+            "value": " convidou Josafá, rei de Judá, para retomar Ramote-Gileade. Quatrocentos profetas prometeram vitória fácil diante dos dois tronos, e Zedequias até forjou chifres de ferro! Mas Josafá insistiu em ouvir um verdadeiro profeta do Senhor — e mandaram buscar o temido "
+          },
+          {
+            "type": "mention",
+            "characterId": "micaias",
+            "value": "@micaias.profeta"
+          },
+          {
+            "type": "text",
+            "value": "."
           }
         ],
         "verse": {
-          "id": "1rs-22-1-53",
-          "ref": "1 Reis 22.1–53",
+          "id": "1rs-22-1-14",
+          "ref": "1 Reis 22.1–14",
           "book": "1rs",
           "chapter": 22,
           "fromVerse": 1,
-          "toVerse": 53,
+          "toVerse": 14,
           "externalUrl": "https://www.bible.com/pt/bible/129/1KI.22.NVI"
         },
-        "contextNote": "1 Reis termina com a morte de Acabe e o reinado de seu filho Acazias, que segue os caminhos do pai e da mãe (1 Rs 22.51–53); a história de Elias continua em 2 Reis.",
+        "contextNote": "Josafá percebe que os quatrocentos profetas apenas repetem o que Acabe deseja ouvir, insistindo na voz independente de Micaías.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_22/1rs22_falsos_profetas_post.jpg",
+            "label": "1/2 · Acabe, Josafá e Zedequias com chifres de ferro (1 Rs 22.1–12)",
+            "featuredCharacters": [
+              "acabe"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_22/1rs22_mensageiro_micaias_frame.jpg",
+            "label": "2/2 · Mensageiro pressiona Micaías a concordar no caminho (1 Rs 22.13–14)",
+            "featuredCharacters": [
+              "micaias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs22-micaias-ramote",
+        "type": "carousel",
+        "characterId": "micaias",
+        "time": "Portão de Samaria",
+        "ref": "1 Rs 22.15–28 · ONBV",
+        "badge": "1 Reis 22 · Parte 2/4 · Ovelhas Sem Pastor",
+        "image": null,
+        "mediaHint": "Diante dos dois tronos reais no portão de Samaria, o intrépido profeta Micaías mantém o olhar sereno e firme ao proclamar sua visão celestial e a queda de Acabe, enquanto o furioso Zedequias ergue a mão e guardas vêm levá-lo à prisão.",
+        "featuredCharacters": [
+          "micaias",
+          "inla",
+          "acabe"
+        ],
+        "likes": 935,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O mensageiro tentou me pressionar para concordar com os quatrocentos, mas eu só falo o que o Senhor mandar! Quando "
+          },
+          {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
+            "type": "text",
+            "value": " me intimou a dizer a verdade, revelei minha visão: vi todo Israel espalhado pelos montes como "
+          },
+          {
+            "type": "term",
+            "key": "ovelhasSemPastor",
+            "value": "ovelhas sem pastor"
+          },
+          {
+            "type": "text",
+            "value": ", e um espírito de mentira na boca dos seus profetas! Levei uma bofetada de Zedequias e fui mandado à prisão a pão e água — mas avisei: se você voltar em paz, o Senhor não falou por mim!"
+          }
+        ],
+        "verse": {
+          "id": "1rs-22-15-28",
+          "ref": "1 Reis 22.15–28",
+          "book": "1rs",
+          "chapter": 22,
+          "fromVerse": 15,
+          "toVerse": 28,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.22.NVI"
+        },
+        "contextNote": "Micaías, filho de Inlá, encarna a coragem do profeta solitário que prefere a prisão à bajulação do poder.",
         "comments": [
           {
             "characterId": "acabe",
             "role": "Rei de Israel",
             "text": "Eu não disse que ele nunca profetiza nada de bom a meu respeito, só desgraça?"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1rs_22/1rs22_micaias_ramote_post.jpg",
+            "label": "1/2 · Profecia de Micaías e fúria de Zedequias no portão (1 Rs 22.15–25)",
+            "featuredCharacters": [
+              "micaias",
+              "acabe"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_22/1rs22_prisao_micaias_frame.jpg",
+            "label": "2/2 · Guardas levam Micaías à prisão a pão e água (1 Rs 22.26–28)",
+            "featuredCharacters": [
+              "micaias",
+              "acabe"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs22-flecha-acabe",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Campo de Batalha · Ramote-Gileade",
+        "ref": "1 Rs 22.29–40 · ONBV",
+        "badge": "1 Reis 22 · Parte 3/4 · A Flecha ao Acaso",
+        "image": null,
+        "mediaHint": "No entardecer poeirento do campo de batalha de Ramote-Gileade, o rei Acabe disfarçado em armadura comum de soldado vacila ferido em sua carruagem atingido por uma flecha perdida entre as juntas da couraça, enquanto a batalha ruge ao fundo.",
+        "featuredCharacters": [
+          "acabe",
+          "micaias"
+        ],
+        "likes": 860,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
+            "type": "text",
+            "value": " entrou disfarçado na batalha tentando escapar da profecia de "
+          },
+          {
+            "type": "mention",
+            "characterId": "micaias",
+            "value": "@micaias.profeta"
+          },
+          {
+            "type": "text",
+            "value": ", deixando Josafá com as vestes reais — mas Deus livrou Josafá quando este clamou. Um arqueiro sírio atirou uma flecha sem mirar, ao acaso, e ela acertou exatamente entre as juntas da armadura de Acabe. Sustentado de pé na carruagem até o pôr do sol, ele morreu e sua palavra profética se cumpriu em Samaria."
+          }
+        ],
+        "verse": {
+          "id": "1rs-22-29-40",
+          "ref": "1 Reis 22.29–40",
+          "book": "1rs",
+          "chapter": 22,
+          "fromVerse": 29,
+          "toVerse": 40,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.22.NVI"
+        },
+        "contextNote": "Nenhum disfarce humano frustra a soberania de Deus: o que pareceu um tiro 'ao acaso' cumpriu palavra por palavra o juízo de Elias e Micaías.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_22/1rs22_acabe_disfarce_frame.jpg",
+            "label": "1/2 · Acabe se disfarça de soldado antes da batalha (1 Rs 22.29–33)",
+            "featuredCharacters": [
+              "acabe"
+            ]
+          },
+          {
+            "image": "assets/media/1rs_22/1rs22_flecha_acabe_post.jpg",
+            "label": "2/2 · A flecha ao acaso fere Acabe em Ramote-Gileade (1 Rs 22.34–40)",
+            "featuredCharacters": [
+              "acabe"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-1rs22-josafa-acazias",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Jerusalém, Eziom-Geber e Samaria",
+        "ref": "1 Rs 22.41–53 · ONBV",
+        "badge": "1 Reis 22 · Parte 4/4 · Dois Caminhos em Dois Reinos",
+        "image": null,
+        "mediaHint": "Na costa rochosa de Eziom-Geber junto ao mar Vermelho, grandes navios de madeira recém-construídos jazem despedaçados nas rochas enquanto o justo rei Josafá de Judá observa reflexivo ao lado de seus conselheiros.",
+        "featuredCharacters": [
+          "acabe",
+          "jezabel"
+        ],
+        "likes": 748,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em Judá, Josafá andou fielmente nos caminhos de seu pai Asa e fez o que agrada ao Senhor — embora seus navios mercantes tenham se despedaçado em Eziom-Geber antes de partir para Ofir. Já no norte, em Samaria, Acazias sucedeu seus pais "
+          },
+          {
+            "type": "mention",
+            "characterId": "acabe",
+            "value": "@acabe.samaria"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "jezabel",
+            "value": "@jezabel.sidom"
+          },
+          {
+            "type": "text",
+            "value": " e continuou servindo a Baal, provocando a ira do Senhor Deus de Israel."
+          }
+        ],
+        "verse": {
+          "id": "1rs-22-41-53",
+          "ref": "1 Reis 22.41–53",
+          "book": "1rs",
+          "chapter": 22,
+          "fromVerse": 41,
+          "toVerse": 53,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1KI.22.NVI"
+        },
+        "contextNote": "1 Reis termina com a morte de Acabe e o reinado de seu filho Acazias, que segue os caminhos do pai e da mãe (1 Rs 22.51–53); a história de Elias continua em 2 Reis.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/1rs_22/1rs22_josafa_acazias_post.jpg",
+            "label": "1/2 · Navios despedaçados de Josafá em Eziom-Geber (1 Rs 22.41–50)"
+          },
+          {
+            "image": "assets/media/1rs_22/1rs22_acazias_samaria_frame.jpg",
+            "label": "2/2 · Acazias assume o trono de Samaria seguindo Baal (1 Rs 22.51–53)",
+            "featuredCharacters": [
+              "jezabel"
+            ]
           }
         ]
       }

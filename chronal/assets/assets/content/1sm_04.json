@@ -42,24 +42,23 @@
   "postsByEra": {
     "1sm_04": [
       {
-        "id": "post-1sm04-arca-capturada",
-        "type": "image",
+        "id": "post-1sm04-arca-batalha",
+        "type": "carousel",
         "characterId": "criacao",
-        "time": "Portão de Siló · Notícia de Ebenézer",
-        "ref": "1 Sm 4.1–22 · ONBV",
-        "badge": "1 Samuel 4 · Ebenézer · A Arca Capturada",
-        "image": "assets/media/1sm_04/1sm04_arca_capturada_post.jpg",
-        "mediaHint": "Um mensageiro benjamita com a roupa rasgada e terra na cabeça chegando correndo ao portão de Siló, onde o idoso Eli, cego, está sentado numa cadeira à beira do caminho.",
+        "time": "Ebenézer e Afeque",
+        "ref": "1 Sm 4.1–11 · ONBV",
+        "badge": "1 Samuel 4 · Parte 1/2 · A Arca no Campo de Batalha",
+        "image": null,
+        "mediaHint": "A arca da aliança levada ao campo de batalha em Ebenézer em meio ao choque com os filisteus, enquanto Hofni e Fineias caem e o exército de Israel recua.",
         "featuredCharacters": [
-          "eli",
           "hofni_fineias",
           "fineias_eli"
         ],
-        "likes": 848,
+        "likes": 684,
         "captionParts": [
           {
             "type": "text",
-            "value": "Um benjamita correu do campo de batalha até Siló: Israel fugiu, "
+            "value": "Depois da primeira derrota diante dos filisteus, Israel mandou buscar a arca da aliança em Siló como se fosse um amuleto de guerra. "
           },
           {
             "type": "mention",
@@ -77,7 +76,54 @@
           },
           {
             "type": "text",
-            "value": " morreram e a arca de Deus foi tomada! Quando ouviu falar da arca, "
+            "value": " a carregaram até o acampamento, mas o resultado foi desastre: trinta mil homens caíram, os dois irmãos morreram e a arca de Deus foi tomada."
+          }
+        ],
+        "verse": {
+          "id": "1sm-04-1-11",
+          "ref": "1 Samuel 4.1–11",
+          "book": "1sm",
+          "chapter": 4,
+          "fromVerse": 1,
+          "toVerse": 11,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.4.NVI"
+        },
+        "contextNote": "A arca não era um talismã mágico: a presença de Deus exigia fidelidade, não superstição.",
+        "comments": [
+          {
+            "characterId": "fineias_eli",
+            "role": "Sacerdote de Siló",
+            "text": "Achamos que, com a arca ao nosso lado, ninguém poderia nos vencer."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_04/1sm04_derrota_afeca_frame.jpg",
+            "label": "1/2 · Após derrota inicial, anciãos buscam a Arca em Siló (1 Sm 4.1–4)"
+          },
+          {
+            "image": "assets/media/1sm_04/1sm04_arca_batalha_post.jpg",
+            "label": "2/2 · O grito no acampamento e a captura da Arca pelos filisteus (1 Sm 4.5–11)"
+          }
+        ]
+      },
+      {
+        "id": "post-1sm04-arca-capturada",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Portão de Siló",
+        "ref": "1 Sm 4.12–22 · ONBV",
+        "badge": "1 Samuel 4 · Parte 2/2 · Icabode",
+        "image": null,
+        "mediaHint": "Um mensageiro benjamita com roupas rasgadas e poeira na cabeça chegando correndo ao portão de Siló diante do idoso Eli, cego aos 98 anos, sentado junto à estrada.",
+        "featuredCharacters": [
+          "eli"
+        ],
+        "likes": 719,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Um mensageiro de Benjamim correu do campo de batalha com as vestes rasgadas e terra na cabeça até onde "
           },
           {
             "type": "mention",
@@ -86,7 +132,7 @@
           },
           {
             "type": "text",
-            "value": " caiu da cadeira para trás e morreu. A nora dele, ao dar à luz, chamou o menino de "
+            "value": ", aos noventa e oito anos, vigiava ansioso pela arca. Ao ouvir que a arca fora capturada, Eli caiu da cadeira para trás e morreu. Naquela mesma hora nasceu o neto chamado "
           },
           {
             "type": "term",
@@ -95,24 +141,31 @@
           },
           {
             "type": "text",
-            "value": "."
+            "value": " — a glória se foi de Israel."
           }
         ],
         "verse": {
-          "id": "1sm-04-1-22",
-          "ref": "1 Samuel 4.1–22",
+          "id": "1sm-04-12-22",
+          "ref": "1 Samuel 4.12–22",
           "book": "1sm",
           "chapter": 4,
-          "fromVerse": 1,
+          "fromVerse": 12,
           "toVerse": 22,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.4.NVI"
         },
         "contextNote": "Jeremias usará Siló como advertência: o lugar onde Deus fez habitar o seu nome foi abandonado por causa da maldade de Israel (Jr 7.12).",
-        "comments": [
+        "comments": [],
+        "slides": [
           {
-            "characterId": "fineias_eli",
-            "role": "Sacerdote de Siló",
-            "text": "Achamos que, com a arca ao nosso lado, ninguém poderia nos vencer."
+            "image": "assets/media/1sm_04/1sm04_arca_capturada_post.jpg",
+            "label": "1/2 · Corredor de Benjamim traz a triste notícia ao cego Eli (1 Sm 4.12–18)",
+            "featuredCharacters": [
+              "eli"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_04/1sm04_icabode_frame.jpg",
+            "label": "2/2 · Icabode: a glória se foi de Israel em Siló (1 Sm 4.19–22)"
           }
         ]
       }

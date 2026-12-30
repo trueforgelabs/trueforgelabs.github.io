@@ -30,7 +30,7 @@
         "characterId": "elias",
         "time": "Caminho de Ecrom · Colina de Elias",
         "image": "assets/media/2rs_01/2rs01_fogo_do_ceu_post.jpg",
-        "mediaHint": "O profeta Elias, vestido de pelos e cinto de couro, sentado no alto de uma colina enquanto fogo desce do céu sobre um oficial e cinquenta soldados com lanças ao pé do monte.",
+        "mediaHint": "Plano aberto e dramático: uma coluna de fogo desce do céu sobre a encosta onde está a tropa, reduzida a silhuetas na luz. No alto, Elias de pé, com o manto ao vento, sem gesto de triunfo. Aparência canônica: Elias.",
         "ref": "2 Rs 1.1–18 · ONBV",
         "caption": "Os mensageiros do rei iam a Ecrom consultar Baal-Zebube. Saí ao encontro deles: por acaso não há Deus em Israel?"
       }
@@ -39,14 +39,84 @@
   "postsByEra": {
     "2rs_01": [
       {
+        "id": "post-2rs01-consultem-o-deus-de-ecrom",
+        "type": "carousel",
+        "characterId": "elias",
+        "time": "Samaria · Caminho de Ecrom",
+        "ref": "2 Rs 1.1–8 · ONBV",
+        "badge": "2 Reis 1 · Parte 1/3 · Não Há Deus em Israel?",
+        "image": null,
+        "mediaHint": "Contra-plongée do pátio do palácio de Samaria: o rei Acazias de Israel (uns 25 anos, magro, barba castanha rala, túnica púrpura bordada) despenca do terraço do andar de cima, com a grade de madeira partida ao redor dele. Servos correm assustados embaixo. Céu claro ocupa o lado direito.",
+        "featuredCharacters": [
+          "elias"
+        ],
+        "likes": 730,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O rei caiu do terraço e mandou perguntar ao deus de Ecrom se iria sarar. O anjo do Senhor me enviou ao encontro dos mensageiros: por acaso não há Deus em Israel? Digam ao rei que ele não se levantará mais daquela cama. Eles nem souberam dizer o meu nome. Bastou falarem da roupa de pelos e do cinto de couro."
+          }
+        ],
+        "verse": {
+          "id": "2rs-01-1-8",
+          "ref": "2 Reis 1.1–8",
+          "book": "2rs",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.1.NVI"
+        },
+        "contextNote": "Acazias é filho de Acabe e de Jezabel. Baal-Zebube era o deus de Ecrom, cidade dos filisteus.",
+        "comments": [
+          {
+            "characterId": "jezabel",
+            "role": "Rainha-mãe",
+            "text": "Meu filho está de cama, e esse homem ainda ameaça a minha casa!"
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_01/2rs01_queda_do_terraco_frame.jpg",
+            "label": "1/5 · A queda do rei (2 Rs 1.1–2)",
+            "mediaHint": "Contra-plongée do pátio do palácio de Samaria: o rei Acazias de Israel (uns 25 anos, magro, barba castanha rala, túnica púrpura bordada) despenca do terraço do andar de cima, com a grade de madeira partida ao redor dele. Servos correm assustados embaixo. Céu claro ocupa o lado direito."
+          },
+          {
+            "image": "assets/media/2rs_01/2rs01_anjo_fala_com_elias_frame.jpg",
+            "label": "2/5 · O anjo fala com Elias (2 Rs 1.3)",
+            "mediaHint": "Plano médio num monte pedregoso ao entardecer: Elias ergue o rosto, iluminado de lado pela luz do anjo do Senhor, visto como figura luminosa de vestes brancas. Lá embaixo, pequena, a estrada com os mensageiros. Aparência canônica: Elias.",
+            "featuredCharacters": [
+              "elias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_01/2rs01_mensageiros_na_estrada_frame.jpg",
+            "label": "3/5 · Elias barra os mensageiros (2 Rs 1.4)",
+            "mediaHint": "Plano aberto na estrada para Ecrom: Elias, de cajado erguido, para no meio do caminho e obriga três mensageiros montados a frear os animais. Poeira no ar e expressão de espanto nos cavaleiros. Aparência canônica: Elias.",
+            "featuredCharacters": [
+              "elias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_01/2rs01_mensageiros_voltam_frame.jpg",
+            "label": "4/5 · A volta apressada (2 Rs 1.5–7)",
+            "mediaHint": "Quarto real de Samaria, rico, com marfim e cortinas: o rei Acazias de Israel (uns 25 anos, magro, barba castanha rala, túnica púrpura bordada), enfaixado na cama, ergue-se sobre o cotovelo e interroga os três mensageiros, ainda cobertos de poeira."
+          },
+          {
+            "image": "assets/media/2rs_01/2rs01_rei_reconhece_elias_frame.jpg",
+            "label": "5/5 · “Só pode ser Elias” (2 Rs 1.8)",
+            "mediaHint": "Close do rosto do rei Acazias de Israel (uns 25 anos, magro, barba castanha rala, túnica púrpura bordada), pálido, com os olhos arregalados ao entender quem falou. No fundo desfocado, um mensageiro mostra com as mãos a largura do cinto."
+          }
+        ]
+      },
+      {
         "id": "post-2rs01-fogo-do-ceu",
-        "type": "image",
+        "type": "carousel",
         "characterId": "elias",
         "time": "Caminho de Ecrom · Colina de Elias",
-        "ref": "2 Rs 1.1–18 · ONBV",
-        "badge": "2 Reis 1 · Samaria · Há Deus em Israel",
-        "image": "assets/media/2rs_01/2rs01_fogo_do_ceu_post.jpg",
-        "mediaHint": "O profeta Elias, vestido de pelos e cinto de couro, sentado no alto de uma colina enquanto fogo desce do céu sobre um oficial e cinquenta soldados com lanças ao pé do monte.",
+        "ref": "2 Rs 1.9–14 · ONBV",
+        "badge": "2 Reis 1 · Parte 2/3 · Fogo do Céu",
+        "image": null,
+        "mediaHint": "Vista de baixo, por trás do primeiro oficial e dos cinquenta soldados com lanças: no alto da colina, pequeno contra o céu, Elias está sentado e calmo. O oficial aponta para ele com arrogância. Aparência canônica: Elias.",
         "featuredCharacters": [
           "elias"
         ],
@@ -54,29 +124,117 @@
         "captionParts": [
           {
             "type": "text",
-            "value": "O rei mandou cinquenta soldados me buscarem: homem de Deus, desça! Respondi: se eu sou um homem de Deus, que desça fogo do céu! E desceu, duas vezes. O terceiro oficial se ajoelhou e pediu pela vida dos seus homens. Desci com ele e disse ao rei "
+            "value": "O rei mandou cinquenta soldados me buscarem: homem de Deus, desça! Respondi: se eu sou um homem de Deus, que desça fogo do céu! E desceu, duas vezes. O terceiro oficial não veio dar ordens. Ajoelhou-se aos meus pés, tremendo, e pediu pela vida dele e dos seus cinquenta homens."
+          }
+        ],
+        "verse": {
+          "id": "2rs-01-9-14",
+          "ref": "2 Reis 1.9–14",
+          "book": "2rs",
+          "chapter": 1,
+          "fromVerse": 9,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.1.NVI"
+        },
+        "contextNote": "O fogo já tinha caído do céu no monte Carmelo, diante dos profetas de Baal (1 Rs 18.38).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_01/2rs01_oficial_na_colina_frame.jpg",
+            "label": "1/4 · “Desça, por ordem do rei!” (2 Rs 1.9)",
+            "mediaHint": "Vista de baixo, por trás do primeiro oficial e dos cinquenta soldados com lanças: no alto da colina, pequeno contra o céu, Elias está sentado e calmo. O oficial aponta para ele com arrogância. Aparência canônica: Elias.",
+            "featuredCharacters": [
+              "elias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_01/2rs01_fogo_do_ceu_post.jpg",
+            "label": "2/4 · O fogo desce (2 Rs 1.10)",
+            "mediaHint": "Plano aberto e dramático: uma coluna de fogo desce do céu sobre a encosta onde está a tropa, reduzida a silhuetas na luz. No alto, Elias de pé, com o manto ao vento, sem gesto de triunfo. Aparência canônica: Elias.",
+            "featuredCharacters": [
+              "elias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_01/2rs01_segunda_tropa_frame.jpg",
+            "label": "3/4 · A segunda tropa (2 Rs 1.11–12)",
+            "mediaHint": "Sobre o ombro de Elias, do alto da colina: o segundo oficial grita com a mão em concha, seus cinquenta soldados olham com medo o chão queimado, e as nuvens acima já se abrem em fogo. Aparência canônica: Elias.",
+            "featuredCharacters": [
+              "elias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_01/2rs01_terceiro_oficial_frame.jpg",
+            "label": "4/4 · O oficial que se ajoelha (2 Rs 1.13–14)",
+            "mediaHint": "Plano médio no alto do monte: o terceiro oficial, grisalho, sem elmo, de joelhos aos pés de Elias com as mãos juntas. Atrás dele os soldados abaixam as lanças. Elias o olha com seriedade. Aparência canônica: Elias.",
+            "featuredCharacters": [
+              "elias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs01-elias-diante-do-rei",
+        "type": "carousel",
+        "characterId": "elias",
+        "time": "Samaria · Quarto do Rei",
+        "ref": "2 Rs 1.15–18 · ONBV",
+        "badge": "2 Reis 1 · Parte 3/3 · A Palavra que Não Mudou",
+        "image": null,
+        "mediaHint": "Plano aberto lateral: Elias desce a encosta ao lado do terceiro oficial, com os cinquenta soldados atrás em respeito. Uma luz suave no topo lembra a presença do anjo. Samaria aparece ao longe. Aparência canônica: Elias.",
+        "featuredCharacters": [
+          "elias"
+        ],
+        "likes": 896,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O anjo me disse: não tenha medo, desça com ele. Desci, entrei no palácio e repeti diante da cama o que já tinha mandado dizer. O rei "
           },
           {
             "type": "term",
             "key": "baalZebube",
-            "value": "que ele morreria por ter consultado Baal-Zebube"
+            "value": "morreria por ter consultado Baal-Zebube"
           },
           {
             "type": "text",
-            "value": "."
+            "value": ", como se em Israel não houvesse Deus. E assim aconteceu."
           }
         ],
         "verse": {
-          "id": "2rs-01-1-18",
-          "ref": "2 Reis 1.1–18",
+          "id": "2rs-01-15-18",
+          "ref": "2 Reis 1.15–18",
           "book": "2rs",
           "chapter": 1,
-          "fromVerse": 1,
+          "fromVerse": 15,
           "toVerse": 18,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.1.NVI"
         },
         "contextNote": "Acazias morre sem filhos, e seu irmão Jorão assume o trono de Israel (2 Rs 1.17).",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_01/2rs01_elias_desce_o_monte_frame.jpg",
+            "label": "1/3 · Elias desce o monte (2 Rs 1.15)",
+            "mediaHint": "Plano aberto lateral: Elias desce a encosta ao lado do terceiro oficial, com os cinquenta soldados atrás em respeito. Uma luz suave no topo lembra a presença do anjo. Samaria aparece ao longe. Aparência canônica: Elias.",
+            "featuredCharacters": [
+              "elias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_01/2rs01_elias_diante_do_rei_frame.jpg",
+            "label": "2/3 · Frente a frente com o rei (2 Rs 1.16)",
+            "mediaHint": "Plano médio no quarto real: Elias de pé, com a roupa de pelos em contraste com o luxo do marfim, fala à beira da cama. O rei Acazias de Israel (uns 25 anos, magro, barba castanha rala, túnica púrpura bordada) se encolhe nos travesseiros. Espaço livre entre os dois. Aparência canônica: Elias.",
+            "featuredCharacters": [
+              "elias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_01/2rs01_jorao_assume_frame.jpg",
+            "label": "3/3 · Jorão sobe ao trono (2 Rs 1.17–18)",
+            "mediaHint": "Sala do trono de Samaria em luto, com panos escuros: o rei Jorão de Israel (uns 35 anos, barba preta curta, diadema de ouro e manto azul-escuro com franjas) recebe o diadema de um ancião. Em segundo plano, o leito vazio do irmão é carregado por servos."
+          }
+        ]
       }
     ]
   },
@@ -90,7 +248,7 @@
       "characterId": "elias",
       "videoAsset": "assets/media/2rs_01/videos/2rs01_fogo_do_ceu_reel.mp4",
       "posterAsset": "assets/media/2rs_01/2rs01_fogo_do_ceu_post.jpg",
-      "mediaHint": "O profeta Elias, vestido de pelos e cinto de couro, sentado no alto de uma colina enquanto fogo desce do céu sobre um oficial e cinquenta soldados com lanças ao pé do monte.",
+      "mediaHint": "Plano aberto e dramático: uma coluna de fogo desce do céu sobre a encosta onde está a tropa, reduzida a silhuetas na luz. No alto, Elias de pé, com o manto ao vento, sem gesto de triunfo. Aparência canônica: Elias.",
       "durationLabel": "0:31",
       "likes": 731,
       "caption": "Se eu sou um homem de Deus, que desça fogo do céu! E o fogo desceu.",

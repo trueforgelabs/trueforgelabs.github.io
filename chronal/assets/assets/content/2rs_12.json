@@ -32,7 +32,7 @@
         "characterId": "joas",
         "time": "Templo de Jerusalém · Vigésimo Terceiro Ano",
         "image": "assets/media/2rs_12/2rs12_cofre_do_templo_post.jpg",
-        "mediaHint": "O rei Joás jovem observando sacerdotes despejarem moedas de prata de uma grande caixa com abertura na tampa, ao lado do altar do templo, enquanto pedreiros trabalham ao fundo.",
+        "mediaHint": "Plano médio: o secretário do rei despeja prata da caixa cheia numa mesa e a pesa na balança. Joiada confere, e Joás observa. Pedreiros trabalham ao fundo. Aparência canônica: Joás, Joiada.",
         "ref": "2 Rs 12.1–21 · ONBV",
         "caption": "Ordenei aos sacerdotes que usassem as ofertas para consertar o templo. No vigésimo terceiro ano do meu reinado, nada tinha sido feito."
       }
@@ -41,23 +41,23 @@
   "postsByEra": {
     "2rs_12": [
       {
-        "id": "post-2rs12-cofre-do-templo",
-        "type": "image",
+        "id": "post-2rs12-sacerdotes-sem-reforma",
+        "type": "carousel",
         "characterId": "joas",
         "time": "Templo de Jerusalém · Vigésimo Terceiro Ano",
-        "ref": "2 Rs 12.1–21 · ONBV",
-        "badge": "2 Reis 12 · Jerusalém · A Restauração do Templo",
-        "image": "assets/media/2rs_12/2rs12_cofre_do_templo_post.jpg",
-        "mediaHint": "O rei Joás jovem observando sacerdotes despejarem moedas de prata de uma grande caixa com abertura na tampa, ao lado do altar do templo, enquanto pedreiros trabalham ao fundo.",
+        "ref": "2 Rs 12.1–8 · ONBV",
+        "badge": "2 Reis 12 · Parte 1/3 · Por Que Ainda Não Consertaram?",
+        "image": null,
+        "mediaHint": "Plano aberto: do terraço do palácio, Joás, adulto e jovem, ouve Joiada. Ao longe, nas colinas de Judá, sobem finas colunas de incenso dos altares. Aparência canônica: Joás, Joiada.",
         "featuredCharacters": [
           "joas",
           "joiada"
         ],
-        "likes": 1144,
+        "likes": 807,
         "captionParts": [
           {
             "type": "text",
-            "value": "Chamei "
+            "value": "Cresci entre aquelas paredes e conhecia cada rachadura. Mandei os sacerdotes usarem as ofertas para consertar o templo. No vigésimo terceiro ano do meu reinado, nada tinha sido feito. Chamei "
           },
           {
             "type": "mention",
@@ -66,7 +66,79 @@
           },
           {
             "type": "text",
-            "value": " e os sacerdotes: por que vocês ainda não repararam o templo? Ele furou a tampa de uma caixa e a colocou ao lado do altar. Quando ficava cheia, o meu secretário e o sumo sacerdote contavam a prata e pagavam os pedreiros. "
+            "value": " e os outros: por que vocês ainda não repararam o templo?"
+          }
+        ],
+        "verse": {
+          "id": "2rs-12-1-8",
+          "ref": "2 Reis 12.1–8",
+          "book": "2rs",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.12.NVI"
+        },
+        "contextNote": "Joás faz o que o Senhor aprova enquanto segue as instruções de Joiada, mas os altares das colinas continuam (2 Rs 12.2–3).",
+        "comments": [
+          {
+            "characterId": "joiada",
+            "role": "Sacerdote",
+            "text": "O rei tinha razão. A prata entrava, e as paredes continuavam caindo."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_12/2rs12_altares_nas_colinas_frame.jpg",
+            "label": "1/3 · Incenso nas colinas (2 Rs 12.1–3)",
+            "mediaHint": "Plano aberto: do terraço do palácio, Joás, adulto e jovem, ouve Joiada. Ao longe, nas colinas de Judá, sobem finas colunas de incenso dos altares. Aparência canônica: Joás, Joiada.",
+            "featuredCharacters": [
+              "joas",
+              "joiada"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_12/2rs12_ordem_da_reforma_frame.jpg",
+            "label": "2/3 · A ordem do rei (2 Rs 12.4–5)",
+            "mediaHint": "Plano médio no pátio do templo: Joás, com uns 25 anos, mostra a Joiada uma parede rachada e entrega um saco de prata a um sacerdote. Aparência canônica: Joás, Joiada.",
+            "featuredCharacters": [
+              "joas",
+              "joiada"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_12/2rs12_joas_cobra_sacerdotes_frame.jpg",
+            "label": "3/3 · Nada foi feito (2 Rs 12.6–8)",
+            "mediaHint": "Plano médio tenso: Joás, com uns 30 anos, de braços abertos diante da mesma parede, agora com escoras e mato, cobra um grupo de sacerdotes de olhos baixos. Joiada, muito idoso, ouve apoiado num bastão. Aparência canônica: Joás, Joiada.",
+            "featuredCharacters": [
+              "joas",
+              "joiada"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs12-cofre-do-templo",
+        "type": "carousel",
+        "characterId": "joas",
+        "time": "Templo de Jerusalém · Entrada",
+        "ref": "2 Rs 12.9–16 · ONBV",
+        "badge": "2 Reis 12 · Parte 2/3 · O Cofre ao Lado do Altar",
+        "image": null,
+        "mediaHint": "Detalhe: as mãos enrugadas de Joiada abrem um furo na tampa de uma grande caixa de madeira com uma ferramenta. Lascas no chão, altar desfocado ao fundo. Aparência canônica: Joiada.",
+        "featuredCharacters": [
+          "joiada",
+          "joas"
+        ],
+        "likes": 1144,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "joiada",
+            "value": "@joiada.sacerdote"
+          },
+          {
+            "type": "text",
+            "value": " furou a tampa de uma caixa e a colocou ao lado direito do altar. Quando ficava cheia, o meu secretário e o sumo sacerdote contavam a prata, pesavam e pagavam os carpinteiros e os pedreiros. "
           },
           {
             "type": "term",
@@ -79,20 +151,113 @@
           }
         ],
         "verse": {
-          "id": "2rs-12-1-21",
-          "ref": "2 Reis 12.1–21",
+          "id": "2rs-12-9-16",
+          "ref": "2 Reis 12.9–16",
           "book": "2rs",
           "chapter": 12,
-          "fromVerse": 1,
-          "toVerse": 21,
+          "fromVerse": 9,
+          "toVerse": 16,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.12.NVI"
         },
-        "contextNote": "Para salvar Jerusalém de Hazael, Joás entrega os objetos consagrados por Josafá, Jeorão e Acazias (2 Rs 12.17–18). Depois é morto pelos oficiais em Bete-Milo (12.20).",
+        "contextNote": "O mesmo cuidado aparece na reforma feita por Josias, mais de um século depois (2 Rs 22.7).",
         "comments": [
           {
             "characterId": "joiada",
             "role": "Sacerdote",
             "text": "A caixa fica ao lado direito do altar. Cada oferta irá para os reparos da casa do Senhor."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_12/2rs12_joiada_fura_a_tampa_frame.jpg",
+            "label": "1/3 · O furo na tampa (2 Rs 12.9)",
+            "mediaHint": "Detalhe: as mãos enrugadas de Joiada abrem um furo na tampa de uma grande caixa de madeira com uma ferramenta. Lascas no chão, altar desfocado ao fundo. Aparência canônica: Joiada.",
+            "featuredCharacters": [
+              "joiada"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_12/2rs12_cofre_do_templo_post.jpg",
+            "label": "2/3 · Prata contada e pesada (2 Rs 12.10–12)",
+            "mediaHint": "Plano médio: o secretário do rei despeja prata da caixa cheia numa mesa e a pesa na balança. Joiada confere, e Joás observa. Pedreiros trabalham ao fundo. Aparência canônica: Joás, Joiada.",
+            "featuredCharacters": [
+              "joas",
+              "joiada"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_12/2rs12_reforma_do_templo_frame.jpg",
+            "label": "3/3 · Trabalho honesto (2 Rs 12.13–16)",
+            "mediaHint": "Plano aberto cheio de vida: carpinteiros, pedreiros e cortadores de pedra em andaimes restauram o templo. Um encarregado distribui o pagamento, sorrindo."
+          }
+        ]
+      },
+      {
+        "id": "post-2rs12-tesouro-entregue",
+        "type": "carousel",
+        "characterId": "joas",
+        "time": "Jerusalém · Bete-Milo",
+        "ref": "2 Rs 12.17–21 · ONBV",
+        "badge": "2 Reis 12 · Parte 3/3 · O Ouro que Comprou a Paz",
+        "image": null,
+        "mediaHint": "Plano aberto: Hazael, mais velho e grisalho, deixa a cidade de Gate vencida atrás de si e aponta a espada para as montanhas de Judá. Exército em coluna. Aparência canônica: Hazael.",
+        "featuredCharacters": [
+          "hazael",
+          "joas"
+        ],
+        "likes": 643,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "hazael",
+            "value": "@hazael.damasco"
+          },
+          {
+            "type": "text",
+            "value": " tomou Gate e virou o rosto para Jerusalém. Eu, que tinha consertado a casa do Senhor, esvaziei os cofres dela. Mandei a ele tudo o que meus pais e eu tínhamos consagrado, e ele foi embora. O perigo que veio depois não estava fora dos muros. Estava entre os meus oficiais."
+          }
+        ],
+        "verse": {
+          "id": "2rs-12-17-21",
+          "ref": "2 Reis 12.17–21",
+          "book": "2rs",
+          "chapter": 12,
+          "fromVerse": 17,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.12.NVI"
+        },
+        "contextNote": "Joás é morto por dois homens de confiança, Jozacar e Jeozabade, e Amazias reina em seu lugar (2 Rs 12.20–21).",
+        "comments": [
+          {
+            "characterId": "hazael",
+            "role": "Rei da Síria",
+            "text": "Não precisei atirar uma flecha. Jerusalém me mandou o ouro na estrada."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_12/2rs12_hazael_marcha_frame.jpg",
+            "label": "1/3 · Hazael marcha (2 Rs 12.17)",
+            "mediaHint": "Plano aberto: Hazael, mais velho e grisalho, deixa a cidade de Gate vencida atrás de si e aponta a espada para as montanhas de Judá. Exército em coluna. Aparência canônica: Hazael.",
+            "featuredCharacters": [
+              "hazael"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_12/2rs12_tesouros_entregues_frame.jpg",
+            "label": "2/3 · Os cofres vazios (2 Rs 12.18–19)",
+            "mediaHint": "Interior do templo: Joás, com uns 45 anos, desvia o olhar enquanto levitas carregam taças e escudos de ouro para fora. As prateleiras vazias dominam a cena. Aparência canônica: Joás.",
+            "featuredCharacters": [
+              "joas"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_12/2rs12_conspiracao_em_bete_milo_frame.jpg",
+            "label": "3/3 · A conspiração (2 Rs 12.20–21)",
+            "mediaHint": "Corredor em Bete-Milo à noite: Joás dorme ao fundo, num quarto aberto. Em primeiro plano, dois oficiais de confiança, em silhueta, escondem punhais sob as capas. O ataque não aparece. Aparência canônica: Joás.",
+            "featuredCharacters": [
+              "joas"
+            ]
           }
         ]
       }
@@ -108,7 +273,7 @@
       "characterId": "joas",
       "videoAsset": "assets/media/2rs_12/videos/2rs12_cofre_do_templo_reel.mp4",
       "posterAsset": "assets/media/2rs_12/2rs12_cofre_do_templo_post.jpg",
-      "mediaHint": "O rei Joás jovem observando sacerdotes despejarem moedas de prata de uma grande caixa com abertura na tampa, ao lado do altar do templo, enquanto pedreiros trabalham ao fundo.",
+      "mediaHint": "Plano médio: o secretário do rei despeja prata da caixa cheia numa mesa e a pesa na balança. Joiada confere, e Joás observa. Pedreiros trabalham ao fundo. Aparência canônica: Joás, Joiada.",
       "durationLabel": "0:34",
       "likes": 1182,
       "caption": "Mandei pôr uma caixa com um furo na tampa, e o templo do Senhor foi restaurado.",

@@ -59,12 +59,12 @@
     "lv_23": [
       {
         "id": "post-lv23-festas-primavera",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "1º ao 3º mês · Encontros da Primavera",
         "ref": "Lv 23.1–22 · ONBV",
         "badge": "Levítico 23 · Parte 1/2 · Páscoa a Pentecostes",
-        "image": "assets/media/lv_23/lv23_festas_primavera_post.jpg",
+        "image": null,
         "mediaHint": "Arão erguendo o primeiro feixe dourado da colheita de cevada em gesto de gratidão diante do Tabernáculo enquanto famílias celebram Páscoa, Primícias e Pentecostes.",
         "featuredCharacters": [
           "moises",
@@ -96,16 +96,32 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/LEV.23.NVI"
         },
         "contextNote": "As festas da primavera desenhavam um calendário profético de tirar o fôlego: Páscoa (sacrifício do Cordeiro), Primícias (ressurreição) e cinquenta dias depois Pentecostes (derramamento do Espírito em Atos 2)!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/lv_23/lv23_festas_primavera_post.jpg",
+            "label": "1/2 · Sábado, Páscoa e os primeiros feixes da colheita de cevada (Lv 23.1–14)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/lv_23/lv23_pentecostes_paes_frame.jpg",
+            "label": "2/2 · Festa das Semanas com dois pães novos e cuidado dos pobres (Lv 23.15–22)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          }
+        ]
       },
       {
         "id": "post-lv23-festas-outono-tabernaculos",
-        "type": "image",
+        "type": "carousel",
         "characterId": "arao",
         "time": "7º mês · Trombetas, Expiação e Cabanas",
         "ref": "Lv 23.23–44 · ONBV",
         "badge": "Levítico 23 · Parte 2/2 · Festa dos Tabernáculos",
-        "image": "assets/media/lv_23/lv23_tabernaculos_post.jpg",
+        "image": null,
         "mediaHint": "Noite alegre e luminosa de Sucot: famílias e crianças cantando sob cabanas construídas com ramos de palmeiras, salgueiros e árvores frondosas, olhando as estrelas em gratidão.",
         "featuredCharacters": [
           "arao",
@@ -137,7 +153,23 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/LEV.23.NVI"
         },
         "contextNote": "Repare na ordem espiritual do sétimo mês: despertar (Trombetas) → arrependimento e perdão (Expiação) → sete dias de pura alegria e comunhão (Tabernáculos)!",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/lv_23/lv23_trombetas_expiacao_frame.jpg",
+            "label": "1/2 · Trombetas e Dia da Expiação no outono (Lv 23.23–32)",
+            "featuredCharacters": [
+              "arao"
+            ]
+          },
+          {
+            "image": "assets/media/lv_23/lv23_tabernaculos_post.jpg",
+            "label": "2/2 · Sete dias alegres em cabanas de ramos lembrando o deserto (Lv 23.33–44)",
+            "featuredCharacters": [
+              "arao"
+            ]
+          }
+        ]
       }
     ]
   },

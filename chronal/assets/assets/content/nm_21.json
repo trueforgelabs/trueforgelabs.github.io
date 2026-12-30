@@ -43,12 +43,11 @@
     "nm_21": [
       {
         "id": "post-nm21-serpente-bronze",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Caminho do Mar Vermelho · Cura pela Fé",
         "ref": "Nm 21.1–9 · ONBV",
-        "badge": "Números 21 · Parte 1/2 · Olhar e viver",
-        "image": "assets/media/nm_21/nm21_serpente_bronze_post.jpg",
+        "badge": "Números 21 · Parte 1/3 · A Serpente de Bronze",
         "mediaHint": "Cena icônica e luminosa no deserto: a serpente de bronze erguida numa haste alta brilhando ao sol enquanto famílias inteiras erguem o olhar em esperança e alívio.",
         "featuredCharacters": [
           "moises",
@@ -81,35 +80,98 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.21.NVI"
         },
         "contextNote": "Note o padrão espiritual: a cura veio da confissão sincera e de um simples ato de fé — erguer os olhos para a provisão que Deus mesmo designou.",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/nm_21/nm21_serpentes_acampamento_post.jpg",
+            "label": "1/2 · Serpentes venenosas no deserto e o arrependimento (Nm 21.1–7)",
+            "mediaHint": "Serpentes abrasadoras espalhadas entre as tendas no deserto enquanto o povo assustado corre até Moisés confessando seu pecado.",
+            "featuredCharacters": [
+              "moises",
+              "eleazar",
+              "josue"
+            ]
+          },
+          {
+            "image": "assets/media/nm_21/nm21_serpente_bronze_post.jpg",
+            "label": "2/2 · Olhar para a serpente de bronze e viver (Nm 21.8–9)",
+            "mediaHint": "Moisés erguendo a serpente de bronze numa haste alta brilhando ao sol enquanto famílias feridas olham para cima e são curadas.",
+            "featuredCharacters": [
+              "moises",
+              "eleazar",
+              "josue"
+            ]
+          }
+        ]
       },
       {
-        "id": "post-nm21-poco-seom-ogue",
+        "id": "post-nm21-cantico-poco",
         "type": "image",
         "characterId": "calebe",
-        "time": "Beer → Hesbom e Basã",
-        "ref": "Nm 21.10–35 · ONBV",
-        "badge": "Números 21 · Parte 2/2 · Cântico do poço e vitórias",
+        "time": "Poço de Beer · Fronteira de Moabe",
+        "ref": "Nm 21.10–20 · ONBV",
+        "badge": "Números 21 · Parte 2/3 · Brota, ó Poço!",
         "image": "assets/media/nm_21/nm21_cantico_poco_vitorias_post.jpg",
-        "mediaHint": "Israelitas celebrando alegremente ao redor de um poço recém-aberto em Beer cantando juntos sob céu azul, com as montanhas da Transjordânia ao horizonte.",
+        "mediaHint": "Ao redor de um poço recém-cavado no deserto em Beer, a nova geração de Israel canta alegremente celebrando a água que Deus faz brotar em plena caminhada.",
         "featuredCharacters": [
           "calebe",
-          "josue",
           "moises"
         ],
-        "likes": 744,
+        "likes": 820,
         "captionParts": [
           {
             "type": "text",
-            "value": "Desta vez o acampamento não murmurou por água — cantou! Em Beer, o Senhor nos deu água e cantamos juntos: “Brota, ó poço!” Depois pedimos passagem pacífica ao rei amorreu Seom, mas ele nos atacou em Jaza — e o Senhor entregou tanto Seom quanto o temido rei Ogue de Basã nas nossas mãos! Já enxergamos as campinas de Moabe diante de Jericó!"
+            "value": "Avançando ao redor de Moabe até Beer, o Senhor mandou "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": " reunir o povo prometendo água! Os líderes cavaram com seus cajados e, em vez de murmurar como antes, toda a nova geração cantou em festa: brota, ó poço, cantem a ele!"
           }
         ],
         "verse": {
-          "id": "nm-21-10-35",
-          "ref": "Números 21.10–35",
+          "id": "nm-21-10-20",
+          "ref": "Números 21.10–20",
           "book": "nm",
           "chapter": 21,
           "fromVerse": 10,
+          "toVerse": 20,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.21.NVI"
+        },
+        "contextNote": "Pela primeira vez desde o Êxodo, a falta de água termina em cântico alegre, não em revolta!",
+        "comments": []
+      },
+      {
+        "id": "post-nm21-seom-ogue",
+        "type": "image",
+        "characterId": "calebe",
+        "time": "Jaza e Edrei · Basã",
+        "ref": "Nm 21.21–35 · ONBV",
+        "badge": "Números 21 · Parte 3/3 · Vitórias Sobre Seom e Ogue",
+        "image": "assets/media/nm_21/nm21_seom_ogue_post.jpg",
+        "mediaHint": "Nas planícies abertas a leste do Jordão, os guerreiros de Israel liderados por Moisés e Calebe derrotam os reis amorreus Seom de Hesbom e o imenso Ogue de Basã, abrindo as portas de Canaã.",
+        "featuredCharacters": [
+          "calebe",
+          "moises",
+          "josue"
+        ],
+        "likes": 855,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Pedimos passagem pacífica pela estrada real a Seom, rei dos amorreus — mas ele saiu armado para nos atacar em Jaza e caiu diante de nós! Logo depois, o temido Ogue de Basã avançou em Edrei, e o Senhor nos entregou também toda a sua terra! Enfim chegamos às margens do Jordão."
+          }
+        ],
+        "verse": {
+          "id": "nm-21-21-35",
+          "ref": "Números 21.21–35",
+          "book": "nm",
+          "chapter": 21,
+          "fromVerse": 21,
           "toVerse": 35,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.21.NVI"
         },

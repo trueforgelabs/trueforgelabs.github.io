@@ -59,7 +59,7 @@
         "characterId": "isaias",
         "time": "Templo e Acampamento Assírio",
         "image": "assets/media/2rs_19/2rs19_carta_diante_do_senhor_post.jpg",
-        "mediaHint": "O rei Ezequias ajoelhado no templo com uma carta aberta estendida diante do altar, enquanto ao longe, sob o luar, o acampamento assírio jaz em silêncio.",
+        "mediaHint": "Plano aberto no templo: Ezequias, ajoelhado, de pano de saco, com a carta aberta estendida no chão diante do altar e os braços abertos. Luz descendo do alto. Aparência canônica: Ezequias.",
         "ref": "2 Rs 19.1–37 · ONBV",
         "caption": "Os oficiais do rei chegaram à minha casa cobertos de pano de saco. O rei pedia: ore pelo remanescente que ainda sobrevive."
       }
@@ -68,24 +68,166 @@
   "postsByEra": {
     "2rs_19": [
       {
-        "id": "post-2rs19-carta-diante-do-senhor",
-        "type": "image",
-        "characterId": "isaias",
-        "time": "Templo e Acampamento Assírio",
-        "ref": "2 Rs 19.1–37 · ONBV",
-        "badge": "2 Reis 19 · Jerusalém · Só o Senhor é Deus",
-        "image": "assets/media/2rs_19/2rs19_carta_diante_do_senhor_post.jpg",
-        "mediaHint": "O rei Ezequias ajoelhado no templo com uma carta aberta estendida diante do altar, enquanto ao longe, sob o luar, o acampamento assírio jaz em silêncio.",
+        "id": "post-2rs19-dia-de-angustia",
+        "type": "carousel",
+        "characterId": "ezequias",
+        "time": "Templo · Casa de Isaías",
+        "ref": "2 Rs 19.1–7 · ONBV",
+        "badge": "2 Reis 19 · Parte 1/4 · Um Dia de Angústia",
+        "image": null,
+        "mediaHint": "Plano aberto: Ezequias, com uns 40 anos, sem coroa e vestido de pano de saco, entra sozinho no pátio do templo. As portas ao fundo ainda têm marcas do ouro arrancado. Aparência canônica: Ezequias.",
         "featuredCharacters": [
-          "isaias",
           "ezequias",
-          "senaqueribe"
+          "isaias"
+        ],
+        "likes": 736,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Rasguei as minhas roupas, me cobri de pano de saco e fui ao templo orar. Mandei meus oficiais a "
+          },
+          {
+            "type": "mention",
+            "characterId": "isaias",
+            "value": "@isaias.profeta"
+          },
+          {
+            "type": "text",
+            "value": ": este é um dia de angústia, estamos como a mulher que vai dar à luz e não tem forças. A resposta veio logo: não fique preocupado com as palavras que você ouviu."
+          }
+        ],
+        "verse": {
+          "id": "2rs-19-1-7",
+          "ref": "2 Reis 19.1–7",
+          "book": "2rs",
+          "chapter": 19,
+          "fromVerse": 1,
+          "toVerse": 7,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.19.NVI"
+        },
+        "contextNote": "O Senhor promete que o rei da Assíria voltará para a sua terra e morrerá lá (2 Rs 19.7).",
+        "comments": [
+          {
+            "characterId": "isaias",
+            "role": "Profeta",
+            "text": "Não vi reis naquela porta. Vi homens cobertos de pano de saco, pedindo oração."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_19/2rs19_ezequias_em_pano_de_saco_frame.jpg",
+            "label": "1/3 · Pano de saco no templo (2 Rs 19.1)",
+            "mediaHint": "Plano aberto: Ezequias, com uns 40 anos, sem coroa e vestido de pano de saco, entra sozinho no pátio do templo. As portas ao fundo ainda têm marcas do ouro arrancado. Aparência canônica: Ezequias.",
+            "featuredCharacters": [
+              "ezequias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_19/2rs19_oficiais_e_isaias_frame.jpg",
+            "label": "2/3 · À porta de Isaías (2 Rs 19.2–4)",
+            "mediaHint": "Plano médio à porta de uma casa simples: Eliaquim, administrador do palácio (uns 50 anos, alto, túnica branca com faixa azul), Sebna, o secretário (uns 40 anos, baixo, estojo de escriba no cinto) e sacerdotes idosos, todos de pano de saco, falam a Isaías, que os escuta de pé. Aparência canônica: Isaías.",
+            "featuredCharacters": [
+              "isaias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_19/2rs19_resposta_de_isaias_frame.jpg",
+            "label": "3/3 · “Não fique preocupado” (2 Rs 19.5–7)",
+            "mediaHint": "Close de Isaías falando com segurança, a mão erguida e luz da lamparina no rosto. Em primeiro plano, desfocado, o perfil aliviado de Eliaquim, administrador do palácio (uns 50 anos, alto, túnica branca com faixa azul). Aparência canônica: Isaías.",
+            "featuredCharacters": [
+              "isaias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs19-carta-diante-do-senhor",
+        "type": "carousel",
+        "characterId": "ezequias",
+        "time": "Templo de Jerusalém",
+        "ref": "2 Rs 19.8–19 · ONBV",
+        "badge": "2 Reis 19 · Parte 2/4 · A Carta Aberta",
+        "image": null,
+        "mediaHint": "Tenda real assíria em Libna: um mensageiro ofegante fala a Senaqueribe, que se levanta contrariado e dita uma carta a um escriba. Aparência canônica: Senaqueribe.",
+        "featuredCharacters": [
+          "senaqueribe",
+          "ezequias"
         ],
         "likes": 803,
         "captionParts": [
           {
+            "type": "mention",
+            "characterId": "senaqueribe",
+            "value": "@senaqueribe.assiria"
+          },
+          {
             "type": "text",
-            "value": "O rei "
+            "value": " me escreveu: não se deixe enganar por esse Deus em quem você confia. Li a carta, subi ao templo e a coloquei diante do Senhor. Abra os seus olhos, Senhor, e veja. Aqueles deuses eram madeira e pedra. Salva-nos, para que todos os reinos da terra saibam que só o Senhor é Deus."
+          }
+        ],
+        "verse": {
+          "id": "2rs-19-8-19",
+          "ref": "2 Reis 19.8–19",
+          "book": "2rs",
+          "chapter": 19,
+          "fromVerse": 8,
+          "toVerse": 19,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.19.NVI"
+        },
+        "contextNote": "A oração de Ezequias começa pelo Deus que criou os céus e a terra, e só depois fala do perigo (2 Rs 19.15–19).",
+        "comments": [
+          {
+            "characterId": "senaqueribe",
+            "role": "Rei da Assíria",
+            "text": "Onde estão os reis de Hamate, de Arpade e de Sefarvaim? Pergunte ao seu Deus."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_19/2rs19_noticias_de_tiraca_frame.jpg",
+            "label": "1/3 · Notícias da Etiópia (2 Rs 19.8–9)",
+            "mediaHint": "Tenda real assíria em Libna: um mensageiro ofegante fala a Senaqueribe, que se levanta contrariado e dita uma carta a um escriba. Aparência canônica: Senaqueribe.",
+            "featuredCharacters": [
+              "senaqueribe"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_19/2rs19_ezequias_le_a_carta_frame.jpg",
+            "label": "2/3 · A carta ameaçadora (2 Rs 19.10–13)",
+            "mediaHint": "Close: Ezequias lê a carta com as mãos trêmulas. A sombra dos mensageiros assírios cai sobre o papiro. A escrita não é legível. Aparência canônica: Ezequias.",
+            "featuredCharacters": [
+              "ezequias"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_19/2rs19_carta_diante_do_senhor_post.jpg",
+            "label": "3/3 · Diante do Senhor (2 Rs 19.14–19)",
+            "mediaHint": "Plano aberto no templo: Ezequias, ajoelhado, de pano de saco, com a carta aberta estendida no chão diante do altar e os braços abertos. Luz descendo do alto. Aparência canônica: Ezequias.",
+            "featuredCharacters": [
+              "ezequias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs19-filha-de-siao",
+        "type": "carousel",
+        "characterId": "isaias",
+        "time": "Jerusalém · Resposta do Senhor",
+        "ref": "2 Rs 19.20–34 · ONBV",
+        "badge": "2 Reis 19 · Parte 3/4 · A Filha de Sião se Ri",
+        "image": null,
+        "mediaHint": "Imagem poética: Jerusalém como uma jovem de pé no alto dos muros, com o véu ao vento, balança a cabeça e ri do exército minúsculo lá embaixo. Em primeiro plano, Isaías dita a mensagem. Aparência canônica: Isaías.",
+        "featuredCharacters": [
+          "isaias",
+          "senaqueribe",
+          "ezequias"
+        ],
+        "likes": 902,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Mandei dizer a "
           },
           {
             "type": "mention",
@@ -94,16 +236,7 @@
           },
           {
             "type": "text",
-            "value": " subiu ao templo e estendeu a carta de "
-          },
-          {
-            "type": "mention",
-            "characterId": "senaqueribe",
-            "value": "@senaqueribe.assiria"
-          },
-          {
-            "type": "text",
-            "value": " diante do Senhor. Mandei dizer: "
+            "value": ": o Senhor ouviu. Esta é a resposta dele ao rei da Assíria: "
           },
           {
             "type": "term",
@@ -112,29 +245,118 @@
           },
           {
             "type": "text",
-            "value": ". O rei da Assíria não entrará nesta cidade nem atirará uma flecha contra ela. Naquela mesma noite, o anjo do Senhor passou pelo acampamento assírio."
+            "value": ". Contra quem você levantou a voz? Porei um anzol no seu nariz e um freio na sua boca. Ele não entrará nesta cidade nem atirará uma flecha contra ela."
           }
         ],
         "verse": {
-          "id": "2rs-19-1-37",
-          "ref": "2 Reis 19.1–37",
+          "id": "2rs-19-20-34",
+          "ref": "2 Reis 19.20–34",
           "book": "2rs",
           "chapter": 19,
-          "fromVerse": 1,
-          "toVerse": 37,
+          "fromVerse": 20,
+          "toVerse": 34,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.19.NVI"
         },
-        "contextNote": "O anjo do Senhor mata 185 mil soldados naquela noite, e Senaqueribe volta para Nínive (2 Rs 19.35–36).",
+        "contextNote": "O sinal dado a Ezequias é a comida: dois anos do que nascer sozinho e, no terceiro, plantio e colheita (2 Rs 19.29).",
         "comments": [
           {
             "characterId": "ezequias",
             "role": "Rei de Judá",
-            "text": "Agora, Senhor, nosso Deus, salva-nos do poder desse rei, para que todos os reinos da terra saibam que só o Senhor é Deus."
+            "text": "Eu tinha pedido socorro. Recebi também um sinal: ainda vamos plantar vinhas."
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2rs_19/2rs19_filha_de_siao_frame.jpg",
+            "label": "1/5 · A filha de Sião (2 Rs 19.20–22)",
+            "mediaHint": "Imagem poética: Jerusalém como uma jovem de pé no alto dos muros, com o véu ao vento, balança a cabeça e ri do exército minúsculo lá embaixo. Em primeiro plano, Isaías dita a mensagem. Aparência canônica: Isaías.",
+            "featuredCharacters": [
+              "isaias"
+            ]
           },
           {
-            "characterId": "senaqueribe",
-            "role": "Rei da Assíria",
-            "text": "Não deixe que o seu Deus, em quem você confia, engane você."
+            "image": "assets/media/2rs_19/2rs19_arrogancia_de_senaqueribe_frame.jpg",
+            "label": "2/5 · A arrogância do rei (2 Rs 19.23–24)",
+            "mediaHint": "Imagem do orgulho dele: Senaqueribe, gigantesco em sua própria imaginação, com o carro sobre os picos do Líbano, cedros caídos e o leito seco do Nilo. O reflexo real, pequeno, aparece num escudo. Aparência canônica: Senaqueribe.",
+            "featuredCharacters": [
+              "senaqueribe"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_19/2rs19_anzol_e_freio_frame.jpg",
+            "label": "3/5 · Anzol e freio (2 Rs 19.25–28)",
+            "mediaHint": "Imagem simbólica: o cavalo de guerra de Senaqueribe é contido por um freio e obrigado a virar para o caminho de volta. O rei puxa as rédeas em vão. Aparência canônica: Senaqueribe.",
+            "featuredCharacters": [
+              "senaqueribe"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_19/2rs19_sinal_da_colheita_frame.jpg",
+            "label": "4/5 · Vinhas outra vez (2 Rs 19.29–31)",
+            "mediaHint": "Plano aberto luminoso: famílias de Judá colhem trigo que nasceu sozinho entre ruínas. Ao lado, um casal planta uma muda de videira."
+          },
+          {
+            "image": "assets/media/2rs_19/2rs19_cidade_protegida_frame.jpg",
+            "label": "5/5 · Nem uma flecha (2 Rs 19.32–34)",
+            "mediaHint": "Plano médio no muro ao anoitecer: Ezequias e Isaías, lado a lado, olham as fogueiras assírias ao longe. A cidade atrás deles está em calma. Aparência canônica: Ezequias, Isaías.",
+            "featuredCharacters": [
+              "ezequias",
+              "isaias"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs19-anjo-no-acampamento",
+        "type": "carousel",
+        "characterId": "senaqueribe",
+        "time": "Acampamento Assírio · Nínive",
+        "ref": "2 Rs 19.35–37 · ONBV",
+        "badge": "2 Reis 19 · Parte 4/4 · Aquela Noite",
+        "image": null,
+        "mediaHint": "Plano aberto noturno: a figura luminosa do anjo do Senhor atravessa em silêncio o vasto acampamento assírio. As tochas se apagam por onde ele passa. Soldados deitados, como adormecidos.",
+        "featuredCharacters": [
+          "senaqueribe"
+        ],
+        "likes": 655,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Dormi à frente do maior exército do mundo. Ao amanhecer, havia cento e oitenta e cinco mil corpos no acampamento, e nenhuma espada tinha sido levantada. Voltei para Nínive pelo mesmo caminho. Continuei me curvando diante de Nisroque. Eu devia ter olhado para trás, para os meus próprios filhos."
+          }
+        ],
+        "verse": {
+          "id": "2rs-19-35-37",
+          "ref": "2 Reis 19.35–37",
+          "book": "2rs",
+          "chapter": 19,
+          "fromVerse": 35,
+          "toVerse": 37,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.19.NVI"
+        },
+        "contextNote": "Adrameleque e Sarezer matam o pai no templo de Nisroque, e Esar-Hadom reina em seu lugar (2 Rs 19.37).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_19/2rs19_anjo_no_acampamento_frame.jpg",
+            "label": "1/3 · O anjo do Senhor (2 Rs 19.35)",
+            "mediaHint": "Plano aberto noturno: a figura luminosa do anjo do Senhor atravessa em silêncio o vasto acampamento assírio. As tochas se apagam por onde ele passa. Soldados deitados, como adormecidos."
+          },
+          {
+            "image": "assets/media/2rs_19/2rs19_retirada_de_senaqueribe_frame.jpg",
+            "label": "2/3 · A retirada (2 Rs 19.36)",
+            "mediaHint": "Plano aberto ao amanhecer cinzento: Senaqueribe, curvado no carro, segue para o norte com uns poucos homens, entre tendas vazias e estandartes caídos. Aparência canônica: Senaqueribe.",
+            "featuredCharacters": [
+              "senaqueribe"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_19/2rs19_templo_de_nisroque_frame.jpg",
+            "label": "3/3 · No templo de Nisroque (2 Rs 19.37)",
+            "mediaHint": "Interior de um templo em Nínive: Senaqueribe, de joelhos, ora diante de um ídolo com cabeça de águia. Atrás das colunas, as sombras de dois homens com espadas. O golpe não aparece. Aparência canônica: Senaqueribe.",
+            "featuredCharacters": [
+              "senaqueribe"
+            ]
           }
         ]
       }
@@ -150,7 +372,7 @@
       "characterId": "isaias",
       "videoAsset": "assets/media/2rs_19/videos/2rs19_carta_diante_do_senhor_reel.mp4",
       "posterAsset": "assets/media/2rs_19/2rs19_carta_diante_do_senhor_post.jpg",
-      "mediaHint": "O rei Ezequias ajoelhado no templo com uma carta aberta estendida diante do altar, enquanto ao longe, sob o luar, o acampamento assírio jaz em silêncio.",
+      "mediaHint": "Plano aberto no templo: Ezequias, ajoelhado, de pano de saco, com a carta aberta estendida no chão diante do altar e os braços abertos. Luz descendo do alto. Aparência canônica: Ezequias.",
       "durationLabel": "0:33",
       "likes": 869,
       "caption": "O rei estendeu a carta diante do Senhor, e eu levei a resposta: naquela noite o anjo passou.",

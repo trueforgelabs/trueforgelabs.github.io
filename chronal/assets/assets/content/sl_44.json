@@ -3,9 +3,9 @@
   "terms": {
     "salmo44": {
       "word": "ouvimos com nossos próprios ouvidos as histórias dos nossos pais",
-      "characterId": "coraitas",
-      "question": "Vocês acusavam Deus?",
-      "characterAnswer": "Nós clamávamos a ele com honestidade. Não entendíamos por que sofríamos sendo fiéis. Mas, mesmo sem entender, nós corremos para ele, não para longe dele.",
+      "characterId": "criacao",
+      "question": "O lamento do salmo é uma acusação contra Deus?",
+      "characterAnswer": "É um clamor de honestidade profunda: mesmo sem compreender por que sofria permanecendo fiel, o povo corria na direção de Deus em oração, e não para longe dele.",
       "appNote": "Paulo cita 44.22 em Rm 8.36 para mostrar que nada separa os fiéis do amor de Cristo, nem o sofrimento.",
       "ref": "Sl 44 · ONBV"
     }
@@ -17,9 +17,7 @@
       "ref": "Sl 44.1–26",
       "state": "playable",
       "description": "O povo lembra as vitórias antigas que Deus deu aos pais. Hoje, porém, foi derrotado e humilhado, embora não tenha esquecido a aliança. O lamento termina com um grito: desperte, Senhor! Por que dorme? Levante-se e nos ajude.",
-      "avatars": [
-        "coraitas"
-      ],
+      "avatars": [],
       "playable": true
     }
   ],
@@ -27,12 +25,12 @@
     "sl_44": [
       {
         "id": "st-sl44-1",
-        "characterId": "coraitas",
+        "characterId": "criacao",
         "time": "Depois da Derrota",
         "image": "assets/media/sl_44/sl44_salmo_44_post.jpg",
         "mediaHint": "Um povo derrotado reunido diante do santuário, com estandartes caídos, enquanto anciãos contam às crianças histórias de vitórias antigas.",
         "ref": "Sl 44.1–26 · ONBV",
-        "caption": "Nós ouvimos dos nossos pais tudo o que Deus fez nos dias deles."
+        "caption": "Recordando as vitórias contadas pelos antepassados, o povo clama a Deus em meio à dor da derrota."
       }
     ]
   },
@@ -41,17 +39,19 @@
       {
         "id": "post-sl44-salmo-44",
         "type": "image",
-        "characterId": "coraitas",
+        "characterId": "criacao",
         "time": "Depois da Derrota",
         "ref": "Sl 44.1–26 · ONBV",
         "badge": "Salmos 44 · Salmo dos Coraítas · Desperta, Senhor!",
         "image": "assets/media/sl_44/sl44_salmo_44_post.jpg",
         "mediaHint": "Um povo derrotado reunido diante do santuário, com estandartes caídos, enquanto anciãos contam às crianças histórias de vitórias antigas.",
-        "featuredCharacters": [
-          "coraitas"
-        ],
+        "featuredCharacters": [],
         "likes": 1128,
         "captionParts": [
+          {
+            "type": "text",
+            "value": "O povo recorda com honestidade o passado — “"
+          },
           {
             "type": "term",
             "key": "salmo44",
@@ -59,7 +59,7 @@
           },
           {
             "type": "text",
-            "value": ": não foi pela espada que conquistaram a terra, mas pela sua mão. Agora o Senhor nos rejeitou. Não esquecemos a sua aliança, e mesmo assim somos como ovelhas para o matadouro. Desperte, Senhor!"
+            "value": "” — e clama ao Senhor no meio da derrota, apelando à fidelidade da aliança e pedindo que Deus desperte em seu socorro."
           }
         ],
         "verse": {
@@ -83,13 +83,13 @@
       "seriesTitle": "Salmos · Segundo Livro",
       "nextLabel": "Ir para Sl 45",
       "nextReelId": "reel-sl45-1",
-      "characterId": "coraitas",
+      "characterId": "criacao",
       "videoAsset": "assets/media/sl_44/videos/sl44_salmo_44_reel.mp4",
       "posterAsset": "assets/media/sl_44/sl44_salmo_44_post.jpg",
       "mediaHint": "Um povo derrotado reunido diante do santuário, com estandartes caídos, enquanto anciãos contam às crianças histórias de vitórias antigas.",
       "durationLabel": "0:34",
       "likes": 694,
-      "caption": "Nós ouvimos as vitórias dos nossos pais. Hoje gritamos: desperte, Senhor!",
+      "caption": "Lembrando as vitórias dos antepassados, o povo clama em meio à dor: 'Desperte, Senhor!'",
       "subtitle": "“ouvimos com nossos próprios ouvidos as histórias dos nossos pais” — Sl 44.1",
       "ref": "Sl 44.1–26 · ONBV",
       "comments": []

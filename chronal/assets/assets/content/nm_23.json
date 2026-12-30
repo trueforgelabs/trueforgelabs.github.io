@@ -41,24 +41,20 @@
   "postsByEra": {
     "nm_23": [
       {
-        "id": "post-nm23-dois-oraculos",
+        "id": "post-nm23-primeiro-oraculo",
         "type": "image",
         "characterId": "balaao",
-        "time": "Bamote-Baal e Alto do Pisga · Moabe",
-        "ref": "Nm 23.1–30 · ONBV",
-        "badge": "Números 23 · Capítulo completo · Bênção irreversível",
-        "image": "assets/media/nm_23/nm23_oraculos_moabe_post.jpg",
-        "mediaHint": "Topo das montanhas de Moabe sob céu amplo: sete altares fumegantes, Balaão falando inspirado para o vale iluminado onde Israel acampa em paz e Balaque incrédulo ao lado.",
+        "time": "Altos de Baal · Moabe",
+        "ref": "Nm 23.1–12 · ONBV",
+        "badge": "Números 23 · Parte 1/2 · Como Amaldiçoar Quem Deus Abençoou?",
+        "image": "assets/media/nm_23/nm23_sete_altares_oraculo_post.jpg",
+        "mediaHint": "Sobre o monte diante de sete altares fumegantes com o frustrado rei Balaque ao lado, Balaão estende os braços proclamando bênção sobre o imenso acampamento de Israel abaixo.",
         "featuredCharacters": [
           "balaao",
           "balaque"
         ],
-        "likes": 846,
+        "likes": 865,
         "captionParts": [
-          {
-            "type": "text",
-            "value": "Duas vezes "
-          },
           {
             "type": "mention",
             "characterId": "balaque",
@@ -66,24 +62,61 @@
           },
           {
             "type": "text",
-            "value": " ergueu sete altares esperando que eu amaldiçoasse Israel lá embaixo no vale. Em Bamote-Baal perguntei: “Como amaldiçoarei a quem Deus não amaldiçoou?” E no alto do Pisga declarei diante do rei furioso: "
+            "value": " ergueu sete altares e ofereceu sete novilhos esperando maldição. Mas quando abri a boca diante do acampamento de Israel no vale, só saiu bênção: como posso amaldiçoar a quem Deus não amaldiçoou? Quem pode contar o pó de Jacó?"
+          }
+        ],
+        "verse": {
+          "id": "nm-23-1-12",
+          "ref": "Números 23.1–12",
+          "book": "nm",
+          "chapter": 23,
+          "fromVerse": 1,
+          "toVerse": 12,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.23.NVI"
+        },
+        "contextNote": "A primeira bênção frustra completamente o plano pago por Balaque.",
+        "comments": []
+      },
+      {
+        "id": "post-nm23-dois-oraculos",
+        "type": "image",
+        "characterId": "balaao",
+        "time": "Cume de Pisga · Moabe",
+        "ref": "Nm 23.13–30 · ONBV",
+        "badge": "Números 23 · Parte 2/2 · Deus Não é Homem Para Que Minta",
+        "image": "assets/media/nm_23/nm23_oraculos_moabe_post.jpg",
+        "mediaHint": "No cume de Pisga com novos sete altares, Balaão proclama solenemente diante de Balaque desconcertado: 'Deus não é homem para que minta'!",
+        "featuredCharacters": [
+          "balaao",
+          "balaque"
+        ],
+        "likes": 945,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "balaque",
+            "value": "@balaque.moabe"
+          },
+          {
+            "type": "text",
+            "value": " me levou para outro monte, Pisga, achando que mudar de ângulo mudaria a vontade de Deus! Respondi ainda mais forte: "
           },
           {
             "type": "term",
             "key": "deusNaoMente",
-            "value": "“Deus não é homem para que minta”"
+            "value": "Deus não é homem para que minta"
           },
           {
             "type": "text",
-            "value": " — nenhuma feitiçaria nem encantamento prevalece contra Jacó, porque o Senhor está com eles!"
+            "value": ", nem filho do homem para se arrepender! Ele ordenou abençoar — e eu não posso voltar atrás!"
           }
         ],
         "verse": {
-          "id": "nm-23-1-30",
-          "ref": "Números 23.1–30",
+          "id": "nm-23-13-30",
+          "ref": "Números 23.13–30",
           "book": "nm",
           "chapter": 23,
-          "fromVerse": 1,
+          "fromVerse": 13,
           "toVerse": 30,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.23.NVI"
         },

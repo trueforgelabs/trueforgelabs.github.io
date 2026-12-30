@@ -30,7 +30,7 @@
         "characterId": "criacao",
         "time": "Jerusalém · Cinquenta e Cinco Anos",
         "image": "assets/media/2rs_21/2rs21_reinado_de_manasses_post.jpg",
-        "mediaHint": "O pátio do templo de Jerusalém cheio de altares a deuses estrangeiros e a um poste de Aserá, com fumaça de incenso subindo diante do templo do Senhor.",
+        "mediaHint": "Vista do alto: os dois pátios do templo de Jerusalém tomados por altares às estrelas, com fumaça ao anoitecer. Manassés no centro, com um incensário. Aparência canônica: Manassés.",
         "ref": "2 Rs 21.1–26 · ONBV",
         "caption": "Manassés tinha doze anos quando começou a reinar. Ele reconstruiu os altares que o seu pai Ezequias tinha derrubado."
       }
@@ -40,19 +40,108 @@
     "2rs_21": [
       {
         "id": "post-2rs21-reinado-de-manasses",
-        "type": "image",
+        "type": "carousel",
         "characterId": "criacao",
-        "time": "Jerusalém · Cinquenta e Cinco Anos",
-        "ref": "2 Rs 21.1–26 · ONBV",
-        "badge": "2 Reis 21 · Judá · O Pior dos Reinados",
-        "image": "assets/media/2rs_21/2rs21_reinado_de_manasses_post.jpg",
-        "mediaHint": "O pátio do templo de Jerusalém cheio de altares a deuses estrangeiros e a um poste de Aserá, com fumaça de incenso subindo diante do templo do Senhor.",
-        "featuredCharacters": [],
+        "time": "Jerusalém · Pátios do Templo",
+        "ref": "2 Rs 21.1–9 · ONBV",
+        "badge": "2 Reis 21 · Parte 1/3 · O Filho de Ezequias",
+        "image": null,
+        "mediaHint": "Plano médio: Manassés, de 12 anos, sob uma coroa pesada, ouve conselheiros que cochicham de um lado e do outro. O trono do pai é largo demais para ele. Aparência canônica: Manassés.",
+        "featuredCharacters": [
+          "manasses_rei"
+        ],
         "likes": 877,
         "captionParts": [
           {
+            "type": "mention",
+            "characterId": "manasses_rei",
+            "value": "@manasses.juda"
+          },
+          {
             "type": "text",
-            "value": "Manassés levou Judá a fazer mais mal do que as nações que o Senhor tinha expulsado da terra. O Senhor falou por meio dos profetas: estenderei sobre Jerusalém "
+            "value": " tinha doze anos quando começou a reinar. Reconstruiu os altares que "
+          },
+          {
+            "type": "mention",
+            "characterId": "ezequias",
+            "value": "@ezequias.juda"
+          },
+          {
+            "type": "text",
+            "value": ", seu pai, tinha derrubado, curvou-se diante do sol, da lua e das estrelas e ofereceu um dos seus filhos no fogo. No templo, onde o Senhor prometeu pôr o seu nome, ele colocou a imagem de Aserá."
+          }
+        ],
+        "verse": {
+          "id": "2rs-21-1-9",
+          "ref": "2 Reis 21.1–9",
+          "book": "2rs",
+          "chapter": 21,
+          "fromVerse": 1,
+          "toVerse": 9,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.21.NVI"
+        },
+        "contextNote": "Manassés reina cinquenta e cinco anos, o reinado mais longo de Judá (2 Rs 21.1).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_21/2rs21_manasses_assume_frame.jpg",
+            "label": "1/5 · Rei aos doze anos (2 Rs 21.1–2)",
+            "mediaHint": "Plano médio: Manassés, de 12 anos, sob uma coroa pesada, ouve conselheiros que cochicham de um lado e do outro. O trono do pai é largo demais para ele. Aparência canônica: Manassés.",
+            "featuredCharacters": [
+              "manasses_rei"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_21/2rs21_altares_reconstruidos_frame.jpg",
+            "label": "2/5 · Os altares voltam (2 Rs 21.3)",
+            "mediaHint": "Plano aberto: Manassés, com uns 25 anos, assiste à reconstrução de altares nas colinas e se inclina para o sol nascente. Pedras que tinham sido derrubadas são empilhadas de novo. Aparência canônica: Manassés.",
+            "featuredCharacters": [
+              "manasses_rei"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_21/2rs21_reinado_de_manasses_post.jpg",
+            "label": "3/5 · Altares nos dois pátios (2 Rs 21.4–5)",
+            "mediaHint": "Vista do alto: os dois pátios do templo de Jerusalém tomados por altares às estrelas, com fumaça ao anoitecer. Manassés no centro, com um incensário. Aparência canônica: Manassés.",
+            "featuredCharacters": [
+              "manasses_rei"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_21/2rs21_manasses_e_o_fogo_frame.jpg",
+            "label": "4/5 · O filho no fogo (2 Rs 21.6)",
+            "mediaHint": "Plano médio noturno, sem mostrar a vítima: Manassés, iluminado de vermelho pelas chamas fora de quadro, ladeado por feiticeiros e adivinhos. No chão, uma sandália pequena. Aparência canônica: Manassés.",
+            "featuredCharacters": [
+              "manasses_rei"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_21/2rs21_asera_no_templo_frame.jpg",
+            "label": "5/5 · Aserá dentro do templo (2 Rs 21.7–9)",
+            "mediaHint": "Interior do templo: homens erguem com cordas a imagem de Aserá, coberta por um pano, entre as colunas revestidas de ouro. Manassés dirige. Um sacerdote idoso cobre o rosto. Aparência canônica: Manassés.",
+            "featuredCharacters": [
+              "manasses_rei"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-2rs21-como-um-prato",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Jerusalém · Aviso dos Profetas",
+        "ref": "2 Rs 21.10–18 · ONBV",
+        "badge": "2 Reis 21 · Parte 2/3 · De Boca para Baixo",
+        "image": null,
+        "mediaHint": "Plano médio na escadaria do palácio: três profetas de roupas simples denunciam o rei. Manassés, no alto, com uns 40 anos, faz sinal para os guardas avançarem. Aparência canônica: Manassés.",
+        "featuredCharacters": [
+          "manasses_rei"
+        ],
+        "likes": 893,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor falou por meio dos profetas: estenderei sobre Jerusalém "
           },
           {
             "type": "term",
@@ -61,20 +150,116 @@
           },
           {
             "type": "text",
-            "value": " de Samaria e limparei Jerusalém como se limpa um prato e depois se vira de boca para baixo."
+            "value": " de Samaria e limparei Jerusalém como se limpa um prato e depois se vira de boca para baixo. "
+          },
+          {
+            "type": "mention",
+            "characterId": "manasses_rei",
+            "value": "@manasses.juda"
+          },
+          {
+            "type": "text",
+            "value": " não deu ouvidos e encheu a cidade de sangue inocente, de uma ponta à outra."
           }
         ],
         "verse": {
-          "id": "2rs-21-1-26",
-          "ref": "2 Reis 21.1–26",
+          "id": "2rs-21-10-18",
+          "ref": "2 Reis 21.10–18",
           "book": "2rs",
           "chapter": 21,
-          "fromVerse": 1,
+          "fromVerse": 10,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2KI.21.NVI"
+        },
+        "contextNote": "Crônicas conta que, levado preso para a Babilônia, Manassés se humilhou e orou ao Senhor (2 Cr 33.11–13).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_21/2rs21_profetas_contra_manasses_frame.jpg",
+            "label": "1/3 · Os profetas falam (2 Rs 21.10–12)",
+            "mediaHint": "Plano médio na escadaria do palácio: três profetas de roupas simples denunciam o rei. Manassés, no alto, com uns 40 anos, faz sinal para os guardas avançarem. Aparência canônica: Manassés.",
+            "featuredCharacters": [
+              "manasses_rei"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_21/2rs21_como_se_limpa_um_prato_frame.jpg",
+            "label": "2/3 · O fio e o prato (2 Rs 21.13–15)",
+            "mediaHint": "Imagem simbólica: mãos viram de boca para baixo um prato de barro limpo. No fundo do prato se reflete Jerusalém vazia. Um fio de prumo pende ao lado."
+          },
+          {
+            "image": "assets/media/2rs_21/2rs21_sangue_inocente_frame.jpg",
+            "label": "3/3 · Sangue inocente (2 Rs 21.16–18)",
+            "mediaHint": "Plano aberto de uma rua de Jerusalém ao amanhecer: portas marcadas, sandálias espalhadas e mulheres de luto abraçadas. Guardas se afastam. Nenhum corpo à mostra."
+          }
+        ]
+      },
+      {
+        "id": "post-2rs21-amom",
+        "type": "carousel",
+        "characterId": "amom",
+        "time": "Jerusalém · Palácio",
+        "ref": "2 Rs 21.19–26 · ONBV",
+        "badge": "2 Reis 21 · Parte 3/3 · Dois Anos de Reinado",
+        "image": null,
+        "mediaHint": "Plano médio: Amom, de 22 anos, curva-se diante da mesma fileira de ídolos do pai. O rolo da Lei serve de calço embaixo de um pedestal. Aparência canônica: Amom.",
+        "featuredCharacters": [
+          "amom",
+          "josias"
+        ],
+        "likes": 646,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Eu tinha vinte e dois anos e aprendi tudo com meu pai, "
+          },
+          {
+            "type": "mention",
+            "characterId": "manasses_rei",
+            "value": "@manasses.juda"
+          },
+          {
+            "type": "text",
+            "value": ". Adorei os ídolos que ele adorava. Não quis saber dos caminhos do Senhor. Reinei dois anos. Os homens que me serviam à mesa eram os mesmos que combinavam a minha morte."
+          }
+        ],
+        "verse": {
+          "id": "2rs-21-19-26",
+          "ref": "2 Reis 21.19–26",
+          "book": "2rs",
+          "chapter": 21,
+          "fromVerse": 19,
           "toVerse": 26,
           "externalUrl": "https://www.bible.com/pt/bible/129/2KI.21.NVI"
         },
-        "contextNote": "Amom, filho de Manassés, reina dois anos e é morto pelos próprios oficiais; o povo coloca Josias no trono (2 Rs 21.19–24).",
-        "comments": []
+        "contextNote": "O povo mata os conspiradores e põe no trono Josias, filho de Amom, de oito anos (2 Rs 21.24; 22.1).",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/2rs_21/2rs21_amom_adora_idolos_frame.jpg",
+            "label": "1/3 · Como o pai (2 Rs 21.19–22)",
+            "mediaHint": "Plano médio: Amom, de 22 anos, curva-se diante da mesma fileira de ídolos do pai. O rolo da Lei serve de calço embaixo de um pedestal. Aparência canônica: Amom.",
+            "featuredCharacters": [
+              "amom"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_21/2rs21_conspiracao_contra_amom_frame.jpg",
+            "label": "2/3 · A conspiração (2 Rs 21.23)",
+            "mediaHint": "Plano médio num banquete no palácio: Amom ri com a taça erguida. Atrás dele, três oficiais se entreolham, um deles com a mão dentro da capa. O ataque não aparece. Aparência canônica: Amom.",
+            "featuredCharacters": [
+              "amom"
+            ]
+          },
+          {
+            "image": "assets/media/2rs_21/2rs21_josias_escolhido_frame.jpg",
+            "label": "3/3 · O menino Josias (2 Rs 21.24–26)",
+            "mediaHint": "Plano aberto: o povo leva pela mão Josias, de 8 anos, assustado, pelos degraus do palácio. Homens se ajoelham dos dois lados. Aparência canônica: Josias.",
+            "featuredCharacters": [
+              "josias"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -88,7 +273,7 @@
       "characterId": "criacao",
       "videoAsset": "assets/media/2rs_21/videos/2rs21_reinado_de_manasses_reel.mp4",
       "posterAsset": "assets/media/2rs_21/2rs21_reinado_de_manasses_post.jpg",
-      "mediaHint": "O pátio do templo de Jerusalém cheio de altares a deuses estrangeiros e a um poste de Aserá, com fumaça de incenso subindo diante do templo do Senhor.",
+      "mediaHint": "Vista do alto: os dois pátios do templo de Jerusalém tomados por altares às estrelas, com fumaça ao anoitecer. Manassés no centro, com um incensário. Aparência canônica: Manassés.",
       "durationLabel": "0:35",
       "likes": 951,
       "caption": "Limparei Jerusalém como se limpa um prato e se vira de boca para baixo.",

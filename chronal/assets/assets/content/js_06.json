@@ -19,7 +19,6 @@
       "description": "Israel marcha em silêncio ao redor de Jericó por seis dias; no sétimo dia dá sete voltas, toca as trombetas de chifre de carneiro, solta o grito de guerra e as muralhas desabam. Raabe e sua família são salvas.",
       "avatars": [
         "josue",
-        "levitas_arca",
         "raabe",
         "criacao"
       ],
@@ -42,33 +41,22 @@
   "postsByEra": {
     "js_06": [
       {
-        "id": "post-js06-muralhas-jerico",
-        "type": "image",
+        "id": "post-js06-marcha-silencio",
+        "type": "carousel",
         "characterId": "josue",
-        "time": "Jericó · Sétimo Dia",
-        "ref": "Js 6.1–27 · ONBV",
-        "badge": "Josué 6 · Sete Voltas · Muralhas Caídas",
-        "image": "assets/media/js_06/js06_muralhas_jerico_post.jpg",
-        "mediaHint": "Sacerdotes soprando trombetas de chifre de carneiro à frente da Arca da Aliança enquanto as muralhas maciças de Jericó desabam em nuvens de poeira, deixando de pé a seção da janela com o cordão escarlate.",
+        "time": "Muralhas de Jericó · Seis Dias",
+        "ref": "Js 6.1–14 · ONBV",
+        "badge": "Josué 6 · Parte 1/3 · Seis Dias de Marcha em Silêncio",
+        "image": null,
+        "mediaHint": "Seis dias de marcha silenciosa ao redor das muralhas fechadas de Jericó com sete sacerdotes tocando chifres de carneiro diante da Arca.",
         "featuredCharacters": [
-          "josue",
-          "levitas_arca",
-          "raabe"
+          "josue"
         ],
-        "likes": 922,
+        "likes": 892,
         "captionParts": [
           {
             "type": "text",
-            "value": "Nenhuma arma derrubou Jericó — foi o Senhor! Marchamos seis dias em silêncio com os "
-          },
-          {
-            "type": "mention",
-            "characterId": "levitas_arca",
-            "value": "@levitas.arca"
-          },
-          {
-            "type": "text",
-            "value": " e hoje, na sétima volta, ao toque longo das "
+            "value": "Jericó fechou todas as portas por medo de nós. O Senhor me deu a estratégia mais improvável da história: sete sacerdotes adiante da arca tocando "
           },
           {
             "type": "term",
@@ -77,7 +65,86 @@
           },
           {
             "type": "text",
-            "value": ", o grito ecoou e as muralhas ruíram! Cumprimos nosso juramento e trouxemos "
+            "value": ", guerreiros à frente e todo o povo dando uma volta por dia durante seis dias em silêncio absoluto!"
+          }
+        ],
+        "verse": {
+          "id": "js-06-1-14",
+          "ref": "Josué 6.1–14",
+          "book": "js",
+          "chapter": 6,
+          "fromVerse": 1,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.6.NVI"
+        },
+        "contextNote": "A estratégia incomum deixou claro que a vitória pertencia unicamente ao Senhor, e não à força militar de Israel.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/js_06/js06_plano_jerico_frame.jpg",
+            "label": "1/2 · Jericó trancada e a ordem divina dada a Josué (Js 6.1–7)",
+            "featuredCharacters": [
+              "josue"
+            ]
+          },
+          {
+            "image": "assets/media/js_06/js06_marcha_silencio_post.jpg",
+            "label": "2/2 · Seis voltas silenciosas ao redor das muralhas (Js 6.8–14)",
+            "featuredCharacters": [
+              "josue"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-js06-muralhas-jerico",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Jericó · Sétimo Dia",
+        "ref": "Js 6.15–21 · ONBV",
+        "badge": "Josué 6 · Parte 2/3 · As Muralhas Desabam!",
+        "image": "assets/media/js_06/js06_muralhas_jerico_post.jpg",
+        "mediaHint": "Na sétima volta do sétimo dia, ao som prolongado das trombetas e do grande brado do povo, as imensas muralhas de pedra de Jericó ruem por terra.",
+        "featuredCharacters": [
+          "josue"
+        ],
+        "likes": 1012,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No sétimo dia madrugamos e rodeamos Jericó sete vezes! Na sétima volta, quando os sacerdotes deram o toque longo nas trombetas, bradei ao povo: gritem, porque o Senhor entregou a cidade! Com o estrondo do nosso clamor, as muralhas desabaram por inteiro e cada guerreiro avançou em frente!"
+          }
+        ],
+        "verse": {
+          "id": "js-06-15-21",
+          "ref": "Josué 6.15–21",
+          "book": "js",
+          "chapter": 6,
+          "fromVerse": 15,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.6.NVI"
+        },
+        "contextNote": "Jericó foi consagrada integralmente ao Senhor como primícias da terra (herem): nada devia ser tomado para uso pessoal, preparando o contraste dramático do episódio seguinte.",
+        "comments": []
+      },
+      {
+        "id": "post-js06-resgate-raabe",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Ruínas de Jericó · Casa do Cordão Escarlate",
+        "ref": "Js 6.22–27 · ONBV",
+        "badge": "Josué 6 · Parte 3/3 · O Resgate de Raabe",
+        "image": "assets/media/js_06/js06_resgate_raabe_post.jpg",
+        "mediaHint": "Os dois espias conduzem Raabe e toda a sua família a salvo para fora do trecho preservado da muralha marcado pelo cordão escarlate.",
+        "featuredCharacters": [
+          "josue",
+          "raabe"
+        ],
+        "likes": 965,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em meio à queda de Jericó, cumpri nossa palavra: mandei os dois jovens espias entrarem na casa marcada pelo cordão vermelho e tirarem a salvo "
           },
           {
             "type": "mention",
@@ -86,19 +153,19 @@
           },
           {
             "type": "text",
-            "value": " e toda a sua família em segurança!"
+            "value": ", seus pais, seus irmãos e tudo o que tinham! Ela passou a viver no meio de Israel, e o nome do Senhor correu por toda a terra."
           }
         ],
         "verse": {
-          "id": "js-06-1-27",
-          "ref": "Josué 6.1–27",
+          "id": "js-06-22-27",
+          "ref": "Josué 6.22–27",
           "book": "js",
           "chapter": 6,
-          "fromVerse": 1,
+          "fromVerse": 22,
           "toVerse": 27,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.6.NVI"
         },
-        "contextNote": "Jericó foi consagrada integralmente ao Senhor como primícias da terra (herem): nada devia ser tomado para uso pessoal, preparando o contraste dramático do episódio seguinte.",
+        "contextNote": "A promessa feita a Raabe em Js 2 é cumprida fielmente — nenhum justo perece junto com a cidade julgada.",
         "comments": [
           {
             "characterId": "raabe",

@@ -24,7 +24,8 @@
       "lifecycle": "memorial",
       "era": "rt_01",
       "bio": "Efrateu de Belém de Judá. Quando a fome chegou no tempo dos juízes, levei minha mulher Noemi e nossos filhos Malom e Quiliom para os campos de Moabe — e lá terminei os meus dias.",
-      "lineage": "Belém de Judá · Marido de Noemi"
+      "lineage": "Belém de Judá · Marido de Noemi",
+      "diedIn": "rt_01"
     },
     "rute": {
       "id": "rute",
@@ -95,24 +96,34 @@
   "postsByEra": {
     "rt_01": [
       {
-        "id": "post-rt01-estrada-moabe",
+        "id": "post-rt01-fome-moabe",
         "type": "image",
-        "characterId": "rute",
-        "time": "Estrada de Moabe para Judá",
-        "ref": "Rt 1.1–22 · ONBV",
-        "badge": "Rute 1 · Lealdade na Estrada · Rumo a Belém",
-        "image": "assets/media/rt_01/rt01_estrada_moabe_post.jpg",
-        "mediaHint": "Rute abraçada a Noemi numa estrada poeirenta entre as colinas de Moabe e de Judá, enquanto Orfa, ao fundo, se afasta olhando para trás ao pôr do sol.",
+        "characterId": "noemi",
+        "time": "Belém de Judá → Campos de Moabe",
+        "ref": "Rt 1.1–5 · ONBV",
+        "badge": "Rute 1 · Parte 1/4 · Fome e Luto em Moabe",
+        "image": "assets/media/rt_01/rt01_fome_moabe_post.jpg",
+        "mediaHint": "Deixando para trás os campos secos de Belém em tempo de fome, Elimeleque e Noemi partem com seus dois filhos rumo às colinas de Moabe, onde anos depois Noemi fica viúva e enlutada ao lado das noras Rute e Orfa.",
         "featuredCharacters": [
-          "rute",
           "noemi",
+          "elimeleque",
+          "rute",
           "orfa"
         ],
-        "likes": 737,
+        "likes": 742,
         "captionParts": [
           {
             "type": "text",
-            "value": "Noemi insistiu para que eu voltasse como "
+            "value": "Quando a fome assolou Belém, saí com meu marido "
+          },
+          {
+            "type": "mention",
+            "characterId": "elimeleque",
+            "value": "@elimeleque"
+          },
+          {
+            "type": "text",
+            "value": " e nossos dois filhos para buscar abrigo em Moabe. Lá perdi meu marido; meus filhos casaram com "
           },
           {
             "type": "mention",
@@ -121,7 +132,105 @@
           },
           {
             "type": "text",
-            "value": " voltou. Mas respondi a "
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "rute",
+            "value": "@rute.moabita"
+          },
+          {
+            "type": "text",
+            "value": " — e dez anos depois perdi também os dois rapazes. Fiquei só em terra estrangeira."
+          }
+        ],
+        "verse": {
+          "id": "rt-01-1-5",
+          "ref": "Rute 1.1–5",
+          "book": "rt",
+          "chapter": 1,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.1.NVI"
+        },
+        "contextNote": "Rute se passa 'quando Israel era dirigido pelos juízes' (Rt 1.1): num tempo em que cada um fazia o que achava certo (Jz 21.25), uma estrangeira mostra a lealdade (hesed) que faltava a Israel.",
+        "comments": []
+      },
+      {
+        "id": "post-rt01-despedida-orfa",
+        "type": "image",
+        "characterId": "noemi",
+        "time": "Estrada de Moabe para Judá",
+        "ref": "Rt 1.6–14 · ONBV",
+        "badge": "Rute 1 · Parte 2/4 · Lágrimas na Encruzilhada",
+        "image": "assets/media/rt_01/rt01_despedida_orfa_post.jpg",
+        "mediaHint": "Numa estrada poeirenta nas colinas entre Moabe e Judá, Noemi beija e abraça em lágrimas suas duas noras; Orfa se despede voltando pela trilha rumo à casa da mãe enquanto Rute permanece firme abraçada a Noemi.",
+        "featuredCharacters": [
+          "noemi",
+          "orfa",
+          "rute"
+        ],
+        "likes": 810,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Soube que o Senhor voltou a dar pão ao seu povo em Belém e decidi retornar. No meio da estrada pedi que "
+          },
+          {
+            "type": "mention",
+            "characterId": "orfa",
+            "value": "@orfa.moabita"
+          },
+          {
+            "type": "text",
+            "value": " e "
+          },
+          {
+            "type": "mention",
+            "characterId": "rute",
+            "value": "@rute.moabita"
+          },
+          {
+            "type": "text",
+            "value": " voltassem para as casas de suas mães para recomeçar a vida. Choramos juntas de partir o coração: Orfa me beijou e voltou, mas Rute se apegou a mim e não me soltou."
+          }
+        ],
+        "verse": {
+          "id": "rt-01-6-14",
+          "ref": "Rute 1.6–14",
+          "book": "rt",
+          "chapter": 1,
+          "fromVerse": 6,
+          "toVerse": 14,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.1.NVI"
+        },
+        "contextNote": "Orfa age com sensatez humana comum e sem desonra; isso destaca ainda mais o amor leal extraordinário de Rute.",
+        "comments": [
+          {
+            "characterId": "orfa",
+            "role": "Viúva de Quiliom",
+            "text": "Chorei muito ao me despedir. Voltei para a casa da minha mãe, mas guardo no coração a bondade de Noemi."
+          }
+        ]
+      },
+      {
+        "id": "post-rt01-estrada-moabe",
+        "type": "image",
+        "characterId": "rute",
+        "time": "Fronteira de Moabe e Judá",
+        "ref": "Rt 1.15–18 · ONBV",
+        "badge": "Rute 1 · Parte 3/4 · Teu Povo, Meu Povo",
+        "image": "assets/media/rt_01/rt01_estrada_moabe_post.jpg",
+        "mediaHint": "Rute abraçada a Noemi numa estrada poeirenta entre as colinas de Moabe e de Judá, enquanto Orfa, ao fundo, se afasta olhando para trás ao pôr do sol.",
+        "featuredCharacters": [
+          "rute",
+          "noemi"
+        ],
+        "likes": 998,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Olhei nos olhos de "
           },
           {
             "type": "mention",
@@ -130,28 +239,69 @@
           },
           {
             "type": "text",
-            "value": ": aonde a senhora for, eu irei; onde morrer, ali quero ser enterrada. "
+            "value": " e fiz meu voto sem voltar atrás: não insista para que eu a deixe! Aonde a senhora for, eu irei; onde ficar, ficarei. O "
           },
           {
             "type": "term",
             "key": "seuPovoMeuPovo",
-            "value": "O seu povo será o meu povo e o seu Deus será o meu Deus!"
+            "value": "seu povo será o meu povo"
           },
           {
             "type": "text",
-            "value": " Chegamos a Belém juntas, bem quando começava a colheita da cevada."
+            "value": ", e o seu Deus será o meu Deus! Só a morte poderá separar você de mim."
           }
         ],
         "verse": {
-          "id": "rt-01-1-22",
-          "ref": "Rute 1.1–22",
+          "id": "rt-01-15-18",
+          "ref": "Rute 1.15–18",
           "book": "rt",
           "chapter": 1,
-          "fromVerse": 1,
+          "fromVerse": 15,
+          "toVerse": 18,
+          "externalUrl": "https://www.bible.com/pt/bible/129/RUT.1.NVI"
+        },
+        "contextNote": "O juramento de Rute (Rt 1.16–17) é um dos votos mais profundos de aliança e fé em toda a Escritura.",
+        "comments": []
+      },
+      {
+        "id": "post-rt01-chegada-belem",
+        "type": "image",
+        "characterId": "noemi",
+        "time": "Portão de Belém · Colheita da Cevada",
+        "ref": "Rt 1.19–22 · ONBV",
+        "badge": "Rute 1 · Parte 4/4 · Chamem-me Mara",
+        "image": "assets/media/rt_01/rt01_chegada_belem_post.jpg",
+        "mediaHint": "Na entrada de pedra da pequena Belém cercada por campos dourados de cevada no início da colheita, mulheres do povoado correm surpresas ao reconhecer Noemi envelhecida chegando de mãos vazias ao lado da fiel moabita Rute.",
+        "featuredCharacters": [
+          "noemi",
+          "rute"
+        ],
+        "likes": 845,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Quando eu e "
+          },
+          {
+            "type": "mention",
+            "characterId": "rute",
+            "value": "@rute.moabita"
+          },
+          {
+            "type": "text",
+            "value": " cruzamos o portão de Belém, a cidade inteira se alvoroçou perguntando: será mesmo Noemi? Respondi com a alma ferida: não me chamem Noemi, chamem-me Mara — saí daqui cheia, e o Senhor me trouxe vazia! Mas chegamos exatamente no começo da colheita da cevada."
+          }
+        ],
+        "verse": {
+          "id": "rt-01-19-22",
+          "ref": "Rute 1.19–22",
+          "book": "rt",
+          "chapter": 1,
+          "fromVerse": 19,
           "toVerse": 22,
           "externalUrl": "https://www.bible.com/pt/bible/129/RUT.1.NVI"
         },
-        "contextNote": "Rute se passa 'quando Israel era dirigido pelos juízes' (Rt 1.1): num tempo em que cada um fazia o que achava certo (Jz 21.25), uma estrangeira mostra a lealdade (hesed) que faltava a Israel.",
+        "contextNote": "Noemi significa 'agradável' e Mara significa 'amarga'; Deus já começa a responder sua dor no detalhe da colheita começando.",
         "comments": [
           {
             "characterId": "noemi",
@@ -164,11 +314,6 @@
                 "text": "Vazias não, minha sogra. Eu estou aqui com a senhora."
               }
             ]
-          },
-          {
-            "characterId": "orfa",
-            "role": "Viúva de Quiliom",
-            "text": "Chorei muito ao me despedir. Voltei para a casa da minha mãe, mas guardo no coração a bondade de Noemi."
           }
         ]
       }

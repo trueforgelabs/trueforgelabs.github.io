@@ -19,8 +19,6 @@
       "description": "Moisés protege o recém-casado no primeiro ano, proíbe penhorar instrumentos de subsistência ou reter o manto do pobre à noite, ordena pagar o trabalhador no mesmo dia e reserva sobras da colheita para estrangeiros, órfãos e viúvas.",
       "avatars": [
         "moises",
-        "nova_geracao",
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -46,49 +44,78 @@
         "type": "image",
         "characterId": "moises",
         "time": "Campinas de Moabe · Justiça Social",
-        "ref": "Dt 24.1–22 · ONBV",
-        "badge": "Deuteronômio 24 · Trabalho, Família & Respigas",
+        "ref": "Dt 24.1–13 · ONBV",
+        "badge": "Deuteronômio 24 · Parte 1/2 · Salário Antes do Pôr do Sol e Capa do Pobre",
         "image": "assets/media/dt_24/dt24_salario_pordosol_post.jpg",
         "mediaHint": "Campo dourado ao pôr do sol com o proprietário entregando moedas na mão do diarista e viúvas e crianças colhendo tranquilamente feixes de trigo deixados para trás.",
         "featuredCharacters": [
-          "moises",
-          "nova_geracao",
-          "anciaos_israel"
+          "moises"
         ],
         "likes": 982,
         "captionParts": [
           {
             "type": "text",
-            "value": "Quem acabou de se casar ficará livre por um ano inteiro em casa para alegrar a sua esposa! Ninguém tome como garantia a pedra de moinho de uma família — seria penhorar a própria vida! Não entrem na casa do devedor para arrancar o penhor; devolvam o manto do pobre antes da noite; e quanto ao diarista, seja israelita ou estrangeiro, "
+            "value": "Um recém-casado fica um ano inteiro livre da guerra para alegrar sua esposa! Não tomem a pedra de moinho como garantia, não entrem na casa do pobre para cobrar dívida e devolvam o manto dele "
           },
           {
             "type": "term",
             "key": "antesDoPorDoSol",
-            "value": "no mesmo dia lhe pagarás o seu salário, antes que o sol se ponha"
+            "value": "antes do pôr do sol"
           },
           {
             "type": "text",
-            "value": "! E na colheita do trigo, das oliveiras e das vinhas, deixem sobras para o estrangeiro, o órfão e a viúva — lembrem-se de que fomos escravos no Egito!"
+            "value": "."
           }
         ],
         "verse": {
-          "id": "dt-24-1-22",
-          "ref": "Deuteronômio 24.1–22",
+          "id": "dt-24-1-13",
+          "ref": "Deuteronômio 24.1–13",
           "book": "dt",
           "chapter": 24,
           "fromVerse": 1,
-          "toVerse": 22,
+          "toVerse": 13,
           "externalUrl": "https://www.bible.com/pt/bible/129/DEU.24.NVI"
         },
         "contextNote": "Dt 24 concentra algumas das leis trabalhistas e humanitárias mais avançadas do mundo antigo: privacidade domiciliar do devedor, salário diário pontual, descanso nupcial de um ano e dignidade na colheita.",
         "comments": [
           {
-            "characterId": "anciaos_israel",
-            "role": "Juízes das tribos",
+            "characterId": "calebe",
+            "role": "Fiel de coração inteiro",
             "text": "Se o sol se pôr com o suor do trabalhador já pago e o pobre dormindo aquecido no seu próprio manto, a bênção do Senhor repousará sobre a nossa terra!",
             "replies": []
           }
         ]
+      },
+      {
+        "id": "post-dt24-feixe-esquecido",
+        "type": "image",
+        "characterId": "moises",
+        "time": "Campinas de Moabe · Justiça Social",
+        "ref": "Dt 24.14–22 · ONBV",
+        "badge": "Deuteronômio 24 · Parte 2/2 · O Feixe Esquecido é Para o Órfão e a Viúva",
+        "image": "assets/media/dt_24/dt24_feixe_esquecido_post.jpg",
+        "mediaHint": "Num campo dourado de trigo e oliveiras ao entardecer, um lavrador sorri deixando intencionalmente um feixe caído e frutos nas pontas dos galhos para uma viúva, um órfão e um estrangeiro colherem.",
+        "featuredCharacters": [
+          "moises"
+        ],
+        "likes": 972,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Paguem o salário do trabalhador humilde no mesmo dia! E quando esquecerem um feixe de trigo no campo, ou sacudirem a oliveira e a videira, não voltem para catar as sobras — deixem tudo para o estrangeiro, o órfão e a viúva!"
+          }
+        ],
+        "verse": {
+          "id": "dt-24-14-22",
+          "ref": "Deuteronômio 24.14–22",
+          "book": "dt",
+          "chapter": 24,
+          "fromVerse": 14,
+          "toVerse": 22,
+          "externalUrl": "https://www.bible.com/pt/bible/129/DEU.24.NVI"
+        },
+        "contextNote": "Cada ensinamento em Moabe traduz o amor a Deus em justiça prática na vida diária.",
+        "comments": []
       }
     ]
   },

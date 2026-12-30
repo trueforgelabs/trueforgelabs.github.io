@@ -19,8 +19,6 @@
       "description": "Josué reúne todas as tribos em Siquém, relembra toda a história desde Abraão até Canaã e desafia o povo a escolher a quem servir. O povo renova a aliança, uma grande pedra é erguida como testemunha e Josué descansa aos 110 anos.",
       "avatars": [
         "josue",
-        "nova_geracao",
-        "anciaos_israel",
         "criacao"
       ],
       "playable": true
@@ -42,67 +40,79 @@
   "postsByEra": {
     "js_24": [
       {
-        "id": "post-js24-siquem-alianca",
+        "id": "post-js24-historia-graca",
         "type": "image",
         "characterId": "josue",
-        "time": "Siquém · Grande Assembleia da Aliança",
-        "ref": "Js 24.1–33 · ONBV",
-        "badge": "Josué 24 · Aliança em Siquém · Escolha Hoje",
-        "image": "assets/media/js_24/js24_siquem_alianca_post.jpg",
-        "mediaHint": "Josué idoso erguendo os braços diante de todas as tribos reunidas em Siquém sob o grande carvalho, com uma pedra alta de testemunho ao seu lado e o pôr do sol dourado iluminando o vale.",
+        "time": "Assembleia de Siquém",
+        "ref": "Js 24.1–13 · ONBV",
+        "badge": "Josué 24 · Parte 1/3 · De Abraão Até Esta Terra",
+        "image": "assets/media/js_24/js24_historia_graca_post.jpg",
+        "mediaHint": "Na grande assembleia sob o carvalho antigo em Siquém, o venerável Josué ergue a voz narrando às doze tribos toda a história da graça de Deus desde Abraão e o Egito até as cidades e vinhas que receberam prontas.",
         "featuredCharacters": [
-          "josue",
-          "nova_geracao",
-          "anciaos_israel"
+          "josue"
         ],
-        "likes": 1228,
+        "likes": 885,
         "captionParts": [
           {
             "type": "text",
-            "value": "Aqui em Siquém, diante de "
-          },
-          {
-            "type": "mention",
-            "characterId": "nova_geracao",
-            "value": "@filhos.deserto"
-          },
+            "value": "Reuni todas as tribos em Siquém diante do Senhor e recontei nossa história inteira: desde Abraão além do rio, Isaque e Jacó, o livramento do Egito e do mar Vermelho, até esta terra! Deus deu a vocês cidades que não construíram e vinhas que não plantaram — tudo por pura graça!"
+          }
+        ],
+        "verse": {
+          "id": "js-24-1-13",
+          "ref": "Josué 24.1–13",
+          "book": "js",
+          "chapter": 24,
+          "fromVerse": 1,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.24.NVI"
+        },
+        "contextNote": "Siquém é onde Abraão ergueu o primeiro altar em Canaã (Gn 12.6–7); a história fecha o círculo da promessa.",
+        "comments": []
+      },
+      {
+        "id": "post-js24-siquem-alianca",
+        "type": "image",
+        "characterId": "josue",
+        "time": "Carvalho de Siquém",
+        "ref": "Js 24.14–24 · ONBV",
+        "badge": "Josué 24 · Parte 2/3 · Eu e Minha Casa Serviremos ao Senhor",
+        "image": "assets/media/js_24/js24_siquem_alianca_post.jpg",
+        "mediaHint": "Diante da multidão de Israel em Siquém, o idoso Josué proclama sua escolha eterna: 'Eu e a minha casa serviremos ao Senhor', enquanto o povo responde erguendo as mãos em juramento.",
+        "featuredCharacters": [
+          "josue",
+          "fineias"
+        ],
+        "likes": 1045,
+        "captionParts": [
           {
             "type": "text",
-            "value": " e dos "
-          },
-          {
-            "type": "mention",
-            "characterId": "anciaos_israel",
-            "value": "@anciaos.israel"
-          },
-          {
-            "type": "text",
-            "value": ", relembrei toda a fidelidade de Deus desde Abraão e coloquei a decisão diante de cada família: escolham hoje a quem servir! Quanto a mim, "
+            "value": "Agora, escolham hoje a quem vão servir! Joguem fora os ídolos antigos. Quanto a mim, "
           },
           {
             "type": "term",
             "key": "euEMinhaCasa",
-            "value": "eu e a minha família serviremos ao Senhor"
+            "value": "eu e a minha casa serviremos ao Senhor"
           },
           {
             "type": "text",
-            "value": "!"
+            "value": "! O povo respondeu com firmeza: longe de nós abandonar o Senhor — nós também serviremos somente a Ele!"
           }
         ],
         "verse": {
-          "id": "js-24-1-33",
-          "ref": "Josué 24.1–33",
+          "id": "js-24-14-24",
+          "ref": "Josué 24.14–24",
           "book": "js",
           "chapter": 24,
-          "fromVerse": 1,
-          "toVerse": 33,
+          "fromVerse": 14,
+          "toVerse": 24,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.24.NVI"
         },
         "contextNote": "O sepultamento dos ossos de José em Siquém (Js 24.32) fecha um arco de mais de quatro séculos iniciado em Gênesis 50.25, selando o cumprimento da promessa.",
         "comments": [
           {
-            "characterId": "nova_geracao",
-            "role": "Todo o Israel em Siquém",
+            "characterId": "fineias",
+            "role": "Sacerdote · Filho de Eleazar",
             "text": "Longe de nós abandonar o Senhor! Nós também serviremos ao Senhor, porque Ele é o nosso Deus e nos guardou em todo o caminho!",
             "replies": [
               {
@@ -110,6 +120,62 @@
                 "role": "Servo do Senhor · 110 anos",
                 "text": "Esta pedra debaixo do carvalho ouviu cada palavra de vocês hoje. Posso descansar em paz sabendo que a aliança permanece de pé!"
               }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-js24-ossos-jose-despedida",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Siquém e Timnate-Sera",
+        "ref": "Js 24.25–33 · ONBV",
+        "badge": "Josué 24 · Parte 3/3 · A Pedra de Testemunho e os Ossos de José",
+        "image": null,
+        "mediaHint": "Josué ergue uma grande pedra sob o carvalho em Siquém como testemunha da aliança, morre aos 110 anos, e os ossos de José trazidos do Egito são enfim sepultados em Siquém.",
+        "featuredCharacters": [
+          "josue",
+          "eleazar",
+          "fineias"
+        ],
+        "likes": 960,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "josue",
+            "value": "@josue"
+          },
+          {
+            "type": "text",
+            "value": " registrou a aliança no livro da Lei e levantou uma grande pedra debaixo do carvalho em Siquém como testemunha. Aos cento e dez anos, o servo do Senhor descansou em paz em Timnate-Sera; os ossos de José trazidos do Egito foram enfim sepultados em Siquém, cumprindo uma promessa de quatrocentos anos!"
+          }
+        ],
+        "verse": {
+          "id": "js-24-25-33",
+          "ref": "Josué 24.25–33",
+          "book": "js",
+          "chapter": 24,
+          "fromVerse": 25,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.24.NVI"
+        },
+        "contextNote": "O sepultamento dos ossos de José (Gn 50.25; Êx 13.19; Js 24.32) amarra todo o Hexateuco (Gênesis a Josué) numa única promessa cumprida.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/js_24/js24_pedra_carvalho_frame.jpg",
+            "label": "1/2 · Josué ergue a pedra de testemunho sob o carvalho de Siquém (Js 24.25–28)",
+            "featuredCharacters": [
+              "josue"
+            ]
+          },
+          {
+            "image": "assets/media/js_24/js24_ossos_jose_siquem_post.jpg",
+            "label": "2/2 · Descanso de Josué e sepultamento dos ossos de José em Siquém (Js 24.29–33)",
+            "featuredCharacters": [
+              "josue",
+              "eleazar",
+              "fineias"
             ]
           }
         ]

@@ -73,12 +73,12 @@
     "ex_33": [
       {
         "id": "post-ex33-luto-tenda-encontro",
-        "type": "image",
+        "type": "carousel",
         "characterId": "josue",
         "time": "Deserto do Sinai · Arrependimento e intimidade",
         "ref": "Êx 33.1–11 · ONBV",
         "badge": "Êxodo 33 · Parte 1/2 · Como um amigo",
-        "image": "assets/media/ex_33/ex33_tenda_encontro_post.jpg",
+        "image": null,
         "mediaHint": "A Coluna de Nuvem dourada repousando solenemente na entrada da Tenda do Encontro fora do acampamento enquanto famílias israelitas despojadas de enfeites adoram com profunda humildade à distância.",
         "featuredCharacters": [
           "josue",
@@ -119,16 +119,30 @@
           "externalUrl": "https://www.bible.com/pt/bible/129/EXO.33.NVI"
         },
         "contextNote": "O arrependimento genuíno de Israel (v. 4–6) abre espaço para a cura do relacionamento — e o silêncio reverente da Tenda do Encontro mostra o nível extraordinário de intimidade que Moisés construiu com Deus.",
-        "comments": []
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/ex_33/ex33_povo_sem_adornos_frame.jpg",
+            "label": "1/2 · Israel retira os adornos em arrependimento profundo no acampamento (Êx 33.1–6)"
+          },
+          {
+            "image": "assets/media/ex_33/ex33_tenda_encontro_post.jpg",
+            "label": "2/2 · A nuvem desce à Tenda do Encontro: Deus fala com Moisés como amigo (Êx 33.7–11)",
+            "featuredCharacters": [
+              "moises",
+              "josue"
+            ]
+          }
+        ]
       },
       {
         "id": "post-ex33-presenca-gloria",
-        "type": "image",
+        "type": "carousel",
         "characterId": "moises",
         "time": "Tenda do Encontro · Presença acima de tudo",
         "ref": "Êx 33.12–23 · ONBV",
         "badge": "Diálogo · Parte 2/2 · “Mostra-me a tua glória!”",
-        "image": "assets/media/ex_33/ex33_mostra_gloria_post.jpg",
+        "image": null,
         "mediaHint": "Moisés (aparência canônica) em profunda reverência sob o resplendor suave da nuvem na Tenda do Encontro, ouvindo a promessa de que a bondade e a glória de Deus passarão diante dele na fenda da rocha.",
         "featuredCharacters": [
           "moises"
@@ -177,6 +191,22 @@
             "role": "O pedido supremo e a fenda da rocha (Êx 33.18–23)",
             "text": "Então peço-te, Senhor: mostra-me a tua glória! — E Deus respondeu que faria toda a sua BONDADE passar diante de mim e proclamaria o seu Nome; esconder-me-ia com sua mão na fenda da rocha enquanto sua glória passasse, permitindo-me contemplar o rastro do seu esplendor!",
             "replies": []
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/ex_33/ex33_presenca_conosco_frame.jpg",
+            "label": "1/2 · Se a tua presença não for conosco, não nos faças subir daqui! (Êx 33.12–17)",
+            "featuredCharacters": [
+              "moises"
+            ]
+          },
+          {
+            "image": "assets/media/ex_33/ex33_mostra_gloria_post.jpg",
+            "label": "2/2 · Mostra-me a tua glória — a promessa da fenda na rocha (Êx 33.18–23)",
+            "featuredCharacters": [
+              "moises"
+            ]
           }
         ]
       }

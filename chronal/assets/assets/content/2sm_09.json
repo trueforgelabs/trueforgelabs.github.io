@@ -40,23 +40,23 @@
   "postsByEra": {
     "2sm_09": [
       {
-        "id": "post-2sm09-mesa-rei",
+        "id": "post-2sm09-busca-mefibosete",
         "type": "image",
-        "characterId": "mefibosete",
-        "time": "Mesa Real · Jerusalém",
-        "ref": "2 Sm 9.1–13 · ONBV",
-        "badge": "2 Samuel 9 · Bondade por Amor a Jônatas",
-        "image": "assets/media/2sm_09/2sm09_mesa_rei_post.jpg",
-        "mediaHint": "Mefibosete prostrado diante de Davi no salão real, com muletas ao lado, enquanto o rei estende a mão e aponta para um lugar à mesa entre seus próprios filhos.",
+        "characterId": "davi",
+        "time": "Palácio de Jerusalém · Encontro com Ziba",
+        "ref": "2 Sm 9.1–6 · ONBV",
+        "badge": "2 Samuel 9 · Parte 1/2 · Ainda Há Alguém da Casa de Saul?",
+        "image": "assets/media/2sm_09/2sm09_busca_mefibosete_post.jpg",
+        "mediaHint": "No salão de cedro do palácio de Jerusalém, o rei Davi inclina-se compassivo para levantar o trêmulo Mefibosete que chega de Lo-Debar trazido por Ziba e se prostra em reverência com suas muletas ao lado.",
         "featuredCharacters": [
-          "mefibosete",
-          "davi"
+          "davi",
+          "mefibosete"
         ],
-        "likes": 1033,
+        "likes": 860,
         "captionParts": [
           {
             "type": "text",
-            "value": "O rei me disse: não tenha medo! Quero mostrar "
+            "value": "Perguntei se ainda havia alguém da família de Saul a quem eu pudesse mostrar "
           },
           {
             "type": "term",
@@ -65,19 +65,28 @@
           },
           {
             "type": "text",
-            "value": " a você por amor a Jônatas, seu pai. Ele me devolveu as terras do meu avô Saul e disse que eu comerei sempre à mesa dele. Quem sou eu, um cachorro morto, para ser tratado assim?"
+            "value": " por amor ao meu irmão Jônatas. O servo Ziba me contou sobre "
+          },
+          {
+            "type": "mention",
+            "characterId": "mefibosete",
+            "value": "@mefibosete"
+          },
+          {
+            "type": "text",
+            "value": ", vivendo escondido em Lo-Debar. Mandei buscá-lo na mesma hora — quando ele entrou trêmulo e se prostrou, chamei-o pelo nome com todo carinho!"
           }
         ],
         "verse": {
-          "id": "2sm-09-1-13",
-          "ref": "2 Samuel 9.1–13",
+          "id": "2sm-09-1-6",
+          "ref": "2 Samuel 9.1–6",
           "book": "2sm",
           "chapter": 9,
           "fromVerse": 1,
-          "toVerse": 13,
+          "toVerse": 6,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.9.NVI"
         },
-        "contextNote": "Ziba e seus quinze filhos e vinte servos passam a cultivar as terras de Saul para Mefibosete (2 Sm 9.9–10), personagens que reaparecem na fuga de Davi (2 Sm 16; 19).",
+        "contextNote": "Reis antigos costumavam eliminar os herdeiros da dinastia anterior; Davi faz o exato oposto, honrando sua aliança com Jônatas (1 Sm 20.15).",
         "comments": [
           {
             "characterId": "davi",
@@ -85,6 +94,43 @@
             "text": "Ainda há alguém da família de Saul a quem eu possa mostrar bondade por amor a Jônatas?"
           }
         ]
+      },
+      {
+        "id": "post-2sm09-mesa-rei",
+        "type": "image",
+        "characterId": "mefibosete",
+        "time": "Mesa Real · Palácio de Jerusalém",
+        "ref": "2 Sm 9.7–13 · ONBV",
+        "badge": "2 Samuel 9 · Parte 2/2 · Um Lugar Fixo à Mesa do Rei",
+        "image": "assets/media/2sm_09/2sm09_mesa_rei_post.jpg",
+        "mediaHint": "Mefibosete prostrado diante de Davi no salão real, com muletas ao lado, enquanto o rei estende a mão e aponta para um lugar à mesa entre seus próprios filhos.",
+        "featuredCharacters": [
+          "mefibosete",
+          "davi"
+        ],
+        "likes": 942,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " me disse: não tenha medo! Ele me devolveu todas as terras do meu avô Saul, ordenou a Ziba e seus filhos que cultivassem o campo para a minha família e me deu lugar fixo como um dos filhos do rei à sua mesa todos os dias. Quem sou eu para receber tanta graça?"
+          }
+        ],
+        "verse": {
+          "id": "2sm-09-7-13",
+          "ref": "2 Samuel 9.7–13",
+          "book": "2sm",
+          "chapter": 9,
+          "fromVerse": 7,
+          "toVerse": 13,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.9.NVI"
+        },
+        "contextNote": "Ziba e seus quinze filhos e vinte servos passam a cultivar as terras de Saul para Mefibosete (2 Sm 9.9–10), personagens que reaparecem na fuga de Davi (2 Sm 16; 19).",
+        "comments": []
       }
     ]
   },

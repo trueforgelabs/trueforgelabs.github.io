@@ -3,9 +3,9 @@
   "terms": {
     "pesNasAguas": {
       "word": "pés dos sacerdotes tocaram as águas",
-      "characterId": "levitas_arca",
-      "question": "Como foi dar o primeiro passo dentro de um rio caudaloso em plena cheia carregando a Arca da Aliança?",
-      "characterAnswer": "Eu senti a água fria molhar a planta dos nossos pés antes de qualquer sinal acontecer! Mas assim que obedecemos à ordem de Josué e pisamos na correnteza, o fluxo cessou lá longe em Adã e ficamos firmes em terra seca no meio do leito enquanto todo Israel passava!",
+      "characterId": "criacao",
+      "question": "O que marcou o momento em que os sacerdotes entraram no Jordão cheio carregando a Arca?",
+      "characterAnswer": "As águas só recuaram depois que os pés dos sacerdotes tocaram de fato a correnteza em plena cheia. O fluxo cessou lá longe em Adã, e os levitas permaneceram firmes no leito seco até que todo Israel completasse a travessia.",
       "appNote": "Ao contrário do Mar Vermelho (que se abriu antes de Israel entrar), no Jordão as águas só se represaram quando os pés dos sacerdotes tocaram o rio — um passo de fé ativa.",
       "ref": "Js 3.13–17 · ONBV"
     }
@@ -18,9 +18,7 @@
       "state": "playable",
       "description": "Os sacerdotes entram no Jordão em época de cheia carregando a Arca da Aliança. Assim que seus pés tocam a água, o rio para rio acima e todo Israel passa a pé enxuto.",
       "avatars": [
-        "levitas_arca",
         "josue",
-        "nova_geracao",
         "criacao"
       ],
       "playable": true
@@ -30,36 +28,34 @@
     "js_03": [
       {
         "id": "st-js03-1",
-        "characterId": "levitas_arca",
+        "characterId": "criacao",
         "time": "Margens do Rio Jordão · Época da Colheita",
         "image": "assets/media/js_03/js03_travessia_jordao_post.jpg",
         "mediaHint": "Sacerdotes levitas carregando a Arca da Aliança dourada nos ombros parados no leito seco do rio Jordão, enquanto as águas barrentas da cheia se represam ao longe e a multidão atravessa.",
         "ref": "Js 3.1–17 · ONBV",
-        "caption": "O Jordão transbordava sobre todas as margens por causa da colheita! Mesmo assim, demos o primeiro passo com a Arca sobre os ombros — e no instante em que nossos pés tocaram a água, o rio recuou como uma parede invisível!"
+        "caption": "O Jordão transbordava sobre todas as margens em época de colheita — mas bastou os pés dos sacerdotes que carregavam a Arca tocarem a água para o rio recuar em terra seca."
       }
     ]
   },
   "postsByEra": {
     "js_03": [
       {
-        "id": "post-js03-travessia-jordao",
+        "id": "post-js03-preparo-jordao",
         "type": "image",
-        "characterId": "levitas_arca",
-        "time": "Margens do Rio Jordão · Época da Colheita",
-        "ref": "Js 3.1–17 · ONBV",
-        "badge": "Josué 3 · A Arca nas Águas · Passagem a Pé Enxuto",
-        "image": "assets/media/js_03/js03_travessia_jordao_post.jpg",
-        "mediaHint": "Sacerdotes levitas carregando a Arca da Aliança dourada nos ombros parados no leito seco do rio Jordão, enquanto as águas barrentas da cheia se represam ao longe e a multidão atravessa.",
+        "characterId": "criacao",
+        "time": "Margem do Rio Jordão · Cheia da Colheita",
+        "ref": "Js 3.1–8 · ONBV",
+        "badge": "Josué 3 · Parte 1/2 · Santifiquem-se Para Amanhã",
+        "image": "assets/media/js_03/js03_pes_aguas_jordao_post.jpg",
+        "mediaHint": "À margem do rio Jordão transbordando na época da colheita, sacerdotes carregando a Arca da Aliança avançam à frente de Israel sob o comando de Josué.",
         "featuredCharacters": [
-          "levitas_arca",
-          "josue",
-          "nova_geracao"
+          "josue"
         ],
-        "likes": 871,
+        "likes": 860,
         "captionParts": [
           {
             "type": "text",
-            "value": "Hoje vimos com nossos próprios olhos o Deus vivo abrir caminho! Seguindo a ordem de "
+            "value": "Por três dias Israel acampou diante do Jordão transbordando nas margens. "
           },
           {
             "type": "mention",
@@ -68,33 +64,55 @@
           },
           {
             "type": "text",
-            "value": ", avançamos com a Arca à frente do acampamento. Assim que os "
+            "value": " avisou ao povo: santifiquem-se, porque amanhã o Senhor fará maravilhas no meio de vocês! Os sacerdotes com a arca da aliança foram na frente para pôr os "
           },
           {
             "type": "term",
             "key": "pesNasAguas",
-            "value": "pés dos sacerdotes tocaram as águas"
+            "value": "pés nas águas"
           },
           {
             "type": "text",
-            "value": ", o Jordão parou de correr e "
-          },
-          {
-            "type": "mention",
-            "characterId": "nova_geracao",
-            "value": "@filhos.deserto"
-          },
-          {
-            "type": "text",
-            "value": " atravessou a pé enxuto bem diante de Jericó!"
+            "value": "."
           }
         ],
         "verse": {
-          "id": "js-03-1-17",
-          "ref": "Josué 3.1–17",
+          "id": "js-03-1-8",
+          "ref": "Josué 3.1–8",
           "book": "js",
           "chapter": 3,
           "fromVerse": 1,
+          "toVerse": 8,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JOS.3.NVI"
+        },
+        "contextNote": "A travessia acontece na primavera, quando o degelo do Hermom fazia o Jordão transbordar — tornando o milagre inegável.",
+        "comments": []
+      },
+      {
+        "id": "post-js03-travessia-jordao",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Leito Seco do Rio Jordão",
+        "ref": "Js 3.9–17 · ONBV",
+        "badge": "Josué 3 · Parte 2/2 · O Jordão Se Abre",
+        "image": "assets/media/js_03/js03_travessia_jordao_post.jpg",
+        "mediaHint": "As águas do Jordão se represam ao longe como muralha enquanto os sacerdotes permanecem firmes no leito seco e toda a nação de Israel atravessa em direção a Jericó.",
+        "featuredCharacters": [
+          "josue"
+        ],
+        "likes": 965,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "No instante em que as plantas dos pés dos sacerdotes tocaram a beira do rio, as águas que desciam de cima pararam amontoadas ao longe perto de Adã! Os sacerdotes ficaram firmes com a arca bem no meio do leito seco enquanto toda a nação atravessava a pé enxuto para a terra prometida."
+          }
+        ],
+        "verse": {
+          "id": "js-03-9-17",
+          "ref": "Josué 3.9–17",
+          "book": "js",
+          "chapter": 3,
+          "fromVerse": 9,
           "toVerse": 17,
           "externalUrl": "https://www.bible.com/pt/bible/129/JOS.3.NVI"
         },
@@ -117,13 +135,13 @@
       "seriesTitle": "Conquista da Promessa · Rio Jordão",
       "nextLabel": "Ir para Js 4",
       "nextReelId": "reel-js04-1",
-      "characterId": "levitas_arca",
+      "characterId": "criacao",
       "videoAsset": "assets/media/js_03/videos/js03_travessia_jordao_reel.mp4",
       "posterAsset": "assets/media/js_03/js03_travessia_jordao_post.jpg",
       "mediaHint": "Sacerdotes levitas carregando a Arca da Aliança dourada nos ombros parados no leito seco do rio Jordão, enquanto as águas barrentas da cheia se represam ao longe e a multidão atravessa.",
       "durationLabel": "0:32",
       "likes": 837,
-      "caption": "O rio transbordava nas margens, mas bastou nossos pés tocarem a água com a Arca nos ombros para o Jordão se abrir em terra seca!",
+      "caption": "O Jordão transbordava nas margens, mas bastou os pés dos sacerdotes com a Arca tocarem a água para o rio se abrir em terra seca.",
       "subtitle": "“Os sacerdotes ficaram parados em terra seca no meio do Jordão, enquanto todo o povo atravessava.” — Js 3.17",
       "ref": "Js 3.1–17 · ONBV",
       "comments": []

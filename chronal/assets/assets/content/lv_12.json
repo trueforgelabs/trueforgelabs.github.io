@@ -41,40 +41,70 @@
   "postsByEra": {
     "lv_12": [
       {
-        "id": "post-lv12-resguardo-duas-rolinhas",
+        "id": "post-lv12-resguardo-mae",
         "type": "image",
-        "characterId": "arao",
-        "time": "Tabernáculo · Proteção à mãe e ao bebê",
-        "ref": "Lv 12.1–8 · ONBV",
-        "badge": "Levítico 12 · Capítulo completo · Vida Nova",
-        "image": "assets/media/lv_12/lv12_duas_rolinhas_post.jpg",
-        "mediaHint": "Casal humilde de Israel apresentando seu recém-nascido com alegria e duas rolinhas diante do sacerdote Arão à entrada da Tenda do Encontro.",
+        "characterId": "moises",
+        "time": "Acampamento · Cuidado Materno",
+        "ref": "Lv 12.1–5 · ONBV",
+        "badge": "Levítico 12 · Parte 1/2 · Tempo de Resguardo da Mãe",
+        "image": "assets/media/lv_12/lv12_resguardo_mae_post.jpg",
+        "mediaHint": "Dentro de uma tenda israelita acolhedora, uma jovem mãe descansa em paz com seu recém-nascido enquanto mulheres da família cuidam do lar durante o período de resguardo protegido pela Lei.",
         "featuredCharacters": [
-          "arao",
           "moises"
         ],
-        "likes": 785,
+        "likes": 755,
         "captionParts": [
           {
             "type": "text",
-            "value": "No oitavo dia o menino recebe o sinal da aliança de Abraão; depois do período protegido de descanso e recuperação da mãe, ela retorna ao santuário para agradecer pela vida nova — podendo trazer um cordeiro ou, se não tiver recursos, apenas "
+            "value": "Após o nascimento de um filho ou filha, a Lei protege um tempo sagrado de repouso e recuperação para a mãe no aconchego da família antes de retornar ao santuário."
+          }
+        ],
+        "verse": {
+          "id": "lv-12-1-5",
+          "ref": "Levítico 12.1–5",
+          "book": "lv",
+          "chapter": 12,
+          "fromVerse": 1,
+          "toVerse": 5,
+          "externalUrl": "https://www.bible.com/pt/bible/129/LEV.12.NVI"
+        },
+        "contextNote": "O período de resguardo garantia descanso físico real à mãe recém-parida na comunidade antiga.",
+        "comments": []
+      },
+      {
+        "id": "post-lv12-resguardo-duas-rolinhas",
+        "type": "image",
+        "characterId": "arao",
+        "time": "Pátio do Tabernáculo · Gratidão",
+        "ref": "Lv 12.6–8 · ONBV",
+        "badge": "Levítico 12 · Parte 2/2 · A Oferta das Duas Rolinhas",
+        "image": "assets/media/lv_12/lv12_duas_rolinhas_post.jpg",
+        "mediaHint": "Casal humilde de Israel apresentando seu recém-nascido com alegria e duas rolinhas diante do sacerdote Arão à entrada da Tenda do Encontro.",
+        "featuredCharacters": [
+          "arao"
+        ],
+        "likes": 865,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Ao encerrar o resguardo, a mãe traz um cordeiro de gratidão — mas Deus pensou nas famílias humildes! Quem não puder pagar um cordeiro traz a "
           },
           {
             "type": "term",
             "key": "ofertaDasDuasRolinhas",
-            "value": "duas rolinhas ou dois pombinhos"
+            "value": "oferta das duas rolinhas"
           },
           {
             "type": "text",
-            "value": "!"
+            "value": " ou dois pombinhos, recebidos com a mesma honra no altar!"
           }
         ],
         "verse": {
-          "id": "lv-12-1-8",
-          "ref": "Levítico 12.1–8",
+          "id": "lv-12-6-8",
+          "ref": "Levítico 12.6–8",
           "book": "lv",
           "chapter": 12,
-          "fromVerse": 1,
+          "fromVerse": 6,
           "toVerse": 8,
           "externalUrl": "https://www.bible.com/pt/bible/129/LEV.12.NVI"
         },

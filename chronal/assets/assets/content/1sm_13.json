@@ -11,7 +11,8 @@
       "lifecycle": "present",
       "era": "1sm_13",
       "bio": "Filho mais velho do rei Saul. Escalei o penhasco de Micmás só com o meu escudeiro e entreguei a Davi minha capa, minha espada e meu arco. Fizemos uma aliança diante do Senhor que nada desfez.",
-      "lineage": "Tribo de Benjamim · Filho de Saul"
+      "lineage": "Tribo de Benjamim · Filho de Saul",
+      "diedIn": "1sm_31"
     }
   },
   "terms": {
@@ -56,41 +57,23 @@
     "1sm_13": [
       {
         "id": "post-1sm13-gilgal-impaciencia",
-        "type": "image",
+        "type": "carousel",
         "characterId": "saul",
-        "time": "Gilgal · Sétimo Dia de Espera",
-        "ref": "1 Sm 13.1–23 · ONBV",
-        "badge": "1 Samuel 13 · Gilgal · Um Homem Segundo o Coração de Deus",
-        "image": "assets/media/1sm_13/1sm13_gilgal_impaciencia_post.jpg",
-        "mediaHint": "Saul de pé junto a um altar fumegante em Gilgal, com o acampamento esvaziando atrás dele, enquanto Samuel surge no alto da estrada com expressão severa.",
+        "time": "Acampamento de Gilgal",
+        "ref": "1 Sm 13.1–14 · ONBV",
+        "badge": "1 Samuel 13 · Parte 1/2 · O Altar da Impaciência",
+        "image": null,
+        "mediaHint": "Saul de pé junto a um altar fumegante de pedra em Gilgal, com o acampamento esvaziando atrás dele, no momento em que o idoso Samuel surge caminhando firme para confrontá-lo.",
         "featuredCharacters": [
           "saul",
           "samuel",
           "jonatas"
         ],
-        "likes": 1181,
+        "likes": 704,
         "captionParts": [
           {
             "type": "text",
-            "value": "Eu me senti obrigado a oferecer o sacrifício, porque o povo se espalhava e "
-          },
-          {
-            "type": "mention",
-            "characterId": "samuel",
-            "value": "@samuel.profeta"
-          },
-          {
-            "type": "text",
-            "value": " não vinha. Mas ele me disse que eu agi como tolo e que o Senhor já procurou "
-          },
-          {
-            "type": "term",
-            "key": "homemSegundoCoracao",
-            "value": "um homem segundo o seu coração"
-          },
-          {
-            "type": "text",
-            "value": ". Enquanto isso, meu filho "
+            "value": "Depois que "
           },
           {
             "type": "mention",
@@ -99,16 +82,34 @@
           },
           {
             "type": "text",
-            "value": " ataca guarnições — e só nós dois temos espadas em todo o exército."
+            "value": " atacou Geba, os filisteus vieram como areia da praia e meus soldados fugiram para cavernas. Esperei sete dias, perdi a paciência e ofereci eu mesmo o holocausto. Na hora exata chegou "
+          },
+          {
+            "type": "mention",
+            "characterId": "samuel",
+            "value": "@samuel.profeta"
+          },
+          {
+            "type": "text",
+            "value": " anunciando que Deus já busca um "
+          },
+          {
+            "type": "term",
+            "key": "homemSegundoCoracao",
+            "value": "homem segundo o seu coração"
+          },
+          {
+            "type": "text",
+            "value": "."
           }
         ],
         "verse": {
-          "id": "1sm-13-1-23",
-          "ref": "1 Samuel 13.1–23",
+          "id": "1sm-13-1-14",
+          "ref": "1 Samuel 13.1–14",
           "book": "1sm",
           "chapter": 13,
           "fromVerse": 1,
-          "toVerse": 23,
+          "toVerse": 14,
           "externalUrl": "https://www.bible.com/pt/bible/129/1SA.13.NVI"
         },
         "contextNote": "Paulo cita 1 Sm 13.14 em Atos 13.22 ao apresentar Davi como 'homem segundo o coração de Deus'.",
@@ -118,7 +119,66 @@
             "role": "Filho do rei",
             "text": "Derrotei a guarnição filisteia de Geba. Agora o Senhor vai mostrar o que pode fazer!"
           }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/1sm_13/1sm13_exercito_disperso_frame.jpg",
+            "label": "1/2 · Israel se esconde em cavernas diante do vasto exército filisteu (1 Sm 13.1–7)",
+            "featuredCharacters": [
+              "saul",
+              "jonatas"
+            ]
+          },
+          {
+            "image": "assets/media/1sm_13/1sm13_gilgal_impaciencia_post.jpg",
+            "label": "2/2 · Saul oferece o sacrifício sem esperar e Samuel anuncia a perda do reino (1 Sm 13.8–14)",
+            "featuredCharacters": [
+              "saul",
+              "samuel"
+            ]
+          }
         ]
+      },
+      {
+        "id": "post-1sm13-desfiladeiro-micmas",
+        "type": "image",
+        "characterId": "jonatas",
+        "time": "Geba · Frente a Micmás",
+        "ref": "1 Sm 13.15–23 · ONBV",
+        "badge": "1 Samuel 13 · Parte 2/2 · Seiscentos Homens sem Ferreiros",
+        "image": "assets/media/1sm_13/1sm13_desfiladeiro_micmas_post.jpg",
+        "mediaHint": "Jônatas e o rei Saul observando do alto de Geba com seus seiscentos homens as três colunas de saqueadores filisteus e o desfiladeiro rochoso de Micmás.",
+        "featuredCharacters": [
+          "jonatas",
+          "saul"
+        ],
+        "likes": 674,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Restamos apenas seiscentos homens com meu pai "
+          },
+          {
+            "type": "mention",
+            "characterId": "saul",
+            "value": "@saul.rei"
+          },
+          {
+            "type": "text",
+            "value": " em Geba. Os filisteus não deixaram um só ferreiro em toda Israel — só nós dois temos espada e lança, enquanto as colunas inimigas saem para saquear e ocupam o desfiladeiro de Micmás."
+          }
+        ],
+        "verse": {
+          "id": "1sm-13-15-23",
+          "ref": "1 Samuel 13.15–23",
+          "book": "1sm",
+          "chapter": 13,
+          "fromVerse": 15,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/1SA.13.NVI"
+        },
+        "contextNote": "O monopólio filisteu do ferro (1 Sm 13.19–22) mostra o desespero militar de Israel na transição da Idade do Bronze para a do Ferro.",
+        "comments": []
       }
     ]
   },

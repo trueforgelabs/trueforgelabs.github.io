@@ -68,32 +68,23 @@
   "postsByEra": {
     "jz_09": [
       {
-        "id": "post-jz09-jotao-espinheiro",
+        "id": "post-jz09-abimeleque-siquem",
         "type": "image",
-        "characterId": "jotao",
-        "time": "Topo do Monte Gerizim · Acima de Siquém",
-        "ref": "Jz 9.1–57 · ONBV",
-        "badge": "Juízes 9 · Abimeleque · As Árvores Procuram um Rei",
-        "image": "assets/media/jz_09/jz09_jotao_espinheiro_post.jpg",
-        "mediaHint": "Jotão, jovem, de pé no alto do monte Gerizim gritando para a multidão em Siquém lá embaixo, com oliveiras, figueiras, videiras e um espinheiro ilustrados ao redor.",
+        "characterId": "criacao",
+        "time": "Siquém · Conspiração pelo Trono",
+        "ref": "Jz 9.1–6 · ONBV",
+        "badge": "Juízes 9 · Parte 1/5 · A ambição de Abimeleque",
+        "image": "assets/media/jz_09/jz09_abimeleque_siquem_post.jpg",
+        "mediaHint": "Abimeleque sendo proclamado rei pelos senhores de Siquém junto ao carvalho da coluna após receber prata do templo de Baal-Berite.",
         "featuredCharacters": [
-          "jotao",
-          "abimeleque_siquem"
+          "abimeleque_siquem",
+          "jotao"
         ],
-        "likes": 1033,
+        "likes": 768,
         "captionParts": [
           {
             "type": "text",
-            "value": "As árvores pediram à oliveira, à figueira e à videira que reinassem — e todas recusaram. Só o "
-          },
-          {
-            "type": "term",
-            "key": "espinheiro",
-            "value": "espinheiro"
-          },
-          {
-            "type": "text",
-            "value": " aceitou! Homens de Siquém, se agiram com honestidade com a casa de Gideão, alegrem-se com "
+            "value": "Movido por sede de poder, "
           },
           {
             "type": "mention",
@@ -102,19 +93,78 @@
           },
           {
             "type": "text",
-            "value": ". Se não, que saia fogo entre vocês."
+            "value": " convenceu os líderes de Siquém a financiá-lo com prata do templo de Baal-Berite, contratou homens impiedosos, eliminou seus setenta irmãos em Ofra — escapando apenas o caçula "
+          },
+          {
+            "type": "mention",
+            "characterId": "jotao",
+            "value": "@jotao.gerizim"
+          },
+          {
+            "type": "text",
+            "value": " — e se fez proclamar rei em Siquém."
           }
         ],
         "verse": {
-          "id": "jz-09-1-57",
-          "ref": "Juízes 9.1–57",
+          "id": "jz-09-1-6",
+          "ref": "Juízes 9.1–6",
           "book": "jz",
           "chapter": 9,
           "fromVerse": 1,
-          "toVerse": 57,
+          "toVerse": 6,
           "externalUrl": "https://www.bible.com/pt/bible/129/JDG.9.NVI"
         },
-        "contextNote": "Abimeleque morre em Tebes ferido por uma pedra de moinho lançada por uma mulher (Jz 9.53) e pede ao escudeiro que o mate para não dizerem que uma mulher o matou.",
+        "contextNote": "A primeira tentativa de monarquia em Israel não nasce da escolha de Deus, mas de um golpe financiado em um santuário pagão.",
+        "comments": []
+      },
+      {
+        "id": "post-jz09-jotao-espinheiro",
+        "type": "carousel",
+        "characterId": "jotao",
+        "time": "Cume do Monte Gerizim · Acima de Siquém",
+        "ref": "Jz 9.7–21 · ONBV",
+        "badge": "Juízes 9 · Parte 2/5 · A parábola do espinheiro",
+        "image": null,
+        "mediaHint": "Jotão no alto do Monte Gerizim proclamando a parábola da oliveira, da figueira, da videira e do espinheiro sobre Siquém.",
+        "featuredCharacters": [
+          "jotao",
+          "abimeleque_siquem"
+        ],
+        "likes": 862,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Subi ao cume do Gerizim e gritei para todo Siquém ouvir: as árvores ofereceram o trono à oliveira, à figueira e à videira — todas recusaram deixar de dar bons frutos só para mandar nos outros! Só o "
+          },
+          {
+            "type": "term",
+            "key": "espinheiro",
+            "value": "espinheiro"
+          },
+          {
+            "type": "text",
+            "value": " aceitou, ameaçando incendiar até os cedros! Se vocês agiram com justiça coroando "
+          },
+          {
+            "type": "mention",
+            "characterId": "abimeleque_siquem",
+            "value": "@abimeleque.siquem"
+          },
+          {
+            "type": "text",
+            "value": ", alegrem-se; senão, sairá fogo de um para devorar o outro!"
+          }
+        ],
+        "verse": {
+          "id": "jz-09-7-21",
+          "ref": "Juízes 9.7–21",
+          "book": "jz",
+          "chapter": 9,
+          "fromVerse": 7,
+          "toVerse": 21,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.9.NVI"
+        },
+        "contextNote": "A parábola de Jotão é uma das mais afiadas críticas bíblicas à liderança ambiciosa que nada produz e só ameaça destruir.",
         "comments": [
           {
             "characterId": "abimeleque_siquem",
@@ -126,6 +176,197 @@
                 "role": "Filho caçula de Gideão",
                 "text": "Você subiu ao trono pisando no sangue dos seus irmãos. O fogo que você acendeu vai voltar para você."
               }
+            ]
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/jz_09/jz09_jotao_espinheiro_post.jpg",
+            "label": "1/2 · Do alto do monte Gerizim, Jotão proclama a fábula das árvores (Jz 9.7–15)",
+            "featuredCharacters": [
+              "jotao"
+            ]
+          },
+          {
+            "image": "assets/media/jz_09/jz09_alerta_fuga_jotao_frame.jpg",
+            "label": "2/2 · A advertência sobre o fogo do espinheiro e a fuga de Jotão (Jz 9.16–21)",
+            "featuredCharacters": [
+              "jotao"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-jz09-gaal-siquem",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Siquém · Festa da Vindima",
+        "ref": "Jz 9.22–33 · ONBV",
+        "badge": "Juízes 9 · Parte 3/5 · Gaal incita a revolta em Siquém",
+        "image": null,
+        "mediaHint": "Durante a colheita das uvas em Siquém, Gaal desafia abertamente Abimeleque em meio aos líderes da cidade enquanto mensageiros secretos correm avisar o rei.",
+        "featuredCharacters": [
+          "abimeleque_siquem"
+        ],
+        "likes": 732,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Três anos bastaram para a palavra de Jotão começar a se cumprir: Deus enviou discórdia entre Abimeleque e os senhores de Siquém! Durante a festa da colheita das uvas, Gaal insuflou a cidade contra o rei — enquanto Zebul, governador da cidade, enviava mensageiros secretos avisando Abimeleque para marchar à noite."
+          }
+        ],
+        "verse": {
+          "id": "jz-09-22-33",
+          "ref": "Juízes 9.22–33",
+          "book": "jz",
+          "chapter": 9,
+          "fromVerse": 22,
+          "toVerse": 33,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.9.NVI"
+        },
+        "contextNote": "A mesma cidade que financiou o golpe de Abimeleque no início do capítulo agora conspira contra ele na festa da colheita.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_09/jz09_festa_gaal_frame.jpg",
+            "label": "1/2 · Gaal provoca rebelião em Siquém durante a colheita das uvas (Jz 9.22–29)"
+          },
+          {
+            "image": "assets/media/jz_09/jz09_gaal_siquem_post.jpg",
+            "label": "2/2 · Mensageiros de Zebul avisam Abimeleque para montar emboscada (Jz 9.30–33)",
+            "featuredCharacters": [
+              "abimeleque_siquem"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-jz09-revolta-siquem",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Siquém · Três Anos Depois",
+        "ref": "Jz 9.34–45 · ONBV",
+        "badge": "Juízes 9 · Parte 4/5 · Ataque e queda de Siquém",
+        "image": null,
+        "mediaHint": "Clima de tensão e ruptura nas muralhas de Siquém enquanto o reinado de Abimeleque se desfaz em traições e batalha aberta.",
+        "featuredCharacters": [
+          "abimeleque_siquem"
+        ],
+        "likes": 748,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Três anos bastaram para a palavra de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jotao",
+            "value": "@jotao.gerizim"
+          },
+          {
+            "type": "text",
+            "value": " se cumprir! Deus enviou um espírito de discórdia entre "
+          },
+          {
+            "type": "mention",
+            "characterId": "abimeleque_siquem",
+            "value": "@abimeleque.siquem"
+          },
+          {
+            "type": "text",
+            "value": " e os mesmos senhores de Siquém que o haviam coroado. Os moradores se rebelaram sob Gaal, e Abimeleque voltou em fúria destruindo a própria cidade que lhe dera o trono."
+          }
+        ],
+        "verse": {
+          "id": "jz-09-34-45",
+          "ref": "Juízes 9.34–45",
+          "book": "jz",
+          "chapter": 9,
+          "fromVerse": 34,
+          "toVerse": 45,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.9.NVI"
+        },
+        "contextNote": "Alianças construídas sobre traição rapidamente se voltam contra os próprios conspiradores.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_09/jz09_sombras_montes_frame.jpg",
+            "label": "1/2 · Sombras nos montes viram tropas marchando sobre Siquém (Jz 9.34–40)",
+            "featuredCharacters": [
+              "abimeleque_siquem"
+            ]
+          },
+          {
+            "image": "assets/media/jz_09/jz09_revolta_siquem_post.jpg",
+            "label": "2/2 · Queda de Siquém e a cidade semeada de sal (Jz 9.41–45)",
+            "featuredCharacters": [
+              "abimeleque_siquem"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "post-jz09-torre-tebez",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Torre de Tebez · O Fim da Tirania",
+        "ref": "Jz 9.46–57 · ONBV",
+        "badge": "Juízes 9 · Parte 5/5 · A pedra de moinho em Tebez",
+        "image": null,
+        "mediaHint": "Uma mulher no topo da torre fortificada de Tebez deixando cair uma pedra de moinho enquanto o cerco de Abimeleque termina em derrota.",
+        "featuredCharacters": [
+          "abimeleque_siquem",
+          "jotao"
+        ],
+        "likes": 790,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Em seguida "
+          },
+          {
+            "type": "mention",
+            "characterId": "abimeleque_siquem",
+            "value": "@abimeleque.siquem"
+          },
+          {
+            "type": "text",
+            "value": " cercou Tebez e tentou incendiar a torre onde o povo se abrigava — mas lá do alto uma mulher deixou cair uma pedra de moinho sobre a cabeça dele! Assim Deus retribuiu a maldade de Abimeleque e de Siquém, cumprindo integralmente o aviso de "
+          },
+          {
+            "type": "mention",
+            "characterId": "jotao",
+            "value": "@jotao.gerizim"
+          },
+          {
+            "type": "text",
+            "value": "."
+          }
+        ],
+        "verse": {
+          "id": "jz-09-46-57",
+          "ref": "Juízes 9.46–57",
+          "book": "jz",
+          "chapter": 9,
+          "fromVerse": 46,
+          "toVerse": 57,
+          "externalUrl": "https://www.bible.com/pt/bible/129/JDG.9.NVI"
+        },
+        "contextNote": "A morte de Abimeleque em Tebez encerra o reinado ilegítimo e mostra que nenhum trono construído sobre violência permanece de pé.",
+        "comments": [],
+        "slides": [
+          {
+            "image": "assets/media/jz_09/jz09_fogo_torre_siquem_frame.jpg",
+            "label": "1/2 · Abimeleque corta galhos no monte Zalmom e incendeia a torre (Jz 9.46–49)",
+            "featuredCharacters": [
+              "abimeleque_siquem"
+            ]
+          },
+          {
+            "image": "assets/media/jz_09/jz09_torre_tebez_post.jpg",
+            "label": "2/2 · Pedra de moinho na torre de Tebez encerra a tirania (Jz 9.50–57)",
+            "featuredCharacters": [
+              "abimeleque_siquem"
             ]
           }
         ]

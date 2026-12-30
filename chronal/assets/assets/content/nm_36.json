@@ -3,9 +3,9 @@
   "terms": {
     "harmoniaHeranca": {
       "word": "casar-se livremente com quem desejarem dentro do clã de seu pai",
-      "characterId": "filhas_zelofeade",
-      "question": "A orientação final tirou de vocês cinco o direito que haviam conquistado?",
-      "characterAnswer": "De jeito nenhum! A nossa herança continuou 100% garantida! O Senhor apenas uniu o nosso direito com a preocupação justa dos anciãos da nossa tribo: podemos escolher livremente com quem nos casar dentro dos clãs de Manassés — e assim fizemos com alegria, garantindo que a terra do nosso pai nunca se perca nem no Ano do Jubileu!",
+      "characterId": "milca_zelofeade",
+      "question": "A orientação final tirou de você e suas irmãs o direito que haviam conquistado?",
+      "characterAnswer": "De jeito nenhum! A nossa herança continuou garantida! O Senhor apenas uniu o nosso direito com a preocupação justa dos líderes da nossa tribo: eu e minhas irmãs pudemos escolher livremente com quem nos casar dentro dos clãs de Manassés — e assim fizemos com alegria, garantindo que a terra do nosso pai nunca se perca nem no Ano do Jubileu!",
       "appNote": "O encerramento de Números (Nm 36.13) fecha o ciclo completo da travessia do deserto nas campinas de Moabe, diante do Jordão e de Jericó — preparando diretamente os grandes discursos finais de Moisés em Deuteronômio!",
       "ref": "Nm 36.1–13 · ONBV"
     }
@@ -18,7 +18,11 @@
       "state": "playable",
       "description": "Os chefes de Manassés apresentam uma preocupação legítima sobre a permanência das terras tribais. Com sabedoria, Deus harmoniza o direito das filhas de Zelofeade com a unidade de cada tribo — e Israel encerra a longa marcha acampado diante de Jericó.",
       "avatars": [
-        "filhas_zelofeade",
+        "maala",
+        "noa",
+        "hogla",
+        "milca_zelofeade",
+        "tirza_zelofeade",
         "moises",
         "josue",
         "eleazar",
@@ -44,26 +48,23 @@
   "postsByEra": {
     "nm_36": [
       {
-        "id": "post-nm36-heranca-fronteira",
+        "id": "post-nm36-duvida-manasses",
         "type": "image",
-        "characterId": "filhas_zelofeade",
-        "time": "Campinas de Moabe · Margens do Jordão",
-        "ref": "Nm 36.1–13 · ONBV",
-        "badge": "Números 36 · Capítulo completo · Chegada ao Jordão",
-        "image": "assets/media/nm_36/nm36_campinas_moabe_post.jpg",
-        "mediaHint": "Cena luminosa de celebração e expectativa junto ao rio Jordão: Macla, Tirza, Hogla, Milca e Noa com suas famílias de Manassés enquanto Moisés, Josué, Eleazar e Calebe contemplam Canaã do outro lado.",
+        "characterId": "maala",
+        "time": "Campinas de Moabe · Assembleia",
+        "ref": "Nm 36.1–4 · ONBV",
+        "badge": "Números 36 · Parte 1/2 · A Preocupação dos Chefes de Gileade",
+        "image": "assets/media/nm_36/nm36_duvida_manasses_post.jpg",
+        "mediaHint": "Diante de Moisés e dos líderes tribais, os chefes de Gileade (Manassés) dialogam respeitosamente com as cinco filhas de Zelofeade buscando proteger a permanência da terra dentro da tribo.",
         "featuredCharacters": [
-          "filhas_zelofeade",
-          "moises",
-          "josue",
-          "eleazar",
-          "calebe"
+          "maala",
+          "moises"
         ],
-        "likes": 926,
+        "likes": 765,
         "captionParts": [
           {
             "type": "text",
-            "value": "Quando os chefes de Gileade procuraram "
+            "value": "Os chefes da nossa tribo de Manassés trouxeram uma dúvida justa a "
           },
           {
             "type": "mention",
@@ -72,24 +73,56 @@
           },
           {
             "type": "text",
-            "value": " temendo que a herança da tribo de Manassés mudasse de tribo caso nos casássemos fora dela, o Senhor confirmou o nosso direito com equilíbrio: podemos "
+            "value": ": se eu e minhas irmãs nos casarmos com homens de outras tribos, nossa terra passaria para outra tribo até no ano do Jubileu!"
+          }
+        ],
+        "verse": {
+          "id": "nm-36-1-4",
+          "ref": "Números 36.1–4",
+          "book": "nm",
+          "chapter": 36,
+          "fromVerse": 1,
+          "toVerse": 4,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.36.NVI"
+        },
+        "contextNote": "Os chefes não tentam retirar o direito das filhas de Zelofeade, mas harmonizá-lo com a preservação das fronteiras tribais.",
+        "comments": []
+      },
+      {
+        "id": "post-nm36-heranca-fronteira",
+        "type": "image",
+        "characterId": "maala",
+        "time": "Campinas de Moabe · Às Portas de Canaã",
+        "ref": "Nm 36.5–13 · ONBV",
+        "badge": "Números 36 · Parte 2/2 · Harmonia da Herança",
+        "image": "assets/media/nm_36/nm36_campinas_moabe_post.jpg",
+        "mediaHint": "Cena luminosa de celebração e expectativa junto ao rio Jordão: Macla, Tirza, Hogla, Milca e Noa com suas famílias de Manassés enquanto Moisés, Josué, Eleazar e Calebe contemplam Canaã do outro lado.",
+        "featuredCharacters": [
+          "maala",
+          "moises"
+        ],
+        "likes": 845,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "O Senhor trouxe uma solução sábia de "
           },
           {
             "type": "term",
             "key": "harmoniaHeranca",
-            "value": "casar-se livremente com quem desejarem dentro do clã de seu pai"
+            "value": "harmonia na herança"
           },
           {
             "type": "text",
-            "value": ". Nós cinco — Macla, Tirza, Hogla, Milca e Noa — obedecemos com alegria, preservando intacta a terra da nossa família às portas de Canaã!"
+            "value": ": temos total liberdade de casar com quem escolhermos dentro do clã de nosso pai, mantendo intacta a terra de Manassés! Eu e minhas quatro irmãs cumprimos com alegria — prontos às margens do Jordão!"
           }
         ],
         "verse": {
-          "id": "nm-36-1-13",
-          "ref": "Números 36.1–13",
+          "id": "nm-36-5-13",
+          "ref": "Números 36.5–13",
           "book": "nm",
           "chapter": 36,
-          "fromVerse": 1,
+          "fromVerse": 5,
           "toVerse": 13,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.36.NVI"
         },

@@ -11,7 +11,8 @@
       "lifecycle": "present",
       "era": "2sm_16",
       "bio": "Benjamita da família de Saul, de Baurim. Quando o rei fugia de Absalão, desci a encosta atirando pedras e poeira e gritando que ele era um assassino.",
-      "lineage": "Tribo de Benjamim · Família de Saul"
+      "lineage": "Tribo de Benjamim · Família de Saul",
+      "diedIn": "1rs_02"
     }
   },
   "terms": {
@@ -58,23 +59,33 @@
     "2sm_16": [
       {
         "id": "post-2sm16-pedras-simei",
-        "type": "image",
+        "type": "carousel",
         "characterId": "simei",
-        "time": "Encosta de Baurim · Caminho da Fuga",
-        "ref": "2 Sm 16.1–23 · ONBV",
-        "badge": "2 Samuel 16 · Baurim · O Rei Aceita a Maldição",
-        "image": "assets/media/2sm_16/2sm16_pedras_simei_post.jpg",
-        "mediaHint": "Simei na encosta de um monte atirando pedras e poeira contra Davi e seus homens que passam pela estrada abaixo, enquanto Abisai ergue a espada e Davi o segura pelo braço.",
+        "time": "Encosta de Baurim",
+        "ref": "2 Sm 16.1–14 · ONBV",
+        "badge": "2 Samuel 16 · Parte 1/2 · Pedras e Misericórdia",
+        "image": null,
+        "mediaHint": "Na encosta rochosa de Baurim, o amargurado Simei atira pedras e poeira gritando maldições contra o idoso rei Davi que caminha humilde abaixo no vale, enquanto Davi segura o braço furioso de Abisai impedindo-o de sacar a espada.",
         "featuredCharacters": [
           "simei",
           "davi",
-          "abisai"
+          "abisai",
+          "mefibosete"
         ],
-        "likes": 1292,
+        "likes": 810,
         "captionParts": [
           {
             "type": "text",
-            "value": "Gritei: fora daqui, assassino, homem perverso! O Senhor está devolvendo a você o sangue da casa de Saul! "
+            "value": "Quando vi "
+          },
+          {
+            "type": "mention",
+            "characterId": "davi",
+            "value": "@davi.belem"
+          },
+          {
+            "type": "text",
+            "value": " fugindo cansado por Baurim, saí pela encosta jogando pedras e poeira gritando que o sangue da casa de Saul voltava sobre ele! "
           },
           {
             "type": "mention",
@@ -83,28 +94,28 @@
           },
           {
             "type": "text",
-            "value": " quis cortar a minha cabeça, mas o rei não deixou. Ele disse: "
+            "value": " quis subir na hora para cortar minha cabeça — mas o rei o impediu: "
           },
           {
             "type": "term",
             "key": "deixeQueAmaldicoe",
-            "value": "deixem que ele amaldiçoe"
+            "value": "deixe que amaldiçoe"
           },
           {
             "type": "text",
-            "value": " E continuei atirando pedras até eles sumirem na estrada."
+            "value": ", talvez Deus transforme isso em bênção."
           }
         ],
         "verse": {
-          "id": "2sm-16-1-23",
-          "ref": "2 Samuel 16.1–23",
+          "id": "2sm-16-1-14",
+          "ref": "2 Samuel 16.1–14",
           "book": "2sm",
           "chapter": 16,
           "fromVerse": 1,
-          "toVerse": 23,
+          "toVerse": 14,
           "externalUrl": "https://www.bible.com/pt/bible/129/2SA.16.NVI"
         },
-        "contextNote": "Aitofel aconselha Absalão a tomar publicamente as concubinas de Davi no terraço do palácio (2 Sm 16.21–22), cumprindo literalmente o anúncio de Natã em 2 Sm 12.11–12.",
+        "contextNote": "A mansidão de Davi sob insulto mostra um coração quebrantado que aceita a disciplina divina sem revidar.",
         "comments": [
           {
             "characterId": "abisai",
@@ -116,7 +127,81 @@
             "role": "Rei em fuga",
             "text": "Se ele amaldiçoa porque o Senhor mandou, quem pode perguntar por quê? Talvez o Senhor veja a minha aflição."
           }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/2sm_16/2sm16_ziba_mentira_frame.jpg",
+            "label": "1/2 · Ziba traz provisões na encosta acusando Mefibosete (2 Sm 16.1–4)",
+            "featuredCharacters": [
+              "davi"
+            ]
+          },
+          {
+            "image": "assets/media/2sm_16/2sm16_pedras_simei_post.jpg",
+            "label": "2/2 · Simei atira pedras e Davi segura o braço de Abisai (2 Sm 16.5–14)",
+            "featuredCharacters": [
+              "simei",
+              "davi",
+              "abisai"
+            ]
+          }
         ]
+      },
+      {
+        "id": "post-2sm16-absalao-jerusalem",
+        "type": "image",
+        "characterId": "criacao",
+        "time": "Palácio de Jerusalém",
+        "ref": "2 Sm 16.15–23 · ONBV",
+        "badge": "2 Samuel 16 · Parte 2/2 · Absalão no Palácio",
+        "image": "assets/media/2sm_16/2sm16_absalao_jerusalem_post.jpg",
+        "mediaHint": "No salão do palácio real de Jerusalém, Absalão recebe a saudação astuta do idoso Husai sob o olhar desconfiado e penetrante do conselheiro Aitofel, enquanto o golpe se instala na capital.",
+        "featuredCharacters": [
+          "absalao",
+          "husai",
+          "aitofel"
+        ],
+        "likes": 718,
+        "captionParts": [
+          {
+            "type": "mention",
+            "characterId": "absalao",
+            "value": "@absalao.principe"
+          },
+          {
+            "type": "text",
+            "value": " entrou em Jerusalém cercado de aclamação. "
+          },
+          {
+            "type": "mention",
+            "characterId": "husai",
+            "value": "@husai.arquita"
+          },
+          {
+            "type": "text",
+            "value": " apresentou-se corajosamente fingindo adesão ao novo rei, enquanto "
+          },
+          {
+            "type": "mention",
+            "characterId": "aitofel",
+            "value": "@aitofel.conselheiro"
+          },
+          {
+            "type": "text",
+            "value": " deu o conselho mais perverso para tornar definitiva e pública a ruptura entre pai e filho no terraço do palácio."
+          }
+        ],
+        "verse": {
+          "id": "2sm-16-15-23",
+          "ref": "2 Samuel 16.15–23",
+          "book": "2sm",
+          "chapter": 16,
+          "fromVerse": 15,
+          "toVerse": 23,
+          "externalUrl": "https://www.bible.com/pt/bible/129/2SA.16.NVI"
+        },
+        "contextNote": "Aitofel aconselha Absalão a tomar publicamente as concubinas de Davi no terraço do palácio (2 Sm 16.21–22), cumprindo literalmente o anúncio de Natã em 2 Sm 12.11–12.",
+        "comments": []
       }
     ]
   },

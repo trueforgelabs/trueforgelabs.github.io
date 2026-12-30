@@ -70,12 +70,12 @@
     "nm_16": [
       {
         "id": "post-nm16-rebeliao-cora",
-        "type": "image",
+        "type": "carousel",
         "characterId": "cora",
         "time": "Acampamento no Deserto · Conflito Aberto",
-        "ref": "Nm 16.1–35 · ONBV",
-        "badge": "Números 16 · Parte 1/2 · A rebelião dos 250",
-        "image": "assets/media/nm_16/nm16_rebeliao_cora_post.jpg",
+        "ref": "Nm 16.1–22 · ONBV",
+        "badge": "Números 16 · Parte 1/3 · O desafio de Corá e dos 250",
+        "image": null,
         "mediaHint": "Corá, Datã, Abirão e duzentos e cinquenta líderes segurando incensários de bronze diante da Tenda do Encontro enquanto Moisés adverte o povo para se afastar das tendas rebeldes.",
         "featuredCharacters": [
           "cora",
@@ -109,12 +109,12 @@
           }
         ],
         "verse": {
-          "id": "nm-16-1-35",
-          "ref": "Números 16.1–35",
+          "id": "nm-16-1-22",
+          "ref": "Números 16.1–22",
           "book": "nm",
           "chapter": 16,
           "fromVerse": 1,
-          "toVerse": 35,
+          "toVerse": 22,
           "externalUrl": "https://www.bible.com/pt/bible/129/NUM.16.NVI"
         },
         "contextNote": "Note o contraste com os filhos de Corá: eles obedeceram ao aviso de afastar-se das tendas rebeldes e sobreviveram (Nm 26.11), tornando-se grandes músicos do Templo.",
@@ -131,16 +131,117 @@
               }
             ]
           }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/nm_16/nm16_rebeliao_cora_post.jpg",
+            "label": "1/2 · Corá, Datã, Abirão e 250 líderes desafiam Moisés e Arão (Nm 16.1–11)",
+            "featuredCharacters": [
+              "cora",
+              "moises",
+              "arao"
+            ]
+          },
+          {
+            "image": "assets/media/nm_16/nm16_incensarios_teste_frame.jpg",
+            "label": "2/2 · O teste dos 250 incensários diante da porta da Tenda (Nm 16.12–22)",
+            "featuredCharacters": [
+              "cora",
+              "moises",
+              "arao"
+            ]
+          }
         ]
       },
       {
+        "id": "post-nm16-terra-se-abre",
+        "type": "carousel",
+        "characterId": "criacao",
+        "time": "Acampamento · O Juízo Inédito",
+        "ref": "Nm 16.23–35 · ONBV",
+        "badge": "Números 16 · Parte 2/3 · A terra se abre",
+        "slides": [
+          {
+            "image": "assets/media/nm_16/nm16_afastai_tendas_post.jpg",
+            "label": "1/3 · “Afastem-se das tendas desses homens!” (Nm 16.23–27)",
+            "mediaHint": "Moisés advertindo a congregação a se afastar das tendas de Corá, Datã e Abirão enquanto famílias recuam apressadas e Datã e Abirão permanecem desafiadores à porta das tendas.",
+            "featuredCharacters": [
+              "moises",
+              "arao",
+              "cora"
+            ]
+          },
+          {
+            "image": "assets/media/nm_16/nm16_terra_se_abre_post.jpg",
+            "label": "2/3 · O chão se fende e engole os rebeldes (Nm 16.28–34)",
+            "mediaHint": "Cena dramática e inesquecível: o solo seco do deserto se fende em um abismo imenso sob as tendas de Corá, Datã e Abirão enquanto o povo ao redor foge assombrado ao som dos gritos.",
+            "featuredCharacters": [
+              "moises",
+              "arao",
+              "cora"
+            ]
+          },
+          {
+            "image": "assets/media/nm_16/nm16_fogo_duzentos_cinquenta_post.jpg",
+            "label": "3/3 · Fogo do Senhor consome os 250 incensários (Nm 16.35)",
+            "mediaHint": "Um clarão de fogo irrompendo diante da Tenda do Encontro sobre os 250 líderes rebeldes enquanto incensários de bronze caem no chão diante de Moisés, Arão e Eleazar.",
+            "featuredCharacters": [
+              "moises",
+              "arao",
+              "eleazar"
+            ]
+          }
+        ],
+        "featuredCharacters": [
+          "moises",
+          "arao",
+          "cora",
+          "eleazar"
+        ],
+        "likes": 942,
+        "captionParts": [
+          {
+            "type": "text",
+            "value": "Atendendo ao aviso urgente de "
+          },
+          {
+            "type": "mention",
+            "characterId": "moises",
+            "value": "@moises"
+          },
+          {
+            "type": "text",
+            "value": ", a congregação recuou às pressas de ao redor das tendas de "
+          },
+          {
+            "type": "mention",
+            "characterId": "cora",
+            "value": "@cora.levita"
+          },
+          {
+            "type": "text",
+            "value": ", Datã e Abirão. Assim que Moisés terminou de falar, o solo se fendeu debaixo dos pés deles: a terra abriu a boca e tragou os rebeldes e tudo o que lhes pertencia, fechando-se em seguida enquanto todo Israel fugia gritando de pavor! No mesmo instante, saiu fogo da presença do Senhor e consumiu os duzentos e cinquenta homens que ofereciam incenso."
+          }
+        ],
+        "verse": {
+          "id": "nm-16-23-35",
+          "ref": "Números 16.23–35",
+          "book": "nm",
+          "chapter": 16,
+          "fromVerse": 23,
+          "toVerse": 35,
+          "externalUrl": "https://www.bible.com/pt/bible/129/NUM.16.NVI"
+        },
+        "contextNote": "Os filhos de Corá obedeceram ao aviso de afastar-se das tendas rebeldes e sobreviveram (Nm 26.11), tornando-se séculos depois grandes músicos e salmistas no Templo.",
+        "comments": []
+      },
+      {
         "id": "post-nm16-arao-intercessao",
-        "type": "image",
+        "type": "carousel",
         "characterId": "arao",
         "time": "Acampamento · Compaixão no Juízo",
         "ref": "Nm 16.36–50 · ONBV",
-        "badge": "Números 16 · Parte 2/2 · Entre mortos e vivos",
-        "image": "assets/media/nm_16/nm16_arao_incensario_post.jpg",
+        "badge": "Números 16 · Parte 3/3 · Entre mortos e vivos",
         "mediaHint": "Cena emocionante de Arão no centro do acampamento erguendo o incensário aceso cuja fumaça luminosa detém a praga diante das famílias ajoelhadas.",
         "featuredCharacters": [
           "arao",
@@ -188,6 +289,28 @@
             "role": "Sacerdote · Filho de Arão",
             "text": "Ver meu pai idoso correr no meio da multidão com o incensário nas mãos para salvar quem nos atacava nunca sairá da minha memória.",
             "replies": []
+          }
+        ],
+        "slides": [
+          {
+            "image": "assets/media/nm_16/nm16_chapas_altar_post.jpg",
+            "label": "1/2 · Os incensários martelados revestem o altar (Nm 16.36–40)",
+            "mediaHint": "Eleazar recolhendo os incensários de bronze e revestindo o altar de bronze no pátio do Tabernáculo como sinal permanente para Israel.",
+            "featuredCharacters": [
+              "eleazar",
+              "moises",
+              "arao"
+            ]
+          },
+          {
+            "image": "assets/media/nm_16/nm16_arao_incensario_post.jpg",
+            "label": "2/2 · Arão corre entre os mortos e os vivos (Nm 16.41–50)",
+            "mediaHint": "Arão no centro do acampamento erguendo o incensário aceso cuja fumaça luminosa detém a praga diante das famílias ajoelhadas.",
+            "featuredCharacters": [
+              "arao",
+              "moises",
+              "eleazar"
+            ]
           }
         ]
       }
