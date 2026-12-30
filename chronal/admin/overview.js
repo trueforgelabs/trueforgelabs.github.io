@@ -1,0 +1,77 @@
+import { appLink, db, field, h, number, select, unwrap } from './core.js';
+import { planMeters } from './plan.js';
+
+const tile = (label, value) =>
+  h('div', { className: 'card' }, h('div', { className: 'muted' }, label), h('div', { className: 'value' }, number(value)));
+
+const day = (value) => value.split('-').reverse().join('/');
+
+function dailyChart(title, days, key) {
+  const peak = Math.max(1, ...days.map((entry) => entry[key]));
+  const summary = `Maior dia: ${number(peak)}`;
+  const readout = h('p', { className: 'muted' }, summary);
+  const bars = h('div', { className: 'bars', ariaHidden: 'true', onmouseleave: () => (readout.textContent = summary) },
+    days.map((entry) => {
+      const bar = h('i');
+      bar.style.height = `${(entry[key] / peak) * 100}%`;
+      return h('div', { onmouseenter: () => (readout.textContent = `${day(entry.day)}: ${number(entry[key])}`) }, bar);
+    }));
+  return h('div', { className: 'card' }, h('h3', {}, title), readout, bars,
+    h('div', { className: 'ends muted' }, h('span', {}, day(days[0].day)), h('span', {}, day(days.at(-1).day))));
+}
+
+const table = (titles, rows) => h('div', { className: 'scroll' }, h('table', {},
+  h('tr', {}, titles.map((title) => h('th', {}, title))),
+  rows.map((cells) => h('tr', {}, cells.map((cell) => h('td', {}, cell))))));
+
+async function openReports() {
+  const { count, error } = await db.from('image_reports').select('id', { count: 'exact', head: true }).eq('status', 'open');
+  if (error) throw error;
+  return count;
+}
+
+export async function showOverview(box) {
+  const report = h('div');
+  const refresh = async () => {
+    const requested = period.value;
+    const usage = await unwrap(db.rpc('admin_usage', { p_days: Number(requested) }));
+    if (period.value !== requested) return;
+    const { totals } = usage;
+    report.replaceChildren(
+      h('div', { className: 'tiles' },
+        tile('Contas novas no período', usage.new_accounts), tile('Contas ativas no período', usage.active_accounts)),
+      dailyChart('Contas novas por dia', usage.days, 'new_accounts'),
+      dailyChart('Contas ativas por dia', usage.days, 'active_accounts'),
+      h('p', { className: 'muted' },
+        'Ativa é a conta que curtiu, compartilhou, salvou ou escreveu um devocional. Leitura e visitantes sem conta '
+        + 'não são medidos.'),
+      h('details', {}, h('summary', {}, 'Ver os dias em tabela'),
+        table(['Dia', 'Contas novas', 'Contas ativas'],
+          usage.days.toReversed().map((entry) => [day(entry.day), number(entry.new_accounts), number(entry.active_accounts)]))),
+      h('h2', {}, 'Desde o início'),
+      h('div', { className: 'tiles' },
+        tile('Contas', totals.accounts), tile('Curtidas', totals.likes), tile('Compartilhamentos', totals.shares),
+        tile('Publicações salvas', totals.saved_posts), tile('Passagens salvas', totals.saved_passages),
+        tile('Devocionais', totals.devotionals)),
+      h('h2', {}, 'Conteúdos com mais interação'),
+      table(['Conteúdo', 'Curtidas', 'Compartilhamentos', 'Salvos', ''], usage.top.map((item) => [
+        item.post_id, number(item.likes), number(item.shares), number(item.saves),
+        appLink(item.post_id.startsWith('reel-') ? 'reel' : 'post', item.post_id),
+      ])));
+  };
+  const period = select({ 30: '30 dias', 7: '7 dias', 90: '90 dias', 365: '1 ano' }, () => showPeriod());
+  // Integer keys are listed in ascending order, so the default is set here.
+  period.value = '30';
+  const showPeriod = () => refresh().catch((error) => {
+    console.error(error);
+    report.replaceChildren(h('p', { className: 'error' }, 'Não foi possível carregar os dados deste período.'));
+  });
+  const [open] = await Promise.all([openReports(), refresh()]);
+  box.replaceChildren(
+    h('h2', {}, 'Visão geral'),
+    h('a', { className: 'card attention', href: '#auditorias' },
+      h('span', { className: 'value' }, number(open)), open === 1 ? 'auditoria aberta' : 'auditorias abertas'),
+    planMeters(),
+    h('h2', {}, 'Uso do app'),
+    h('div', { className: 'row' }, field('Período', period)), report);
+}
